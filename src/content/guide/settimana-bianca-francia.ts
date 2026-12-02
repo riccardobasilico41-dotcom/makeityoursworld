@@ -1,0 +1,407 @@
+import type { Guida } from './types'
+import {
+  ambasciataParigi, consolati, fontiFrancia, frasarioFrancese, linguaFrancese, numeriFrancese,
+  numeriFrancia, primaDiPartireFrancia, valigiaDocumentiFrancia,
+} from './lotti/francia-comune'
+
+/**
+ * Guida PDF «Settimana bianca in Francia». Racconto da src/content/viaggi/46-settimana-bianca-francia.md
+ * e src/content/viaggi-dati/settimana-bianca-francia.ts. Il markdown è una bozza: comprensorio, alloggi
+ * e date non sono confermati, quindi il racconto è impersonale; l'unica parte in prima persona è il
+ * modo di sciare di Rick, che il viaggio riporta come suo. Per mappa e tratte si usa come esempio la
+ * base alle Tre Valli (Val Thorens), con Paradiski e Tignes-Val d'Isère come alternative.
+ * Blocchi di Paese da lotti/francia-comune.ts. Prezzi, orari e regole ricontrollati il 2/12/2026.
+ * Coordinate: Base Adresse Nationale e OpenStreetMap. Tempi: OSRM su OpenStreetMap, traffico libero.
+ */
+
+export const guidaSettimanaBiancaFrancia: Guida = {
+  slug: 'settimana-bianca-francia',
+  tripSlug: 'settimana-bianca-francia',
+  paese: 'Francia',
+  titolo: 'Settimana bianca in Francia',
+  sottotitolo: "Da sabato a sabato su un grande comprensorio d'alta quota, con una giornata a Chamonix: forfait, noleggio, assicurazione e regole delle piste.",
+  autore: 'Rick',
+  verificatoAl: 'dicembre 2026',
+  intro: [
+    "Sette giorni e sei notti con amici, appartamento in residence ai piedi delle piste. Un grande dominio collegato (Tre Valli, Paradiski o Tignes-Val d'Isère), una giornata all'Aiguille du Midi e una mezza giornata fuori pista con una guida.",
+    "Sul sito c'è il racconto. Qui ci sono i prezzi dei forfait 2026/27, come funziona l'assicurazione Carré Neige, quanto costa un soccorso in pista, le regole di comportamento sugli sci, il calendario delle vacanze scolastiche francesi, i trasferimenti da Ginevra e i numeri utili.",
+    "Il mio modo di sciare, qui come ovunque: su appena aprono gli impianti, uno spuntino al volo a metà mattina, poi si tira fino alle due, due e mezza, e si stacca in baita. Si pranza quando c'è meno gente, e nel pomeriggio, con le piste più rovinate, si è già a posto.",
+  ],
+  cosaInPiu: [
+    'Forfait 6 giorni 2026/27 nei tre grandi domini, con il conto forfait contro giornalieri',
+    'Carré Neige: cosa copre e quanto costa un soccorso senza assicurazione',
+    'Le dieci regole dello sciatore e il bollettino valanghe di Météo-France',
+    'Date delle vacanze invernali francesi 2027 per zona',
+    'Aiguille du Midi: orari d\'inverno, prezzo e chiusure',
+    'Navette da Ginevra, regole della legge Montagne per l\'auto, ospedali e soccorso in montagna',
+  ],
+  tappe: [
+    { nome: 'Ginevra aeroporto', gps: [46.2381, 6.109], giorno: 'G1, G7', etichetta: 'sinistra' },
+    { nome: 'Albertville', gps: [45.671, 6.39677], giorno: 'G1, G4', etichetta: 'sinistra' },
+    { nome: 'Moûtiers', gps: [45.48627, 6.53128], giorno: 'G1', etichetta: 'sinistra' },
+    { nome: 'Val Thorens (Tre Valli)', gps: [45.2982, 6.58111], giorno: 'G1-G7', etichetta: 'sotto' },
+    { nome: 'Bourg-Saint-Maurice (Paradiski)', gps: [45.61863, 6.77107], giorno: 'alternativa', etichetta: 'destra' },
+    { nome: 'Tignes', gps: [45.49388, 6.92729], giorno: 'alternativa', etichetta: 'destra' },
+    { nome: 'Chamonix', gps: [45.91834, 6.86991], giorno: 'G4', etichetta: 'destra' },
+  ],
+  giorni: [
+    {
+      numero: 1,
+      titolo: 'Arrivo',
+      paginaSito: '/destinazioni/francia/sciare-in-francia',
+      racconto:
+        "Il giorno d'arrivo ha un ordine preciso. Prima il noleggio, prenotato online, così sci e scarponi sono pronti; poi le chiavi del residence, che di solito si consegnano dal pomeriggio; poi la spesa grande al supermercato della stazione, prima che chiuda. Se resta luce, un paio di piste facili vicino all'appartamento. Il sabato di alta stagione le code in valle sono lunghe: meglio partire molto presto o arrivare la domenica.",
+      tratte: [
+        { da: 'Ginevra', a: 'Albertville', km: 97, minuti: 108 },
+        { da: 'Albertville', a: 'Moûtiers', km: 27, minuti: 25 },
+        { da: 'Moûtiers', a: 'Val Thorens', km: 38, minuti: 40 },
+      ],
+      luoghi: [
+        {
+          nome: 'Altibus, navette Ginevra aeroporto-Tarentaise',
+          indirizzo: 'Partenza dall\'aeroporto di Ginevra',
+          orari: 'Tutti i giorni dal 18 dicembre 2026 al 27 marzo 2027. Circa 2 ore fino a Moûtiers, 2h45 fino a Bourg-Saint-Maurice.',
+          biglietto: 'Da 47 €, prenotazione online.',
+          web: 'altibus.com',
+          nota: 'Fermate a Moûtiers, Aime, Bourg-Saint-Maurice, Tignes e Val d\'Isère; Albertville solo il sabato. Il sabato le navette si riempiono: prenota.',
+          fonti: ['altibus'],
+        },
+        {
+          nome: 'Stazione di Moûtiers',
+          indirizzo: 'Place de la Gare, 73600 Moûtiers',
+          gps: [45.48627, 6.53128],
+          nota: 'Snodo dei bus per Val Thorens, Méribel e Courchevel.',
+          fonti: ['ban'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Appartamento in residence ai piedi delle piste, settimana da sabato a sabato (stazione e nome non annotati).',
+      nota: "Dal 1° novembre al 31 marzo in Savoia e Alta Savoia servono quattro pneumatici invernali 3PMSF oppure catene o calze da neve a bordo. All'aeroporto di Ginevra conviene noleggiare l'auto nel settore francese: è già attrezzata per la neve e si entra in Francia senza passare dalle autostrade svizzere, che richiedono la vignetta.",
+      costiNoti: ['Navetta Altibus da 47 €', 'Carré Neige circa 3,50 € al giorno'],
+    },
+    {
+      numero: 2,
+      fino: 3,
+      titolo: 'Sci nel comprensorio principale',
+      racconto:
+        "Due giorni pieni sul dominio. Il primo si resta nella propria valle e nei settori vicini, per capire come sono collegati gli impianti e quali piste tornano alla base. Il secondo si va lontano: nelle Tre Valli fino alle piste più alte di Val Thorens, in Paradiski oltre la valle con il Vanoise Express, a Tignes-Val d'Isère sul ghiacciaio della Grande Motte, sopra i 3.400 metri. Il ritorno si pianifica al contrario: prima l'ora dell'ultima risalita, poi quanto ci si può allontanare.",
+      tratte: [],
+      senzaStrada: "In stazione l'auto non serve: si scia dal residence e le navette gratuite collegano i quartieri.",
+      luoghi: [
+        {
+          nome: 'Les 3 Vallées',
+          indirizzo: 'Courchevel, Méribel, Les Menuires, Saint-Martin-de-Belleville, Val Thorens, Orelle',
+          biglietto: 'Forfait adulto 6 giorni 421 € dal 19 dicembre 2026 (378,50 € dal 5 al 18 dicembre e dal 10 al 18 aprile 2027); età 18-74 anni.',
+          web: 'les3vallees.com',
+          gps: [45.2982, 6.58111],
+          nota: 'Circa 600 km di piste dichiarati.',
+          fonti: ['3v-forfait'],
+        },
+        {
+          nome: 'Paradiski',
+          indirizzo: 'La Plagne, Les Arcs, Peisey-Vallandry',
+          biglietto: 'Forfait adulto 6 giorni circa 412 € (indicato nel viaggio; tariffa ufficiale 2026/27 da controllare).',
+          gps: [45.61863, 6.77107],
+          nota: 'Circa 425 km di piste. Stagione a La Plagne dal 12 dicembre 2026 al 24 aprile 2027. I due domini sono collegati dalla funivia Vanoise Express.',
+          fonti: ['paradiski', 'laplagne'],
+        },
+        {
+          nome: "Tignes-Val d'Isère",
+          indirizzo: "Tignes e Val-d'Isère (Savoia)",
+          biglietto: 'Forfait adulto 6 giorni sciati (valido 7) circa 468 €; giornaliero 78 € in alta stagione.',
+          gps: [45.49388, 6.92729],
+          nota: 'Circa 300 km di piste, ghiacciaio della Grande Motte sopra i 3.400 m. Stagione indicata dal 21 novembre 2026 al 2 maggio 2027.',
+          fonti: ['tignes'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Residence in stazione.',
+      nota: "L'errore classico è restare dall'altra parte del comprensorio quando chiudono gli impianti di rientro: un taxi tra le valli costa caro. Con vento forte gli impianti alti e i collegamenti tra valli chiudono: guarda l'app ufficiale prima di partire. Piste esposte a est al mattino, a ovest nel pomeriggio; con nebbia o luce piatta, piste nel bosco.",
+      costiNoti: ['Forfait 6 giorni: 421 € Tre Valli, circa 412 € Paradiski, circa 468 € Tignes-Val d\'Isère'],
+    },
+    {
+      numero: 4,
+      titolo: 'Chamonix e l\'Aiguille du Midi',
+      paginaSito: '/esperienze/francia/aiguille-du-midi',
+      racconto:
+        "Una giornata a Chamonix, partendo presto: dalla Tarentaise sono due ore d'auto. La funivia dell'Aiguille du Midi sale a 3.842 metri e dalla terrazza il Monte Bianco è vicinissimo; l'altitudine si sente subito. Da qui parte la Vallée Blanche, una ventina di chilometri fuori pista sui ghiacciai, solo per sciatori sicuri sulle nere e solo con una guida alpina, che porta corda e attrezzatura e conosce i crepacci. Si scende verso la Mer de Glace e si rientra con il trenino del Montenvers, o sugli sci se la neve arriva in paese.",
+      tratte: [
+        { da: 'Val Thorens', a: 'Chamonix', km: 128, minuti: 127 },
+        { da: 'Chamonix', a: 'Val Thorens', km: 130, minuti: 129 },
+      ],
+      luoghi: [
+        {
+          nome: "Téléphérique de l'Aiguille du Midi",
+          indirizzo: "100 place de l'Aiguille du Midi, 74400 Chamonix-Mont-Blanc",
+          orari: 'Dal 19 dicembre 2026 al 28 marzo 2027 tutti i giorni 8:10-16:30; ultima partenza andata e ritorno alle 15. Chiuso per manutenzione dal 2 novembre al 18 dicembre 2026.',
+          biglietto: 'Andata e ritorno adulto 83 €. Conviene prenotare l\'orario di salita online.',
+          telefono: '+33 4 50 53 22 75',
+          web: 'montblancnaturalresort.com',
+          gps: [45.91834, 6.86991],
+          fonti: ['aiguille', 'ban'],
+        },
+        {
+          nome: 'Vallée Blanche con la Compagnie des Guides de Chamonix',
+          indirizzo: "Maison de la Montagne, 190 place de l'Église, 74400 Chamonix-Mont-Blanc",
+          orari: 'Indicata dal 20 dicembre 2026 al 1° maggio 2027, secondo meteo e neve.',
+          biglietto: 'Tariffa a gruppo per guida: 390 € per 1-2 persone, 420 € per 3-4, 450 € per 5-6 (scheda non datata). Funivia esclusa.',
+          nota: 'Tieni uno o due giorni di riserva per il brutto tempo.',
+          fonti: ['vallee-blanche'],
+        },
+        {
+          nome: 'Trenino del Montenvers',
+          indirizzo: '35 place de la Mer de Glace, 74400 Chamonix-Mont-Blanc',
+          gps: [45.92264, 6.87532],
+          nota: 'Per chi non scia: sale alla Mer de Glace. Prezzo e orari invernali sul sito di Montenvers.',
+          fonti: ['ban'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Residence in stazione.',
+      costiNoti: ['Aiguille du Midi 83 €', 'Guida per la Vallée Blanche da 390 € a gruppo'],
+    },
+    {
+      numero: 5,
+      fino: 6,
+      titolo: 'Sci libero e una mezza giornata fuori pista',
+      paginaSito: '/esperienze/francia/scialpinismo-francia',
+      racconto:
+        "Di nuovo sul comprensorio. Un pomeriggio si esce dalla pista battuta: le scuole di sci e gli uffici delle guide organizzano mezze giornate di scialpinismo con attrezzatura a noleggio e ciaspolate nei boschi, adatte anche a chi non scia. Fuori pista si va solo con chi conosce il terreno e con ARTVA, pala e sonda. L'ultima giornata piena è per i settori preferiti: le piste ripide al mattino, con le gambe fresche, quelle lunghe e panoramiche nel pomeriggio. La sera raclette, fondue savoyarde o tartiflette, con Beaufort e Reblochon e un Apremont o un Chignin.",
+      tratte: [],
+      senzaStrada: 'Si scia dal residence. Le uscite con le guide partono dalla stazione o da una valle laterale vicina.',
+      luoghi: [
+        {
+          nome: 'Bollettino valanghe di Météo-France (BERA)',
+          indirizzo: 'meteofrance.com, sezione montagna',
+          orari: 'Ogni giorno verso le 16 durante la stagione, valido fino al giorno dopo.',
+          nota: 'Scala europea da 1 (debole) a 5 (molto forte). Si legge prima di ogni uscita, anche con la guida.',
+          fonti: ['bera'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Residence in stazione.',
+      nota: "Il venerdì sera i ristoranti di stazione si riempiono: prenota a pranzo. Chiedi al noleggio l'orario di riconsegna, spesso la sera del penultimo giorno o la mattina della partenza.",
+    },
+    {
+      numero: 7,
+      titolo: 'Ultima mattina e partenza',
+      racconto:
+        "Check-out in mattinata, bagagli in auto o nel deposito, poi un'ultima salita in un settore vicino all'appartamento, se il forfait copre il giorno. Si scende in tempo per riconsegnare l'attrezzatura e pranzare, e si parte subito dopo. Il sabato di alta stagione la strada di fondovalle verso Albertville si blocca a lungo nelle ore di punta: partire presto o dopo cena cambia la giornata.",
+      tratte: [
+        { da: 'Val Thorens', a: 'Ginevra', km: 160, minuti: 166 },
+      ],
+      luoghi: [
+        {
+          nome: 'Bison Futé',
+          indirizzo: 'bison-fute.gouv.fr',
+          nota: 'Previsioni del traffico dei weekend di vacanza, con i giorni e le ore da evitare.',
+          fonti: ['bison'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Nessun pernottamento.',
+      nota: 'Il pieno si fa a valle: in stazione il carburante costa di più.',
+    },
+  ],
+  mappa: {
+    percorso: ['Ginevra', 'Albertville', 'Moûtiers', 'Val Thorens'],
+    ritorno: ['Albertville', 'Chamonix'],
+    legenda: 'Linea piena: da Ginevra alla base d\'esempio, Val Thorens nelle Tre Valli. Tratteggio: la gita del giorno 4 a Chamonix, via Albertville. Bourg-Saint-Maurice e Tignes sono le basi alternative di Paradiski e Tignes-Val d\'Isère.',
+    notaTempi: 'Tempi in auto senza traffico (OSRM su OpenStreetMap). Il sabato di alta stagione in Tarentaise si possono aggiungere ore. Da Ginevra a Bourg-Saint-Maurice 152 km (circa 2h40), a Tignes 181 km (circa 3h10).',
+    notaTempiFonti: ['osrm'],
+    scalaKm: 20,
+  },
+  pass: {
+    nome: 'Forfait 6 giorni',
+    titolo: 'Forfait: settimana o giornalieri?',
+    occhiello: 'Il conto sulle Tre Valli, stagione 2026/27',
+    regola: "Il forfait deve coprire tutto il dominio collegato, non solo la stazione di partenza. Comprato online e in anticipo costa meno che alla cassa; l'assicurazione Carré Neige si aggiunge al momento dell'acquisto.",
+    scenari: [
+      { situazione: 'Sci tutti e sei i giorni sul dominio', scelta: 'Forfait 6 giorni del dominio completo: 421 € contro circa 505 € di giornalieri.' },
+      { situazione: 'Sci solo nella tua valle o sei principiante', scelta: 'Forfait della sola stazione (per esempio Val Thorens-Orelle): costa meno e non paghi chilometri che non usi.' },
+      { situazione: 'Sci quattro giorni o meno', scelta: 'Giornalieri o forfait più corto: confronta sul sito, il sabato online la giornata adulto ha il 20% di sconto.' },
+    ],
+    calcolo: [
+      { voce: 'Sei giorni di sci, Tre Valli', senzaPass: 505.2, conPass: 421 },
+      { voce: 'Carré Neige, 6 giorni (circa)', senzaPass: 21, conPass: 21 },
+    ],
+    calcoloTitolo: 'Il conto su questo itinerario (€)',
+    esito: 'Con sei giorni di sci il forfait settimanale fa risparmiare circa 84 € a persona. Se il giorno 4 vai a Chamonix restano cinque giornate: 5 giornalieri costano circa 421 €, come il forfait, che però ti lascia libero di cambiare idea.',
+    fonti: ['3v-forfait', 'altimag', 'carre-neige-tarif'],
+  },
+  primaDiPartire: [
+    {
+      titolo: 'Quando e quale settimana',
+      righe: [
+        { voce: 'Stagione', valore: 'Da gennaio a marzo; marzo ha più luce e neve spesso buona in quota.' },
+        { voce: 'Vacanze scolastiche 2027', valore: 'Inverno scaglionato in tre zone: zona C dal 6 al 22 febbraio, zona A dal 13 febbraio al 1° marzo, zona B dal 20 febbraio all\'8 marzo (la zona B ha date diverse su alcune fonti). In quelle settimane prezzi al massimo e piste piene.', fonti: ['vacanze'] },
+        { voce: 'Sabato', valore: 'Tutte le settimane cambiano lo stesso giorno: code lunghe in Tarentaise. Si parte prestissimo o di domenica.', fonti: ['bison'] },
+        { voce: 'Prenotare', valore: 'Forfait online, noleggio online, navetta da Ginevra appena aprono le vendite (autunno).', fonti: ['altibus'] },
+      ],
+    },
+    {
+      titolo: 'Skipass, noleggio, assicurazione',
+      righe: [
+        { voce: 'Forfait 6 giorni 2026/27', valore: 'Tre Valli 421 € (ufficiale); Paradiski circa 412 €; Tignes-Val d\'Isère circa 468 € (6 giorni sciati su 7). Le ultime due da controllare sul sito del dominio.', fonti: ['3v-forfait', 'tignes'] },
+        { voce: 'Carré Neige', valore: 'Assicurazione venduta con il forfait, circa 3,50 € al giorno nella stagione 2025/26 (tariffa 2026/27 alla cassa). Copre le spese di soccorso sulle piste e il trasporto in ambulanza, rimborsa forfait e lezioni non usati. La versione Intégral aggiunge l\'annullamento. Il sinistro si dichiara online entro 15 giorni.', fonti: ['carre-neige', 'carre-neige-tarif'] },
+        { voce: 'Perché serve', valore: 'In Francia i comuni possono farsi rimborsare i soccorsi sulle piste. Costi medi indicati da Carré Neige: circa 475 € per il soccorso, 238 € per l\'ambulanza, 3.780 € per l\'elicottero.', fonti: ['carre-neige', 'cgct'] },
+        { voce: 'Polizza di viaggio', valore: 'La Carré Neige non copre le spese mediche in ospedale. Serve anche una polizza con le spese mediche e il rimpatrio, che includa lo sci: la TEAM lascia a carico il 20%.', fonti: ['vs-fra'] },
+        { voce: 'Noleggio', valore: 'Prenotato online costa meno e la prova scarponi dura pochi minuti. Set completo indicativamente 25-45 € al giorno secondo la gamma. Casco a noleggio anche per gli adulti.' },
+      ],
+    },
+    {
+      titolo: 'In pista: regole e sicurezza',
+      righe: [
+        { voce: 'Le dieci regole FIS', valore: 'Rispetto per gli altri; velocità e traiettoria adatte alla pista e alla propria capacità; chi sta a valle ha la precedenza; sorpasso a distanza sufficiente; guardare a monte prima di partire o immettersi; non fermarsi nei passaggi stretti o senza visibilità; salire e scendere a piedi a bordo pista; rispettare i cartelli; prestare soccorso; in caso di incidente, dare le proprie generalità.', fonti: ['fis'] },
+        { voce: 'Colori delle piste', valore: 'In Francia sono quattro: verde (la più facile), blu, rossa, nera.' },
+        { voce: 'Soccorso piste', valore: 'Sulle piste intervengono i pisteurs-secouristes della stazione. Chiama il numero stampato sul forfait o sulla cartina, o il 112, e dai il nome della pista e il numero del palo più vicino.', fonti: ['sp-urgences'] },
+        { voce: 'Fuori pista', valore: 'Non è battuto né controllato. Solo con una guida o con chi conosce il terreno, sempre con ARTVA, pala e sonda, e dopo aver letto il bollettino valanghe.', fonti: ['bera'] },
+        { voce: 'Casco', valore: 'Consigliato a tutti, bambini in particolare.' },
+      ],
+    },
+    {
+      titolo: 'Arrivo da Ginevra',
+      righe: [
+        { voce: 'Documento', valore: 'La Svizzera è nello spazio Schengen: basta la carta d\'identità valida per l\'espatrio.' },
+        { voce: 'Settore francese', valore: 'L\'aeroporto ha un settore francese: chi noleggia lì ha l\'auto con targa francese e attrezzatura per la neve, ed esce verso la Francia senza autostrade svizzere.' },
+        { voce: 'Franchi', valore: 'Nel settore svizzero si paga in franchi o con la carta. 1 € = 0,9223 CHF (BCE, 2/12/2026).', fonti: ['cambio-chf'] },
+        { voce: 'Navette', valore: 'Altibus per Moûtiers, Aime e Bourg-Saint-Maurice da 47 €; navette condivise per Chamonix circa 30-50 € a persona, transfer privato circa 200-270 € a vettura (stime del viaggio).', fonti: ['altibus'] },
+        { voce: 'Alternative', valore: 'Aeroporti di Lione e Torino; treni fino a Moûtiers e Bourg-Saint-Maurice.' },
+      ],
+    },
+    ...primaDiPartireFrancia(true),
+  ],
+  emergenze: {
+    numeri: [
+      ...numeriFrancia,
+      { voce: 'PGHM Chamonix, soccorso in alta montagna', valore: '+33 4 50 53 16 89', fonti: ['chamonix-numeri'] },
+      { voce: 'Soccorso sulle piste', valore: 'Numero della stazione sul forfait o sulla cartina; altrimenti 112', fonti: ['sp-urgences'] },
+    ],
+    ambasciata: [consolati.lione, ambasciataParigi],
+    ospedali: [
+      {
+        nome: "Centre hospitalier Albertville-Moûtiers",
+        cosa: 'Pronto soccorso ad Albertville e a Moûtiers, il più vicino alle Tre Valli',
+        indirizzo: '253 rue Pierre de Coubertin, 73200 Albertville',
+        telefono: '+33 4 79 89 55 55 (centralino)',
+        gps: [45.66896, 6.36912],
+        stato: 'ufficiale',
+        fonti: ['cham', 'ban'],
+      },
+      {
+        nome: 'Hôpitaux du Pays du Mont-Blanc, sito di Chamonix',
+        cosa: 'Pronto soccorso in stagione invernale',
+        indirizzo: '509 route des Pèlerins, 74400 Chamonix-Mont-Blanc',
+        telefono: '+33 4 50 53 84 00 (centralino)',
+        gps: [45.91444, 6.86196],
+        stato: 'ufficiale',
+        avviso: 'Il pronto soccorso di Chamonix chiude fuori stagione (chiuso fino al 18 dicembre 2026); in quel caso il più vicino è Sallanches.',
+        fonti: ['hpmb'],
+      },
+    ],
+  },
+  contatti: [
+    {
+      gruppo: 'Domini, impianti, guide',
+      voci: [
+        { nome: 'Les 3 Vallées', cosa: 'Forfait online', web: 'les3vallees.com', stato: 'ufficiale', fonti: ['3v-forfait'] },
+        { nome: 'Skipass La Plagne / Paradiski', cosa: 'Forfait e tariffe', web: 'skipass-laplagne.com', stato: 'ufficiale', fonti: ['laplagne'] },
+        { nome: 'Compagnie du Mont-Blanc, Aiguille du Midi', cosa: 'Biglietti con orario', telefono: '+33 4 50 53 22 75', web: 'montblancnaturalresort.com', stato: 'ufficiale', fonti: ['aiguille'] },
+        { nome: 'Compagnie des Guides de Chamonix', cosa: 'Vallée Blanche, scialpinismo', indirizzo: "190 place de l'Église, 74400 Chamonix-Mont-Blanc", stato: 'non-provato', fonti: ['vallee-blanche'] },
+        { nome: 'Office de tourisme de Chamonix', cosa: 'Informazioni, Maison de la Montagne di fronte', indirizzo: "85 place du Triangle de l'Amitié, 74400 Chamonix-Mont-Blanc", telefono: '+33 4 50 53 00 24', web: 'chamonix.com', stato: 'ufficiale', fonti: ['chamonix-numeri'] },
+        { nome: 'Office de Haute Montagne (OHM)', cosa: 'Condizioni dei percorsi in quota', telefono: '+33 4 50 53 22 08', stato: 'ufficiale', fonti: ['chamonix-numeri'] },
+      ],
+    },
+    {
+      gruppo: 'Trasporti e meteo',
+      voci: [
+        { nome: 'Altibus', cosa: 'Navette Ginevra-Tarentaise', web: 'altibus.com', stato: 'non-provato', fonti: ['altibus'] },
+        { nome: 'Bison Futé', cosa: 'Traffico e giorni da evitare', web: 'bison-fute.gouv.fr', stato: 'ufficiale', fonti: ['bison'] },
+        { nome: 'Météo-France montagna', cosa: 'Bollettino valanghe', web: 'meteofrance.com', stato: 'ufficiale', fonti: ['bera'] },
+      ],
+    },
+  ],
+  budget: {
+    righe: [
+      { voce: 'Volo per Ginevra' },
+      { voce: 'Navetta Altibus andata e ritorno', costo: 'da 94 €', nota: 'da 47 € a tratta' },
+      { voce: 'Appartamento in residence, 6 notti' },
+      { voce: 'Forfait 6 giorni Tre Valli', costo: '421 €' },
+      { voce: 'Carré Neige, 6 giorni', costo: 'circa 21 €' },
+      { voce: 'Noleggio sci e scarponi, 6 giorni', costo: 'circa 150-270 €', nota: 'stima da 25-45 € al giorno' },
+      { voce: 'Aiguille du Midi', costo: '83 €' },
+      { voce: 'Vallée Blanche con guida', costo: 'da 390 € a gruppo', nota: 'più funivia' },
+      { voce: 'Mezza giornata di scialpinismo', nota: 'qualche decina di euro in gruppo' },
+      { voce: 'Spesa e cene', nota: 'raclette e fondue qualche decina di euro a testa, vino escluso' },
+    ],
+    nota: 'Prezzi verificati il 2 dicembre 2026 sui siti ufficiali, tranne dove indicato. Le righe vuote le riempi tu: nel viaggio i costi non sono annotati.',
+    cambio: 'Cambio di riferimento: 1 € = 0,9223 CHF (BCE, 2/12/2026). In Francia si paga in euro.',
+    cambioFonti: ['cambio-chf'],
+  },
+  valigia: [
+    valigiaDocumentiFrancia,
+    { gruppo: 'Sulla neve', voci: ['Giacca e pantaloni da sci', 'Primo strato termico e pile', 'Guanti, più un paio di ricambio', 'Maschera e occhiali da sole', 'Casco (o a noleggio)', 'Crema solare alta e stick labbra', 'Zainetto con acqua e uno snack', 'Cartina delle piste di carta'] },
+    { gruppo: 'Fuori pista', voci: ['ARTVA, pala e sonda (si noleggiano)', 'Bollettino valanghe letto la sera prima'] },
+    { gruppo: 'Auto e residence', voci: ['Patente', 'Pneumatici 3PMSF o catene', 'Giubbotto catarifrangente e triangolo', 'Ciabatte e costume per piscina o spa', 'Power bank: il freddo scarica il telefono'] },
+  ],
+  lingua: linguaFrancese,
+  frasario: [
+    ...frasarioFrancese,
+    {
+      gruppo: 'In pista e al noleggio',
+      frasi: [
+        { it: 'Un forfait per sei giorni', loc: 'õ forfè sis jur', scritto: 'Un forfait six jours' },
+        { it: 'Con l\'assicurazione Carré Neige', loc: 'avèk l\'asürãs kare nej', scritto: 'Avec l\'assurance Carré Neige' },
+        { it: 'Vorrei noleggiare sci e scarponi', loc: 'je vudrè luè dè ski e dè shosür', scritto: 'Je voudrais louer des skis et des chaussures' },
+        { it: 'Che numero porta?', loc: 'vu fet dü kõbiẽ?', scritto: 'Vous faites du combien ?' },
+        { it: 'La pista è aperta / chiusa?', loc: 'la pist è uvert / ferme?', scritto: 'La piste est ouverte / fermée ?' },
+        { it: 'A che ora è l\'ultima risalita?', loc: 'a kel ör è la dernièr römõté?', scritto: 'À quelle heure est la dernière remontée ?' },
+        { it: 'C\'è un ferito sulla pista', loc: 'il i a õ blesé sür la pist', scritto: 'Il y a un blessé sur la piste' },
+        { it: 'Pista verde, blu, rossa, nera', loc: 'vert, blö, ruj, nuàr', scritto: 'Verte, bleue, rouge, noire' },
+      ],
+    },
+  ],
+  numeri: numeriFrancese,
+  pagineSito: [
+    { titolo: 'Il viaggio completo', path: '/viaggi/settimana-bianca-francia' },
+    { titolo: 'Sciare in Francia, la scheda', path: '/destinazioni/francia/sciare-in-francia' },
+    { titolo: 'Le montagne francesi', path: '/destinazioni/francia/montagne-francesi' },
+    { titolo: 'L\'Aiguille du Midi', path: '/esperienze/francia/aiguille-du-midi' },
+    { titolo: 'La Vallée Blanche', path: '/esperienze/francia/vallee-blanche' },
+    { titolo: 'Scialpinismo in Francia', path: '/esperienze/francia/scialpinismo-francia' },
+    { titolo: 'La Mer de Glace', path: '/esperienze/francia/mer-de-glace' },
+  ],
+  nonVerificato: [
+    'Comprensorio scelto, stazione, residence e ristoranti: non annotati nel viaggio',
+    'Prezzi ufficiali 2026/27 dei forfait Paradiski e Tignes-Val d\'Isère (cifre da fonti secondarie concordi)',
+    'Prezzo 2026/27 della Carré Neige (3,50 € al giorno è la tariffa 2025/26 di diverse stazioni)',
+    'Date della zona B delle vacanze invernali 2027 (fonti secondarie discordi)',
+    'Prezzi del noleggio sci e delle navette condivise per Chamonix',
+    'Tariffa 2026/27 della Vallée Blanche con la Compagnie des Guides (scheda dell\'ufficio del turismo non datata) e telefono della Compagnie',
+    'Prezzo e orari invernali del trenino del Montenvers',
+    'Orari di apertura invernale del pronto soccorso di Chamonix',
+  ],
+  consultate: 'Consultate il 2 dicembre 2026. Prima di pagare guarda sempre il sito ufficiale.',
+  fonti: [
+    ...fontiFrancia,
+    { id: '3v-forfait', titolo: 'Les 3 Vallées, forfait 6 giorni adulto 2026/27', url: 'https://www.les3vallees.com/en/ski-pass/solo-pass/' },
+    { id: 'altimag', titolo: 'Alti-Mag, tariffe forfait Alpi del Nord 2026/27 (giornaliero Tre Valli 84,20 €)', url: 'https://www.alti-mag.com/tarifs-forfaits-de-ski/tarifs-forfaits-ski-alpes/tarifs-forfaits-ski-alpes-du-nord' },
+    { id: 'paradiski', titolo: 'Ski Planet, forfait 6 giorni Paradiski 2026/27 (rivenditore)', url: 'https://www.ski-planet.com/fr/forfait-ski.html?p=2' },
+    { id: 'laplagne', titolo: 'Skipass La Plagne, tariffe e date della stagione', url: 'https://www.skipass-laplagne.com/en/tarifs-publics' },
+    { id: 'tignes', titolo: "Guide-ski, Tignes-Val d'Isère 2026/27 (forfait e date)", url: 'https://guide-ski.fr/?p=554' },
+    { id: 'carre-neige', titolo: 'Carré Neige, garanzie e costi medi dei soccorsi', url: 'https://www.carreneige.com/' },
+    { id: 'carre-neige-tarif', titolo: 'Sybelles, tariffe 2025/26 con la Carré Neige a 3,50 € al giorno', url: 'https://www.saintsorlindarves.com/en/skiing-sliding/forfaits-de-ski/sybelles-pass' },
+    { id: 'cgct', titolo: 'Senato francese, rimborso dei soccorsi sulle piste (CGCT art. L2331-4)', url: 'https://www.senat.fr/questions/base/2025/qSEQ250203383.html' },
+    { id: 'fis', titolo: 'FIS, regole di comportamento dello sciatore', url: 'https://www.fis-ski.com/en/inside-fis/document-library/rules-for-conduct' },
+    { id: 'bera', titolo: 'Météo-France, avalanghe: come informarsi (BERA)', url: 'https://meteofrance.com/vigilance-et-securite/avalanche-quels-dangers-comment-reagir-et-sinformer' },
+    { id: 'vacanze', titolo: 'Franceinfo, calendario delle vacanze scolastiche 2026-2027', url: 'https://www.franceinfo.fr/societe/education/scolarite/calendrier-des-vacances-scolaires/calendrier-2026-2027-en-france-metropolitaine/' },
+    { id: 'altibus', titolo: 'Altibus, navette Ginevra aeroporto-Tarentaise', url: 'https://www.altibus.com/en/arriving-by-plane/alpskibus-shuttles/' },
+    { id: 'aiguille', titolo: 'Chamonix Tourisme, funivia dell\'Aiguille du Midi (orari e prezzo 2026/27)', url: 'https://en.chamonix.com/objet/156953' },
+    { id: 'vallee-blanche', titolo: 'Chamonix Tourisme, Vallée Blanche con la Compagnie des Guides', url: 'https://en.chamonix.com/sports-activities-from-our-partners/vallee-blanche-descent-compagnie-des-guides-de-chamonix' },
+    { id: 'chamonix-numeri', titolo: 'Chamonix Tourisme, ufficio del turismo e numeri utili', url: 'https://en.chamonix.com/usual-information-services/tourist-office' },
+    { id: 'hpmb', titolo: 'Chamonix Tourisme, Hôpitaux du Mont-Blanc sito di Chamonix', url: 'https://en.chamonix.com/plan-my-stay/usual-information-services/health-emergencies/hopitaux-du-mont-blanc-chamonix' },
+    { id: 'cham', titolo: 'Hopital.fr, Centre hospitalier intercommunal Albertville-Moûtiers', url: 'https://www.hopital.fr/index.php/annuaire-siege/centre-hospitalier-intercommunal-d-albertville-moutiers,2009' },
+    { id: 'bison', titolo: 'Bison Futé, previsioni del traffico', url: 'https://www.bison-fute.gouv.fr/' },
+    { id: 'cambio-chf', titolo: 'Frankfurter (dati BCE), EUR/CHF al 2/12/2026', url: 'https://api.frankfurter.dev/v1/2026-12-02?from=EUR&to=CHF' },
+  ],
+}

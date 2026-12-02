@@ -1,0 +1,558 @@
+import type { Guida } from './types'
+import { fontiPaeseUK, frasarioInglese } from './londra-cotswolds'
+
+/**
+ * Guida PDF «Le due Irlande». Il racconto viene da
+ * src/content/viaggi/98-irlanda-due-irlande.md: viaggio fatto da Rick ma senza
+ * ricordi scritti, quindi la guida è in forma impersonale.
+ *
+ * Ingresso, ambasciata, consolati e numeri verificati il 2/12/2026 su Viaggiare
+ * Sicuri (schede Irlanda e Regno Unito), gov.uk e nidirect.gov.uk. Prezzi e orari
+ * dalle schede del sito (src/content/destinazioni/irlanda*.ts, verificate a
+ * novembre 2026 sui siti ufficiali), con controlli puntuali a dicembre su
+ * cliffsofmoher.ie, heritageireland.ie (Heritage Card) e visittrinity.ie.
+ *
+ * Dalla guida di Londra si riusano le fonti di Paese britanniche (Viaggiare
+ * Sicuri Regno Unito, ETA, cambio EUR/GBP) e una parte del frasario inglese.
+ * Distanze e tempi: OSRM su dati OpenStreetMap, traffico libero.
+ * Coordinate: OpenStreetMap e schede del sito.
+ */
+
+const fontiUK = fontiPaeseUK.filter((f) => ['vs', 'eta', 'amb', 'cambio', 'osm', 'osrm'].includes(f.id))
+
+export const guidaIrlandaDueIrlande: Guida = {
+  slug: 'irlanda-due-irlande',
+  tripSlug: 'irlanda-due-irlande',
+  paese: 'Irlanda e Irlanda del Nord',
+  titolo: 'Le due Irlande',
+  sottotitolo: "Dodici giorni in auto da Dublino: Kilkenny e Cashel, il Kerry, le Cliffs of Moher, il Connemara, Derry, la costa di Antrim e Belfast. Due Stati, due monete, un confine che non si vede.",
+  autore: 'Rick',
+  verificatoAl: 'dicembre 2026',
+  intro: [
+    "Sulla stessa isola ci sono due Stati. A sud la Repubblica d'Irlanda, nell'Unione Europea, con l'euro e i limiti in km/h. A nord l'Irlanda del Nord, nel Regno Unito, con la sterlina, le miglia e l'obbligo di passaporto ed ETA. Il confine non ha sbarre né controlli, ma le regole cambiano lo stesso.",
+    "L'anello parte e torna a Dublino: due giorni in città senza auto, poi il sud-est, la costa atlantica dal Kerry al Connemara, il nord con Derry, la Causeway Coast e Belfast. Qui ci sono le tratte con chilometri e tempi, indirizzi, orari e biglietti dei posti, le regole per guidare dalle due parti del confine e i numeri da avere in tasca.",
+    "Le informazioni sono state ricontrollate a dicembre 2026. Molti siti dell'ovest hanno orari ridotti o chiudono d'inverno: prima di partire conviene guardare le date sui siti ufficiali.",
+  ],
+  cosaInPiu: [
+    'Una scheda per ogni giorno con tratte, chilometri, tempi e coordinate GPS',
+    "Passaporto ed ETA (20 £) per l'Irlanda del Nord, anche entrando in auto dalla Repubblica",
+    "Guida a sinistra in km/h e in miglia, auto a noleggio oltre confine, traghetto sullo Shannon",
+    'Heritage Card dei siti OPW: il conto su questo itinerario',
+    "Ambasciata a Dublino, Consolato di Edimburgo competente per il nord, ospedali lungo il giro",
+    'Budget in euro e sterline con il cambio BCE del 2 dicembre 2026, valigia, frasario e parole irlandesi dei cartelli',
+  ],
+  tappe: [
+    { nome: 'Dublino', gps: [53.34371, -6.25443], giorno: 'G1-2 · G12', etichetta: 'destra' },
+    { nome: 'Glendalough', gps: [53.01028, -6.3275], giorno: 'G3', etichetta: 'destra' },
+    { nome: 'Kilkenny', gps: [52.65028, -7.24917], giorno: 'G3-4', etichetta: 'destra' },
+    { nome: 'Rocca di Cashel', gps: [52.52, -7.89], giorno: 'G4', etichetta: 'sinistra' },
+    { nome: 'Cork', gps: [51.898, -8.474], giorno: 'G4-5', etichetta: 'destra' },
+    { nome: 'Kinsale', gps: [51.6965, -8.499], giorno: 'G5', etichetta: 'sotto' },
+    { nome: 'Killarney', gps: [52.0599, -9.5044], giorno: 'G5-6', etichetta: 'destra' },
+    { nome: 'Dingle', gps: [52.1408, -10.2689], giorno: 'G7', etichetta: 'sinistra' },
+    { nome: 'Cliffs of Moher', gps: [52.97175, -9.42633], giorno: 'G8', etichetta: 'sinistra' },
+    { nome: 'Galway', gps: [53.2707, -9.0568], giorno: 'G8-9', etichetta: 'destra' },
+    { nome: 'Kylemore Abbey', gps: [53.56171, -9.88943], giorno: 'G9', etichetta: 'sinistra' },
+    { nome: 'Derry/Londonderry', gps: [54.99705, -7.31988], giorno: 'G10', etichetta: 'sinistra' },
+    { nome: "Giant's Causeway", gps: [55.24083, -6.51167], giorno: 'G11', etichetta: 'sopra' },
+    { nome: 'Belfast', gps: [54.59644, -5.92951], giorno: 'G11-12', etichetta: 'destra' },
+  ],
+  giorni: [
+    {
+      numero: 1,
+      fino: 2,
+      titolo: 'Dublino senza auto',
+      paginaSito: '/destinazioni/irlanda/dublino',
+      racconto:
+        "Dall'aeroporto in centro con il pullman espresso o il taxi: l'auto si ritira il terzo giorno. Il primo pomeriggio il Liffey con l'Ha'penny Bridge, il ponte pedonale in ghisa del 1816, poi Temple Bar e Grafton Street, e la sera un pub con musica tradizionale. Il secondo giorno il Book of Kells al Trinity College al primo turno, pranzo verso St Stephen's Green e il pomeriggio Kilmainham Gaol, il carcere della rivolta di Pasqua del 1916, che aiuta a capire tutto il resto del viaggio.",
+      tratte: [
+        { da: 'Aeroporto di Dublino (DUB)', a: "O'Connell Street", km: 15, minuti: 22, mezzo: 'pullman espresso o taxi', nelMioViaggio: 'circa 30 minuti senza traffico' },
+        { da: 'Trinity College', a: 'Kilmainham Gaol', km: 5, minuti: 11, mezzo: 'bus, tram o taxi', nelMioViaggio: 'mezz’ora a piedi' },
+      ],
+      luoghi: [
+        { nome: 'Trinity College e Book of Kells', indirizzo: 'College Green, Dublin 2', orari: 'Lun-gio 8:30-18:30, ven-sab 8:30-19, dom 9-18:30. Chiuso dal 2 al 5 dicembre 2026', biglietto: 'Book of Kells Experience da circa 25 €, a fascia oraria; il prezzo cambia con il giorno', web: 'visittrinity.ie', gps: [53.34371, -6.25443], nota: "Biglietti solo su visittrinity.ie: il sito stesso segnala un sito falso che lo imita. La Long Room è in restauro e quasi tutti i libri sono stati tolti. Nella sala del manoscritto niente foto.", fonti: ['trinity', 'osm'] },
+        { nome: 'Kilmainham Gaol', indirizzo: 'Inchicore Road, Kilmainham, Dublin 8', orari: 'Aprile-settembre 10:30-17:45, ottobre-marzo 10:30-17:15; chiuso dal 24 al 27 dicembre', biglietto: '8 €, solo con visita guidata prenotata', web: 'kilmainhamgaolmuseum.ie', gps: [53.34169, -6.30957], nota: "I biglietti si comprano solo sul sito ufficiale e d'estate finiscono giorni prima: è la visita da fissare per prima. Sito OPW: vale la Heritage Card.", fonti: ['kilmainham', 'osm'] },
+        { nome: "National Museum of Ireland, Archeologia", indirizzo: 'Kildare Street, Dublin 2', orari: 'Mar-sab 10-17, dom e lun 13-17', biglietto: 'Gratuito', web: 'museum.ie', gps: [53.34024, -6.25496], nota: "L'oro dell'età del bronzo e i corpi delle torbiere, a cinque minuti dal Trinity.", fonti: ['museum', 'osm'] },
+        { nome: "Ha'penny Bridge", indirizzo: 'Sul Liffey, tra Temple Bar e Liffey Street', biglietto: 'Gratuito', gps: [53.34633, -6.26313], fonti: ['osm'] },
+      ],
+      mangiare: [],
+      dormire: "Due notti in centro, a piedi dal Trinity College. Nomi degli alloggi non annotati nel viaggio.",
+      nota: "Nei pub di Temple Bar la pinta costa di più: le sessioni di musica cominciano di solito dopo cena. Dublin Castle e la Chester Beatty restano chiusi fino a fine 2026 per la presidenza irlandese dell'UE.",
+      costiNoti: ['Pullman espresso aeroporto-centro circa 8-10 € a tratta', 'Taxi circa 30-45 €', 'Kilmainham Gaol 8 €'],
+    },
+    {
+      numero: 3,
+      titolo: 'Glendalough e Kilkenny',
+      paginaSito: '/destinazioni/irlanda/wicklow-glendalough',
+      racconto:
+        "Ritiro dell'auto la mattina presto, meglio in aeroporto o fuori dal centro, per fare i primi chilometri a sinistra lontano dal traffico. Sui monti di Wicklow, Glendalough: il monastero fondato da San Kevin nel VI secolo, la torre rotonda e il sentiero facile fino all'Upper Lake. Nel pomeriggio Kilkenny, cittadina medievale sul Nore, e la sera il Medieval Mile a piedi, dal castello alla cattedrale di St Canice.",
+      tratte: [
+        { da: 'Aeroporto di Dublino (ritiro auto)', a: 'Glendalough', km: 70, minuti: 89, nelMioViaggio: 'circa 1 ora e 15 dal centro' },
+        { da: 'Glendalough', a: 'Kilkenny', km: 111, minuti: 113, nelMioViaggio: 'circa 1 ora e 30' },
+      ],
+      luoghi: [
+        { nome: 'Sito monastico e centro visitatori di Glendalough', indirizzo: 'Glendalough, Co. Wicklow', orari: 'Centro visitatori da metà marzo al 14 ottobre 9:30-18, dal 15 ottobre a metà marzo 9:30-17; chiuso dal 23 al 29 dicembre. Il sito monastico e il parco sono sempre aperti', biglietto: 'Centro visitatori 5 €; parco nazionale libero', web: 'heritageireland.ie', gps: [53.01028, -6.3275], nota: "Il parcheggio dell'Upper Lake (circa 4-5 € al giorno) si riempie nei fine settimana d'estate: entro le 10 si trova posto. Sito OPW: vale la Heritage Card.", fonti: ['glendalough', 'osm'] },
+        { nome: "St Canice's Cathedral e torre rotonda", indirizzo: "St Canice's Place, Kilkenny", orari: 'Ottobre-aprile lun-sab 10-17; maggio-settembre lun-sab 9-18, dom 13-18', biglietto: 'Cattedrale da 7,50 €, torre da 7 €, insieme da 12 €', web: 'stcanicescathedral.ie', gps: [52.65678, -7.25714], fonti: ['canice', 'osm'] },
+      ],
+      mangiare: [],
+      dormire: "Kilkenny, centro. Meglio un alloggio con parcheggio: le vie del centro sono strette.",
+      nota: "Primo giorno di guida: alle rotatorie si gira in senso orario e si dà la precedenza a chi arriva da destra, già dentro.",
+      costiNoti: ['Centro visitatori di Glendalough 5 €'],
+    },
+    {
+      numero: 4,
+      titolo: 'Kilkenny Castle, la Rocca di Cashel e Cork',
+      paginaSito: '/destinazioni/irlanda/kilkenny-cashel',
+      racconto:
+        "La mattina il Kilkenny Castle, per quasi seicento anni residenza dei Butler: un'ora di visita, il parco è libero. Poi un'ora verso ovest fino alla Rocca di Cashel, la collina di pietra dei re del Munster con la torre rotonda, la Cormac's Chapel romanica e la cattedrale gotica. Arrivando entro la tarda mattinata si compra subito il turno per la cappella, che si vede solo con la guida. Nel pomeriggio Cork e una passeggiata tra St Patrick's Street e le banchine del Lee.",
+      tratte: [
+        { da: 'Kilkenny', a: 'Rocca di Cashel', km: 62, minuti: 55, nelMioViaggio: 'circa 1 ora' },
+        { da: 'Rocca di Cashel', a: 'Cork', km: 91, minuti: 69, nelMioViaggio: 'circa 1 ora e 15' },
+      ],
+      luoghi: [
+        { nome: 'Kilkenny Castle', indirizzo: 'The Parade, Kilkenny', orari: 'Aprile-settembre 9:15-17:30, ottobre-marzo 9:30-17; ultimo ingresso mezz’ora prima', biglietto: '8 € visita libera; 12 € con la visita guidata estiva', web: 'heritageireland.ie', gps: [52.65028, -7.24917], nota: 'Sito OPW: vale la Heritage Card.', fonti: ['kilkenny', 'osm'] },
+        { nome: 'Rocca di Cashel', indirizzo: 'Cashel, Co. Tipperary', orari: 'Dal 17 marzo al 15 ottobre 9-17:30 (ultimo ingresso 16:45); dal 16 ottobre al 16 marzo 9-16:30 (ultimo ingresso 15:45); chiusa dal 24 al 26 dicembre', biglietto: '8 €', web: 'heritageireland.ie', gps: [52.52, -7.89], nota: "La guida della Cormac's Chapel è a numero chiuso e si prenota sul posto. Sulla collina tira quasi sempre vento: giacca. Sito OPW: vale la Heritage Card.", fonti: ['cashel', 'osm'] },
+      ],
+      mangiare: [],
+      dormire: "Cork, centro: l'auto resta ferma fino al giorno dopo.",
+      costiNoti: ['Kilkenny Castle 8 €', 'Rocca di Cashel 8 €'],
+    },
+    {
+      numero: 5,
+      titolo: 'English Market, Kinsale e verso Killarney',
+      paginaSito: '/destinazioni/irlanda/cork-kinsale',
+      racconto:
+        "La mattina l'English Market, il mercato coperto del 1788, tra pesce, formaggi irlandesi e pane, con qualche posto per sedersi. Poi Kinsale, porto di case colorate, con il Charles Fort del 1677 all'ingresso della baia: dai bastioni si vede tutta l'insenatura. Pranzo di pesce a Kinsale e nel pomeriggio verso ovest fino a Killarney, base per due notti.",
+      tratte: [
+        { da: 'Cork', a: 'Kinsale (Charles Fort)', km: 28, minuti: 31, nelMioViaggio: 'circa mezz’ora' },
+        { da: 'Kinsale', a: 'Killarney', km: 107, minuti: 90, nelMioViaggio: 'circa 1 ora e 45' },
+      ],
+      luoghi: [
+        { nome: 'English Market', indirizzo: 'Princes Street, Cork', orari: 'Lun-sab 8-18, i banchi hanno orari propri; chiuso domenica e festivi', biglietto: 'Ingresso libero', web: 'englishmarket.ie', gps: [51.898, -8.474], nota: 'Se il quinto giorno cade di domenica, il mercato si sposta alla sera del giorno prima.', fonti: ['englishmarket', 'osm'] },
+        { nome: 'Charles Fort', indirizzo: 'Summercove, Kinsale, Co. Cork', orari: 'Dal 16 marzo al 31 ottobre 10-18 (ultimo ingresso 17); dal 1° novembre al 15 marzo 10-17 (ultimo ingresso 16)', biglietto: '5 €', web: 'heritageireland.ie', gps: [51.6965, -8.499], nota: 'Si arriva in auto o a piedi lungo la costa da Summercove. Sito OPW: vale la Heritage Card.', fonti: ['charlesfort', 'osm'] },
+      ],
+      mangiare: [],
+      dormire: 'Killarney: due notti nello stesso alloggio.',
+      costiNoti: ['Charles Fort 5 €'],
+    },
+    {
+      numero: 6,
+      titolo: 'Ring of Kerry',
+      paginaSito: '/destinazioni/irlanda/ring-of-kerry-dingle',
+      racconto:
+        "L'anello di 179 km intorno alla penisola di Iveragh: Kenmare, Sneem, Waterville, Cahersiveen, Killorglin e ritorno a Killarney. I pullman girano in senso antiorario perché sulle strade strette non si incrociano: in auto il giro in senso orario evita di trovarseli davanti. Partendo prima delle 9 la strada è più libera. In senso orario Ladies View, Moll's Gap, la cascata di Torc e Muckross House arrivano alla fine, rientrando a Killarney dalla strada di Kenmare. Waterville e Cahersiveen sono i posti più comodi per pranzare.",
+      tratte: [
+        { da: 'Killarney', a: 'Killorglin', km: 22, minuti: 23 },
+        { da: 'Killorglin', a: 'Cahersiveen', km: 40, minuti: 35 },
+        { da: 'Cahersiveen', a: 'Waterville', km: 17, minuti: 18 },
+        { da: 'Waterville', a: 'Sneem', km: 34, minuti: 32 },
+        { da: 'Sneem', a: 'Kenmare', km: 26, minuti: 25 },
+        { da: 'Kenmare', a: 'Killarney (Ladies View, Torc, Muckross)', km: 33, minuti: 32, nelMioViaggio: 'anello completo circa 4 ore di guida, una giornata con le soste' },
+      ],
+      luoghi: [
+        { nome: 'Muckross House', indirizzo: 'Muckross, Killarney, Co. Kerry', orari: 'Tutto l’anno dalle 9:15: novembre-marzo fino alle 17:30, aprile-giugno e settembre-ottobre fino alle 18, luglio-agosto fino alle 19', biglietto: 'Casa 9 €, fattorie 11 €, insieme 18 €; giardini gratuiti', web: 'muckross-house.ie', gps: [52.01778, -9.50167], fonti: ['muckross', 'osm'] },
+        { nome: 'Cascata di Torc', indirizzo: 'N71, parco nazionale di Killarney', biglietto: 'Gratuita', gps: [52.0053, -9.5072], nota: 'Pochi minuti a piedi dal parcheggio sulla N71.', fonti: ['osm'] },
+        { nome: 'Ladies View', indirizzo: 'N71 tra Killarney e Kenmare', biglietto: 'Gratuito', gps: [51.9645, -9.5917], nota: 'Belvedere sui laghi di Killarney, con un piccolo parcheggio.', fonti: ['osm'] },
+      ],
+      mangiare: [],
+      dormire: 'Seconda notte a Killarney.',
+      nota: 'Benzina a Killarney prima di partire. Sulle strade strette i pullman hanno sempre, di fatto, la precedenza.',
+      costiNoti: ['Muckross House 9 €'],
+    },
+    {
+      numero: 7,
+      titolo: 'Penisola di Dingle e Slea Head Drive',
+      paginaSito: '/destinazioni/irlanda/ring-of-kerry-dingle',
+      racconto:
+        "Un'ora fino a Dingle, poi la Slea Head Drive, l'anello in fondo alla penisola: la spiaggia di Ventry, un forte preistorico, le capanne di pietra ad alveare, la vista sulle isole Blasket e il Gallarus Oratory, una chiesetta in pietra a secco. Si gira in senso orario, come indicano i cartelli. È Gaeltacht: si parla irlandese e i cartelli spesso sono solo in irlandese, Dingle compare come An Daingean. La sera i pub di Dingle fanno musica, a volte già dal tardo pomeriggio.",
+      tratte: [
+        { da: 'Killarney', a: 'Dingle', km: 65, minuti: 67, nelMioViaggio: 'circa 1 ora' },
+        { da: 'Dingle', a: 'Slea Head', km: 17, minuti: 18 },
+        { da: 'Slea Head', a: 'Gallarus Oratory', km: 18, minuti: 22 },
+        { da: 'Gallarus Oratory', a: 'Dingle', km: 8, minuti: 11, nelMioViaggio: 'anello di circa 50 km, 3-4 ore con le soste' },
+      ],
+      luoghi: [
+        { nome: 'Blasket Centre', indirizzo: 'Dún Chaoin, penisola di Dingle', orari: 'Da marzo a inizio novembre 10-18 (2026: dal 6 marzo all’8 novembre), ultimo ingresso 17:15; chiuso d’inverno', biglietto: '5 €', web: 'heritageireland.ie', gps: [52.13222, -10.46321], nota: 'Il museo sulle isole Blasket, sulla Slea Head Drive. Sito OPW: vale la Heritage Card.', fonti: ['blasket', 'osm'] },
+        { nome: 'Gallarus Oratory', indirizzo: 'Baile na nGall, penisola di Dingle', gps: [52.1726, -10.3492], nota: "L'oratorio si vede liberamente; il parcheggio con centro visitatori accanto è privato e a pagamento.", fonti: ['osm'] },
+        { nome: 'Capanne ad alveare', indirizzo: 'Slea Head Drive (R559), tra Ventry e Slea Head', gps: [52.1093, -10.4142], nota: 'Su terreni privati, con un piccolo pedaggio in contanti.', fonti: ['osm'] },
+      ],
+      mangiare: [],
+      dormire: "Dingle, una notte. D'estate i posti sono pochi: si prenota presto.",
+      nota: 'In alcuni tratti della penisola il segnale manca: mappe scaricate prima.',
+    },
+    {
+      numero: 8,
+      titolo: 'Cliffs of Moher, il Burren e Galway',
+      paginaSito: '/destinazioni/irlanda/cliffs-of-moher-burren',
+      racconto:
+        "La giornata più lunga a sud del confine. Da Dingle si sale verso la contea di Clare con il traghetto sullo Shannon tra Tarbert e Killimer, che evita il giro da Limerick. Le Cliffs of Moher si vedono fuori dalle ore di punta, che sono dalle 11 alle 16: online si paga meno, e d'estate il tardo pomeriggio è il momento con meno gente. Poi il Burren, l'altopiano di calcare nudo, con il dolmen di Poulnabrone a pochi passi da un parcheggio sulla R480: si guarda dal percorso, senza salire sulle pietre. In serata Galway.",
+      tratte: [
+        { da: 'Dingle', a: 'Tarbert (traghetto)', km: 100, minuti: 90 },
+        { da: 'Tarbert', a: 'Killimer', km: 4, minuti: 20, mezzo: 'traghetto Shannon Ferries' },
+        { da: 'Killimer', a: 'Cliffs of Moher', km: 53, minuti: 59, nelMioViaggio: 'Dingle-Cliffs circa 3 ore con il traghetto' },
+        { da: 'Cliffs of Moher', a: 'Poulnabrone', km: 26, minuti: 32 },
+        { da: 'Poulnabrone', a: 'Galway', km: 58, minuti: 62, nelMioViaggio: 'Cliffs-Galway circa 1 ora e 30' },
+      ],
+      luoghi: [
+        { nome: 'Shannon Ferries, Tarbert-Killimer', indirizzo: 'Terminal di Tarbert (Co. Kerry) e Killimer (Co. Clare)', telefono: '+353 65 905 3124', web: 'shannonferries.com', gps: [52.5793, -9.3617], nota: 'Traversata di 20 minuti con l’auto a bordo. Orari mese per mese e biglietti online sul sito.', fonti: ['ferry', 'osm'] },
+        { nome: 'Cliffs of Moher Experience', indirizzo: 'Liscannor, Co. Clare', orari: 'Novembre-febbraio 9-17; marzo, aprile, settembre, ottobre 8-19; maggio-agosto 8-21', biglietto: '15 € alla cassa nel 2026; per il 2027 online 14 € nelle ore di punta, 9 € fuori, 7 € la sera d’estate, 16 € alla cassa. Parcheggio compreso', web: 'cliffsofmoher.ie', gps: [52.97175, -9.42633], nota: "Senza prenotazione online si paga la tariffa piena. Parte del sentiero costiero a sud può essere chiusa. Viaggiare Sicuri raccomanda attenzione: scogliere alte, scivolose, in alcuni punti senza protezioni.", fonti: ['cliffs', 'vs-irl', 'osm'] },
+        { nome: 'Dolmen di Poulnabrone', indirizzo: 'R480, Burren, Co. Clare', biglietto: 'Gratuito', gps: [53.0487, -9.14], fonti: ['osm'] },
+      ],
+      mangiare: [],
+      dormire: 'Galway, centro: due notti. Meglio con parcheggio, fuori dalla zona pedonale.',
+      costiNoti: ['Cliffs of Moher 15 € alla cassa (2026), meno online', 'Traghetto Tarbert-Killimer: tariffa auto sul sito'],
+    },
+    {
+      numero: 9,
+      titolo: 'Connemara e Kylemore Abbey',
+      paginaSito: '/destinazioni/irlanda/connemara',
+      racconto:
+        "Anello da Galway verso ovest, tra torbiere, laghi e i Twelve Bens: Oughterard, Recess, Clifden, poi Letterfrack e il parco nazionale del Connemara, con il sentiero del Diamond Hill (due-tre ore fino in cima, con il brutto tempo basta il giro basso). Poco oltre la Kylemore Abbey, il castello sul lago del 1867-1871, abbazia benedettina dal 1920, con il giardino vittoriano murato. Si torna per Leenane e il fiordo di Killary. La sera i pub del Latin Quarter e di Quay Street hanno musica quasi tutte le sere.",
+      tratte: [
+        { da: 'Galway', a: 'Oughterard', km: 27, minuti: 27 },
+        { da: 'Oughterard', a: 'Clifden', km: 51, minuti: 42 },
+        { da: 'Clifden', a: 'Kylemore Abbey', km: 19, minuti: 19 },
+        { da: 'Kylemore Abbey', a: 'Leenane', km: 16, minuti: 14 },
+        { da: 'Leenane', a: 'Galway', km: 65, minuti: 63 },
+      ],
+      luoghi: [
+        { nome: 'Parco nazionale del Connemara', indirizzo: 'Letterfrack, Co. Galway', orari: 'Parco sempre aperto; centro visitatori mer-dom 9-17:30; chiuso con allerte meteo arancioni e rosse', biglietto: 'Gratuito', web: 'connemaranationalpark.ie', gps: [53.5311, -9.8803], fonti: ['connemara', 'osm'] },
+        { nome: 'Kylemore Abbey e giardino vittoriano', indirizzo: 'Kylemore, Connemara, Co. Galway', orari: 'Tutti i giorni; d’inverno circa 10-17, ultimo ingresso 16; d’estate fino alle 18', biglietto: 'Biglietto unico abbazia e giardini: prezzo sul sito ufficiale', web: 'kylemoreabbey.com', gps: [53.56171, -9.88943], nota: 'Tra abbazia, chiesetta gotica e giardino, collegati da una navetta, servono due ore.', fonti: ['kylemore', 'osm'] },
+      ],
+      mangiare: [],
+      dormire: 'Seconda notte a Galway.',
+      nota: 'Nel Connemara i distributori sono pochi: pieno a Galway.',
+    },
+    {
+      numero: 10,
+      titolo: 'Da Galway a Derry/Londonderry',
+      paginaSito: '/destinazioni/irlanda-del-nord/derry-londonderry',
+      racconto:
+        "La tappa più lunga, per Sligo e Donegal, con una sola sosta. Il confine passa senza nessun controllo: da lì i cartelli sono in miglia e si paga in sterline. Passaporto ed ETA servono comunque. Il pomeriggio il giro delle mura del 1613-1619, circa un chilometro e mezzo in meno di un'ora, con il Bogside visto dall'alto; poi giù nel quartiere del Bloody Sunday con il Museum of Free Derry e il Free Derry Corner, e al tramonto il Peace Bridge sul Foyle.",
+      tratte: [{ da: 'Galway', a: 'Derry/Londonderry', km: 277, minuti: 238, nelMioViaggio: 'circa 4 ore' }],
+      luoghi: [
+        { nome: 'Mura di Derry', indirizzo: 'Accessi da Shipquay Gate e dalle altre porte del centro', biglietto: 'Gratuito', gps: [54.99705, -7.31988], fonti: ['osm'] },
+        { nome: 'Museum of Free Derry', indirizzo: '55 Glenfada Park, Bogside, Derry', orari: 'Feriali dalle 9:30, fine settimana circa 10-16; ultimo ingresso un’ora prima della chiusura', biglietto: '10 £, sconto online', web: 'museumoffreederry.org', gps: [54.99704, -7.32576], fonti: ['freederry', 'osm'] },
+        { nome: 'Free Derry Corner', indirizzo: 'Incrocio tra Fahan Street e Lecky Road', biglietto: 'Gratuito', gps: [54.99578, -7.32678], fonti: ['osm'] },
+        { nome: 'Peace Bridge', indirizzo: 'Dalla Guildhall al lato est del Foyle', biglietto: 'Gratuito', gps: [54.99793, -7.31574], fonti: ['osm'] },
+      ],
+      mangiare: [],
+      dormire: 'Derry/Londonderry, dentro o vicino alle mura.',
+      nota: "Se l'auto noleggiata nella Repubblica non è assicurata per il Regno Unito non si passa: va dichiarato alla prenotazione e controllato al ritiro. Nel Bogside si fotografano i murales, non le persone, e si evitano commenti politici.",
+      costiNoti: ['ETA 20 £ a persona, da avere prima del confine', 'Museum of Free Derry 10 £'],
+    },
+    {
+      numero: 11,
+      titolo: "Causeway Coastal Route: Giant's Causeway, Carrick-a-Rede e Dark Hedges",
+      paginaSito: '/destinazioni/irlanda-del-nord/causeway-coastal-route',
+      racconto:
+        "Un'ora fino alla costa di Antrim. Prima le rovine del Dunluce Castle sulla scogliera, poi il Giant's Causeway, più di 40.000 colonne di basalto: arrivando presto, prima dei pullman da Belfast, ci sono pochi visitatori. Più a est il ponte di corda di Carrick-a-Rede, a 30 metri sopra gli scogli, con fascia oraria prenotata. Nel pomeriggio, verso l'interno, le Dark Hedges, il viale di faggi del Settecento, chiuso alle auto dal 2017. In serata Belfast.",
+      tratte: [
+        { da: 'Derry/Londonderry', a: 'Dunluce Castle', km: 64, minuti: 58, nelMioViaggio: 'poco più di un’ora' },
+        { da: 'Dunluce Castle', a: "Giant's Causeway", km: 8, minuti: 9 },
+        { da: "Giant's Causeway", a: 'Carrick-a-Rede', km: 13, minuti: 13 },
+        { da: 'Carrick-a-Rede', a: 'Dark Hedges', km: 15, minuti: 12 },
+        { da: 'Dark Hedges', a: 'Belfast', km: 80, minuti: 62, nelMioViaggio: 'circa un’ora' },
+      ],
+      luoghi: [
+        { nome: 'Dunluce Castle', indirizzo: 'Dunluce Road (A2), tra Portrush e Bushmills', orari: 'Dal 1° marzo al 31 ottobre 9:30-17, ultimo ingresso mezz’ora prima; d’inverno orario ridotto; chiuso 24-26 dicembre e 1° gennaio', biglietto: '6 £', gps: [55.21096, -6.57947], fonti: ['dunluce', 'osm'] },
+        { nome: "Giant's Causeway", indirizzo: '44 Causeway Road, Bushmills BT57 8SU', orari: 'Costa accessibile dall’alba al tramonto; centro visitatori con orario stagionale (a novembre 10-16)', biglietto: 'Scogli gratis; Visitor Experience con parcheggio 15 £, meno online', web: 'nationaltrust.org.uk', gps: [55.24083, -6.51167], nota: 'Il parcheggio del centro visitatori è per chi ha il biglietto.', fonti: ['nt-causeway', 'osm'] },
+        { nome: 'Carrick-a-Rede', indirizzo: '119a Whitepark Road, Ballintoy BT54 6LS', orari: 'Tutto l’anno se il tempo lo permette; orari del ponte secondo la stagione (a novembre 10-14:30)', biglietto: '15 £ con parcheggio, a fascia oraria', web: 'nationaltrust.org.uk', gps: [55.23954, -6.33242], nota: 'Chiude con il vento forte: chi ha comprato sul sito ufficiale viene rimborsato.', fonti: ['nt-carrick', 'osm'] },
+        { nome: 'Dark Hedges', indirizzo: 'Bregagh Road, tra Armoy e Stranocum', biglietto: 'Gratuito', gps: [55.13517, -6.38194], nota: 'Strada chiusa alle auto: si parcheggia nei dintorni e si va a piedi.', fonti: ['osm'] },
+      ],
+      mangiare: [],
+      dormire: 'Belfast, centro.',
+      costiNoti: ["Giant's Causeway 15 £", 'Carrick-a-Rede 15 £', 'Dunluce Castle 6 £'],
+    },
+    {
+      numero: 12,
+      titolo: 'Belfast: murales, peace walls e Titanic, poi Dublino',
+      paginaSito: '/destinazioni/irlanda-del-nord/belfast',
+      racconto:
+        "La mattina un giro con una guida del posto tra i murales di Falls Road e Shankill Road e i peace walls, i muri che ancora separano alcuni quartieri: tour in black taxi, a piedi o con due guide, una per comunità, circa un'ora e mezza, da prenotare il giorno prima. Poi Titanic Belfast, sull'area del cantiere dove la nave fu costruita, con la SS Nomadic nello stesso biglietto: due ore e mezza. Nel pomeriggio due ore di autostrada fino all'aeroporto di Dublino, oppure una notte in più.",
+      tratte: [
+        { da: 'Belfast, centro', a: 'Titanic Belfast', km: 5, minuti: 7 },
+        { da: 'Titanic Belfast', a: 'Aeroporto di Dublino', km: 162, minuti: 116, nelMioViaggio: 'circa 2 ore' },
+      ],
+      luoghi: [
+        { nome: 'Murales e peace walls', indirizzo: 'Falls Road, Shankill Road, Cupar Way', gps: [54.60055, -5.95332], nota: 'Prezzo secondo l’operatore. Sui muri si lasciano firme e messaggi; persone e case si fotografano solo con permesso.', fonti: ['peace', 'osm'] },
+        { nome: 'Titanic Belfast', indirizzo: '1 Olympic Way, Queen’s Road, Belfast BT3 9EP', biglietto: '24,95 £ online, 26,95 £ alla cassa; ingresso a orario', web: 'titanicbelfast.com', gps: [54.60814, -5.90984], nota: 'Ultimo ingresso circa 1 ora e 40 prima della chiusura. Da fine marzo a fine ottobre la fascia 8:30-9:50 costa meno.', fonti: ['titanic', 'osm'] },
+        { nome: 'Belfast City Hall', indirizzo: 'Donegall Square, Belfast BT1 5GS', orari: 'Esposizione lun-ven 9:30-17, sabato, domenica e festivi 10-17; ultimo ingresso 16', biglietto: 'Gratuito', gps: [54.59644, -5.92951], fonti: ['cityhall', 'osm'] },
+      ],
+      mangiare: [],
+      dormire: 'Volo serale da Dublino, oppure una notte in più a Belfast.',
+      nota: "Viaggiare Sicuri consiglia prudenza nei quartieri divisi di Belfast e Derry e nei giorni di manifestazioni, in particolare intorno al 12 luglio. Con Titanic e il tour in mattinata, per un volo in giornata serve un volo serale.",
+      costiNoti: ['Titanic Belfast 24,95 £ online'],
+    },
+  ],
+  mappa: {
+    percorso: ['Dublino', 'Glendalough', 'Kilkenny', 'Rocca', 'Cork', 'Kinsale', 'Killarney', 'Dingle', 'Cliffs', 'Galway', 'Kylemore', 'Galway', 'Derry', 'Giant', 'Belfast'],
+    ritorno: ['Belfast', 'Dublino'],
+    legenda: "Linea piena: l'anello in auto da Dublino a Belfast. Tratteggio: il rientro in autostrada all'aeroporto di Dublino. Il Ring of Kerry (G6) è un anello da Killarney.",
+    notaTempi: "Tempi in auto senza traffico (OSRM su OpenStreetMap), senza soste. Sulle strade del Kerry, di Dingle e del Connemara pullman, trattori e curve li allungano. Il traghetto Tarbert-Killimer dura circa 20 minuti più l'attesa.",
+    notaTempiFonti: ['osrm', 'ferry'],
+    scalaKm: 50,
+  },
+  pass: {
+    nome: 'OPW Heritage Card',
+    titolo: 'Heritage Card: conviene?',
+    occhiello: 'La tessera annuale dei siti statali della Repubblica',
+    regola: "Costa 40 € (over 60 30 €, studenti e ragazzi 12-18 anni 10 €, famiglia 90 €; sotto i 12 anni si entra gratis) e vale un anno dal primo uso. Copre i siti a pagamento dell'OPW: su questo giro Kilmainham Gaol, centro visitatori di Glendalough, Kilkenny Castle, Rocca di Cashel e Charles Fort, più Ross Castle, Derrynane House e Blasket Centre. Muckross House non è nell'elenco. Si compra online (spedizione postale in 10 giorni lavorativi) o al primo sito OPW. Non vale nell'Irlanda del Nord.",
+    scenari: [
+      { situazione: 'Solo i cinque siti OPW del percorso base', scelta: 'Biglietti singoli: 34 € contro 40 €' },
+      { situazione: 'Con almeno due siti OPW in più (Blasket Centre a Dingle, Ross Castle a Killarney)', scelta: 'Heritage Card' },
+      { situazione: 'Famiglia con ragazzi sotto i 12 anni', scelta: 'Biglietti singoli: i bambini entrano gratis' },
+    ],
+    calcoloTitolo: 'Il conto su questo itinerario, un adulto (EUR)',
+    calcolo: [
+      { voce: 'Kilmainham Gaol', senzaPass: 8, conPass: 0 },
+      { voce: 'Glendalough, centro visitatori', senzaPass: 5, conPass: 0 },
+      { voce: 'Kilkenny Castle', senzaPass: 8, conPass: 0 },
+      { voce: 'Rocca di Cashel', senzaPass: 8, conPass: 0 },
+      { voce: 'Charles Fort', senzaPass: 5, conPass: 0 },
+      { voce: 'Heritage Card adulto', senzaPass: 0, conPass: 40 },
+    ],
+    esito: "Sul percorso base la tessera costa 6 € in più. Conviene a chi aggiunge almeno due siti OPW, come il Blasket Centre il giorno di Dingle e il Ross Castle a Killarney. A Kilmainham la tessera non salta la prenotazione: la fascia oraria va presa comunque.",
+    fonti: ['hc', 'kilmainham', 'glendalough', 'kilkenny', 'cashel', 'charlesfort'],
+  },
+  primaDiPartire: [
+    {
+      titolo: 'Documenti e ingresso',
+      righe: [
+        { voce: 'Repubblica d’Irlanda', valore: "Carta d'identità valida per l'espatrio (CIE) o passaporto. L'Irlanda è nell'UE ma non in Schengen: alla frontiera i documenti si controllano. Molte compagnie aeree chiedono il passaporto.", fonti: ['vs-irl'] },
+        { voce: 'Irlanda del Nord', valore: "È Regno Unito: serve il passaporto, la carta d'identità non basta. Serve anche l'ETA britannica, 20 £ a persona, bambini compresi, collegata al passaporto con cui si viaggia. Vale anche entrando in auto dalla Repubblica, dove al confine nessuno controlla. Esenti i residenti legali in Irlanda.", fonti: ['vs-irl', 'eta', 'vs'] },
+        { voce: 'Dove chiederla', valore: "Solo su gov.uk o con l'app ufficiale UK ETA. Vale per più viaggi, fino a 6 mesi ciascuno. I siti che la vendono a più sono intermediari.", fonti: ['eta'] },
+        { voce: 'EES ed ETIAS', valore: "Non riguardano i cittadini UE e non si applicano né all'Irlanda né al Regno Unito, che sono fuori da Schengen." },
+        { voce: 'Dogana', valore: 'Carni e formaggi possono essere controllati all’arrivo in Irlanda.', fonti: ['vs-irl'] },
+      ],
+    },
+    {
+      titolo: 'Salute e assicurazione',
+      righe: [
+        { voce: 'TEAM', valore: "La tessera sanitaria europea vale nella Repubblica e, per le cure che non possono aspettare il rientro, anche nell'Irlanda del Nord.", fonti: ['vs-irl', 'vs'] },
+        { voce: 'Assicurazione', valore: 'Viaggiare Sicuri consiglia una polizza con spese mediche e rimpatrio: la TEAM non copre il rientro sanitario.', fonti: ['vs-irl'] },
+        { voce: 'Farmaci', valore: 'In Irlanda quasi tutti i farmaci si comprano solo con la ricetta: chi prende medicine le porta da casa.', fonti: ['vs-irl'] },
+        { voce: 'Vaccini', valore: 'Nessuno obbligatorio.', fonti: ['vs-irl'] },
+      ],
+    },
+    {
+      titolo: 'Soldi, carte e telefono',
+      righe: [
+        { voce: 'Due monete', valore: 'Euro nella Repubblica, sterlina nell’Irlanda del Nord. Il 2/12/2026 1 € valeva 0,834 £: 1 £ costa circa 1,20 €.', fonti: ['cambio'] },
+        { voce: 'Carte', valore: "Accettate quasi ovunque, anche contactless e nei parcheggi; American Express non sempre. Qualche contante per i pub di campagna, i pedaggi privati di Dingle e le offerte nelle chiese. Al terminale si sceglie sempre la valuta locale." },
+        { voce: 'Banconote del nord', valore: 'Bank of Ireland, Ulster Bank e Danske Bank stampano sterline proprie: valgono, ma vanno spese prima di lasciare l’isola.' },
+        { voce: 'Telefono', valore: "Nella Repubblica vale il roaming UE. Nell'Irlanda del Nord no: dipende dalla tariffa. Vicino al confine il telefono può agganciare una rete britannica anche restando a sud.", fonti: ['vs'] },
+        { voce: 'Prefissi', valore: 'Irlanda +353, Irlanda del Nord +44 (numeri fissi 028). Verso l’Italia +39.', fonti: ['vs-irl'] },
+      ],
+    },
+    {
+      titolo: 'Auto e strade',
+      righe: [
+        { voce: 'Patente', valore: "Basta quella italiana, da entrambe le parti del confine.", fonti: ['vs-irl', 'ni-drive'] },
+        { voce: 'Noleggio oltre confine', valore: "Va dichiarato alla prenotazione che l'auto entrerà nel Regno Unito, e controllato al ritiro che l'assicurazione copra il nord. Senza copertura non si può passare.", fonti: ['ni-drive'] },
+        { voce: 'Guida', valore: 'A sinistra su tutta l’isola, sorpasso a destra, cinture anche dietro. Alle rotatorie si gira in senso orario.', fonti: ['vs-irl'] },
+        { voce: 'Limiti nella Repubblica', valore: "In km/h: 120 in autostrada, 100 sulle strade nazionali; su molte strade locali il limite è stato abbassato di recente, quindi si seguono i cartelli." },
+        { voce: 'Limiti nel nord', valore: 'In miglia orarie: 30 mph nei centri abitati, 60 sulle strade a una carreggiata, 70 su doppie carreggiate e autostrade.', fonti: ['ni-speed'] },
+        { voce: 'Alcol', valore: "Nella Repubblica il limite è 0,5 g/l (0,2 per neopatentati); nel nord 0,8 g/l. Viaggiare Sicuri è netto: chi guida non beve.", fonti: ['vs-irl', 'ni-drive'] },
+        { voce: 'Strade di campagna', valore: 'Strette, con muretti e siepi a filo e mezzi pesanti veloci. Sulle penisole del Kerry i pullman hanno di fatto la precedenza.', fonti: ['vs-irl'] },
+      ],
+    },
+    {
+      titolo: 'Clima, ora, corrente',
+      righe: [
+        { voce: 'Quando', valore: "Da maggio a settembre. Clima oceanico: a luglio e agosto 14-16 °C di media, e piove più a ovest che a est. Maggio e giugno sono di solito i mesi più soleggiati. D'inverno molti siti dell'ovest chiudono o hanno orari corti." },
+        { voce: 'Meteo', valore: 'Viaggiare Sicuri raccomanda di seguire le allerte gialle, arancioni e rosse di Met Éireann. Con il vento chiudono le Cliffs of Moher e il ponte di Carrick-a-Rede.', fonti: ['vs-irl'] },
+        { voce: 'Fuso', valore: 'Un’ora indietro rispetto all’Italia tutto l’anno, da entrambe le parti del confine: l’ora legale scatta negli stessi giorni.', fonti: ['vs-irl'] },
+        { voce: 'Prese', valore: 'Tipo G, tre poli rettangolari, 230 V, uguali nelle due Irlande. Serve un adattatore.' },
+      ],
+    },
+    {
+      titolo: 'Sicurezza e galateo',
+      righe: [
+        { voce: 'Furti', valore: "Borseggi in aeroporto, sui mezzi e nelle zone turistiche di Dublino, soprattutto Temple Bar, il centro e Dublino nord, anche la sera.", fonti: ['vs-irl'] },
+        { voce: 'Irlanda del Nord', valore: "Il conflitto è finito, ma restano gruppi contrari al processo di pace: prudenza nei quartieri divisi di Belfast e Derry e lontano dalle manifestazioni.", fonti: ['vs'] },
+        { voce: 'Murales e Bogside', valore: 'Si fotografano i muri, non le persone. Niente commenti politici, e meglio con una guida del posto.' },
+        { voce: 'Al pub', valore: 'Si ordina e si paga al banco. Nelle sessioni di musica tradizionale si ascolta: i musicisti suonano tra loro, non per il pubblico.' },
+        { voce: 'Il nome della città', valore: 'Derry per la maggior parte dei nazionalisti, Londonderry per gli unionisti e per i documenti ufficiali: Derry/Londonderry va bene con tutti.' },
+      ],
+    },
+    {
+      titolo: 'Varianti',
+      righe: [
+        { voce: '10 giorni', valore: 'Senza Dingle: dal Kerry direttamente alle Cliffs of Moher.' },
+        { voce: 'Più Belfast', valore: 'Una notte in più per Crumlin Road Gaol, Ulster Museum e City Hall, e il rientro a Dublino con calma.' },
+        { voce: 'Al contrario', valore: 'In senso orario, prima il nord e poi la costa atlantica: si sceglie in base ai voli.' },
+        { voce: 'Con la Scozia', valore: 'Da Belfast verso la Scozia, con il viaggio Scozia in auto del sito. I collegamenti vanno controllati al momento.' },
+      ],
+    },
+  ],
+  emergenze: {
+    numeri: [
+      { voce: 'Emergenze nella Repubblica (polizia Garda, ambulanza, vigili del fuoco)', valore: '112 o 999', fonti: ['vs-irl'] },
+      { voce: 'Emergenze nell’Irlanda del Nord', valore: '999 (funziona anche il 112)', fonti: ['vs'] },
+      { voce: 'Polizia del nord, casi non urgenti', valore: '101', fonti: ['vs'] },
+      { voce: 'HSE Live, informazioni sanitarie nella Repubblica', valore: '1800 700 700 · dall’estero +353 1 240 8787', fonti: ['hse'] },
+      { voce: 'Ambasciata a Dublino, emergenze nei fine settimana e festivi', valore: '+353 87 238 6802', fonti: ['vs-irl'] },
+      { voce: 'Consolato di Edimburgo, emergenze fuori orario (nord)', valore: '+44 7713 159591 (lun-ven 18-22, festivi 9-22)', fonti: ['vs'] },
+      { voce: 'Unità di crisi della Farnesina', valore: '+39 06 3691 2666', fonti: ['amb'] },
+    ],
+    ambasciata: [
+      { nome: 'Ambasciata d’Italia a Dublino', cosa: 'Competente per tutta la Repubblica d’Irlanda: documenti, furti, assistenza', indirizzo: '63-65 Northumberland Road, Ballsbridge, Dublin 4', telefono: '+353 1 660 1744 · emergenze +353 87 238 6802 (fine settimana e festivi) · ambasciata.dublino@esteri.it', web: 'ambdublino.esteri.it', stato: 'ufficiale', fonti: ['vs-irl'] },
+      { nome: 'Consolato onorario a Cork', cosa: 'Sud della Repubblica', indirizzo: "113 O'Rahilly Building, University College Cork", telefono: '+353 87 637 0585 · cork.onorario@esteri.it', stato: 'ufficiale', fonti: ['vs-irl'] },
+      { nome: 'Consolato onorario a Galway', cosa: 'Ovest della Repubblica', indirizzo: 'Clocan, Stradbally North, Clarinbridge, Co. Galway', telefono: '+353 91 785766 · galway.onorario@esteri.it', stato: 'ufficiale', fonti: ['vs-irl'] },
+      { nome: 'Consolato Generale d’Italia a Edimburgo', cosa: "Competente per la Scozia e l'Irlanda del Nord. Pubblico lun-ven 9:30-12:30, mar-gio anche 14:30-16:30", indirizzo: 'Italy House, 20-22 East London Street, Edinburgh EH7 4BQ', telefono: '+44 131 226 3631 · emergenze +44 7713 159591 · consolato.edimburgo@esteri.it', web: 'consedimburgo.esteri.it', stato: 'ufficiale', fonti: ['vs'] },
+      { nome: 'Consolato onorario a Belfast', cosa: 'Solo su appuntamento, venerdì 14:30-17:30. Fuori orario si chiama Edimburgo', indirizzo: '72 University Street, Belfast BT7 1HB', telefono: '+44 7747 830654', stato: 'ufficiale', fonti: ['vs'] },
+    ],
+    ospedali: [
+      { nome: "St James's Hospital", cosa: 'Dublino, pronto soccorso', indirizzo: "James's Street, Dublin 8, D08 NHY1", telefono: '+353 1 410 3000', stato: 'ufficiale', fonti: ['vs-irl', 'hse-james'] },
+      { nome: 'Mater Misericordiae University Hospital', cosa: 'Dublino nord, pronto soccorso', indirizzo: 'Eccles Street, Dublin 7', telefono: '+353 1 803 2000', stato: 'ufficiale', fonti: ['vs-irl'] },
+      { nome: 'Cork University Hospital', cosa: 'Cork, pronto soccorso adulti', indirizzo: 'Wilton Road, Cork T12 DC4A', telefono: 'Pronto soccorso +353 21 492 0200', stato: 'ufficiale', fonti: ['cuh', 'hse-cuh'] },
+      { nome: 'University Hospital Kerry', cosa: 'Tralee, il pronto soccorso più vicino a Killarney e Dingle', stato: 'ufficiale', avviso: 'Indirizzo e telefono non verificati: in emergenza si chiama il 112.', fonti: [] },
+      { nome: 'University Hospital Galway', cosa: 'Galway, pronto soccorso aperto 24 ore', indirizzo: 'Newcastle Road, Galway H91 YR71', telefono: '+353 91 524222 (centralino)', stato: 'ufficiale', fonti: ['gov-ie-med'] },
+      { nome: 'Altnagelvin Area Hospital', cosa: 'Derry/Londonderry, pronto soccorso aperto 24 ore', stato: 'ufficiale', avviso: 'Indirizzo e telefono non verificati: in emergenza si chiama il 999.', fonti: ['ni-ed'] },
+      { nome: 'Causeway Hospital', cosa: 'Coleraine, il pronto soccorso più vicino alla costa di Antrim, aperto 24 ore', stato: 'ufficiale', avviso: 'Indirizzo e telefono non verificati: in emergenza si chiama il 999.', fonti: ['ni-ed'] },
+      { nome: 'Royal Victoria Hospital', cosa: 'Belfast, pronto soccorso aperto 24 ore', stato: 'ufficiale', avviso: 'Telefono non verificato; il centralino del Belfast Trust riportato da una guida del 2019 è +44 28 9024 0503.', fonti: ['ni-ed'] },
+    ],
+  },
+  contatti: [
+    {
+      gruppo: 'Ingresso e trasporti',
+      voci: [
+        { nome: 'GOV.UK ETA', cosa: "L'unico sito ufficiale per l'ETA, oltre all'app UK ETA", web: 'gov.uk/eta', stato: 'ufficiale', fonti: ['eta'] },
+        { nome: 'Shannon Ferries', cosa: 'Traghetto Tarbert-Killimer, orari e biglietti', telefono: '+353 65 905 3124', web: 'shannonferries.com', stato: 'non-provato', fonti: ['ferry'] },
+        { nome: 'nidirect', cosa: "Regole di guida e sanità nell'Irlanda del Nord", web: 'nidirect.gov.uk', stato: 'ufficiale', fonti: ['ni-drive'] },
+      ],
+    },
+    {
+      gruppo: 'Attrazioni',
+      voci: [
+        { nome: 'Heritage Ireland (OPW)', cosa: 'Kilmainham, Glendalough, Kilkenny Castle, Cashel, Charles Fort, Heritage Card', web: 'heritageireland.ie', stato: 'ufficiale', fonti: ['hc'] },
+        { nome: 'Visit Trinity', cosa: 'Book of Kells: l’unico venditore ufficiale', web: 'visittrinity.ie', stato: 'ufficiale', fonti: ['trinity'] },
+        { nome: 'Cliffs of Moher Experience', cosa: 'Biglietti online con le fasce fuori punta', web: 'cliffsofmoher.ie', stato: 'ufficiale', fonti: ['cliffs'] },
+        { nome: 'National Trust', cosa: "Giant's Causeway e Carrick-a-Rede", web: 'nationaltrust.org.uk', stato: 'ufficiale', fonti: ['nt-causeway', 'nt-carrick'] },
+        { nome: 'Titanic Belfast', cosa: 'Biglietti a orario', web: 'titanicbelfast.com', stato: 'ufficiale', fonti: ['titanic'] },
+        { nome: 'Discover Northern Ireland, peace tourism', cosa: 'Elenco dei tour dei murales e dei peace walls', web: 'discovernorthernireland.com', stato: 'ufficiale', fonti: ['peace'] },
+      ],
+    },
+  ],
+  budget: {
+    righe: [
+      { voce: 'Voli Italia-Dublino' },
+      { voce: 'ETA per l’Irlanda del Nord', costo: '20 £ a persona' },
+      { voce: 'Pullman aeroporto-centro', costo: 'circa 8-10 € a tratta' },
+      { voce: 'Auto a noleggio, 10 giorni, con copertura per il nord', nota: 'più carburante, circa 1.500 km' },
+      { voce: 'Traghetto Tarbert-Killimer', nota: 'tariffa auto sul sito' },
+      { voce: 'Book of Kells', costo: 'da circa 25 €' },
+      { voce: 'Kilmainham Gaol', costo: '8 €' },
+      { voce: 'Glendalough, Kilkenny Castle, Cashel, Charles Fort', costo: '5 + 8 + 8 + 5 €', nota: 'oppure Heritage Card 40 €' },
+      { voce: 'Muckross House', costo: '9 €' },
+      { voce: 'Cliffs of Moher', costo: '15 € alla cassa', nota: 'meno online fuori punta' },
+      { voce: 'Kylemore Abbey', nota: 'prezzo sul sito' },
+      { voce: 'Museum of Free Derry', costo: '10 £' },
+      { voce: "Dunluce, Giant's Causeway, Carrick-a-Rede", costo: '6 + 15 + 15 £' },
+      { voce: 'Tour dei murales', nota: 'secondo l’operatore' },
+      { voce: 'Titanic Belfast', costo: '24,95 £ online' },
+      { voce: 'Alloggi, 11 notti', nota: 'luglio e agosto i più cari; Dublino la tappa più cara' },
+      { voce: 'Pasti e pub' },
+    ],
+    nota: 'Prezzi ufficiali 2026 per adulto. Dove manca la cifra non c’è un dato verificato.',
+    cambio: 'Cambio di riferimento: 1 € = 0,834 £ (BCE, 2/12/2026). 10 £ sono circa 12 €; i biglietti del nord (circa 75 £ in tutto) valgono circa 90 €.',
+    cambioFonti: ['cambio'],
+  },
+  valigia: [
+    { gruppo: 'Documenti', voci: ['Passaporto (la carta d’identità non basta per il nord)', 'ETA collegata al passaporto', 'TEAM e polizza di viaggio', 'Patente e carta di credito del guidatore', 'Conferma del noleggio con la copertura per il Regno Unito', 'Prenotazioni di Kilmainham, Book of Kells, Carrick-a-Rede e Titanic', 'Questa guida'] },
+    { gruppo: 'Vestiti', voci: ['Giacca impermeabile con cappuccio', 'Pile o maglione anche d’estate', 'Scarpe da trekking impermeabili per Glendalough, il Connemara e il Causeway', 'Cappello e guanti leggeri per le scogliere col vento'] },
+    { gruppo: 'In auto e tecnica', voci: ['Adattatore per prese tipo G', 'Supporto e cavo per il telefono', 'Mappe offline di Kerry, Dingle e Connemara', 'Un po’ di euro e di sterline in contanti', 'Power bank'] },
+  ],
+  lingua: {
+    nome: 'Inglese, e l’irlandese dei cartelli',
+    pronuncia: "Le frasi pratiche sono in inglese. Nel Gaeltacht (Dingle, parte del Connemara) i cartelli possono essere solo in irlandese: accanto alle parole c'è una lettura all'italiana approssimativa.",
+  },
+  frasario: [
+    ...frasarioInglese.filter((g) => g.gruppo !== 'In giro'),
+    {
+      gruppo: 'Irlandese sui cartelli',
+      frasi: [
+        { it: 'Centro città', loc: 'An Lár', nota: 'an lar, sui bus e ai bivi' },
+        { it: 'Benvenuti', loc: 'Fáilte', nota: 'fàl-cia' },
+        { it: 'Uomini · Donne (bagni)', loc: 'Fir · Mná', nota: 'attenzione: Mná, che sembra «men», vuol dire donne' },
+        { it: 'Dare la precedenza', loc: 'Géill slí', nota: 'ghéil slì' },
+        { it: 'Piano, rallentare', loc: 'Go mall', nota: 'go mal' },
+        { it: 'Polizia', loc: 'Gardaí', nota: 'gàr-di, la polizia della Repubblica' },
+        { it: 'Grazie', loc: 'Go raibh maith agat', nota: 'go rò mà agat' },
+        { it: 'Salute! (al pub)', loc: 'Sláinte', nota: 'slàun-cia' },
+        { it: 'Dingle', loc: 'An Daingean', nota: 'an dàng-an' },
+      ],
+    },
+  ],
+  numeri: [
+    { it: '1', loc: 'one' },
+    { it: '2', loc: 'two' },
+    { it: '3', loc: 'three' },
+    { it: '5', loc: 'five' },
+    { it: '10', loc: 'ten' },
+    { it: '20', loc: 'twenty' },
+    { it: '50', loc: 'fifty' },
+    { it: '100', loc: 'one hundred' },
+    { it: '€ 8,50', loc: 'eight euro fifty', nota: 'al sud' },
+    { it: '£ 2,50', loc: 'two pounds fifty', nota: 'al nord; 1 £ = 100 pence' },
+    { it: '30 mph', loc: 'thirty miles an hour', nota: 'circa 50 km/h' },
+  ],
+  pagineSito: [
+    { titolo: 'Il viaggio: Le due Irlande in 12 giorni', path: '/viaggi/irlanda-due-irlande' },
+    { titolo: 'Irlanda, la scheda', path: '/destinazioni/irlanda' },
+    { titolo: 'Irlanda del Nord, la scheda', path: '/destinazioni/irlanda-del-nord' },
+    { titolo: 'Dublino', path: '/destinazioni/irlanda/dublino' },
+    { titolo: 'Ring of Kerry e Dingle', path: '/destinazioni/irlanda/ring-of-kerry-dingle' },
+    { titolo: 'Cliffs of Moher e Burren', path: '/destinazioni/irlanda/cliffs-of-moher-burren' },
+    { titolo: 'Causeway Coastal Route', path: '/destinazioni/irlanda-del-nord/causeway-coastal-route' },
+    { titolo: 'Belfast', path: '/destinazioni/irlanda-del-nord/belfast' },
+  ],
+  nonVerificato: [
+    'Prezzo esatto del Book of Kells: le pagine ufficiali danno «da 25 €», la scheda del sito «da 19 €» per il biglietto base',
+    'Prezzo di Kylemore Abbey (il sito ufficiale non risponde ai controlli automatici)',
+    'Tariffa auto e orari del traghetto Tarbert-Killimer (pubblicati mese per mese)',
+    'Prezzi del noleggio auto e del supplemento per il Regno Unito',
+    'Prezzi online 2026 delle Cliffs of Moher: verificati solo la cassa 2026 e il listino 2027',
+    'Indirizzi e telefoni dei pronto soccorso di Tralee, Derry, Coleraine e Belfast',
+    'Se la TEAM esenta dalla tassa di 100 € dei pronto soccorso HSE senza invio del medico',
+    'Prezzi dei tour dei murales a Belfast',
+    'Nomi di alloggi e ristoranti: non annotati nel viaggio',
+  ],
+  consultate: 'Consultate il 2 dicembre 2026. Prezzi e orari cambiano ogni stagione: prima di pagare guarda sempre la fonte ufficiale.',
+  fonti: [
+    { id: 'vs-irl', titolo: 'Viaggiare Sicuri, scheda Irlanda (agg. 6/10/2026)', url: 'https://www.viaggiaresicuri.it/find-country/country/IRL' },
+    ...fontiUK,
+    { id: 'ni-drive', titolo: 'nidirect, guidare in Irlanda del Nord', url: 'https://www.nidirect.gov.uk/articles/driving-northern-ireland' },
+    { id: 'ni-speed', titolo: 'nidirect, limiti di velocità', url: 'https://www.nidirect.gov.uk/articles/speed-limits-and-penalties-breaking-them' },
+    { id: 'ni-ed', titolo: 'nidirect, pronto soccorso e tempi di attesa', url: 'https://www.nidirect.gov.uk/articles/emergency-department-waiting-times' },
+    { id: 'hse', titolo: 'HSE, trovare il pronto soccorso', url: 'https://www.hse.ie/services/find-urgent-emergency-care/' },
+    { id: 'hse-james', titolo: "HSE, St James's Hospital Emergency Department", url: 'https://www.hse.ie/services/find-urgent-emergency-care/st-jamess-hospital-dublin-emergency-department/' },
+    { id: 'hse-cuh', titolo: 'HSE, Cork University Hospital Emergency Department', url: 'https://www.hse.ie/services/find-urgent-emergency-care/cork-university-hospital-emergency-department/' },
+    { id: 'cuh', titolo: 'Cork University Hospital, Emergency Medicine', url: 'https://cuh.hse.ie/our-services/our-specialities-a-z/emergency-medicine-trauma' },
+    { id: 'gov-ie-med', titolo: 'GOV.UK, Ireland: list of medical facilities', url: 'https://www.gov.uk/government/publications/ireland-list-of-medical-facilitiespractitioners/ireland-doctors' },
+    { id: 'hc', titolo: 'Heritage Ireland, OPW Heritage Card', url: 'https://heritageireland.ie/visit/heritage-card/' },
+    { id: 'trinity', titolo: 'Visit Trinity, Book of Kells Experience', url: 'https://www.visittrinity.ie/' },
+    { id: 'kilmainham', titolo: 'Heritage Ireland, Kilmainham Gaol', url: 'https://heritageireland.ie/places-to-visit/kilmainham-gaol/' },
+    { id: 'museum', titolo: 'National Museum of Ireland, Archaeology', url: 'https://www.museum.ie/en-IE/Museums/Archaeology' },
+    { id: 'glendalough', titolo: 'Heritage Ireland, Glendalough Visitor Centre', url: 'https://heritageireland.ie/places-to-visit/glendalough-visitor-centre/' },
+    { id: 'canice', titolo: "St Canice's Cathedral", url: 'https://www.stcanicescathedral.ie' },
+    { id: 'kilkenny', titolo: 'Heritage Ireland, Kilkenny Castle', url: 'https://heritageireland.ie/places-to-visit/kilkenny-castle/' },
+    { id: 'cashel', titolo: 'Heritage Ireland, Rock of Cashel', url: 'https://heritageireland.ie/places-to-visit/rock-of-cashel/' },
+    { id: 'englishmarket', titolo: 'The English Market, Cork', url: 'https://www.englishmarket.ie' },
+    { id: 'charlesfort', titolo: 'Heritage Ireland, Charles Fort', url: 'https://heritageireland.ie/places-to-visit/charles-fort/' },
+    { id: 'muckross', titolo: 'Muckross House', url: 'https://www.muckross-house.ie' },
+    { id: 'blasket', titolo: 'Heritage Ireland, The Blasket Centre', url: 'https://heritageireland.ie/places-to-visit/the-blasket-centre/' },
+    { id: 'ferry', titolo: 'Shannon Ferries, Tarbert-Killimer', url: 'https://www.shannonferries.com/' },
+    { id: 'cliffs', titolo: 'Cliffs of Moher, tariffe', url: 'https://www.cliffsofmoher.ie/admission-rates/' },
+    { id: 'connemara', titolo: 'Connemara National Park', url: 'https://www.connemaranationalpark.ie' },
+    { id: 'kylemore', titolo: 'Kylemore Abbey', url: 'https://www.kylemoreabbey.com' },
+    { id: 'freederry', titolo: 'Museum of Free Derry', url: 'https://museumoffreederry.org/' },
+    { id: 'dunluce', titolo: 'Discover Northern Ireland, Dunluce Castle', url: 'https://discovernorthernireland.com/things-to-do/dunluce-castle-p675011' },
+    { id: 'nt-causeway', titolo: "National Trust, Giant's Causeway", url: 'https://www.nationaltrust.org.uk/visit/northern-ireland/giants-causeway' },
+    { id: 'nt-carrick', titolo: 'National Trust, Carrick-a-Rede', url: 'https://www.nationaltrust.org.uk/visit/northern-ireland/carrick-a-rede' },
+    { id: 'peace', titolo: 'Discover Northern Ireland, peace tourism', url: 'https://discovernorthernireland.com/things-to-do/peace-tourism/' },
+    { id: 'titanic', titolo: 'Titanic Belfast', url: 'https://www.titanicbelfast.com' },
+    { id: 'cityhall', titolo: 'Belfast City Council, City Hall', url: 'https://www.belfastcity.gov.uk/cityhall' },
+  ],
+}
