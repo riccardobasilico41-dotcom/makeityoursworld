@@ -66,7 +66,8 @@ export function ViaggiTop({ lingua }: { lingua: Lingua }) {
         </Reveal>
 
         <Reveal className="mt-12">
-          <BinarioCard etichetta={t.fila}>
+          {/* l'ordine cambia a ogni visita (mescolato nel browser), il server manda quello di TOP */}
+          <BinarioCard etichetta={t.fila} mescola>
             {schede.map(({ v, meta, paese, tappe, cop }, i) => (
               <article
                 key={v.slug}

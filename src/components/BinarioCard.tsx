@@ -1,6 +1,6 @@
 'use client'
 
-import { Children, useEffect, useRef, useState, type ReactNode } from 'react'
+import { Children, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
 
@@ -10,14 +10,43 @@ const T = {
   es: { prima: 'Anterior', dopo: 'Siguiente' },
 } as const
 
+// Seme del mescolamento: uno per caricamento della pagina, così l'ordine resta fermo mentre si
+// scorre e cambia alla visita successiva. Sul server non c'è (ordine originale, buono per l'HTML).
+let seme: number | null = null
+const nessunaIscrizione = () => () => {}
+const semeClient = () => (seme ??= Math.floor(Math.random() * 2 ** 31))
+const semeServer = () => null
+
+/** Permutazione di n elementi da un seme (mulberry32 + Fisher-Yates): stessa per lo stesso seme. */
+function permutazione(n: number, s: number) {
+  let a = s
+  const caso = () => {
+    a = (a + 0x6d2b79f5) | 0
+    let t = Math.imul(a ^ (a >>> 15), 1 | a)
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+  const ordine = Array.from({ length: n }, (_, i) => i)
+  for (let i = n - 1; i > 0; i--) {
+    const j = Math.floor(caso() * (i + 1))
+    ;[ordine[i], ordine[j]] = [ordine[j], ordine[i]]
+  }
+  return ordine
+}
+
 /**
  * Fila di card che scorre in orizzontale, con le frecce e una barra che mostra a che punto
  * si è. Sul telefono si scorre col dito; le card si fermano allineate (scroll-snap).
+ * Con `mescola` l'ordine delle card cambia a ogni visita: il server manda l'ordine originale,
+ * il browser lo rimescola subito dopo l'idratazione (useSyncExternalStore, niente mismatch).
  */
-export function BinarioCard({ children, etichetta }: { children: ReactNode; etichetta: string }) {
+export function BinarioCard({ children, etichetta, mescola = false }: { children: ReactNode; etichetta: string; mescola?: boolean }) {
   const lingua = useLingua()
   const t = T[lingua]
   const binario = useRef<HTMLDivElement>(null)
+  const s = useSyncExternalStore(nessunaIscrizione, semeClient, semeServer)
+  const figli = Children.toArray(children)
+  const ordinati = mescola && s !== null ? permutazione(figli.length, s).map((i) => figli[i]) : figli
   const [avanzamento, setAvanzamento] = useState({ inizio: 0, larghezza: 1 })
   const [estremi, setEstremi] = useState({ primo: true, ultimo: false })
 
@@ -60,8 +89,13 @@ export function BinarioCard({ children, etichetta }: { children: ReactNode; etic
         tabIndex={0}
         className="-mx-6 flex snap-x snap-mandatory scroll-px-6 gap-6 overflow-x-auto px-6 pb-4 pt-2 motion-safe:scroll-smooth sm:-mx-8 sm:scroll-px-8 sm:px-8 [scrollbar-width:none] focus-visible:-outline-offset-2 [&::-webkit-scrollbar]:hidden"
       >
-        {Children.map(children, (figlio) => (
-          <div className="flex w-[82%] shrink-0 snap-start sm:w-[22rem] [&>*]:w-full">{figlio}</div>
+        {ordinati.map((figlio, i) => (
+          <div
+            key={typeof figlio === 'object' && figlio !== null && 'key' in figlio && figlio.key != null ? figlio.key : i}
+            className="flex w-[82%] shrink-0 snap-start sm:w-[22rem] [&>*]:w-full"
+          >
+            {figlio}
+          </div>
         ))}
       </div>
       <div className="mt-6 flex items-center gap-5">

@@ -238,7 +238,7 @@ export const coordinateDestinazioni: Record<string, [number, number]> = {
   'malesia/cameron-highlands': [4.47108, 101.37517],
   'malesia/kuala-lumpur': [3.1517, 101.69424],
   'malesia/langkawi': [6.37004, 99.79286],
-  'malesia/malacca': [2.32937, 102.2881],
+  'malesia/malacca': [2.194, 102.249],
   'malesia/penang': [5.41416, 100.32874],
   'malesia/perhentian': [5.91578, 102.71972],
   'malesia/taman-negara': [4.38227, 102.40171],
