@@ -22,7 +22,7 @@ Bangkok è incredibile: un mix di contrasti.
 - **Moneta:** baht thailandese (THB). Contanti sempre utili fuori da Bangkok;
   i 7-Eleven (ovunque, aperti 24/7) sono un punto di riferimento per tutto:
   cibo, bevande, sim card, persino biglietti per bus con sovrapprezzo. Gli alcolici,
-  per legge, si vendono solo dalle 11 alle 14 e dalle 17 a mezzanotte.
+  per legge, si vendono dalle 11 a mezzanotte (dal 29 maggio 2026).
 - **App utili:** Line (più usata di WhatsApp per comunicare con i locali),
   Grab (taxi/moto-taxi in tutte le città principali).
 - **Dall'aeroporto al centro:** da **Suvarnabhumi (BKK)** l'**Airport Rail Link** arriva a Phaya Thai, sulla BTS, in circa 27 minuti, 15-45 baht, dalle 5:30 a mezzanotte · taxi a tassametro solo dai chioschi del piano 1, più 50 baht di supplemento e i pedaggi: circa 300-500 baht, 30-60 minuti · Grab dal punto indicato in app. Da **Don Mueang (DMK)**: treno SRT Red Line fino a Krung Thep Aphiwat, circa 20 baht, poi MRT; bus A1 per Mo Chit, circa 30 baht; oppure taxi o Grab. Chi negli arrivi propone un taxi «a prezzo fisso» chiede quasi sempre il doppio: si pretende il tassametro.
@@ -42,7 +42,7 @@ La prima sera l'abbiamo passata su **Khao San Road**, per un primo assaggio dell
 
 Il primo giorno serve soprattutto ad atterrare e sistemarsi. Dall'aeroporto si arriva in città con Grab, con un taxi dal banco ufficiale o con l'Airport Rail Link se si atterra a Suvarnabhumi. Khao San Road si anima dopo il tramonto: banchi di pad thai, frullati di frutta, bar con la musica alta e venditori di tutto. *È la via più turistica della città: va presa come un assaggio e non come un'idea di Bangkok.* Conviene andare a letto non troppo tardi, perché il giorno dopo il pick-up è all'alba.
 
-**In pratica:** Grab funziona bene in città · contanti in baht per bancarelle e piccoli acquisti · Khao San al meglio dalla sera in poi · alcolici in vendita solo 11-14 e 17-24 · sveglia presto per il giorno dopo.
+**In pratica:** Grab funziona bene in città · contanti in baht per bancarelle e piccoli acquisti · Khao San al meglio dalla sera in poi · alcolici in vendita dalle 11 alle 24 · sveglia presto per il giorno dopo.
 
 ### Giorno 2 — Bangkok-Hua Hin
 Il pick-up in hotel era di mattina presto. Con un gruppo grande ci si divide su due van, e non c'è modo di averne uno solo. La mattina l'abbiamo dedicata ai mercati: prima il **Floating Market**, il mercato galleggiante, poi il **Train Market**, quello che si smonta al passaggio del treno (più sotto c'è un approfondimento su entrambi).

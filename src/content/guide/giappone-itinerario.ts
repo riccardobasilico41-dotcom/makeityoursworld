@@ -871,7 +871,7 @@ export const guidaGiappone: Guida = {
         { voce: 'Contanti e carte', valore: "Le carte di credito principali sono accettate, alcune di debito e prepagate no. Molti ristoranti piccoli, templi e banchi vogliono contanti, e non dappertutto c'è il contactless: porta la carta fisica.", fonti: ['vs'] },
         { voce: 'Bancomat', valore: "I più comodi per le carte straniere sono quelli della Seven Bank nei 7-Eleven e della Japan Post Bank negli uffici postali. Non tutti sono aperti 24 ore.", fonti: ['jnto-soldi'] },
         { voce: 'Tax free', valore: "Per gli acquisti dal 1° novembre 2026 si paga l'IVA e la si riprende alla partenza: almeno 5.000 yen per negozio al giorno, passaporto alla cassa, controllo in dogana entro 90 giorni prima del check-in, con tutta la merce. Se manca un solo articolo salta tutto lo scontrino. Il rimborso lo fa il negozio (bonifico, carta, app o contanti).", fonti: ['taxfree', 'taxfree-faq'] },
-        { voce: 'Al ristorante', valore: "L'otoshi, l'assaggino servito senza ordinarlo, è una specie di coperto. Nei miei conti l'IVA del 10% andava aggiunta al totale." },
+        { voce: 'Al ristorante', valore: "L'otoshi, l'assaggino servito senza ordinarlo, è una specie di coperto. I prezzi esposti includono già l'imposta sui consumi del 10%." },
       ],
     },
     {

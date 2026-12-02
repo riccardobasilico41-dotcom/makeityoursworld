@@ -15,7 +15,7 @@ export const thailandia: Paese = {
       "Pasaporte con al menos 6 meses de validez restante. Un cambio reciente: desde el 15 de septiembre de 2026 la exención de visado para los ciudadanos de la UE ha vuelto a 30 días por entrada, tras el periodo en que se había ampliado a 60. Es obligatoria también la Thailand Digital Arrival Card (TDAC), que hay que rellenar online en las 72 horas previas a la llegada y mostrar en la frontera. Pueden pedir la prueba de fondos: 20.000 THB por persona, 40.000 por núcleo familiar.",
     valuta: "Baht tailandés (THB), aproximadamente 1 € = 35-40 THB.",
     pagamenti:
-      "Los cajeros están por todas partes, pero casi todos los bancos tailandeses aplican una comisión fija de unos 220 THB (6 € aprox.) por cada retirada con tarjeta extranjera: conviene sacar dinero pocas veces y por importes elevados. Los 7-Eleven, abiertos las 24 horas y por todas partes, sirven para casi todo, pero por ley el alcohol solo se vende de 11 a 14 y de 17 a medianoche.",
+      "Los cajeros están por todas partes, pero casi todos los bancos tailandeses aplican una comisión fija de unos 220 THB (6 € aprox.) por cada retirada con tarjeta extranjera: conviene sacar dinero pocas veces y por importes elevados. Los 7-Eleven, abiertos las 24 horas y por todas partes, sirven para casi todo, pero por ley el alcohol se vende de 11 a medianoche (desde el 29 de mayo de 2026).",
     connettivita:
       "Tres operadores principales: AIS, Dtac y True Move, con puestos en los aeropuertos internacionales. La SIM debe registrarse a nombre de una persona física, así que hace falta el pasaporte. Cobertura excelente en todas partes, islas incluidas.",
     salute:

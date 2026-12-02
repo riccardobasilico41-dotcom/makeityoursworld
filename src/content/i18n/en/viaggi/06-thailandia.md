@@ -20,7 +20,7 @@ Bangkok is incredible: a mix of contrasts.
 - **Currency:** Thai baht (THB). Cash is always useful outside Bangkok;
   7-Elevens (everywhere, open 24/7) are a reference point for everything:
   food, drinks, SIM cards, even bus tickets with a surcharge. By law, alcohol
-  is sold only from 11 a.m. to 2 p.m. and from 5 p.m. to midnight.
+  is sold from 11 a.m. to midnight (since 29 May 2026).
 - **Useful apps:** Line (more used than WhatsApp to communicate with locals),
   Grab (taxi/moto-taxi in all the main cities).
 - **From the airport to the centre:** from **Suvarnabhumi (BKK)** the **Airport Rail Link** reaches Phaya Thai, on the BTS, in about 27 minutes, 15-45 baht, from 5:30 to midnight · metered taxis only from the kiosks on level 1, plus a 50 baht surcharge and the tolls: about 300-500 baht, 30-60 minutes · Grab from the point shown in the app. From **Don Mueang (DMK)**: SRT Red Line train to Krung Thep Aphiwat, about 20 baht, then the MRT; bus A1 to Mo Chit, about 30 baht; or a taxi or Grab. Anyone in arrivals offering a "fixed-price" taxi is almost always asking double: insist on the meter.
@@ -40,7 +40,7 @@ We spent the first evening on **Khao San Road**, for a first taste of Bangkok's 
 
 The first day is mostly for landing and settling in. From the airport you get into the city with Grab, a taxi from the official desk, or the Airport Rail Link if you land at Suvarnabhumi. Khao San Road comes alive after sunset: pad thai stalls, fruit shakes, bars with loud music and vendors selling everything. *It's the most touristy street in the city: take it as a taste, not as an idea of Bangkok.* Don't go to bed too late, because the next day pickup is at dawn.
 
-**In practice:** Grab works well in the city · cash in baht for stalls and small purchases · Khao San at its best from the evening on · alcohol on sale only 11:00-14:00 and 17:00-24:00 · early alarm for the next day.
+**In practice:** Grab works well in the city · cash in baht for stalls and small purchases · Khao San at its best from the evening on · alcohol on sale 11:00-24:00 · early alarm for the next day.
 
 ### Day 2 — Bangkok-Hua Hin
 Hotel pickup was early in the morning. With a big group you split into two vans, and there's no way to have just one. We devoted the morning to markets: first the **Floating Market**, then the **Train Market**, the one that is dismantled when the train passes (there is a deeper look at both below).
