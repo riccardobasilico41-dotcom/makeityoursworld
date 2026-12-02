@@ -12,12 +12,12 @@ export const irlanda: Paese = {
   budgetIndicativo: 'to be worked out on flights, car and accommodation; the main entrance fees cost €5-16 (2026)',
   scheda: {
     documenti:
-      "Ireland is in the European Union but not in the Schengen area: there are document checks at the border. EU citizens can enter with an electronic ID card (CIE) or with a passport; ireland.com warns, though, that airlines and ferries ask for a passport more and more often, so check with your carrier. Be careful if the trip goes into Northern Ireland: there an ID card is not enough, you need a passport and a UK ETA (see the Northern Ireland page). Before you leave, check the Ireland page of your own government's travel advice (for Italians, viaggiaresicuri.it).",
+      "Ireland is in the European Union but not in the Schengen area: there are document checks at the border. EU citizens can enter with a national ID card or with a passport; ireland.com warns, though, that airlines and ferries ask for a passport more and more often, so check with your carrier. Be careful if the trip goes into Northern Ireland: there an ID card is not enough, you need a passport and a UK ETA (see the Northern Ireland page). Before you leave, check the Ireland page of your own government's travel advice (e.g. GOV.UK, travel.state.gov).",
     valuta: 'Euro. As soon as you cross the border into Northern Ireland the currency becomes the British pound.',
     pagamenti:
       'Cards are accepted almost everywhere, even for small amounts and in car parks. You need a little cash for some country pubs, markets and church offerings.',
     connettivita:
-      "EU roaming is included in EU plans (Italian ones included), so you don't need a local SIM. On the southwest peninsulas and in Connemara coverage is weak in places: download offline maps.",
+      "EU roaming is included in EU plans, so you don't need a local SIM. On the southwest peninsulas and in Connemara coverage is weak in places: download offline maps.",
     salute:
       'The European Health Insurance Card (EHIC) is valid for necessary treatment. Travel insurance is still useful, partly because the trip goes into the United Kingdom.',
     sicurezza:
@@ -29,11 +29,11 @@ export const irlanda: Paese = {
     lingua:
       'English and Irish (Gaelic), both official languages. In the Gaeltacht areas, such as the Dingle Peninsula and part of Connemara, Irish is spoken every day and signs are often only in Irish.',
     elettricita: '230V, 50Hz, type G sockets with three rectangular pins, as in the United Kingdom: you need an adapter.',
-    fusoOrario: 'One hour behind Italy all year round, with daylight saving time on the same days.',
+    fusoOrario: 'One hour behind Central European Time all year round, with daylight saving time on the same days.',
     clima:
       'Temperate oceanic: it is rarely very hot or very cold. In July and August daily averages are 14-16 °C, in January and February 4-7 °C. It rains more in the west than in the east: Valentia Island, on the Kerry coast, gets about twice as much rain as Dublin. May and June are usually the sunniest months. Pack a waterproof jacket even in August.',
     festivita: "March 17, St. Patrick's Day, is a national holiday: Dublin fills up and accommodation costs more.",
-    emergenze: '112 and 999 both work. The Italian Embassy is in Dublin.',
+    emergenze: '112 and 999 both work. Most embassies are in Dublin.',
     primaDiPartire: {
       documento: 'EU citizens: national ID card or passport. Ireland is outside Schengen, so there are passport checks, and many airlines and ferries now ask for a passport.',
       visto: 'No visa for EU or US citizens. British nationals don\'t legally need a passport under the Common Travel Area, but carriers may ask for one. Northern Ireland needs a UK ETA for EU visitors.',

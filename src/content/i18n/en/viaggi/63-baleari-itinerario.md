@@ -17,9 +17,9 @@ Eight days, linked by ferry, are enough to see all three without reducing them t
 - **When to go:** **May-June** and **September**, the best compromise between pleasant weather and lower prices. **July-August** is the peak: flights, ferries and lodging have some of the highest prices in Europe, and beaches and old towns are very crowded.
 - **Ferries between the islands:** Baleària and Trasmed cover the main routes. **Palma-Ibiza**: 2h15-4h15 depending on the type of ship. **Alcúdia-Ciutadella** (Mallorca-Menorca): 1h-2h30, the fastest route; **Palma-Mahón**: about 6h. In high season it's best to book ahead, because prices go up and seats run out.
 - **Ibiza, beyond the nightlife:** the north of the island (Sant Joan de Labritja, Santa Gertrudis) is rural and quiet, with secluded coves and craft markets (see the dedicated experience page). To get there comfortably you need a car or a scooter.
-- **Menorca:** the smallest and least developed of the three islands, with the Camí de Cavalls, the old coastal path of about 185 km that goes all the way around it.
+- **Menorca:** the least built-up of the three islands, with the Camí de Cavalls, the old coastal path of about 185 km that goes all the way around it.
 - **Rental car:** recommended on all three islands; on Menorca it is almost essential, because buses don't reach the most beautiful coves.
-- **Electricity and currency:** euro, type C/F sockets identical to Italy.
+- **Electricity and currency:** euro, standard continental European type C/F sockets.
 - **From the airport to the centre:** **Palma (PMI)**: EMT **A1** bus to the centre and the port, about 15-20 minutes, roughly every 15 minutes, about €5 in cash and about €3 by contactless card (fares under review for 2027); taxi from the official rank about €20-25. **Ibiza (IBZ)**: bus to Eivissa town (formerly line 10, renumbered into the AERO lines in 2026), about €3.50, about 20 minutes; taxi about €20-25, with long queues in summer. **Menorca, Mahón (MAH)**, where the trip ends: line 10 bus to the bus station, about €2.80, about 15 minutes; taxi about €15-20 · in summer, be wary of unlicensed rides offered outside arrivals.
 
 ## Itinerario giorno per giorno

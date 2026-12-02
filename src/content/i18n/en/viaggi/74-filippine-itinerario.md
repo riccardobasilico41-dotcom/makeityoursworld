@@ -24,7 +24,7 @@ It's a sea trip for people who love being in the water: almost every day there's
 - **During a typhoon:** the authorities raise warning signals (Signal No. 1-5) and the coast guard suspends boat departures. You follow the updates from PAGASA, the national weather agency, and always keep a spare day before the international flight.
 
 ### Documents, currency and payments
-- **Documents:** passport with at least 6 months of remaining validity. Visa-free entry for tourism up to 30 days, with an **onward ticket** out of the country that airlines check at boarding in Italy.
+- **Documents:** passport with at least 6 months of remaining validity. Visa-free entry for tourism up to 30 days, with an **onward ticket** out of the country that airlines check at boarding before departure.
 - **eTravel:** mandatory and **free** registration on the official portal etravel.gov.ph within 72 hours before arrival, with a QR code to show at the airport. Many sites charge tens of euros for it: you don't need that.
 - **Currency:** Philippine peso (PHP), roughly 70-72 pesos to the euro (October 2026).
 - **Payments:** cards in cities, hotels and tourist restaurants. Cash for boats, tricycles, environmental fees and almost everything else on the islands. In El Nido, Coron and Siargao ATMs are few, sometimes empty on weekends, and charge 250-500 PHP in fees: it's best to withdraw in Manila or Cebu before leaving.
@@ -41,7 +41,7 @@ It's a sea trip for people who love being in the water: almost every day there's
 - **On the islands:** tricycles (price to be agreed), rental scooters (350-500 PHP a day), tour boats. In Manila and Cebu there is Grab.
 
 ### Safety and common scams
-- **Viaggiare Sicuri** advises against the western and central areas of Mindanao and the Sulu archipelago. For Mindanao it recommends maximum attention across the whole region, with the exception of Siargao, which currently presents no issues. It also lists the southern part of the Visayas and northeastern Luzon as areas needing particular caution. It's worth checking the updated page before leaving.
+- **Government travel advice** (Italy's, among others) advises against the western and central areas of Mindanao and the Sulu archipelago. For Mindanao it recommends maximum attention across the whole region, with the exception of Siargao, which currently presents no issues. It also lists the southern part of the Visayas and northeastern Luzon as areas needing particular caution. It's worth checking the updated page before leaving.
 - **Taxis at Manila airport:** white taxis without a meter ask for out-of-market sums. Better Grab, or the official yellow taxis with a meter.
 - **Paid eTravel:** the form is free, only on the official site.
 - **Exchange:** street money changers with tricks in the counting; better bank ATMs or exchange offices in shopping malls.
@@ -215,7 +215,7 @@ Order of magnitude: **€1,600-2,600 per person** as two, international flights 
 
 ## Practical tips / mistakes not to repeat
 - **Fill in eTravel only on the official site**, free, within 72 hours before arrival.
-- **Have the onward ticket** before boarding in Italy: airlines ask for it.
+- **Have the onward ticket** before boarding your flight out: airlines ask for it.
 - **Withdraw cash in Manila or Cebu** before going to Palawan and Siargao.
 - **Keep a spare day** in the itinerary and one before the international flight: ferries and boats stop with the sea.
 - **Check the season:** March to May for the whole itinerary, and no rigid planning between August and November.

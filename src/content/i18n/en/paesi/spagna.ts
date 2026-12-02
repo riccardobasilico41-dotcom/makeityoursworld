@@ -16,14 +16,14 @@ export const spagna: Paese = {
   stileViaggio: ['isole', 'cultura moresca', 'gastronomia', 'natura vulcanica', 'mare', 'cammino di santiago'],
   scheda: {
     documenti:
-      "Spain is in the European Union and the Schengen area (Canaries and Balearics included): Italian citizens only need an electronic ID card (CIE) or a passport, with no formalities for tourist stays under three months.",
-    valuta: "Euro, as in Italy, in all four regions: no currency exchange needed.",
+      "Spain is in the European Union and the Schengen area (Canaries and Balearics included): EU citizens only need a national ID card or a passport, with no formalities for tourist stays under three months; UK and US citizens need a passport and can stay up to 90 days in any 180 without a visa.",
+    valuta: "Euro in all four regions: no currency exchange needed if you're coming from the eurozone.",
     pagamenti:
       "Cards and contactless are accepted almost everywhere, even on the smaller islands and in the little pintxos bars of the North. Cash is still needed for markets, neighborhood bars and tips.",
     connettivita:
-      "EU roaming is included in normal Italian plans: a local SIM isn't needed. 4G/5G coverage is good in cities and on tourist coasts; it drops in the rural areas of inland Andalusia, on the most isolated stretches of the Camino del Norte and in some inland valleys of the Canaries (Anaga on Tenerife, inland Fuerteventura and La Gomera).",
+      "EU roaming is included in normal plans from any EU operator: a local SIM isn't needed. From outside the EU, check your operator's rates or buy a local SIM. 4G/5G coverage is good in cities and on tourist coasts; it drops in the rural areas of inland Andalusia, on the most isolated stretches of the Camino del Norte and in some inland valleys of the Canaries (Anaga on Tenerife, inland Fuerteventura and La Gomera).",
     salute:
-      "The European Health Insurance Card (TEAM) is valid everywhere, islands included. No vaccinations required. Tap water is drinkable throughout the country, Canaries included, where it is often desalinated and tastes a little different from the mainland's.",
+      "The European Health Insurance Card (EHIC; GHIC for UK residents) is valid everywhere, islands included. No vaccinations required. Tap water is drinkable throughout the country, Canaries included, where it is often desalinated and tastes a little different from the mainland's.",
     sicurezza:
       "By European standards Spain is a safe country. The most common risk, in all four regions, is pickpocketing in crowded tourist areas (pedestrian streets in the center, beaches, stations, tourist buses): never leave bags or backpacks unattended, especially at the outdoor tables of Seville, Granada, Palma or San Sebastián. In Ibiza and the Balearics in high season, normal nightlife caution applies (unattended drinks, large groups). In Andalusia the practical problem is the summer heat: in July-August, with Seville and Córdoba often above 40°C, heatstroke and dehydration are a real risk.",
     trasportiInterni:
@@ -32,14 +32,14 @@ export const spagna: Paese = {
       "For mid-range restaurants and lodging it costs less than northern Italy, with strong seasonal exceptions: the Balearics in July-August are among the most expensive destinations in Europe, while the Canaries and Andalusia in low season stay affordable all year.",
     lingua:
       "Spanish (Castilian) everywhere, alongside co-official regional languages that matter a lot for local identity: Catalan/Mallorcan in the Balearics, Euskera (Basque) in the Basque Country and Galician in Galicia. Basque is not an Indo-European language and has no proven link to any other living language. English is widespread in the tourist areas of all four regions, less so in inland Andalusia and the small towns of the Camino del Norte.",
-    elettricita: "230V, 50Hz, type C and F sockets: Italian two-pin plugs fit almost everywhere without an adapter.",
+    elettricita: "230V, 50Hz, type C and F sockets: European two-pin plugs fit almost everywhere without an adapter.",
     fusoOrario:
-      "Note: mainland Spain and the Balearics are on UTC+1 (CET), like Italy, while the Canaries are on UTC+0 (WET), one hour behind the rest of Spain and Italy all year, even with the clock change. Anyone organizing flights or connections between the two zones often realizes it late.",
+      "Note: mainland Spain and the Balearics are on UTC+1 (CET), like most of continental Europe, while the Canaries are on UTC+0 (WET), the same as the UK and one hour behind the rest of Spain all year, even with the clock change. Anyone organizing flights or connections between the two zones often realizes it late.",
     clima:
       "Four different climates, and it is mainly for this reason that the country is split into four trips: mild subtropical in the Canaries all year; classic Mediterranean, hot and dry in summer, in the Balearics; continental Mediterranean with scorching summers in Andalusia; oceanic, cool and rainy, closer to Ireland than to the rest of Spain, in the North.",
     festivita:
       "Holy Week (Semana Santa) is the most heartfelt religious and tourist event, especially in Seville: processions block the historic center for a week and lodging is booked months ahead. The Feria de Abril in Seville (two weeks after Easter) is the other big Andalusian event. San Fermín in Pamplona (July 6-14) is outside the four regions of this guide, but in those days it pushes up flight prices across the whole North. The Camino de Santiago peaks around July 25, the feast of St. James, especially in Holy Years (Xacobeo).",
-    emergenze: "Single European number 112, active throughout the territory, islands included. Embassy of Italy in Madrid, consulate in Barcelona and honorary consulates in several cities, including in the Canaries and the Balearics.",
+    emergenze: "Single European number 112, active throughout the territory, islands included. Foreign embassies are in Madrid; many countries have consulates in Barcelona and honorary consulates in other cities, including in the Canaries and the Balearics.",
     primaDiPartire: {
       documento: 'EU citizens: valid passport or national ID card. UK and US: passport issued less than 10 years ago and valid 3 months beyond your departure from Schengen.',
       visto: 'No visa for EU citizens. UK and US: visa-free up to 90 days in any 180, with EES registration (fingerprints and photo) on first entry. ETIAS is not yet in operation.',

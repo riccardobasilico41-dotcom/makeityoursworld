@@ -9,7 +9,7 @@ export const montenegroItinerarioMeta: TripMeta = {
     'Coche de alquiler desde Tivat o Podgorica, ferri Kamenari-Lepetane en la bahía, barcas a Nuestra Señora de las Rocas y por el lago Skadar, neumática para el rafting en el Tara. Para salir a Croacia, Bosnia o Albania hacen falta autorización del alquiler y carta verde.',
   stile: ['roadtrip', 'mare', 'montagna', 'trekking', 'monasteri'],
   adattoA: [
-    'quien quiere mar y montaña en el mismo viaje, a dos horas de vuelo de Italia',
+    'quien quiere mar y montaña en el mismo viaje, a pocas horas de vuelo desde gran parte de Europa',
     'quien ama conducir y acepta carreteras estrechas y curvas',
     'quien quiere combinar Montenegro con Dubrovnik, Mostar o el norte de Albania',
     'quien viaja en junio o septiembre y busca una alternativa más barata que Croacia',
@@ -23,7 +23,7 @@ export const montenegroItinerarioMeta: TripMeta = {
   ],
   criticita: [
     'Julio y agosto traen mucho calor, tráfico en la costa, colas en las fronteras y cruceros en Kotor',
-    'Montenegro no está en la Unión Europea: el roaming europeo no vale y los datos con las SIM italianas cuestan mucho',
+    'Montenegro no está en la Unión Europea: el roaming europeo no vale y los datos con las SIM de la UE cuestan mucho',
     'Las carreteras de montaña son estrechas y sinuosas: los tiempos de conducción son más largos de lo que dicen los kilómetros',
     'La salida del país con el coche de alquiler requiere autorización escrita, carta verde y permiso de circulación original, con un suplemento',
     'El documento de identidad electrónico vale solo para estancias de hasta 30 días; en el verano de 2026 ningún ferri directo desde Italia',
@@ -59,7 +59,7 @@ export const montenegroItinerarioMeta: TripMeta = {
     { titoloGiorno: 'Día 10 — Podgorica y salida', tratta: 'Podgorica → aeropuerto, aproximadamente 15 minutos', pernottamento: 'Vuelo de regreso', statoPernottamento: 'consigliato', intensita: 'leggero', immagine: '/images/viaggi/montenegro-itinerario/giorno-10-podgorica.jpg', imageAlt: 'Podgorica y las colinas que la rodean vistas desde lo alto' },
   ],
   budget: [
-    { etichetta: 'Vuelos', valore: 'Italia-Tivat o Podgorica aproximadamente 80-250 € ida y vuelta' },
+    { etichetta: 'Vuelos', valore: 'desde Italia a Tivat o Podgorica aproximadamente 80-250 € ida y vuelta; desde otros países comprueba las conexiones, a menudo con escala' },
     { etichetta: 'Coche de alquiler', valore: '30-60 € al día en verano; suplemento por salir del país 30-60 € por alquiler, hasta 100 € para Albania' },
     { etichetta: 'Entradas', valore: 'murallas de Kotor unos 15 €; parques nacionales 3-5 € cada uno; mausoleo de Njegoš unos 8 €' },
     { etichetta: 'Ferri y barcas', valore: 'Kamenari unos 5 € por el coche; Nuestra Señora de las Rocas pocos euros; lago Skadar 15-30 €' },

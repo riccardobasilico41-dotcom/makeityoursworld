@@ -362,7 +362,7 @@ export const destinazioniCoreaDelSud: Destinazione[] = [
       },
       {
         domanda: "Serve il K-ETA per entrare in Corea?",
-        risposta: "Per gli italiani l'esenzione dal K-ETA è prorogata fino al 31 dicembre 2026: basta il passaporto valido, senza visto fino a 90 giorni. Si può comunque richiederlo volontariamente, per circa 10.000 won, per passare più in fretta all'arrivo.",
+        risposta: "Per gli italiani l'esenzione dal K-ETA è prorogata fino al 31 dicembre 2026 (chi parte dal 2027 deve ricontrollare): basta il passaporto valido, senza visto fino a 90 giorni. Si può comunque richiederlo volontariamente, per circa 10.000 won, per passare più in fretta all'arrivo.",
       },
     ],
     esperienzeSlugs: ['gyeongbokgung-hanbok', 'gwangjang-cibo-strada', 'jjimjilbang'],

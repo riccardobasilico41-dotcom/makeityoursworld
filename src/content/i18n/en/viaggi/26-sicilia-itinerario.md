@@ -108,7 +108,7 @@ Then the return toward Catania, with a stop at **Caltagirone** and its staircase
 **In practice:** Scala dei Turchi with limited, paid access when open (in 2026 about €6, 20-minute slots), rules on the Comune di Realmonte website · Agrigento-Catania via Caltagirone about 3 and a half hours without stops · for the last night, Catania or the Etna side, near the airport.
 
 ### Day 10 — Last Morning and Departure
-A last granita with brioche, last purchases (Bronte pistachio, Modica chocolate, Etna wine) and a flight from Catania. Granita is taken at the bar in the morning, almond, pistachio or mulberry depending on the season, and the brioche col tuppo is dipped into it. For shopping, the streets around Via Etnea and the market sell pistachio as cream and chopped, and wine shops ship wine to Italy.
+A last granita with brioche, last purchases (Bronte pistachio, Modica chocolate, Etna wine) and a flight from Catania. Granita is taken at the bar in the morning, almond, pistachio or mulberry depending on the season, and the brioche col tuppo is dipped into it. For shopping, the streets around Via Etnea and the market sell pistachio as cream and chopped, and wine shops ship wine across Italy.
 
 The return to the airport needs a margin: returning the car to the rental car parks, checking the fuel and the shuttle to the terminal take longer than expected. *In hand luggage, spreads and wine follow the liquids rules: better to put them in the hold.* Those with an afternoon flight can take a last walk through the Pescheria, at its best in the morning.
 

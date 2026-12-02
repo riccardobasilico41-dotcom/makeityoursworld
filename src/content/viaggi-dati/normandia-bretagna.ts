@@ -31,7 +31,7 @@ export const normandiaBretagnaMeta: TripMeta = {
     'Il meteo resta una variabile in ogni mese: si porta sempre l\'antipioggia',
     'La baia del Mont-Saint-Michel non si attraversa da soli per le sabbie mobili',
     'Le distanze in Bretagna sono più lunghe di quanto la mappa suggerisca',
-    'Il museo dell\'Arazzo di Bayeux è interessato da un lungo cantiere di ristrutturazione',
+    'L\'Arazzo di Bayeux è al British Museum di Londra fino a luglio 2027 e il museo di Bayeux è chiuso per lavori fino all\'autunno 2027',
   ],
   budgetTotale: undefined,
   viaggioInBreve: {

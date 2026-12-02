@@ -17,13 +17,13 @@ El resto de la ciudad, sin embargo, es mucho más que memoria: la Isla de los Mu
 
 ## Scheda pratica
 - **Cuándo ir:** **de mayo a septiembre** por el clima templado y los días largos, con **junio-agosto** como el periodo más caluroso y concurrido. **Abril y octubre** siguen siendo manejables, con menos gente. **De noviembre a marzo** hace frío, a menudo cerca o por debajo de cero de diciembre a febrero, pero **diciembre** trae los mercados de Navidad repartidos por decenas de puntos de la ciudad.
-- **Moneda:** **euro**, como en Italia. A diferencia de Polonia y Hungría, aquí no hay nada que convertir.
+- **Moneda:** **euro**. A diferencia de Polonia y Hungría, aquí no hay nada que convertir.
 - **Efectivo:** pese a la imagen de país digitalizado, en Alemania (Berlín incluida) **el efectivo sigue estando más extendido que en otros lugares de Europa**: algunos bares, restaurantes y tiendas pequeñas no aceptan tarjeta o solo la aceptan a partir de un importe mínimo. Mejor llevar siempre algo de efectivo.
 - **Los domingos:** la **Ladenschlussgesetz**, la ley alemana sobre horarios de apertura, mantiene **cerradas casi todas las tiendas los domingos** en toda Alemania (restaurantes, bares y farmacias siguen abiertos). Hay que tenerlo en cuenta en el programa, sobre todo si se piensa ir de compras o hacer gestiones.
 - **Transporte en la ciudad:** red **BVG** de U-Bahn, S-Bahn, tranvías y autobuses, entre las más eficientes de Europa. En las estaciones sin torniquetes el billete hay que **validarlo antes de subir**: los controles de paisano son frecuentes y las multas, altas. A diferencia de ciudades más compactas, aquí **hace falta el transporte público** incluso para pasar de un barrio a otro.
 - **Del aeropuerto al centro:** **Berlín Brandeburgo (BER)**. · **FEX Airport Express** y trenes regionales hasta la Hauptbahnhof en unos 30 minutos · **S-Bahn** S9 y S45, más lentas (unos 45-50 minutos) pero con más paradas en la ciudad · para todos hace falta el billete **ABC**, unos 5 € en 2026, en las máquinas de la estación o en la app BVG: el billete AB no basta, y a quien pillan le toca una multa de 60 € · las noches del fin de semana la S-Bahn funciona sin interrupción, las demás noches hay autobuses nocturnos · **taxi** unos 50-70 € hasta el centro; Uber y Bolt funcionan.
 - **El Reichstag:** la subida a la cúpula es **gratuita** pero exige **reserva online obligatoria**, con franjas que en temporada alta se agotan con días o semanas de antelación, además de un control de seguridad en la entrada.
-- **El Pergamonmuseum:** el ala norte, con la Sala del Altar de Pérgamo, está **cerrada desde 2023 por renovación** y la reapertura no está prevista a corto plazo. Siguen abiertas otras secciones, entre ellas la Puerta de Ishtar. Conviene comprobarlo en la web oficial antes de incluirlo en el programa.
+- **El Pergamonmuseum:** está **cerrado por completo desde octubre de 2023 por renovación**. El ala norte, con el Altar de Pérgamo, reabre el 4 de junio de 2027; la Puerta de Ishtar, en el ala sur, hacia 2037. Mientras tanto, frente a la isla, Pergamonmuseum. Das Panorama muestra el gran panorama de la antigua Pérgamo.
 - **Checkpoint Charlie:** los figurantes disfrazados de soldados que se ofrecen para una foto **piden que se les pague una vez hecha**, aunque no lo digan enseguida.
 - **Comida:** la **currywurst**, nacida en Berlín en la posguerra; el **döner kebab**, llegado con la inmigración turca y convertido en plato símbolo de la ciudad; mercados como el **Markthalle Neun** en Kreuzberg para comida callejera internacional.
 
@@ -52,13 +52,13 @@ Después de una jornada así, la noche hay que dejarla vacía.
 **En la práctica:** la zona al aire libre de Bernauer Straße es gratuita y siempre accesible, el centro de visitantes cierra los lunes (S-Bahn Nordbahnhof) · la Topografía del Terror es gratuita y abre todos los días · Checkpoint Charlie está en la U6, parada Kochstraße · conviene un billete de un día de la BVG, porque los tres lugares están lejos entre sí.
 
 ### Día 3 — La Isla de los Museos y Berlín Este
-La mañana y la primera parte de la tarde fueron para la **Isla de los Museos** (Museumsinsel), Patrimonio de la UNESCO desde 1999: el **Pergamonmuseum** (conviene comprobar antes qué salas están abiertas, dadas las obras en curso), el **Neues Museum** con el busto de **Nefertiti** y el **Altes Museum** con las colecciones de arte clásico. Conviene llegar a la apertura con una franja horaria ya reservada en línea, sobre todo para el Neues Museum: la sala de Nefertiti es la más concurrida de la isla y a primera hora se ve sin agobios. Quien quiera ver varios museos el mismo día gasta menos con la entrada combinada de la isla.
+La mañana y la primera parte de la tarde fueron para la **Isla de los Museos** (Museumsinsel), Patrimonio de la UNESCO desde 1999: el **Pergamonmuseum** (hoy cerrado por obras hasta 2027: en su lugar está Pergamonmuseum. Das Panorama, frente a la isla), el **Neues Museum** con el busto de **Nefertiti** y el **Altes Museum** con las colecciones de arte clásico. Conviene llegar a la apertura con una franja horaria ya reservada en línea, sobre todo para el Neues Museum: la sala de Nefertiti es la más concurrida de la isla y a primera hora se ve sin agobios. Quien quiera ver varios museos el mismo día gasta menos con la entrada combinada de la isla.
 
 Por la tarde nos trasladamos hacia **Alexanderplatz** y el barrio de alrededor, corazón de la antigua Berlín Este: la **Fernsehturm** (Torre de la TV), visible desde gran parte de la ciudad, y el **Nikolaiviertel**, el pequeño barrio reconstruido en torno a la iglesia más antigua de Berlín. Para quien quiera, el **DDR Museum**, dedicado a la vida cotidiana en la Alemania del Este, está a pocos pasos. Para la Fernsehturm es mejor comprar en línea una entrada con hora: la plataforma panorámica está a unos 200 metros y hacia el atardecer la cola se alarga bastante.
 
 Se cena alrededor de Alexanderplatz o volviendo hacia Mitte.
 
-**En la práctica:** museos de la isla con entrada individual o combinada, mejor con franja horaria reservada · paradas U5 Museumsinsel o S-Bahn Hackescher Markt · Pergamonmuseum: comprobar en la web de los Museos Estatales qué salas están abiertas · Fernsehturm con entrada con hora en la web oficial · el DDR Museum está junto al Spree, frente a la Catedral.
+**En la práctica:** museos de la isla con entrada individual o combinada, mejor con franja horaria reservada · paradas U5 Museumsinsel o S-Bahn Hackescher Markt · Pergamonmuseum cerrado hasta 2027, en su lugar el Panorama frente a la isla · Fernsehturm con entrada con hora en la web oficial · el DDR Museum está junto al Spree, frente a la Catedral.
 
 ### Día 4 — Kreuzberg y Friedrichshain
 El último día dejamos el casco histórico por los barrios del este, crecidos tras la reunificación en los espacios que dejó libres la caída del Muro. Por la mañana estuvimos en la **East Side Gallery**: 1,3 km de Muro que siguen en pie a lo largo del Spree en Friedrichshain, pintados en 1990 por más de cien artistas. Entre los murales está el «Beso fraternal» entre Brézhnev y Honecker.
@@ -91,7 +91,7 @@ El **döner kebab** y la **currywurst** como comida callejera de referencia, que
 
 ## Consejos prácticos / errores que no hay que repetir
 - **Reservar online el Reichstag** con días o semanas de antelación en temporada alta.
-- **Comprobar las salas abiertas del Pergamonmuseum** antes de montar el programa sobre la Isla de los Museos.
+- **No montar el programa sobre el Pergamonmuseum**: está cerrado hasta 2027 (el ala con la Puerta de Ishtar hasta 2037 aproximadamente).
 - **No hacerse fotos gratis en Checkpoint Charlie**: el pago llega una vez hecha la foto.
 - **Llevar siempre algo de efectivo**: no todos los locales aceptan tarjeta.
 - **Acordarse del domingo**: casi todas las tiendas están cerradas por ley.

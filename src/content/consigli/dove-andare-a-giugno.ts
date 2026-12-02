@@ -45,7 +45,7 @@ Il sole di mezzanotte dura da fine maggio a fine luglio, e a giugno le [Lofoten]
 A [Montréal](/destinazioni/canada/montreal) giugno ha massime di 24 gradi e giornate lunghissime, e tutto è aperto: battelli del Niagara, parchi e crociere delle balene a [Tadoussac](/destinazioni/canada/charlevoix-tadoussac). Il [road trip di 16 giorni](/viaggi/canada-itinerario) va da Toronto al Québec. Circa 200 € al giorno in fascia media, a cui aggiungere tasse del 13-15 % e mance del 15-20 %.
 
 ### Perù
-A [Cusco](/destinazioni/peru/cusco) giugno è stagione secca, con giornate a 21 gradi e notti vicine allo zero. Il 24 c'è l'Inti Raymi, la festa del sole: la città si riempie e alloggi e treni vanno prenotati prima. [Machu Picchu](/destinazioni/peru/machu-picchu) è nel pieno della stagione buona. Il [Perù in due settimane](/viaggi/peru-due-settimane) passa da Lima, Arequipa e il Titicaca; circa 125 € al giorno, con il treno per Machu Picchu da 70 a 500 $ andata e ritorno.
+A [Cusco](/destinazioni/peru/cusco) giugno è stagione secca, con giornate a 21 gradi e notti vicine allo zero. Il 24 c'è l'Inti Raymi, la festa del sole: la città si riempie e alloggi e treni vanno prenotati prima. [Machu Picchu](/destinazioni/peru/machu-picchu) è nel pieno della stagione buona. Il [Perù in due settimane](/viaggi/peru-due-settimane) passa da Lima, Arequipa e il Titicaca; circa 125 € al giorno, con il treno per Machu Picchu da 70 a 500 $ a tratta.
 
 ## Città
 
@@ -113,7 +113,7 @@ The midnight sun lasts from late May to late July, and in June the [Lofoten](/de
 In [Montréal](/destinazioni/canada/montreal) June has 24 °C highs and very long days, and everything is open: Niagara boats, parks and whale-watching cruises at [Tadoussac](/destinazioni/canada/charlevoix-tadoussac). The [16-day road trip](/viaggi/canada-itinerario) runs from Toronto to Québec. About €200 a day mid-range, plus 13-15 % tax and 15-20 % tips.
 
 ### Peru
-In [Cusco](/destinazioni/peru/cusco) June is dry season, with 21 °C days and nights near freezing. On the 24th comes Inti Raymi, the festival of the sun: the city fills up and rooms and trains need booking ahead. [Machu Picchu](/destinazioni/peru/machu-picchu) is in the heart of the good season. [Peru in two weeks](/viaggi/peru-due-settimane) takes in Lima, Arequipa and Titicaca; about €125 a day, with the Machu Picchu train at $70 to $500 return.
+In [Cusco](/destinazioni/peru/cusco) June is dry season, with 21 °C days and nights near freezing. On the 24th comes Inti Raymi, the festival of the sun: the city fills up and rooms and trains need booking ahead. [Machu Picchu](/destinazioni/peru/machu-picchu) is in the heart of the good season. [Peru in two weeks](/viaggi/peru-due-settimane) takes in Lima, Arequipa and Titicaca; about €125 a day, with the Machu Picchu train at $70 to $500 each way.
 
 ## Cities
 
@@ -181,7 +181,7 @@ El sol de medianoche dura de finales de mayo a finales de julio, y en junio las 
 En [Montreal](/destinazioni/canada/montreal) junio tiene máximas de 24 grados y días larguísimos, y todo está abierto: barcos del Niágara, parques y cruceros de ballenas en [Tadoussac](/destinazioni/canada/charlevoix-tadoussac). El [road trip de 16 días](/viaggi/canada-itinerario) va de Toronto a Quebec. Unos 200 € al día en gama media, más impuestos del 13-15 % y propinas del 15-20 %.
 
 ### Perú
-En [Cusco](/destinazioni/peru/cusco) junio es estación seca, con días a 21 grados y noches cerca de cero. El 24 se celebra el Inti Raymi, la fiesta del sol: la ciudad se llena y hay que reservar alojamiento y trenes antes. [Machu Picchu](/destinazioni/peru/machu-picchu) está en plena buena temporada. [Perú en dos semanas](/viaggi/peru-due-settimane) pasa por Lima, Arequipa y el Titicaca; unos 125 € al día, con el tren a Machu Picchu entre 70 y 500 $ ida y vuelta.
+En [Cusco](/destinazioni/peru/cusco) junio es estación seca, con días a 21 grados y noches cerca de cero. El 24 se celebra el Inti Raymi, la fiesta del sol: la ciudad se llena y hay que reservar alojamiento y trenes antes. [Machu Picchu](/destinazioni/peru/machu-picchu) está en plena buena temporada. [Perú en dos semanas](/viaggi/peru-due-settimane) pasa por Lima, Arequipa y el Titicaca; unos 125 € al día, con el tren a Machu Picchu entre 70 y 500 $ por trayecto.
 
 ## Ciudades
 

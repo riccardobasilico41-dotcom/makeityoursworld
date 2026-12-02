@@ -27,7 +27,7 @@ Kyoto è la tappa più presa d'assalto di tutto il giro classico del Giappone. I
 
 **1. Fushimi Inari Taisha.** Il santuario dei mille torii vermigli, sul monte Inari. È aperto 24 ore su 24 ed è gratuito, quindi si può arrivare anche prima del sole. La stazione JR Inari, sulla linea Nara, è proprio davanti all'ingresso, a due fermate da Kyoto. Il primo tratto, quello dei Senbon Torii, ha gente a qualsiasi ora; dopo il belvedere di Yotsutsuji la folla si dirada, e il giro completo della montagna richiede due ore e mezza. Il primo tratto vale la visita anche senza arrivare in vetta.
 
-**2. Kiyomizu-dera.** Il tempio con la grande terrazza di legno sospesa sulla valle, sulla collina di Higashiyama. Apre alle **6** (si chiude alle 18, alle 18.30 a luglio e agosto) e costa 500 yen. Alle 6 la terrazza guarda una Kyoto ancora nella luce bassa, e la salita è quasi vuota. Dal 21 al 30 novembre 2026 c'è anche l'apertura serale fino alle 21.30, per le foglie rosse.
+**2. Kiyomizu-dera.** Il tempio con la grande terrazza di legno sospesa sulla valle, sulla collina di Higashiyama. Apre alle **6** (si chiude alle 18, alle 18.30 a luglio e agosto) e costa 500 yen. Alle 6 la terrazza guarda una Kyoto ancora nella luce bassa, e la salita è quasi vuota.30, per le foglie rosse.
 
 **3. Ninenzaka e Sannenzaka.** Le viuzze lastricate sotto il Kiyomizu-dera, con le case di legno e le botteghe. Sono strade pubbliche, sempre accessibili. Di giorno sono tra le più affollate della città; all'alba, con i negozi chiusi, si vedono le facciate e la pagoda di Yasaka in fondo alla via, senza nessuno davanti. È il motivo principale per cui conviene la sveglia.
 
@@ -102,7 +102,7 @@ Kyoto is the most overrun stop on Japan's whole classic route. My advice is to s
 
 **1. Fushimi Inari Taisha.** The shrine of a thousand vermilion torii on Mount Inari. It is open 24 hours and free, so you can arrive before sunrise. JR Inari station, on the Nara line, is right at the entrance, two stops from Kyoto. The first stretch, the Senbon Torii, is busy at any hour; after the Yotsutsuji viewpoint the crowd thins, and the full loop of the mountain takes two and a half hours. The first stretch is worth the visit even without reaching the summit.
 
-**2. Kiyomizu-dera.** The temple with the great wooden terrace hanging over the valley, on the Higashiyama hillside. It opens at **6am** (closing at 6pm, 6.30pm in July and August) and costs ¥500. At 6am the terrace looks over a Kyoto still in low light, and the climb up is almost empty. From 21 to 30 November 2026 there is also an evening opening until 9.30pm for the autumn leaves.
+**2. Kiyomizu-dera.** The temple with the great wooden terrace hanging over the valley, on the Higashiyama hillside. It opens at **6am** (closing at 6pm, 6.30pm in July and August) and costs ¥500. At 6am the terrace looks over a Kyoto still in low light, and the climb up is almost empty.30pm for the autumn leaves.
 
 **3. Ninenzaka and Sannenzaka.** The stone-paved lanes below Kiyomizu-dera, with wooden houses and shops. They are public streets, always open. By day they are among the most crowded in the city; at dawn, with the shops closed, you see the façades and the Yasaka pagoda at the end of the street with nobody in front. It is the main reason to set the alarm.
 
@@ -177,7 +177,7 @@ Kioto es la etapa más asaltada de toda la ruta clásica de Japón. Mi consejo e
 
 **1. Fushimi Inari Taisha.** El santuario de los mil torii bermellón, en el monte Inari. Abre las 24 horas y es gratuito, así que se puede llegar incluso antes de que salga el sol. La estación JR Inari, en la línea Nara, está justo delante de la entrada, a dos paradas de Kioto. El primer tramo, el de los Senbon Torii, tiene gente a cualquier hora; después del mirador de Yotsutsuji la multitud se dispersa, y la vuelta completa a la montaña lleva dos horas y media. El primer tramo merece la visita aunque no se llegue a la cima.
 
-**2. Kiyomizu-dera.** El templo con la gran terraza de madera suspendida sobre el valle, en la colina de Higashiyama. Abre a las **6** (cierra a las 18, a las 18.30 en julio y agosto) y cuesta 500 yenes. A las 6 la terraza mira a una Kioto todavía con la luz baja, y la subida está casi vacía. Del 21 al 30 de noviembre de 2026 hay además apertura nocturna hasta las 21.30, por las hojas rojas.
+**2. Kiyomizu-dera.** El templo con la gran terraza de madera suspendida sobre el valle, en la colina de Higashiyama. Abre a las **6** (cierra a las 18, a las 18.30 en julio y agosto) y cuesta 500 yenes. A las 6 la terraza mira a una Kioto todavía con la luz baja, y la subida está casi vacía.30, por las hojas rojas.
 
 **3. Ninenzaka y Sannenzaka.** Las callejuelas empedradas bajo el Kiyomizu-dera, con casas de madera y tiendas. Son calles públicas, siempre accesibles. De día están entre las más concurridas de la ciudad; al amanecer, con las tiendas cerradas, se ven las fachadas y la pagoda de Yasaka al fondo de la calle sin nadie delante. Es el motivo principal para poner el despertador.
 

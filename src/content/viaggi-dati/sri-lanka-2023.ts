@@ -185,7 +185,7 @@ export const sriLanka2023Meta: TripMeta = {
     { etichetta: 'Voli', valore: undefined },
     { etichetta: 'Cassa comune di partenza', valore: '250 € a testa' },
     { etichetta: 'Spese durante il viaggio (cibo, bevande, souvenir, massaggi)', valore: '200 € a testa' },
-    { etichetta: 'Visto ETA', valore: '~70 € a persona' },
+    { etichetta: 'Visto ETA', valore: 'gratuito per gli italiani dal 25 maggio 2026 (al tempo del viaggio ~70 €)' },
     { etichetta: 'Totale', valore: undefined },
   ],
 }

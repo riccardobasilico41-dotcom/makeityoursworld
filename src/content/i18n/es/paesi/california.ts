@@ -15,7 +15,7 @@ export const california: Paese = {
     'unos 170-260 € al día por persona, viajando en pareja en gama media, sin incluir vuelos. Las partidas que más pesan son alojamiento, coche y propinas; además, desde 2026 los parques más famosos piden a los turistas extranjeros un suplemento de 100 $ por persona',
   scheda: {
     documenti:
-      'Hacen falta el pasaporte electrónico válido durante toda la estancia (mejor al menos 6 meses) y la autorización ESTA para turismo de hasta 90 días, que solo debe solicitarse en el sitio oficial esta.cbp.dhs.gov al menos 72 horas antes de la salida: cuesta 40,27 $ y vale 2 años. Quien haya estado en Cuba, Irán, Irak, Siria y otros países indicados después de 2011 no puede usar el ESTA y debe pedir un visado. El carné de conducir italiano vale para conducir como turista; el permiso internacional es aconsejable y algunas empresas de alquiler lo piden.',
+      'Hacen falta el pasaporte electrónico válido durante toda la estancia (mejor al menos 6 meses) y la autorización ESTA para turismo de hasta 90 días, que solo debe solicitarse en el sitio oficial esta.cbp.dhs.gov al menos 72 horas antes de la salida: cuesta 40,27 $ y vale 2 años. Quien haya estado en Cuba, Irán, Irak, Siria y otros países indicados después de 2011 no puede usar el ESTA y debe pedir un visado. El carné de conducir europeo vale para conducir como turista; el permiso internacional (en España se tramita en la DGT) es aconsejable y algunas empresas de alquiler lo piden.',
     valuta: 'Dólar estadounidense (USD).',
     pagamenti:
       'Las tarjetas se usan en todas partes, incluso para importes mínimos. Para el alquiler del coche y la fianza del hotel hace falta una verdadera tarjeta de crédito a nombre del conductor. A los precios indicados se suman los impuestos sobre las ventas (en torno al 7-10 % según el condado) y, en el restaurante, la propina del 18-20 %; en los hoteles suele haber una resort fee o una tasa turística por noche.',
@@ -31,12 +31,12 @@ export const california: Paese = {
       'Muy alto. Un motel decente cuesta 120-200 $ por noche, un hotel en los parques o en San Francisco 250-450 $, una comida sencilla 20-30 $ con impuestos y propina, una cena 50-80 $. La gasolina es de las más caras de Estados Unidos, unos 4,8-5,8 $ el galón.',
     lingua: 'Inglés; el español está muy extendido, sobre todo en el sur.',
     elettricita: '120 V, 60 Hz, enchufes de tipo A y B: hace falta un adaptador, y los aparatos deben admitir los 120 V.',
-    fusoOrario: 'UTC-8 en invierno y UTC-7 con horario de verano: 9 horas menos que en Italia casi todo el año.',
+    fusoOrario: 'UTC-8 en invierno y UTC-7 con horario de verano: 9 horas menos que en la España peninsular casi todo el año.',
     clima:
       'Muy variado. La costa del norte es fresca y neblinosa incluso en verano, el sur suave y soleado; los desiertos son tórridos de mayo a septiembre y frescos en invierno, la Sierra Nevada está nevada de noviembre a mayo. Las lluvias caen sobre todo entre diciembre y marzo.',
     festivita:
       'Memorial Day (finales de mayo), el 4 de julio, Labor Day (principios de septiembre) y Thanksgiving (finales de noviembre) llenan parques y alojamientos; el verano y las vacaciones escolares son la temporada alta en los parques.',
-    emergenze: 'Número único 911. Hay Consulados Generales de Italia en San Francisco y en Los Ángeles.',
+    emergenze: 'Número único 911. Muchos países tienen consulado en San Francisco y en Los Ángeles: comprueba antes de salir dónde está el del tuyo.',
     primaDiPartire: {
       documento: 'Pasaporte electrónico válido durante toda la estancia.',
       visto: 'Sin visado hasta 90 días, pero hace falta la ESTA online al menos 72 horas antes (vale 2 años). Si has estado en Cuba desde el 12/1/2021, necesitas visado.',

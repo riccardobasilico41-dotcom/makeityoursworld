@@ -19,7 +19,7 @@ export const esperienzeUngheria: Esperienza[] = [
     cosaPortare: 'Swimsuit, non-slip slippers and a beach towel, to avoid the rental cost; a swim cap if you want to swim in the sports pool.',
     perChiEAdatta: 'Suitable for almost everyone; on weekend evenings (the so-called "Sparty", night parties with music and lights) the atmosphere changes completely and looks more like a party than a traditional bath: if you are after the calmer experience, check the calendar first.',
     giudizio: 'da-verificare',
-    alternative: ["The Gellért Baths, smaller and in Art Nouveau style, for a different atmosphere (see the dedicated page)"],
+    alternative: ["The Rudas Baths, on the Buda side, with their sixteenth-century Ottoman pool (the Gellért Baths are closed for restoration until 2028)"],
     tripSlugs: ['budapest-weekend'],
     imageAlt: 'The big outdoor pool of the Széchenyi Baths in Budapest, surrounded by yellow Neo-Baroque buildings',
     immagine: '/images/ungheria/terme-szechenyi.jpg',

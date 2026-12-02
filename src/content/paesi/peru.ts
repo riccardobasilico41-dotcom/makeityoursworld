@@ -17,7 +17,7 @@ export const peru: Paese = {
   durataConsigliata:
     '14-16 giorni per Cusco, Valle Sacra, Machu Picchu e Titicaca; 21 giorni o più per aggiungere l\'Amazzonia o un trek lungo come Choquequirao',
   budgetIndicativo:
-    'molto variabile: il paese in sé è economico, ma Machu Picchu costa caro per via del treno (70-500$ andata e ritorno secondo la classe) e i lodge amazzonici partono da 300-400$ per tre notti',
+    'molto variabile: il paese in sé è economico, ma Machu Picchu costa caro per via del treno (70-500$ a tratta secondo la classe) e i lodge amazzonici partono da 300-400$ per tre notti',
   stileViaggio: ['trekking', 'cultura inca', 'amazzonia', 'alta quota'],
   scheda: {
     documenti:

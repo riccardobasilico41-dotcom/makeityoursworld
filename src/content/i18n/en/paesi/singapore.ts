@@ -16,7 +16,7 @@ export const singapore: Paese = {
   stileViaggio: ['città', 'gastronomia', 'architettura', 'scalo lungo'],
   scheda: {
     documenti:
-      "Passport with at least 6 months of remaining validity. No visa for Italian citizens up to 90 days, but the **SG Arrival Card** is mandatory, a free digital declaration to be submitted within the three days before arrival on the official ICA portal or from the MyICA app. As with Malaysia, it's not a visa and doesn't replace one, but it's required of everyone: it must be filled out on the official site, not on those that charge for it. Those entering by land from Malaysia must fill it out anyway.",
+      "Passport with at least 6 months of remaining validity. No visa for EU, UK and US citizens for short stays (check the days allowed for your nationality: for Italians, up to 90), but the **SG Arrival Card** is mandatory, a free digital declaration to be submitted within the three days before arrival on the official ICA portal or from the MyICA app. As with Malaysia, it's not a visa and doesn't replace one, but it's required of everyone: it must be filled out on the official site, not on those that charge for it. Those entering by land from Malaysia must fill it out anyway.",
     valuta: "Singapore dollar (SGD). Brunei dollars circulate at par, a curiosity worth little in practice.",
     pagamenti:
       "It's one of the most cashless cities in the world: contactless cards and phone payments work everywhere, including the metro turnstiles, where you tap your own card without needing to buy a local one. Cash is needed almost only at a few stalls in the oldest hawker centers, where even that is disappearing.",
@@ -32,12 +32,12 @@ export const singapore: Paese = {
     lingua:
       "Four official languages: English, Mandarin, Malay and Tamil. English is the lingua franca and is spoken everywhere with an entirely local lilt, Singlish, which mixes the other three and uses final particles like \"lah.\" No language barrier.",
     elettricita: "230V, 50Hz, type G sockets, British three-pin rectangular: same adapter as Malaysia.",
-    fusoOrario: "UTC+8: 6 hours ahead of Italy during daylight saving time, 7 in winter.",
+    fusoOrario: "UTC+8: 6 hours ahead of Central European Time in summer, 7 in winter.",
     clima:
       "Equatorial and almost identical all year: around 31°C (88°F) by day, 25°C (77°F) at night, very high humidity and violent but brief downpours in any month. The northeast monsoon (November-January) brings the most persistent rains. The real variable factor is the haze from fires that arrives from Indonesia in some years between June and October and can greatly worsen air quality.",
     festivita:
       "The calendar reflects the four communities: Chinese New Year (January-February), which is the most deeply felt holiday and when Chinatown is transformed; Hari Raya Puasa at the end of Ramadan, with Geylang Serai lit up; Deepavali in Little India; Christmas, when Orchard Road fills with lights. At Chinese New Year many family-run places close for days, hawker centers included.",
-    emergenze: "Police 999, ambulance and fire department 995. The Italian Embassy is in Singapore.",
+    emergenze: "Police 999, ambulance and fire department 995. Foreign embassies are in the city.",
     primaDiPartire: {
       documento: 'Passport with at least 6 months\' validity from your arrival date.',
       visto: 'EU citizens: no visa for tourism up to 90 days. UK: stay set on arrival, usually 30 to 90 days. Everyone must file the free SG Arrival Card within 3 days before arrival.',

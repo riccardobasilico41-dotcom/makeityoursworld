@@ -39,7 +39,7 @@ In the evening we stayed in the center, but carefully: the restaurants on the sq
 **In practice:** the climb up the Old Town Hall tower has a separate ticket, about 350 CZK, plus about 100 CZK for the lift · the clock show lasts less than a minute and the square fills up a few minutes before the hour · Týn Church has limited opening hours, entrance through the arcades on the square side · for dinner, a hospoda a few blocks away, checking menu and prices before ordering.
 
 ### Day 2 — Charles Bridge, Malá Strana and Prague Castle
-We crossed **Charles Bridge** early in the morning, before 8, to avoid the bulk of the crowd. It's 516 Gothic meters, built starting in 1357 on the commission of Charles IV, with more than seventy Baroque statues (all copies: the originals are kept under cover in museums). The oldest and most venerated is that of **St. John of Nepomuk**, from 1683.
+We crossed **Charles Bridge** early in the morning, before 8, to avoid the bulk of the crowd. It's 516 Gothic meters, built starting in 1357 on the commission of Charles IV, with about thirty Baroque statues (all copies: the originals are kept under cover in museums). The oldest and most venerated is that of **St. John of Nepomuk**, from 1683.
 
 On the other side we entered **Malá Strana**, the Baroque district at the foot of the Castle: the Church of St. Nicholas with its green dome, the **John Lennon Wall**, covered in graffiti for decades, and **Kampa Island** on the Vltava, with its glimpses of the river.
 

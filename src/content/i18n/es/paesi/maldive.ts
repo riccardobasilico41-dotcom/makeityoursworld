@@ -14,7 +14,7 @@ export const maldive: Paese = {
     "80-150 € al día por persona en las islas locales, 200-400 € combinando isla local y resort, desde 400 € en adelante solo resort; vuelos intercontinentales excluidos",
   scheda: {
     documenti:
-      "Pasaporte con al menos 6 meses de validez. Visado turístico gratuito de 30 días a la llegada, con billete de vuelta, reserva de alojamiento y medios suficientes. La declaración en línea IMUGA (Traveller Declaration) es obligatoria en las 96 horas previas a la llegada y antes de la salida. Está prohibido importar alcohol, carne de cerdo, drogas, material pornográfico y objetos de culto destinados a la exhibición. Conviene consultar la ficha de Maldivas de Viaggiare Sicuri.",
+      "Pasaporte con al menos 6 meses de validez. Visado turístico gratuito de 30 días a la llegada, con billete de vuelta, reserva de alojamiento y medios suficientes. La declaración en línea IMUGA (Traveller Declaration) es obligatoria en las 96 horas previas a la llegada y antes de la salida. Está prohibido importar alcohol, carne de cerdo, drogas, material pornográfico y objetos de culto destinados a la exhibición. Conviene consultar la ficha de Maldivas en las recomendaciones de viaje del Ministerio de Asuntos Exteriores de tu país.",
     valuta:
       "Rufiyaa maldiva (MVR), unos 15,4 por un dólar. El dólar estadounidense se acepta en todas partes en el turismo, pero solo billetes en buen estado e impresos de 2013 en adelante.",
     pagamenti:
@@ -32,13 +32,13 @@ export const maldive: Paese = {
     lingua: 'Dhivehi; el inglés se habla en todas partes en el turismo.',
     elettricita: "230 V, 50 Hz, enchufes de tipo G (británicos) y a veces D: hace falta un adaptador.",
     fusoOrario:
-      "UTC+5: 3 horas más que en Italia con el horario de verano, 4 en invierno. Algunos resorts usan una «hora de la isla» adelantada una hora.",
+      "UTC+5: 3 horas más que en la España peninsular con el horario de verano, 4 en invierno. Algunos resorts usan una «hora de la isla» adelantada una hora.",
     clima:
       "Tropical, 27-31 °C todo el año, agua a 27-29 °C. Monzón del noreste (Iruvai, de diciembre a abril): seco, mar en calma, visibilidad excelente. Monzón del suroeste (Hulhangu, de mayo a noviembre): más viento, olas y lluvias a chaparrones, alternadas con días de sol, con el pico entre junio y julio.",
     festivita:
       "El viernes es el día festivo: tiendas cerradas a mediodía por la oración y sin ferris en los trayectos largos. Durante el Ramadán (en 2027 aproximadamente del 8 de febrero al 9 de marzo) en las islas locales muchos locales cierran de día. Fiesta de la independencia el 26 de julio.",
     emergenze:
-      "Policía 119, ambulancia 102, guardia costera 191. Italia no tiene embajada residente en Maldivas: es competente la Embajada de Italia en Colombo (Sri Lanka). Antes de salir conviene registrarse en Dove Siamo nel Mondo.",
+      "Policía 119, ambulancia 102, guardia costera 191. Pocos países tienen embajada residente en Maldivas: muchos la tienen en Colombo (Sri Lanka). Antes de salir conviene inscribirse en el registro de viajeros del Ministerio de Asuntos Exteriores de tu país (en España, el Registro de Viajeros).",
     primaDiPartire: {
       documento: 'Pasaporte electrónico. Maldivas pide 30 días de validez tras el regreso, pero por las escalas conviene que tenga al menos 6 meses.',
       visto: 'Visado turístico de 30 días a la llegada, prorrogable hasta 90; hace falta una reserva de alojamiento confirmada. Declaración IMUGA online gratuita en las 96 horas previas.',

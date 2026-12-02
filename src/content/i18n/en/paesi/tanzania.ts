@@ -21,21 +21,21 @@ export const tanzania: Paese = {
     connettivita:
       "Local SIM cards (Vodacom and Airtel are the most widespread networks) are sold at the airport and in town with your passport. Coverage is good in Arusha and Zanzibar, poor or missing in many parts of the parks: tented camps often have no signal.",
     salute:
-      "A yellow fever vaccination certificate is required only if you arrive from a country with risk of transmission, including layovers of more than 12 hours at an airport in those countries (for example Nairobi or Addis Ababa): flying from Italy with a layover in Europe or the Gulf you normally don't need one, but check based on your route. Malaria is present: decide on prophylaxis and repellents beforehand with a travel medicine clinic. Bottled water only.",
+      "A yellow fever vaccination certificate is required only if you arrive from a country with risk of transmission, including layovers of more than 12 hours at an airport in those countries (for example Nairobi or Addis Ababa): flying from Europe with a layover there or in the Gulf you normally don't need one, but check based on your route. Malaria is present: decide on prophylaxis and repellents beforehand with a travel medicine clinic. Bottled water only.",
     sicurezza:
-      "The northern tourist areas and Zanzibar can be visited with normal caution. Since 2019 plastic bags are banned in Tanzania, including in your luggage: better not to bring any. In Stone Town, a Muslim-majority town, away from the beaches you walk around with shoulders and knees covered. Before leaving, check the up-to-date page on viaggiaresicuri.it and register on Dove siamo nel mondo (for Italian citizens).",
+      "The northern tourist areas and Zanzibar can be visited with normal caution. Since 2019 plastic bags are banned in Tanzania, including in your luggage: better not to bring any. In Stone Town, a Muslim-majority town, away from the beaches you walk around with shoulders and knees covered. Before leaving, check your government's up-to-date travel advice (e.g. GOV.UK, travel.state.gov) and register your trip with its traveller registration service if it has one.",
     trasportiInterni:
       "For the northern circuit you fly into Kilimanjaro International Airport (JRO), between Arusha and Moshi; Arusha Airport (ARK) handles domestic flights and those to the airstrips in the parks. For Zanzibar there's the airport on Unguja (ZNZ), with direct flights from Arusha and Kilimanjaro, or the fast ferry from Dar es Salaam. In the parks you get around by 4x4 with a driver-guide: distances are long, and from Arusha to the central Serengeti takes a good part of a day on the road.",
     costoVita:
       "The safari costs more than the rest of the trip, mainly because of the daily park fees: in the Serengeti entry is about $83 per person in high season and $71 in low season, plus the overnight fee in camps; at Ngorongoro $70.80 per person every 24 hours plus $295 per vehicle to descend into the crater. Camping costs much less than lodges, and you feel the difference. In Zanzibar food and transport are cheap, beach resorts much less so.",
     lingua: "Swahili and English. In the parks, in hotels and with guides English is enough; a few words of Swahili (\"jambo\", \"asante\") always go down well.",
     elettricita: '230V, 50Hz, type G (British) and D sockets: you need a universal adapter.',
-    fusoOrario: 'UTC+3 all year: two hours ahead of Italy in winter, one hour during Italian daylight saving time.',
+    fusoOrario: 'UTC+3 all year: two hours ahead of Central European Time in winter, one hour during European summer time.',
     clima:
       "Tropical, tempered by altitude in the north: hot by day, cool at night and at dawn, and on the rim of Ngorongoro Crater it's properly cold. Dry season from June to October, the best for seeing wildlife; long rains from March to May and short rains between November and December. Zanzibar is hot and humid all year.",
     festivita:
       "Zanzibar is Muslim-majority: during Ramadan (roughly February 8 to March 9, 2027) many places in Stone Town close during the day and the pace slows down. Christmas, New Year and July-August are the peak safari season: the best lodges and camps need booking months ahead.",
-    emergenze: "Embassy of Italy in Dar es Salaam. In the parks your first point of contact is the safari operator: always keep their number and your health insurance's number with you.",
+    emergenze: "Foreign embassies are in Dar es Salaam. In the parks your first point of contact is the safari operator: always keep their number and your health insurance's number with you.",
     primaDiPartire: {
       documento: 'Passport valid for at least 6 months on arrival, with one blank page.',
       visto: 'Visa required: e-visa at visa.immigration.go.tz 10 days ahead, or on arrival. Since 1/10/2026 also 44 USD state insurance: NIC (mainland) or ZIC (Zanzibar).',

@@ -16,15 +16,15 @@ export const repubblicaCeca: Paese = {
   stileViaggio: ['città', 'storia', 'architettura', 'gastronomia'],
   scheda: {
     documenti:
-      "The Czech Republic is in the European Union and the Schengen Area: Italian citizens only need an electronic ID card (CIE) or a passport, with no formalities for tourist stays under three months.",
+      "The Czech Republic is in the European Union and the Schengen Area: EU citizens only need a national ID card or a passport, with no formalities for tourist stays under three months; UK and US citizens need a passport and can stay up to 90 days in any 180 without a visa.",
     valuta:
       "Czech koruna (CZK), not the euro. It's the most common surprise for those who assume \"European Union\" means euro: the Czech Republic is not in the eurozone and has no set date to join, so you pay in koruna everywhere. Some tourist venues around Old Town Square display prices \"converted\" to euros at an often unfavorable rate: better to always pay in CZK.",
     pagamenti:
       "On digital payments the country is very advanced: card and contactless work almost everywhere, trams and metro included. Cash remains useful in the more traditional venues and for tips. Watch out for the flashier currency exchange offices around Wenceslas Square and in the historic center: they often apply hidden fees or buy and sell rates that are very far apart. Better to withdraw koruna from a bank ATM, or use an exchange office with a clear rate board, a bit off the most touristy axis.",
     connettivita:
-      "With an Italian SIM, EU roaming is included in normal plans, with no need for a local SIM. 4G and 5G coverage is good throughout the city.",
+      "With an EU SIM, roaming is included in normal plans, with no need for a local SIM; from outside the EU, check your operator's rates. 4G and 5G coverage is good throughout the city.",
     salute:
-      "The European Health Insurance Card (TEAM) is valid. No vaccinations required. Tap water in Prague is safe to drink.",
+      "The European Health Insurance Card (EHIC; GHIC for UK residents) is valid. No vaccinations required. Tap water in Prague is safe to drink.",
     sicurezza:
       "By European standards Prague is a safe city, and violent crime against tourists is very rare. The real risk is petty theft and tourist-area scams: **pickpocketing concentrated on tram 22** (the line that goes up toward the Castle, often taken by tourists) and in crowded metro cars, with the classic technique of distraction in pairs; **restaurants around Old Town Square and Karlova street** that apply inflated bills, menus without prices, unrequested but charged \"welcome drinks,\" or bread and appetizers left on the table and billed as if ordered; occasional **fake police officers** who stop tourists for an alleged ticket or passport check, asking them to pay a fine in cash on the spot (a real officer on the street never asks for money). The practical rule is simple: always check menu and prices before ordering, ask for confirmation if something arrives at the table that you didn't order, and ask anyone who says they're a police officer to show their ID.",
     trasportiInterni:
@@ -32,13 +32,13 @@ export const repubblicaCeca: Paese = {
     costoVita:
       "Outside the most touristy areas it's low by Western European standards: a half-liter of draft beer in a neighborhood pub costs roughly 55-80 CZK, versus 100-150 CZK (or more) in venues on Old Town Square; a regular meal outside the tourist center costs around €10-15 per person.",
     lingua: "Czech. English is widely spoken in the old town, in hotels and among younger people; less so in outlying neighborhoods and among older generations. A few words of Czech (dobrý den, děkuji) are always appreciated.",
-    elettricita: "230V, 50Hz, type C and E sockets: Italian two-pin plugs fit without problems, three-pin grounded ones may require an adapter.",
-    fusoOrario: "UTC+1 (CET), the same time zone as Italy all year round, daylight saving time included: no time difference.",
+    elettricita: "230V, 50Hz, type C and E sockets: European two-pin plugs fit without problems, three-pin grounded ones may require an adapter.",
+    fusoOrario: "UTC+1 (CET), UTC+2 in summer: Central European Time, one hour ahead of the UK.",
     clima:
       "Continental. From December to February winters are cold and at times snowy, with temperatures often below freezing; from June to August summers are hot, and July and August are also the peak of tourist crowding. Spring and autumn are the most balanced seasons: fewer crowds and weather that lets you walk all day.",
     festivita:
       "In December Old Town Square and Wenceslas Square host two of the best-known Christmas markets in Central Europe, with the crowds that come with them in the evening. October 28 (Independence Day) and July 6 (Jan Hus Day) are among the most deeply felt national holidays.",
-    emergenze: "Single European emergency number 112. The Italian Embassy is in Prague.",
+    emergenze: "Single European emergency number 112. Foreign embassies are in Prague.",
     primaDiPartire: {
       documento: 'EU citizens: valid passport or national ID card. UK and US: passport issued less than 10 years ago and valid 3 months beyond your departure from Schengen.',
       visto: 'No visa for EU citizens. UK and US: 90 days in any 180 visa-free, EES on first entry, ETIAS not yet live. Register your address with police within 3 days (hotels do it).',

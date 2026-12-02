@@ -18,7 +18,7 @@ De la noche del Adam's Peak recuerdo sobre todo el esfuerzo compartido: salir en
 - **Documentos/visado:** visado electrónico ETA obligatorio, solicitud online en
   eta.gov.lk, expedido en unas 24 h. *Actualización: en el momento de este
   viaje costaba unos 70 € por persona, pero desde el 25 de mayo de 2026 la ETA es gratuita
-  para los titulares de pasaporte italiano. Las condiciones cambian: conviene
+  para los titulares de pasaporte italiano (y de otros países de una lista). Las condiciones cambian: conviene
   comprobarlas siempre antes de partir.*
 - **Presupuesto:** caja común de salida recomendada 250 € por persona (basta
   incluso con actividades extra), más una media de otros 200 € por persona durante el

@@ -9,7 +9,7 @@ export const croaziaItinerarioMeta: TripMeta = {
     "Rental car from Zagreb to Split (Plitvice, Zadar, Krka, Šibenik, Trogir) with return in Split; catamarans Split-Hvar-Korčula-Dubrovnik; bus and taxi in Dubrovnik; day trip by car or bus to Ston.",
   stile: ['sea', 'islands', 'nature', 'historic towns', 'europe'],
   adattoA: [
-    "those leaving from Italy who want a trip close to home, with the euro and an ID card",
+    "Europeans who want a trip close to home, with the euro and, for EU citizens, just an ID card",
     "those who want to combine inland lakes and waterfalls, Roman and Venetian towns, and islands",
     "those who can travel between late May and June or in September, avoiding the July-August peak",
     "those who prefer to leave the car on the mainland and move by catamaran between the islands",

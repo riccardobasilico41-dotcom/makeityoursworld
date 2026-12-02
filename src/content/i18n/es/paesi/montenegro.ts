@@ -14,30 +14,30 @@ export const montenegro: Paese = {
     '50-70 € al día por persona en gama económica, 90-140 € en gama media, desde 200 € en los resorts; vuelos excluidos',
   scheda: {
     documenti:
-      'Para los ciudadanos italianos basta el pasaporte para estancias turísticas de hasta 90 días; con el documento de identidad electrónico (CIE) la estancia se limita a 30 días. Montenegro no está en la Unión Europea ni en el espacio Schengen: en la frontera con Croacia se pasa el control biométrico EES. Los alojamientos registran a los huéspedes ante las autoridades. Antes de salir conviene consultar la ficha de Montenegro de Viaggiare Sicuri.',
+      'Para los ciudadanos de la UE basta el pasaporte para estancias turísticas de hasta 90 días; con el documento de identidad la estancia se limita a 30 días (así es para los italianos: comprueba las reglas para tu nacionalidad). Montenegro no está en la Unión Europea ni en el espacio Schengen: en la frontera con Croacia hay control de documentos, más el registro biométrico EES para quien no es ciudadano de la UE. Los alojamientos registran a los huéspedes ante las autoridades. Antes de salir conviene consultar la ficha de Montenegro en las recomendaciones de viaje del Ministerio de Asuntos Exteriores de tu país.',
     valuta: 'Euro, adoptado unilateralmente aunque no forma parte de la eurozona.',
     pagamenti:
       'Tarjetas aceptadas en hoteles, restaurantes y supermercados de las ciudades; efectivo para aparcamientos, murallas de Kotor, barcas, parques nacionales y trattorie de montaña. Tasa turística de aproximadamente 1-1,5 € por persona y noche.',
     connettivita:
-      'El roaming europeo a tarifa nacional no se aplica: con las SIM italianas los datos pueden costar mucho. SIM turísticas One, Crnogorski Telekom y m:tel en el aeropuerto y en los quioscos, o eSIM. Buena cobertura en la costa y en las ciudades, escasa en algunas zonas del Durmitor y en el cañón del Tara.',
+      'El roaming europeo a tarifa nacional no se aplica: con las SIM de la UE los datos pueden costar mucho. SIM turísticas One, Crnogorski Telekom y m:tel en el aeropuerto y en los quioscos, o eSIM. Buena cobertura en la costa y en las ciudades, escasa en algunas zonas del Durmitor y en el cañón del Tara.',
     salute:
-      'Ninguna vacuna requerida. La tarjeta sanitaria europea no es válida; existe un convenio sanitario bilateral con Italia, pero conviene en cualquier caso un seguro de viaje. Garrapatas en los prados de montaña; sol fuerte en verano.',
+      'Ninguna vacuna requerida. La tarjeta sanitaria europea no es válida; algunos países (Italia, por ejemplo) tienen un convenio sanitario bilateral, pero conviene en cualquier caso un seguro de viaje. Garrapatas en los prados de montaña; sol fuerte en verano.',
     sicurezza:
       'País seguro para los turistas. Pequeños hurtos en las localidades concurridas de la costa en verano; el riesgo principal es conducir por carreteras de montaña estrechas, con adelantamientos arriesgados y altas velocidades de los locales.',
     trasportiInterni:
-      'Coche de alquiler desde Tivat o Podgorica (30-60 € al día en verano), con las luces encendidas de día, límite de alcohol de 0,3 g/l y controles frecuentes. Para salir del país hacen falta autorización escrita de la empresa de alquiler y carta verde. Ferri Kamenari-Lepetane en la bahía, unos 5 € por el coche, de día y de noche. Autobuses entre las ciudades principales, tren Bar-Podgorica-norte. Ferris nocturnos Bari-Bar desde Italia.',
+      'Coche de alquiler desde Tivat o Podgorica (30-60 € al día en verano), con las luces encendidas de día, límite de alcohol de 0,3 g/l y controles frecuentes. Para salir del país hacen falta autorización escrita de la empresa de alquiler y carta verde. Ferri Kamenari-Lepetane en la bahía, unos 5 € por el coche, de día y de noche. Autobuses entre las ciudades principales, tren Bar-Podgorica-norte. Ferris nocturnos Bari-Bar desde Italia en algunas temporadas.',
     costoVita:
       'Más económico que Croacia e Italia, pero con precios altos en la costa en julio-agosto. Una comida en una konoba 15-30 €, una doble 40-150 € según la gama.',
     lingua:
       'Montenegrino, muy cercano al serbio, al croata y al bosnio, escrito en alfabeto latino y cirílico. El inglés se habla en el sector turístico, el italiano se oye a menudo en la costa.',
-    elettricita: '230V, 50Hz, enchufes de tipo C y F, compatibles con las clavijas italianas.',
-    fusoOrario: 'El mismo que Italia (UTC+1, UTC+2 con el horario de verano).',
+    elettricita: '230V, 50Hz, enchufes de tipo C y F, compatibles con las clavijas españolas y europeas.',
+    fusoOrario: 'El mismo que la España peninsular (UTC+1, UTC+2 con el horario de verano).',
     clima:
       'Mediterráneo en la costa, con veranos calurosos y secos e inviernos suaves pero muy lluviosos; continental y de montaña en el interior, con veranos frescos en el Durmitor y nieve de noviembre a abril. Podgorica en julio y agosto supera a menudo los 35-40 °C.',
     festivita:
       'Fiesta de la independencia el 21-22 de mayo y fiesta de la condición de Estado el 13 de julio. Pascua y Navidad ortodoxas (la Navidad se celebra el 7 de enero). La peregrinación a Ostrog está muy concurrida a mediados de mayo, por la fiesta de San Basilio.',
     emergenze:
-      'Policía 122, ambulancia 124, bomberos 123, número único europeo 112. Embajada de Italia en Podgorica.',
+      'Policía 122, ambulancia 124, bomberos 123, número único europeo 112. Las embajadas están en Podgorica: localiza antes de salir la de tu país.',
     primaDiPartire: {
       documento: 'Ciudadanos UE: mejor pasaporte; con DNI la estancia puede limitarse a 30 días. Reino Unido y EE. UU.: pasaporte de menos de 10 años y válido 3 meses tras la salida.',
       visto: 'Sin visado hasta 90 días; no es UE ni Schengen. Registro en 24 horas: en el hotel lo hacen ellos, en casas particulares tú. Reino Unido: 90 días cada 180.',

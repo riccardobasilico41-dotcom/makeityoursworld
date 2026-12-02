@@ -22,7 +22,7 @@ export const coreaDelSudItinerarioMeta: TripMeta = {
     "The DMZ requires your original passport: no copy is accepted at the checkpoint",
     "The haenyeo don't go out on a schedule: they depend on tides, season and the biological closure, and the only predictable outings are the organized demonstrations",
     "Several things have limited capacity and must be booked: the Secret Garden of Changdeokgung, the summit trails of Hallasan, the templestay",
-    "Renting a car on Jeju requires an international driving permit, to be obtained in Italy before leaving",
+    "Renting a car on Jeju requires an International Driving Permit, issued in your home country before leaving",
   ],
   budgetTotale: undefined,
   viaggioInBreve: {

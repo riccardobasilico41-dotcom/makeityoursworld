@@ -14,7 +14,7 @@ export const guatemala: Paese = {
     'entre los países más baratos de la región: hostales y comedores por pocos euros, shuttles turísticos entre las paradas principales sobre los 15-30 € por trayecto, trekking al Acatenango sobre los 60-120 €',
   scheda: {
     documenti:
-      'Pasaporte con al menos 6 meses de validez restante desde la entrada. Para los ciudadanos italianos y de la UE no hace falta visado para estancias turísticas de hasta 90 días. La vacuna contra la fiebre amarilla es obligatoria solo para quien llega de un país con riesgo de transmisión.',
+      'Pasaporte con al menos 6 meses de validez restante desde la entrada. Para los ciudadanos de la UE no hace falta visado para estancias turísticas de hasta 90 días. La vacuna contra la fiebre amarilla es obligatoria solo para quien llega de un país con riesgo de transmisión.',
     valuta:
       'Quetzal guatemalteco (GTQ), aproximadamente 1 € = 8-9 GTQ. Atención a una norma poco conocida: no se pueden llevar al país más de 10.000 dólares USA (o el equivalente) en efectivo, y quien la incumple se expone a penas severas.',
     pagamenti:
@@ -30,14 +30,14 @@ export const guatemala: Paese = {
     costoVita:
       'Entre los países más baratos de Centroamérica: una cama en un hostal y las comidas en los comedores cuestan pocos euros, los shuttles entre las paradas principales sobre los 15-30 € por trayecto.',
     lingua: "Español, junto a más de veinte lenguas mayas todavía vivas (k'iche', kaqchikel, q'eqchi', tz'utujil y otras). El inglés está extendido solo en los contextos turísticos.",
-    elettricita: '120V, 60Hz, enchufes de tipo A y B (estándar norteamericano): hace falta un adaptador desde Italia.',
-    fusoOrario: 'UTC-6 todo el año, sin horario de verano: 7 horas menos que en Italia con el horario de verano, 8 en invierno.',
+    elettricita: '120V, 60Hz, enchufes de tipo A y B (estándar norteamericano): hace falta un adaptador para las clavijas europeas.',
+    fusoOrario: 'UTC-6 todo el año, sin horario de verano: 7 horas menos que en la España peninsular, 8 cuando en Europa rige el horario de verano.',
     clima:
       'La estación seca, de noviembre a abril, es la mejor para viajar; de mayo a octubre llueve casi cada tarde, los caminos de montaña son más difíciles y en Semuc Champey el agua es menos limpia. El clima cambia mucho con la altitud: Antigua y Atitlán son frescas por la noche, el Petén es cálido y húmedo todo el año.',
     festivita:
       'La Semana Santa de Antigua, con las alfombras de serrín y las procesiones, es de las más célebres de América Latina: preciosa, pero con precios y multitudes mucho más altos. El 1 de noviembre, en Sumpango y Santiago Sacatepéquez, se celebra la fiesta de los barriletes gigantes por el Día de Todos los Santos.',
     emergenze:
-      'Números útiles: 110 para la policía nacional, 1500 para la policía turística (Asistur), 122/123 para bomberos y ambulancia. La Embajada de Italia está en Ciudad de Guatemala.',
+      'Números útiles: 110 para la policía nacional, 1500 para la policía turística (Asistur), 122/123 para bomberos y ambulancia. La mayoría de las embajadas están en Ciudad de Guatemala: localiza antes de salir la de tu país.',
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez a la entrada.',
       visto: 'Sin visado por turismo hasta 90 días, que cuentan en total también para El Salvador, Honduras y Nicaragua. Antes de entrar y salir se rellena una declaración online.',

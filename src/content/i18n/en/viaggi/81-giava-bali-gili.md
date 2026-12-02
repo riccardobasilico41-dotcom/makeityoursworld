@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-This is the stretch of Indonesia I covered in the first half of the long trip, from Yogyakarta to the Gilis. Here it's squeezed into two weeks, which is about all the time most people flying from Italy have.
+This is the stretch of Indonesia I covered in the first half of the long trip, from Yogyakarta to the Gilis. Here it's squeezed into two weeks, which is about all the time most people flying from Europe have.
 
 If I keep going back to Indonesia, the credit goes to the people even before the places: the smiles, just like in Thailand.
 
@@ -25,14 +25,14 @@ I do Bali away from the south. I sleep inland, in Munduk and Ubud, and only head
 - **Getting around:** domestic flight to reach Yogyakarta, train to Probolinggo, minivan and jeep for Bromo, Ketapang-Gilimanuk ferry, private driver or scooter in Bali, fast boat to the Gilis. In Yogyakarta and Bali, Grab and Gojek are very handy. There are no motor vehicles on the Gilis.
 - **Scooter or driver:** a scooter costs about IDR 60,000-100,000 a day, but only ride one if you already have real experience, because traffic is dense and the roads are narrow. A private driver costs more (roughly 300,000-600,000 IDR per leg) and takes all the worry away.
 - **Health:** no vaccinations required. Hepatitis A and B and typhoid are recommended, to be discussed with a travel doctor. Always drink bottled water.
-- **Electricity:** 230V, type C and F sockets: Italian plugs fit.
+- **Electricity:** 230V, type C and F sockets: standard European plugs fit.
 - **Nyepi:** the Balinese New Year (March, date varies) shuts the island down for 24 hours and closes the airport. If it falls on your dates, the Bali block has to be moved.
 - **From the airport to the centre:** you land at **Jakarta Soekarno-Hatta (CGK)** and connect to the domestic flight: the free Skytrain links the terminals, but with immigration you need a generous margin. **Yogyakarta (YIA)** is on the coast, about 45 km from the city: **KA Bandara train** to Tugu station, about 40 minutes, about IDR 20,000 (about 50,000 for the faster YIA Xpress), ticket at the station or in the Access by KAI or C-Access apps; **DAMRI** bus about IDR 80,000; Grab, Gojek or taxi about IDR 250,000-350,000, over an hour. **Bali (DPS)**, where the trip ends: fixed-price taxi from the official desk, about IDR 150,000-250,000 to Kuta and 300,000-450,000 to Ubud; Grab and Gojek cost less, but only from the pickup point shown in the app · ignore drivers touting at the exit.
 
 ## Itinerario giorno per giorno
 
 ### Day 1 — Arrival in Jakarta and flight to Yogyakarta
-From Italy you usually land in Jakarta. From there a domestic flight of just under an hour and a half takes you to **Yogyakarta**, the cultural heart of Java. Book the connection with a few hours' margin, because delays on the long-haul flight and immigration queues at Soekarno-Hatta are common. Yogyakarta's airport (**YIA**) is far from the city, on the west coast: the airport train reaches the central **Tugu** station in about 40 minutes, while Grab and taxis take an hour or a little more, depending on traffic.
+From Europe you usually land in Jakarta. From there a domestic flight of just under an hour and a half takes you to **Yogyakarta**, the cultural heart of Java. Book the connection with a few hours' margin, because delays on the long-haul flight and immigration queues at Soekarno-Hatta are common. Yogyakarta's airport (**YIA**) is far from the city, on the west coast: the airport train reaches the central **Tugu** station in about 40 minutes, while Grab and taxis take an hour or a little more, depending on traffic.
 
 The most convenient base is the **Prawirotaman** area: quieter than Malioboro, but close to everything. It's full of guesthouses, small hotels with pools and cafés, and almost all the temple transfers leave from here. The first day is just for arriving and, if you haven't already, booking your ticket to climb Borobudur. At the same time, it's worth arranging a car and driver for the next day, which starts while it's still dark. *The six-hour jet lag hits hard: better an early dinner nearby and no plans for the evening.*
 

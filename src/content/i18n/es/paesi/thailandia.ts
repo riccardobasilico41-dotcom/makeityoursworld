@@ -12,10 +12,10 @@ export const thailandia: Paese = {
   budgetIndicativo: "variable según la zona y la temporada",
   scheda: {
     documenti:
-      "Pasaporte con al menos 6 meses de validez restante. Un cambio reciente: desde el 15 de septiembre de 2026 la exención de visado para los ciudadanos italianos ha vuelto a 30 días por entrada, tras el periodo en que se había ampliado a 60. Es obligatoria también la Thailand Digital Arrival Card (TDAC), que hay que rellenar online en las 72 horas previas a la llegada y mostrar en la frontera. Pueden pedir la prueba de fondos: 20.000 THB por persona, 40.000 por núcleo familiar.",
+      "Pasaporte con al menos 6 meses de validez restante. Un cambio reciente: desde el 15 de septiembre de 2026 la exención de visado para los ciudadanos de la UE ha vuelto a 30 días por entrada, tras el periodo en que se había ampliado a 60. Es obligatoria también la Thailand Digital Arrival Card (TDAC), que hay que rellenar online en las 72 horas previas a la llegada y mostrar en la frontera. Pueden pedir la prueba de fondos: 20.000 THB por persona, 40.000 por núcleo familiar.",
     valuta: "Baht tailandés (THB), aproximadamente 1 € = 35-40 THB.",
     pagamenti:
-      "Los cajeros están por todas partes, pero casi todos los bancos tailandeses aplican una comisión fija de unos 220 THB (6 € aprox.) por cada retirada con tarjeta extranjera: conviene sacar dinero pocas veces y por importes elevados. Los 7-Eleven, abiertos las 24 horas y por todas partes, sirven para casi todo, pero por ley después de las 22:00 no venden alcohol.",
+      "Los cajeros están por todas partes, pero casi todos los bancos tailandeses aplican una comisión fija de unos 220 THB (6 € aprox.) por cada retirada con tarjeta extranjera: conviene sacar dinero pocas veces y por importes elevados. Los 7-Eleven, abiertos las 24 horas y por todas partes, sirven para casi todo, pero por ley el alcohol solo se vende de 11 a 14 y de 17 a medianoche.",
     connettivita:
       "Tres operadores principales: AIS, Dtac y True Move, con puestos en los aeropuertos internacionales. La SIM debe registrarse a nombre de una persona física, así que hace falta el pasaporte. Cobertura excelente en todas partes, islas incluidas.",
     salute:
@@ -26,13 +26,13 @@ export const thailandia: Paese = {
       "Vuelos internos económicos y frecuentes (Bangkok tiene dos aeropuertos, Suvarnabhumi/BKK y Don Mueang/DMK, y los vuelos de bajo coste usan a menudo el segundo: ojo con cuál), trenes nocturnos, autobuses de larga distancia y ferris a las islas. En la ciudad Grab es el estándar para taxis y mototaxis. Por ley un grupo organizado debe ir acompañado por un guía local autorizado.",
     costoVita: "Muy económico en alojamientos y comida callejera, con costes que suben bastante en las islas más turísticas en temporada alta.",
     lingua: "Tailandés; inglés extendido en las zonas turísticas, mucho menos en las áreas rurales. La app Line se usa más que WhatsApp para comunicarse con operadores y guías locales.",
-    elettricita: "220 V, 50 Hz, enchufes híbridos que aceptan clavijas de tipo A, B y C: las clavijas italianas planas de dos polos entran casi siempre sin adaptador.",
-    fusoOrario: "UTC+7: 5 horas por delante de Italia en horario de verano, 6 en invierno.",
+    elettricita: "220 V, 50 Hz, enchufes híbridos que aceptan clavijas de tipo A, B y C: las clavijas europeas de dos polos entran casi siempre sin adaptador.",
+    fusoOrario: "UTC+7: 5 horas por delante de la España peninsular en horario de verano, 6 en invierno.",
     clima:
       "Las dos costas tienen estaciones desfasadas, y es lo primero que hay que saber antes de elegir adónde ir: el mar de Andamán (Phuket, Krabi, Phi Phi, Similan) está en su mejor momento entre noviembre y abril, mientras que el golfo de Tailandia (Samui, Phangan, Tao) rinde entre enero-abril y julio-septiembre. En la práctica, cuando llueve en una costa a menudo la otra está al sol. El parque marino de las Similan cierra de mediados de mayo a mediados de octubre.",
     festivita:
       "Songkran, el Año Nuevo tailandés (13-15 de abril), convierte el país en una gran batalla de agua: precioso pero caótico, con muchos servicios cerrados. Loi Krathong (noviembre, fecha variable) es la fiesta de las linternas y de las cestas sobre el agua. El Full Moon Party de Koh Phangan sigue en cambio el calendario lunar, con fechas publicadas con un año de antelación.",
-    emergenze: "Policía 191, policía turística 1155 (habla inglés), ambulancia 1669. La Embajada de Italia está en Bangkok.",
+    emergenze: "Policía 191, policía turística 1155 (habla inglés), ambulancia 1669. La mayoría de las embajadas están en Bangkok: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez desde la entrada, en buen estado y con dos páginas libres: uno dañado puede suponer la denegación de entrada.',
       visto: 'Sin visado para turismo hasta 30 días (desde el 15 de septiembre de 2026), prorrogables 30 más allí. Hace falta billete de salida y la TDAC online 72 horas antes.',

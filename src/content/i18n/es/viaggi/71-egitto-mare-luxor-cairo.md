@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-Es el viaje a Egipto que más sentido tiene para quien tiene dos semanas de vacaciones como máximo y quiere juntar tres cosas: las pirámides, los templos de Luxor y unos días de mar de verdad. El orden importa. Se empieza por El Cairo, que es la parte más cansada, se baja a Luxor en avión para los dos días más densos de arqueología, y se termina en el mar Rojo, que hace de descompresión antes del vuelo de regreso. A la vuelta no se regresa a El Cairo: desde Hurghada y Marsa Alam hay vuelos directos a Italia.
+Es el viaje a Egipto que más sentido tiene para quien tiene dos semanas de vacaciones como máximo y quiere juntar tres cosas: las pirámides, los templos de Luxor y unos días de mar de verdad. El orden importa. Se empieza por El Cairo, que es la parte más cansada, se baja a Luxor en avión para los dos días más densos de arqueología, y se termina en el mar Rojo, que hace de descompresión antes del vuelo de regreso. A la vuelta no se regresa a El Cairo: desde Hurghada y Marsa Alam hay vuelos directos a Europa.
 
 La elección del mar es la pregunta que llega primero, y se explica por extenso en la Scheda pratica. En resumen: este itinerario está escrito sobre **Marsa Alam**, que tiene el arrecife de coral más bonito al que se llega desde la orilla y una carretera directa desde Luxor; **Hurghada** es la alternativa más cómoda y económica; **Sharm el-Sheikh** solo funciona para quien está dispuesto a un vuelo más, porque del Sinaí a Luxor no se va en coche en tiempos humanos.
 
@@ -18,8 +18,8 @@ Es adecuado para quien viaja por primera vez a Egipto, para parejas y para famil
 ## Scheda pratica
 
 ### Qué mar: Marsa Alam, Hurghada o Sharm
-- **Marsa Alam (elección de este itinerario).** Resorts repartidos a lo largo de 100 km de costa, casi todos con arrecife delante y embarcadero para entrar en el agua. Abu Dabbab para las tortugas y el dugongo, Dolphin House para los delfines, Elphinstone para los tiburones. Desde Luxor unas 4-4,5 horas de carretera pasando por Edfu. En contra: está aislada, fuera del resort hay poco, y los vuelos directos desde Italia son sobre todo chárteres de temporada.
-- **Hurghada.** La opción más práctica: aeropuerto con muchos vuelos desde Italia, carretera de unas 4 horas desde Luxor, precios más bajos, vida nocturna en El Gouna y en la ciudad. En contra: el arrecife desde la orilla es menos bonito y para un snorkel serio se va casi siempre en barco, a las islas Giftun.
+- **Marsa Alam (elección de este itinerario).** Resorts repartidos a lo largo de 100 km de costa, casi todos con arrecife delante y embarcadero para entrar en el agua. Abu Dabbab para las tortugas y el dugongo, Dolphin House para los delfines, Elphinstone para los tiburones. Desde Luxor unas 4-4,5 horas de carretera pasando por Edfu. En contra: está aislada, fuera del resort hay poco, y los vuelos directos desde Europa son sobre todo chárteres de temporada.
+- **Hurghada.** La opción más práctica: aeropuerto con muchos vuelos desde Europa, carretera de unas 4 horas desde Luxor, precios más bajos, vida nocturna en El Gouna y en la ciudad. En contra: el arrecife desde la orilla es menos bonito y para un snorkel serio se va casi siempre en barco, a las islas Giftun.
 - **Sharm el-Sheikh.** Ras Mohammed y Tirán siguen entre las inmersiones más famosas del mar Rojo, y Dahab está a una hora. En contra: está en el Sinaí, y para Luxor hace falta un vuelo, normalmente con escala en El Cairo. Solo tiene sentido invirtiendo el recorrido (El Cairo, Luxor en avión, vuelta a El Cairo, vuelo a Sharm) y contando con un día más de traslados.
 
 ### Cuándo ir, mes por mes
@@ -49,7 +49,7 @@ Los precios para turistas extranjeros han subido varias veces desde 2024 y cambi
 - **El Cairo-Luxor:** vuelo de EgyptAir de una hora, aproximadamente 60-120 € si se reserva con tiempo. Como alternativa, el tren nocturno con camarotes cama de Abela Trains (abelatrains.com), desde las estaciones Cairo Upper Egypt (Bashtil) o Guiza: unas 10-11 horas, 110-125 $ por persona en camarote doble compartido, 150-170 $ en solitario, cena y desayuno incluidos.
 - **Luxor-Marsa Alam:** coche con conductor privado, 4-4,5 horas, aproximadamente 100-150 $ por vehículo; a Hurghada 4 horas y 70-120 $. Existen también los autobuses Go Bus a Hurghada, más económicos pero menos flexibles.
 - **Dentro de Luxor:** a pie y en Uber en la orilla este, coche con conductor para el día en la orilla oeste (25-40 $).
-- **Regreso:** vuelo directo desde Marsa Alam o desde Hurghada a Italia, o bien vuelo interno a El Cairo para quien tiene un billete de ida y vuelta.
+- **Regreso:** vuelo directo desde Marsa Alam o desde Hurghada a Europa, o bien vuelo interno a El Cairo para quien tiene un billete de ida y vuelta.
 
 ### Seguridad y estafas comunes
 El riesgo concreto no es la delincuencia sino la insistencia comercial, que en Guiza y en Luxor es la más fuerte del país.
@@ -61,7 +61,7 @@ El riesgo concreto no es la delincuencia sino la insistencia comercial, que en G
 - **Guardianes en las tumbas:** ofrecen dejar hacer una foto prohibida o enseñar un rincón cerrado, luego piden propina, a veces amenazando con la multa.
 - **Taxis sin taxímetro y calesas en Luxor:** precio acordado antes, en libras egipcias, para todo el grupo. Uber resuelve el problema en la ciudad.
 - **Drones:** prohibidos sin autorización, se confiscan en la aduana a la llegada.
-- **Carreteras de noche:** Viaggiare Sicuri recomienda no viajar en coche ni en autocar de noche y usar solo conductores y operadores autorizados; pide también no fotografiar militares, policía ni instalaciones de seguridad y no acercarse a manifestaciones.
+- **Carreteras de noche:** las recomendaciones de viaje oficiales recomiendan no viajar en coche ni en autocar de noche y usar solo conductores y operadores autorizados; pide también no fotografiar militares, policía ni instalaciones de seguridad y no acercarse a manifestaciones.
 
 ## Itinerario giorno per giorno
 
@@ -168,7 +168,7 @@ Para Wadi el Gemal se sale temprano: **Sharm el Luli** está a unos sesenta kil�
 ### Día 11 — Regreso
 Traslado al aeropuerto de **Marsa Alam** (o de Hurghada) y vuelo directo a Italia. En el control de seguridad de salida te hacen confiscar conchas, corales y arena: está prohibido llevárselos, incluso en pequeñas cantidades.
 
-El **aeropuerto de Marsa Alam** está a unos 60 km al norte de la ciudad, cerca de Port Ghalib: desde los hoteles más al sur hay que contar una hora o más de traslado, que se acuerda con el hotel la noche anterior. Quien vuela desde Hurghada debe calcular unas tres horas y media de carretera por la costa. Los horarios de los vuelos directos a Italia cambian con la temporada y la compañía, y las habitaciones suelen dejarse antes del mediodía. *Con un vuelo de noche conviene pedir un late check-out o una habitación de día para ducharse después del último baño.*
+El **aeropuerto de Marsa Alam** está a unos 60 km al norte de la ciudad, cerca de Port Ghalib: desde los hoteles más al sur hay que contar una hora o más de traslado, que se acuerda con el hotel la noche anterior. Quien vuela desde Hurghada debe calcular unas tres horas y media de carretera por la costa. Los horarios de los vuelos directos a Europa cambian con la temporada y la compañía, y las habitaciones suelen dejarse antes del mediodía. *Con un vuelo de noche conviene pedir un late check-out o una habitación de día para ducharse después del último baño.*
 
 **En la práctica**
 - Llegar al aeropuerto 3 horas antes: los controles son dobles, a la entrada y en la puerta de embarque

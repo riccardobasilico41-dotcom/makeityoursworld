@@ -30,14 +30,14 @@ export const indonesia: Paese = {
     costoVita:
       "Entre los destinos más baratos del sudeste asiático en alojamiento y comida, con la excepción de Raja Ampat, donde la logística y el permiso del parque marino suben bastante la cuenta.",
     lingua: "Bahasa indonesio, acompañado de cientos de lenguas locales. El inglés está extendido en Bali y en los contextos turísticos, mucho menos en otros sitios.",
-    elettricita: "230 V, 50 Hz, enchufes de tipo C y F: son los mismos que en Italia, así que no hace falta adaptador. Es uno de los pocos destinos donde ocurre.",
+    elettricita: "230 V, 50 Hz, enchufes de tipo C y F: son los mismos que en España, así que no hace falta adaptador. Es uno de los pocos destinos donde ocurre.",
     fusoOrario:
       "Tres husos horarios distintos: WIB (UTC+7) para Sumatra y Java, WITA (UTC+8) para Bali, Lombok, Célebes, Komodo y Flores, WIT (UTC+9) para Papúa y Raja Ampat. Conviene tenerlo en cuenta al encajar los vuelos internos.",
     clima:
       "Estación seca aproximadamente de abril a octubre para gran parte del archipiélago. Raja Ampat es la excepción, con la mejor ventana entre octubre y abril: es el error de planificación más común de quien intenta unir Raja Ampat con el resto del país en un único viaje.",
     festivita:
       "El Nyepi, el año nuevo balinés (marzo, fecha variable), es el «día del silencio»: en Bali se detienen todas las actividades durante 24 horas, el aeropuerto cierra y no se puede salir del alojamiento. Hay que saberlo con antelación, porque puede bloquear un itinerario.",
-    emergenze: "Número único 112. La Embajada de Italia está en Yakarta, con un consulado honorario en Denpasar (Bali).",
+    emergenze: "Número único 112. Las embajadas están en Yakarta, y varios países tienen consulado en Denpasar (Bali): localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez a la entrada, dos páginas libres y en perfecto estado: con roturas o páginas despegadas niegan la entrada.',
       visto: 'Visado a la llegada (e-VOA) de 30 días, 500.000 IDR, renovable una vez; en línea una semana antes. Declaración All Indonesia en las 72 horas previas. Reino Unido: igual.',

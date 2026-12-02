@@ -35,7 +35,7 @@ El día de la salida desde Italia. A Keflavík hay vuelos directos, sobre todo d
 
 En la maleta van capas de abrigo e impermeables también en julio, porque de noche se baja cerca de 0 °C, y un antifaz para dormir: con el sol de medianoche la tienda nunca se queda a oscuras. Al llegar, antes de salir de la zona de equipajes, está el duty-free de Keflavík, donde el alcohol cuesta mucho menos que en las Vínbúðin, las tiendas estatales que tienen el monopolio en la isla. *El día antes conviene consultar en safetravel.is y vedur.is el tiempo, las carreteras y el estado de la zona volcánica.*
 
-**En la práctica:** vuelo directo Italia-Keflavík unas 4 horas · coche y tienda reservados con mucha antelación para julio y agosto · tarjeta con PIN para la gasolina · alcohol en el duty-free de llegadas.
+**En la práctica:** vuelo directo desde Italia o España a Keflavík, unas 4 horas · coche y tienda reservados con mucha antelación para julio y agosto · tarjeta con PIN para la gasolina · alcohol en el duty-free de llegadas.
 
 ### Día 1 — Llegada a Keflavík y la erupción vista de cerca
 Aterrizamos en Keflavík a última hora de la tarde, y la primera Islandia fue esa, poco romántica, de la zona del aeropuerto. El autobús 55 lleva en unos veinte minutos a la parada *Kellir* (4 € por persona), a dos pasos del Konvin Hotel: justo el tiempo de dejar la mochila y salimos a cenar.
@@ -248,7 +248,7 @@ Quien tenga el vuelo por la tarde puede aprovechar la mañana para un último ba
   personas) y acordarse de llevar alcohol y café/cafetera moka de casa (en Islandia
   son carísimos y difíciles de encontrar).
 - Roaming de datos incluido en las tarifas UE/EEE; normalmente los planes incluyen también
-  las llamadas hacia Italia.
+  las llamadas hacia el propio país.
 - Normas del coche: siempre dos que sepan conducir por coche, cerrar siempre las
   puertas por el viento, respetar los límites (las multas son altas y, si el coche es de alquiler compartido,
   hay que gestionarlas con quien conducía).

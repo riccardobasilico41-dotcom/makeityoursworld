@@ -22,7 +22,7 @@ export const messicoDiaDeLosMuertosMeta: TripMeta = {
   ],
   criticita: [
     'Alojamientos en Oaxaca agotados y caros entre el 30 de octubre y el 2 de noviembre: hay que reservarlos primero',
-    'Janitzio (Michoacán) queda fuera del itinerario principal: la Farnesina recomienda evitar los viajes no indispensables al estado, y su noche coincide con la de Etla',
+    'Janitzio (Michoacán) queda fuera del itinerario principal: las recomendaciones de viaje oficiales (la Farnesina italiana, por ejemplo) piden evitar los viajes no indispensables al estado, y su noche coincide con la de Etla',
     'Hierve el Agua ha tenido cierres repentinos por disputas entre comunidades: hay que comprobarlo la semana antes',
     'Bloqueos de carretera frecuentes en el estado de Oaxaca, que pueden detener autobuses y cerrar sitios durante horas',
     'En Zicatela hay peligrosas corrientes de resaca: no es una playa para nadar',

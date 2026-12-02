@@ -13,7 +13,7 @@ What I remember most about the night on Adam's Peak is the shared effort: settin
 
 ## Scheda pratica
 - **When to go:** November is already low season because of the rains on the west/south coast, but it is high season for Adam's Peak (lit path full of pilgrims until May) and for the safaris in the north-center.
-- **Documents/visa:** electronic ETA visa mandatory, applied for online at eta.gov.lk, issued in about 24h. *Update: at the time of this trip it cost about €70 per person, but since May 25, 2026 the ETA is free for holders of an Italian passport. Conditions change: always check before leaving.*
+- **Documents/visa:** electronic ETA visa mandatory, applied for online at eta.gov.lk, issued in about 24h. *Update: at the time of this trip it cost about €70 per person, but since May 25, 2026 the ETA is free for holders of an Italian passport; check the rules for your nationality. Conditions change: always check before leaving.*
 - **Budget:** recommended starting common fund €250 a head (enough even with extra activities), plus an average of another €200 a head during the trip for food, drinks, water, souvenirs and massages.
 - **How I got around:** private van with an English-speaking driver for the whole trip (included in the package), one stretch on the scenic train from Nuwara Eliya to Ella.
 - **SIM/data:** better to buy the local SIM (Dialog or SLT Mobitel) right after passport control at the airport: it costs much less than at the desk before the checks.

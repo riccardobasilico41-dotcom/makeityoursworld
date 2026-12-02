@@ -43,7 +43,7 @@ Gli hawker centre sono nati negli anni Settanta, quando il governo tolse i vendi
 
 **9. Newton Food Centre.** Al 500 di Clemenceau Avenue North, quello di *Crazy Rich Asians*. È il centro della sera, con griglie di satay, gamberi e stingray al sambal. Prezzo: €-€€: alcuni banchi di pesce lavorano a peso, e il prezzo si chiede prima di ordinare.
 
-**10. Tekka Centre (Little India).** Al Blk 665 di Buffalo Road, con il mercato del fresco al piano terra e i banchi indiani e malesi: biryani, roti prata, teh tarik. Prezzo: €. Intorno al 30 novembre 2026 è prevista una chiusura per la pulizia straordinaria, di pochi giorni.
+**10. Tekka Centre (Little India).** Al Blk 665 di Buffalo Road, con il mercato del fresco al piano terra e i banchi indiani e malesi: biryani, roti prata, teh tarik. Prezzo: €.
 
 **11. Golden Mile Food Centre (Beach Road).** Al 505 di Beach Road, tra Kampong Glam e Lavender. Cucina malese, thai e il pranzo del quartiere. Prezzo: €.
 
@@ -126,7 +126,7 @@ Hawker centres were born in the 1970s, when the government took street vendors o
 
 **9. Newton Food Centre.** At 500 Clemenceau Avenue North, the one from *Crazy Rich Asians*. It is an evening centre, with satay, prawns and sambal stingray on the grill. Price: €-€€: some seafood stalls charge by weight, so ask the price before ordering.
 
-**10. Tekka Centre (Little India).** At Blk 665 Buffalo Road, with the wet market on the ground floor and Indian and Malay stalls: biryani, roti prata, teh tarik. Price: €. A cleaning closure of a few days is scheduled around 30 November 2026.
+**10. Tekka Centre (Little India).** At Blk 665 Buffalo Road, with the wet market on the ground floor and Indian and Malay stalls: biryani, roti prata, teh tarik. Price: €.
 
 **11. Golden Mile Food Centre (Beach Road).** At 505 Beach Road, between Kampong Glam and Lavender. Malay and Thai food and the neighbourhood lunch crowd. Price: €.
 
@@ -209,7 +209,7 @@ Los hawker centres nacieron en los años setenta, cuando el gobierno sacó a los
 
 **9. Newton Food Centre.** En el 500 de Clemenceau Avenue North, el de *Locamente millonarios*. Es el centro de la noche, con satay, gambas y raya al sambal a la parrilla. Precio: €-€€: algunos puestos de marisco cobran al peso, y el precio se pregunta antes de pedir.
 
-**10. Tekka Centre (Little India).** En el Blk 665 de Buffalo Road, con el mercado de frescos en la planta baja y puestos indios y malayos: biryani, roti prata, teh tarik. Precio: €. Hacia el 30 de noviembre de 2026 hay prevista una limpieza a fondo de pocos días.
+**10. Tekka Centre (Little India).** En el Blk 665 de Buffalo Road, con el mercado de frescos en la planta baja y puestos indios y malayos: biryani, roti prata, teh tarik. Precio: €.
 
 **11. Golden Mile Food Centre (Beach Road).** En el 505 de Beach Road, entre Kampong Glam y Lavender. Cocina malaya, tailandesa y el almuerzo del barrio. Precio: €.
 

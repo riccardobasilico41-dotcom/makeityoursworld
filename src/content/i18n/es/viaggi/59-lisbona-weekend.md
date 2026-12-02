@@ -15,14 +15,14 @@ Cuatro días bastan para hacer bien las dos cosas: la Lisboa de Alfama, Belém y
 
 ## Scheda pratica
 - **Cuándo ir:** **abril-mayo y septiembre-octubre**: clima suave, menos turistas, temperaturas llevaderas para las cuestas de la ciudad. **De junio a agosto** es temporada alta: calor intenso, tranvía 28 y Sintra al límite de su capacidad, colas largas en todas partes. **De noviembre a marzo** es suave para los estándares europeos, pero lluvioso.
-- **Moneda:** **euro**, como en Italia: no hace falta cambiar dinero.
+- **Moneda:** **euro**: desde la eurozona no hace falta cambiar dinero.
 - **Las colinas:** Lisboa no es una ciudad llana. Los tranvías históricos, los funiculares (*elevadores*) y el **Elevador de Santa Justa**, el ascensor panorámico de hierro forjado, existen precisamente para las cuestas más empinadas. Conviene tenerlo en cuenta ya al planificar los días, en vez de descubrirlo caminando.
 - **El tranvía 28, ojo con los carteristas:** la línea histórica que cruza Alfama, Graça, Baixa y Estrela es también el transporte público más señalado de la ciudad por los hurtos, junto con los funiculares más turísticos. Mejor cogerlo temprano por la mañana, tanto para evitar el gentío como por el riesgo.
 - **Sintra, la logística cuenta más que el resto:** tren desde **Rossio** (unos 40 minutos), luego autobús local **434** o subida a pie hasta el Palácio da Pena. En temporada alta las colas en los palacios principales se alargan ya a media mañana: **salir lo antes posible y reservar online las entradas con franja horaria** marca la diferencia entre una jornada lograda y otra pasada en la cola.
 - **Transporte en la ciudad:** metro, autobuses, trenes de cercanías y tranvías se pagan con la tarjeta contactless **Viva Viagem/Navegante**. El centro se recorre bien a pie de todos modos, con un poco más de aliento para las colinas.
 - **Del aeropuerto al centro:** desde **Humberto Delgado (LIS)** el metro, línea roja, llega al centro en **20-25 minutos** con un cambio en Alameda o São Sebastião: unos 1,90 € por viaje más 0,50 € por la tarjeta Navegante ocasional, que solo se compra en las máquinas de la estación; servicio de las 6:30 a la 1:00 aproximadamente · autobuses Carris 744 y 783 con tarifa urbana, lentos con equipaje · taxi con taxímetro unos 12-20 € con equipaje, más de noche · Uber y Bolt unos 10-15 €, desde la zona de recogida reservada · el error típico es el taxi que alarga el recorrido o añade suplementos inventados: mejor exigir el taxímetro encendido.
 - **Comida:** el **pastel de nata**, en todas partes de la ciudad pero nacido en **Pastéis de Belém** en 1837; el **bacalhau**, en cientos de variantes; los **petiscos**, platitos para compartir; la **ginjinha**, licor de guinda servido en los diminutos quioscos históricos de la Baixa.
-- **Huso horario:** una hora menos que en Italia todo el año (UTC+0): cuando en Italia son las 12:00, en Lisboa son las 11:00. Hay que tenerlo presente para los horarios de trenes y reservas.
+- **Huso horario:** una hora menos que en la España peninsular todo el año (UTC+0): cuando en Madrid son las 12:00, en Lisboa son las 11:00 (la misma hora que en Canarias). Hay que tenerlo presente para los horarios de trenes y reservas.
 
 ## Itinerario giorno per giorno
 
@@ -79,7 +79,7 @@ El **pastel de nata** en Pastéis de Belém y en las pastelerías de barrio; el 
 - **Reservar online las entradas de Sintra con franja horaria**, y salir lo antes posible.
 - **No subestimar las cuestas**: planificar los días teniendo en cuenta el desnivel, no solo las distancias en el mapa.
 - **No buscar el «auténtico» pastel de nata solo en Pastéis de Belém**: los de las pastelerías de barrio son igualmente excelentes y sin cola.
-- **Acordarse del huso horario**: una hora menos que en Italia, útil para no equivocarse con los horarios de trenes y reservas.
+- **Acordarse del huso horario**: una hora menos que en la España peninsular, útil para no equivocarse con los horarios de trenes y reservas.
 - **Llevar un paraguas ligero fuera de temporada**: de noviembre a marzo es suave pero lluvioso.
 
 ## Chiusura personale

@@ -630,7 +630,7 @@ export const destinazioniPeru: Destinazione[] = [
             nome: 'Treno da Ollantaytambo o Cusco',
             sintesi:
               'La via classica: treno PeruRail o IncaRail fino ad Aguas Calientes, poi bus navetta fino all\'ingresso. Le partenze da Ollantaytambo sono più numerose e più economiche di quelle da Cusco/Poroy.',
-            costo: 'treno 70-500$ andata e ritorno secondo la classe (Expedition/Voyager le economiche, Vistadome panoramico, Hiram Bingham di lusso), più 24$ di bus navetta A/R e l\'ingresso al sito (152 soles per gli stranieri adulti nei circuiti senza montagna, 2026)',
+            costo: 'treno 70-500$ a tratta secondo la classe (Expedition/Voyager le economiche, Vistadome panoramico, Hiram Bingham di lusso), più 24$ di bus navetta A/R e l\'ingresso al sito (152 soles per gli stranieri adulti nei circuiti senza montagna, 2026)',
             durata: '1 giorno da Ollantaytambo, meglio 2 con notte ad Aguas Calientes',
             pro: [
               'Nessuna preparazione fisica richiesta, adatto a tutti',
@@ -739,7 +739,7 @@ export const destinazioniPeru: Destinazione[] = [
       'Aguas Calientes (Machu Picchu Pueblo) è l\'unica base che permette di entrare al primo turno senza dipendere dal primo treno del giorno; in alternativa Ollantaytambo o la Valle Sacra per una visita in giornata.',
     doveMangiare:
       'Aguas Calientes vive di turismo e i prezzi lo dimostrano: i ristoranti sulla via principale sono cari e mediocri, meglio scendere verso il mercato per mangiare a una frazione del prezzo. Conviene comunque portarsi acqua e qualcosa da mangiare per la visita, perché dentro il sito non si può consumare cibo.',
-    comeArrivare: "Non c'è una strada che arrivi a Machu Picchu: si va ad Aguas Calientes in treno PeruRail o IncaRail da Ollantaytambo (circa 1 ora e 30 lungo l'Urubamba) o da Cusco/Poroy, oppure a piedi con il Cammino Inca, il Salkantay o la via di Hidroeléctrica (vedi il confronto qui sopra). Il treno costa 70-500 $ andata e ritorno secondo la classe e in alta stagione si esaurisce settimane prima. Dal paese all'ingresso del sito c'è il bus navetta, circa 25 minuti e 24 $ andata e ritorno, oppure 1 ora e 30-2 ore a piedi su una scalinata nel bosco.",
+    comeArrivare: "Non c'è una strada che arrivi a Machu Picchu: si va ad Aguas Calientes in treno PeruRail o IncaRail da Ollantaytambo (circa 1 ora e 30 lungo l'Urubamba) o da Cusco/Poroy, oppure a piedi con il Cammino Inca, il Salkantay o la via di Hidroeléctrica (vedi il confronto qui sopra). Il treno costa 70-500 $ a tratta secondo la classe e in alta stagione si esaurisce settimane prima. Dal paese all'ingresso del sito c'è il bus navetta, circa 25 minuti e 24 $ andata e ritorno, oppure 1 ora e 30-2 ore a piedi su una scalinata nel bosco.",
     comeSpostarsi:
       'Da Aguas Calientes all\'ingresso del sito: bus navetta Consettur, circa 25 minuti e 24$ andata e ritorno, oppure 1h30-2h a piedi in salita. Dentro il sito ci si muove solo lungo il circuito assegnato.',
     periodoMigliore:

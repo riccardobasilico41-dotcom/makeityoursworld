@@ -356,7 +356,7 @@ export const destinazioniCoreaDelSud: Destinazione[] = [
       },
       {
         domanda: "Do you need a K-ETA to enter Korea?",
-        risposta: "For Italians the K-ETA exemption is extended until 31 December 2026: a valid passport is enough, with no visa for up to 90 days. You can still apply for one voluntarily, for about 10,000 won, to get through arrival faster.",
+        risposta: "For Italians the K-ETA exemption is extended until 31 December 2026 (if you travel from 2027 on, check again): a valid passport is enough, with no visa for up to 90 days. You can still apply for one voluntarily, for about 10,000 won, to get through arrival faster.",
       },
     ],
     esperienzeSlugs: ['gyeongbokgung-hanbok', 'gwangjang-cibo-strada', 'jjimjilbang'],

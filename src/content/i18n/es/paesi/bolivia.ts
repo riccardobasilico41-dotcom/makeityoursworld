@@ -15,7 +15,7 @@ export const bolivia: Paese = {
   stileViaggio: ['alta quota', 'avventura', 'deserti', 'cultura andina'],
   scheda: {
     documenti:
-      "Pasaporte con al menos 6 meses de validez restante. Los ciudadanos italianos no necesitan visado para estancias turísticas de hasta 90 días, pero las normas de entrada bolivianas han cambiado varias veces en los últimos años: conviene comprobarlas en Viaggiare Sicuri poco antes de salir.",
+      "Pasaporte con al menos 6 meses de validez restante. Los ciudadanos de la UE no necesitan visado para estancias turísticas de hasta 90 días, pero las normas de entrada bolivianas han cambiado varias veces en los últimos años: conviene comprobarlas en las recomendaciones de viaje del Ministerio de Asuntos Exteriores de tu país poco antes de salir.",
     valuta:
       "Boliviano (BOB). Atención a un asunto que en Bolivia es real: en los últimos años el país ha atravesado una fuerte escasez de divisas, con dificultades de abastecimiento y cambios paralelos. Conviene llegar con dólares en efectivo en buen estado e informarse de la situación actualizada antes de salir, sin contar solo con los cajeros.",
     pagamenti:
@@ -29,13 +29,13 @@ export const bolivia: Paese = {
       "Económicos pero no siempre eficientes: las distancias son grandes, las carreteras suelen estar en mal estado y en la estación de lluvias empeoran mucho. Los autobuses nocturnos entre las ciudades principales son lo normal (eligiendo las mejores compañías); los vuelos internos de BoA ahorran días enteros. En La Paz, la red de teleféricos urbanos Mi Teleférico es la forma más rápida y económica de moverse por la ciudad, y también la más panorámica.",
     costoVita: "El más bajo del continente: se viaja bien con presupuestos reducidos, y hasta las experiencias más famosas cuestan una fracción de sus equivalentes peruanas o chilenas.",
     lingua: "Español, quechua y aimara son todas lenguas oficiales. El inglés está poco extendido fuera del circuito turístico: algunas palabras de español ayudan mucho.",
-    elettricita: "220 V (110 V en algunas zonas), 50 Hz, enchufes de tipo A y C: las clavijas italianas de dos polos entran casi siempre.",
-    fusoOrario: "UTC-4 todo el año: 6 horas menos que en Italia en horario de verano, 5 en invierno.",
+    elettricita: "220 V (110 V en algunas zonas), 50 Hz, enchufes de tipo A y C: las clavijas europeas de dos polos entran casi siempre.",
+    fusoOrario: "UTC-4 todo el año: 6 horas menos que en la España peninsular en horario de verano, 5 en invierno.",
     clima:
       "En el altiplano, estación seca de mayo a octubre, con días soleados y noches bajo cero; estación de lluvias de diciembre a marzo. En el Salar de Uyuni las dos estaciones dan dos experiencias opuestas: seco y transitable de punta a punta de mayo a octubre, inundado y convertido en un espejo gigante entre enero y marzo, cuando, sin embargo, muchas partes se vuelven inaccesibles. En la Amazonia, cálido y húmedo todo el año.",
     festivita:
       "El Carnaval de Oruro, en febrero, es Patrimonio inmaterial de la UNESCO y es la fiesta más espectacular del país. En Uyuni y en todo el altiplano el periodo de Carnaval coincide con la estación del espejo de agua: alojamientos llenos y precios más altos.",
-    emergenze: "Policía 110, policía turística 800 140081, ambulancia 118. La Embajada de Italia está en La Paz.",
+    emergenze: "Policía 110, policía turística 800 140081, ambulancia 118. La mayoría de las embajadas están en La Paz: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez a la entrada y billete de vuelta o prueba de salida del país.',
       visto: 'Sin visado hasta 90 días. En frontera suelen sellar 30 días: si te quedas más, dilo al entrar.',

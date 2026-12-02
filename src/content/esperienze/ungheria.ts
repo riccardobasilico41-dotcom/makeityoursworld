@@ -26,7 +26,7 @@ export const esperienzeUngheria: Esperienza[] = [
     cosaPortare: 'Costume da bagno, ciabatte antiscivolo e telo da mare, per evitare il costo del noleggio; una cuffia se si vuole nuotare nella vasca sportiva.',
     perChiEAdatta: 'Adatta a quasi tutti; nei weekend serali (i cosiddetti "Sparty", feste notturne con musica e luci) l\'atmosfera cambia del tutto e somiglia più a un party che a una terma tradizionale: se si cerca l\'esperienza più tranquilla, conviene guardare prima il calendario.',
     giudizio: 'da-verificare',
-    alternative: ['Le Terme di Gellért, più piccole e in stile Art Nouveau, per un\'atmosfera diversa (vedi la scheda dedicata)'],
+    alternative: ['Le Terme Rudas, sul lato Buda, con la vasca ottomana del Cinquecento (le Terme di Gellért sono chiuse per restauro fino al 2028)'],
     tripSlugs: ['budapest-weekend'],
     imageAlt: 'La grande piscina esterna delle Terme di Széchenyi a Budapest, circondata dagli edifici neobarocchi color giallo',
     immagine: '/images/ungheria/terme-szechenyi.jpg',

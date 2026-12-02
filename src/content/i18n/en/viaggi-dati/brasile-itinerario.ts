@@ -26,7 +26,7 @@ export const brasileItinerarioMeta: TripMeta = {
     "Phone thefts and snatchings in Rio and Salvador: constant caution is needed",
     "The Lençóis Maranhenses only work from June to September; out of season the lagoons are empty",
     "Yellow fever vaccine recommended for Iguazú, the Lençóis Maranhenses, the Pantanal and the Amazon",
-    "Park and boat prices change often; Viaggiare Sicuri advises against any visit to the favelas, even guided",
+    "Park and boat prices change often; official travel advice (Italy's included) warns against any visit to the favelas, even guided",
   ],
   budgetTotale: undefined,
   viaggioInBreve: {

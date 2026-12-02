@@ -99,6 +99,6 @@ export const viennaWeekendMeta: TripMeta = {
     { etichetta: 'Belvedere', valore: 'circa 20-25 € l\'Upper Belvedere con "Il Bacio" di Klimt' },
     { etichetta: 'Opera di Stato', valore: 'da circa 13 € a 18 € i biglietti in piedi, venduti solo il giorno stesso' },
     { etichetta: 'Alloggio', valore: 'nella media europea; l\'Innere Stadt costa più dei distretti limitrofi' },
-    { etichetta: 'Trasporti', valore: 'biglietto singolo circa 2,40 €, giornaliero circa 6 €, 48 ore circa 14 €' },
+    { etichetta: 'Trasporti', valore: 'biglietto singolo 3,20 € (2026); 24 ore, 7 giorni o Vienna City Card da 48-72 ore' },
   ],
 }

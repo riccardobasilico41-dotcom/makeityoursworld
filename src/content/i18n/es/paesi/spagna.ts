@@ -16,12 +16,12 @@ export const spagna: Paese = {
   stileViaggio: ['isole', 'cultura moresca', 'gastronomia', 'natura vulcanica', 'mare', 'cammino di santiago'],
   scheda: {
     documenti:
-      "España está en la Unión Europea y en el espacio Schengen (Canarias y Baleares incluidas): a los ciudadanos italianos les basta el documento de identidad electrónico (CIE) o el pasaporte, sin trámites para estancias turísticas de menos de tres meses.",
-    valuta: 'Euro, como en Italia, en las cuatro regiones: no hay que cambiar dinero.',
+      "España está en la Unión Europea y en el espacio Schengen (Canarias y Baleares incluidas): a los ciudadanos de la UE les basta el documento nacional de identidad o el pasaporte, sin trámites para estancias turísticas de menos de tres meses.",
+    valuta: 'Euro, en las cuatro regiones.',
     pagamenti:
       "Las tarjetas y el pago sin contacto se aceptan casi en todas partes, también en las islas menores y en los pequeños bares de pintxos del Norte. El efectivo sigue haciendo falta para mercados, bares de barrio y propinas.",
     connettivita:
-      "El roaming de la UE está incluido en las tarifas italianas normales: no hace falta una SIM local. La cobertura 4G/5G es buena en las ciudades y en las costas turísticas; baja en las zonas rurales del interior andaluz, en los tramos más aislados del Camino del Norte y en algunos valles interiores de las Canarias (Anaga en Tenerife, el interior de Fuerteventura y La Gomera).",
+      "Con una SIM de un país de la UE el roaming está incluido en las tarifas normales: no hace falta una SIM local. La cobertura 4G/5G es buena en las ciudades y en las costas turísticas; baja en las zonas rurales del interior andaluz, en los tramos más aislados del Camino del Norte y en algunos valles interiores de las Canarias (Anaga en Tenerife, el interior de Fuerteventura y La Gomera).",
     salute:
       "La tarjeta sanitaria europea (TSE) vale en todas partes, islas incluidas. No se exige ninguna vacuna. El agua del grifo es potable en todo el país, Canarias incluidas, donde a menudo es desalinizada y tiene un sabor algo distinto al del agua continental.",
     sicurezza:
@@ -32,14 +32,14 @@ export const spagna: Paese = {
       "En restaurantes y alojamientos de gama media cuesta menos que el Norte de Italia, con fuertes excepciones estacionales: las Baleares en julio y agosto están entre los destinos más caros de Europa, mientras que Canarias y Andalucía en temporada baja siguen siendo económicas todo el año.",
     lingua:
       "Español (castellano) en todas partes, junto a lenguas cooficiales regionales que pesan mucho en la identidad local: catalán/mallorquín en las Baleares, euskera (vasco) en el País Vasco y gallego en Galicia. El vasco no es una lengua indoeuropea y no tiene vínculos demostrados con ninguna otra lengua viva. El inglés está extendido en las zonas turísticas de las cuatro regiones, menos en el interior andaluz y en los pueblos pequeños del Camino del Norte.",
-    elettricita: '230 V, 50 Hz, enchufes de tipo C y F: los enchufes italianos de dos clavijas encajan casi en todas partes sin adaptador.',
+    elettricita: '230 V, 50 Hz, enchufes de tipo C y F: las clavijas europeas de dos polos encajan en todas partes sin adaptador.',
     fusoOrario:
-      "Ojo: la España peninsular y las Baleares están en UTC+1 (CET), como Italia, mientras que las Canarias están en UTC+0 (WET), una hora menos que el resto de España y que Italia todo el año, también con el cambio de hora. Quien organiza vuelos o conexiones entre las dos zonas suele darse cuenta tarde.",
+      "Ojo: la España peninsular y las Baleares están en UTC+1 (CET), mientras que las Canarias están en UTC+0 (WET), una hora menos que el resto de España todo el año, también con el cambio de hora. Quien organiza vuelos o conexiones entre las dos zonas suele darse cuenta tarde.",
     clima:
       "Cuatro climas distintos, y es sobre todo por eso por lo que el país se divide en cuatro viajes: subtropical suave en las Canarias todo el año; mediterráneo clásico, cálido y seco en verano, en las Baleares; mediterráneo continental con veranos tórridos en Andalucía; oceánico, fresco y lluvioso, más cercano a Irlanda que al resto de España, en el Norte.",
     festivita:
       "La Semana Santa es el evento religioso y turístico más sentido, sobre todo en Sevilla: las procesiones bloquean el casco antiguo durante una semana y los alojamientos se reservan con meses de antelación. La Feria de Abril de Sevilla (dos semanas después de Pascua) es la otra gran cita andaluza. Los Sanfermines de Pamplona (6-14 de julio) quedan fuera de las cuatro regiones de esta guía, pero en esos días hacen subir los precios de los vuelos en todo el Norte. El Camino de Santiago tiene su pico alrededor del 25 de julio, fiesta de Santiago, sobre todo en los años santos (Xacobeo).",
-    emergenze: 'Número único europeo 112, activo en todo el territorio, islas incluidas. Embajada de Italia en Madrid, consulado en Barcelona y consulados honorarios en varias ciudades, también en Canarias y Baleares.',
+    emergenze: 'Número único europeo 112, activo en todo el territorio, islas incluidas. Las embajadas están en Madrid, y muchos países tienen consulados en Barcelona y en otras ciudades, también en Canarias y Baleares.',
     primaDiPartire: {
       documento: 'Ciudadanos UE: pasaporte o DNI en vigor. Reino Unido y EE. UU.: pasaporte expedido hace menos de 10 años y válido 3 meses tras salir del espacio Schengen.',
       visto: 'Sin visado para ciudadanos UE. Reino Unido y EE. UU.: sin visado hasta 90 días cada 180, con registro EES (huellas y foto) en la primera entrada. ETIAS aún no está operativo.',

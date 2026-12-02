@@ -33,7 +33,7 @@ export const berlinoWeekendMeta: TripMeta = {
   ],
   criticita: [
     'Berlino è molto più estesa di Parigi o Cracovia: gli spostamenti richiedono quasi sempre i mezzi pubblici',
-    'L\'ala nord del Pergamonmuseum, con la Sala dell\'Altare di Pergamo, è chiusa dal 2023 per ristrutturazione con riapertura non prevista a breve',
+    'Il Pergamonmuseum è chiuso del tutto dall\'ottobre 2023: l\'ala nord riapre il 4 giugno 2027, la Porta di Ishtar intorno al 2037',
     'La domenica quasi tutti i negozi sono chiusi per la legge tedesca sugli orari di apertura (Ladenschlussgesetz)',
     'A Checkpoint Charlie i figuranti travestiti da soldati chiedono un pagamento a cose fatte per le foto',
   ],
@@ -81,7 +81,7 @@ export const berlinoWeekendMeta: TripMeta = {
       pernottamento: 'Berlino',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'biglietto singolo museo 12-14 € circa, biglietto cumulativo Isola dei Musei 24-29 € circa; verificare in anticipo le sale aperte del Pergamonmuseum',
+      costiNoti: 'biglietto singolo museo 12-14 € circa, biglietto cumulativo Isola dei Musei 24-29 € circa; Pergamonmuseum chiuso fino al 2027',
       destinazioneSlug: 'berlino',
       immagine: '/images/viaggi/berlino-weekend/giorno-03-isola-musei.jpg',
       imageAlt: 'Veduta aerea del Bode-Museum e del Pergamonmuseum sull\'Isola dei Musei, con la Sprea che li circonda',

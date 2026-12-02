@@ -39,7 +39,7 @@ Por la noche nos quedamos en el centro, pero con cuidado: los restaurantes de la
 **En la práctica:** subida a la torre del Ayuntamiento Viejo con entrada aparte, unos 350 CZK, más unos 100 CZK por el ascensor · el espectáculo del reloj dura menos de un minuto y la plaza se llena unos minutos antes de la hora · iglesia de Týn con horario reducido, entrada por los soportales del lado de la plaza · para cenar, una hospoda a unas manzanas, comprobando carta y precios antes de pedir.
 
 ### Día 2 — Puente de Carlos, Malá Strana y el Castillo de Praga
-Cruzamos el **Puente de Carlos** temprano por la mañana, antes de las 8, para evitar la mayor parte de la multitud. Son 516 metros góticos, construidos a partir de 1357 por encargo de Carlos IV, con más de setenta estatuas barrocas (todas copias: los originales están a resguardo en los museos). La más antigua y venerada es la de **San Juan Nepomuceno**, de 1683.
+Cruzamos el **Puente de Carlos** temprano por la mañana, antes de las 8, para evitar la mayor parte de la multitud. Son 516 metros góticos, construidos a partir de 1357 por encargo de Carlos IV, con una treintena de estatuas barrocas (todas copias: los originales están a resguardo en los museos). La más antigua y venerada es la de **San Juan Nepomuceno**, de 1683.
 
 Al otro lado entramos en **Malá Strana**, el barrio barroco a los pies del Castillo: la Iglesia de San Nicolás con la cúpula verde, el **Muro de John Lennon**, cubierto de grafitis desde hace décadas, y la **Isla de Kampa** en el Moldava, con sus vistas al río.
 

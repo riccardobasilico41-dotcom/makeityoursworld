@@ -23,7 +23,7 @@ Il resto della città, però, è tutt'altro che solo memoria: l'Isola dei Musei 
 - **Trasporti in città:** rete **BVG** di U-Bahn, S-Bahn, tram e bus, tra le più efficienti d'Europa. Nelle stazioni senza tornelli il biglietto va **convalidato prima di salire**: i controlli in borghese sono frequenti e le multe salate. A differenza di città più compatte, qui **servono i mezzi pubblici** anche solo per passare da un quartiere all'altro.
 - **Dall'aeroporto al centro:** **Berlino Brandeburgo (BER)**. · **FEX Airport Express** e treni regionali fino alla Hauptbahnhof in circa 30 minuti · **S-Bahn** S9 e S45, più lente (circa 45-50 minuti) ma con più fermate in città · per tutti serve il biglietto **ABC**, circa 5 € nel 2026, alle macchinette in stazione o nell'app BVG: il biglietto AB non basta, e chi viene controllato paga 60 € di multa · nelle notti del fine settimana la S-Bahn viaggia senza interruzione, nelle altre notti ci sono i bus notturni · **taxi** circa 50-70 € per il centro; Uber e Bolt funzionano.
 - **Il Reichstag:** la salita alla cupola è **gratuita** ma richiede una **prenotazione online obbligatoria**, con slot che in alta stagione si esauriscono con giorni o settimane d'anticipo, più un controllo di sicurezza all'ingresso.
-- **Il Pergamonmuseum:** l'ala nord, con la Sala dell'Altare di Pergamo, è **chiusa dal 2023 per ristrutturazione** e la riapertura non è prevista a breve. Restano aperte altre sezioni, tra cui la Porta di Ishtar. Conviene controllare sul sito ufficiale prima di includerlo nel programma.
+- **Il Pergamonmuseum:** è **chiuso del tutto dall'ottobre 2023 per ristrutturazione**. L'ala nord, con l'Altare di Pergamo, riapre il 4 giugno 2027; la Porta di Ishtar, nell'ala sud, intorno al 2037. Nel frattempo, di fronte all'isola, il Pergamonmuseum. Das Panorama mostra il grande panorama dell'antica Pergamo.
 - **Checkpoint Charlie:** i figuranti travestiti da soldati che si offrono per una foto **chiedono un pagamento a cose fatte**, anche se non lo dichiarano subito.
 - **Cibo:** il **currywurst**, nato a Berlino nel dopoguerra; il **döner kebab**, arrivato con l'immigrazione turca e diventato piatto simbolo della città; i mercati come il **Markthalle Neun** a Kreuzberg per lo street food internazionale.
 
@@ -52,13 +52,13 @@ Dopo una giornata così, la sera va lasciata vuota.
 **In pratica:** l'area all'aperto di Bernauer Straße è gratuita e sempre accessibile, il centro visitatori è chiuso il lunedì (S-Bahn Nordbahnhof) · Topografia del Terrore gratuita e aperta tutti i giorni · Checkpoint Charlie è sulla U6, fermata Kochstraße · conviene un biglietto giornaliero BVG, perché i tre luoghi sono lontani tra loro.
 
 ### Giorno 3 — L'Isola dei Musei e Berlino Est
-La mattina e il primo pomeriggio sono stati per l'**Isola dei Musei** (Museumsinsel), patrimonio UNESCO dal 1999: il **Pergamonmuseum** (conviene controllare prima quali sale sono aperte, visti i lavori in corso), il **Neues Museum** con il busto di **Nefertiti** e l'**Altes Museum** con le collezioni di arte classica. Conviene arrivare all'apertura con una fascia oraria già prenotata online, soprattutto per il Neues Museum: la sala di Nefertiti è la più affollata dell'isola e la mattina presto si guarda senza ressa. Chi vuole vedere più musei nello stesso giorno spende meno con il biglietto cumulativo dell'isola.
+La mattina e il primo pomeriggio sono stati per l'**Isola dei Musei** (Museumsinsel), patrimonio UNESCO dal 1999: il **Pergamonmuseum** (oggi chiuso per lavori fino al 2027: al suo posto c'è il Pergamonmuseum. Das Panorama, di fronte all'isola), il **Neues Museum** con il busto di **Nefertiti** e l'**Altes Museum** con le collezioni di arte classica. Conviene arrivare all'apertura con una fascia oraria già prenotata online, soprattutto per il Neues Museum: la sala di Nefertiti è la più affollata dell'isola e la mattina presto si guarda senza ressa. Chi vuole vedere più musei nello stesso giorno spende meno con il biglietto cumulativo dell'isola.
 
 Nel pomeriggio ci siamo spostati verso **Alexanderplatz** e il quartiere intorno, cuore della ex Berlino Est: la **Fernsehturm** (Torre della TV), visibile da gran parte della città, e il **Nikolaiviertel**, il piccolo quartiere ricostruito intorno alla chiesa più antica di Berlino. Per chi vuole, il **DDR Museum**, dedicato alla vita quotidiana nella Germania Est, è a pochi passi. Per la Fernsehturm è meglio comprare online un biglietto con orario: la piattaforma panoramica sta a circa 200 metri e verso il tramonto la coda si allunga parecchio.
 
 Si cena intorno ad Alexanderplatz o tornando verso Mitte.
 
-**In pratica:** musei dell'isola con biglietto singolo o cumulativo, meglio con fascia oraria prenotata · fermate U5 Museumsinsel o S-Bahn Hackescher Markt · Pergamonmuseum: verificare sul sito dei Musei statali quali sale sono aperte · Fernsehturm con biglietto a orario sul sito ufficiale · il DDR Museum è sulla Sprea, di fronte al Duomo.
+**In pratica:** musei dell'isola con biglietto singolo o cumulativo, meglio con fascia oraria prenotata · fermate U5 Museumsinsel o S-Bahn Hackescher Markt · Pergamonmuseum chiuso fino al 2027, al suo posto il Panorama di fronte all'isola · Fernsehturm con biglietto a orario sul sito ufficiale · il DDR Museum è sulla Sprea, di fronte al Duomo.
 
 ### Giorno 4 — Kreuzberg e Friedrichshain
 L'ultimo giorno abbiamo lasciato il centro storico per i quartieri a est, cresciuti dopo la riunificazione negli spazi lasciati liberi dalla caduta del Muro. La mattina siamo stati all'**East Side Gallery**: 1,3 km di Muro rimasti in piedi lungo la Sprea a Friedrichshain, dipinti nel 1990 da oltre cento artisti. Tra i murales c'è il "Bacio fraterno" tra Brežnev e Honecker.
@@ -91,7 +91,7 @@ Il **döner kebab** e il **currywurst** come street food di riferimento, che si 
 
 ## Consigli pratici / errori da non ripetere
 - **Prenotare online il Reichstag** con giorni o settimane di anticipo in alta stagione.
-- **Controllare le sale aperte del Pergamonmuseum** prima di costruire il programma sull'Isola dei Musei.
+- **Non costruire il programma sul Pergamonmuseum**: è chiuso fino al 2027 (l'ala con la Porta di Ishtar fino al 2037 circa).
 - **Non farsi fotografare gratis a Checkpoint Charlie**: il pagamento arriva a cose fatte.
 - **Portare sempre un po' di contante**: non tutti i locali accettano carte.
 - **Ricordarsi della domenica**: quasi tutti i negozi sono chiusi per legge.

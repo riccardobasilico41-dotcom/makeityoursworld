@@ -1282,7 +1282,7 @@ export const destinazioniGiordania: Destinazione[] = [
       },
       {
         domanda: "Is the Jordan Pass worth it for Petra?",
-        risposta: "Almost always, if you stay at least three nights: from 70 JOD it includes Petra (50 JOD on its own) and the visa fee, plus Jerash, Wadi Rum and dozens of other sites. Buy it online before you arrive.",
+        risposta: "Almost always, if you stay at least two consecutive nights: from 70 JOD it includes Petra (50 JOD on its own) and the visa fee, plus Jerash, Wadi Rum and dozens of other sites. Buy it online before you arrive.",
       },
       {
         domanda: "Can you visit Petra as a day trip from Amman or Aqaba?",

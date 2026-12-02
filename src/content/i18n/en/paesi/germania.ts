@@ -16,28 +16,28 @@ export const germania: Paese = {
   stileViaggio: ['città', 'storia', 'memoria', 'vita notturna'],
   scheda: {
     documenti:
-      "Germany is in the European Union and the Schengen area: for Italian citizens an electronic ID card (CIE) or passport is enough, with no formalities for tourist stays under three months.",
+      "Germany is in the European Union and the Schengen area: for EU citizens a national ID card or passport is enough, with no formalities for tourist stays under three months.",
     valuta:
-      "Euro, as in Italy: no conversion to make, unlike other Central European destinations such as Poland or Hungary.",
+      "Euro: no conversion to make for anyone coming from the eurozone, unlike other Central European destinations such as Poland or Hungary.",
     pagamenti:
       "Contrary to what you'd expect from an advanced economy like Germany's, cash is still more common than in many other European countries: some restaurants, bars and small shops, especially outside the tourist center, still don't accept credit cards or accept them only above a minimum amount. It's best to always carry some cash; in supermarkets and big retail, cards and contactless work with no problem.",
     connettivita:
-      "With an Italian SIM, EU roaming is included in normal plans, with no need for a local SIM. Good 4G/5G coverage across the city, with a few weaker spots in the metro.",
+      "With an EU SIM, EU roaming is included in normal plans, with no need for a local SIM. Good 4G/5G coverage across the city, with a few weaker spots in the metro.",
     salute:
-      "The European Health Insurance Card (TEAM) is valid. No vaccinations required. Tap water is drinkable throughout Berlin.",
+      "The European Health Insurance Card (EHIC) is valid for EU citizens. No vaccinations required. Tap water is drinkable throughout Berlin.",
     sicurezza:
       "Berlin is a safe city by European standards. The most useful caution concerns Checkpoint Charlie and its surroundings, where some actors dressed as American or Soviet soldiers ask for money to be photographed even though it isn't an official service of the site: the photo seems \"free,\" but afterward they ask you to pay. For the rest, the usual precautions against pickpockets on crowded metro and trams are enough; in nightlife neighborhoods like Kreuzberg and Friedrichshain, the precautions of any big city at night apply.",
     trasportiInterni:
       "The BVG network is among the most efficient and extensive in Europe: U-Bahn (metro), S-Bahn (urban rail), trams and buses cover the whole city at low fares compared to other Western capitals. The ticket must be validated (stamped) before boarding at stations without turnstiles: plainclothes inspections are frequent and fines are steep. You don't need a rental car for a stay focused on Berlin.",
     costoVita: "Medium by Western European standards, still more affordable than Paris, London or Amsterdam: casual meal €8-15, dinner at a regular restaurant €15-25 per person, single BVG ticket about €3.",
     lingua: "German. English is very widespread, especially among younger people and in the central neighborhoods: given its recent history as an international city, Berlin is perhaps the place in Germany where it's easiest to get by with English alone.",
-    elettricita: "230V, 50Hz, type C and F sockets: Italian plugs fit with no problem, no adapter needed.",
-    fusoOrario: "UTC+1 (CET), the same time zone as Italy all year round, daylight saving included: no time difference.",
+    elettricita: "230V, 50Hz, type C and F sockets: standard continental European plugs fit with no problem, no adapter needed.",
+    fusoOrario: "UTC+1 (CET), UTC+2 in summer, like most of continental Europe.",
     clima:
       "Continental, with oceanic influences. Cold winters, often near or below freezing from December to February, with a chance of snow; summers from mild to hot from June to August, the period of peak tourist crowding. Spring and autumn are the most balanced seasons for walking around the city from one museum to the next.",
     festivita:
       "The shop closing law (Ladenschlussgesetz) makes Sunday a day when almost all shops are closed throughout Germany, Berlin included (bars, restaurants, pharmacies and businesses in the big train stations are the exception): a practical detail to factor into the plan, especially for anyone counting on shopping or errands. In December the Christmas markets are spread over dozens of spots in the city. October 3 (German Unity Day, the anniversary of the 1990 reunification) is the main national holiday.",
-    emergenze: "Single European emergency number 112. The Italian Embassy is in Berlin.",
+    emergenze: "Single European emergency number 112. Most embassies are in Berlin.",
     primaDiPartire: {
       documento: 'EU citizens: valid passport or national ID card. UK and US: passport issued less than 10 years ago and valid 3 months beyond your departure from Schengen.',
       visto: 'No visa for EU citizens. UK and US: visa-free up to 90 days in any 180, with EES registration (fingerprints and photo) on first entry. ETIAS is not yet in operation.',

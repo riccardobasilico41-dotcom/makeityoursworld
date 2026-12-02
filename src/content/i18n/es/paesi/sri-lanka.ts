@@ -12,7 +12,7 @@ export const sriLanka: Paese = {
   budgetIndicativo: 'unos 250 € por persona de caja común a la salida, más otros 200 € por persona durante el viaje para comida, bebidas y actividades extra',
   scheda: {
     documenti:
-      "Pasaporte con al menos 6 meses de validez. La ETA (autorización electrónica) sigue siendo obligatoria y se solicita en eta.gov.lk, pero desde el 25 de mayo de 2026 es gratuita para quien tiene pasaporte italiano; antes costaba unos 70 € por persona. Vale 30 días. La vacunación contra la fiebre amarilla es obligatoria solo para quien llega de un país de riesgo.",
+      "Pasaporte con al menos 6 meses de validez. La ETA (autorización electrónica) sigue siendo obligatoria y se solicita en eta.gov.lk, pero desde el 25 de mayo de 2026 es gratuita para quien tiene pasaporte italiano (y para otras nacionalidades de una lista que conviene comprobar en eta.gov.lk); antes costaba unos 70 € por persona. Vale 30 días. La vacunación contra la fiebre amarilla es obligatoria solo para quien llega de un país de riesgo.",
     valuta: 'Rupia de Sri Lanka (LKR). Conviene cambiar o sacar dinero en el sitio y llevar siempre efectivo para los pequeños operadores.',
     pagamenti:
       "Las tarjetas funcionan en los hoteles y en los restaurantes turísticos, pero muchos locales, guías, jeeps de safari y pequeños operadores solo aceptan efectivo en rupias. Hay que contar también las propinas, que a guías y conductores se dejan casi siempre.",
@@ -27,16 +27,16 @@ export const sriLanka: Paese = {
     costoVita: 'Económico: de media 250 € por persona de presupuesto inicial más otros 200 € durante el viaje cubren comida, bebidas, recuerdos y actividades extra.',
     lingua: 'Las lenguas oficiales son el cingalés y el tamil. El inglés, herencia colonial, está muy extendido y en el circuito turístico se habla sin dificultad.',
     elettricita:
-      "230 V, 50 Hz, pero los enchufes son de tipo D y M, de tres clavijas redondas (estándar BS546): ni italianos ni los clásicos ingleses. Es uno de los adaptadores que más a menudo se olvidan.",
-    fusoOrario: 'UTC+5:30: 3 horas y media por delante de Italia con el horario de verano, 4 y media en invierno.',
+      "230 V, 50 Hz, pero los enchufes son de tipo D y M, de tres clavijas redondas (estándar BS546): ni europeos ni los clásicos ingleses. Es uno de los adaptadores que más a menudo se olvidan.",
+    fusoOrario: 'UTC+5:30: 3 horas y media por delante de la España peninsular con el horario de verano, 4 y media en invierno.',
     clima:
       "Dos monzones desfasados hacen la isla visitable todo el año, cambiando de zona. El del suroeste (mayo-septiembre) afecta a la costa oeste y sur, el del noreste (octubre-enero) a la costa este y al norte. En noviembre para el mar del suroeste ya es temporada baja, mientras que para el Adam's Peak es temporada alta; el periodo de la peregrinación, con la escalinata iluminada, va de diciembre a mayo.",
     festivita:
       "Cada mes el día de Poya, la luna llena, es festivo: no se venden bebidas alcohólicas y muchas actividades cierran o reducen el ritmo. Quien no lo sabe se sorprende, así que conviene mirar el calendario antes de fijar las paradas.",
-    emergenze: 'Policía 119, ambulancia 1990. La Embajada de Italia está en Colombo.',
+    emergenze: 'Policía 119, ambulancia 1990. La mayoría de las embajadas están en Colombo: localiza antes de salir la de tu país.',
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez y dos páginas en blanco consecutivas para el visado y los sellos.',
-      visto: 'Hace falta la ETA online antes de viajar; para pasaportes italianos es gratuita desde el 25 de mayo de 2026. Permite una estancia de 30 días.',
+      visto: 'Hace falta la ETA online antes de viajar; para pasaportes italianos (y de otros países de una lista, compruébalo en eta.gov.lk) es gratuita desde el 25 de mayo de 2026. Permite una estancia de 30 días.',
       vaccini: 'Ninguna obligatoria, salvo fiebre amarilla si llegas de un país de riesgo. Recomendadas: hepatitis A y B, fiebre tifoidea; para algunos, encefalitis japonesa y rabia.',
       sim: 'La SIM local se registra con un documento: los turistas usan el pasaporte.',
       pagamenti: 'Se aceptan bien euros y dólares en efectivo; las tarjetas sirven sobre todo en establecimientos turísticos. En zonas rurales, sobre todo en el norte, hay pocos cajeros.',

@@ -13,7 +13,7 @@ export const canada: Paese = {
     "to be budgeted by season: rental car and lodging weigh the most, and taxes of 13-15% and tips of 15-20% are added to posted prices; the Churchill extension alone costs several thousand dollars",
   scheda: {
     documenti:
-      "Passport valid for the whole stay and eTA (Electronic Travel Authorization) for those arriving by air: it costs CAD 7, is valid for up to five years or until the passport expires and is requested only on canada.ca, preferably before buying the flight. It's not needed for those entering by land from the United States. Italian driver's license valid for driving as a tourist for up to three months in Ontario and up to six months in Québec; the international permit is useful and can only be obtained in Italy.",
+      "Passport valid for the whole stay and eTA (Electronic Travel Authorization) for those arriving by air: it costs CAD 7, is valid for up to five years or until the passport expires and is requested only on canada.ca, preferably before buying the flight. It's not needed for those entering by land from the United States. A foreign driving licence is valid for driving as a tourist for up to three months in Ontario and up to six months in Québec; an International Driving Permit, issued in your home country, is useful.",
     valuta: 'Canadian dollar (CAD).',
     pagamenti:
       "Cards accepted almost everywhere, even for small amounts; for car rental you need a credit card in the driver's name. Posted prices are almost always without tax: 13% HST in Ontario, about 15% in Québec. At restaurants a 15-20% tip, often suggested on the terminal.",
@@ -29,12 +29,12 @@ export const canada: Paese = {
       "High, similar to Northern Europe, with taxes and tips to add to almost every bill; lodging is more expensive in summer, in the foliage weeks and in Churchill in bear season.",
     lingua: 'English in Ontario and Manitoba, French in Québec, where road signs are in French only.',
     elettricita: '120 V, 60 Hz, type A and B sockets: you need an adapter.',
-    fusoOrario: 'Ontario and Québec 6 hours behind Italy, Manitoba 7.',
+    fusoOrario: 'Ontario and Québec 6 hours behind Central European Time, Manitoba 7.',
     clima:
       "Hot, humid summers in Toronto and Montréal, short, colorful autumns, long, snowy winters: in Québec winter tires are mandatory from December 1 to March 15. The Niagara boat and the whale cruises run from May to fall.",
     festivita:
       "Canada Day on July 1, Québec's holiday on June 24, Canadian Thanksgiving on the second Monday of October: lodging full and prices higher.",
-    emergenze: 'Single number 911. Italian Embassy in Ottawa, Consulates General in Toronto and Montréal.',
+    emergenze: 'Single number 911. Most embassies are in Ottawa, with many consulates in Toronto and Montréal.',
     primaDiPartire: {
       documento: 'A passport valid for your whole stay.',
       visto: 'EU and UK: no visa up to 6 months; flying in, even in transit, needs an eTA: CAN$7, valid 5 years or until the passport expires. Not by land or sea. US: no eTA.',

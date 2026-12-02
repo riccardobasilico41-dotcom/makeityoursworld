@@ -22,7 +22,7 @@ export const messicoDiaDeLosMuertosMeta: TripMeta = {
   ],
   criticita: [
     "Oaxaca lodging sold out and expensive between October 30 and November 2: book it first",
-    "Janitzio (Michoacán) is left out of the main itinerary: the Farnesina recommends avoiding non-essential travel in the state, and its night coincides with Etla's",
+    "Janitzio (Michoacán) is left out of the main itinerary: official travel advice (Italy's included) recommends avoiding non-essential travel in the state, and its night coincides with Etla's",
     "Hierve el Agua has had sudden closures from disputes between communities: check the week before",
     "Frequent road bloqueos in the state of Oaxaca, which can stop buses and close sites for hours",
     "Dangerous rip currents at Zicatela: it isn't a swimming beach",

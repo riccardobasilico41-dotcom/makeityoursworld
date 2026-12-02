@@ -13,7 +13,7 @@ export const filippine: Paese = {
     "roughly €60-110 a day per person at mid-range, excluding international flights; domestic flights and boat excursions are the items that weigh the most",
   scheda: {
     documenti:
-      "Passport with at least 6 months of remaining validity. Italian citizens enter visa-free for tourism for up to 30 days, extendable at the Bureau of Immigration offices; you need an onward ticket out of the country within the permitted period, which airlines check at boarding. Registration on the official eTravel portal (etravel.gov.ph) is mandatory and free, must be done within 72 hours before arrival and gives you a QR code to show at the airport: watch out for sites that charge for it.",
+      "Passport with at least 6 months of remaining validity. EU, UK and US citizens enter visa-free for tourism for up to 30 days, extendable at the Bureau of Immigration offices; you need an onward ticket out of the country within the permitted period, which airlines check at boarding. Registration on the official eTravel portal (etravel.gov.ph) is mandatory and free, must be done within 72 hours before arrival and gives you a QR code to show at the airport: watch out for sites that charge for it.",
     valuta:
       "Philippine peso (PHP), roughly 63-67 pesos to the euro (late 2026).",
     pagamenti:
@@ -21,21 +21,21 @@ export const filippine: Paese = {
     connettivita:
       "Smart, Globe and DITO SIMs at the airport, with your passport (registration is mandatory); tourist eSIMs are common. Good coverage in cities, weak or absent on many islands and on boats.",
     salute:
-      "Coming from Italy no vaccinations are mandatory; hepatitis A and typhoid are recommended. Dengue is present all year, more in the rainy season: repellent and long sleeves at dusk. Bottled water only. Health insurance with repatriation is essential, specific coverage for divers.",
+      "Coming from Europe or North America no vaccinations are mandatory; hepatitis A and typhoid are recommended. Dengue is present all year, more in the rainy season: repellent and long sleeves at dusk. Bottled water only. Health insurance with repatriation is essential, specific coverage for divers.",
     sicurezza:
-      "The tourist destinations of Palawan, the Visayas and Siargao can be visited with normal caution. Viaggiare Sicuri advises against the western and central areas of Mindanao and the Sulu archipelago because of terrorism and kidnappings; in Manila watch out for pickpockets and scams. The most concrete risk is natural: typhoons from June to November, earthquakes and active volcanoes. With rough seas boats stop, and during alerts the coast guard suspends departures.",
+      "The tourist destinations of Palawan, the Visayas and Siargao can be visited with normal caution. Government travel advice (GOV.UK, travel.state.gov and others) warns against the western and central areas of Mindanao and the Sulu archipelago because of terrorism and kidnappings; in Manila watch out for pickpockets and scams. The most concrete risk is natural: typhoons from June to November, earthquakes and active volcanoes. With rough seas boats stop, and during alerts the coast guard suspends departures.",
     trasportiInterni:
       "Domestic flights with Cebu Pacific, Philippine Airlines and AirSwift (El Nido) between Manila, Cebu, Puerto Princesa, Busuanga (Coron), Tagbilaran (Bohol) and Siargao; baggage is often paid separately. OceanJet fast ferries between Cebu and Bohol, fast craft between El Nido and Coron. Vans between Puerto Princesa and El Nido, Ceres buses in Cebu, tricycles and scooters on the islands. In Manila, Grab for cars and taxis.",
     costoVita:
       "Low for local food and land transport (a meal in a carinderia costs €2-4), medium for lodging and tourist restaurants, which in El Nido and Siargao have gone up a lot. Boat excursions cost €20-40 per person, plus environmental fees.",
     lingua: "Filipino (Tagalog) and English, both official: English is spoken almost everywhere. In the Visayas they speak Cebuano.",
-    elettricita: "220V, 60Hz, type A, B and C sockets: you need an adapter for Italian three-pin plugs and often for the two-pin ones too.",
-    fusoOrario: "UTC+8 all year: 7 hours ahead of Italy in winter, 6 in summer.",
+    elettricita: "220V, 60Hz, type A, B and C sockets: you need an adapter for European three-pin plugs and often for the two-pin ones too.",
+    fusoOrario: "UTC+8 all year: 7 hours ahead of Central European Time in winter, 6 in summer.",
     clima:
       "Tropical. Dry season (amihan) from December to May, hot from March to May; rainy season (habagat) from June to November, with typhoons more frequent between August and October, especially in Luzon and the eastern Visayas. Sea at 27-30 °C all year.",
     festivita:
       "Holy Week (Easter) and the Christmas-New Year period fill flights, ferries and resorts: it's best to book months ahead. In January there are the Sinulog in Cebu and the Ati-Atihan in Kalibo.",
-    emergenze: "Single number 911. Italian Embassy in Manila (Makati).",
+    emergenze: "Single number 911. Most embassies are in Manila.",
     primaDiPartire: {
       documento: 'Passport with at least 6 months\' validity from arrival, plus a return or onward ticket.',
       visto: 'No visa for up to 30 days, extendable in the country. Free eTravel registration within 72 hours before arrival is required, with a QR code. UK: same rules.',

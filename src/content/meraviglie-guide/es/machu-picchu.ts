@@ -203,7 +203,7 @@ export const guida: GuidaMeraviglia = {
     },
     {
       tipo: "Tren PeruRail o IncaRail",
-      prezzo: "desde unos 70 $ hasta más de 500 $ ida y vuelta (unos 60-430 €)",
+      prezzo: "desde unos 70 $ hasta más de 500 $ por trayecto (unos 60-430 €)",
       include: "Ollantaytambo o Cusco-Aguas Calientes; el precio cambia según clase, horario y fecha",
       dove: "perurail.com e incarail.com",
     },

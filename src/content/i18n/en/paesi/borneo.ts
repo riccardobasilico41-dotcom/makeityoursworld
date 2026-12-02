@@ -34,12 +34,12 @@ export const borneo: Paese = {
       "In the cities prices are Malaysian, low. Outside, everything changes: lodges are paid as a package with meals and activities included, permits are capped and competition is scarce. In Borneo the trip's budget gets decided, and it should be worked out beforehand.",
     lingua: "Malay and English, widely spoken. In the interior dozens of indigenous languages are spoken, such as Kadazan-Dusun in Sabah and Iban in Sarawak, and lodge guides almost always come from these communities.",
     elettricita: "240V, type G plugs with three rectangular pins, as in the rest of Malaysia.",
-    fusoOrario: "UTC+8, like all of Malaysia: 6 hours ahead of Italy during daylight saving time, 7 in winter.",
+    fusoOrario: "UTC+8, like all of Malaysia: 6 hours ahead of Central European Time in summer, 7 in winter.",
     clima:
       "Equatorial: hot, humid and rainy all year, with the driest season between March and October. A European-style dry period doesn't exist, because in the forest it rains anyway; from November to February, though, the northeast monsoon makes the sea rougher at Semporna and the forest tracks harder. On Kinabalu, above 3,000 meters, at night it gets close to zero.",
     festivita:
       "Besides the Malaysian holidays, Borneo has its own: Kaamatan in Sabah (May) and Gawai Dayak in Sarawak (early June), harvest festivals of the indigenous communities, with days of celebrations in the villages. They're the most interesting times of the year to come here, and also when transport and lodging fill up.",
-    emergenze: "Police and ambulance 999. The nearest Italian consulate is in Kuala Lumpur: in an emergency from Borneo you go through there anyway.",
+    emergenze: "Police and ambulance 999. Most embassies are in Kuala Lumpur: in an emergency from Borneo you usually go through there anyway.",
     primaDiPartire: {
       documento: 'Passport with at least 6 months\' validity from arrival and undamaged: checks are strict and allow no exceptions.',
       visto: 'No visa up to 90 days; MDAC required. Sabah and Sarawak have their own immigration control: even from Peninsular Malaysia you clear immigration with your passport.',

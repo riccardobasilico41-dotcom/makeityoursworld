@@ -17,13 +17,13 @@ I've also been to Peru twice as a volunteer: in Cusco with Proyecto Cusimaky, a 
 
 ## Scheda pratica
 - **When to go:** May to September, the dry season in the Andes. In February the Inca Trail closes for maintenance. On June 24 there's Inti Raymi in Cusco: the city is packed and prices are high, so book well ahead.
-- **Documents:** passport with at least 6 months of remaining validity. No visa for Italian citizens for up to 90 days (out of 183).
+- **Documents:** passport with at least 6 months of remaining validity. No visa for EU, UK and US citizens (Italian citizens: up to 90 days out of 183); check the rules for your nationality.
 - **Currency and payments:** nuevo sol (PEN). Cards work in Lima, Arequipa and Cusco and at tourist businesses, much less in markets, on Titicaca boats and in villages. Arrive in Puno with cash already in your pocket, in small bills.
 - **Altitude:** it's the theme of the trip. Arequipa is at 2,300 meters, Cusco at 3,400, Puno at 3,812. Soroche, altitude sickness, is a real risk. This loop climbs in steps on purpose, and the slow days are there for that.
 - **Transport:** two domestic flights (Lima-Arequipa on the way out, Cusco-Lima on the way back), tourist buses from Arequipa to Puno and from Puno to Cusco, PeruRail or IncaRail train to Machu Picchu. Flights are cheap if you book early.
 - **Safety:** the most concrete risk is fake taxi drivers outside airports. Only booked taxis or apps. In Cusco, no street money changers: they pass counterfeit or out-of-circulation bills. For long bus rides, only the main companies.
 - **Connectivity:** Claro, Movistar, Entel and Bitel, SIM at the airport with your passport. Good coverage in cities and along the tourist circuit.
-- **Electricity and time zone:** 220V, type A and C sockets; a universal adapter helps. UTC-5 all year: 7 hours behind Italy during daylight saving time, 6 in winter.
+- **Electricity and time zone:** 220V, type A and C sockets; a universal adapter helps. UTC-5 all year: 7 hours behind Central European Time in summer, 6 in winter.
 - **From the airport to the centre:** at **Lima Jorge Chávez (LIM)**, with its new terminal, the official Airport Express Lima bus reaches Miraflores in about 45-75 minutes, about 20 soles (15 each for two or more, or when bought online), roughly hourly from 7:00 to 21:00 · taxis only from the official desks inside arrivals · Uber and Cabify about 55-105 soles, only from the pick-up zone shown in the app · at **Arequipa (AQP)** and **Cusco (CUZ)** official airport taxi or hotel transfer, 15-30 minutes · the mistake to avoid is following the fake taxi drivers at the arrivals exit.
 
 ## Itinerario giorno per giorno
@@ -117,7 +117,7 @@ In line for the first **shuttle bus** (25 minutes, about $24 round trip), or on 
 
 The citadel is visited along the circuit assigned with your ticket, one-way, so stop for photos at the high points at the start, because you can't go back. I also did **Huayna Picchu** and it's beautiful, but it has to be booked months ahead, and anyone who suffers from vertigo should think hard about it. Tripods, drones and large bags aren't allowed inside. In the afternoon the train to Ollantaytambo and from there the transfer to Cusco for the night, about an hour and a half to two hours by road.
 
-**In practice:** entry about 160 soles for foreign adults, only on tuboleto.cultura.pe · Huayna Picchu and Montaña with a combined ticket, book months ahead · book the return train together with the outbound one · sleep in Cusco.
+**In practice:** entry about 152 soles for foreign adults, only on tuboleto.cultura.pe · Huayna Picchu and Montaña with a combined ticket, book months ahead · book the return train together with the outbound one · sleep in Cusco.
 
 ### Day 14 — Flight to Lima and journey home
 Cusco-Lima flight, about an hour and twenty minutes, and connection with the intercontinental flight. Leave a few hours' margin between the two flights: weather delays in Cusco are not rare, and a morning domestic flight leaves more time to recover. If you have a few free hours before leaving, take a last walk in the center or at the San Pedro market.

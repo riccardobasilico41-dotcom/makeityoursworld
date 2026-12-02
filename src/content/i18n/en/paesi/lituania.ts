@@ -16,15 +16,15 @@ export const lituania: Paese = {
   stileViaggio: ['città', 'storia', 'arte', 'natura'],
   scheda: {
     documenti:
-      'Lithuania is in the European Union, the Schengen area and the eurozone: Italian citizens just need an electronic ID card (CIE) or passport, with no formalities for tourist stays under ninety days.',
+      'Lithuania is in the European Union, the Schengen area and the eurozone: EU citizens just need a national ID card or passport, with no formalities for tourist stays under ninety days; UK and US citizens need a passport and can stay up to 90 days in any 180 without a visa.',
     valuta:
       "Euro, since 2015: it was the last of the three Baltic states to adopt it, after Estonia (2011) and Latvia (2014). Unlike destinations such as Poland, there's no currency to exchange.",
     pagamenti:
       "The country is very advanced in digital payments: cards and contactless work almost everywhere, including on city buses and at the markets. You need cash for small purchases in Trakai and a few stalls in the center.",
     connettivita:
-      'With an Italian SIM, EU roaming is included in your regular plan. 4G/5G coverage is very good in Vilnius and along the main roads, and Lithuania is among the European countries with the fastest mobile internet.',
+      'With an EU SIM, roaming is included in your regular plan; from outside the EU, check your operator\'s rates or buy a local SIM. 4G/5G coverage is very good in Vilnius and along the main roads, and Lithuania is among the European countries with the fastest mobile internet.',
     salute:
-      'The European Health Insurance Card (TEAM) is valid. No vaccinations are required. Tap water in Vilnius is safe to drink.',
+      'The European Health Insurance Card (EHIC; GHIC for UK residents) is valid. No vaccinations are required. Tap water in Vilnius is safe to drink.',
     sicurezza:
       "By European standards Vilnius is a safe capital: just the usual care about pickpockets in the most touristy areas and on crowded transport. Anyone planning the trip should keep in mind that Lithuania borders Belarus to the east and southeast and the Russian enclave of Kaliningrad to the northeast. This itinerary (Vilnius, Trakai, then Riga and Tallinn to the north) stays entirely within the western tourist corridor of the country and doesn't get near those border areas, which are outside any standard tourist route anyway.",
     trasportiInterni:
@@ -33,14 +33,14 @@ export const lituania: Paese = {
       "Low by Western and Nordic European standards, even paying in euros: a meal at a traditional bar costs a few euros, a regular dinner €10-15 per person, a local craft beer €3-5. More expensive than Kraków (where you pay in złoty), but much cheaper than the Nordic capitals covered elsewhere on the site (Oslo, Stockholm, Reykjavík).",
     lingua:
       "Lithuanian, a Baltic language with an extended Latin alphabet (letters like ą, č, ę, š, ų, ž). It is an archaic Indo-European language that linguists often cite because it has preserved many ancient features. It is only distantly related to Latvian: despite the proximity, speakers of one don't understand the other. In Vilnius English is common among younger people and in tourism, less so in the countryside.",
-    elettricita: '230V, 50Hz, type C and F sockets: Italian two-pin plugs fit without problems.',
+    elettricita: '230V, 50Hz, type C and F sockets: European two-pin plugs fit without problems.',
     fusoOrario:
-      'UTC+2 in winter, UTC+3 in summer (EET/EEST): one hour ahead of Italy all year round, with daylight saving changing on the same European weekend.',
+      'UTC+2 in winter, UTC+3 in summer (EET/EEST): one hour ahead of Central European Time all year round, with daylight saving changing on the same European weekend.',
     clima:
       'Humid continental. Winters are cold, often below freezing from December to February, and it can snow; summers, from June to August, are mild and pleasant, with very long days around the solstice. The shoulder seasons (May, September) are the best compromise between weather and crowds.',
     festivita:
       "On April 1st Užupis celebrates its \"independence day\" with events all over the neighborhood. The summer solstice (late June, the Rasos/Joninės festival) is one of the most heartfelt occasions in the country, with bonfires and songs until dawn. In December there are Christmas markets around Cathedral Square, in the Old Town.",
-    emergenze: 'Single European number 112. The Italian Embassy is in Vilnius.',
+    emergenze: 'Single European number 112. Foreign embassies are in Vilnius.',
     primaDiPartire: {
       documento: 'EU citizens: passport or national ID card valid for your whole stay. UK and US: passport issued less than 10 years ago and valid 3 months beyond your departure from Schengen.',
       visto: 'No visa for EU citizens. UK and US: visa-free up to 90 days in any 180, with EES registration (fingerprints and photo) on first entry. ETIAS is not yet in operation.',

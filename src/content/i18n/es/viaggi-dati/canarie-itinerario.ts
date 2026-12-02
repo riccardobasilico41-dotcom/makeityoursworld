@@ -24,7 +24,7 @@ export const canarieItinerarioMeta: TripMeta = {
   criticita: [
     "El permiso gratuito para el último tramo a pie hacia la cumbre del Teide es de aforo limitado (200 personas al día) y hay que reservarlo hasta 56 días antes: sin él, uno se detiene en la estación superior del teleférico",
     "En Timanfaya no se puede bajar del autobús ni caminar libremente sobre la lava, por seguridad (el suelo sigue caliente a pocos metros de la superficie) y protección del medio ambiente",
-    "Las Canarias van una hora por detrás de la España peninsular y de Italia (UTC+0 frente a UTC+1) todo el año: un detalle que genera confusión en vuelos y conexiones",
+    "Las Canarias van una hora por detrás de la España peninsular (UTC+0 frente a UTC+1) todo el año: un detalle que genera confusión en vuelos y conexiones",
     "Cuatro islas quedan fuera de este itinerario (Fuerteventura, La Palma, La Gomera, El Hierro), para concentrarse en tres cubiertas con calma en lugar de siete vistas superficialmente",
   ],
   budgetTotale: undefined,

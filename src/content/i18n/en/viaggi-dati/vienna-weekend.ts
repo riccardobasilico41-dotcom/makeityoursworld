@@ -90,6 +90,6 @@ export const viennaWeekendMeta: TripMeta = {
     { etichetta: 'Belvedere', valore: "about €20-25 for the Upper Belvedere with Klimt's \"The Kiss\"" },
     { etichetta: 'State Opera', valore: 'from about €13 to €18 for standing tickets, sold only on the day' },
     { etichetta: 'Accommodation', valore: 'around the European average; the Innere Stadt costs more than the neighboring districts' },
-    { etichetta: 'Transport', valore: 'single ticket about €2.40, day ticket about €6, 48 hours about €14' },
+    { etichetta: 'Transport', valore: 'single ticket €3.20 (2026); 24-hour, 7-day or Vienna City Card for 48-72 hours' },
   ],
 }

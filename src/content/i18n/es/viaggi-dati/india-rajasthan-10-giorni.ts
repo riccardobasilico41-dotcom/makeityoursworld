@@ -57,7 +57,7 @@ export const indiaRajasthan10GiorniMeta: TripMeta = {
     { titoloGiorno: "Día 10 — Udaipur: City Palace, lago Pichola y regreso", tratta: "Udaipur → Delhi, vuelo interno de alrededor de 1 h 30, conexión internacional", pernottamento: "Vuelo de regreso, o una noche más en Udaipur", statoPernottamento: 'consigliato', intensita: 'medio', costiNoti: "City Palace 400-700 rupias para los extranjeros; vuelo Udaipur-Delhi 4.000-8.000 rupias si se reserva con tiempo", destinazioneSlug: 'udaipur', immagine: '/images/viaggi/india-rajasthan-10-giorni/giorno-10-udaipur.jpg', imageAlt: "El City Palace de Udaipur a orillas del lago Pichola, con sus torres blancas sobre el agua" },
   ],
   budget: [
-    { etichetta: 'Vuelos intercontinentales', valore: "Italia-Delhi, orientativamente 450-900 € ida y vuelta según la temporada" },
+    { etichetta: 'Vuelos intercontinentales', valore: "Europa-Delhi (desde Italia), orientativamente 450-900 € ida y vuelta según la temporada" },
     { etichetta: 'Visado y documentos', valore: "e-Tourist Visa 25 $ (30 días) o 40 $ (un año), más el 2,5-3 % de comisión, que hay que pedir al menos 4 días antes; e-Arrival Card gratuita en las 72 horas previas" },
     { etichetta: 'Trenes', valore: "Delhi-Agra 800-1.600 rupias, Jaipur-Jodhpur 500-1.200 rupias según la clase" },
     { etichetta: 'Coche con conductor', valore: "unas 3.000-4.500 rupias por tramo (Agra-Jaipur, Jodhpur-Udaipur), o 2.800-4.000 rupias al día para todo el viaje" },

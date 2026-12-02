@@ -16,7 +16,7 @@ export const brasile: Paese = {
   stileViaggio: ['nature', 'sea', 'waterfalls', 'cities', 'wildlife'],
   scheda: {
     documenti:
-      "For Italian citizens no visa for tourism up to 90 days. A passport with at least 6 months of remaining validity is recommended. Anyone continuing overland or by river to Colombia or Peru must get exit stamps at the Polícia Federal (for example in Tabatinga) before leaving. Registering with Dove Siamo nel Mondo (the Italian foreign ministry's traveler registry) is recommended.",
+      "EU and UK citizens need no visa for tourism up to 90 days; US, Canadian and Australian citizens need an e-visa (check the rules for your nationality). A passport with at least 6 months of remaining validity is recommended. Anyone continuing overland or by river to Colombia or Peru must get exit stamps at the Polícia Federal (for example in Tabatinga) before leaving. Registering your trip with your government's traveler registry, if it has one (for example STEP for US citizens), is recommended.",
     valuta:
       "Brazilian real (BRL, R$), roughly €1 = R$6-6.5 in 2026. It's better to withdraw reais from ATMs inside banks or shopping centers instead of exchanging euros in cash.",
     pagamenti:
@@ -26,21 +26,21 @@ export const brasile: Paese = {
     salute:
       "Yellow fever vaccination recommended for many areas (Iguazú, Chapada Diamantina, Pantanal, Amazon), to be done at least 10 days beforehand; the certificate may be requested when entering Colombia or Peru from the Amazon border. Dengue is widespread: repellent and long sleeves at dusk. Bottled water, high-SPF sunscreen. Health insurance with repatriation strongly recommended.",
     sicurezza:
-      "In the big cities (Rio, Salvador, São Paulo) the concrete risk is street crime: phone thefts, snatchings even from motorbikes or bicycles, robberies in deserted areas in the evening. Constant caution: phone in your pocket, no jewelry, little cash, apps instead of walking at night, no visits to the favelas without community guides. Natural areas and small tourist towns are generally calm. Read the updated Viaggiare Sicuri page (the Italian foreign ministry's travel advisory) before leaving.",
+      "In the big cities (Rio, Salvador, São Paulo) the concrete risk is street crime: phone thefts, snatchings even from motorbikes or bicycles, robberies in deserted areas in the evening. Constant caution: phone in your pocket, no jewelry, little cash, apps instead of walking at night, no visits to the favelas without community guides. Natural areas and small tourist towns are generally calm. Read your government's updated travel advice (e.g. GOV.UK, travel.state.gov) before leaving.",
     trasportiInterni:
       "Distances require domestic flights (LATAM, GOL, Azul), much cheaper if booked early and often with a stop in São Paulo or Brasília. Long-distance buses are comfortable on medium routes. In the Lençóis Maranhenses only 4x4 with a driver; in the Pantanal a high-clearance car or packages with transfer; in the Amazon plane or boat. Official taxis and apps (Uber, 99) in cities.",
     costoVita:
-      "Moderate compared with Italy: you eat well for little at pay-by-weight places (por quilo) and botecos; lodging and tours cost more in the more touristy places and in high season (December-February, July).",
+      "Moderate compared with Western Europe: you eat well for little at pay-by-weight places (por quilo) and botecos; lodging and tours cost more in the more touristy places and in high season (December-February, July).",
     lingua: 'Portuguese. English is little spoken outside hotels and agencies; Spanish helps you get understood.',
     elettricita:
-      "127 V or 220 V depending on the city (127 V in Rio and Foz do Iguaçu, 220 V in much of the Northeast), 60 Hz, type N plugs. Italian 10 A plugs often fit; an adapter is useful, chargers 100-240 V.",
+      "127 V or 220 V depending on the city (127 V in Rio and Foz do Iguaçu, 220 V in much of the Northeast), 60 Hz, type N plugs. Thin European two-pin plugs often fit; an adapter is useful, chargers 100-240 V.",
     fusoOrario:
       "Several time zones: Rio, São Paulo, Salvador, Foz do Iguaçu and São Luís on UTC-3; Manaus and Cuiabá on UTC-4. No daylight saving time since 2019.",
     clima:
       "Tropical in most of the country. In the southeast (Rio) hot, rainy summer from December to March, mild winter from June to September. In the Northeast hot all year, with heavier rain in the austral autumn (April-June in Salvador, February-May in Maranhão). In the Pantanal dry season from July to October. In the Amazon it rains all year, with high water from April to July.",
     festivita:
       "Carnival in February or early March (Rio, Salvador, Olinda), with doubled prices and sold-out lodging; New Year's at Copacabana; festas juninas in June in the Northeast; Bumba-meu-boi in São Luís between June and July.",
-    emergenze: "Police 190, ambulance (SAMU) 192, fire department 193. Italian Embassy in Brasília, consulates in Rio de Janeiro, São Paulo and other cities.",
+    emergenze: "Police 190, ambulance (SAMU) 192, fire department 193. Most embassies are in Brasília, with consulates in Rio de Janeiro, São Paulo and other cities.",
     primaDiPartire: {
       documento: 'Passport valid for at least 6 months on entry, plus a return ticket.',
       visto: 'EU and UK: no visa for tourism up to 90 days. Make sure the Federal Police stamp your passport, or you may be fined when leaving.',

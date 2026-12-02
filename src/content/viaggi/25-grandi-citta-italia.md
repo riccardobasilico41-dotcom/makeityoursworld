@@ -51,7 +51,7 @@ Il biglietto ha un orario d'ingresso al Colosseo, mentre Foro e Palatino si visi
 ### Giorno 3 — Vaticano e le chiese
 La mattina **Musei Vaticani e Cappella Sistina**, con prenotazione. Poi San Pietro e la cupola: all'ingresso il **codice di abbigliamento viene applicato**, niente spalle e ginocchia scoperte.
 
-Il pomeriggio l'abbiamo passato nelle **chiese**, la parte di Roma che nessuno mette in programma e che è gratis: i tre Caravaggio di San Luigi dei Francesi, quelli di Santa Maria del Popolo, il Pantheon. Si mette un euro nella gettoniera per la luce e si sta dieci minuti davanti alla Vocazione di San Matteo con quattro persone intorno.
+Il pomeriggio l'abbiamo passato nelle **chiese**, la parte di Roma che nessuno mette in programma e che è gratis: i tre Caravaggio di San Luigi dei Francesi, quelli di Santa Maria del Popolo. Si mette un euro nella gettoniera per la luce e si sta dieci minuti davanti alla Vocazione di San Matteo con quattro persone intorno.
 
 Ai Musei Vaticani conviene prenotare il primo ingresso del mattino e andare dritti alla **Cappella Sistina**, che a quell'ora è ancora vivibile, per poi tornare indietro con calma verso le Stanze di Raffaello e la Pinacoteca. Da lì a **San Pietro** ci sono dieci minuti a piedi; la salita alla cupola si fa con l'ascensore fino alla terrazza e poi a piedi, per oltre trecento gradini nell'ultimo tratto. *Molte chiese del centro chiudono all'ora di pranzo, di solito tra le 12.30 e le 15: il giro del pomeriggio conviene iniziarlo dopo.* La sera, piazza Navona e i vicoli intorno a Campo de' Fiori.
 

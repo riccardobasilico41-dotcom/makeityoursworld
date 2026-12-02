@@ -14,7 +14,7 @@ export const panama: Paese = {
     "average costs for the region, higher in San Blas because of logistics: 4x4 transfer + boat $40-60 each way, nights in a cabaña on the islands $60-150 per person with meals included",
   scheda: {
     documenti:
-      "Passport valid for at least 3 months on arrival (6 is safer); no visa for tourist stays of up to 90 days for Italian citizens. On entry you may be asked for an onward ticket out of the country and proof of sufficient funds.",
+      "Passport valid for at least 3 months on arrival (6 is safer); no visa for tourist stays for many nationalities, the EU, UK and US included (Italian citizens: up to 90 days); check the limit for yours. On entry you may be asked for an onward ticket out of the country and proof of sufficient funds.",
     valuta:
       "The balboa (PAB) is pegged 1:1 to the US dollar and exists only as coins: in practice you pay in American banknotes. For currency it's the simplest country in the region: you arrive with dollars and don't need to exchange anything.",
     pagamenti:
@@ -30,13 +30,13 @@ export const panama: Paese = {
     costoVita:
       "Average costs for the region, higher in San Blas because of logistics: the 4x4 transfer plus boat is worth 40-60 USD each way and the cabañas on the islands 60-150 USD per person per night, meals included.",
     lingua: 'Spanish; English is fairly widespread in tourist and business settings, a legacy of the US presence tied to the canal.',
-    elettricita: '110V, 60Hz, type A and B sockets (North American standard): you need an adapter from Italy.',
-    fusoOrario: 'UTC-5 all year, no daylight saving time: 6 hours behind Italy during daylight saving time, 7 in winter.',
+    elettricita: '110V, 60Hz, type A and B sockets (North American standard): travellers from Europe need an adapter.',
+    fusoOrario: 'UTC-5 all year, no daylight saving time: 6 hours behind Central European Time, 7 when Europe is on summer time.',
     clima:
       "Dry season from mid-December to mid-April, the best window for the capital, San Blas and the highlands. Bocas del Toro is a story of its own, with a Caribbean microclimate in which September-October and February-March are often the sunniest periods: planning the archipelago by the calendar of the rest of the country is one of the most common mistakes.",
     festivita:
       "Carnival (February or March, depending on the year) is the most heartfelt celebration in the country and in practice shuts Panama down for four days, with Las Tablas as the epicenter. In November the fiestas patrias cluster together, with several holidays close together.",
-    emergenze: 'Single number 911. The Italian Embassy is in Panama City.',
+    emergenze: 'Single number 911. Foreign embassies are in Panama City.',
     primaDiPartire: {
       documento: 'EU citizens: passport valid 3 months on arrival. UK: 6 months after you leave, plus a blank page. Carry a return or onward ticket.',
       visto: 'No visa for tourism up to 90 days, with no extensions. Fill in the online customs declaration before arrival. UK: you may need to show US$1,000 or a credit card.',

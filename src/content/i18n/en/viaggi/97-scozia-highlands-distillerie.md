@@ -21,8 +21,8 @@ And one rule applies to the whole trip, distilleries included. In Scotland the d
 
 ## Scheda pratica
 - **When to go:** The itinerary works from May to September, with the longest days, and for me autumn, with the foliage, is beautiful too; the weather stays unpredictable in every season
-- **Documents:** Scotland is part of the United Kingdom, outside the European Union. Since April 2, 2025, Italian citizens need an **ETA**, to apply for on gov.uk or with the official UK ETA app: it costs £20 (2026) and is valid for 2 years, or until your passport expires. You need a **passport**: the ID card is accepted only in special cases.
-- **Car:** rent it in Edinburgh. The Italian driving licence is valid with no international permit. A car that isn't too big is better, for the single-track roads.
+- **Documents:** Scotland is part of the United Kingdom, outside the European Union. Since April 2, 2025, EU citizens need an **ETA** (US citizens since January 2025), to apply for on gov.uk or with the official UK ETA app: it costs £20 (2026) and is valid for 2 years, or until your passport expires. You need a **passport**: the ID card is accepted only in special cases.
+- **Car:** rent it in Edinburgh. EU and US driving licences are valid for visitors with no international permit. A car that isn't too big is better, for the single-track roads.
 - **Driving on the left:** on single-track roads you pull into the passing place on your left, or wait opposite the one on your right, and thank the other driver with a wave. You don't park in passing places. Sheep and deer cross suddenly.
 - **Drink-driving:** in Scotland the limit is 50 mg per 100 ml of blood (22 micrograms per 100 ml of breath), against 80 mg in England. My advice is zero tolerance: whoever drives doesn't drink.
 - **Distances:** they look short on the map, but times get longer with narrow roads, stops and weather. Fill up whenever you can.

@@ -29,12 +29,12 @@ export const giappone: Paese = {
       "Japonés; el inglés es limitado fuera de las grandes ciudades y de los nudos turísticos. Google Translate con diccionario sin conexión y Google Lens para los menús escritos a mano son en la práctica indispensables.",
     elettricita:
       "100V, enchufes de tipo A y B (estándar norteamericano): hace falta un adaptador. La frecuencia cambia a mitad del país (50Hz al este, en Tokio; 60Hz al oeste, en Osaka y Kioto), pero para los cargadores normales es irrelevante.",
-    fusoOrario: "UTC+9: 7 horas por delante de Italia en horario de verano, 8 en invierno.",
+    fusoOrario: "UTC+9: 7 horas por delante de la España peninsular en horario de verano, 8 en invierno.",
     clima:
       "En Tokio la floración de los sakura suele tener su pico entre finales de marzo y principios de abril, con una semana de retraso en las zonas más al norte o en altura (la pagoda Chureito cerca del Fuji, por ejemplo). El verano es caluroso y húmedo, con la temporada de tifones entre agosto y septiembre; el otoño del momiji, el follaje rojo, es la otra gran temporada para fotografiar.",
     festivita:
       "Tres periodos que conviene evitar o reservar con meses de antelación, porque se mueve todo el país y los precios se disparan: la Golden Week (finales de abril-principios de mayo), el Obon (mediados de agosto) y el Año Nuevo.",
-    emergenze: "Policía 110, ambulancia y bomberos 119. La Embajada de Italia está en Tokio, con un consulado general en Osaka.",
+    emergenze: "Policía 110, ambulancia y bomberos 119. Las embajadas están en Tokio, y algunos países tienen además consulado en Osaka: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte válido para toda la estancia, en buen estado y legible: no se exige validez mínima adicional. Hace falta billete de vuelta.',
       visto: 'Sin visado para turismo hasta 90 días cada 180. Reino Unido: visado a la llegada hasta 90 días, prorrogable allí.',

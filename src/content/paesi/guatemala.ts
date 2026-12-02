@@ -38,7 +38,7 @@ export const guatemala: Paese = {
       'Fra i paesi più economici del Centro America: un letto in ostello e i pasti nei comedor costano pochi euro, gli shuttle fra le tappe principali sui 15-30 € a tratta.',
     lingua: 'Spagnolo, affiancato da oltre venti lingue maya ancora vive (k\'iche\', kaqchikel, q\'eqchi\', tz\'utujil e altre). L\'inglese è diffuso solo nei contesti turistici.',
     elettricita: '120V, 60Hz, prese di tipo A e B (standard nordamericano): serve un adattatore dall\'Italia.',
-    fusoOrario: 'UTC-6 tutto l\'anno, senza ora legale: 7 ore indietro rispetto all\'Italia in ora legale, 8 in inverno.',
+    fusoOrario: 'UTC-6 tutto l\'anno, senza ora legale: 8 ore indietro rispetto all\'Italia quando da noi c\'è l\'ora legale, 7 in inverno.',
     clima:
       'La stagione secca, da novembre ad aprile, è la migliore per viaggiare; da maggio a ottobre piove quasi ogni pomeriggio, le strade di montagna sono più difficili e a Semuc Champey l\'acqua è meno limpida. Il clima cambia molto con la quota: Antigua e Atitlán sono fresche la sera, il Petén è caldo e umido tutto l\'anno.',
     festivita:

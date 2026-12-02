@@ -28,7 +28,7 @@ It suits people who gladly drive for many hours, couples, friends and families w
 ### Documents, ESTA and insurance
 - **Passport:** electronic (with a microchip), valid at least until the date of return; a 6-month margin avoids problems with airlines.
 - **ESTA:** only on the official site esta.cbp.dhs.gov, at least 72 hours before departure; from October 16, 2026 it costs **$40.62** (about €35) and is valid for 2 years, or until the passport expires. Sites offering it for $80-100 are intermediaries. Anyone who has been to Cuba since January 12, 2021, or to Iran, Iraq, Libya, Syria, Somalia, Sudan, Yemen or North Korea since March 1, 2011, must apply for a visa.
-- **Driver's license:** the Italian one is valid for driving as a tourist; the **international permit** is recommended and some rental companies ask for it.
+- **Driver's license:** a valid foreign license works for driving as a tourist; the **International Driving Permit**, issued in your home country, is recommended and some rental companies ask for it.
 - **Health insurance** with a high coverage limit, effectively mandatory: a hospital stay in the United States costs tens of thousands of dollars.
 
 ### National parks: tickets, the 2026 surcharge and reservations
@@ -40,7 +40,7 @@ It suits people who gladly drive for many hours, couples, friends and families w
 
 ### Car rental
 - **Pick up and return in San Francisco** to avoid the one-way surcharge, which between San Francisco and Los Angeles can exceed $300-500.
-- **Book from Italy** with full insurance (damage coverage with no deductible and additional liability, often called SLI or LIS): counter rates are much more expensive.
+- **Book before you leave** with full insurance (damage coverage with no deductible and additional liability, often called SLI or LIS): counter rates are much more expensive.
 - **Credit card** in the driver's name for the deposit; surcharges for drivers under 25 and for a second driver.
 - **Tolls:** the Golden Gate Bridge is paid only electronically on exiting Marin toward the city, and the rental company charges the toll with a fee. Few other toll roads along this itinerary.
 - **Snow chains:** in the Sierra Nevada, from October to April, they may be mandatory; many contracts forbid their use, so on snow days it's better not to go up.
@@ -67,7 +67,7 @@ We landed at **SFO** and went into the centre on the **BART** metro, in half an 
 
 In the evening, for a first taste of the city, we had dinner in **North Beach**, the Italian neighbourhood, or in **Chinatown**, the oldest in North America. The two areas are side by side: you enter Chinatown through the **Dragon Gate** on Grant Avenue and in a few minutes on foot you reach the cafés and pizzerias of North Beach, with City Lights bookstore, linked to the Beat Generation writers. *On the first day, stay awake until evening and have an early dinner: it's the quickest way to get over the jet lag.*
 
-**In practice:** BART airport-downtown about $10-12, 30 minutes · Clipper card or app for streetcars, cable cars and buses · time difference: 9 hours behind Italy, best to stay awake until evening.
+**In practice:** BART airport-downtown about $10-12, 30 minutes · Clipper card or app for streetcars, cable cars and buses · time difference: 9 hours behind Central European Time, 8 behind the UK, best to stay awake until evening.
 
 ### Day 2 — San Francisco: the Golden Gate, the Presidio and Alcatraz
 In the morning we crossed the **Golden Gate Bridge** on foot or on a rented bike, starting from the **Presidio**, to **Sausalito** on the other side, returning by ferry. The bridge is almost three kilometres long and takes less than an hour to cross on foot; by bike the ride to Sausalito, all on bike paths and quiet roads, takes a couple of hours with stops. The best views of the bridge are from **Battery Spencer**, on the Marin side, and from **Baker Beach**. In summer, morning fog can cover it completely: the middle of the day is best.

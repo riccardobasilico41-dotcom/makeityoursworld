@@ -55,7 +55,7 @@ export const maldiveGuidaMeta: TripMeta = {
     { titoloGiorno: 'Día 10 — Malé y partida', tratta: 'Hulhumalé → Malé → aeropuerto de Velana, ferri 10 minutos', pernottamento: 'Vuelo de regreso', statoPernottamento: 'consigliato', intensita: 'leggero', costiNoti: 'Ferri Malé-aeropuerto 1-2 $', destinazioneSlug: 'male-hulhumale', immagine: '/images/viaggi/maldive-guida/giorno-10-male-hulhumale.jpg', imageAlt: "Malé vista desde arriba, con la ciudad repleta de edificios y el puente hacia la isla del aeropuerto" },
   ],
   budget: [
-    { etichetta: 'Vuelos intercontinentales', valore: 'Italia-Malé indicativamente 600-1.200 € ida y vuelta con una escala' },
+    { etichetta: 'Vuelos intercontinentales', valore: 'Europa-Malé (desde Italia) indicativamente 600-1.200 € ida y vuelta con una escala' },
     { etichetta: 'Guesthouse en isla local', valore: '60-150 $ la noche la doble con desayuno, más impuestos' },
     { etichetta: 'Resort', valore: 'desde 300-400 $ la noche en gama media, mucho más en gama alta' },
     { etichetta: 'Impuestos sobre la estancia', valore: 'green tax 6 $ (guesthouse de hasta 50 habitaciones) o 12 $ (resort) por persona y noche, TGST 17 %, servicio 10 %; tasa de salida 50 $ + 50 $ de tasa aeroportuaria, normalmente incluidas en el billete' },

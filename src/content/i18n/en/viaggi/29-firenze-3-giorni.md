@@ -42,7 +42,7 @@ Then the **Baptistery**, the oldest building on the square. Inside, the dome is 
 
 **Giotto's Bell Tower** only if your legs can take a second climb: it's 414 steps, the staircase is more comfortable than the dome's, and **the advantage is that from there you can see the dome**, which obviously you can't do from the dome.
 
-In the afternoon we went to the **Museo dell'Opera del Duomo**, the part almost everyone cuts, and that's a mistake. It has **the original Gates of Paradise**, Donatello's wooden **Magdalene** and the **Bandini Pietà**, Michelangelo's last sculpture, unfinished, which he himself attacked with a hammer and in which he probably portrayed himself as Nicodemus. There is also the full-scale reconstruction of the Duomo's medieval facade, never finished and later demolished.
+In the afternoon we went to the **Museo dell'Opera del Duomo**, the part almost everyone cuts, and that's a mistake. It has **the original Gates of Paradise**, Donatello's wooden **Magdalene** and the **Bandini Pietà**, one of Michelangelo's last sculptures, unfinished, which he himself attacked with a hammer and in which he probably portrayed himself as Nicodemus. There is also the full-scale reconstruction of the Duomo's medieval facade, never finished and later demolished.
 
 We closed the day in **Piazza della Signoria** and the **Loggia dei Lanzi**, an open-air sculpture museum, free and always open, with Cellini's **Perseus** and Giambologna's **Rape of the Sabine Women**. The David in the square is a copy.
 

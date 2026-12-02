@@ -17,7 +17,7 @@ A spoiler from my own trip: the classic route is packed with tourists everywhere
 
 ## Scheda pratica
 - **When to go:** late April to early June and October to mid-November. Kamikochi opens in mid-April and closes in mid-November (in 2026 from April 17 to November 15). June-July is the rainy season over most of Honshu, August is hot and humid. In winter Shirakawa-go and Takayama are under snow: beautiful, but Kamikochi is closed and the Nakasendō can have snow on its stone steps.
-- **Documents:** Italian citizens need no tourist visa for up to 90 days, with a passport valid for the whole stay.
+- **Documents:** EU, UK and US citizens need no tourist visa for up to 90 days, with a passport valid for the whole stay.
 - **Currency:** yen. Cards work almost everywhere in the cities; in mountain villages, in the Kamikochi lodges and in some shukubō you need cash.
 - **JR Pass:** in 2026 the ordinary 14-day pass costs 80,000 yen bought online (84,000 from an agency abroad), the 7-day one 50,000. It covers the Hikari and Kodama Shinkansen, the Hokuriku Shinkansen, and the Hida and Thunderbird limited expresses. Nozomi trains need a separate special ticket (4,960 yen between Tokyo and Kyoto). It doesn't cover the buses to Magome, Kamikochi and Shirakawa-go, the Odakyu lines to Hakone or the Nankai to Kōya-san: add up the legs before you buy it.
 - **Buses to book:** some Nohi bus runs between Takayama, Shirakawa-go and Kanazawa are reservation only. The direct Matsumoto-Takayama bus is reservation only; times and rules for the Kamikochi buses are on the operators' websites. Better to check as soon as you have your dates.

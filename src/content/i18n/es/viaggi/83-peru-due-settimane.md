@@ -17,13 +17,13 @@ También estuve en Perú dos veces como voluntario: en Cusco con el Proyecto Cus
 
 ## Scheda pratica
 - **Cuándo ir:** de mayo a septiembre, la estación seca de los Andes. En febrero el Camino Inca cierra por mantenimiento. El 24 de junio es el Inti Raymi en Cusco: ciudad llena y precios altos, hay que reservar con mucha antelación.
-- **Documentos:** pasaporte con al menos 6 meses de validez restante. Sin visado para los ciudadanos italianos hasta 90 días (de 183).
+- **Documentos:** pasaporte con al menos 6 meses de validez restante. Sin visado para los ciudadanos de la UE hasta 90 días (de 183).
 - **Moneda y pagos:** nuevo sol (PEN). Las tarjetas funcionan en Lima, Arequipa y Cusco y en los establecimientos turísticos, mucho menos en los mercados, en las barcas del Titicaca y en los pueblos. A Puno se llega con el efectivo ya en el bolsillo, en billetes pequeños.
 - **Altitud:** es el tema del viaje. Arequipa está a 2.300 metros, Cusco a 3.400, Puno a 3.812. El soroche, el mal de altura, es un riesgo real. Este recorrido sube por escalones a propósito, y para eso sirven los días lentos.
 - **Transporte:** dos vuelos internos (Lima-Arequipa a la ida, Cusco-Lima a la vuelta), autobuses turísticos de Arequipa a Puno y de Puno a Cusco, tren PeruRail o IncaRail a Machu Picchu. Los vuelos cuestan poco si se reservan con antelación.
 - **Seguridad:** el riesgo más concreto son los falsos taxistas a la salida de los aeropuertos. Solo taxis reservados o apps. En Cusco, nada de cambistas callejeros: pasan billetes falsos o fuera de circulación. Para los autobuses largos, solo las compañías principales.
 - **Conectividad:** Claro, Movistar, Entel y Bitel, SIM en el aeropuerto con el pasaporte. Buena cobertura en las ciudades y a lo largo del circuito turístico.
-- **Electricidad y huso horario:** 220 V, enchufes de tipo A y C; un adaptador universal ayuda. UTC-5 todo el año: 7 horas menos que en Italia con el horario de verano, 6 en invierno.
+- **Electricidad y huso horario:** 220 V, enchufes de tipo A y C; un adaptador universal ayuda. UTC-5 todo el año: 7 horas menos que en la España peninsular con el horario de verano, 6 en invierno.
 - **Del aeropuerto al centro:** en **Lima Jorge Chávez (LIM)**, con la nueva terminal, el autobús oficial Airport Express Lima lleva a Miraflores en unos 45-75 minutos, unos 20 soles (15 por persona si van dos o más o comprando online), con salidas cada hora aproximadamente de 7:00 a 21:00 · taxi solo en los mostradores oficiales dentro de llegadas · Uber y Cabify unos 55-105 soles, solo desde la zona de recogida que indica la app · en **Arequipa (AQP)** y **Cusco (CUZ)** taxi oficial del aeropuerto o traslado del hotel, 15-30 minutos · el error que hay que evitar es seguir a los falsos taxistas a la salida de llegadas.
 
 ## Itinerario giorno per giorno
@@ -117,7 +117,7 @@ En la cola del primer **bus lanzadera** (25 minutos, unos 24 $ ida y vuelta), o 
 
 La ciudadela se visita por el circuito asignado con la entrada, en un solo sentido, así que conviene parar para las fotos en los puntos altos al principio, porque no se puede volver atrás. Yo hice también el **Huayna Picchu** y es precioso, pero hay que reservarlo con meses de antelación, y quien sufre de vértigo debe pensarlo bien. Dentro no se entra con trípodes, drones ni bolsos grandes. Por la tarde tren hacia Ollantaytambo y desde allí traslado a Cusco para la noche, alrededor de una hora y media o dos de carretera.
 
-**En la práctica:** entrada unos 160 soles para extranjeros adultos, solo en tuboleto.cultura.pe · Huayna Picchu y Montaña con entrada combinada, reservar con meses de antelación · tren de vuelta para reservar junto con el de ida · dormir en Cusco.
+**En la práctica:** entrada unos 152 soles para extranjeros adultos, solo en tuboleto.cultura.pe · Huayna Picchu y Montaña con entrada combinada, reservar con meses de antelación · tren de vuelta para reservar junto con el de ida · dormir en Cusco.
 
 ### Día 14 — Vuelo a Lima y regreso
 Vuelo Cusco-Lima, alrededor de una hora y veinte, y conexión con el vuelo intercontinental. Mejor dejar unas horas de margen entre los dos vuelos: en Cusco los retrasos por el clima no son raros, y un vuelo nacional de la mañana deja más tiempo para reaccionar. Quien tenga unas horas libres antes de salir da una última vuelta por el centro o por el mercado de San Pedro.

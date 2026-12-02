@@ -19,7 +19,7 @@ This guide lays out the classic Ontario and Québec itinerary, the one you do in
 
 ### Documents, eTA and driver's license
 - **Passport** valid for the whole length of your stay.
-- **eTA (Electronic Travel Authorization):** you need it if, like Italian citizens, you're visa-exempt and arrive in Canada **by air**. It costs **CAD 7** per person and is valid for up to **five years**, or until your passport expires if that comes first. You apply only on the official Canadian government website (canada.ca); it usually arrives by email within minutes, but the government recommends having it before you buy your flight. The passport number you enter must match the document you use at check-in. If you enter by land from the United States, you don't need one.
+- **eTA (Electronic Travel Authorization):** you need it if, like EU and UK citizens, you're visa-exempt (US citizens don't need one) and arrive in Canada **by air**. It costs **CAD 7** per person and is valid for up to **five years**, or until your passport expires if that comes first. You apply only on the official Canadian government website (canada.ca); it usually arrives by email within minutes, but the government recommends having it before you buy your flight. The passport number you enter must match the document you use at check-in. If you enter by land from the United States, you don't need one.
 - **Driver's license:** in **Ontario** a valid foreign license is enough for tourists to drive for up to three months; in **Québec** the SAAQ accepts it for up to six consecutive months. An **International Driving Permit** isn't mandatory for a two-week trip, but it's useful and some rental companies ask for it: you get it before leaving, since you can't get one in Canada.
 - **Health insurance** with a high coverage limit: care for non-residents is expensive.
 
@@ -27,7 +27,7 @@ This guide lays out the classic Ontario and Québec itinerary, the one you do in
 - **From the airport to the centre:** from **Toronto Pearson (YYZ)** the **UP Express** train reaches Union Station in 25 minutes, CAD 12.35 (9.25 with a PRESTO card), every 15 minutes from about 5am to 1am · TTC bus 900 to Kipling subway, about CAD 3.30, slower · **taxis and limousines** at a flat zone fare, about CAD 60-70 to downtown plus tip · **Uber/Lyft** from the zone shown in the app · if you rent a car, pick it up on arrival · at **Montréal-Trudeau (YUL)** the **747** bus goes downtown in 45-70 minutes, CAD 11 including a 24-hour pass, running 24 hours a day; taxis have a flat fare to downtown, about CAD 49.45 by day and 56.70 at night.
 - **One-way Toronto-Montréal:** returning the car in another province almost always carries a surcharge. It's worth asking for it in the quote and comparing it with the cost of a return flight to Toronto. Alternatively you can do a loop and go back to Toronto, adding about 550 km (340 miles).
 - **Pickup or SUV:** you don't need one for the roads on this itinerary, which are all paved, but a big vehicle is handy with luggage. Rental pickups usually have an open bed: keep suitcases in the cab or covered.
-- **Book from Italy** with unlimited mileage and full insurance; you need a credit card in the driver's name for the deposit.
+- **Book before you leave** with unlimited mileage and full insurance; you need a credit card in the driver's name for the deposit.
 - **Tolls, the 407 ETR:** around Toronto the **407 ETR** expressway is electronic toll only, with no toll booths. From January 1, 2026, rates for cars run from about **CAD 0.50 to 1.19 per kilometer**, depending on zone, time and direction. Without a transponder the plate is photographed and the bill goes to the rental company, which passes it on to you with its fees. Just set the GPS to "avoid tolls": the free **401** follows the same route, usually with more traffic.
 - **Rules that surprise you:** speed limits in km/h (usually 100 on highways, lower in many areas), right turn on red allowed in Ontario but **banned on the whole island of Montréal**; stopped school buses with lights flashing must not be passed in either direction. In Québec the road signs are in French only. From **December 1 to March 15** winter tires are mandatory in Québec.
 - **Roads:** wide, well-kept highways between cities; heavy traffic in Toronto and Montréal at rush hour and frequent roadworks in summer.
@@ -39,7 +39,7 @@ This guide lays out the classic Ontario and Québec itinerary, the one you do in
 
 ### Weather, time zone and electricity
 - **When to go:** June to September to have everything open, with hot, humid summers in Toronto and Montréal; late September to mid-October for the foliage, with cold nights. In winter the cities are under snow, the Niagara boat doesn't run and the whale cruises are shut down.
-- **Time zone:** Ontario and Québec are 6 hours behind Italy; Churchill and Winnipeg 7.
+- **Time zone:** Ontario and Québec are 6 hours behind Central European Time; Churchill and Winnipeg 7.
 - **Electricity:** 120 V, type A and B sockets, you need an adapter.
 
 ## Itinerario giorno per giorno

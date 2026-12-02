@@ -26,7 +26,7 @@ export const brasileItinerarioMeta: TripMeta = {
     'Robos de teléfonos y tirones en Río y Salvador: hacen falta reglas de prudencia constantes',
     'Los Lençóis Maranhenses solo funcionan de junio a septiembre; fuera de temporada las lagunas están vacías',
     'Vacuna de la fiebre amarilla recomendada para Iguazú, Lençóis Maranhenses, Pantanal y Amazonia',
-    'Los precios de parques y barcos cambian a menudo; Viaggiare Sicuri desaconseja cualquier visita a las favelas, incluso guiada',
+    'Los precios de parques y barcos cambian a menudo; las recomendaciones de viaje oficiales desaconsejan cualquier visita a las favelas, incluso guiada',
   ],
   budgetTotale: undefined,
   viaggioInBreve: {

@@ -16,13 +16,13 @@ export const paesiBassi: Paese = {
   stileViaggio: ['città', 'arte', 'storia', 'cicloturismo'],
   scheda: {
     documenti:
-      "Los Países Bajos están en la Unión Europea y en el espacio Schengen: a los ciudadanos italianos les basta el documento de identidad electrónico (CIE) o el pasaporte, sin formalidades para estancias turísticas de menos de tres meses.",
+      "Los Países Bajos están en la Unión Europea y en el espacio Schengen: a los ciudadanos de la UE les basta el documento nacional de identidad o el pasaporte, sin formalidades para estancias turísticas de menos de tres meses.",
     valuta:
-      'Euro (€), como Italia: no hace falta cambiar nada.',
+      'Euro (€): no hace falta cambiar nada si vienes de la eurozona.',
     pagamenti:
       "En pagos digitales es de los países más avanzados del mundo, al contrario que muchos destinos turísticos: muchísimas tiendas, bares, restaurantes e incluso algunos mercadillos aceptan solo tarjeta o contactless, y un cierto número no acepta efectivo. Es la sorpresa más común para quien llega pensando «mejor llevar siempre algo de efectivo»: conviene, en cambio, asegurarse de que la propia tarjeta funcione sin problemas (Maestro/V PAY están tan extendidas como Visa/Mastercard) y no contar con el efectivo como plan B.",
     connettivita:
-      "Con una SIM italiana el roaming UE está incluido en las tarifas normales. Cobertura 4G/5G capilar en todo el país, Ámsterdam incluida.",
+      "Con una SIM de un país de la UE el roaming está incluido en las tarifas normales. Cobertura 4G/5G capilar en todo el país, Ámsterdam incluida.",
     salute:
       "Vale la tarjeta sanitaria europea (TSE). No se exige ninguna vacunación. En todos los Países Bajos el agua del grifo es potable y de buena calidad.",
     sicurezza:
@@ -31,13 +31,13 @@ export const paesiBassi: Paese = {
       "El centro se recorre muy bien a pie, pero la forma más natural de moverse es la bicicleta, con alquileres por todas partes (10-15 € al día). Como alternativa, tranvía, autobús y metro GVB cubren la ciudad, con billetes por tiempo o con la OV-chipkaart contactless (en los transportes se puede pagar directamente con tarjeta de crédito o débito contactless). El coche no hace falta: en el centro se desincentiva el tráfico privado y el aparcamiento es caro y escaso.",
     costoVita: 'Alto para los estándares europeos: una comida normal en restaurante parte de 20-25 € por persona, una cerveza en el bar 5-6 €, un café 3-4 €.',
     lingua: "Neerlandés. El inglés lo habla casi todo el mundo, y muy bien, no solo en el sector turístico: es probablemente el país europeo donde menos hace falta saber siquiera algunas palabras de la lengua local.",
-    elettricita: '230 V, 50 Hz, enchufes de tipo C y F: los enchufes italianos de dos polos entran sin problemas, los de tres polos con toma de tierra pueden requerir un adaptador.',
-    fusoOrario: 'UTC+1 (CET), el mismo huso horario que Italia todo el año, horario de verano incluido: ninguna diferencia horaria.',
+    elettricita: '230 V, 50 Hz, enchufes de tipo C y F: las clavijas europeas de dos polos entran sin problemas, los de tres polos con toma de tierra pueden requerir un adaptador.',
+    fusoOrario: 'UTC+1 (CET), el mismo huso horario que la España peninsular todo el año, horario de verano incluido: ninguna diferencia horaria.',
     clima:
       "Oceánico, suave pero inestable todo el año: llueve a menudo, incluso en verano, y el viento (Ámsterdam está cerca del mar) se nota sobre todo en los canales y en bicicleta. Las temperaturas rara vez son extremas, en un sentido o en otro, pero un chubasquero o un paraguas compacto hacen falta en cualquier estación.",
     festivita:
       "El 27 de abril, Koningsdag (Día del Rey), es el mayor evento ciudadano del año: Ámsterdam se viste de naranja, los canales se llenan de barcas y el centro se convierte en un único gran mercadillo y fiesta callejera. La ciudad está preciosa pero abarrotada, y los alojamientos hay que reservarlos con mucha antelación. En diciembre, mercadillos de Navidad y luces a lo largo de los canales (Amsterdam Light Festival, de finales de noviembre a enero).",
-    emergenze: 'Número único europeo 112. La Embajada de Italia está en La Haya; en Ámsterdam hay un Consulado General de Italia.',
+    emergenze: 'Número único europeo 112. Las embajadas están en La Haya, y algunos países tienen además consulado en Ámsterdam: localiza antes de salir la de tu país.',
     primaDiPartire: {
       documento: 'Ciudadanos UE: pasaporte o DNI en vigor. Reino Unido y EE. UU.: pasaporte expedido hace menos de 10 años y válido 3 meses tras salir del espacio Schengen.',
       visto: 'Sin visado para ciudadanos UE. Reino Unido y EE. UU.: sin visado hasta 90 días cada 180, con registro EES (huellas y foto) en la primera entrada. ETIAS aún no está operativo.',

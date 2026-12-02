@@ -38,7 +38,7 @@ export const belize: Paese = {
     lingua:
       'Inglese, unica lingua ufficiale: è l\'ex Honduras Britannico e l\'unico paese anglofono della regione. Sono diffusi anche il creolo belizeano, lo spagnolo, il garifuna e alcune lingue maya.',
     elettricita: '110-120V, 60Hz, prese di tipo A e B (standard nordamericano): serve un adattatore dall\'Italia.',
-    fusoOrario: 'UTC-6 tutto l\'anno, senza ora legale: 7 ore indietro rispetto all\'Italia in ora legale, 8 in inverno.',
+    fusoOrario: 'UTC-6 tutto l\'anno, senza ora legale: 8 ore indietro rispetto all\'Italia quando da noi c\'è l\'ora legale, 7 in inverno.',
     clima:
       'La stagione secca, da dicembre ad aprile, è la migliore per il mare limpido e la visibilità sott\'acqua. Da giugno a novembre è la stagione delle piogge, che coincide con quella degli uragani: prezzi più bassi, ma si rischia sul serio di perdere giornate o di trovare chiusure (la grotta ATM può chiudere dopo piogge intense).',
     festivita:

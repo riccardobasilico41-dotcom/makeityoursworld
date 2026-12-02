@@ -12,7 +12,7 @@ export const sriLanka: Paese = {
   budgetIndicativo: "about €250 a head of common fund at departure, plus another €200 a head during the trip for food, drinks and extra activities",
   scheda: {
     documenti:
-      "Passport valid for at least 6 months. The ETA (electronic authorization) is still mandatory and is requested at eta.gov.lk, but since May 25, 2026 it has been free for holders of an Italian passport; before that it cost about €70 per person. It is valid for 30 days. The yellow fever vaccination is mandatory only for those arriving from a risk country.",
+      "Passport valid for at least 6 months. The ETA (electronic authorization) is still mandatory and is requested at eta.gov.lk, but since May 25, 2026 it has been free for citizens of a list of countries that includes Italy and the UK (check whether yours is on it); before that it cost about €70 per person. It is valid for 30 days. The yellow fever vaccination is mandatory only for those arriving from a risk country.",
     valuta: "Sri Lankan rupee (LKR). It's best to exchange or withdraw on the spot and always keep cash for small operators.",
     pagamenti:
       "Cards work in hotels and tourist restaurants, but many local places, guides, safari jeeps and small operators take only cash in rupees. Tips should be factored in too, which are almost always left for guides and drivers.",
@@ -27,16 +27,16 @@ export const sriLanka: Paese = {
     costoVita: "Cheap: on average €250 a head of initial budget plus another €200 during the trip cover food, drinks, souvenirs and extra activities.",
     lingua: "The official languages are Sinhala and Tamil. English, a colonial legacy, is widespread and on the tourist circuit it is spoken without difficulty.",
     elettricita:
-      "230V, 50Hz, but the sockets are types D and M, with three round pins (BS546 standard): neither Italian nor the classic British ones. It is one of the adapters people most often forget.",
-    fusoOrario: "UTC+5:30: 3 and a half hours ahead of Italy during daylight saving time, 4 and a half in winter.",
+      "230V, 50Hz, but the sockets are types D and M, with three round pins (BS546 standard): neither continental European nor the classic British ones. It is one of the adapters people most often forget.",
+    fusoOrario: "UTC+5:30: 3 and a half hours ahead of Central European Time in summer, 4 and a half in winter.",
     clima:
       "Two staggered monsoons make the island visitable all year, by changing area. The southwest one (May-September) hits the west and south coast, the northeast one (October-January) the east coast and the north. In November, for the sea in the southwest it is already low season, while for Adam's Peak it is high season; the pilgrimage period, with the lit staircase, runs from December to May.",
     festivita:
       "Every month the Poya day, the full moon, is a holiday: alcohol is not sold and many activities close or slow down. Anyone who doesn't know is surprised, so it's worth checking the calendar before setting the stops.",
-    emergenze: "Police 119, ambulance 1990. The Italian Embassy is in Colombo.",
+    emergenze: "Police 119, ambulance 1990. Foreign embassies are in Colombo.",
     primaDiPartire: {
       documento: 'Passport valid for at least 6 months, with two consecutive blank pages for the visa and stamps.',
-      visto: 'You need an online ETA before travelling; it is free for Italian passport holders since 25 May 2026 and for British citizens too. It allows a 30-day stay.',
+      visto: 'You need an online ETA before travelling; since 25 May 2026 it is free for citizens of a list of countries that includes Italy and the UK. It allows a 30-day stay.',
       vaccini: 'None required, except yellow fever if arriving from a risk country. Recommended: hepatitis A and B, typhoid; for some, Japanese encephalitis and rabies.',
       sim: 'Local SIMs must be registered with ID: tourists use their passport.',
       pagamenti: 'Euros and US dollars in cash are widely accepted; cards work mainly in tourist businesses. ATMs are scarce in rural areas, especially in the north.',

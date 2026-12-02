@@ -21,7 +21,7 @@ export const dati: DatiMesiPaese = {
     economico: { dormire: 10, mangiare: 15, trasporti: 15, attivita: 20 },
     medio: { dormire: 35, mangiare: 25, trasporti: 25, attivita: 40 },
     comfort: { dormire: 100, mangiare: 50, trasporti: 45, attivita: 70 },
-    nota: {"it": "Paese economico, ma il treno per Machu Picchu costa 70-500 $ A/R e i lodge amazzonici 300-400 $ per tre notti.", "en": "A cheap country, but the Machu Picchu train costs 70-500 $ return and Amazon lodges 300-400 $ for three nights.", "es": "País barato, pero el tren a Machu Picchu cuesta 70-500 $ ida y vuelta y los lodges amazónicos 300-400 $ por tres noches."},
+    nota: {"it": "Paese economico, ma il treno per Machu Picchu costa 70-500 $ a tratta e i lodge amazzonici 300-400 $ per tre notti.", "en": "A cheap country, but the Machu Picchu train costs $70-500 each way and Amazon lodges 300-400 $ for three nights.", "es": "País barato, pero el tren a Machu Picchu cuesta 70-500 $ por trayecto y los lodges amazónicos 300-400 $ por tres noches."},
   },
   aggiornato: '2026-11',
 }

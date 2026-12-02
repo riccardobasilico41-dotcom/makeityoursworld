@@ -12,7 +12,7 @@ export const costaRica: Paese = {
   budgetIndicativo: "about €250 each in extra activities, on top of flights and accommodation",
   scheda: {
     documenti:
-      "Passport with at least 90 days of remaining validity from entry (6 months is safer). No visa for tourism up to 180 days for Italian citizens. The onward ticket out of the country is an entry requirement and they always check it at the airport: book it before boarding.",
+      "Passport with at least 90 days of remaining validity from entry (6 months is safer). No visa for tourism up to 180 days for EU, UK and US citizens. The onward ticket out of the country is an entry requirement and they always check it at the airport: book it before boarding.",
     valuta:
       "Costa Rican colón (CRC), roughly €1 = 600 CRC. The US dollar works as a parallel currency and is accepted almost everywhere. Banks exchange euros but at poor rates: it's better to arrive with dollars or withdraw on the spot.",
     pagamenti:
@@ -28,12 +28,12 @@ export const costaRica: Paese = {
     costoVita:
       "It's the most expensive country in mainland Central America. Activities cost a lot (a day of rafting or ziplining runs $60 to $120 per person), and those traveling with an organized tour should budget €350-500 in total extras.",
     lingua: "Spanish; English is widely spoken throughout the tourism sector.",
-    elettricita: "120V, 60Hz, type A and B sockets (North American standard): you need an adapter from Italy.",
-    fusoOrario: "UTC-6 all year, no daylight saving time: 8 hours behind Italy during daylight saving time, 7 in winter.",
+    elettricita: "120V, 60Hz, type A and B sockets (North American standard): European plugs need an adapter.",
+    fusoOrario: "UTC-6 all year, no daylight saving time: 8 hours behind Central European Time in summer, 7 in winter.",
     clima:
       "Dry season from December to April on the highlands and Pacific coast, the best time for trekking and outdoor activities. From June to November tropical storms arrive, with flooding, landslides and disrupted transport. The Caribbean coast follows its own cycle and can see rain in any month. For whales at Uvita the best windows are January-March and July-October.",
     festivita: "The weeks around Christmas and Semana Santa are the domestic peak periods, with higher prices and full accommodation: book well in advance.",
-    emergenze: "Single emergency number 911. The Italian Embassy is in San José.",
+    emergenze: "Single emergency number 911. Most embassies are in San José.",
     primaDiPartire: {
       documento: 'EU citizens: passport in good condition, valid 90 days on arrival, plus a return ticket. UK: valid until at least the day after you leave.',
       visto: 'No visa for tourism up to 180 days; the officer on arrival decides the exact length.',

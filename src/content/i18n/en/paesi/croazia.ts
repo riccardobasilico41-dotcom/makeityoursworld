@@ -16,22 +16,22 @@ export const croazia: Paese = {
   stileViaggio: ['sea', 'islands', 'nature', 'historic towns', 'road trip'],
   scheda: {
     documenti:
-      "European Union and, since 2023, Schengen area: Italian citizens only need an electronic ID card (CIE). To cross into Bosnia or Montenegro you need a document valid for travel abroad and, with a rental car, the rental company's authorization and the green card.",
+      "European Union and, since 2023, Schengen area: EU citizens only need a national ID card. To cross into Bosnia or Montenegro you need a document valid for travel abroad and, with a rental car, the rental company's authorization and the green card.",
     valuta: "Euro since January 1, 2023.",
     pagamenti:
       "Cards and contactless accepted almost everywhere. Cash is useful for small bars on the islands, markets and guesthouses. Avoid independent ATMs with high fees and decline conversion into your home currency.",
-    connettivita: "European Union \"roam like at home\" with Italian SIMs. Good coverage on the coast and on the main islands.",
+    connettivita: "European Union \"roam like at home\" with EU SIMs. Good coverage on the coast and on the main islands.",
     salute:
-      "European Health Insurance Card (TEAM) valid in public facilities. No vaccinations required. Watch out for heat and sun in summer and for sea urchins on the rocks.",
+      "European Health Insurance Card (EHIC) valid for EU citizens in public facilities. No vaccinations required. Watch out for heat and sun in summer and for sea urchins on the rocks.",
     sicurezza:
       "A very safe country. The main risks are traffic on the coastal roads in summer, the bora wind that can halt ferries, and sea urchins. Split, Hvar and Dubrovnik fine people who walk around the old town in swimwear, drink in the street or sit on monuments.",
     trasportiInterni:
       "Toll motorways with toll booths (free flow planned from March 1, 2027); frequent buses between the coastal cities; catamarans and ferries by Jadrolinija, TP Line and Krilo between the islands, to be booked in July-August. Since 2022 the Pelješac bridge avoids the detour through Neum (Bosnia) on the way to Dubrovnik.",
     costoVita:
-      "Similar to Italy in the inland cities, higher on the coast in high season, very high in Dubrovnik and Hvar. Tourist tax of about €1.50-3 per person per night in summer.",
+      "Moderate in the inland cities, higher on the coast in high season, very high in Dubrovnik and Hvar. Tourist tax of about €1.50-3 per person per night in summer.",
     lingua: "Croatian. English widely spoken throughout tourism; Italian often understood in Istria and Dalmatia.",
-    elettricita: "230 V, 50 Hz, type C and F sockets as in Italy.",
-    fusoOrario: "UTC+1, UTC+2 in daylight saving time: same time zone as Italy.",
+    elettricita: "230 V, 50 Hz, type C and F sockets, the standard continental European ones.",
+    fusoOrario: "UTC+1, UTC+2 in daylight saving time: Central European Time.",
     clima:
       "Mediterranean on the coast, with hot, dry summers (30-35 °C in July-August) and mild, windy winters; continental inland, with cold winters in Zagreb and Plitvice, where it can snow.",
     festivita:

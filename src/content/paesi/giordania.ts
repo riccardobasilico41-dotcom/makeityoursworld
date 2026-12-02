@@ -33,7 +33,7 @@ export const giordania: Paese = {
     emergenze: 'Numero unico 911. L\'Ambasciata d\'Italia si trova ad Amman.',
     primaDiPartire: {
       documento: 'Passaporto con almeno 6 mesi di validità residua all\'ingresso.',
-      visto: 'Visto obbligatorio: online (Ministero dell\'Interno) o all\'arrivo ad Amman, 40 JOD, valido 3 mesi. Il Jordan Pass lo include se resti almeno 3 notti.',
+      visto: 'Visto obbligatorio: online (Ministero dell\'Interno) o all\'arrivo ad Amman, 40 JOD, valido 3 mesi. Il Jordan Pass lo include se resti almeno 2 notti consecutive.',
       vaccini: 'Febbre gialla obbligatoria solo se arrivi da un Paese a rischio. Consigliate: epatite A, tifo; per alcuni epatite B e rabbia.',
       prese: '220 V, 50 Hz, prese per spine a due poli tondi: le spine italiane a due poli entrano, per le tripolari serve un adattatore.',
       sim: 'Tre operatori (Zain, Orange, Umniah): le SIM prepagate si trovano facilmente in tutto il Paese. WhatsApp funziona male per chiamate e videochiamate.',

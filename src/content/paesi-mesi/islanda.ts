@@ -15,7 +15,7 @@ export const dati: DatiMesiPaese = {
     { voto: 'buono', tmax: 11, tmin: 6, pioggia: 'molta', nota: {"it": "Prime aurore boreali; strade F in chiusura", "en": "First northern lights; F-roads start closing", "es": "Primeras auroras; las pistas F empiezan a cerrar"} },
     { voto: 'buono', tmax: 8, tmin: 3, pioggia: 'media' },
     { voto: 'sconsigliato', tmax: 5, tmin: 0, pioggia: 'molta' },
-    { voto: 'sconsigliato', tmax: 3, tmin: -2, pioggia: 'molta', nota: {"it": "Notte polare: 4-5 ore di luce, strade del nord a rischio", "en": "Polar night: 4-5 hours of daylight, northern roads at risk", "es": "Noche polar: 4-5 horas de luz, carreteras del norte en riesgo"} },
+    { voto: 'sconsigliato', tmax: 3, tmin: -2, pioggia: 'molta', nota: {"it": "Giornate cortissime: 4-5 ore di luce, strade del nord a rischio", "en": "Very short days: 4-5 hours of daylight, northern roads at risk", "es": "Días cortísimos: 4-5 horas de luz, carreteras del norte en riesgo"} },
   ],
   costi: {
     economico: { dormire: 35, mangiare: 40, trasporti: 40, attivita: 20 },

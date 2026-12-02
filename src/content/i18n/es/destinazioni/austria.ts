@@ -340,7 +340,7 @@ export const destinazioniAustria: Destinazione[] = [
       },
       {
         domanda: "¿Compensa un abono de transporte diario?",
-        risposta: "Sí, si se hacen más de dos trayectos al día: el billete sencillo cuesta unos 2,40 €, el de un día unos 6 € y el de 48 horas unos 14 €. El casco antiguo, de todos modos, se recorre a pie.",
+        risposta: "Sí, si se hacen más de dos trayectos al día: el billete sencillo cuesta 3,20 € desde 2026, y el de 24 horas se amortiza con unos tres trayectos. El casco antiguo, de todos modos, se recorre a pie.",
       },
       {
         domanda: "¿Dónde conviene alojarse en Viena?",

@@ -9,7 +9,7 @@ export const croaziaItinerarioMeta: TripMeta = {
     'Coche de alquiler de Zagreb a Split (Plitvice, Zadar, Krka, Šibenik, Trogir) con devolución en Split; catamaranes Split-Hvar-Korčula-Dubrovnik; autobús y taxi en Dubrovnik; excursión en coche o autobús a Ston.',
   stile: ['mare', 'isole', 'natura', 'città storiche', 'europa'],
   adattoA: [
-    'quien sale de Italia y quiere un viaje cercano, con euro y carné de identidad',
+    'quien busca un viaje por Europa sin complicaciones, con euro y carné de identidad',
     'quien quiere combinar lagos y cascadas del interior, ciudades romanas y venecianas e islas',
     'quien puede viajar entre finales de mayo y junio o en septiembre, evitando el pico de julio-agosto',
     'quien prefiere dejar el coche en tierra firme y moverse en catamarán entre las islas',

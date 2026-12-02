@@ -55,7 +55,7 @@ export const esperienzeBulgaria: Esperienza[] = [
     percheFarla: "It was the twist of the trip, in total contrast with the days on the snow we had just had.",
     durata: '2-3 hours',
     periodo: 'all year, on the way back to Sofia',
-    costo: 'entrance to the complex and the church is free; Museum of Ecclesiastical History about 8 BGN (€4)',
+    costo: 'entrance to the complex and the church is free; Museum of Ecclesiastical History about €4',
     comePrenotare: 'no need to book',
     cosaPortare: 'clothes that cover shoulders and knees',
     perChiEAdatta: 'anyone',

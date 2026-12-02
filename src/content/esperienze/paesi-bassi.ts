@@ -23,7 +23,7 @@ export const esperienzePaesiBassi: Esperienza[] = [
     periodo: 'tutto l\'anno; gli spazi interni sono ristretti e la visita può risultare affollata anche fuori stagione',
     costo: 'circa 16 € per gli adulti, con riduzioni per bambini e ragazzi; l\'ingresso online prevede una piccola commissione di prenotazione',
     comePrenotare:
-      'Solo online, sul sito ufficiale annefrank.org: i biglietti si aprono con settimane di anticipo (in genere il primo martedì di ogni mese per i due mesi successivi) e finiscono in fretta, soprattutto nei weekend e d\'estate. Ogni giorno online esce una piccola quota di biglietti last-minute, ma per chi ha un weekend breve non è una strategia su cui contare.',
+      'Solo online, sul sito ufficiale annefrank.org: i biglietti escono ogni martedì per le sei settimane successive e finiscono in fretta, soprattutto nei weekend e d\'estate. Ogni giorno online esce una piccola quota di biglietti last-minute, ma per chi ha un weekend breve non è una strategia su cui contare.',
     cosaPortare: 'Un documento d\'identità (il nome sul biglietto deve corrispondere); zaini e borse grandi non sono ammessi e vanno lasciati al guardaroba.',
     perChiEAdatta:
       'Va bene per un pubblico ampio, adolescenti compresi, sapendo che gli spazi interni sono stretti, con scale ripide all\'olandese, e che la visita può essere emotivamente intensa.',

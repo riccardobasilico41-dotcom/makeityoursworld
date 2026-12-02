@@ -17,13 +17,13 @@ Quien tenga unos días más puede seguir hacia la naturaleza. El **Peak District
 
 ## Scheda pratica
 - **Cuándo ir:** de mayo a septiembre, con días largos y más posibilidades de sol en los parques. La Premier League se juega de mediados de agosto a mayo: quien venga por un partido tiene que elegir esos meses.
-- **Documentos:** el Reino Unido no forma parte de la Unión Europea. Los ciudadanos italianos necesitan la **ETA**, la autorización electrónica de viaje: se pide en gov.uk o con la app oficial UK ETA, cuesta 20 libras (2026) y vale 2 años. Hace falta el **pasaporte**.
+- **Documentos:** el Reino Unido no forma parte de la Unión Europea. Los ciudadanos de la UE necesitan la **ETA**, la autorización electrónica de viaje: se pide en gov.uk o con la app oficial UK ETA, cuesta 20 libras (2026) y vale 2 años. Hace falta el **pasaporte**.
 - **Moneda y pagos:** libra esterlina. Las tarjetas y el contactless funcionan casi en todas partes, también en tranvías y autobuses.
 - **Trenes:** Manchester Piccadilly-Liverpool Lime Street en una hora aproximadamente, con trenes Northern cada media hora más o menos y también TransPennine Express. Para el Lake District hay trenes Northern directos desde Manchester Piccadilly y desde el aeropuerto hasta Windermere; para el Peak District, la línea de la Hope Valley, también de Northern, a Edale y Hope. Horarios y precios en nationalrail.co.uk.
 - **Tranvía y autobús en Manchester:** la red Bee Network. El tranvía Metrolink se paga con la tarjeta contactless, con un tope diario de 7,10 libras en todas las zonas (4,90 fuera de la hora punta de la mañana); los autobuses cuestan como máximo 2 libras por trayecto. Las tarifas están congeladas durante todo 2026.
 - **Autobús en Liverpool:** el trayecto sencillo cuesta como máximo 2 libras con cualquier compañía; el billete diario Solo para todos los autobuses del Merseyside cuesta 5,90 libras (2026).
 - **Entradas para los partidos:** solo en los canales oficiales de los clubes. En el Reino Unido vender entradas para un partido de fútbol sin la autorización del club es delito. Todos los detalles, en la sección sobre la Premier League, más abajo.
-- **Conducción:** solo para la ampliación, y solo si se quiere. Se conduce por la izquierda y el carné de conducir italiano es válido sin permiso internacional. Quien conduce no bebe. *Mi recuerdo: conducir por la izquierda para mí está bien, pero hay que entrenarse. Y en el campo las carreteras pueden ser estrechas.*
+- **Conducción:** solo para la ampliación, y solo si se quiere. Se conduce por la izquierda y el carné de conducir de un país de la UE es válido sin permiso internacional. Quien conduce no bebe. *Mi recuerdo: conducir por la izquierda para mí está bien, pero hay que entrenarse. Y en el campo las carreteras pueden ser estrechas.*
 - **Salud:** la TSE cubre la atención necesaria en el servicio público NHS; sigue siendo recomendable un seguro de viaje.
 - **Enchufes:** tipo G, con tres clavijas rectangulares. Hace falta un adaptador.
 - **Tiempo:** llueve a menudo, en todas las estaciones. Chaqueta impermeable siempre, y botas de montaña para la ampliación.

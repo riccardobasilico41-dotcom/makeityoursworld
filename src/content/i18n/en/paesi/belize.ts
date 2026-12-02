@@ -14,7 +14,7 @@ export const belize: Paese = {
     "the most expensive country in the region: the Belize dollar is pegged 2:1 to the US dollar and prices are closer to the Caribbean than to Central America (Blue Hole dives $300-400, ATM cave $100-140)",
   scheda: {
     documenti:
-      "Valid passport; most visitors, Italians included, enter without a visa for tourist stays of up to 30 days. They may ask for a return ticket and proof of sufficient funds. On exit there is a departure tax, usually already included in the plane ticket, which instead is paid separately if you leave overland to Guatemala or Mexico.",
+      "Valid passport; most visitors, EU, UK and US citizens included, enter without a visa for tourist stays of up to 30 days. They may ask for a return ticket and proof of sufficient funds. On exit there is a departure tax, usually already included in the plane ticket, which instead is paid separately if you leave overland to Guatemala or Mexico.",
     valuta:
       "Belize dollar (BZD), pegged to the US dollar at a fixed 2:1 rate. US dollars are accepted almost everywhere: you can travel with USD cash without exchanging anything, and change often comes back in BZD.",
     pagamenti:
@@ -31,14 +31,14 @@ export const belize: Paese = {
       "The most expensive country in Central America, with prices closer to the Caribbean than to the neighboring countries: you think in dollars, especially on the islands and for diving activities.",
     lingua:
       "English, the only official language: it's the former British Honduras and the only English-speaking country in the region. Belizean Creole, Spanish, Garifuna and some Mayan languages are also widely spoken.",
-    elettricita: '110-120V, 60Hz, type A and B sockets (North American standard): you need an adapter from Italy.',
-    fusoOrario: 'UTC-6 all year, no daylight saving time: 7 hours behind Italy during daylight saving time, 8 in winter.',
+    elettricita: '110-120V, 60Hz, type A and B sockets (North American standard): European plugs need an adapter.',
+    fusoOrario: 'UTC-6 all year, no daylight saving time: 7 hours behind Central European Time, 8 when Europe is on summer time.',
     clima:
       "The dry season, from December to April, is the best for clear water and underwater visibility. June to November is the rainy season, which coincides with hurricane season: lower prices, but you seriously risk losing days or running into closures (the ATM cave may close after heavy rain).",
     festivita:
       "Garifuna Settlement Day, on November 19, is the most heartfelt holiday on the southern coast (Dangriga, Hopkins) and celebrates the arrival of the Garifuna people. In September the September Celebrations, between the 10th (Battle of St. George's Caye) and the 21st (independence), involve the whole country.",
     emergenze:
-      "Single number 911. In Belize there is no resident Italian diplomatic mission: consular assistance falls to the office responsible for the area, which is worth checking on Viaggiare Sicuri before leaving.",
+      "Single number 911. Many countries have no resident embassy in Belize: consular assistance often falls to an office in a neighboring country, so check the contacts in your government's travel advice (e.g. GOV.UK, travel.state.gov) before leaving.",
     primaDiPartire: {
       documento: 'EU citizens: passport valid at least 6 months on arrival. UK: over 3 months, though some airlines ask for 6.',
       visto: 'No visa for tourist stays up to 30 days, with a return ticket and enough money for your stay. Leaving by land or sea costs BZ$40 (US$20) in departure tax.',

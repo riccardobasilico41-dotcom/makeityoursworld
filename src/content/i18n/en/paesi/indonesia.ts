@@ -30,14 +30,14 @@ export const indonesia: Paese = {
     costoVita:
       "Among the cheapest destinations in Southeast Asia for accommodation and food, with the exception of Raja Ampat, where logistics and the marine park permit raise the bill considerably.",
     lingua: "Bahasa Indonesia, alongside hundreds of local languages. English is widespread in Bali and in tourist settings, much less elsewhere.",
-    elettricita: "230V, 50Hz, plug types C and F: the same as Italy's, so no adapter is needed. It's one of the few destinations where that happens.",
+    elettricita: "230V, 50Hz, plug types C and F: the standard continental European ones, so no adapter is needed for European plugs. It's one of the few destinations where that happens.",
     fusoOrario:
       "Three different time zones: WIB (UTC+7) for Sumatra and Java, WITA (UTC+8) for Bali, Lombok, Sulawesi, Komodo and Flores, WIT (UTC+9) for Papua and Raja Ampat. Worth keeping in mind when fitting together domestic flights.",
     clima:
       "Dry season roughly from April to October for much of the archipelago. Raja Ampat is the exception, with its best window between October and April: it's the most common planning mistake of those who try to join Raja Ampat to the rest of the country in a single trip.",
     festivita:
       "Nyepi, the Balinese New Year (March, variable date), is the \"day of silence\": in Bali all activity stops for 24 hours, the airport closes and you can't leave your lodging. It has to be known in advance, because it can block an itinerary.",
-    emergenze: "Single emergency number 112. The Italian Embassy is in Jakarta, with an honorary consulate in Denpasar (Bali).",
+    emergenze: "Single emergency number 112. Most embassies are in Jakarta, and several countries have a consulate in Denpasar (Bali).",
     primaDiPartire: {
       documento: 'Passport with at least 6 months\' validity on arrival, 2 blank pages and in perfect condition: tears or loose pages can mean refused entry.',
       visto: 'Visa on arrival (e-VOA) for 30 days, 500,000 IDR, extendable once; apply online a week ahead. Free All Indonesia declaration within 72 hours before arrival.',

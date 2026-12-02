@@ -178,7 +178,7 @@ export const sriLanka2023Meta: TripMeta = {
     { etichetta: 'Vuelos', valore: undefined },
     { etichetta: 'Caja común de salida', valore: '250 € por persona' },
     { etichetta: 'Gastos durante el viaje (comida, bebidas, recuerdos, masajes)', valore: '200 € por persona' },
-    { etichetta: 'Visado ETA', valore: '~70 € por persona' },
+    { etichetta: 'Visado ETA', valore: 'gratuito para muchas nacionalidades de la UE desde el 25 de mayo de 2026 (unos 70 € en la época del viaje)' },
     { etichetta: 'Total', valore: undefined },
   ],
 }

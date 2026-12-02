@@ -15,14 +15,14 @@ Four days are enough to do both well: the Lisbon of Alfama, Belém and Baixa-Chi
 
 ## Scheda pratica
 - **When to go:** **April-May and September-October**: mild weather, fewer tourists, temperatures that are manageable for the city's climbs. **June-August** is high season: intense heat, Tram 28 and Sintra at capacity, long lines everywhere. **November-March** is mild by European standards, but rainy.
-- **Currency:** **euro**, same as in Italy: no exchange needed.
+- **Currency:** **euro**: no exchange needed if you're coming from the eurozone.
 - **The hills:** Lisbon is not a flat city. Historic trams, funiculars (*elevadores*) and the **Elevador de Santa Justa**, the wrought-iron panoramic elevator, exist precisely for the steepest climbs. It's worth factoring this in when planning your days, rather than discovering it on foot.
 - **Tram 28, watch out for pickpockets:** the historic line that crosses Alfama, Graça, Baixa and Estrela is also the public transport option most often reported for pickpocketing in the city, along with the more touristy funiculars. Better to take it early in the morning, both to avoid the crush and because of the risk.
 - **Sintra, logistics matter more than anything:** train from **Rossio** (about 40 minutes), then the local **434** bus or a walk up to the Palácio da Pena. In high season the lines at the main palaces grow long by mid-morning: **leaving as early as possible and booking timed tickets online** makes the difference between a successful day and one spent in line.
 - **Getting around the city:** metro, buses, suburban trains and trams are paid for with the contactless **Viva Viagem/Navegante** card. The center is easy to get around on foot anyway, with a bit more breath for the hills.
 - **From the airport to the centre:** from **Humberto Delgado (LIS)** the metro, red line, takes **20-25 minutes** to the center with one change at Alameda or São Sebastião: about €1.90 a ride plus €0.50 for the Navegante ocasional card, sold only at the station machines; trains from about 6:30 to 1:00 · Carris buses 744 and 783 at the city fare, slow with luggage · metered taxis about €12-20 with luggage, more at night · Uber and Bolt about €10-15, from the dedicated pick-up area · the typical mistake is the taxi that takes the long way or adds made-up surcharges: insist on the meter being on.
 - **Food:** the **pastel de nata**, everywhere in the city but born at **Pastéis de Belém** in 1837; **bacalhau**, in hundreds of variations; **petiscos**, small plates to share; **ginjinha**, a sour cherry liqueur served in the tiny historic kiosks of the Baixa.
-- **Time zone:** one hour behind Italy all year round (UTC+0): when it's 12:00 in Italy, it's 11:00 in Lisbon. Worth keeping in mind for train times and reservations.
+- **Time zone:** one hour behind Central European Time all year round (UTC+0, UTC+1 in summer): when it's 12:00 in Paris or Rome, it's 11:00 in Lisbon. Worth keeping in mind for train times and reservations.
 
 ## Itinerario giorno per giorno
 
@@ -79,7 +79,7 @@ The **pastel de nata** at Pastéis de Belém and in neighborhood pastry shops; *
 - **Book Sintra tickets online with a time slot**, and leave as early as possible.
 - **Don't underestimate the climbs**: plan your days taking the elevation into account, not just the distances on the map.
 - **Don't look for the "real" pastel de nata only at Pastéis de Belém**: the ones from neighborhood pastry shops are still excellent and have no line.
-- **Remember the time zone**: one hour behind Italy, useful to avoid mistakes with train times and reservations.
+- **Remember the time zone**: one hour behind Central Europe, useful to avoid mistakes with train times and reservations.
 - **Bring a light umbrella off-season**: November-March is mild but rainy.
 
 ## Chiusura personale

@@ -25,15 +25,15 @@ export const giordania: Paese = {
     costoVita: "Más caro que la media de Oriente Medio, con Petra en particular pesando bastante en el presupuesto incluso con el Jordan Pass.",
     lingua: "Árabe; el inglés está muy extendido en el turismo y en las ciudades.",
     elettricita: "230V, 50Hz, con enchufes de tipo distinto según el establecimiento: los enchufes europeos de dos polos suelen funcionar, pero un adaptador universal evita sorpresas.",
-    fusoOrario: "UTC+3 todo el año (el horario de verano se abolió): 1 hora por delante de Italia en horario de verano, 2 en invierno.",
+    fusoOrario: "UTC+3 todo el año (el horario de verano se abolió): 1 hora por delante de la España peninsular en horario de verano, 2 en invierno.",
     clima:
       "Primavera y otoño son las mejores estaciones. El invierno tiene días suaves pero noches frías, sobre todo en el desierto de Wadi Rum y en altura en Petra y en el monte Nebo: para las noches en tienda hacen falta capas gruesas. El verano es tórrido, y las excursiones hay que programarlas al amanecer.",
     festivita:
       "Durante el Ramadán (fechas variables) los horarios de museos y restaurantes se acortan y de día no se come ni se bebe en público. Los lugares turísticos siguen abiertos, pero conviene tenerlo en cuenta en el programa.",
-    emergenze: "Número único 911. La Embajada de Italia está en Amán.",
+    emergenze: "Número único 911. La mayoría de las embajadas están en Amán: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez a la entrada.',
-      visto: 'Visado obligatorio: en línea (Ministerio del Interior) o a la llegada a Amán, 40 JOD, válido 3 meses. El Jordan Pass lo incluye si te quedas 3 noches o más.',
+      visto: 'Visado obligatorio: en línea (Ministerio del Interior) o a la llegada a Amán, 40 JOD, válido 3 meses. El Jordan Pass lo incluye si te quedas al menos 2 noches consecutivas.',
       vaccini: 'Fiebre amarilla obligatoria solo si llegas de un país de riesgo. Recomendadas: hepatitis A, fiebre tifoidea; para algunos, hepatitis B y rabia.',
       prese: '220 V, 50 Hz, enchufes para clavijas de dos patas redondas: los enchufes españoles de dos patas entran, sin adaptador.',
       sim: 'Tres operadores (Zain, Orange, Umniah): las SIM de prepago se encuentran fácilmente en todo el país. WhatsApp funciona mal para llamadas y videollamadas.',

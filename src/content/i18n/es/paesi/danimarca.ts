@@ -15,12 +15,12 @@ export const danimarca: Paese = {
   stileViaggio: ['città', 'design', 'gastronomia', 'bici'],
   scheda: {
     documenti:
-      'Dinamarca está en la Unión Europea y en el espacio Schengen: a los ciudadanos italianos les basta el documento de identidad electrónico (CIE) (o el pasaporte), sin trámites para estancias turísticas de menos de tres meses. Groenlandia y las Islas Feroe son territorios daneses pero quedan fuera de Schengen y de la unión aduanera europea: para Copenhague no cambia nada, pero conviene saberlo si se piensa en una ampliación.',
+      'Dinamarca está en la Unión Europea y en el espacio Schengen: a los ciudadanos de la UE les basta el documento nacional de identidad (o el pasaporte), sin trámites para estancias turísticas de menos de tres meses. Groenlandia y las Islas Feroe son territorios daneses pero quedan fuera de Schengen y de la unión aduanera europea: para Copenhague no cambia nada, pero conviene saberlo si se piensa en una ampliación.',
     valuta:
       'Corona danesa (DKK): Dinamarca tiene una exclusión histórica de la eurozona (referéndum del 2000) y no pretende adoptar el euro. La corona, sin embargo, está vinculada al euro con el acuerdo ERM II, con una banda de oscilación muy estrecha (orientativamente 1 € = 7,46 DKK, con variaciones mínimas). Es la moneda más estable de las tres capitales de este recorrido, pero sigue siendo una moneda distinta: las tarjetas extranjeras pagan a menudo una pequeña comisión de cambio.',
     pagamenti:
       'Uno de los países del mundo donde menos efectivo se usa: tarjetas y contactless funcionan en todas partes, muchos locales no aceptan directamente efectivo y algunos aplican un pequeño recargo a las tarjetas extranjeras. No hace falta cambiar antes de salir; unas cuantas coronas en efectivo solo sirven en casos raros (algunos mercadillos, propinas).',
-    connettivita: 'Roaming UE incluido en las tarifas italianas. Cobertura 4G/5G excelente en toda Copenhague, sin zonas sin cobertura que señalar.',
+    connettivita: 'Roaming UE incluido en las tarifas de los operadores de la UE. Cobertura 4G/5G excelente en toda Copenhague, sin zonas sin cobertura que señalar.',
     salute: 'Vale la tarjeta sanitaria europea (TEAM). Ninguna vacunación requerida. El agua del grifo es potable en todas partes, de las mejores de Europa.',
     sicurezza:
       'Copenhague es una de las capitales más seguras de Europa, con poquísima criminalidad violenta. La atención hay que ponerla en las bicicletas: los carriles bici están separados y tienen tanto tráfico como las calles, y caminar o pararse en un carril sin mirar es la causa más común de accidentes (y de timbrazos furiosos) para los turistas a pie. En Christiania valen las reglas de la comunidad («have fun, don\'t run, no hard drugs, no guns, no violence»). Pusher Street, donde durante décadas se ha vendido hachís a plena luz del día, fue cerrada por las autoridades en 2024 tras un episodio de violencia; la venta de estupefacientes, hachís incluido, es de todos modos ilegal en toda Dinamarca, y Christiania no es la zona franca que a veces se cuenta. En las zonas señalizadas (la antigua Pusher Street en particular) está prohibido fotografiar, y a los residentes y sus casas no se los debe fotografiar sin permiso: las reglas están a la vista y los residentes las hacen respetar con rigor.',
@@ -29,13 +29,13 @@ export const danimarca: Paese = {
     costoVita:
       'Entre las capitales más caras de Europa: una cerveza en el bar 7-11 € (en el supermercado mucho menos, 2-3 €), un capuchino 4,50-7 €, una comida económica (hot dog, panadería, mercado) 7-20 €, una comida en una cafetería 17-27 €, una cena en un restaurante de gama media 40-75 € para dos personas. Más que las entradas individuales pesa la suma de comidas y transportes, día tras día.',
     lingua: 'Danés. Casi todos hablan bien inglés, sobre todo en Copenhague: hacerse entender nunca es un problema.',
-    elettricita: '230V, 50Hz, enchufes de tipo C y K: los enchufes italianos de tipo C (dos polos, sin tierra) entran sin adaptador; los de tipo F o con tierra de tres polos pueden requerir uno.',
-    fusoOrario: 'UTC+1 (CET), la misma hora que Italia todo el año, horario de verano incluido: ninguna diferencia horaria.',
+    elettricita: '230V, 50Hz, enchufes de tipo C y K: las clavijas europeas de tipo C (dos polos, sin tierra) entran sin adaptador; los de tipo F o con tierra de tres polos pueden requerir uno.',
+    fusoOrario: 'UTC+1 (CET), la misma hora que la España peninsular todo el año, horario de verano incluido: ninguna diferencia horaria.',
     clima:
       'Clima oceánico templado, suave para la latitud gracias al mar. Los veranos (junio-agosto) son frescos y agradables, rara vez por encima de los 22-25°C, con días muy largos; los inviernos (diciembre-febrero) son fríos, a menudo en torno o por debajo de cero, la oscuridad llega pronto por la tarde y el viento se siente más que el termómetro. Llueve a menudo todo el año: un chubasquero ligero hace falta en cualquier estación.',
     festivita:
       'El 5 de junio (Día de la Constitución) es semifestivo, con muchas tiendas cerradas por la tarde. En Semana Santa las oficinas y algunas tiendas permanecen cerradas varios días. En diciembre Tivoli y el centro se preparan para los mercadillos navideños, una de las cosas más bonitas de la estación fría, con mucha gente los fines de semana.',
-    emergenze: 'Número único europeo 112. La Embajada de Italia está en Copenhague.',
+    emergenze: 'Número único europeo 112. La mayoría de las embajadas están en Copenhague: localiza antes de salir la de tu país.',
     primaDiPartire: {
       documento: 'Ciudadanos UE: pasaporte o DNI en vigor. Reino Unido y EE. UU.: pasaporte expedido hace menos de 10 años y válido 3 meses tras salir del espacio Schengen.',
       visto: 'Sin visado para ciudadanos UE. Reino Unido y EE. UU.: sin visado hasta 90 días cada 180, con registro EES (huellas y foto) en la primera entrada. ETIAS aún no está operativo.',

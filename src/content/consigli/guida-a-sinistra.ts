@@ -28,7 +28,7 @@ Io nel Regno Unito ho vissuto: ho fatto l'università nel Surrey e ho passato un
 | Repubblica d'Irlanda | vale da sola | limiti in km/h |
 | Giappone | serve il permesso internazionale (Convenzione di Ginevra 1949) | va portato insieme alla patente italiana e al passaporto |
 | Thailandia | serve il permesso internazionale insieme alla patente | vale anche per lo scooter |
-| Indonesia, Malesia, Sri Lanka | da verificare prima di partire | in Sri Lanka il permesso internazionale va convalidato sul posto |
+| Indonesia, Malesia, Sri Lanka | serve il permesso internazionale insieme alla patente |  in Sri Lanka il permesso internazionale va convalidato sul posto |
 | Maldive | non serve | tra le isole ci si sposta in barca o idrovolante |
 
 Le regole cambiano: prima di prenotare l'auto conviene controllare la scheda del paese su Viaggiare Sicuri e chiedere al noleggio cosa vuole vedere al ritiro. Il permesso internazionale si chiede in Motorizzazione e dura un anno.
@@ -101,7 +101,7 @@ I've lived in the UK: I went to university in Surrey and spent a year in London,
 | Republic of Ireland | valid on its own | speed limits in km/h |
 | Japan | International Driving Permit needed (1949 Geneva Convention) | carry it with your national licence and passport |
 | Thailand | International Driving Permit needed with your licence | applies to scooters too |
-| Indonesia, Malaysia, Sri Lanka | check before you go | in Sri Lanka the IDP must be endorsed locally |
+| Indonesia, Malaysia, Sri Lanka | an International Driving Permit is needed with your licence |  in Sri Lanka the IDP must be endorsed locally |
 | Maldives | not needed | you get around by boat or seaplane |
 
 Rules change: before booking a car, check your government's travel advice for the country and ask the rental company what they need to see at pick-up. In Italy the IDP is issued by the Motorizzazione and lasts one year; other countries have their own issuing bodies.
@@ -173,7 +173,7 @@ Yo he vivido en el Reino Unido: estudié en la universidad en Surrey y pasé un 
 | República de Irlanda | vale por sí solo | límites en km/h |
 | Japón | hace falta el permiso internacional (Convención de Ginebra de 1949) | se lleva junto al carné nacional y el pasaporte |
 | Tailandia | hace falta el permiso internacional junto al carné | vale también para la moto |
-| Indonesia, Malasia, Sri Lanka | comprobar antes de salir | en Sri Lanka el permiso internacional se convalida allí |
+| Indonesia, Malasia, Sri Lanka | hace falta el permiso internacional junto al carné |  en Sri Lanka el permiso internacional se convalida allí |
 | Maldivas | no hace falta | entre islas se va en barco o hidroavión |
 
 Las normas cambian: antes de reservar el coche conviene consultar las recomendaciones de viaje oficiales del país y preguntar a la empresa de alquiler qué documentos pide al recogerlo. El permiso internacional se pide en el organismo de tráfico de cada país (en España, la DGT) y dura un año.

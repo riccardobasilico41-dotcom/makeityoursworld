@@ -12,10 +12,10 @@ export const thailandia: Paese = {
   budgetIndicativo: 'varies by area and season',
   scheda: {
     documenti:
-      "Passport with at least 6 months of remaining validity. A recent change: from September 15, 2026 the visa exemption for Italian citizens is back to 30 days per entry, after the period in which it had been extended to 60. The Thailand Digital Arrival Card (TDAC) is also mandatory, to be filled in online within the 72 hours before arrival and shown at the border. Proof of funds may be requested: 20,000 THB per person, 40,000 per family.",
+      "Passport with at least 6 months of remaining validity. A recent change: from September 15, 2026 the visa exemption for Italian citizens, and for many other nationalities (check yours), is back to 30 days per entry, after the period in which it had been extended to 60. The Thailand Digital Arrival Card (TDAC) is also mandatory, to be filled in online within the 72 hours before arrival and shown at the border. Proof of funds may be requested: 20,000 THB per person, 40,000 per family.",
     valuta: 'Thai baht (THB), roughly €1 = 35-40 THB.',
     pagamenti:
-      "ATMs are everywhere, but almost all Thai banks charge a flat fee of about 220 THB (roughly €6) on every withdrawal with a foreign card: it is best to withdraw rarely and in large amounts. 7-Elevens, open 24 hours and everywhere, serve for almost everything, but by law after 10:00 p.m. they don't sell alcohol.",
+      "ATMs are everywhere, but almost all Thai banks charge a flat fee of about 220 THB (roughly €6) on every withdrawal with a foreign card: it is best to withdraw rarely and in large amounts. 7-Elevens, open 24 hours and everywhere, serve for almost everything, but by law alcohol is sold only from 11 a.m. to 2 p.m. and from 5 p.m. to midnight.",
     connettivita:
       "Three main operators: AIS, Dtac and True Move, with booths at international airports. The SIM must be registered in the name of a natural person, so you need your passport. Excellent coverage everywhere, islands included.",
     salute:
@@ -26,13 +26,13 @@ export const thailandia: Paese = {
       "Cheap and frequent domestic flights (Bangkok has two airports, Suvarnabhumi/BKK and Don Mueang/DMK, and low-cost flights often use the latter: watch which one), night trains, long-distance buses and ferries to the islands. In the city Grab is the standard for taxis and moto-taxis. By law an organized group must be accompanied by an authorized local guide.",
     costoVita: 'Very cheap for accommodation and street food, with costs that rise a lot on the most touristy islands in high season.',
     lingua: 'Thai; English is widespread in tourist areas, much less in rural areas. The Line app is more used than WhatsApp to communicate with operators and local guides.',
-    elettricita: '220V, 50Hz, hybrid sockets that accept type A, B and C plugs: flat two-pin Italian plugs almost always fit without an adapter.',
-    fusoOrario: 'UTC+7: 5 hours ahead of Italy in daylight saving time, 6 in winter.',
+    elettricita: '220V, 50Hz, hybrid sockets that accept type A, B and C plugs: European two-pin plugs (type C) almost always fit without an adapter.',
+    fusoOrario: 'UTC+7: 5 hours ahead of Central European Time in summer, 6 in winter.',
     clima:
       "The two coasts have out-of-sync seasons, and it is the first thing to know before choosing where to go: the Andaman Sea (Phuket, Krabi, Phi Phi, Similan) is at its best between November and April, while the Gulf of Thailand (Samui, Phangan, Tao) does well between January-April and July-September. In practice, when it rains on one coast the other is often sunny. The Similan marine park closes from mid-May to mid-October.",
     festivita:
       "Songkran, the Thai New Year (April 13-15), turns the country into a big water fight: wonderful but chaotic, with many services closed. Loi Krathong (November, variable date) is the festival of lanterns and baskets on the water. The Full Moon Party on Koh Phangan, on the other hand, follows the lunar calendar, with dates published a year in advance.",
-    emergenze: 'Police 191, tourist police 1155 (speaks English), ambulance 1669. The Italian Embassy is in Bangkok.',
+    emergenze: 'Police 191, tourist police 1155 (speaks English), ambulance 1669. Foreign embassies are in Bangkok.',
     primaDiPartire: {
       documento: 'Passport valid for at least 6 months from entry, in good condition, with two blank pages: a damaged passport can get you refused entry.',
       visto: 'Visa-free for tourism up to 30 days (from 15 September 2026), extendable by 30 days locally. You need onward travel and the online TDAC within 72 hours of arrival.',

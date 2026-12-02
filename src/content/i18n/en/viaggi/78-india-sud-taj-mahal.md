@@ -27,7 +27,7 @@ South India is almost another country. People speak different languages, eat off
 - **Clothing:** shoulders and knees covered in temples and mosques; dhotis and scarves cost a few rupees on the spot. On village beaches, no bikinis outside the tourist areas.
 - **Connectivity:** Airtel or Jio SIM on arrival in Delhi; good coverage, weak in some of the Munnar valleys.
 - **Electricity:** 230V, type C, D and M sockets. A universal adapter is a good idea.
-- **Time zone:** UTC+5:30, 3.5 hours ahead of Italy during daylight saving time, 4.5 in winter.
+- **Time zone:** UTC+5:30, 3.5 hours ahead of Central European Time in summer, 4.5 in winter.
 
 ## Itinerario giorno per giorno
 

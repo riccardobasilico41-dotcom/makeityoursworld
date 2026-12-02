@@ -16,13 +16,13 @@ export const repubblicaCeca: Paese = {
   stileViaggio: ['città', 'storia', 'architettura', 'gastronomia'],
   scheda: {
     documenti:
-      "La República Checa está en la Unión Europea y en el espacio Schengen: a los ciudadanos italianos les basta el documento de identidad electrónico (CIE) o el pasaporte, sin trámites para estancias turísticas de menos de tres meses.",
+      "La República Checa está en la Unión Europea y en el espacio Schengen: a los ciudadanos de la UE les basta el documento nacional de identidad o el pasaporte, sin trámites para estancias turísticas de menos de tres meses.",
     valuta:
       "Corona checa (CZK), no el euro. Es la sorpresa más común para quien da por hecho que «Unión Europea» significa euro: la República Checa no está en la eurozona y no tiene fecha fijada para entrar, así que se paga en coronas en todas partes. Algunos locales turísticos de alrededor de la Plaza de la Ciudad Vieja muestran precios «convertidos» a euros a un cambio a menudo desfavorable: mejor pagar siempre en CZK.",
     pagamenti:
       "En pagos digitales el país va muy adelantado: tarjeta y contactless funcionan casi en todas partes, tranvía y metro incluidos. El efectivo sigue siendo útil en los locales más tradicionales y para las propinas. Ojo con las casas de cambio más vistosas de alrededor de la Plaza de Wenceslao y del casco histórico: a menudo aplican comisiones ocultas o tipos de compra y venta muy distantes. Mejor sacar coronas de un cajero bancario, o usar una casa de cambio con una pizarra clara, algo apartada del eje más turístico.",
     connettivita:
-      "Con una SIM italiana el roaming de la UE está incluido en las tarifas normales, sin necesidad de una SIM local. La cobertura 4G y 5G es buena en toda la ciudad.",
+      "Con una SIM de un país de la UE el roaming está incluido en las tarifas normales, sin necesidad de una SIM local. La cobertura 4G y 5G es buena en toda la ciudad.",
     salute:
       "Vale la tarjeta sanitaria europea (TSE). No se exige ninguna vacuna. En Praga el agua del grifo es potable.",
     sicurezza:
@@ -32,13 +32,13 @@ export const repubblicaCeca: Paese = {
     costoVita:
       "Fuera de las zonas más turísticas es bajo para los estándares de Europa occidental: media pinta de cerveza de barril en un pub de barrio cuesta aproximadamente 55-80 CZK, frente a los 100-150 CZK (o más) de los locales de la Plaza de la Ciudad Vieja; una comida normal fuera del centro turístico cuesta unos 10-15 € por persona.",
     lingua: "Checo. El inglés está extendido en el casco antiguo, en los hoteles y entre los más jóvenes; decae en los barrios periféricos y entre las generaciones mayores. Unas palabras de checo (dobrý den, děkuji) siempre se agradecen.",
-    elettricita: "230 V, 50 Hz, enchufes de tipo C y E: los enchufes italianos de dos polos encajan sin problemas, los de tres polos con toma de tierra pueden requerir un adaptador.",
-    fusoOrario: "UTC+1 (CET), el mismo huso horario que Italia todo el año, horario de verano incluido: ninguna diferencia horaria.",
+    elettricita: "230 V, 50 Hz, enchufes de tipo C y E: las clavijas europeas de dos polos encajan sin problemas, los de tres polos con toma de tierra pueden requerir un adaptador.",
+    fusoOrario: "UTC+1 (CET), el mismo huso horario que la España peninsular todo el año, horario de verano incluido: ninguna diferencia horaria.",
     clima:
       "Continental. De diciembre a febrero los inviernos son fríos y a ratos nevados, con temperaturas a menudo bajo cero; de junio a agosto los veranos son calurosos, y julio y agosto son también el pico de la afluencia turística. Primavera y otoño son las estaciones más equilibradas: menos gente y un clima que permite caminar todo el día.",
     festivita:
       "En diciembre la Plaza de la Ciudad Vieja y la Plaza de Wenceslao acogen dos de los mercadillos de Navidad más conocidos de Europa central, con la multitud que conlleva por la noche. El 28 de octubre (Día de la Independencia) y el 6 de julio (Jan Hus) están entre las fiestas nacionales más sentidas.",
-    emergenze: "Número único europeo 112. La Embajada de Italia está en Praga.",
+    emergenze: "Número único europeo 112. La mayoría de las embajadas están en Praga: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Ciudadanos UE: pasaporte o DNI en vigor. Reino Unido y EE. UU.: pasaporte expedido hace menos de 10 años y válido 3 meses tras salir del espacio Schengen.',
       visto: 'Sin visado para ciudadanos UE. Reino Unido y EE. UU.: sin visado hasta 90 días cada 180, con registro EES (huellas y foto) en la primera entrada. ETIAS aún no está operativo.',

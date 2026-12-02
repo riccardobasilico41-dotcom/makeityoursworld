@@ -34,12 +34,12 @@ export const borneo: Paese = {
       "En las ciudades los precios son los malayos, bajos. Fuera todo cambia: los lodges se pagan en paquete con comidas y actividades incluidas, los permisos tienen cupo y la competencia es poca. En Borneo se decide el presupuesto del viaje, y hay que calcularlo antes.",
     lingua: "Malayo e inglés, muy extendido. En el interior se hablan decenas de lenguas indígenas, como el kadazan-dusun en Sabah y el iban en Sarawak, y los guías de los lodges casi siempre proceden de estas comunidades.",
     elettricita: "240V, enchufes de tipo G con tres clavijas rectangulares, como en el resto de Malasia.",
-    fusoOrario: "UTC+8, como toda Malasia: 6 horas por delante de Italia en horario de verano, 7 en invierno.",
+    fusoOrario: "UTC+8, como toda Malasia: 6 horas por delante de la España peninsular en horario de verano, 7 en invierno.",
     clima:
       "Ecuatorial: caluroso, húmedo y lluvioso todo el año, con la estación más seca entre marzo y octubre. Un periodo seco a la europea no existe, porque en la selva llueve de todos modos; de noviembre a febrero, sin embargo, el monzón del noreste agita más el mar en Semporna y hace más difíciles las pistas en la selva. En el Kinabalu, por encima de los 3.000 metros, de noche se llega cerca del cero.",
     festivita:
       "Además de las fiestas malayas, Borneo tiene las suyas: el Kaamatan en Sabah (mayo) y el Gawai Dayak en Sarawak (principios de junio), fiestas de la cosecha de las comunidades indígenas, con días de celebraciones en los pueblos. Son los momentos más interesantes del año para venir aquí, y también aquellos en que transportes y alojamientos se llenan.",
-    emergenze: "Policía y ambulancia 999. El consulado italiano más cercano está en Kuala Lumpur: en caso de emergencia desde Borneo se pasa igualmente por allí.",
+    emergenze: "Policía y ambulancia 999. Las embajadas están en Kuala Lumpur: en caso de emergencia desde Borneo se pasa igualmente por allí, así que conviene localizar antes la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez desde la entrada y en buen estado: los controles son estrictos y sin excepciones.',
       visto: 'Sin visado hasta 90 días; MDAC obligatoria. Sabah y Sarawak tienen control de inmigración propio: incluso desde la península se pasa inmigración con pasaporte.',

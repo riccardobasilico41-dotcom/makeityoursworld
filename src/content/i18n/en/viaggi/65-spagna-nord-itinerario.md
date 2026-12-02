@@ -21,13 +21,13 @@ The common thread, besides the Atlantic coast, is food: the Basque pintxo in San
 - **Camino del Norte:** about 825-865 km from Irún to Santiago de Compostela, through the Basque Country (~175 km), Cantabria (~170 km), Asturias (~280 km) and Galicia (~220 km). It is more demanding and less equipped than the Camino Francés, with exposed coastal stretches.
 - **Santiago, the Compostela:** to get the official pilgrimage certificate you must have walked at least the last 100 km (200 by bike), with your credentials stamped along the way.
 - **Car:** essential for this itinerary, which follows the coast for hundreds of km, touching small towns poorly connected by public transport.
-- **Electricity and currency:** euro, type C/F sockets identical to Italy.
+- **Electricity and currency:** euro, standard continental European type C/F sockets.
 - **From the airport to the centre:** on the way out you usually land at **Bilbao (BIO)**: the direct Pesa bus to San Sebastián takes about 1h15 and costs about €14-17, roughly hourly, ticket from the machine or online; the Bizkaibus A3247 reaches central Bilbao in about 20 minutes, about €5 (less with the Barik card); a taxi to San Sebastián costs about €170-190 · closer to San Sebastián are the small airports of **Hondarribia (EAS)** and **Biarritz (BIQ)** · on the way back from **Santiago (SCQ)** the bus to Praza de Galicia and the station takes about 20 minutes, about €1, a taxi about €23 at a fixed fare · the typical mistake is a one-way Bilbao-Santiago rental without checking the drop-off fee.
 
 ## Itinerario giorno per giorno
 
 ### Day 1 — Arrival in San Sebastián: the Parte Vieja
-We landed in Bilbao (the airport with the best connections to Italy) and moved on to **San Sebastián** (about 1h20 by bus or car). The direct bus leaves from outside arrivals and drops you in the center of San Sebastián; anyone renting a car straight away should know that parking in the city is expensive and it is better to leave it in a garage for the first two days. The center is explored on foot, and the neighbourhoods are close together.
+We landed in Bilbao (the airport with the best international connections) and moved on to **San Sebastián** (about 1h20 by bus or car). The direct bus leaves from outside arrivals and drops you in the center of San Sebastián; anyone renting a car straight away should know that parking in the city is expensive and it is better to leave it in a garage for the first two days. The center is explored on foot, and the neighbourhoods are close together.
 
 In the afternoon, a first walk around the **Parte Vieja**, the old town with the highest concentration of pintxos bars in the city, squeezed between the harbour, the Urumea river and **Monte Urgull**. You pass the **Basilica of Santa María**, its Baroque façade at the end of a narrow street, and the **Plaza de la Constitución**, whose numbered balconies recall the days when the square hosted bullfights. Those with energy left climb Urgull on the park paths, up to the statue of the Sacred Heart, with the bay below.
 

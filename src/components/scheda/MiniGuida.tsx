@@ -2,6 +2,7 @@ import { ArrowUpRight, CalendarDays, Clock, Footprints, Lightbulb, MapPin, Ticke
 import { RiquadroAvviso, TitoloSezione } from '@/components/scheda/Blocchi'
 import { ElencoFaq } from '@/components/scheda/Faq'
 import Link from '@/components/ui/Link'
+import { richNodes } from '@/components/ui/Rich'
 import type { Destinazione } from '@/lib/types'
 import type { Lingua } from '@/lib/i18n/config'
 
@@ -175,7 +176,7 @@ export function GiteGuida({ d, lingua, id }: { d: { gite?: (NonNullable<Destinaz
             <p className="mt-1 text-[11px] font-semibold uppercase tracking-wider text-rosso">
               {g.distanza} · <span className="normal-case tracking-normal text-stone">{g.come}</span>
             </p>
-            <p className="mt-2 text-[0.95rem] leading-relaxed text-stone">{g.testo}</p>
+            <p className="mt-2 text-[0.95rem] leading-relaxed text-stone">{richNodes(g.testo)}</p>
           </li>
         ))}
       </ul>

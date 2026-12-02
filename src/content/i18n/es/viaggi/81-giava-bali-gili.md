@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-Este es el tramo de Indonesia que hice en la primera mitad del viaje largo, de Yogyakarta a las Gili. Aquí está condensado en dos semanas, que es el tiempo que tiene casi cualquiera que sale desde Italia.
+Este es el tramo de Indonesia que hice en la primera mitad del viaje largo, de Yogyakarta a las Gili. Aquí está condensado en dos semanas, que es el tiempo que tiene casi cualquiera que sale desde Europa.
 
 Si sigo volviendo a Indonesia, el mérito es de la gente, incluso antes que de los lugares: las sonrisas, como en Tailandia.
 
@@ -32,7 +32,7 @@ Bali la recorro lejos del sur. Duermo hacia el interior, en Munduk y en Ubud, y 
 ## Itinerario giorno per giorno
 
 ### Día 1 — Llegada a Yakarta y vuelo a Yogyakarta
-Desde Italia se suele aterrizar en Yakarta. De ahí, un vuelo interno de poco menos de hora y media lleva a **Yogyakarta**, el corazón cultural de Java. Conviene reservar la conexión con unas horas de margen, porque los retrasos del vuelo intercontinental y las colas de inmigración en Soekarno-Hatta son frecuentes. El aeropuerto de Yogyakarta (**YIA**) está lejos de la ciudad, en la costa oeste: el tren del aeropuerto llega a la estación central de **Tugu** en unos 40 minutos, mientras que Grab y los taxis tardan una hora o algo más, según el tráfico.
+Desde Europa se suele aterrizar en Yakarta. De ahí, un vuelo interno de poco menos de hora y media lleva a **Yogyakarta**, el corazón cultural de Java. Conviene reservar la conexión con unas horas de margen, porque los retrasos del vuelo intercontinental y las colas de inmigración en Soekarno-Hatta son frecuentes. El aeropuerto de Yogyakarta (**YIA**) está lejos de la ciudad, en la costa oeste: el tren del aeropuerto llega a la estación central de **Tugu** en unos 40 minutos, mientras que Grab y los taxis tardan una hora o algo más, según el tráfico.
 
 La base más cómoda es la zona de **Prawirotaman**: más tranquila que Malioboro, pero cerca de todo. Está llena de guesthouses, pequeños hoteles con piscina y cafés, y de aquí salen casi todos los traslados a los templos. El primer día sirve solo para llegar y para reservar, si aún no lo has hecho, la entrada para subir a Borobudur. En ese mismo momento conviene contratar también el coche con conductor para el día siguiente, que sale cuando todavía es de noche. *Las seis horas de diferencia se notan: mejor una cena temprana por la zona y nada de planes por la noche.*
 

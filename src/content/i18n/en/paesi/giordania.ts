@@ -25,15 +25,15 @@ export const giordania: Paese = {
     costoVita: "More expensive than the Middle Eastern average, with Petra in particular weighing heavily on the budget even with the Jordan Pass.",
     lingua: "Arabic; English is very widespread in tourism and in the cities.",
     elettricita: "230V, 50Hz, with different socket types depending on the property: European two-pin plugs often work, but a universal adapter avoids surprises.",
-    fusoOrario: "UTC+3 all year (daylight saving was abolished): 1 hour ahead of Italy during daylight saving time, 2 in winter.",
+    fusoOrario: "UTC+3 all year (daylight saving was abolished): 1 hour ahead of Central European Time in summer, 2 in winter.",
     clima:
       "Spring and autumn are the best seasons. Winter has mild days but cold nights, especially in the Wadi Rum desert and at altitude in Petra and on Mount Nebo: for evenings in a tent you need heavy layers. Summer is scorching, and excursions should be planned at dawn.",
     festivita:
       "During Ramadan (variable dates) museum and restaurant hours get shorter and during the day people don't eat or drink in public. Tourist sites stay open, but it's worth taking into account in the plan.",
-    emergenze: "Single number 911. The Italian Embassy is in Amman.",
+    emergenze: "Single number 911. Most embassies are in Amman.",
     primaDiPartire: {
       documento: 'Passport valid for at least 6 months on arrival.',
-      visto: 'Visa required: online (Ministry of Interior) or on arrival in Amman, 40 JOD, valid 3 months. The Jordan Pass covers it if you stay 3+ nights. UK: same.',
+      visto: 'Visa required: online (Ministry of Interior) or on arrival in Amman, 40 JOD, valid 3 months. The Jordan Pass covers it if you stay at least 2 consecutive nights. UK: same.',
       vaccini: 'Yellow fever certificate only if arriving from a risk country. Recommended: hepatitis A, typhoid; for some travellers hepatitis B and rabies.',
       prese: '220 V, 50 Hz, sockets for round two-pin plugs: UK plugs need an adapter, and US devices that aren\'t dual-voltage need a converter.',
       sim: 'Three operators (Zain, Orange, Umniah) and prepaid SIMs are easy to find nationwide. WhatsApp calls and video calls often don\'t work.',

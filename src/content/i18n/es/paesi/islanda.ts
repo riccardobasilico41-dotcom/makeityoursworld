@@ -12,12 +12,12 @@ export const islanda: Paese = {
   budgetIndicativo: "no he calculado un total, pero la isla es cara, sobre todo el alcohol, el café y las comidas fuera del camping",
   scheda: {
     documenti:
-      "Islandia está en el espacio Schengen: para los ciudadanos italianos basta el documento de identidad electrónico (CIE), aunque sigue siendo aconsejable llevar el pasaporte. Carné de conducir italiano válido para conducir.",
+      "Islandia está en el espacio Schengen: para los ciudadanos de la UE basta el documento nacional de identidad, aunque sigue siendo aconsejable llevar el pasaporte. El carné de conducir de un país de la UE es válido para conducir.",
     valuta: "Corona islandesa (ISK). Casi nunca hace falta cambiar efectivo: el país es de hecho cashless.",
     pagamenti:
       "Se paga con tarjeta en todas partes, incluso cantidades mínimas. Hace falta, eso sí, una tarjeta con PIN que funcione para los surtidores self-service de las gasolineras, que fuera de las ciudades son la norma: sin PIN se corre el riesgo de quedarse sin combustible. El alcohol se compra solo en las tiendas estatales Vínbúðin, con horarios limitados: conviene abastecerse en el duty-free a la llegada.",
     connettivita:
-      "Islandia está en el Espacio Económico Europeo, así que el roaming italiano vale sin costes extra y no hace falta una SIM local. Los operadores principales son Síminn, Vodafone y Nova. Buena cobertura a lo largo de la Ring Road, inexistente en las tierras altas.",
+      "Islandia está en el Espacio Económico Europeo, así que el roaming de la UE vale sin costes extra y no hace falta una SIM local. Los operadores principales son Síminn, Vodafone y Nova. Buena cobertura a lo largo de la Ring Road, inexistente en las tierras altas.",
     salute:
       "Vale la tarjeta sanitaria europea (TSE), y los estándares sanitarios son altísimos. El agua del grifo es excelente y gratuita en todas partes: con una cantimplora te ahorras comprar botellas a precios islandeses.",
     sicurezza:
@@ -27,12 +27,12 @@ export const islanda: Paese = {
     costoVita:
       "Uno de los países más caros de Europa, sobre todo por las comidas fuera, el alcohol y el café. Quien viaja en tienda o en autocaravana y hace la compra en el supermercado reduce bastante la cuenta.",
     lingua: "Islandés, pero el inglés lo habla casi todo el mundo, a cualquier edad.",
-    elettricita: "230 V, 50 Hz, enchufes de tipo C y F: idénticos a los italianos, no hace falta adaptador.",
-    fusoOrario: "UTC+0 todo el año, sin horario de verano: 2 horas menos que en Italia con el horario de verano, 1 en invierno.",
+    elettricita: "230 V, 50 Hz, enchufes de tipo C y F: idénticos a los españoles, no hace falta adaptador.",
+    fusoOrario: "UTC+0 todo el año, sin horario de verano: 2 horas menos que en la España peninsular con el horario de verano, 1 en invierno.",
     clima:
       "Verano suave para los estándares locales (10-15 °C), con noches claras: en junio-julio no se hace nunca del todo de noche. Viento y lluvia pueden llegar en cualquier momento del año. La aurora boreal se ve de octubre a marzo, cuando sin embargo muchas carreteras interiores están cerradas.",
     emergenze:
-      "Número único 112 y app SafeTravel para alertas y planes de viaje. En Islandia no hay una embajada de Italia residente: la asistencia consular depende de la sede acreditada, con un consulado honorario en Reikiavik. Antes de salir conviene comprobar las referencias actualizadas en Viaggiare Sicuri.",
+      "Número único 112 y app SafeTravel para alertas y planes de viaje. Muchos países no tienen embajada residente en Islandia: la asistencia consular depende de la sede acreditada, a menudo con un consulado honorario en Reikiavik. Antes de salir conviene comprobar las referencias de tu país en las recomendaciones de viaje del Ministerio de Asuntos Exteriores de tu país.",
     primaDiPartire: {
       documento: 'DNI o pasaporte en vigor.',
       visto: 'Sin visado para la UE. Reino Unido y EE. UU.: sin visado hasta 90 días de cada 180 en Schengen, con huellas y foto EES en la primera entrada. ETIAS aún no activo.',

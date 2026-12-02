@@ -80,7 +80,7 @@ export const es: ContenutoAmazzonia = {
         perChi: 'Quien quiere una base sencilla en la triple frontera y las comunidades ticuna a lo largo del río Amazonas.',
         comeArrivare: 'En avión desde Bogotá o en barco desde Perú; desde Leticia, lanchas rápidas a Puerto Nariño en unas 2 horas.',
         giorni: '3-5 días',
-        costo: 'tour con agencia desde unos 325 EUR; en el aeropuerto se paga una tasa turística (importe por verificar)',
+        costo: 'tour con agencia desde unos 325 EUR; al llegar a Leticia se paga una pequeña tasa turística en pesos colombianos',
       },
       {
         id: 'manaus',

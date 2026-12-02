@@ -197,7 +197,7 @@ export const guida: GuidaMeraviglia = {
     {
       tipo: 'Jordan Pass',
       prezzo: '70, 75 o 80 JOD (circa 85, 91 o 97 €)',
-      include: 'Petra per 1, 2 o 3 giorni secondo la versione, oltre 40 siti del Paese e la tassa del visto per chi resta almeno 3 notti',
+      include: 'Petra per 1, 2 o 3 giorni secondo la versione, oltre 40 siti del Paese e la tassa del visto per chi resta almeno 2 notti consecutive',
       dove: 'Online su jordanpass.jo, prima di arrivare',
     },
     {
@@ -277,7 +277,7 @@ export const guida: GuidaMeraviglia = {
     },
     {
       domanda: 'Conviene il Jordan Pass per Petra?',
-      risposta: 'Quasi sempre sì per chi resta almeno tre notti: da 70 JOD comprende Petra (50 JOD da sola) e la tassa del visto, oltre a Jerash, Wadi Rum e decine di altri siti. Va comprato online prima di arrivare.',
+      risposta: 'Quasi sempre sì per chi resta almeno due notti consecutive: da 70 JOD comprende Petra (50 JOD da sola) e la tassa del visto, oltre a Jerash, Wadi Rum e decine di altri siti. Va comprato online prima di arrivare.',
     },
     {
       domanda: 'Si può visitare Petra in giornata da Amman o da Aqaba?',

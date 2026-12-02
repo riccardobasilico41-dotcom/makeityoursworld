@@ -33,11 +33,11 @@ Para cenar, un izakaya con música en directo de sanshin, el laúd de tres cuerd
 **En la práctica:** Yui Rail del aeropuerto al centro unos 15 minutos, unos 290 yenes, servicio aproximadamente de 6:00 a 23:30 · para dormir, la zona entre Kencho-mae y Makishi es la más cómoda · coche de alquiler que recoger el día 5, reservado desde casa para julio y agosto.
 
 ### Día 2 — Naha: Shuri, el mercado y la historia
-Por la mañana el **castillo de Shuri**, la sede del reino de las Ryukyu, Patrimonio de la UNESCO junto con los demás sitios gusuku de la isla. El palacio principal, el Seiden, se quemó en 2019 y está en reconstrucción, con el final de las obras previsto para el otoño de 2026: la apertura al público está anunciada para el 23 de noviembre de 2026, con entrada a horario que reservar online, y qué está abierto y en qué punto están las obras se comprueba en la web del parque. Se llega con el Yui Rail hasta la estación de Shuri y luego a pie, cuesta arriba, en unos quince minutos. Conviene ir a la hora de apertura, antes del calor y de los grupos.
+Por la mañana el **castillo de Shuri**, la sede del reino de las Ryukyu, Patrimonio de la UNESCO junto con los demás sitios gusuku de la isla. El palacio principal, el Seiden, se quemó en 2019 y ha sido reconstruido: la reapertura al público estaba fijada para el 23 de noviembre de 2026, con entrada con hora que se reserva online en la web del parque. Se llega con el Yui Rail hasta la estación de Shuri y luego a pie, cuesta arriba, en unos quince minutos. Conviene ir a la hora de apertura, antes del calor y de los grupos.
 
 Para comer, el **mercado público de Makishi**, donde se elige el pescado en la planta baja y se hace cocinar en la de arriba. El servicio de cocina se paga aparte, por persona. La tarde es para la historia más reciente: el **Parque de la Paz** en Itoman, en el sur, en el lugar de la última fase de la batalla de Okinawa de 1945. Se va en taxi, con un coche para media jornada o en autobús, que es lento. El parque tiene el museo de la paz de la prefectura y las lápidas con los nombres de todos los caídos, civiles y militares, de todas las nacionalidades. El 23 de junio, Irei no Hi, es el día en recuerdo de los caídos. *Cerca está también el memorial Himeyuri, dedicado a las estudiantes enfermeras muertas en la batalla: se visita en silencio.*
 
-**En la práctica:** zona de pago de Shuri unos 400 yenes hasta el 22 de noviembre de 2026, luego unos 1.000 yenes · museo de la paz de la prefectura unos 300 yenes, cerrado a final de año · en el mercado de Makishi el pescado se paga en el puesto, la cocina en el restaurante.
+**En la práctica:** zona de pago de Shuri unos 1.000 yenes desde el 23 de noviembre de 2026 · museo de la paz de la prefectura unos 300 yenes, cerrado a final de año · en el mercado de Makishi el pescado se paga en el puesto, la cocina en el restaurante.
 
 ### Día 3 — Ferri a Zamami, islas Kerama
 Del puerto de Tomari salen el ferri Ferry Zamami (unas dos horas, 2.900 yenes por trayecto) y el rápido Queen Zamami (aproximadamente una hora, 3.950 yenes), más 100 yenes de tasa para los visitantes (precios 2025-2026). En verano el rápido se agota: hay que reservarlo. El puerto de Tomari está a pocos minutos en taxi del centro de Naha; conviene llegar al menos media hora antes para recoger los billetes. El ferri lento tiene la ventaja de admitir más equipaje y de notar menos el mar movido.
@@ -58,7 +58,7 @@ Ferri de la mañana a Naha, recogida del coche, y un par de horas de carretera h
 
 El **Okinawa Churaumi Aquarium**, dentro del Ocean Expo Park, tiene uno de los tanques más grandes del mundo, con tiburones ballena y mantas. La entrada de adulto cuesta 2.180 yenes. El mejor momento es al final de la tarde, cuando los grupos de excursión se han ido y el tanque Kuroshio se mira desde la gran cristalera con menos gente delante. En el parque de alrededor están también la playa Emerald y los espectáculos de delfines, gratuitos. Por la noche se duerme en la zona de Motobu o Nakijin. *En verano el acuario alarga el horario por la noche en algunos periodos: las fechas cambian cada año y están en la web.*
 
-**En la práctica:** carné de conducir italiano con el permiso internacional · Churaumi abierto normalmente de 8:30 a 18:30, más tarde en algunas semanas de verano · alojamientos en Motobu y Nakijin que reservar para julio y agosto, restaurantes que cierran pronto.
+**En la práctica:** carné de conducir de tu país con el permiso internacional · Churaumi abierto normalmente de 8:30 a 18:30, más tarde en algunas semanas de verano · alojamientos en Motobu y Nakijin que reservar para julio y agosto, restaurantes que cierran pronto.
 
 ### Día 6 — Motobu: Kouri, Bise y Nakijin
 Por la mañana el puente y la isla de **Kouri**, con el agua baja y transparente bajo la carretera. El puente mide casi dos kilómetros, es gratuito, y temprano por la mañana tiene la mejor luz y poquísimos coches: se aparca en el islote de Yagaji o en la isla de Kouri y se mira el agua desde la orilla. En la isla hay pequeñas playas y puestos de erizos y helados.
@@ -139,7 +139,7 @@ Quien tiene el vuelo por la tarde puede pasar la mañana en el mercado del centr
 - **Nadar solo donde se hace pie o dentro de las redes,** e informarse sobre las corrientes. Muchas playas no están vigiladas.
 - **No tocar el coral ni caminar sobre él,** no recoger conchas ni arena de estrella en las zonas protegidas.
 - **Conducir despacio en Yanbaru y en Iriomote,** donde los animales protegidos cruzan la carretera.
-- **Carné de conducir:** para alquilar el coche hace falta el permiso de conducción internacional junto con el carné italiano.
+- **Carné de conducir:** para alquilar el coche hace falta el permiso de conducción internacional junto con el carné de tu país (en España, el permiso internacional se tramita en la DGT).
 
 ## Chiusura personale
 Okinawa es el Japón que no te esperas: mar tropical, arrecife de coral, manglares y la cultura de un reino que durante siglos fue independiente. Es un viaje para hacer en verano, cuando el mar está en su mejor momento.

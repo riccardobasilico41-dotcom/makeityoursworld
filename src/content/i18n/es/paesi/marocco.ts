@@ -27,14 +27,14 @@ export const marocco: Paese = {
     costoVita: "Barato en alojamiento, comida y transporte; el grueso del gasto son las excursiones y los traslados privados.",
     lingua:
       "Las lenguas oficiales son el árabe y el amazigh (bereber), pero el francés está muy extendido y es la lengua común del turismo y del comercio. El inglés es menos habitual fuera de los establecimientos internacionales.",
-    elettricita: "220V, 50Hz, enchufes de tipo C y E: los enchufes italianos de dos clavijas funcionan sin adaptador.",
+    elettricita: "220V, 50Hz, enchufes de tipo C y E: las clavijas europeas de dos polos funcionan sin adaptador.",
     fusoOrario:
-      "UTC+1 todo el año: en invierno la misma hora que en Italia, una hora menos durante nuestro horario de verano. Conviene saber que durante el Ramadán Marruecos retrasa los relojes una hora durante todo el mes.",
+      "UTC+1 todo el año: en invierno la misma hora que en la España peninsular, una hora menos durante el horario de verano europeo. Conviene saber que durante el Ramadán Marruecos retrasa los relojes una hora durante todo el mes.",
     clima:
       "Primavera y otoño son las mejores épocas; a principios de mayo el clima todavía es soportable, antes del gran calor. En verano el interior y el desierto son tórridos. Las noches en el Sáhara siguen siendo frescas incluso en primavera: turbante y capas de abrigo hacen falta de verdad.",
     festivita:
       "Durante el Ramadán, en las zonas no turísticas, muchos restaurantes permanecen cerrados de día y los ritmos cambian; en cambio, después del atardecer las noches se animan mucho.",
-    emergenze: "Policía 19 en ciudad, gendarmería 177 fuera de ciudad, ambulancia 15. La Embajada de Italia está en Rabat, con un consulado general en Casablanca.",
+    emergenze: "Policía 19 en ciudad, gendarmería 177 fuera de ciudad, ambulancia 15. Las embajadas están en Rabat, y muchos países tienen consulado en Casablanca: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte válido al menos durante toda la estancia.',
       visto: 'Sin visado para turismo hasta 3 meses.',

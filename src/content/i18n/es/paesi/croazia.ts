@@ -6,7 +6,7 @@ export const croazia: Paese = {
   continente: 'Europa',
   titolo: 'Croacia: lagos en cascada, ciudades romanas y venecianas e islas del Adriático',
   descrizione:
-    'El país del Adriático más cercano a Italia por costumbres y distancias, con euro y espacio Schengen. Esta sección va del interior de Zagreb y Plitvice a la costa dálmata de Zadar, Šibenik y Split, hasta las islas de Hvar y Korčula y las murallas de Dubrovnik, con Istria y Vis como variantes.',
+    'El país del Adriático más cercano a Italia por costumbres y distancias, y para quien llega de la UE uno de los más sencillos: euro y espacio Schengen. Esta sección va del interior de Zagreb y Plitvice a la costa dálmata de Zadar, Šibenik y Split, hasta las islas de Hvar y Korčula y las murallas de Dubrovnik, con Istria y Vis como variantes.',
   periodoMigliore:
     'finales de mayo-junio y septiembre, con el mar a 22-25 °C, ferris de verano activos y menos gente; julio-agosto son el pico de calor, precios y aglomeración; de noviembre a marzo muchos establecimientos de las islas cierran.',
   durataConsigliata:
@@ -16,11 +16,11 @@ export const croazia: Paese = {
   stileViaggio: ['mare', 'isole', 'natura', 'città storiche', 'roadtrip'],
   scheda: {
     documenti:
-      'Unión Europea y, desde 2023, espacio Schengen: para los ciudadanos italianos basta el documento de identidad electrónico (CIE). Para salir hacia Bosnia o Montenegro hace falta un documento válido para salir del país y, con un coche de alquiler, la autorización de la empresa de alquiler y la carta verde.',
+      'Unión Europea y, desde 2023, espacio Schengen: para los ciudadanos de la UE basta el documento nacional de identidad. Para salir hacia Bosnia o Montenegro hace falta un documento válido para salir del país y, con un coche de alquiler, la autorización de la empresa de alquiler y la carta verde.',
     valuta: 'Euro desde el 1 de enero de 2023.',
     pagamenti:
       'Tarjetas y contactless aceptados casi en todas partes. Efectivo útil para pequeños bares de las islas, mercados y alojamientos. Evitar los cajeros independientes con comisiones altas y rechazar la conversión a la moneda de casa.',
-    connettivita: 'Roaming «como en casa» de la Unión Europea con las SIM italianas. Buena cobertura en la costa y en las islas principales.',
+    connettivita: 'Roaming «como en casa» de la Unión Europea con las SIM de la UE. Buena cobertura en la costa y en las islas principales.',
     salute:
       'Tarjeta sanitaria europea (TEAM) válida en los centros públicos. Ninguna vacunación requerida. Atención al calor y al sol en verano y a los erizos de mar en las rocas.',
     sicurezza:
@@ -28,10 +28,10 @@ export const croazia: Paese = {
     trasportiInterni:
       'Autopistas de pago con peajes (free flow previsto desde el 1 de marzo de 2027); autobuses frecuentes entre las ciudades de la costa; catamaranes y ferris Jadrolinija, TP Line y Krilo entre las islas, que hay que reservar en julio-agosto. Desde 2022 el puente de Pelješac evita pasar por Neum (Bosnia) para llegar a Dubrovnik.',
     costoVita:
-      'Similar a Italia en las ciudades del interior, más alto en la costa en temporada alta, muy alto en Dubrovnik y Hvar. Tasa turística de unos 1,50-3 € por persona y noche en verano.',
+      'Similar a Italia o España en las ciudades del interior, más alto en la costa en temporada alta, muy alto en Dubrovnik y Hvar. Tasa turística de unos 1,50-3 € por persona y noche en verano.',
     lingua: 'Croata. Inglés extendido en todas partes en el turismo; el italiano se entiende a menudo en Istria y en Dalmacia.',
-    elettricita: '230 V, 50 Hz, enchufes de tipo C y F como en Italia.',
-    fusoOrario: 'UTC+1, UTC+2 en horario de verano: mismo huso que Italia.',
+    elettricita: '230 V, 50 Hz, enchufes de tipo C y F como en España.',
+    fusoOrario: 'UTC+1, UTC+2 en horario de verano: mismo huso que la España peninsular.',
     clima:
       'Mediterráneo en la costa, con veranos cálidos y secos (30-35 °C en julio-agosto) e inviernos templados y ventosos; continental en el interior, con inviernos fríos en Zagreb y Plitvice, donde puede nevar.',
     festivita:

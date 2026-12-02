@@ -16,7 +16,7 @@ export const arabiaSaudita: Paese = {
   stileViaggio: ['archeologia', 'deserto', 'montagna', 'paese in trasformazione'],
   scheda: {
     documenti:
-      "Pasaporte con al menos 6 meses de validez restante. Los ciudadanos italianos solicitan el **visado turístico electrónico** en el portal oficial visa.visitsaudi.com: cuesta unos 535 riales (alrededor de 130 €, con el seguro médico obligatorio incluido), suele llegar en pocas horas o días y vale **un año con entradas múltiples**, con estancias de hasta 90 días cada una. Hay también una vía gratuita: el **visado de escala** para quien vuela con Saudia o flynas, válido 4 días y ligado a la compra del billete. Se explica con detalle en la comparativa de los programas de escala del Golfo.",
+      "Pasaporte con al menos 6 meses de validez restante. Los ciudadanos de la UE solicitan el **visado turístico electrónico** en el portal oficial visa.visitsaudi.com: cuesta unos 535 riales (alrededor de 130 €, con el seguro médico obligatorio incluido), suele llegar en pocas horas o días y vale **un año con entradas múltiples**, con estancias de hasta 90 días cada una. Hay también una vía gratuita: el **visado de escala** para quien vuela con Saudia o flynas, válido 4 días y ligado a la compra del billete. Se explica con detalle en la comparativa de los programas de escala del Golfo.",
     valuta: 'Riyal saudí (SAR), vinculado al dólar estadounidense.',
     pagamenti:
       "El país se ha digitalizado deprisa: en las ciudades las tarjetas y el pago sin contacto funcionan en todas partes, también en taxis y en muchas tiendas pequeñas. El efectivo hace falta en los zocos y en los pueblos del interior. Los cajeros automáticos están muy extendidos y aceptan sin problemas las tarjetas extranjeras.",
@@ -33,12 +33,12 @@ export const arabiaSaudita: Paese = {
     lingua:
       "Árabe. En las ciudades, en los hoteles y en los sitios turísticos el inglés está extendido, mucho más de lo que uno espera, pero en el interior y en los pueblos escasea enseguida. Un traductor en el móvil y algunas palabras de árabe ayudan bastante.",
     elettricita: '230 V, enchufes británicos de tipo G de tres polos, como en el resto del Golfo.',
-    fusoOrario: 'UTC+3: 1 hora más que en Italia con el horario de verano, 2 en invierno.',
+    fusoOrario: 'UTC+3: 1 hora más que en la España peninsular con el horario de verano, 2 en invierno.',
     clima:
       "Tres países en uno. El interior desértico tiene inviernos suaves con noches frías y veranos por encima de los 50 grados. La costa del Mar Rojo, en Yeda, es cálida y muy húmeda casi todo el año. Las montañas del Asir, en torno a Abha, superan los 2.000 metros: clima fresco, nieblas, lluvias de verano y campos en terrazas. Es la parte del país que desmiente cualquier expectativa.",
     festivita:
       "Aquí el **Ramadán** es más estricto que en el resto del Golfo: de día casi todo cierra, comer y beber en público a la luz del sol está prohibido para todos, también para los no musulmanes, y la vida se traslada a la noche. En los días de **Eid al-Fitr** y **Eid al-Adha** el país se para y los transportes se desbordan. Durante el Hach, masas enormes de personas se desplazan hacia el oeste del país y los precios suben. La Fiesta Nacional es el 23 de septiembre; la de la Fundación, el 22 de febrero.",
-    emergenze: "Policía 999, ambulancia 997, bomberos 998; en las ciudades principales también está activo el número único 911. La Embajada de Italia está en Riad, y en Yeda hay un Consulado General.",
+    emergenze: "Policía 999, ambulancia 997, bomberos 998; en las ciudades principales también está activo el número único 911. La mayoría de las embajadas están en Riad, y muchos países tienen consulado en Yeda: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez desde la llegada.',
       visto: 'Visado turístico electrónico en visa.visitsaudi.com, con seguro médico incluido: vale un año, hasta 90 días. Gratis el visado stopover de 4 días volando con Saudia o flynas.',

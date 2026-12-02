@@ -11,7 +11,7 @@ export const qatar: Paese = {
   continente: 'Medio Oriente',
   titolo: 'Qatar: lo stopover che costa quattordici dollari',
   descrizione:
-    'Una penisola più piccola dell\'Abruzzo con uno dei programmi stopover più convenienti al mondo: Qatar Airways offre hotel a quattro e cinque stelle a Doha a cifre che altrove non coprono nemmeno la colazione. In quindici anni Doha da scalo anonimo è diventata la città del museo di Jean Nouvel, di quello di I.M. Pei e di un souq restaurato che, a differenza di molti nella regione, funziona ancora come mercato.',
+    'Una penisola grande poco più dell\'Abruzzo con uno dei programmi stopover più convenienti al mondo: Qatar Airways offre hotel a quattro e cinque stelle a Doha a cifre che altrove non coprono nemmeno la colazione. In quindici anni Doha da scalo anonimo è diventata la città del museo di Jean Nouvel, di quello di I.M. Pei e di un souq restaurato che, a differenza di molti nella regione, funziona ancora come mercato.',
   periodoMigliore:
     'da novembre a marzo. L\'estate qatariota è tra le più dure del pianeta: si superano i 45 gradi, con un\'umidità costiera che rende impossibile stare fuori, e in certi quartieri perfino i marciapiedi sono climatizzati.',
   durataConsigliata:

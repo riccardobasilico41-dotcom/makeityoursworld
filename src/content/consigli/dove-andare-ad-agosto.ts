@@ -65,7 +65,7 @@ Ad agosto Dublino ha 19 gradi di massima e Belfast lo stesso, con piogge medie. 
 ## Domande frequenti
 
 **Dove andare ad agosto per evitare la folla?**
-In posti dove agosto è stagione secca e la folla europea non arriva in massa, come Bolivia, Brasile o Tanzania. In Europa, l'Irlanda e il Canada orientale sono meno affollati del Mediterraneo.
+In posti dove agosto è stagione secca e la folla europea non arriva in massa, come Bolivia, Brasile o Tanzania. In Europa l'Irlanda è meno affollata del Mediterraneo; oltreoceano, il Canada orientale.
 
 **Dove andare al mare ad agosto fuori dall'Italia?**
 Bali e il resto dell'Indonesia, in piena stagione secca. Le Maldive vanno bene se si accetta il monsone, con prezzi bassi e le mante di Hanifaru.
@@ -133,7 +133,7 @@ In August Dublin and Belfast both reach about 19 °C, with moderate rain. It is 
 ## Frequently asked questions
 
 **Where to go in August to avoid the crowds?**
-Places where August is dry season and European crowds do not arrive en masse, such as Bolivia, Brazil or Tanzania. In Europe, Ireland and eastern Canada are less crowded than the Mediterranean.
+Places where August is dry season and European crowds do not arrive en masse, such as Bolivia, Brazil or Tanzania. In Europe, Ireland is less crowded than the Mediterranean; across the Atlantic, so is eastern Canada.
 
 **Where to go for a beach holiday in August outside Europe?**
 Bali and the rest of Indonesia, in full dry season. The Maldives work if you accept the monsoon, with low prices and the Hanifaru manta rays.
@@ -201,7 +201,7 @@ En agosto Dublín y Belfast llegan a unos 19 grados, con lluvias moderadas. Es t
 ## Preguntas frecuentes
 
 **¿Dónde ir en agosto para evitar las multitudes?**
-A lugares donde agosto es estación seca y el turismo europeo no llega en masa, como Bolivia, Brasil o Tanzania. En Europa, Irlanda y el este de Canadá tienen menos gente que el Mediterráneo.
+A lugares donde agosto es estación seca y el turismo europeo no llega en masa, como Bolivia, Brasil o Tanzania. En Europa, Irlanda tiene menos gente que el Mediterráneo; al otro lado del Atlántico, el este de Canadá.
 
 **¿Dónde ir a la playa en agosto fuera de Europa?**
 A Bali y al resto de Indonesia, en plena estación seca. Las Maldivas funcionan si se acepta el monzón, con precios bajos y las mantas de Hanifaru.

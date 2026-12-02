@@ -15,7 +15,7 @@ export const esperienzePaesiBassi: Esperienza[] = [
     periodo: 'todo el año; los espacios interiores son reducidos y la visita puede resultar concurrida incluso fuera de temporada',
     costo: 'unos 16 € para adultos, con reducciones para niños y jóvenes; la entrada online prevé una pequeña comisión de reserva',
     comePrenotare:
-      'Solo online, en el sitio oficial annefrank.org: las entradas se abren con semanas de antelación (por lo general el primer martes de cada mes para los dos meses siguientes) y se acaban enseguida, sobre todo en fin de semana y en verano. Cada día sale online una pequeña cuota de entradas de última hora, pero para quien tiene un fin de semana corto no es una estrategia con la que contar.',
+      'Solo online, en el sitio oficial annefrank.org: las entradas salen a la venta cada martes para las seis semanas siguientes y se acaban enseguida, sobre todo en fin de semana y en verano. Cada día sale online una pequeña cuota de entradas de última hora, pero para quien tiene un fin de semana corto no es una estrategia con la que contar.',
     cosaPortare: 'Un documento de identidad (el nombre de la entrada debe coincidir); no se admiten mochilas ni bolsos grandes, que hay que dejar en el guardarropa.',
     perChiEAdatta:
       'Va bien para un público amplio, adolescentes incluidos, sabiendo que los espacios interiores son estrechos, con escaleras empinadas a la neerlandesa, y que la visita puede ser emocionalmente intensa.',

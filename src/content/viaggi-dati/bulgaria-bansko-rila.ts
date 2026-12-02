@@ -66,7 +66,7 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
       pernottamento: 'nessun pernottamento (tappa lungo il rientro)',
       statoPernottamento: 'provato',
       intensita: 'medio',
-      costiNoti: 'Museo di Storia Ecclesiastica 8 BGN (4 €)',
+      costiNoti: 'Museo di Storia Ecclesiastica circa 4 €',
       destinazioneSlug: 'monastero-rila',
       immagine: '/images/viaggi/bulgaria-bansko-rila/giorno-5-rila-monastero.jpg',
       imageAlt: 'La Chiesa della Natività della Vergine al Monastero di Rila, con le cupole e il portico interamente affrescato',

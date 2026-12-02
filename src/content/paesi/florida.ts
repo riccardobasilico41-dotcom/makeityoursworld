@@ -14,7 +14,7 @@ export const florida: Paese = {
   budgetIndicativo: 'cassa comune di partenza 270 € a persona, più 900-1.000$ a testa di spesa media personale, esclusi voli',
   scheda: {
     documenti:
-      'Passaporto elettronico valido oltre la data di rientro (meglio almeno 3 mesi) e autorizzazione ESTA per soggiorni turistici fino a 90 giorni. Dal 30 settembre 2025 l\'ESTA costa 40,27$, quasi il doppio dei 21$ di prima, e vale 2 anni. Chi è stato a Cuba dopo il 2011 non può usarla e deve chiedere un visto vero e proprio (150-250 €, con tempi di 30-45 giorni).',
+      'Passaporto elettronico valido oltre la data di rientro (meglio almeno 3 mesi) e autorizzazione ESTA per soggiorni turistici fino a 90 giorni. Dal 30 settembre 2025 l\'ESTA costa 40,27$, quasi il doppio dei 21$ di prima, e vale 2 anni. Chi è stato a Cuba dal 12 gennaio 2021 in poi non può usarla e deve chiedere un visto vero e proprio (150-250 €, con tempi di 30-45 giorni).',
     valuta: 'Dollaro statunitense (USD).',
     pagamenti:
       'Carte accettate ovunque. Due voci da mettere a budget sorprendono al primo viaggio: ai prezzi esposti vanno aggiunti circa il 7% di tasse e il 18-20% di mancia, spesso già inclusa nel conto (controlla sempre, per non pagarla due volte). Per il deposito cauzionale degli hotel, circa 50$ a notte a camera, serve una carta di credito personale.',
@@ -24,7 +24,7 @@ export const florida: Paese = {
     sicurezza:
       'Con le normali accortezze le zone turistiche sono tranquille. La variabile è il meteo: da giugno a novembre è la stagione degli uragani e delle tempeste tropicali, che possono far saltare qualche tappa.',
     trasportiInterni:
-      'È un road trip: l\'auto a noleggio è indispensabile e le distanze sono lunghe (quasi 1.800 km per il giro completo). Attenzione ai caselli della Florida Turnpike: le corsie «toll by plate» sono riservate a chi ha il SunPass, e senza dispositivo è meglio evitarle. I limiti di velocità sono controllati con rigore. In città, la sera, Uber e Lyft. Il parcheggio è quasi sempre a pagamento e mai economico: conviene scaricare prima le app che servono.',
+      'È un road trip: l\'auto a noleggio è indispensabile e le distanze sono lunghe (quasi 1.800 km per il giro completo). La Florida Turnpike e molte strade di Miami non hanno più caselli con i contanti: il pedaggio si paga con il SunPass o arriva dalla foto della targa (Toll-By-Plate), e con l\'auto a noleggio lo addebita il noleggiatore, con una sua commissione. Conviene chiedere al ritiro quale programma pedaggi è incluso. I limiti di velocità sono controllati con rigore. In città, la sera, Uber e Lyft. Il parcheggio è quasi sempre a pagamento e mai economico: conviene scaricare prima le app che servono.',
     costoVita:
       'Caro, soprattutto il cibo: un fast food o una cena semplice sui 20$, un ristorante economico 35$, uno vero 50$ e oltre, più tasse e mancia. Poi ci sono i biglietti dei parchi di Orlando (130-260$ secondo stagione e numero di parchi) e il Kennedy Space Center (circa 57-70$).',
     lingua: 'Inglese; a Miami e in gran parte della Florida meridionale lo spagnolo è in pratica la seconda lingua.',

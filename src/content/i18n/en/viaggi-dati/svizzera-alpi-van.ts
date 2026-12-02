@@ -31,7 +31,7 @@ export const svizzeraAlpiVanMeta: TripMeta = {
     treEsperienzePiuBelle:
       "The Aletsch Glacier seen from the Jungfraujoch, the Cliff Walk suspended on the First rock face with the Eiger opposite, the Matterhorn appearing at the end of Zermatt's main street",
   },
-  unitaGiorniLabel: 'Zona',
+  unitaGiorniLabel: 'Zone',
   tappeMappa: [
     { nome: 'Interlaken and the lakes of Thun and Brienz', destinazioneSlug: 'interlaken' },
     { nome: 'Lauterbrunnen and the valley of waterfalls', destinazioneSlug: 'lauterbrunnen' },

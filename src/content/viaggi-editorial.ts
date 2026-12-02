@@ -143,7 +143,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "Quasi 1.800 km dalle Keys a Orlando: Key West, le Everglades, i parchi a tema, Cape Canaveral e Miami Beach. Con la cassa comune da 270€ e cosa evitare.",
     socialTitle: "1.800 km dalle Keys a Orlando: la Florida in 10 giorni e 7 errori da evitare",
     editorialHook:
-      "Le corsie «toll by plate» in autostrada sono riservate a chi ha il SunPass: con l'auto a noleggio vanno evitate.",
+      "In Florida i pedaggi sono senza contanti: con l'auto a noleggio li addebita il noleggiatore, commissione compresa.",
     editorialHookType: 'mistakes',
   },
   'transilvania-express': {

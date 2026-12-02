@@ -16,13 +16,13 @@ export const ungheria: Paese = {
   stileViaggio: ['city', 'thermal baths', 'nightlife', 'gastronomy'],
   scheda: {
     documenti:
-      "Hungary is in the European Union and the Schengen area: for Italian citizens an electronic ID card (CIE) or a passport is enough, with no formalities for tourist stays under three months.",
+      "Hungary is in the European Union and the Schengen area: for EU citizens a national ID card or a passport is enough, with no formalities for tourist stays under three months; UK and US citizens need a passport and can stay up to 90 days in any 180 without a visa.",
     valuta:
       "Hungarian forint (HUF), not the euro. It often surprises those who assume that \"European Union\" means euro: Hungary is not in the eurozone and has no fixed date to join. Numbers in forints are big (a coffee can cost 800-1,200 HUF, a dinner 4,000-8,000 HUF per person) and confusion between \"a thousand\" and \"ten thousand\" is the most common mistake of those who have just arrived: it's best to get used right away to reading the zeros before paying.",
     pagamenti:
       "Card and contactless work almost everywhere, public transport included. Cash is still useful for small purchases and to avoid the less transparent currency exchanges. Beware of exchange offices around Váci utca and the more touristy areas: some display a showy rate applied only to very large amounts or hide a high commission in small print. Better an exchange office with the full rate board, or withdraw HUF from a bank ATM.",
     connettivita:
-      "With an Italian SIM, EU roaming is included in normal plans, with no need for a local SIM. Good 4G/5G coverage throughout the city.",
+      "With an EU SIM, roaming is included in normal plans, with no need for a local SIM; from outside the EU, check your operator's rates. Good 4G/5G coverage throughout the city.",
     salute:
       "The European Health Insurance Card (EHIC) is valid. No vaccinations required. Tap water is drinkable throughout Budapest.",
     sicurezza:
@@ -30,14 +30,14 @@ export const ungheria: Paese = {
     trasportiInterni:
       "Efficient BKK network: the M1 metro line (the \"Kisföldalatti\", opened in 1896, the first metro line on the European continent, now a UNESCO World Heritage site) plus three other lines, trams (tram 2 along the Danube is among the most scenic urban routes in Europe) and buses. Single tickets or daily/weekly passes; the ticket must be validated before boarding, and plainclothes inspectors issue heavy fines to those traveling without a valid ticket. You don't need a rental car for a weekend focused on Budapest.",
     costoVita: "Low-to-medium by Western European standards, rising in recent years: normal dinner €12-20 per person in central areas, craft beer in ruin bars €3-5, bath admission the most expensive item of a typical day.",
-    lingua: 'Hungarian, a non-Indo-European language with no obvious relation to Italian. English is widespread in the old town, in hotels and among younger people; German is often a useful second language with older people.',
-    elettricita: '230V, 50Hz, type C and F sockets: Italian plugs fit with no problem, no adapter needed.',
-    fusoOrario: 'UTC+1 (CET), the same time zone as Italy all year round, daylight saving time included: no time difference.',
+    lingua: 'Hungarian, a non-Indo-European language with no obvious relation to the languages of its neighbours. English is widespread in the old town, in hotels and among younger people; German is often a useful second language with older people.',
+    elettricita: '230V, 50Hz, type C and F sockets: European plugs fit with no problem, no adapter needed.',
+    fusoOrario: 'UTC+1 (CET), UTC+2 in summer: Central European Time, one hour ahead of the UK.',
     clima:
       "Continental. Cold winters, often below zero from December to February, with a chance of snow; hot and at times muggy summers from June to August, the period of peak tourist crowds. Spring and autumn are the best seasons for exploring the city on foot.",
     festivita:
       "In December the Christmas markets in Vörösmarty Square and in front of Saint Stephen's Basilica are among the most crowded events of the year. August 20 (Saint Stephen's Day, founding of the Hungarian state) brings big fireworks over the Danube. March 15 (anniversary of the 1848 revolution) is another deeply felt national date.",
-    emergenze: 'Single European emergency number 112. The Italian Embassy is in Budapest.',
+    emergenze: 'Single European emergency number 112. Foreign embassies are in Budapest.',
     primaDiPartire: {
       documento: 'EU citizens: valid passport or national ID card. UK and US: passport issued less than 10 years ago and valid 3 months beyond your departure from Schengen.',
       visto: 'No visa for EU citizens. UK and US: visa-free up to 90 days in any 180, with EES registration (fingerprints and photo) on first entry. ETIAS is not yet in operation.',

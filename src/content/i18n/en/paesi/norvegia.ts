@@ -12,12 +12,12 @@ export const norvegia: Paese = {
   budgetIndicativo: "€500-600 per person for meals alone (that's what we spent); to be added: flights, car rental, ferries and lodging",
   scheda: {
     documenti:
-      "Norway is in the Schengen area despite not being in the European Union: for Italian citizens an electronic ID card (CIE) is enough. Italian driver's license valid.",
+      "Norway is in the Schengen area despite not being in the European Union: EU citizens just need a national ID card or passport; UK and US citizens need a passport and can stay up to 90 days in any 180 without a visa. EU, UK and US driving licences are valid.",
     valuta: "Norwegian krone (NOK). The country is almost entirely cashless, but a few kroner in cash come in handy at small businesses along the road.",
     pagamenti:
       "You pay by card almost everywhere, ferries included. Watch out for smaller and more isolated places, which sometimes accept only cash or Norwegian payment apps: it happens, for example, at cafés along the road to the Lofoten. Alcohol above a certain strength is sold only in the state-run Vinmonopolet stores; supermarkets sell only beer, with limited hours.",
     connettivita:
-      "Norway is in the European Economic Area: Italian roaming works at no extra cost, no local SIM is needed. Coverage is good on the islands too, less so in the narrowest fjords.",
+      "Norway is in the European Economic Area: EU roaming works at no extra cost, no local SIM is needed; from outside the EU, check your operator's rates. Coverage is good on the islands too, less so in the narrowest fjords.",
     salute: "European Health Insurance Card (EHIC) valid. Very high health standards, excellent tap water everywhere.",
     sicurezza:
       "Among the safest countries in the world. The risks are tied to nature: exposed trails like Reinebringen and Festvågtind, very strong wind on beaches and ridges, weather that changes in a few hours. The most famous hikes should be tackled only with a clear sky, otherwise you struggle for nothing.",
@@ -26,12 +26,12 @@ export const norvegia: Paese = {
     costoVita:
       "Among the most expensive countries in the world: in a week you can spend €500-600 per person on meals alone, not counting flights, car rental, ferries and lodging. Cooking in an apartment or a rorbu brings the bill down a lot.",
     lingua: 'Norwegian; English is spoken by everyone, with excellent fluency.',
-    elettricita: '230V, 50Hz, type C and F sockets: identical to the Italian ones.',
-    fusoOrario: 'Same time as Italy all year round.',
+    elettricita: '230V, 50Hz, type C and F sockets, the standard European ones.',
+    fusoOrario: 'UTC+1, UTC+2 in summer: Central European Time, the same as most of continental Europe.',
     clima:
       "In the Lofoten the polar summer (June-August) brings twenty-four hours of daylight, but the climate stays cold and windy even in July: you need heavy layers. The Arctic winter, in Tromsø and further north, is the northern lights season, with polar night in the middle months.",
     festivita: "May 17, the national holiday, is the most heartfelt day of the year: parades in traditional costume in every city and many services closed.",
-    emergenze: 'Police 112, ambulance 113, fire department 110. The Italian Embassy is in Oslo.',
+    emergenze: 'Police 112, ambulance 113, fire department 110. Foreign embassies are in Oslo.',
     primaDiPartire: {
       documento: 'EU citizens: ID card or passport valid for the whole stay. UK passports: under 10 years old, valid 3 months after you leave. Svalbard has border checks.',
       visto: 'EU citizens need no visa. UK and US citizens: visa-free up to 90 days in any 180 across Schengen, with EES fingerprints and photo on first entry. ETIAS isn\'t running yet.',

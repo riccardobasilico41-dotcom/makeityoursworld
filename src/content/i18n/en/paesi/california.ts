@@ -15,7 +15,7 @@ export const california: Paese = {
     "around €170-260 a day per person, traveling as a couple in the mid-range, flights excluded. The items that weigh the most are lodging, car and tips; from 2026, moreover, the most famous parks charge foreign tourists a surcharge of $100 per person",
   scheda: {
     documenti:
-      "You need an electronic passport valid for the whole stay (preferably at least 6 months) and the ESTA authorization for tourism up to 90 days, to be requested only on the official site esta.cbp.dhs.gov at least 72 hours before departure: it costs $40.27 and is valid for 2 years. Anyone who has been to Cuba, Iran, Iraq, Syria and other listed countries after 2011 cannot use the ESTA and must apply for a visa. The Italian driver's license is valid for driving as a tourist; an international permit is recommended and some rental companies ask for it.",
+      "You need an electronic passport valid for the whole stay (preferably at least 6 months) and the ESTA authorization for tourism up to 90 days, to be requested only on the official site esta.cbp.dhs.gov at least 72 hours before departure: it costs $40.27 and is valid for 2 years. Anyone who has been to Cuba, Iran, Iraq, Syria and other listed countries after 2011 cannot use the ESTA and must apply for a visa. A valid licence from your home country is accepted for driving as a tourist; an International Driving Permit, issued in your home country, is recommended and some rental companies ask for it.",
     valuta: 'US dollar (USD).',
     pagamenti:
       "Cards are used everywhere, even for tiny amounts. For car rental and the hotel deposit you need a real credit card in the driver's name. Sales taxes (about 7-10% depending on the county) are added to posted prices and, at restaurants, a 18-20% tip; hotels often charge a resort fee or a nightly lodging tax.",
@@ -31,12 +31,12 @@ export const california: Paese = {
       "Very high. A decent motel costs $120-200 a night, a hotel in the parks or in San Francisco $250-450, a simple lunch $20-30 with tax and tip, a dinner $50-80. Gas is among the most expensive in the United States, around $4.80-5.80 a gallon.",
     lingua: 'English; Spanish is very widespread, especially in the south.',
     elettricita: '120V, 60Hz, type A and B sockets: you need an adapter, and your devices must support 120V.',
-    fusoOrario: "UTC-8 in winter and UTC-7 in daylight saving time: 9 hours behind Italy almost all year.",
+    fusoOrario: "UTC-8 in winter and UTC-7 in daylight saving time: 9 hours behind Central European Time almost all year.",
     clima:
       "Very varied. The northern coast is cool and foggy even in summer, the south mild and sunny; the deserts are scorching from May to September and cool in winter, the Sierra Nevada is snow-covered from November to May. Rain falls mostly between December and March.",
     festivita:
       "Memorial Day (late May), July 4, Labor Day (early September) and Thanksgiving (late November) fill parks and lodging; summer and school holidays are the high season in the parks.",
-    emergenze: 'Single number 911. There are Italian Consulates General in San Francisco and Los Angeles.',
+    emergenze: 'Single number 911. Many countries have consulates in San Francisco and Los Angeles.',
     primaDiPartire: {
       documento: 'An e-passport valid for your whole stay.',
       visto: 'EU and UK: no visa up to 90 days, but you need an ESTA online at least 72 hours before (valid 2 years). Been to Cuba since 12 January 2021? You need a visa.',

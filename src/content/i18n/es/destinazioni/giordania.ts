@@ -1282,7 +1282,7 @@ export const destinazioniGiordania: Destinazione[] = [
       },
       {
         domanda: "¿Compensa el Jordan Pass para Petra?",
-        risposta: "Casi siempre, para quien se queda al menos tres noches: desde 70 JOD incluye la entrada a Petra (50 JOD por separado) y la tasa del visado, además de Jerash, Wadi Rum y decenas de sitios. Se compra en línea antes de llegar.",
+        risposta: "Casi siempre, para quien se queda al menos dos noches consecutivas: desde 70 JOD incluye la entrada a Petra (50 JOD por separado) y la tasa del visado, además de Jerash, Wadi Rum y decenas de sitios. Se compra en línea antes de llegar.",
       },
       {
         domanda: "¿Se puede visitar Petra en el día desde Ammán o Áqaba?",

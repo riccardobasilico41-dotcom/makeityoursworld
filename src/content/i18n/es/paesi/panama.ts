@@ -14,7 +14,7 @@ export const panama: Paese = {
     'costes medios para la región, más altos en San Blas por la logística: traslado en 4x4 + barca 40-60 $ por tramo, noches en cabaña en las islas 60-150 $ por persona con comidas incluidas',
   scheda: {
     documenti:
-      "Pasaporte con al menos 3 meses de validez a la llegada (mejor 6); ningún visado para estancias turísticas de hasta 90 días para los ciudadanos italianos. A la entrada pueden pedirse el billete de salida del país y la prueba de fondos suficientes.",
+      "Pasaporte con al menos 3 meses de validez a la llegada (mejor 6); ningún visado para estancias turísticas de hasta 90 días para los ciudadanos de la UE. A la entrada pueden pedirse el billete de salida del país y la prueba de fondos suficientes.",
     valuta:
       "El balboa (PAB) está vinculado 1:1 al dólar estadounidense y solo existe en monedas: en la práctica se paga en billetes americanos. En cuanto a la moneda es el país más sencillo de la región: se llega con dólares y no hace falta cambiar nada.",
     pagamenti:
@@ -30,13 +30,13 @@ export const panama: Paese = {
     costoVita:
       "Costes medios para la región, más altos en San Blas por la logística: el traslado en 4x4 más barca cuesta 40-60 USD por tramo y las cabañas en las islas 60-150 USD por persona y noche, comidas incluidas.",
     lingua: 'Español; el inglés está bastante extendido en los ámbitos turísticos y de negocios, herencia de la presencia estadounidense ligada al canal.',
-    elettricita: '110 V, 60 Hz, enchufes de tipo A y B (estándar norteamericano): hace falta un adaptador desde Italia.',
-    fusoOrario: 'UTC-5 todo el año, sin horario de verano: 6 horas menos que en Italia en horario de verano, 7 en invierno.',
+    elettricita: '110 V, 60 Hz, enchufes de tipo A y B (estándar norteamericano): hace falta un adaptador para las clavijas europeas.',
+    fusoOrario: 'UTC-5 todo el año, sin horario de verano: 6 horas menos que en la España peninsular, 7 cuando en Europa rige el horario de verano.',
     clima:
       "Estación seca de mediados de diciembre a mediados de abril, la mejor ventana para la capital, San Blas y el altiplano. Bocas del Toro va aparte, con un microclima caribeño en el que septiembre-octubre y febrero-marzo suelen ser los periodos más soleados: programar el archipiélago con el calendario del resto del país es uno de los errores más comunes.",
     festivita:
       "El Carnaval (febrero o marzo, según el año) es la fiesta más sentida del país y en la práctica paraliza Panamá durante cuatro días, con Las Tablas como epicentro. En noviembre se concentran las fiestas patrias, con varios festivos seguidos.",
-    emergenze: 'Número único 911. La Embajada de Italia está en Ciudad de Panamá.',
+    emergenze: 'Número único 911. La mayoría de las embajadas están en Ciudad de Panamá: localiza antes de salir la de tu país.',
     primaDiPartire: {
       documento: 'Pasaporte con al menos 3 meses de validez a la llegada y billete de salida del país.',
       visto: 'Sin visado por turismo hasta 90 días, sin prórroga. Antes de entrar se rellena online la declaración de aduanas.',

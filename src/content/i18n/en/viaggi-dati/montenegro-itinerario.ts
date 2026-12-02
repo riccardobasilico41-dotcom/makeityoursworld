@@ -9,7 +9,7 @@ export const montenegroItinerarioMeta: TripMeta = {
     "Rental car from Tivat or Podgorica, Kamenari-Lepetane ferry across the Bay, boats to Our Lady of the Rocks and on Lake Skadar, inflatable raft for rafting on the Tara. To go into Croatia, Bosnia or Albania you need the rental company's authorization and a green card.",
   stile: ['roadtrip', 'mare', 'montagna', 'trekking', 'monasteri'],
   adattoA: [
-    "people who want sea and mountains on the same trip, two hours' flight from Italy",
+    "people who want sea and mountains on the same trip, a short flight from most of Europe (two hours from Italy)",
     "people who love driving and accept narrow roads and hairpin turns",
     "people who want to combine Montenegro with Dubrovnik, Mostar or northern Albania",
     "people traveling in June or September looking for a cheaper alternative to Croatia",
@@ -23,10 +23,10 @@ export const montenegroItinerarioMeta: TripMeta = {
   ],
   criticita: [
     "July and August bring strong heat, traffic on the coast, border lines and cruise ships at Kotor",
-    "Montenegro is not in the European Union: European roaming doesn't apply and data on Italian SIMs costs a lot",
+    "Montenegro is not in the European Union: EU roaming doesn't apply and data on EU SIMs costs a lot",
     "Mountain roads are narrow and winding: driving times are longer than the miles suggest",
     "Leaving the country in a rental car requires written authorization, a green card and the original registration document, with a surcharge",
-    "The electronic ID card is only valid for stays of up to 30 days; in summer 2026 no direct ferry from Italy",
+    "With an ID card instead of a passport (Italian citizens, for example) the stay is limited to 30 days; in summer 2026 no direct ferry from Italy",
     "Budva and the central coast are built up and crowded: the nicest part of the sea is between the Bay and Petrovac",
   ],
   budgetTotale: undefined,
@@ -59,7 +59,7 @@ export const montenegroItinerarioMeta: TripMeta = {
     { titoloGiorno: 'Day 10 — Podgorica and departure', tratta: 'Podgorica → airport, about 15 minutes', pernottamento: 'Return flight', statoPernottamento: 'consigliato', intensita: 'leggero', immagine: '/images/viaggi/montenegro-itinerario/giorno-10-podgorica.jpg', imageAlt: "Podgorica and the surrounding hills seen from above" },
   ],
   budget: [
-    { etichetta: 'Flights', valore: 'Italy-Tivat or Podgorica roughly €80-250 round trip' },
+    { etichetta: 'Flights', valore: 'Europe-Tivat or Podgorica roughly €80-250 round trip (fares checked from Italy)' },
     { etichetta: 'Rental car', valore: "€30-60 a day in summer; surcharge for leaving the country €30-60 per rental, up to €100 for Albania" },
     { etichetta: 'Admissions', valore: 'Kotor walls about €15; national parks €3-5 each; Njegoš mausoleum about €8' },
     { etichetta: 'Ferry and boats', valore: 'Kamenari about €5 for the car; Our Lady of the Rocks a few euros; Lake Skadar €15-30' },

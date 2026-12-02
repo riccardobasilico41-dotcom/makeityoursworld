@@ -31,7 +31,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
     treEsperienzePiuBelle:
       "The enrosadira seen from a high-altitude hut, the loop around the Tre Cime at six thirty in the morning before the procession of people, the first time inside the Lagazuoi tunnels",
   },
-  unitaGiorniLabel: 'Zona',
+  unitaGiorniLabel: 'Zone',
   tappeMappa: [
     { nome: 'Val Gardena', destinazioneSlug: 'dolomiti' },
     { nome: 'Alta Badia', destinazioneSlug: 'dolomiti' },

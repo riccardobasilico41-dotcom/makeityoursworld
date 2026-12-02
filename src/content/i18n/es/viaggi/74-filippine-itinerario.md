@@ -24,7 +24,7 @@ Es un viaje de mar para quien ama estar en el agua: casi cada día hay una barca
 - **Durante un tifón:** las autoridades izan las señales de alerta (Signal No. 1-5) y la guardia costera suspende las salidas de las barcas. Se siguen las actualizaciones de PAGASA, el organismo meteorológico nacional, y se deja siempre un día de reserva antes del vuelo internacional.
 
 ### Documentos, moneda y pagos
-- **Documentos:** pasaporte con al menos 6 meses de validez restante. Entrada sin visado por turismo hasta 30 días, con **billete de salida** del país que las aerolíneas comprueban en el embarque en Italia.
+- **Documentos:** pasaporte con al menos 6 meses de validez restante. Entrada sin visado por turismo hasta 30 días, con **billete de salida** del país que las aerolíneas comprueban en el embarque en Europa.
 - **eTravel:** registro obligatorio y **gratuito** en el portal oficial etravel.gov.ph dentro de las 72 horas previas a la llegada, con un código QR que se muestra en el aeropuerto. Muchos sitios lo cobran decenas de euros: no hace falta.
 - **Moneda:** peso filipino (PHP), aproximadamente 70-72 pesos por euro (octubre de 2026).
 - **Pagos:** tarjetas en las ciudades, en los hoteles y en los restaurantes turísticos. Efectivo para barcas, tricycles, tasas ambientales y casi todo lo demás en las islas. En El Nido, Coron y Siargao hay pocos cajeros, a veces vacíos los fines de semana, y piden 250-500 PHP de comisión: conviene sacar dinero en Manila o en Cebú antes de partir.
@@ -41,7 +41,7 @@ Es un viaje de mar para quien ama estar en el agua: casi cada día hay una barca
 - **En las islas:** tricycle (precio a convenir), scooter de alquiler (350-500 PHP al día), barcas de los tours. En Manila y Cebú hay Grab.
 
 ### Seguridad y estafas comunes
-- **Viaggiare Sicuri** desaconseja las zonas occidentales y centrales de Mindanao y el archipiélago de Sulu. Para Mindanao recomienda la máxima atención en toda la región, con la excepción de Siargao, que de momento no presenta problemas. Indica como zonas de especial cautela también la parte meridional de las Visayas y el noreste de Luzón. Conviene consultar la ficha actualizada antes de partir.
+- **Las recomendaciones de viaje oficiales** desaconsejan las zonas occidentales y centrales de Mindanao y el archipiélago de Sulu. Para Mindanao recomienda la máxima atención en toda la región, con la excepción de Siargao, que de momento no presenta problemas. Indica como zonas de especial cautela también la parte meridional de las Visayas y el noreste de Luzón. Conviene consultar la ficha actualizada antes de partir.
 - **Taxis en el aeropuerto de Manila:** los taxis blancos sin taxímetro piden cifras fuera de mercado. Mejor Grab, o los taxis amarillos oficiales con taxímetro.
 - **eTravel de pago:** el formulario es gratuito, solo en el sitio oficial.
 - **Cambio:** cambistas callejeros con trucos en el recuento; mejor cajeros de bancos u oficinas de cambio en los centros comerciales.
@@ -215,7 +215,7 @@ Orden de magnitud: **1.600-2.600 € por persona** entre dos, sin vuelos interna
 
 ## Consejos prácticos / errores que no repetir
 - **Rellenar eTravel solo en el sitio oficial**, gratuito, en las 72 horas previas a la llegada.
-- **Tener el billete de salida** antes de embarcar en Italia: las aerolíneas lo piden.
+- **Tener el billete de salida** antes de embarcar en Europa: las aerolíneas lo piden.
 - **Sacar dinero en Manila o en Cebú** antes de ir a Palawan y Siargao.
 - **Dejar un día de margen** en el itinerario y otro antes del vuelo internacional: ferris y barcas se paran con el mar.
 - **Controlar la estación:** marzo-mayo para todo el itinerario, y nada de planificación rígida entre agosto y noviembre.

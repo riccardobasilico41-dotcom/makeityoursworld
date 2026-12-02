@@ -12,7 +12,7 @@ export const messico: Paese = {
   budgetIndicativo: "no llevé una cuenta precisa del presupuesto; los costes cambian mucho entre el interior, barato, y la Riviera Maya, donde Tulum y Playa del Carmen tienen precios casi europeos",
   scheda: {
     documenti:
-      "Pasaporte electrónico con al menos 6 meses de validez restante. Sin visado para turismo: los ciudadanos italianos pueden quedarse hasta 180 días. En los aeropuertos de Cancún y Ciudad de México se pasa por las e-gates y el permiso de estancia se expide automáticamente, sin el formulario en papel FMM.",
+      "Pasaporte electrónico con al menos 6 meses de validez restante. Sin visado para turismo: los ciudadanos de la UE pueden quedarse hasta 180 días. En los aeropuertos de Cancún y Ciudad de México se pasa por las e-gates y el permiso de estancia se expide automáticamente, sin el formulario en papel FMM.",
     valuta: "Peso mexicano (MXN), aproximadamente 1 € = 20 MXN. Los dólares estadounidenses se aceptan en muchas zonas turísticas, pero casi siempre a un cambio desfavorable: conviene pagar en pesos.",
     pagamenti:
       "Mejor sacar dinero o cambiar en un banco (hace falta el pasaporte) que en las casas de cambio callejeras de las zonas turísticas, donde circulan billetes falsos. Las tarjetas se aceptan en los sitios turísticos, a veces con comisiones de hasta el 10 %. En Holbox hay un solo cajero en la isla: conviene llegar con efectivo suficiente.",
@@ -26,14 +26,14 @@ export const messico: Paese = {
       "Los autobuses ADO son fiables y cómodos y cubren todo Yucatán y la Riviera Maya; los billetes también se compran en el aeropuerto con tarjeta. Para Holbox se coge el ferri desde Chiquilá (25-30 minutos, salidas cada media hora de 6:30 a 20:30). Para el interior es cómodo el coche de alquiler; para muchas etapas en pocos días, una furgoneta privada con conductor.",
     costoVita: "Costes medios, con fuertes diferencias entre el interior (Valladolid, Mérida, Campeche, muy barato) y la Riviera Maya, donde en Tulum y Playa del Carmen los precios ya son cercanos a los europeos.",
     lingua: "Español; en Yucatán todavía está muy extendido el maya yucateco. Inglés habitual en toda la Riviera Maya.",
-    elettricita: "127V, 60Hz, enchufes de tipo A y B (estándar norteamericano): hace falta un adaptador desde Italia.",
+    elettricita: "127V, 60Hz, enchufes de tipo A y B (estándar norteamericano): hace falta un adaptador para las clavijas europeas.",
     fusoOrario:
       "Ojo con una trampa clásica: Quintana Roo (Cancún, Tulum, Holbox) está en UTC-5, mientras que Yucatán y Campeche están en UTC-6. En el trayecto Holbox-Chichén Itzá-Tulum se cambia de huso varias veces.",
     clima:
       "Clima tropical cálido y húmedo todo el año, con estación seca aproximadamente de noviembre a abril. La temporada de huracanes va de junio a noviembre. La bioluminiscencia en Punta Mosquito (Holbox) se ve mejor de abril a noviembre, según las fases lunares; la eclosión de las tortugas a lo largo de la costa va de abril a octubre.",
     festivita:
       "Entre finales de octubre y principios de noviembre se celebra el Hanal Pixán, la versión maya del Día de Muertos, con altares y cenas tradicionales en varias comunidades de Yucatán. Es mucho menos turístico que las celebraciones de la capital.",
-    emergenze: "Número único 911. La Embajada de Italia está en Ciudad de México, con consulados honorarios en varias ciudades, entre ellas Cancún.",
+    emergenze: "Número único 911. Las embajadas están en Ciudad de México, y muchos países tienen consulados en otras ciudades, entre ellas Cancún: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez a la llegada. Lleva a mano las reservas de alojamiento y del vuelo de salida.',
       visto: 'Sin visado por turismo hasta 180 días, pero la duración la decide el agente de frontera. En Quintana Roo (Cancún, Tulum) se paga online la Visitax, 20,99 USD por persona.',

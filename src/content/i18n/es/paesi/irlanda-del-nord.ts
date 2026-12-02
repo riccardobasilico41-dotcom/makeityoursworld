@@ -30,7 +30,7 @@ export const irlandaDelNord: Paese = {
       "Parecido al resto del Reino Unido. Algunos precios comprobados en 2026: Titanic Belfast 24,95 £, Giant's Causeway Visitor Experience 15 £ (a las rocas se llega a pie gratis, pero el aparcamiento del centro es para quien tiene entrada), aparcamiento alternativo de la Causeway Coast Way 12 £ por coche.",
     lingua: 'Inglés. El irlandés y el escocés del Ulster (Ulster Scots) están reconocidos, y en Belfast hay un Gaeltacht Quarter a lo largo de Falls Road.',
     elettricita: '230 V, 50 Hz, enchufes de tipo G: los mismos que en la República de Irlanda y el resto del Reino Unido.',
-    fusoOrario: 'El mismo que en la República de Irlanda: una hora menos que en Italia.',
+    fusoOrario: 'El mismo que en la República de Irlanda: una hora menos que en la España peninsular.',
     clima:
       'Oceánico como en el resto de la isla: veranos frescos, inviernos suaves, lluvia frecuente y viento en la costa de Antrim. De primavera a otoño los días son largos.',
     festivita: 'El 12 de julio es festivo en Irlanda del Norte: muchas tiendas cierran y hay desfiles de la Orden de Orange.',

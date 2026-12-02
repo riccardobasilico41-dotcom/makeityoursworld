@@ -12,11 +12,11 @@ export const peru: Paese = {
   durataConsigliata:
     "14-16 días para Cusco, Valle Sagrado, Machu Picchu y Titicaca; 21 días o más para añadir la Amazonia o un trek largo como Choquequirao",
   budgetIndicativo:
-    "muy variable: el país en sí es barato, pero Machu Picchu sale caro por el tren (70-500 $ ida y vuelta según la clase) y los lodges amazónicos parten de 300-400 $ por tres noches",
+    "muy variable: el país en sí es barato, pero Machu Picchu sale caro por el tren (70-500 $ por trayecto según la clase) y los lodges amazónicos parten de 300-400 $ por tres noches",
   stileViaggio: ['trekking', 'cultura inca', 'amazzonia', 'alta quota'],
   scheda: {
     documenti:
-      "Pasaporte con al menos 6 meses de validez restante a la llegada. No hace falta visado para estancias turísticas de hasta 90 días (de 183) para los ciudadanos italianos: los días concedidos son los registrados a la entrada.",
+      "Pasaporte con al menos 6 meses de validez restante a la llegada. No hace falta visado para estancias turísticas de hasta 90 días (de 183) para los ciudadanos de la UE: los días concedidos son los registrados a la entrada.",
     valuta: "Nuevo sol (PEN). Se cambia en el aeropuerto, en el banco o en las casas de cambio autorizadas; los dólares estadounidenses se aceptan en muchos contextos turísticos.",
     pagamenti:
       "Se aceptan tarjetas en Lima, Cusco y en los establecimientos turísticos, mucho menos en los mercados, en las barcas del Titicaca y en los pueblos del Valle Sagrado. Conviene llevar siempre billetes pequeños: el cambio de los billetes grandes es un problema recurrente.",
@@ -30,13 +30,13 @@ export const peru: Paese = {
     costoVita:
       "Barato en alojamiento, comida y transporte local; el presupuesto se concentra en tres partidas (el tren a Machu Picchu, los treks organizados y los lodges en la Amazonia), que por sí solas pueden valer más que todo el resto del viaje.",
     lingua: "Español, con quechua y aimara muy hablados en los Andes y en la zona del Titicaca. El inglés está extendido solo en el circuito turístico.",
-    elettricita: "220 V, 60 Hz, enchufes de tipo A y C: los enchufes italianos de dos polos casi siempre encajan, pero un adaptador universal sigue siendo útil.",
-    fusoOrario: "UTC-5 todo el año: 7 horas menos que en Italia en horario de verano, 6 en invierno.",
+    elettricita: "220 V, 60 Hz, enchufes de tipo A y C: las clavijas europeas de dos polos casi siempre encajan, pero un adaptador universal sigue siendo útil.",
+    fusoOrario: "UTC-5 todo el año: 7 horas menos que en la España peninsular en horario de verano, 6 en invierno.",
     clima:
       "Tres países en uno. En los Andes la estación seca va de mayo a septiembre, con días despejados y noches gélidas; la de lluvias, de diciembre a marzo, y el Camino Inca cierra en febrero por mantenimiento. En la costa, Lima vive bajo la garúa, una bruma húmeda que la cubre de junio a noviembre. En la Amazonia hace calor y humedad todo el año, y el nivel de los ríos cambia mucho entre aguas altas (diciembre-mayo) y aguas bajas (junio-noviembre).",
     festivita:
       "El Inti Raymi, la fiesta del sol, se celebra en Cusco el 24 de junio y es el evento más importante del año: ciudad llena y precios por las nubes, hay que reservar con mucha antelación. En febrero, la Virgen de la Candelaria en Puno es una de las fiestas más grandes del continente.",
-    emergenze: "Policía 105, emergencias 911, policía turística específica en las ciudades principales. La Embajada de Italia está en Lima.",
+    emergenze: "Policía 105, emergencias 911, policía turística específica en las ciudades principales. La mayoría de las embajadas están en Lima: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez a la llegada y billete de vuelta: con menos de 6 meses se deniega la entrada.',
       visto: 'Sin visado para turismo hasta 90 días (en 183). La entrada queda registrada en la TAM digital: los días concedidos se consultan en línea en Migraciones.',

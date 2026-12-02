@@ -114,7 +114,7 @@ La cucina delle Alpi Bernesi è quella svizzero-tedesca di montagna: **rösti** 
 - **Prenotare online i biglietti per Jungfraujoch e Schilthorn nei weekend di alta stagione**, e valutare il Good Morning Ticket per il Jungfraujoch se si parte presto.
 - **Controllare che Grimselpass e Furkapass siano aperti prima di programmare il giorno del trasferimento**, soprattutto a inizio giugno o a fine ottobre, ai margini della stagione.
 - **Portare contanti in franchi svizzeri** per le aree di sosta meno strutturate e per alcuni parcheggi di montagna.
-- **Non superare la franchigia doganale di 150 CHF a persona** rientrando in Italia con acquisti fatti in Svizzera, o mettere in conto l'IVA sull'intero valore, non solo sull'eccedenza.
+- **Rientrando in Italia vale la franchigia UE: 300 € a persona, 430 € se si viaggia in aereo**, per gli acquisti fatti in Svizzera: oltre la soglia l'IVA si paga sull'intero valore, non solo sull'eccedenza.
 - **Lasciare il van a Täsch, senza provare a entrare a Zermatt**: la città è chiusa al traffico privato dal 1961.
 - **Fare i conti del budget giornaliero prima di partire, non sul posto**: tra vignetta, carburante, campeggi e anche solo un paio di salite in quota, la Svizzera costa sempre più di quanto sembri guardando i prezzi dei paesi confinanti.
 

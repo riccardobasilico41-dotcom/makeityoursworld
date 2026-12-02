@@ -19,7 +19,7 @@ El tercer día se va hacia el este, por la costa, hasta las **Seven Sisters**, l
 
 ## Scheda pratica
 - **Cuándo ir:** de mayo a septiembre, con los días largos. Para las Seven Sisters cuenta más el tiempo que el mes: hay que elegir un día sin lluvia y con poco viento.
-- **Documentos:** el Reino Unido no forma parte de la Unión Europea. Los ciudadanos italianos necesitan la **ETA**, que se pide en gov.uk o con la app oficial UK ETA y cuesta 20 libras (2026), y el **pasaporte**.
+- **Documentos:** el Reino Unido no forma parte de la Unión Europea. Los ciudadanos de la UE necesitan la **ETA**, que se pide en gov.uk o con la app oficial UK ETA y cuesta 20 libras (2026), y el **pasaporte**.
 - **Moneda y pagos:** libra esterlina. Tarjetas y contactless casi en todas partes, también en los autobuses. El Royal Pavilion y Preston Manor solo aceptan tarjetas.
 - **Trenes a Kingston y Richmond:** South Western Railway desde Waterloo; Richmond es también la terminal de la District line y del London Overground. Kingston está en la zona 6 y Richmond en la zona 4: se paga con la tarjeta contactless, como en el resto de Londres. Entre los dos pueblos pasan los autobuses 65 y 371.
 - **Trenes a Brighton:** Southern desde Victoria y Thameslink desde London Bridge, Blackfriars y St Pancras, en una hora aproximadamente. No se reserva asiento. Con los billetes Off-Peak se ahorra hasta un tercio; con un billete de tren fechado, el Royal Pavilion tiene la oferta de dos por uno.

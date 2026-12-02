@@ -30,7 +30,7 @@ export const irlandaDelNord: Paese = {
       "Similar to the rest of the United Kingdom. Some prices checked in 2026: Titanic Belfast £24.95, Giant's Causeway Visitor Experience £15 (you can walk to the stones for free, but the visitor centre car park is for ticket holders), alternative Causeway Coast Way car park £12 per car.",
     lingua: 'English. Irish and Ulster Scots are recognized, and Belfast has a Gaeltacht Quarter along the Falls Road.',
     elettricita: '230V, 50Hz, type G sockets: the same as in the Republic of Ireland and the rest of the United Kingdom.',
-    fusoOrario: 'The same as the Republic of Ireland: one hour behind Italy.',
+    fusoOrario: 'The same as the Republic of Ireland: one hour behind Central European Time.',
     clima:
       'Oceanic like the rest of the island: cool summers, mild winters, frequent rain and wind on the Antrim coast. From spring to autumn the days are long.',
     festivita: 'July 12 is a public holiday in Northern Ireland: many shops close and there are the Orange Order parades.',

@@ -16,7 +16,7 @@ export const malesia: Paese = {
   stileViaggio: ['gastronomia', 'città coloniali', 'isole', 'multiculturale'],
   scheda: {
     documenti:
-      "Pasaporte con al menos 6 meses de validez restante. Sin visado para los ciudadanos italianos hasta 90 días, pero desde el 1 de enero de 2024 es obligatoria la **MDAC** (Malaysia Digital Arrival Card): una declaración en línea gratuita que se rellena en los tres días previos a la llegada, exigida a todos los extranjeros y por cualquier vía de entrada, aérea, terrestre o marítima. No es un visado y no lo sustituye. Es un trámite, pero sin ella uno se queda bloqueado en el control de pasaportes. Hay que rellenarla en el portal oficial de Inmigración malasio, desconfiando de los sitios que la cobran.",
+      "Pasaporte con al menos 6 meses de validez restante. Sin visado para los ciudadanos de la UE hasta 90 días, pero desde el 1 de enero de 2024 es obligatoria la **MDAC** (Malaysia Digital Arrival Card): una declaración en línea gratuita que se rellena en los tres días previos a la llegada, exigida a todos los extranjeros y por cualquier vía de entrada, aérea, terrestre o marítima. No es un visado y no lo sustituye. Es un trámite, pero sin ella uno se queda bloqueado en el control de pasaportes. Hay que rellenarla en el portal oficial de Inmigración malasio, desconfiando de los sitios que la cobran.",
     valuta: 'Ringgit malayo (MYR). Se cambia fácilmente en el aeropuerto y en los money changers de las ciudades, que tienen mejores tipos que los bancos.',
     pagamenti:
       "Tarjetas aceptadas en hoteles, centros comerciales y restaurantes, pero el efectivo sigue siendo indispensable para los food courts, los mercados y los transportes locales, es decir, para la mejor parte del viaje. Los cajeros están por todas partes. Sobre el terreno conviene activar Touch 'n Go, el monedero digital que usa todo el mundo: sirve para los peajes, algunos transportes y muchísimos puestos, aunque para los extranjeros el registro no siempre es inmediato.",
@@ -32,12 +32,12 @@ export const malesia: Paese = {
     lingua:
       "Malayo (bahasa melayu), pero el inglés está extendido y se habla bien casi en todas partes: probablemente es el país más fácil del sudeste asiático en este aspecto. También se oyen continuamente el chino mandarín, el hokkien, el cantonés y el tamil, a menudo en la misma calle.",
     elettricita: "240 V, 50 Hz, enchufes de tipo G, los mismos británicos de tres polos rectangulares: hace falta adaptador y no es el europeo.",
-    fusoOrario: "UTC+8 en todo el país: 6 horas más que en Italia con el horario de verano, 7 en invierno.",
+    fusoOrario: "UTC+8 en todo el país: 6 horas más que en la España peninsular con el horario de verano, 7 en invierno.",
     clima:
       "Ecuatorial, cálido y húmedo todo el año, con temperaturas estables alrededor de los 30 grados y chubascos por la tarde en cualquier estación. La diferencia la marcan los monzones, y hay que leerlos al revés entre las dos costas: en la costa oeste (Penang, Langkawi, Malaca) el mejor período va de diciembre a marzo; en la costa este y en las Perhentian el monzón del noreste, de noviembre a febrero, cierra casi todo y la buena temporada es de mayo a septiembre. En las Cameron Highlands, a 1.500 metros, se está a unos 15-20 grados y por la noche hace frío.",
     festivita:
       "El país sigue varios calendarios a la vez, y es una virtud: el Año Nuevo chino (enero-febrero), el Deepavali hindú (octubre-noviembre) y el Hari Raya musulmán se celebran todos. Durante el Ramadán muchos locales malayos cierran de día, pero los barrios chinos e indios siguen abiertos como siempre, y los bazares nocturnos del Ramadán son uno de los mejores momentos gastronómicos del año. En los días de Hari Raya y de Año Nuevo chino los transportes son asaltados y muchas actividades cierran durante días.",
-    emergenze: 'Policía y ambulancia 999. La Embajada de Italia está en Kuala Lumpur.',
+    emergenze: 'Policía y ambulancia 999. La mayoría de las embajadas están en Kuala Lumpur: localiza antes de salir la de tu país.',
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez desde la entrada y en buen estado: los controles son estrictos y sin excepciones.',
       visto: 'Sin visado para turismo hasta 90 días. Obligatoria la MDAC en línea en los 3 días antes de llegar. Reino Unido: igual.',

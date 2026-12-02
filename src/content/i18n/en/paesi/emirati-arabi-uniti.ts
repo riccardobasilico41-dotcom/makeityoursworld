@@ -16,7 +16,7 @@ export const emiratiArabiUniti: Paese = {
   stileViaggio: ['stopover', 'architecture', 'desert', 'city'],
   scheda: {
     documenti:
-      "Passport with at least 6 months of remaining validity. Italian citizens don't need a visa in advance: on arrival they receive a free permit valid for 180 days, with multiple entries and a total of 90 days of stay. It's one of the simplest entry rules in the world, and it's also the reason stopovers work here without paperwork.",
+      "Passport with at least 6 months of remaining validity. EU citizens don't need a visa in advance: on arrival they receive a free permit valid for 180 days, with multiple entries and a total of 90 days of stay. UK and US citizens also get a free visa on arrival, for 30 days. It's one of the simplest entry rules in the world, and it's also the reason stopovers work here without paperwork.",
     valuta: "UAE dirham (AED), pegged to the US dollar. You can exchange it anywhere, but you need little cash.",
     pagamenti: "Cards are used almost everywhere, contactless too: you can go a week without touching cash. A few souks and a few neighborhood taxis still prefer cash, so it's best to have some.",
     connettivita:
@@ -32,12 +32,12 @@ export const emiratiArabiUniti: Paese = {
     lingua:
       "The official language is Arabic, but the one actually used is English. Emiratis are a minority in their own country, around 10-12% of the population, and most residents come from India, Pakistan, Bangladesh and the Philippines. In practice English is spoken everywhere, often as a second language for both sides.",
     elettricita: "230V, 50Hz, British type G sockets with three rectangular pins: you need an adapter, and the European one won't work.",
-    fusoOrario: "UTC+4: 2 hours ahead of Italy during daylight saving time, 3 in winter. Convenient for stopovers on the way to Asia, less so for those on the way back.",
+    fusoOrario: "UTC+4: 2 hours ahead of Central European Time in summer, 3 in winter. Convenient for stopovers on the way to Asia, less so for those on the way back.",
     clima:
       "Desert. From November to March it's perfect, with 24-28 degrees (75-82 °F) by day and cool evenings. From April the temperature rises fast and between June and September it often exceeds 45 degrees (113 °F), with the humidity of the coast making the air unbreathable. It rains very little, but when it does the city goes into crisis, because the drainage isn't designed for it. A few times a year sandstorms reduce visibility.",
     festivita:
       "During **Ramadan** many restaurants stay closed during the day or serve only in reserved areas, eating and drinking in public in daylight is discouraged (in certain contexts even penalized) and all schedules shift toward the night. On the other hand, Ramadan evenings are the most interesting moment of the year, because iftar becomes a social event open to everyone. National Day is December 2.",
-    emergenze: "Police 999, ambulance 998, fire department 997. The Italian Embassy is in Abu Dhabi, and in Dubai there is a Consulate General.",
+    emergenze: "Police 999, ambulance 998, fire department 997. Most embassies are in Abu Dhabi, and many countries also have a consulate in Dubai.",
     primaDiPartire: {
       documento: 'Passport valid for at least 6 months from entry and in good condition: damaged passports are increasingly refused.',
       visto: 'No visa needed for tourism: up to 90 days in any 180, with a free stamp on arrival (same for UK citizens). Longer stays or other purposes need a visa.',

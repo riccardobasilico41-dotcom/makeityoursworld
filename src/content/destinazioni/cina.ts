@@ -358,7 +358,7 @@ export const destinazioniCina: Destinazione[] = [
       },
       {
         domanda: "Serve il visto per la Cina?",
-        risposta: "Per gli italiani no: l'ingresso è senza visto fino a 30 giorni, in regime di esenzione prorogato fino al 31 dicembre 2026. Serve un passaporto con almeno sei mesi di validità.",
+        risposta: "Per gli italiani no: l'ingresso è senza visto fino a 30 giorni, in regime di esenzione prorogato fino al 31 dicembre 2026 (chi parte dal 2027 deve ricontrollare). Serve un passaporto con almeno sei mesi di validità.",
       },
       {
         domanda: "Come si paga a Pechino?",

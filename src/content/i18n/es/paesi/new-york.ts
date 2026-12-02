@@ -14,7 +14,7 @@ export const newYork: Paese = {
   budgetIndicativo: 'unos 200-280 € para hacer casi todo (excluidos vuelo y hotel)',
   scheda: {
     documenti:
-      'Pasaporte electrónico italiano (todos los emitidos desde 2010 lo son) más autorización ESTA para estancias turísticas de hasta 90 días, con billete de ida y vuelta. El coste ha cambiado: desde el 30 de septiembre de 2025 el ESTA cuesta 40,27$, casi el doble de los 21$ anteriores. Vale 2 años, pero caduca si caduca el pasaporte. Quien ha viajado a Cuba, Corea del Norte, Siria o Irán no puede usar el ESTA y debe pedir un visado propiamente dicho.',
+      'Pasaporte electrónico (en España e Italia lo son todos los emitidos en los últimos años) más autorización ESTA para estancias turísticas de hasta 90 días, con billete de ida y vuelta. El coste ha cambiado: desde el 30 de septiembre de 2025 el ESTA cuesta 40,27$, casi el doble de los 21$ anteriores. Vale 2 años, pero caduca si caduca el pasaporte. Quien ha viajado a Cuba, Corea del Norte, Siria o Irán no puede usar el ESTA y debe pedir un visado propiamente dicho.',
     valuta: 'Dólar estadounidense (USD).',
     pagamenti:
       'Las tarjetas se aceptan casi en todas partes, y muchos locales ya no cogen efectivo. Los precios expuestos son sin impuestos, y en el restaurante y en los bares se espera propina (15-20%): la cuenta final es siempre más alta que la etiqueta.',
@@ -27,13 +27,13 @@ export const newYork: Paese = {
       'El metro, activo las 24 horas, es la solución más eficiente; se paga con OMNY, acercando la tarjeta contactless. Uber y Lyft son cómodos sobre todo por la noche. Se camina muchísimo: 15-20 km al día son la norma con un programa completo.',
     costoVita: 'Ciudad cara: aproximadamente 200-280 € por persona para hacer casi todo en seis días, excluidos vuelo y hotel.',
     lingua: 'Inglés.',
-    elettricita: '120V, 60Hz, enchufes de tipo A y B: hace falta un adaptador desde Italia.',
-    fusoOrario: 'UTC-4 en horario de verano y UTC-5 en invierno: 6 horas menos que en Italia todo el año.',
+    elettricita: '120V, 60Hz, enchufes de tipo A y B: hace falta un adaptador para las clavijas europeas.',
+    fusoOrario: 'UTC-4 en horario de verano y UTC-5 en invierno: 6 horas menos que en la España peninsular todo el año.',
     clima:
       'Primavera y otoño son las estaciones más agradables. Septiembre en particular une clima suave, el esprint final de los playoffs de béisbol (MLB) y los playoffs de la WNBA de las New York Liberty (la temporada de la NBA, en cambio, empieza solo en octubre). Los inviernos son fríos y ventosos, los veranos calurosos y húmedos.',
     festivita:
       'En septiembre se celebra la ceremonia de conmemoración del 11 de septiembre en Ground Zero. Noviembre y diciembre traen el desfile de Acción de Gracias y las luces de Navidad, con la ciudad en su máximo de afluencia.',
-    emergenze: 'Número único 911. El Consulado General de Italia está en Nueva York, en Park Avenue.',
+    emergenze: 'Número único 911. Casi todos los países tienen consulado en Nueva York: comprueba antes de salir la dirección del tuyo.',
     primaDiPartire: {
       documento: 'Pasaporte electrónico válido durante toda la estancia.',
       visto: 'Sin visado hasta 90 días, pero hace falta la ESTA online al menos 72 horas antes (vale 2 años). Si has estado en Cuba desde el 12/1/2021, necesitas visado.',

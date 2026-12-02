@@ -41,9 +41,9 @@ export const esperienzeGermania: Esperienza[] = [
       "Se aconseja comprar online con hora reservada, sobre todo para el Pergamonmuseum y el Neues Museum los fines de semana y en temporada alta, para evitar colas en taquilla.",
     cosaPortare: 'Ningún equipamiento especial; conviene comprobar online qué salas están abiertas.',
     perChiEAdatta:
-      "Apta para cualquiera interesado en la historia y la arqueología. Hay que saber de antemano que el ala norte del Pergamonmuseum, con la Sala del Altar de Pérgamo, está cerrada desde 2023 por una amplia renovación, y la reapertura no está prevista a corto plazo; siguen visitables otras secciones, entre ellas la Puerta de Ishtar. Conviene comprobarlo en la web oficial antes de incluirlo en el programa, para no encontrar cerrada justo la sala que se quería ver.",
+      "Apta para cualquiera interesado en la historia y la arqueología. Hay que saber de antemano que el Pergamonmuseum está cerrado por completo desde octubre de 2023: el ala norte, con el Altar de Pérgamo, reabre el 4 de junio de 2027, la Puerta de Ishtar hacia 2037. Mientras tanto, Pergamonmuseum. Das Panorama, frente a la isla, muestra el panorama de la antigua Pérgamo.",
     giudizio: 'da-verificare',
-    alternative: ['Centrarse en el Neues Museum y el Altes Museum, abiertos por completo, si el objetivo principal era justo la sala del Pergamonmuseum que ahora está cerrada'],
+    alternative: ['Centrarse en el Neues Museum y el Altes Museum, abiertos por completo, mientras el Pergamonmuseum siga cerrado'],
     tripSlugs: ['berlino-weekend'],
     imageAlt: 'La Puerta de Ishtar de ladrillos esmaltados azules con leones, toros y dragones en relieve, reconstruida en el interior del Pergamonmuseum de Berlín',
     immagine: '/images/germania/museumsinsel-pergamon.jpg',

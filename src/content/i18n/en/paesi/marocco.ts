@@ -27,14 +27,14 @@ export const marocco: Paese = {
     costoVita: 'Cheap for lodging, food and transport; the bulk of the spending is excursions and private transfers.',
     lingua:
       "The official languages are Arabic and Amazigh (Berber), but French is very widespread and is the common language of tourism and trade. English is less common outside international establishments.",
-    elettricita: '220V, 50Hz, type C and E sockets: Italian two-pin plugs work without an adapter.',
+    elettricita: '220V, 50Hz, type C and E sockets: European two-pin plugs work without an adapter.',
     fusoOrario:
-      "UTC+1 all year: in winter the same time as Italy, an hour behind during Italian daylight saving time. Good to know: during Ramadan Morocco sets its clocks back an hour for the whole month.",
+      "UTC+1 all year: in winter the same time as Central European Time, an hour behind it during European summer time. Good to know: during Ramadan Morocco sets its clocks back an hour for the whole month.",
     clima:
       "Spring and autumn are the best times; in early May the weather is still bearable, before the big heat. In summer the interior and the desert are scorching. Nights in the Sahara stay cool even in spring: a turban and heavy layers are genuinely needed.",
     festivita:
       "During Ramadan, in non-touristy areas, many restaurants stay closed in the daytime and the rhythms change; in return, evenings get very lively after sunset.",
-    emergenze: "Police 19 in cities, gendarmerie 177 outside cities, ambulance 15. The Italian Embassy is in Rabat, with a consulate general in Casablanca.",
+    emergenze: "Police 19 in cities, gendarmerie 177 outside cities, ambulance 15. Foreign embassies are in Rabat, and many countries also have a consulate in Casablanca.",
     primaDiPartire: {
       documento: 'EU: passport valid for the whole stay. UK: passport valid for at least 3 months after arrival.',
       visto: 'No visa for tourist stays of up to 90 days. UK: same.',

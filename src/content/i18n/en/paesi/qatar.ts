@@ -6,7 +6,7 @@ export const qatar: Paese = {
   continente: 'Medio Oriente',
   titolo: 'Qatar: the stopover that costs fourteen dollars',
   descrizione:
-    "A peninsula smaller than Abruzzo with one of the most affordable stopover programs in the world: Qatar Airways offers four- and five-star hotels in Doha at prices that elsewhere wouldn't even cover breakfast. In fifteen years Doha has gone from an anonymous layover to the city of Jean Nouvel's museum, I.M. Pei's museum and a restored souq that, unlike many in the region, still works as a market.",
+    "A peninsula a little smaller than Connecticut with one of the most affordable stopover programs in the world: Qatar Airways offers four- and five-star hotels in Doha at prices that elsewhere wouldn't even cover breakfast. In fifteen years Doha has gone from an anonymous layover to the city of Jean Nouvel's museum, I.M. Pei's museum and a restored souq that, unlike many in the region, still works as a market.",
   periodoMigliore:
     "November to March. The Qatari summer is among the harshest on the planet: temperatures top 45°C (113°F), with coastal humidity that makes it impossible to be outside, and in some neighborhoods even the sidewalks are air-conditioned.",
   durataConsigliata:
@@ -16,7 +16,7 @@ export const qatar: Paese = {
   stileViaggio: ['stopover', 'musei', 'architettura', 'deserto'],
   scheda: {
     documenti:
-      "Passport with at least 6 months of remaining validity. Italian citizens are issued a free visa on arrival at Doha airport, with a confirmed return ticket: it's normally valid for 30 days, extendable up to 90 by paying for health insurance. No paperwork is needed before leaving, which is why the stopover program works without complications.",
+      "Passport with at least 6 months of remaining validity. Citizens of many countries, Italy included, are issued a free visa on arrival at Doha airport, with a confirmed return ticket (check the rules for your nationality): for Italians it's normally valid for 30 days, extendable up to 90 by paying for health insurance. No paperwork is needed before leaving, which is why the stopover program works without complications.",
     valuta: 'Qatari riyal (QAR), pegged to the US dollar.',
     pagamenti: "Cards accepted everywhere. Cash is only needed for the older taxis and in the souq, where paying in cash helps with bargaining.",
     connettivita:
@@ -30,12 +30,12 @@ export const qatar: Paese = {
       "High for lodging outside the stopover program and for alcohol, which is found almost only in hotels and is heavily taxed. Transport, museums and neighborhood food cost little. Souq Waqif has restaurants for every budget.",
     lingua: "Arabic is the official language, but in practice English is spoken: as in the Emirates, Qataris are a minority in their own country and most residents are foreign.",
     elettricita: "240V, British three-pin type G sockets: same adapter as in the Emirates.",
-    fusoOrario: "UTC+3: 1 hour ahead of Italy during daylight saving time, 2 in winter.",
+    fusoOrario: "UTC+3: 1 hour ahead of Central European Time in summer, 2 in winter.",
     clima:
       "Desert and coastal. From November to March is the good season, with 20-28°C (68-82°F); in April temperatures start to rise, and between June and September they top 45°C (113°F) with very high humidity. In spring there can be sandstorms. Rain is very scarce, and almost only in winter.",
     festivita:
       "During **Ramadan** the same rules as in the Emirates apply, generally enforced more strictly: many restaurants closed during the day, better not to eat or drink in public in daylight, and life shifting entirely to the night. National Day is December 18.",
-    emergenze: "Single emergency number 999. The Italian Embassy is in Doha.",
+    emergenze: "Single emergency number 999. Foreign embassies are in Doha.",
     primaDiPartire: {
       documento: 'Passport valid for at least 6 months on entry.',
       visto: 'Free tourist visa on arrival in Doha with a confirmed return ticket (UK citizens too): 30 days, extendable to 90 with health insurance.',

@@ -392,7 +392,7 @@ export const guidaCinaClassica: Guida = {
       titolo: 'Documenti e ingresso',
       righe: [
         { voce: 'Passaporto', valore: 'Almeno 6 mesi di validità residua.', fonti: ['vs'] },
-        { voce: 'Visto', valore: 'Fino al 31 dicembre 2026 gli italiani con passaporto ordinario entrano senza visto per turismo, fino a 30 giorni. Non si rilasciano visti alla frontiera.', fonti: ['vs'] },
+        { voce: 'Visto', valore: 'Fino al 31 dicembre 2026 gli italiani con passaporto ordinario entrano senza visto per turismo, fino a 30 giorni; chi parte dal 2027 deve ricontrollare se l\'esenzione è stata prorogata. Non si rilasciano visti alla frontiera.', fonti: ['vs'] },
         { voce: 'Carta d\'ingresso', valore: 'Dal 20 novembre 2025 si compila online prima dell\'arrivo, sul sito dell\'Amministrazione nazionale per l\'immigrazione (s.nia.gov.cn) o con l\'app «Immigration Bureau 12367».', fonti: ['vs'] },
         { voce: 'Registrazione', valore: 'Entro 24 ore dall\'arrivo: in hotel la fa la reception; chi dorme da privati va al commissariato di zona.', fonti: ['vs'] },
         { voce: 'Hong Kong e Macao', valore: 'Frontiere vere, con controllo passaporti in entrata e in uscita. Ogni rientro nella Cina continentale apre un nuovo periodo di 30 giorni.' },
@@ -430,7 +430,8 @@ export const guidaCinaClassica: Guida = {
   emergenze: {
     numeri: [
       { voce: 'Emergenze e polizia', valore: '110', fonti: ['vs'] },
-      { voce: 'Ambulanze (indicato da Viaggiare Sicuri)', valore: '999', fonti: ['vs'] },
+      { voce: 'Ambulanza', valore: '120 in tutta la Cina (a Pechino risponde anche il 999)' },
+      { voce: 'Vigili del fuoco', valore: '119' },
       { voce: 'Emergenze a Hong Kong e Macao', valore: 'Controlla il numero locale prima di partire sui siti dei consolati' },
     ],
     ambasciata: [
@@ -583,7 +584,7 @@ export const guidaCinaClassica: Guida = {
   nonVerificato: [
     'Biglietti e orari di Jinshanling, Tempio del Cielo, Palazzo d\'Estate, mura di Xi\'an, Esercito di Terracotta, Yuyuan, giardini di Suzhou: i siti ufficiali non si lasciano consultare dall\'estero o non pubblicano le tariffe in modo leggibile',
     'Tariffe e orari di Peak Tram, Star Ferry, Airport Express, TurboJET e Ngong Ping 360: controlla sui rispettivi siti ufficiali',
-    'Numeri di emergenza di Hong Kong e Macao e numero nazionale dell\'ambulanza in Cina diverso dal 999 riportato da Viaggiare Sicuri',
+    'Numeri di emergenza di Hong Kong e Macao',
     'Ospedali per stranieri a Pechino, Xi\'an, Shanghai e Hong Kong',
     'Nomi di hotel e ristoranti: nel diario ci sono solo le zone',
     'Cambio euro-yuan aggiornato',

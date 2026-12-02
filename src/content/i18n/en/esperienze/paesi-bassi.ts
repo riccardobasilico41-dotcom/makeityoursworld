@@ -15,7 +15,7 @@ export const esperienzePaesiBassi: Esperienza[] = [
     periodo: "year-round; the interior spaces are tight and the visit can be crowded even out of season",
     costo: "about €16 for adults, with reductions for children and teens; online entry includes a small booking fee",
     comePrenotare:
-      "Online only, on the official website annefrank.org: tickets open weeks in advance (usually the first Tuesday of each month for the following two months) and go quickly, especially on weekends and in summer. Every day a small quota of last-minute tickets is released online, but for anyone on a short weekend it's not a strategy to count on.",
+      "Online only, on the official website annefrank.org: tickets are released every Tuesday for the following six weeks and go quickly, especially on weekends and in summer. Every day a small quota of last-minute tickets is released online, but for anyone on a short weekend it's not a strategy to count on.",
     cosaPortare: "An ID document (the name on the ticket must match); backpacks and large bags are not allowed and must be left in the cloakroom.",
     perChiEAdatta:
       "Fine for a wide audience, teenagers included, knowing that the interior spaces are cramped, with steep Dutch-style stairs, and that the visit can be emotionally intense.",

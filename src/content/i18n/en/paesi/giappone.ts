@@ -29,12 +29,12 @@ export const giappone: Paese = {
       "Japanese; English is limited outside the big cities and tourist hubs. Google Translate with an offline dictionary and Google Lens for handwritten menus are practically indispensable.",
     elettricita:
       "100V, type A and B sockets (North American standard): you need an adapter. The frequency changes in the middle of the country (50Hz in the east, in Tokyo; 60Hz in the west, in Osaka and Kyoto), but for normal chargers it's irrelevant.",
-    fusoOrario: 'UTC+9: 7 hours ahead of Italy during daylight saving time, 8 in winter.',
+    fusoOrario: 'UTC+9: 7 hours ahead of Central European Time in summer, 8 in winter.',
     clima:
       "In Tokyo the sakura bloom usually peaks between late March and early April, with about a week's delay in the areas farther north or at altitude (the Chureito Pagoda near Fuji, for example). Summer is very hot and humid, with the typhoon season between August and September; the autumn of momiji, the red foliage, is the other great season to photograph.",
     festivita:
       "Three periods to avoid or to book months in advance, because the whole country is on the move and prices explode: Golden Week (late April-early May), Obon (mid-August) and New Year.",
-    emergenze: 'Police 110, ambulance and fire department 119. The Italian Embassy is in Tokyo, with a consulate general in Osaka.',
+    emergenze: 'Police 110, ambulance and fire department 119. Most embassies are in Tokyo, and several countries have a consulate in Osaka.',
     primaDiPartire: {
       documento: 'Passport valid for your whole stay, undamaged and legible: no extra validity is required. You need a return ticket.',
       visto: 'EU citizens: no visa for tourism up to 90 days in any 180. UK: visa on arrival for up to 90 days, extendable in Japan.',

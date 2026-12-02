@@ -16,11 +16,11 @@ export const estonia: Paese = {
   stileViaggio: ['città', 'storia', 'architettura', 'innovazione'],
   scheda: {
     documenti:
-      "Estonia está en la Unión Europea, en el espacio Schengen y en la eurozona: a los ciudadanos italianos les basta el documento de identidad electrónico (CIE) o el pasaporte, sin trámites para estancias turísticas de menos de noventa días.",
+      "Estonia está en la Unión Europea, en el espacio Schengen y en la eurozona: a los ciudadanos de la UE les basta el documento nacional de identidad o el pasaporte, sin trámites para estancias turísticas de menos de noventa días.",
     valuta: 'Euro, desde 2011: la primera de las tres capitales bálticas en adoptarlo, antes que Letonia (2014) y Lituania (2015).',
     pagamenti:
       'Es el país más avanzado del mundo en pagos y servicios digitales: la tarjeta y el contactless se usan casi en todas partes, de los mercados a los autobuses, y el efectivo hace poca falta incluso para las compras pequeñas.',
-    connettivita: 'Con una SIM italiana, el roaming de la UE está incluido en las tarifas normales. Muy buena cobertura 4G/5G en Tallin y en la costa.',
+    connettivita: 'Con una SIM de un país de la UE el roaming está incluido en las tarifas normales. Muy buena cobertura 4G/5G en Tallin y en la costa.',
     salute: 'Tarjeta sanitaria europea (TSE) válida. No se exige ninguna vacuna. El agua del grifo es potable en Tallin.',
     sicurezza:
       'Tallin es una capital segura para los estándares europeos; en el casco antiguo, el más turístico, basta con la atención normal ante los carteristas. Al este, Estonia limita con Rusia a lo largo del río Narva: esa zona fronteriza, en el extremo noreste del país, queda fuera de este itinerario, que se concentra en Tallin y en el trayecto en autobús desde Riga.',
@@ -30,13 +30,13 @@ export const estonia: Paese = {
       'Es el más caro de los tres países bálticos, pero queda muy por debajo de las capitales nórdicas tratadas en otras partes de esta web (Oslo, Estocolmo, Reikiavik): comida en un local informal 10-15 €, cena normal 15-20 € por persona.',
     lingua:
       'Estonio, lengua ugrofinesa. Está emparentada con el finés (los dos pueblos, vecinos desde siempre, se entienden solo en parte) y no tiene nada que ver con el lituano y el letón, que pertenecen a la familia lingüística báltica. Entre las tres capitales de este itinerario, es la diferencia lingüística más marcada. Alfabeto latino con letras propias (õ, ä, ö, ü). El inglés está muy extendido en Tallin, sobre todo entre los jóvenes, también gracias a la fuerte escena tecnológica del país.',
-    elettricita: '230 V, 50 Hz, enchufes de tipo C y F: los enchufes italianos de dos polos entran sin problemas.',
-    fusoOrario: 'UTC+2 en invierno, UTC+3 en verano (EET/EEST): una hora más que en Italia todo el año, como Letonia y Lituania.',
+    elettricita: '230 V, 50 Hz, enchufes de tipo C y F: las clavijas europeas de dos polos entran sin problemas.',
+    fusoOrario: 'UTC+2 en invierno, UTC+3 en verano (EET/EEST): una hora más que en la España peninsular todo el año, como Letonia y Lituania.',
     clima:
       'Continental húmedo, el más fresco de los tres países bálticos porque es el más septentrional y da al golfo de Finlandia. Inviernos fríos y oscuros, a menudo bajo cero de diciembre a febrero; veranos suaves, con días larguísimos en torno al solsticio.',
     festivita:
       'El Festival de la Canción de Estonia (Laulupidu), Patrimonio Cultural Inmaterial de la UNESCO junto con los de Letonia y Lituania, se celebra cada cinco años y reúne a decenas de miles de coristas. El 24 de junio se celebra Jaanipäev (San Juan), la fiesta más sentida del país, con hogueras hasta bien entrada la noche. En diciembre, en la Plaza del Ayuntamiento hay uno de los mercadillos de Navidad más conocidos del norte de Europa.',
-    emergenze: 'Número único europeo 112. La Embajada de Italia está en Tallin.',
+    emergenze: 'Número único europeo 112. La mayoría de las embajadas están en Tallin: localiza antes de salir la de tu país.',
     primaDiPartire: {
       documento: 'Ciudadanos UE: pasaporte o DNI en vigor. Reino Unido y EE. UU.: pasaporte expedido hace menos de 10 años y válido 3 meses tras salir del espacio Schengen.',
       visto: 'Sin visado para ciudadanos UE. Reino Unido y EE. UU.: sin visado hasta 90 días cada 180, con registro EES (huellas y foto) en la primera entrada. ETIAS aún no está operativo.',

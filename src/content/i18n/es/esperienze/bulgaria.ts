@@ -55,7 +55,7 @@ export const esperienzeBulgaria: Esperienza[] = [
     percheFarla: 'Fue el golpe de efecto del viaje, en contraste total con los días en la nieve que acababan de pasar.',
     durata: '2-3 horas',
     periodo: 'todo el año, en el camino de regreso a Sofía',
-    costo: 'entrada al conjunto y a la iglesia gratuita; Museo de Historia Eclesiástica unos 8 BGN (4 €)',
+    costo: 'entrada al conjunto y a la iglesia gratuita; Museo de Historia Eclesiástica unos 4 €',
     comePrenotare: 'no hace falta reservar',
     cosaPortare: 'ropa que cubra hombros y rodillas',
     perChiEAdatta: 'cualquiera',

@@ -19,7 +19,7 @@ export const montenegro: Paese = {
     '50-70 € al giorno a persona in fascia economica, 90-140 € in fascia media, da 200 € nei resort; voli esclusi',
   scheda: {
     documenti:
-      'Per i cittadini italiani basta il passaporto per soggiorni turistici fino a 90 giorni; con la carta d\'identità elettronica (CIE) il soggiorno è limitato a 30 giorni. Il Montenegro non è nell\'Unione europea né nell\'area Schengen: alla frontiera con la Croazia si passa il controllo biometrico EES. Le strutture ricettive registrano gli ospiti presso le autorità. Prima di partire conviene controllare la scheda Montenegro di Viaggiare Sicuri.',
+      'Per i cittadini italiani basta il passaporto per soggiorni turistici fino a 90 giorni; con la carta d\'identità elettronica (CIE) il soggiorno è limitato a 30 giorni. Il Montenegro non è nell\'Unione europea né nell\'area Schengen: alla frontiera con la Croazia si passa il controllo dei documenti (la registrazione biometrica EES riguarda solo i cittadini extra-UE). Le strutture ricettive registrano gli ospiti presso le autorità. Prima di partire conviene controllare la scheda Montenegro di Viaggiare Sicuri.',
     valuta: 'Euro, adottato unilateralmente pur non facendo parte dell\'eurozona.',
     pagamenti:
       'Carte accettate in hotel, ristoranti e supermercati delle città; contanti per parcheggi, mura di Kotor, barche, parchi nazionali e trattorie di montagna. Tassa di soggiorno di circa 1-1,5 € a persona a notte.',

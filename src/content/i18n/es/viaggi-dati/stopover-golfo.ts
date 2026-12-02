@@ -53,7 +53,7 @@ export const stopoverGolfoMeta: TripMeta = {
     { etichetta: 'Hotel con Etihad Abu Dhabi Stopover', valore: 'gratuito por 1 o 2 noches, con reserva de ida y vuelta con parada declarada' },
     { etichetta: 'Hotel con Qatar Airways Stopover', valore: '4 estrellas desde unos 14 $ por persona y noche, 5 estrellas desde 20-30 $' },
     { etichetta: 'Visado de escala Arabia Saudí', valore: 'gratuito con Saudia o flynas, salvo gastos administrativos y seguro' },
-    { etichetta: 'Visados Emiratos y Catar', valore: 'gratuitos a la llegada para los ciudadanos italianos' },
+    { etichetta: 'Visados Emiratos y Catar', valore: 'gratuitos a la llegada para los ciudadanos de la UE' },
     { etichetta: 'Excursiones por el desierto', valore: 'safari nocturno 200-400 dírhams; Khor Al Adaid 250-500 riyales' },
   ],
 }

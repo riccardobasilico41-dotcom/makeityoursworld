@@ -12,11 +12,11 @@ export const peru: Paese = {
   durataConsigliata:
     '14-16 days for Cusco, the Sacred Valley, Machu Picchu and Titicaca; 21 days or more to add the Amazon or a long trek like Choquequirao',
   budgetIndicativo:
-    'very variable: the country itself is cheap, but Machu Picchu is expensive because of the train ($70-500 round trip depending on class) and Amazon lodges start at $300-400 for three nights',
+    'very variable: the country itself is cheap, but Machu Picchu is expensive because of the train ($70-500 each way depending on class) and Amazon lodges start at $300-400 for three nights',
   stileViaggio: ['trekking', 'Inca culture', 'Amazon', 'high altitude'],
   scheda: {
     documenti:
-      'Passport valid for at least 6 months on arrival. No visa for tourist stays of up to 90 days (out of 183) for Italian citizens: the days granted are the ones recorded on entry.',
+      'Passport valid for at least 6 months on arrival. No visa for tourist stays for EU, UK and US citizens (for Italians, up to 90 days out of 183): the days granted are the ones recorded on entry.',
     valuta: 'Nuevo sol (PEN). You exchange at the airport, at banks or at authorized casas de cambio; US dollars are accepted in many tourist settings.',
     pagamenti:
       "Cards are accepted in Lima, Cusco and tourist businesses, much less in markets, on the Titicaca boats and in the villages of the Sacred Valley. Always keep small bills: change for large notes is a recurring problem.",
@@ -30,13 +30,13 @@ export const peru: Paese = {
     costoVita:
       'Cheap on lodging, food and local transport; the budget concentrates on three items (the train to Machu Picchu, organized treks and Amazon lodges), which alone can be worth more than the rest of the trip combined.',
     lingua: 'Spanish, with Quechua and Aymara widely spoken in the Andes and around Titicaca. English is common only on the tourist circuit.',
-    elettricita: '220V, 60Hz, type A and C sockets: Italian two-pin plugs almost always fit, but a universal adapter is still useful.',
-    fusoOrario: 'UTC-5 all year: 7 hours behind Italy during daylight saving time, 6 in winter.',
+    elettricita: '220V, 60Hz, type A and C sockets: European two-pin plugs almost always fit, but a universal adapter is still useful.',
+    fusoOrario: 'UTC-5 all year: 7 hours behind Central European Time in summer, 6 in winter.',
     clima:
       "Three countries in one. In the Andes the dry season runs from May to September, with clear days and freezing nights; the rainy season from December to March, with the Inca Trail closing in February for maintenance. On the coast, Lima lives under the garúa, a damp haze that covers it from June to November. In the Amazon it's hot and humid all year, with river levels changing a lot between high water (December-May) and low water (June-November).",
     festivita:
       "Inti Raymi, the festival of the sun, is celebrated in Cusco on June 24 and is the most important event of the year: the city is full and prices skyrocket, so book well ahead. In February, the Virgen de la Candelaria in Puno is one of the biggest festivals on the continent.",
-    emergenze: 'Police 105, emergencies 911, dedicated tourist police in the main cities. The Italian Embassy is in Lima.',
+    emergenze: 'Police 105, emergencies 911, dedicated tourist police in the main cities. Foreign embassies are in Lima.',
     primaDiPartire: {
       documento: 'Passport valid for at least 6 months on arrival, plus a return ticket: with less than 6 months you\'ll be refused entry.',
       visto: 'No visa for tourism up to 90 days. Your entry is logged on the digital TAM, which you can check online. UK: normally up to 90 days in 180, maximum 183 days a year.',

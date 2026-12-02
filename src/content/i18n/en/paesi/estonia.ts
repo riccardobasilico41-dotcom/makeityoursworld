@@ -16,11 +16,11 @@ export const estonia: Paese = {
   stileViaggio: ['città', 'storia', 'architettura', 'innovazione'],
   scheda: {
     documenti:
-      "Estonia is in the European Union, the Schengen area and the eurozone: Italian citizens only need an electronic ID card (CIE) or a passport, with no formalities for tourist stays under ninety days.",
+      "Estonia is in the European Union, the Schengen area and the eurozone: EU citizens only need a national ID card or a passport, with no formalities for tourist stays under ninety days.",
     valuta: "Euro, since 2011: the first of the three Baltic capitals to adopt it, before Latvia (2014) and Lithuania (2015).",
     pagamenti:
       "It's the most advanced country in the world for digital payments and services: cards and contactless are used almost everywhere, from markets to buses, and cash is of little use even for small purchases.",
-    connettivita: "With an Italian SIM, EU roaming is included in the normal plans. Excellent 4G/5G coverage in Tallinn and on the coast.",
+    connettivita: "With an EU SIM, EU roaming is included in the normal plans. Excellent 4G/5G coverage in Tallinn and on the coast.",
     salute: "European Health Insurance Card (EHIC) valid. No vaccinations required. Tap water is drinkable in Tallinn.",
     sicurezza:
       "Tallinn is a safe capital by European standards; in the more touristy Old Town normal attention to pickpockets is enough. To the east Estonia borders Russia along the Narva river: that border area, in the far north-east of the country, is left out of this itinerary, which focuses on Tallinn and the bus connection from Riga.",
@@ -30,13 +30,13 @@ export const estonia: Paese = {
       "It's the priciest of the three Baltics, but still well below the Nordic capitals covered elsewhere on this site (Oslo, Stockholm, Reykjavík): a meal in a casual place €10-15, a normal dinner €15-20 per person.",
     lingua:
       "Estonian, a Finno-Ugric language. It's related to Finnish (the two peoples, neighbors forever, understand each other only partly) and has nothing to do with Lithuanian and Latvian, which belong to the Baltic language family. Among the three capitals of this itinerary it's the sharpest language difference. Latin alphabet with its own letters (õ, ä, ö, ü). English is widely spoken in Tallinn, especially among young people, also thanks to the country's strong tech scene.",
-    elettricita: "230V, 50Hz, type C and F sockets: Italian two-pin plugs fit without problems.",
-    fusoOrario: "UTC+2 in winter, UTC+3 in summer (EET/EEST): one hour ahead of Italy all year, like Latvia and Lithuania.",
+    elettricita: "230V, 50Hz, type C and F sockets: European two-pin plugs fit without problems.",
+    fusoOrario: "UTC+2 in winter, UTC+3 in summer (EET/EEST): one hour ahead of Central European Time all year, like Latvia and Lithuania.",
     clima:
       "Humid continental, the coolest of the three Baltics because it's the furthest north and faces the Gulf of Finland. Cold, dark winters, often below freezing from December to February; mild summers, with very long days around the solstice.",
     festivita:
       "The Estonian Song Festival (Laulupidu), a UNESCO intangible cultural heritage together with those of Latvia and Lithuania, is held every five years and brings together tens of thousands of singers. On June 24 people celebrate Jaanipäev (St. John's Day), the country's most heartfelt holiday, with bonfires until late at night. In December in Town Hall Square there is one of the best-known Christmas markets in northern Europe.",
-    emergenze: "European emergency number 112. The Italian Embassy is in Tallinn.",
+    emergenze: "European emergency number 112. Most embassies are in Tallinn.",
     primaDiPartire: {
       documento: 'EU citizens: valid passport or national ID card. UK and US: passport issued less than 10 years ago and valid 3 months beyond your departure from Schengen.',
       visto: 'No visa for EU citizens. UK and US: visa-free up to 90 days in any 180, with EES registration (fingerprints and photo) on first entry. ETIAS is not yet in operation.',

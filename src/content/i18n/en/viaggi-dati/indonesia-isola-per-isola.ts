@@ -30,7 +30,7 @@ export const indonesiaIsolaPerIsolaMeta: TripMeta = {
   viaggioInBreve: {
     aChiLoConsiglio: 'To anyone choosing where to go in Indonesia: one or two islands per trip, based on the month',
   },
-  unitaGiorniLabel: 'Zona',
+  unitaGiorniLabel: 'Zone',
   tappeMappa: [
     { nome: 'Sumatra', destinazioneSlug: 'sumatra' },
     { nome: 'Mentawai', destinazioneSlug: 'mentawai' },

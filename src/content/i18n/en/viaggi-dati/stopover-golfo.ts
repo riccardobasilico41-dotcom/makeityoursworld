@@ -53,7 +53,7 @@ export const stopoverGolfoMeta: TripMeta = {
     { etichetta: 'Hotel with Etihad Abu Dhabi Stopover', valore: 'free for 1 or 2 nights, on a round-trip booking with a declared stop' },
     { etichetta: 'Hotel with Qatar Airways Stopover', valore: '4-star from about $14 per person per night, 5-star $20-30' },
     { etichetta: 'Saudi Arabia stopover visa', valore: 'free with Saudia or flynas, apart from administrative fees and insurance' },
-    { etichetta: 'Emirates and Qatar visas', valore: 'free on arrival for Italian citizens' },
+    { etichetta: 'Emirates and Qatar visas', valore: 'free on arrival for EU, UK and US citizens; check the rules for your nationality' },
     { etichetta: 'Desert excursions', valore: 'evening safari 200-400 dirhams; Khor Al Adaid 250-500 riyals' },
   ],
 }

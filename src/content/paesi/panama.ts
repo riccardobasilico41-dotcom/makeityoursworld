@@ -37,7 +37,7 @@ export const panama: Paese = {
       'Costi medi per la regione, più alti a San Blas per via della logistica: il transfer 4x4 più barca vale 40-60 USD a tratta e le cabañas sulle isole 60-150 USD a persona per notte, pasti inclusi.',
     lingua: 'Spagnolo; l\'inglese è piuttosto diffuso negli ambienti turistici e d\'affari, eredità della presenza statunitense legata al canale.',
     elettricita: '110V, 60Hz, prese di tipo A e B (standard nordamericano): serve un adattatore dall\'Italia.',
-    fusoOrario: 'UTC-5 tutto l\'anno, senza ora legale: 6 ore indietro rispetto all\'Italia in ora legale, 7 in inverno.',
+    fusoOrario: 'UTC-5 tutto l\'anno, senza ora legale: 7 ore indietro rispetto all\'Italia quando da noi c\'è l\'ora legale, 6 in inverno.',
     clima:
       'Stagione secca da metà dicembre a metà aprile, la finestra migliore per la capitale, San Blas e gli altopiani. Bocas del Toro fa storia a sé, con un microclima caraibico in cui settembre-ottobre e febbraio-marzo sono spesso i periodi più soleggiati: programmare l\'arcipelago con il calendario del resto del paese è uno degli errori più comuni.',
     festivita:

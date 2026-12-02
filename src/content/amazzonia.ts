@@ -138,7 +138,7 @@ const it: ContenutoAmazzonia = {
         perChi: 'Chi vuole una base semplice alla triplice frontiera e le comunità tikuna lungo il Rio delle Amazzoni.',
         comeArrivare: 'In aereo da Bogotá o in barca dal Perù; da Leticia lance rapide per Puerto Nariño in circa 2 ore.',
         giorni: '3-5 giorni',
-        costo: 'tour con agenzia da circa 325 EUR; all\'aeroporto si paga una tassa turistica (importo da verificare)',
+        costo: 'tour con agenzia da circa 325 EUR; all\'arrivo a Leticia si paga una piccola tassa turistica in pesos colombiani',
       },
       {
         id: 'manaus',

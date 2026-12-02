@@ -623,7 +623,7 @@ export const destinazioniPeru: Destinazione[] = [
             nome: 'Train from Ollantaytambo or Cusco',
             sintesi:
               'The classic way: a PeruRail or IncaRail train to Aguas Calientes, then a shuttle bus to the entrance. Departures from Ollantaytambo are more numerous and cheaper than those from Cusco/Poroy.',
-            costo: 'train $70-500 round trip depending on class (Expedition/Voyager are the cheap ones, Vistadome is panoramic, Hiram Bingham is luxury), plus $24 for the round-trip shuttle bus and entry to the site (152 soles for foreign adults on the circuits without a mountain, 2026)',
+            costo: 'train $70-500 each way depending on class (Expedition/Voyager are the cheap ones, Vistadome is panoramic, Hiram Bingham is luxury), plus $24 for the round-trip shuttle bus and entry to the site (152 soles for foreign adults on the circuits without a mountain, 2026)',
             durata: '1 day from Ollantaytambo, better 2 with a night in Aguas Calientes',
             pro: [
               'No physical preparation required, suitable for everyone',
@@ -732,7 +732,7 @@ export const destinazioniPeru: Destinazione[] = [
       'Aguas Calientes (Machu Picchu Pueblo) is the only base that lets you enter on the first shift without depending on the first train of the day; otherwise Ollantaytambo or the Sacred Valley for a day visit.',
     doveMangiare:
       "Aguas Calientes lives on tourism and the prices show it: the restaurants on the main street are expensive and mediocre, so it's better to head down toward the market and eat at a fraction of the price. Still, bring water and something to eat for the visit, because you can't eat inside the site.",
-    comeArrivare: "No road reaches Machu Picchu: you get to Aguas Calientes by PeruRail or IncaRail train from Ollantaytambo (about 1h30 along the Urubamba) or from Cusco/Poroy, or on foot via the Inca Trail, the Salkantay or the Hidroeléctrica route (see the comparison above). The train costs $70-500 return depending on the class and sells out weeks ahead in high season. From the village to the site entrance there's the shuttle bus, about 25 minutes and $24 return, or 1h30-2 hours on foot up a stone staircase through the forest.",
+    comeArrivare: "No road reaches Machu Picchu: you get to Aguas Calientes by PeruRail or IncaRail train from Ollantaytambo (about 1h30 along the Urubamba) or from Cusco/Poroy, or on foot via the Inca Trail, the Salkantay or the Hidroeléctrica route (see the comparison above). The train costs $70-500 each way depending on the class and sells out weeks ahead in high season. From the village to the site entrance there's the shuttle bus, about 25 minutes and $24 return, or 1h30-2 hours on foot up a stone staircase through the forest.",
     comeSpostarsi:
       'From Aguas Calientes to the site entrance: Consettur shuttle bus, about 25 minutes and $24 round trip, or 1h30-2h on foot, uphill. Inside the site you move only along the assigned circuit.',
     periodoMigliore:

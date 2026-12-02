@@ -79,7 +79,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "Casi 1.800 km de los Cayos a Orlando: Key West, los Everglades, parques temáticos, Cabo Cañaveral y Miami Beach. Con caja común de 270 € y qué evitar.",
     socialTitle: "1.800 km de los Cayos a Orlando: Florida en 10 días y 7 errores a evitar",
     editorialHook:
-      "Los carriles «toll by plate» de la autopista están reservados a quien tiene SunPass: con el coche de alquiler hay que evitarlos.",
+      "En Florida los peajes son sin efectivo: con el coche de alquiler los cobra la empresa de alquiler, comisión incluida.",
     editorialHookType: 'mistakes',
   },
   'transilvania-express': {

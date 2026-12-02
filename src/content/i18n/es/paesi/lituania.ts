@@ -16,13 +16,13 @@ export const lituania: Paese = {
   stileViaggio: ['città', 'storia', 'arte', 'natura'],
   scheda: {
     documenti:
-      "Lituania está en la Unión Europea, en el espacio Schengen y en la eurozona: a los ciudadanos italianos les basta con el documento de identidad electrónico (CIE) o el pasaporte, sin trámites para estancias turísticas de menos de noventa días.",
+      "Lituania está en la Unión Europea, en el espacio Schengen y en la eurozona: a los ciudadanos de la UE les basta con el documento nacional de identidad o el pasaporte, sin trámites para estancias turísticas de menos de noventa días.",
     valuta:
       "Euro, desde 2015: fue el último de los tres países bálticos en adoptarlo, después de Estonia (2011) y Letonia (2014). A diferencia de destinos como Polonia, no hay que cambiar dinero.",
     pagamenti:
       "En pagos digitales el país va muy adelantado: la tarjeta y el pago sin contacto funcionan casi en todas partes, también en los autobuses urbanos y en los mercadillos. El efectivo sirve para las compras pequeñas en Trakai y para algún puesto del centro.",
     connettivita:
-      "Con una SIM italiana el roaming de la UE está incluido en las tarifas normales. La cobertura 4G/5G es muy buena en Vilna y a lo largo de las carreteras principales, y Lituania es uno de los países europeos con internet móvil más rápido.",
+      "Con una SIM de un país de la UE el roaming está incluido en las tarifas normales. La cobertura 4G/5G es muy buena en Vilna y a lo largo de las carreteras principales, y Lituania es uno de los países europeos con internet móvil más rápido.",
     salute:
       "La Tarjeta Sanitaria Europea (TSE) es válida. No se requieren vacunas. En Vilna el agua del grifo es potable.",
     sicurezza:
@@ -33,14 +33,14 @@ export const lituania: Paese = {
       "Bajo para los estándares de Europa occidental y nórdica, incluso pagando en euros: una comida en un bar tradicional cuesta unos pocos euros, una cena normal 10-15 € por persona, una cerveza artesanal local 3-5 €. Más cara que Cracovia (donde se paga en eslotis), pero mucho más económica que las capitales nórdicas presentes en otras partes de la web (Oslo, Estocolmo, Reikiavik).",
     lingua:
       "Lituano, una lengua báltica con un alfabeto latino ampliado (letras como ą, č, ę, š, ų, ž). Es una lengua indoeuropea arcaica, que los lingüistas citan a menudo porque ha conservado muchos rasgos antiguos. Con el letón solo está emparentada de lejos: a pesar de la cercanía, quien habla una no entiende la otra. En Vilna el inglés está extendido entre los más jóvenes y en el turismo, menos en el campo.",
-    elettricita: "230 V, 50 Hz, enchufes de tipo C y F: los enchufes italianos de dos polos encajan sin problemas.",
+    elettricita: "230 V, 50 Hz, enchufes de tipo C y F: las clavijas europeas de dos polos encajan sin problemas.",
     fusoOrario:
-      "UTC+2 en invierno, UTC+3 en verano (EET/EEST): una hora más que en Italia todo el año, con el cambio de hora en el mismo fin de semana europeo.",
+      "UTC+2 en invierno, UTC+3 en verano (EET/EEST): una hora más que en la España peninsular todo el año, con el cambio de hora en el mismo fin de semana europeo.",
     clima:
       "Continental húmedo. Los inviernos son fríos, a menudo bajo cero de diciembre a febrero, y puede nevar; los veranos, de junio a agosto, son suaves y agradables, con días larguísimos alrededor del solsticio. Las estaciones intermedias (mayo, septiembre) son el mejor compromiso entre clima y afluencia.",
     festivita:
       "El 1 de abril Užupis celebra su \"día de la independencia\" con eventos por todo el barrio. El solsticio de verano (finales de junio, fiesta de Rasos/Joninės) es una de las celebraciones más sentidas del país, con hogueras y cantos hasta el amanecer. En diciembre hay mercados navideños alrededor de la plaza de la Catedral, en el casco antiguo.",
-    emergenze: "Número único europeo 112. La Embajada de Italia está en Vilna.",
+    emergenze: "Número único europeo 112. La mayoría de las embajadas están en Vilna: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Ciudadanos UE: pasaporte o DNI válido para toda la estancia. Reino Unido y EE. UU.: pasaporte expedido hace menos de 10 años y válido 3 meses tras salir de Schengen.',
       visto: 'Sin visado para ciudadanos UE. Reino Unido y EE. UU.: sin visado hasta 90 días cada 180, con registro EES (huellas y foto) en la primera entrada. ETIAS aún no está operativo.',

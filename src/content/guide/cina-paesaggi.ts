@@ -419,7 +419,6 @@ export const guidaCinaPaesaggi: Guida = {
   nonVerificato: [
     'Biglietti e orari di Furong Zhen, parco di Zhangjiajie e ascensore di Bailong, Tianmen Shan, base dei panda, Leshan, Yulong Xueshan, Impression Lijiang, Gola del Salto della Tigre, zattere di Xingping: i siti ufficiali non si lasciano consultare dall\'estero',
     'Nomi e contatti delle guesthouse di Furong Zhen e della gola, degli hotel e dei ristoranti',
-    'Numero nazionale dell\'ambulanza diverso dal 999 riportato da Viaggiare Sicuri',
     'Ospedali per stranieri a Chongqing, Chengdu, Lijiang e Guilin',
     'Orari dei treni Chongqing-Furong Zhen e Shangri-La-Lijiang: controllali su 12306',
   ],

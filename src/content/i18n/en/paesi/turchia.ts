@@ -13,7 +13,7 @@ export const turchia: Paese = {
     "roughly €80-130 a day per person at mid-range, flights excluded; the main museums are paid in euros and are expensive (Hagia Sophia €25, Topkapı with harem around €50), the balloon alone costs €180-350",
   scheda: {
     documenti:
-      "Italian citizens don't need a visa for tourist stays of up to 90 days in 180. You enter with a passport or an electronic ID card (CIE), in both cases with at least 150 days of remaining validity from the date of entry. A paper ID card or one with an extension stamp can cause problems: better to use the passport or the electronic card.",
+      "Citizens of Italy, most EU countries and the UK don't need a visa for tourist stays of up to 90 days in 180; other nationalities should check the rules for theirs. You enter with a passport or, for some EU nationalities (Italians included), an electronic ID card, in both cases with at least 150 days of remaining validity from the date of entry. A paper ID card or one with an extension stamp can cause problems: better to use the passport or the electronic card.",
     valuta:
       "Turkish lira (TRY), with very high inflation: at the end of 2026 roughly over 50 lira to the euro, and local prices change from month to month. State museums, balloons, hotels and many tours have prices directly in euros.",
     pagamenti:
@@ -23,19 +23,19 @@ export const turchia: Paese = {
     salute:
       "No mandatory vaccinations. Private healthcare is good in cities and tourist areas, but without insurance it is expensive: a health insurance policy is recommended. It's best not to drink tap water; in summer it is very hot both on the coast and inland.",
     sicurezza:
-      "The tourist areas of Istanbul, Cappadocia, the Aegean and the Mediterranean can be visited with normal caution. Viaggiare Sicuri advises against the areas near the border with Syria and recommends caution at demonstrations and crowded places because of the terrorism risk, present throughout the country. Turkey is a seismic zone. The real risks for tourists are small scams (bars with inflated bills, shoe shiners, taxis) and traffic.",
+      "The tourist areas of Istanbul, Cappadocia, the Aegean and the Mediterranean can be visited with normal caution. Government travel advice (e.g. GOV.UK, travel.state.gov) warns against the areas near the border with Syria and recommends caution at demonstrations and crowded places because of the terrorism risk, present throughout the country. Turkey is a seismic zone. The real risks for tourists are small scams (bars with inflated bills, shoe shiners, taxis) and traffic.",
     trasportiInterni:
       "Cheap domestic flights (Turkish Airlines, AJet, Pegasus, SunExpress) between Istanbul, Kayseri or Nevşehir for Cappadocia, Denizli, Izmir, Dalaman and Antalya. Long-distance buses are comfortable and cheap, even overnight. On the Lycian coast a rental car is essential; the rental company includes the HGS device for tolls. In Istanbul, metro, tram, ferries and BiTaksi.",
     costoVita:
-      "Street food and transport cost little; restaurants and hotels in tourist areas are by now at Italian levels; state museum entrances are expensive and in euros.",
+      "Street food and transport cost little; restaurants and hotels in tourist areas are by now at Western European levels; state museum entrances are expensive and in euros.",
     lingua: 'Turkish. English is widespread in tourist areas; on the coast many operators also speak German and Russian.',
-    elettricita: '230V, 50Hz, type C and F sockets: Italian two-pin plugs fit, three-pin ones do not.',
-    fusoOrario: 'UTC+3 all year round, with no daylight saving time: 2 hours ahead of Italy in winter, 1 hour in summer.',
+    elettricita: '230V, 50Hz, type C and F sockets: European two-pin plugs fit, three-pin ones do not.',
+    fusoOrario: 'UTC+3 all year round, with no daylight saving time: 2 hours ahead of Central European Time in winter, 1 hour in summer.',
     clima:
       "Mediterranean on the coast (hot, dry summers, mild and rainy winters), continental in Cappadocia (hot summers, cold winters with snow), humid and changeable in Istanbul.",
     festivita:
       "During Ramadan (roughly from February 8 to March 9, 2027) museums stay open; the two national religious holidays (Ramazan Bayramı and Kurban Bayramı) fill buses, flights and seaside resorts, and everything takes more time.",
-    emergenze: 'Single number 112. Italian Embassy in Ankara, Consulate General in Istanbul, Consulate in Izmir.',
+    emergenze: 'Single number 112. Foreign embassies are in Ankara; many countries also have consulates in Istanbul and Izmir.',
     primaDiPartire: {
       documento: 'UK: passport valid for at least 150 days after arrival, with a blank page. EU: passport or electronic ID card with at least 5 months\' validity.',
       visto: 'No visa for tourism up to 90 days in any 180. UK: same, with a full British citizen passport.',

@@ -16,28 +16,28 @@ export const austria: Paese = {
   stileViaggio: ['città', 'arte', 'musica', 'gastronomia'],
   scheda: {
     documenti:
-      "Austria is in the European Union and the Schengen area: for Italian citizens an electronic ID card (CIE) or a passport is enough, with no formalities for tourist stays of under three months.",
+      "Austria is in the European Union and the Schengen area: for EU citizens a national ID card or a passport is enough, with no formalities for tourist stays of under three months.",
     valuta:
-      "Euro. Unlike the Czech Republic and Poland, Austria is in the eurozone: no need to exchange currency and no risk of penalizing conversions in restaurants, a not-insignificant practical advantage for those arriving from Italy.",
+      "Euro. Unlike the Czech Republic and Poland, Austria is in the eurozone: no need to exchange currency and no risk of penalizing conversions in restaurants, a not-insignificant practical advantage for those arriving from elsewhere in the eurozone.",
     pagamenti:
       "Cards and contactless work almost everywhere, public transport included. Cash is still needed in some of the most traditional historic cafés and for tips, which in Vienna are rounded up rather than calculated as a percentage (roughly 5-10%).",
     connettivita:
-      "With an Italian SIM, EU roaming is included in normal plans, no need for a local SIM. Excellent 4G/5G coverage throughout the city.",
+      "With an EU SIM, EU roaming is included in normal plans, no need for a local SIM. Excellent 4G/5G coverage throughout the city.",
     salute:
-      "European Health Insurance Card (TEAM) valid. No vaccinations required. Tap water is among the cleanest in Europe, drinkable everywhere and often served free in restaurants on request.",
+      "European Health Insurance Card (EHIC) valid for EU citizens. No vaccinations required. Tap water is among the cleanest in Europe, drinkable everywhere and often served free in restaurants on request.",
     sicurezza:
       "Vienna is one of the safest cities in the world for violent crime, consistently at the top of international rankings such as the Safe Cities Index. The real risk is pickpocketing: the city records several thousand cases a year, concentrated above all on the **U3 subway line** (especially between Stephansplatz and Westbahnhof), in crowded cars at rush hour and in the most touristy places such as **Stephansplatz, the Naschmarkt on weekends and the main stations**. The **fake police officer** scam also circulates here, as in other European capitals, where people ask to check your documents or wallet: a real officer doesn't do that on the street without reason. Otherwise, the usual precautions against pickpockets in crowded places are enough.",
     trasportiInterni:
-      "A subway (U-Bahn, five lines), tram and bus network among the most efficient and extensive in Europe, run by Wiener Linien. Single ticket around €2.40, day ticket (24 hours) around €6, 48 hours around €14: for a three-to-four-day weekend work out in advance whether a multi-day ticket or single tickets is cheaper. The historic center can be covered on foot for the most part anyway. You don't need a rental car.",
+      "A subway (U-Bahn, five lines), tram and bus network among the most efficient and extensive in Europe, run by Wiener Linien. Single ticket €3.20 since 2026, then the 24-hour ticket, the 7-day ticket and the Vienna City Card for 48 or 72 hours: for a three-to-four-day weekend compare the current prices on wienerlinien.at with the number of rides you expect. The historic center can be covered on foot for the most part anyway. You don't need a rental car.",
     costoVita: "Around the Western European average: a coffee in a historic café in the center €5-7, a normal meal €15-25 per person, standing tickets at the State Opera starting from about €13.",
     lingua: "German, with an Austrian accent and some expressions different from standard German. English is widely spoken in the center, in hotels and among younger people.",
-    elettricita: "230V, 50Hz, type F (Schuko) sockets: Italian two-pin plugs (type C) almost always fit; three-pin grounded ones may require an adapter.",
-    fusoOrario: "UTC+1 (CET), the same time zone as Italy all year, daylight saving time included: no time difference.",
+    elettricita: "230V, 50Hz, type F (Schuko) sockets: European two-pin plugs (type C) almost always fit; three-pin grounded ones may require an adapter.",
+    fusoOrario: "UTC+1 (CET), UTC+2 in summer, like most of continental Europe.",
     clima:
       "Continental with Alpine influences. Cold winters, often with snow, from December to February; mild-to-warm summers from June to August, with July-August also the peak of tourist crowds. Spring and autumn are the best seasons for walking all day.",
     festivita:
       "Almost all shops, supermarkets included, **are closed on Sundays by law** (Ladenschlussgesetz), with the sole exceptions of stores in railway stations, at the airport and duty pharmacies: groceries and shopping have to be arranged on weekdays or Saturdays. In December the Christmas markets, particularly the one in front of City Hall (Rathausplatz), are among the best known in Europe. October 26 is the Austrian National Day.",
-    emergenze: "Single European number 112. Alternatively: 133 police, 122 fire brigade, 144 ambulance. The Italian Embassy is in Vienna.",
+    emergenze: "Single European number 112. Alternatively: 133 police, 122 fire brigade, 144 ambulance. Most embassies are in Vienna.",
     primaDiPartire: {
       documento: 'EU citizens: valid passport or national ID card. UK and US: passport issued less than 10 years ago and valid 3 months beyond your departure from Schengen.',
       visto: 'No visa for EU citizens. UK and US: visa-free up to 90 days in any 180, with EES registration (fingerprints and photo) on first entry. ETIAS is not yet in operation.',

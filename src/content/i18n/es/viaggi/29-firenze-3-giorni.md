@@ -42,7 +42,7 @@ Después el **Baptisterio**, el edificio más antiguo de la plaza. Dentro, la c�
 
 El **Campanile de Giotto** solo si las piernas aguantan una segunda subida: son 414 escalones, la escalera es más cómoda que la de la cúpula, y **la ventaja es que desde allí se ve la cúpula**, cosa que desde la cúpula obviamente no se puede hacer.
 
-Por la tarde fuimos al **Museo dell'Opera del Duomo**, la parte que casi todos recortan, y es un error. Están **las Puertas del Paraíso originales**, la **Magdalena** de madera de Donatello y la **Piedad Bandini**, la última escultura de Miguel Ángel, inacabada, que él mismo golpeó a martillazos y en la que probablemente se retrató en el Nicodemo. También está la reconstrucción a tamaño natural de la fachada medieval del Duomo, nunca terminada y luego demolida.
+Por la tarde fuimos al **Museo dell'Opera del Duomo**, la parte que casi todos recortan, y es un error. Están **las Puertas del Paraíso originales**, la **Magdalena** de madera de Donatello y la **Piedad Bandini**, una de las últimas esculturas de Miguel Ángel, inacabada, que él mismo golpeó a martillazos y en la que probablemente se retrató en el Nicodemo. También está la reconstrucción a tamaño natural de la fachada medieval del Duomo, nunca terminada y luego demolida.
 
 Cerramos el día en la **Piazza della Signoria** y en la **Loggia dei Lanzi**, un museo de escultura al aire libre, gratuito y siempre abierto, con el **Perseo** de Cellini y el **Rapto de las Sabinas** de Giambologna. El David de la plaza es una copia.
 

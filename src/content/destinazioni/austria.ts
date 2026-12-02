@@ -347,7 +347,7 @@ export const destinazioniAustria: Destinazione[] = [
       },
       {
         domanda: "Conviene un biglietto giornaliero per i mezzi?",
-        risposta: "Sì, se si fanno più di due corse al giorno: il singolo costa circa 2,40 €, il giornaliero circa 6 €, quello da 48 ore circa 14 €. Il centro storico comunque si gira a piedi.",
+        risposta: "Sì, se si fanno più di due corse al giorno: il singolo costa 3,20 € dal 2026, e il 24 ore si ripaga già con tre corse. Il centro storico comunque si gira a piedi.",
       },
       {
         domanda: "Dove conviene dormire a Vienna?",

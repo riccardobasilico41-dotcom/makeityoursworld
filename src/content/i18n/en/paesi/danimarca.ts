@@ -15,13 +15,13 @@ export const danimarca: Paese = {
   stileViaggio: ['city', 'design', 'food', 'cycling'],
   scheda: {
     documenti:
-      "Denmark is in the European Union and the Schengen area: Italian citizens only need an electronic ID card (CIE) or a passport, with no formalities for tourist stays under three months. Greenland and the Faroe Islands are Danish territories but remain outside Schengen and the European customs union: for Copenhagen it changes nothing, but it's useful to know for anyone thinking of an extension.",
+      "Denmark is in the European Union and the Schengen area: EU citizens only need a national ID card or a passport, with no formalities for tourist stays under three months. Greenland and the Faroe Islands are Danish territories but remain outside Schengen and the European customs union: for Copenhagen it changes nothing, but it's useful to know for anyone thinking of an extension.",
     valuta:
       "Danish krone (DKK): Denmark has a historic opt-out from the eurozone (2000 referendum) and has no intention of adopting the euro. The krone is however pegged to the euro through the ERM II agreement, with a very narrow fluctuation band (roughly €1 = 7.46 DKK, with minimal variation). It's the most stable currency of the three capitals on this tour, but it remains a different currency: foreign cards often pay a small exchange fee.",
     pagamenti:
       "One of the countries in the world where the least cash is used: cards and contactless work everywhere, many venues don't accept cash at all and some add a small surcharge on foreign cards. No need to exchange before leaving; a few kroner in cash are needed only in rare cases (some markets, tips).",
-    connettivita: "EU roaming included in Italian plans. Excellent 4G/5G coverage throughout Copenhagen, with no dead zones to report.",
-    salute: "The European Health Insurance Card (TEAM) applies. No vaccinations required. Tap water is drinkable everywhere, among the best in Europe.",
+    connettivita: "EU roaming included in EU plans. Excellent 4G/5G coverage throughout Copenhagen, with no dead zones to report.",
+    salute: "The European Health Insurance Card (EHIC) applies for EU citizens. No vaccinations required. Tap water is drinkable everywhere, among the best in Europe.",
     sicurezza:
       "Copenhagen is one of the safest capitals in Europe, with very little violent crime. The thing to watch is bicycles: the bike lanes are separate and as busy as the roads, and walking or stopping on a lane without looking is the most common cause of accidents (and furious bell-ringing) for tourists on foot. In Christiania the community's rules apply (\"have fun, don't run, no hard drugs, no guns, no violence\"). Pusher Street, where hashish was sold openly for decades, was closed by the authorities in 2024 after an episode of violence; selling drugs, hashish included, is illegal anyway throughout Denmark, and Christiania is not the free zone it's sometimes made out to be. In the signposted areas (the former Pusher Street in particular) photography is forbidden, and residents and their homes must not be photographed without permission: the rules are posted and the residents enforce them strictly.",
     trasportiInterni:
@@ -29,13 +29,13 @@ export const danimarca: Paese = {
     costoVita:
       "Among the most expensive capitals in Europe: a beer at a bar €7-11 (much less at the supermarket, €2-3), a cappuccino €4.50-7, a cheap meal (hot dog, bakery, market) €7-20, a lunch at a café €17-27, dinner at a mid-range restaurant €40-75 for two. More than the individual entrance fees, what weighs is the sum of meals and transport, day after day.",
     lingua: "Danish. Almost everyone speaks English well, especially in Copenhagen: making yourself understood is never a problem.",
-    elettricita: "230V, 50Hz, type C and K sockets: Italian type C plugs (two pins, no ground) fit without an adapter; type F or three-pin grounded ones may need one.",
-    fusoOrario: "UTC+1 (CET), same time as Italy all year, daylight saving included: no time difference.",
+    elettricita: "230V, 50Hz, type C and K sockets: European type C plugs (two pins, no ground) fit without an adapter; type F or three-pin grounded ones may need one.",
+    fusoOrario: "UTC+1 (CET), UTC+2 in summer, like most of continental Europe.",
     clima:
       "Temperate oceanic climate, mild for the latitude thanks to the sea. Summers (June-August) are cool and pleasant, rarely above 22-25°C, with very long days; winters (December-February) are cold, often around or below freezing, darkness comes early in the afternoon and the wind is felt more than the thermometer. It rains often all year: a light rain jacket is needed in every season.",
     festivita:
       "June 5 (Constitution Day) is a half-holiday, with many shops closed in the afternoon. At Easter offices and some shops stay closed for several days. In December Tivoli and the center get ready for the Christmas markets, one of the best things about the cold season, with lots of people on weekends.",
-    emergenze: "European single number 112. The Italian Embassy is in Copenhagen.",
+    emergenze: "European single number 112. Most embassies are in Copenhagen.",
     primaDiPartire: {
       documento: 'EU citizens: valid passport or national ID card. UK and US: passport issued less than 10 years ago and valid 3 months beyond your departure from Schengen.',
       visto: 'No visa for EU citizens. UK and US: visa-free up to 90 days in any 180, with EES registration (fingerprints and photo) on first entry. ETIAS is not yet in operation.',

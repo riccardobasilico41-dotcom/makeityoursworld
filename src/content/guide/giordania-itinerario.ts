@@ -413,7 +413,7 @@ export const guidaGiordania: Guida = {
     calcoloTitolo: 'Il conto su questo itinerario (JOD)',
     esito: 'Con il Wanderer risparmi 42 JOD, circa 52 € al cambio di ottobre 2026. Visto e Petra da soli costano più del pass.',
     regola:
-      'Il Jordan Pass (jordanpass.jo) costa 70 JOD (Wanderer, 1 giorno a Petra), 75 JOD (Explorer, 2 giorni consecutivi) o 80 JOD (Expert, 3 giorni consecutivi). Copre più di 40 siti e cancella la tassa del visto solo se lo compri prima di arrivare e resti almeno 2 notti consecutive. Molte guide, anche il mio articolo, parlano di 3 notti: le FAQ ufficiali oggi dicono 2. Vale 3 mesi dall\'acquisto e scade un mese dopo la prima scansione. Monte Nebo, Little Petra e Petra by Night non sono compresi.',
+      'Il Jordan Pass (jordanpass.jo) costa 70 JOD (Wanderer, 1 giorno a Petra), 75 JOD (Explorer, 2 giorni consecutivi) o 80 JOD (Expert, 3 giorni consecutivi). Copre più di 40 siti e cancella la tassa del visto solo se lo compri prima di arrivare e resti almeno 2 notti consecutive. Vale 3 mesi dall\'acquisto e scade un mese dopo la prima scansione. Monte Nebo, Little Petra e Petra by Night non sono compresi.',
     scenari: [
       { situazione: 'Arrivi in aereo, resti almeno 2 notti e compri prima di partire', scelta: 'Jordan Pass: visto e quasi tutti i siti in un colpo solo' },
       { situazione: 'Compri il pass dopo essere arrivato', scelta: 'Il visto (40 JOD) lo paghi comunque: compralo da casa' },

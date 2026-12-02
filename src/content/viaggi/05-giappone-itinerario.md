@@ -183,7 +183,7 @@ pena affrontarlo con un metodo:
 - **Il coperto**: molti ristoranti applicano un piccolo «otoshi» (un assaggino
   d'apertura non richiesto, una specie di coperto) da circa 300-500 yen a persona: è
   normale, non è una fregatura.
-- **Il conto non include mai le tasse**: va aggiunto il 10% al totale.
+- **I prezzi esposti includono già l'imposta sui consumi del 10%** (8% sul cibo da asporto): il conto è quello che si legge.
 - **Qualche indirizzo in più**, per chi vuole allargare la lista oltre ai
   locali già segnalati nel programma: a Tokyo gli izakaya di fascia alta
   come Tanakada (Nishi-Azabu) sono ottimi per un'occasione speciale; a Kyoto
@@ -233,7 +233,7 @@ Monte Fuji):
 | Notti | Città | Hotel |
 |---|---|---|
 | 06-08.04 | Tokyo (Asakusa) | Agora Place Asakusa |
-| 08.04 *(aggiunta)* | Tokyo | Agora Place Asakusa |
+| 08.04 |  Tokyo | Agora Place Asakusa |
 | 09-11.04 | Kyoto | Agora Kyoto Shijo |
 | 12.04 | Hiroshima | Toyoko Inn Hiroshima Station (o minshuku/ryokan) |
 | 13-14.04 | Osaka | Sarasa Hotel Namba |

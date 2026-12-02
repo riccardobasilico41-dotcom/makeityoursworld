@@ -117,7 +117,7 @@ In fila per il primo **bus navetta** (25 minuti, circa 24 $ andata e ritorno), o
 
 La cittadella si visita lungo il circuito assegnato con il biglietto, a senso unico, quindi conviene fermarsi per le foto nei punti alti all'inizio, perché indietro non si torna. Io ho fatto anche il **Huayna Picchu** ed è bellissimo, ma va prenotato mesi prima, e chi soffre di vertigini deve pensarci bene. All'interno non si entra con treppiedi, droni o borse grandi. Nel pomeriggio treno verso Ollantaytambo e da lì trasferimento a Cusco per la notte, circa un'ora e mezza-due di strada.
 
-**In pratica:** ingresso circa 160 soles per gli stranieri adulti, solo su tuboleto.cultura.pe · Huayna Picchu e Montaña con biglietto combinato, da prenotare mesi prima · treno di ritorno da prenotare insieme a quello d'andata · dormire a Cusco.
+**In pratica:** ingresso circa 152 soles per gli stranieri adulti, solo su tuboleto.cultura.pe · Huayna Picchu e Montaña con biglietto combinato, da prenotare mesi prima · treno di ritorno da prenotare insieme a quello d'andata · dormire a Cusco.
 
 ### Giorno 14 — Volo per Lima e rientro
 Volo Cusco-Lima, circa un'ora e venti, e coincidenza con il volo intercontinentale. Meglio lasciare qualche ora di margine tra i due voli: a Cusco i ritardi per il meteo non sono rari, e un volo interno del mattino lascia più tempo per rimediare. Chi ha qualche ora libera prima della partenza fa un ultimo giro in centro o al mercato di San Pedro.

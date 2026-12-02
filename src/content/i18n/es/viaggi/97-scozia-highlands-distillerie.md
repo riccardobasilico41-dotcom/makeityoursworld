@@ -21,8 +21,8 @@ Y hay una regla que vale para todo el viaje, destilerías incluidas. En Escocia 
 
 ## Scheda pratica
 - **Cuándo ir:** El itinerario vale de mayo a septiembre, con los días más largos, y para mí también el otoño, con el follaje, es precioso; el tiempo sigue siendo imprevisible en todas las estaciones
-- **Documentos:** Escocia forma parte del Reino Unido, fuera de la Unión Europea. Desde el 2 de abril de 2025 los ciudadanos italianos necesitan la **ETA**, que se pide en gov.uk o con la app oficial UK ETA: cuesta 20 libras (2026) y vale 2 años, o hasta que caduque el pasaporte. Hace falta el **pasaporte**: el documento de identidad solo se acepta en casos concretos.
-- **Coche:** se alquila en Edimburgo. El carné de conducir italiano es válido sin permiso internacional. Conviene un coche no demasiado grande, por las carreteras de un solo carril.
+- **Documentos:** Escocia forma parte del Reino Unido, fuera de la Unión Europea. Desde el 2 de abril de 2025 los ciudadanos de la UE necesitan la **ETA**, que se pide en gov.uk o con la app oficial UK ETA: cuesta 20 libras (2026) y vale 2 años, o hasta que caduque el pasaporte. Hace falta el **pasaporte**: el documento de identidad solo se acepta en casos concretos.
+- **Coche:** se alquila en Edimburgo. El carné de conducir de un país de la UE es válido sin permiso internacional. Conviene un coche no demasiado grande, por las carreteras de un solo carril.
 - **Conducir por la izquierda:** en las carreteras de un solo carril uno se para en el apartadero (passing place) de su izquierda, o espera delante del de la derecha, y da las gracias con un gesto. En los apartaderos no se aparca. Ovejas y ciervos cruzan de repente.
 - **Alcohol al volante:** en Escocia el límite es de 50 mg por 100 ml de sangre (22 microgramos por 100 ml de aire espirado), frente a 80 mg en Inglaterra. Mi consejo es tolerancia cero: quien conduce no bebe.
 - **Distancias:** sobre el mapa son cortas, pero los tiempos se alargan entre carreteras estrechas, paradas y tiempo. Hay que llenar el depósito cuando se puede.

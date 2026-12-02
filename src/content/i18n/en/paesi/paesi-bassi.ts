@@ -16,13 +16,13 @@ export const paesiBassi: Paese = {
   stileViaggio: ['city', 'art', 'history', 'cycling'],
   scheda: {
     documenti:
-      "The Netherlands is in the European Union and the Schengen area: Italian citizens need only an electronic ID card (CIE) or a passport, with no formalities for tourist stays under three months.",
+      "The Netherlands is in the European Union and the Schengen area: EU citizens need only a national ID card or a passport, with no formalities for tourist stays under three months; UK and US citizens need a passport and can stay up to 90 days in any 180 without a visa.",
     valuta:
-      "Euro (€), like Italy: no currency exchange needed.",
+      "Euro (€): no currency exchange needed if you're coming from the eurozone.",
     pagamenti:
       "On digital payments it's among the most advanced countries in the world, the opposite of many tourist destinations: a great many shops, bars, restaurants and even some small markets accept only card or contactless, and a certain number don't accept cash. It's the most common surprise for anyone arriving thinking \"better to always have a bit of cash\": instead it's best to make sure your card works without problems (Maestro/V PAY are as widespread as Visa/Mastercard) and not to count on cash as a plan B.",
     connettivita:
-      "With an Italian SIM, EU roaming is included in normal rates. 4G/5G coverage is widespread throughout the country, Amsterdam included.",
+      "With an EU SIM, roaming is included in normal rates; from outside the EU, check your operator's rates or buy a local SIM. 4G/5G coverage is widespread throughout the country, Amsterdam included.",
     salute:
       "The European Health Insurance Card (EHIC) is valid. No vaccinations required. Throughout the Netherlands the tap water is drinkable and of good quality.",
     sicurezza:
@@ -31,13 +31,13 @@ export const paesiBassi: Paese = {
       "The center is very easy to get around on foot, but the most natural way to move is the bicycle, with rentals everywhere (€10-15 a day). Alternatively GVB trams, buses and metro cover the city, with timed tickets or the contactless OV-chipkaart (on board you can pay directly with a contactless credit or debit card). You don't need a car: in the center private traffic is discouraged and parking is expensive and scarce.",
     costoVita: "High by European standards: a regular restaurant meal starts at €20-25 per person, a beer at a bar €5-6, a coffee €3-4.",
     lingua: "Dutch. Almost everyone speaks English, and very well, not only in tourism: it's probably the European country where you least need to know even a few words of the local language.",
-    elettricita: "230V, 50Hz, type C and F sockets: Italian two-pin plugs fit without problems, three-pin grounded ones may need an adapter.",
-    fusoOrario: "UTC+1 (CET), the same time zone as Italy all year round, daylight saving time included: no time difference.",
+    elettricita: "230V, 50Hz, type C and F sockets: European two-pin plugs fit without problems, three-pin grounded ones may need an adapter.",
+    fusoOrario: "UTC+1 (CET), UTC+2 in summer: Central European Time, one hour ahead of the UK.",
     clima:
       "Oceanic, mild but unsettled all year: it rains often, even in summer, and the wind (Amsterdam is near the sea) is felt especially on the canals and on a bike. Temperatures are rarely extreme, in either direction, but a rain jacket or a compact umbrella is needed in every season.",
     festivita:
       "April 27, Koningsdag (King's Day), is the biggest city event of the year: Amsterdam dresses in orange, the canals fill with boats and the center becomes one big flea market and street party. The city is beautiful but extremely crowded, and lodging must be booked well in advance. In December, Christmas markets and lights along the canals (Amsterdam Light Festival, from late November to January).",
-    emergenze: "Single European emergency number 112. The Italian Embassy is in The Hague; in Amsterdam there is an Italian Consulate General.",
+    emergenze: "Single European emergency number 112. Foreign embassies are in The Hague; many countries also have a consulate in Amsterdam.",
     primaDiPartire: {
       documento: 'EU citizens: valid passport or national ID card. UK and US: passport issued less than 10 years ago and valid 3 months beyond your departure from Schengen.',
       visto: 'No visa for EU citizens. UK and US: visa-free up to 90 days in any 180, with EES registration (fingerprints and photo) on first entry. ETIAS is not yet in operation.',

@@ -74,7 +74,7 @@ export const indiaRajasthanVaranasiMeta: TripMeta = {
     { titoloGiorno: "Día 19 — De Udaipur a Delhi y salida", tratta: "Udaipur → Delhi, vuelo interno de alrededor de 1 h 30 → vuelo internacional", pernottamento: "Vuelo de regreso (si hace falta, habitación de tránsito en Aerocity)", statoPernottamento: 'consigliato', intensita: 'leggero', costiNoti: "Vuelo Udaipur-Delhi 4.000-8.000 rupias", destinazioneSlug: 'udaipur', immagine: '/images/viaggi/india-rajasthan-varanasi/giorno-17-udaipur.jpg', imageAlt: "El Lake Palace sobre el lago Pichola visto desde la orilla entre las palmeras, bajo un cielo de nubes" },
   ],
   budget: [
-    { etichetta: 'Vuelos intercontinentales', valore: "Italia-Delhi, orientativamente 450-900 € ida y vuelta" },
+    { etichetta: 'Vuelos intercontinentales', valore: "Europa-Delhi (desde Italia), orientativamente 450-900 € ida y vuelta" },
     { etichetta: 'Visado y documentos', valore: "e-Tourist Visa 25 $ (30 días) o 40 $ (un año), más el 2,5-3 % de comisión, que hay que pedir al menos 4 días antes; e-Arrival Card gratuita en las 72 horas previas" },
     { etichetta: 'Vuelo interno', valore: "Udaipur-Delhi 4.000-8.000 rupias si se reserva con tiempo" },
     { etichetta: 'Trenes nocturnos', valore: "Delhi-Benarés y Benarés-Agra en litera con aire acondicionado, orientativamente 1.000-3.000 rupias cada uno según clase, tren y fecha; en 12Go, con un recargo" },

@@ -19,7 +19,7 @@ export const esperienzeUngheria: Esperienza[] = [
     cosaPortare: 'Bañador, chancletas antideslizantes y toalla de playa, para evitar el coste del alquiler; un gorro si se quiere nadar en la piscina deportiva.',
     perChiEAdatta: 'Adecuada para casi todos; en las noches de fin de semana (las llamadas «Sparty», fiestas nocturnas con música y luces) el ambiente cambia por completo y se parece más a una fiesta que a un balneario tradicional: si se busca la experiencia más tranquila, conviene mirar antes el calendario.',
     giudizio: 'da-verificare',
-    alternative: ['Las Termas de Gellért, más pequeñas y de estilo Art Nouveau, para un ambiente distinto (ver la ficha dedicada)'],
+    alternative: ['Las Termas Rudas, en el lado de Buda, con la piscina otomana del siglo XVI (las Termas de Gellért están cerradas por restauración hasta 2028)'],
     tripSlugs: ['budapest-weekend'],
     imageAlt: 'La gran piscina exterior de las Termas de Széchenyi en Budapest, rodeada de los edificios neobarrocos de color amarillo',
     immagine: '/images/ungheria/terme-szechenyi.jpg',

@@ -28,7 +28,7 @@ Es adecuado para quien conduce a gusto muchas horas, para parejas, amigos y fami
 ### Documentos, ESTA y seguro
 - **Pasaporte** electrónico (con microchip), válido al menos hasta la fecha del regreso; 6 meses de margen evitan problemas con las aerolíneas.
 - **ESTA:** solo en el sitio oficial esta.cbp.dhs.gov, al menos 72 horas antes de la salida; desde el 16 de octubre de 2026 cuesta **40,62 $** (unos 35 €) y vale 2 años, o hasta la caducidad del pasaporte. Los sitios que la ofrecen por 80-100 $ son intermediarios. Quien haya estado en Cuba desde el 12 de enero de 2021, o en Irán, Irak, Libia, Siria, Somalia, Sudán, Yemen o Corea del Norte desde el 1 de marzo de 2011, debe pedir un visado.
-- **Carné de conducir:** el italiano es válido para conducir como turista; el **permiso internacional** es aconsejable y algunas empresas de alquiler lo piden.
+- **Carné de conducir:** el europeo es válido para conducir como turista; el **permiso internacional** es aconsejable y algunas empresas de alquiler lo piden.
 - **Seguro médico** con cobertura alta, de hecho obligatorio: un ingreso hospitalario en Estados Unidos cuesta decenas de miles de dólares.
 
 ### Parques nacionales: entradas, suplemento 2026 y reservas
@@ -40,7 +40,7 @@ Es adecuado para quien conduce a gusto muchas horas, para parejas, amigos y fami
 
 ### El alquiler de coche
 - **Recogida y devolución en San Francisco** para evitar el suplemento de solo ida, que entre San Francisco y Los Ángeles puede superar los 300-500 $.
-- **Reservar desde Italia** con seguro completo (cobertura de daños sin franquicia y responsabilidad civil adicional, a menudo llamada SLI o LIS): las tarifas en el mostrador son mucho más caras.
+- **Reservar desde casa** con seguro completo (cobertura de daños sin franquicia y responsabilidad civil adicional, a menudo llamada SLI o LIS): las tarifas en el mostrador son mucho más caras.
 - **Tarjeta de crédito** a nombre del conductor para la fianza; suplementos para conductores menores de 25 años y para el segundo conductor.
 - **Peajes:** el Golden Gate Bridge se paga solo electrónicamente al salir de Marin hacia la ciudad, y la empresa de alquiler carga el peaje con una comisión. Pocas otras carreteras de pago en este itinerario.
 - **Cadenas para nieve:** en la Sierra Nevada, de octubre a abril, pueden ser obligatorias; muchos contratos prohíben su uso, así que en los días de nieve mejor no subir.
@@ -67,7 +67,7 @@ Aterrizamos en **SFO** y fuimos al centro con el metro **BART**, en media hora. 
 
 Por la noche, para el primer contacto con la ciudad, cenamos en **North Beach**, el barrio italiano, o en **Chinatown**, la más antigua de Norteamérica. Las dos zonas están una al lado de la otra: se entra en Chinatown por la **Dragon Gate** de Grant Avenue y en pocos minutos a pie se llega a los cafés y pizzerías de North Beach, con la librería City Lights, ligada a los escritores de la Generación Beat. *El primer día conviene aguantar despierto hasta la noche y cenar pronto: es la forma más rápida de superar el desfase horario.*
 
-**En la práctica:** BART aeropuerto-centro unos 10-12 $, 30 minutos · tarjeta Clipper o app para tranvías, funiculares y autobuses · diferencia horaria: 9 horas menos que en Italia, mejor aguantar despierto hasta la noche.
+**En la práctica:** BART aeropuerto-centro unos 10-12 $, 30 minutos · tarjeta Clipper o app para tranvías, funiculares y autobuses · diferencia horaria: 9 horas menos que en la España peninsular, mejor aguantar despierto hasta la noche.
 
 ### Día 2 — San Francisco: el Golden Gate, el Presidio y Alcatraz
 Por la mañana cruzamos el **Golden Gate Bridge** a pie o en bicicleta de alquiler, saliendo del **Presidio**, hasta **Sausalito** al otro lado, con la vuelta en ferry. El puente mide casi tres kilómetros y a pie se cruza en menos de una hora; en bici el recorrido hasta Sausalito, todo por carriles y carreteras tranquilas, lleva un par de horas con las paradas. Las mejores vistas del puente son desde **Battery Spencer**, en el lado de Marin, y desde la playa de **Baker Beach**. En verano, por la mañana, la niebla puede taparlo entero: las mejores horas son las centrales.

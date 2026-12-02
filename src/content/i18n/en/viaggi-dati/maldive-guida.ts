@@ -55,7 +55,7 @@ export const maldiveGuidaMeta: TripMeta = {
     { titoloGiorno: 'Day 10 — Malé and departure', tratta: 'Hulhumalé → Malé → Velana airport, 10-minute ferry', pernottamento: 'Return flight', statoPernottamento: 'consigliato', intensita: 'leggero', costiNoti: 'Malé-airport ferry $1-2', destinazioneSlug: 'male-hulhumale', immagine: '/images/viaggi/maldive-guida/giorno-10-male-hulhumale.jpg', imageAlt: 'Malé seen from above, with the city packed with buildings and the bridge to the airport island' },
   ],
   budget: [
-    { etichetta: 'Intercontinental flights', valore: 'Italy-Malé roughly €600-1,200 round trip with one layover' },
+    { etichetta: 'Intercontinental flights', valore: 'Europe-Malé roughly €600-1,200 round trip with one layover (fares checked from Italy)' },
     { etichetta: 'Guesthouse on a local island', valore: '$60-150 a night for a double with breakfast, plus taxes' },
     { etichetta: 'Resort', valore: 'from $300-400 a night mid-range, much more at the high end' },
     { etichetta: 'Stay taxes', valore: 'green tax $6 (guesthouses up to 50 rooms) or $12 (resorts) per person per night, 17% TGST, 10% service; departure tax $50 + $50 airport fee, usually in the ticket' },

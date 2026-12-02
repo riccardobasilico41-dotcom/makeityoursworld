@@ -81,7 +81,7 @@ export const en: ContenutoAmazzonia = {
         perChi: 'For those who want a simple base at the triple border and the Tikuna communities along the Amazon River.',
         comeArrivare: 'By plane from Bogotá or by boat from Peru; from Leticia, speedboats to Puerto Nariño in about 2 hours.',
         giorni: '3-5 days',
-        costo: 'agency tours from about 325 EUR; a tourist tax is paid at the airport (amount to be checked)',
+        costo: 'agency tours from about 325 EUR; a small tourist tax is paid in Colombian pesos on arrival in Leticia',
       },
       {
         id: 'manaus',

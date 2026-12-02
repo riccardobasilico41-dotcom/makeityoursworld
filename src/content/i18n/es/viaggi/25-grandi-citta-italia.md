@@ -51,7 +51,7 @@ La entrada tiene una hora fija para el Coliseo, mientras que el Foro y el Palati
 ### Día 3 — El Vaticano y las iglesias
 Por la mañana **Museos Vaticanos y Capilla Sixtina**, con reserva. Luego San Pedro y la cúpula: a la entrada el **código de vestimenta se aplica**, nada de hombros ni rodillas al descubierto.
 
-La tarde la pasamos en las **iglesias**, la parte de Roma que nadie pone en el programa y que es gratis: los tres Caravaggio de San Luigi dei Francesi, los de Santa Maria del Popolo, el Panteón. Se echa un euro en la máquina de la luz y se está diez minutos ante la Vocación de San Mateo con cuatro personas alrededor.
+La tarde la pasamos en las **iglesias**, la parte de Roma que nadie pone en el programa y que es gratis: los tres Caravaggio de San Luigi dei Francesi, los de Santa Maria del Popolo. Se echa un euro en la máquina de la luz y se está diez minutos ante la Vocación de San Mateo con cuatro personas alrededor.
 
 En los Museos Vaticanos conviene reservar la primera entrada de la mañana e ir directo a la **Capilla Sixtina**, que a esa hora aún es llevadera, y luego volver con calma hacia las Estancias de Rafael y la Pinacoteca. De allí a **San Pedro** hay diez minutos a pie; la subida a la cúpula se hace en ascensor hasta la terraza y luego a pie, más de trescientos escalones en el último tramo. *Muchas iglesias del centro cierran a la hora de comer, normalmente entre las 12.30 y las 15: la ruta de la tarde conviene empezarla después.* Por la noche, piazza Navona y las callejuelas alrededor de Campo de' Fiori.
 

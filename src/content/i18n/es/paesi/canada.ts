@@ -13,7 +13,7 @@ export const canada: Paese = {
     'a calcular según la temporada: coche de alquiler y alojamiento son las partidas que más pesan, y a los precios indicados se suman impuestos del 13-15 % y propinas del 15-20 %; la extensión a Churchill cuesta ella sola varios miles de dólares',
   scheda: {
     documenti:
-      'Pasaporte válido durante toda la estancia y eTA (Autorización Electrónica de Viaje) para quien llega en avión: cuesta 7 CAD, vale hasta cinco años o hasta la caducidad del pasaporte y se solicita solo en canada.ca, a ser posible antes de comprar el vuelo. No hace falta para quien entra por tierra desde Estados Unidos. Carné de conducir italiano válido para conducir como turista hasta tres meses en Ontario y hasta seis meses en Quebec; el permiso internacional es útil y se tramita solo en Italia.',
+      'Pasaporte válido durante toda la estancia y eTA (Autorización Electrónica de Viaje) para quien llega en avión: cuesta 7 CAD, vale hasta cinco años o hasta la caducidad del pasaporte y se solicita solo en canada.ca, a ser posible antes de comprar el vuelo. No hace falta para quien entra por tierra desde Estados Unidos. Carné de conducir europeo válido para conducir como turista hasta tres meses en Ontario y hasta seis meses en Quebec; el permiso internacional es útil y se tramita en tu país antes de salir (en España, en la DGT).',
     valuta: 'Dólar canadiense (CAD).',
     pagamenti:
       'Tarjetas aceptadas casi en todas partes, incluso para importes pequeños; para el alquiler del coche hace falta una tarjeta de crédito a nombre del conductor. Los precios indicados casi siempre van sin impuestos: HST del 13 % en Ontario, en torno al 15 % en Quebec. En el restaurante propina del 15-20 %, a menudo propuesta en el terminal.',
@@ -29,12 +29,12 @@ export const canada: Paese = {
       'Alto, similar al norte de Europa, con impuestos y propinas que añadir a casi todas las cuentas; alojamientos más caros en verano, en las semanas del foliage y en Churchill en la temporada de los osos.',
     lingua: 'Inglés en Ontario y Manitoba, francés en Quebec, donde la señalización de tráfico está solo en francés.',
     elettricita: '120 V, 60 Hz, enchufes de tipo A y B: hace falta un adaptador.',
-    fusoOrario: 'Ontario y Quebec 6 horas menos que en Italia, Manitoba 7.',
+    fusoOrario: 'Ontario y Quebec 6 horas menos que en la España peninsular, Manitoba 7.',
     clima:
       'Veranos calurosos y húmedos en Toronto y Montreal, otoños breves y coloridos, inviernos largos y nevados: en Quebec los neumáticos de invierno son obligatorios del 1 de diciembre al 15 de marzo. El barco del Niágara y los cruceros de ballenas navegan de mayo al otoño.',
     festivita:
       'Canada Day el 1 de julio, la fiesta de Quebec el 24 de junio, Thanksgiving canadiense el segundo lunes de octubre: alojamientos llenos y precios más altos.',
-    emergenze: 'Número único 911. Embajada de Italia en Ottawa, Consulados Generales en Toronto y Montreal.',
+    emergenze: 'Número único 911. Las embajadas están en Ottawa, y muchos países tienen consulados en Toronto y Montreal: localiza antes de salir la de tu país.',
     primaDiPartire: {
       documento: 'Pasaporte válido durante toda la estancia.',
       visto: 'Sin visado hasta 6 meses; en avión, también en tránsito, hace falta la eTA: 7 CAD, vale 5 años o hasta que caduque el pasaporte. Por tierra o mar no. EE. UU.: sin eTA.',

@@ -13,8 +13,8 @@ The strongest memory of this trip is the Transfăgărășan. The fall foliage li
 
 ## Scheda pratica
 - **When to go:** cold weather, often rainy or snowy, "perfect for getting into the Transylvania mood," as the official Vade Mecum puts it. The weather can change the itinerary on the fly, especially for the Transfăgărășan (see below).
-- **Documents/visa:** Italian citizens only need an electronic ID card (CIE) or a valid passport, no visa. Romania has been in the Schengen area since 2024, but it is still outside the euro.
-- **Driving license:** the Italian one is valid, with no conversion or international permit.
+- **Documents/visa:** EU citizens only need a national ID card or a valid passport, no visa; UK and US citizens enter visa-free on their passport. Romania has been in the Schengen area since 2024, but it is still outside the euro.
+- **Driving license:** an EU license is valid, with no conversion or international permit; with a non-EU license, check whether you need an International Driving Permit, issued in your home country.
 - **Approximate budget:** a recommended starting budget of €80-90, to keep aside in cash (in lei) from the first days for the organized activities, plus an average personal spend of €120-150 (more if you add the half day at the spa on the last day).
 - **How I got around:** self-drive rental car for the whole trip (pickup and return in Bucharest at Avis, Gran Hotel Bucuresti), Uber/Bolt/taxi for getting around in cities.
 - **Currency:** Romanian leu (RON), approximate exchange rate €1 = 4.98 RON. Cards are accepted in tourist centers, but you need cash in lei for the whole trip: it is better to withdraw 500-700 LEI from a single ATM at the start of the tour.
@@ -98,7 +98,7 @@ The areas are designed for different visitors: the one with water slides and wav
 - The **underground salt mine of Salina Turda**, with the lake you can row on and the games at the bottom.
 - The **Transfăgărășan**, Romania's scenic road par excellence.
 - The UNESCO old town of **Sighișoara**, with the birthplace of Count Dracula.
-- **Less touristy gem:** the Râșnov Fortress in Brașov, much less crowded than Bran Castle and just as beautiful, with a more "epic" than "vampiric" atmosphere.
+- **Less touristy gem:** the Râșnov Fortress, 15 km from Brașov, much less crowded than Bran Castle and just as beautiful, with a more "epic" than "vampiric" atmosphere.
 
 ## Dove abbiamo dormito
 **Bucharest, arrival — Hotel Duke Romana** *(Piața Romană area)*

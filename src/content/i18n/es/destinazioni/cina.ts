@@ -353,7 +353,7 @@ export const destinazioniCina: Destinazione[] = [
       },
       {
         domanda: "¿Hace falta visado para China?",
-        risposta: "Para los italianos no: la entrada es sin visado hasta 30 días, en un régimen de exención prorrogado hasta el 31 de diciembre de 2026. Hace falta un pasaporte con al menos seis meses de validez.",
+        risposta: "Para los italianos no: la entrada es sin visado hasta 30 días, en un régimen de exención prorrogado hasta el 31 de diciembre de 2026 (si viajas a partir de 2027, compruébalo de nuevo). Hace falta un pasaporte con al menos seis meses de validez.",
       },
       {
         domanda: "¿Cómo se paga en Pekín?",

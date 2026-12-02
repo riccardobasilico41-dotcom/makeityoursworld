@@ -17,13 +17,13 @@ The rest of the city, though, is anything but only memory: Museum Island with th
 
 ## Scheda pratica
 - **When to go:** **May-September** for mild weather and long days, with **June-August** the hottest and most crowded period. **April and October** are still manageable, with fewer crowds. **November-March** is cold, often near or below freezing from December to February, but **December** brings the Christmas markets scattered over dozens of spots in the city.
-- **Currency:** **euro**, as in Italy. Unlike Poland and Hungary, there's nothing to convert here.
+- **Currency:** **euro**. Unlike Poland and Hungary, there's nothing to convert here.
 - **Cash:** despite the image of a digitalized country, in Germany (Berlin included) **cash is still more common than elsewhere in Europe**: some bars, restaurants and small shops don't accept cards or accept them only above a minimum amount. Best to always carry some cash.
 - **Sundays:** the **Ladenschlussgesetz**, the German opening-hours law, keeps **almost all shops closed on Sundays** throughout Germany (restaurants, bars and pharmacies stay open). Factor it into the plan, especially if you're thinking of shopping or running errands.
 - **Getting around the city:** the **BVG** network of U-Bahn, S-Bahn, trams and buses, among the most efficient in Europe. At stations without turnstiles the ticket must be **validated before boarding**: plainclothes inspections are frequent and fines steep. Unlike more compact cities, here you **need public transport** even just to go from one neighborhood to another.
 - **From the airport to the centre:** **Berlin Brandenburg (BER)**. · **FEX Airport Express** and regional trains to Hauptbahnhof in about 30 minutes · **S-Bahn** S9 and S45, slower (about 45-50 minutes) but with more stops in the city · all of them need an **ABC** ticket, about €5 in 2026, from the station machines or the BVG app: an AB ticket is not enough, and anyone caught pays a €60 fine · on weekend nights the S-Bahn runs non-stop, on other nights there are night buses · **taxi** about €50-70 to the centre; Uber and Bolt work.
 - **The Reichstag:** the climb to the dome is **free** but requires a **mandatory online reservation**, with slots that in high season sell out days or weeks ahead, plus a security check at the entrance.
-- **The Pergamonmuseum:** the north wing, with the Pergamon Altar Hall, has been **closed since 2023 for renovation** and reopening is not expected soon. Other sections remain open, including the Ishtar Gate. It's worth checking the official website before including it in the plan.
+- **The Pergamonmuseum:** has been **fully closed since October 2023 for renovation**. The north wing, with the Pergamon Altar, reopens on 4 June 2027; the Ishtar Gate, in the south wing, around 2037. Meanwhile, opposite the island, Pergamonmuseum. Das Panorama shows the great panorama of ancient Pergamon.
 - **Checkpoint Charlie:** the actors dressed as soldiers who offer to pose for a photo **ask for payment afterward**, even if they don't say so up front.
 - **Food:** the **currywurst**, born in Berlin after the war; the **döner kebab**, which arrived with Turkish immigration and became the city's signature dish; markets like the **Markthalle Neun** in Kreuzberg for international street food.
 
@@ -52,13 +52,13 @@ After a day like that, the evening should be left empty.
 **In practice:** the outdoor area on Bernauer Straße is free and always open, the visitor center is closed on Mondays (S-Bahn Nordbahnhof) · the Topography of Terror is free and open every day · Checkpoint Charlie is on the U6, Kochstraße stop · a BVG day ticket makes sense, because the three sites are far apart.
 
 ### Day 3 — Museum Island and East Berlin
-The morning and early afternoon were for **Museum Island** (Museumsinsel), a UNESCO World Heritage Site since 1999: the **Pergamonmuseum** (it's worth checking beforehand which rooms are open, given the ongoing works), the **Neues Museum** with the bust of **Nefertiti** and the **Altes Museum** with its classical art collections. It's best to arrive at opening time with a time slot booked online, especially for the Neues Museum: Nefertiti's room is the most crowded on the island and early in the morning you can see it without the crush. If you want several museums on the same day, the combined island ticket costs less.
+The morning and early afternoon were for **Museum Island** (Museumsinsel), a UNESCO World Heritage Site since 1999: the **Pergamonmuseum** (now closed for works until 2027: Pergamonmuseum. Das Panorama, opposite the island, stands in for it), the **Neues Museum** with the bust of **Nefertiti** and the **Altes Museum** with its classical art collections. It's best to arrive at opening time with a time slot booked online, especially for the Neues Museum: Nefertiti's room is the most crowded on the island and early in the morning you can see it without the crush. If you want several museums on the same day, the combined island ticket costs less.
 
 In the afternoon we moved toward **Alexanderplatz** and the neighborhood around it, heart of former East Berlin: the **Fernsehturm** (TV Tower), visible from much of the city, and the **Nikolaiviertel**, the small quarter rebuilt around the oldest church in Berlin. If you like, the **DDR Museum**, dedicated to everyday life in East Germany, is a few steps away. For the Fernsehturm it's better to buy a timed ticket online: the viewing platform is at about 200 meters and toward sunset the line gets long.
 
 You eat dinner around Alexanderplatz or on the way back toward Mitte.
 
-**In practice:** island museums on a single or combined ticket, ideally with a booked time slot · U5 Museumsinsel or S-Bahn Hackescher Markt · Pergamonmuseum: check on the State Museums website which rooms are open · Fernsehturm with a timed ticket from the official website · the DDR Museum is on the Spree, opposite the Cathedral.
+**In practice:** island museums on a single or combined ticket, ideally with a booked time slot · U5 Museumsinsel or S-Bahn Hackescher Markt · Pergamonmuseum closed until 2027, the Panorama opposite the island instead · Fernsehturm with a timed ticket from the official website · the DDR Museum is on the Spree, opposite the Cathedral.
 
 ### Day 4 — Kreuzberg and Friedrichshain
 On the last day we left the old town for the eastern neighborhoods, grown after reunification in the spaces left free by the fall of the Wall. In the morning we were at the **East Side Gallery**: 1.3 km of the Wall still standing along the Spree in Friedrichshain, painted in 1990 by more than a hundred artists. Among the murals is the "Fraternal Kiss" between Brezhnev and Honecker.
@@ -91,7 +91,7 @@ In the evening there's time for a nod to the nightlife scene that made Berlin on
 
 ## Practical tips / mistakes not to repeat
 - **Book the Reichstag online** days or weeks ahead in high season.
-- **Check which Pergamonmuseum rooms are open** before building the plan around Museum Island.
+- **Don't build the plan around the Pergamonmuseum**: it is closed until 2027 (the wing with the Ishtar Gate until around 2037).
 - **Don't get photographed for free at Checkpoint Charlie**: the payment comes afterward.
 - **Always carry some cash**: not all places accept cards.
 - **Remember Sunday**: almost all shops are closed by law.

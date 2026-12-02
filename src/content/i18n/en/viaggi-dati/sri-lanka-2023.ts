@@ -178,7 +178,7 @@ export const sriLanka2023Meta: TripMeta = {
     { etichetta: 'Flights', valore: undefined },
     { etichetta: 'Common fund at departure', valore: '€250 a head' },
     { etichetta: 'Spending during the trip (food, drinks, souvenirs, massages)', valore: '€200 a head' },
-    { etichetta: 'ETA visa', valore: '~€70 per person' },
+    { etichetta: 'ETA visa', valore: 'free for many EU nationalities since 25 May 2026 (about €70 at the time of the trip)' },
     { etichetta: 'Total', valore: undefined },
   ],
 }

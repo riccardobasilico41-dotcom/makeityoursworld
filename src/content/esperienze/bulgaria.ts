@@ -57,7 +57,7 @@ export const esperienzeBulgaria: Esperienza[] = [
     percheFarla: 'È stato il colpo di scena del viaggio, in contrasto totale con le giornate sulla neve appena passate.',
     durata: '2-3 ore',
     periodo: 'tutto l\'anno, lungo il tragitto di rientro verso Sofia',
-    costo: 'ingresso al complesso e alla chiesa gratuito; Museo di Storia Ecclesiastica circa 8 BGN (4 €)',
+    costo: 'ingresso al complesso e alla chiesa gratuito; Museo di Storia Ecclesiastica circa 4 €',
     comePrenotare: 'non serve prenotare',
     cosaPortare: 'vestiti che coprano spalle e ginocchia',
     perChiEAdatta: 'chiunque',

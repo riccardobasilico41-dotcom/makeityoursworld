@@ -56,7 +56,7 @@ In Italia la stagione dello sci parte a dicembre e dura fino a inizio aprile. Il
 
 - **Bali e Giava:** è la stagione del monsone, con piogge forti, e a Natale e Capodanno Bali è comunque piena.
 - **Borneo:** piogge frequenti e fiume alto sul Kinabatangan.
-- **Islanda:** notte polare con 4-5 ore di luce e strade del nord a rischio.
+- **Islanda:** giornate cortissime, con 4-5 ore di luce, e strade del nord a rischio.
 - **Perù e Ande:** a Cusco comincia la stagione delle piogge forti, che dura fino a marzo.
 
 ## Domande frequenti
@@ -74,7 +74,7 @@ Sì: in Lapponia svedese il cielo è spesso secco e la notte lunghissima. A Trom
 Sulle Alpi la stagione parte a dicembre; a Hokkaido le stazioni aprono tra fine novembre e inizio dicembre, con la neve migliore dalla seconda metà del mese.
 
 **Quali mete evitare a dicembre?**
-Bali e Giava per il monsone, il Borneo, l'Islanda per la notte polare e le Ande del Perù per le piogge.`,
+Bali e Giava per il monsone, il Borneo, l'Islanda per le giornate di poche ore e le Ande del Perù per le piogge.`,
     },
     en: {
       titolo: 'Where to travel in December: tropics, deserts, snow',
@@ -121,7 +121,7 @@ In Italy the ski season starts in December and runs until early April. The [Dolo
 
 - **Bali and Java:** it is monsoon season, with heavy rain, and Bali is packed at Christmas and New Year anyway.
 - **Borneo:** frequent rain and high water on the Kinabatangan river.
-- **Iceland:** polar night with 4-5 hours of daylight and risky roads in the north.
+- **Iceland:** very short days, with 4-5 hours of daylight, and risky roads in the north.
 - **Peru and the Andes:** the heavy rainy season starts in Cusco and lasts until March.
 
 ## Frequently asked questions
@@ -139,7 +139,7 @@ Yes: in Swedish Lapland skies are often dry and nights very long. In Tromsø it 
 In the Alps the season starts in December; in Hokkaido resorts open between late November and early December, with the best snow from the second half of the month.
 
 **Which destinations should I avoid in December?**
-Bali and Java because of the monsoon, Borneo, Iceland because of the polar night and the Peruvian Andes because of the rain.`,
+Bali and Java because of the monsoon, Borneo, Iceland because of the very short days and the Peruvian Andes because of the rain.`,
     },
     es: {
       titolo: 'Dónde viajar en diciembre: trópico, desiertos y nieve',
@@ -186,7 +186,7 @@ En Italia la temporada de esquí empieza en diciembre y dura hasta principios de
 
 - **Bali y Java:** es la época del monzón, con lluvias fuertes, y en Navidad y Año Nuevo Bali está llena de todos modos.
 - **Borneo:** lluvias frecuentes y el río Kinabatangan crecido.
-- **Islandia:** noche polar con 4-5 horas de luz y carreteras del norte con riesgo.
+- **Islandia:** días cortísimos, con 4-5 horas de luz, y carreteras del norte con riesgo.
 - **Perú y los Andes:** en Cusco empieza la temporada de lluvias fuertes, que dura hasta marzo.
 
 ## Preguntas frecuentes
@@ -204,7 +204,7 @@ Sí: en la Laponia sueca el cielo suele ser seco y la noche larguísima. En Trom
 En los Alpes la temporada empieza en diciembre; en Hokkaido las estaciones abren entre finales de noviembre y principios de diciembre, con la mejor nieve desde la segunda mitad del mes.
 
 **¿Qué destinos evitar en diciembre?**
-Bali y Java por el monzón, Borneo, Islandia por la noche polar y los Andes peruanos por las lluvias.`,
+Bali y Java por el monzón, Borneo, Islandia por los días de pocas horas y los Andes peruanos por las lluvias.`,
     },
   },
 }

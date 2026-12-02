@@ -17,11 +17,11 @@ El coche solo hace falta tres días. En la ciudad sería un estorbo, entre el tr
 
 ## Scheda pratica
 - **Cuándo ir:** Finales de la primavera o principios del otoño, con días largos y menos gente que en agosto
-- **Documentos:** el Reino Unido no forma parte de la Unión Europea. Desde el 2 de abril de 2025 los ciudadanos italianos necesitan la **ETA**, la autorización electrónica de viaje: se pide en gov.uk o con la app oficial UK ETA, cuesta 20 libras (2026) y vale 2 años, o hasta que caduque el pasaporte. Hace falta el **pasaporte**: el documento de identidad solo se acepta en casos concretos.
+- **Documentos:** el Reino Unido no forma parte de la Unión Europea. Desde el 2 de abril de 2025 los ciudadanos de la UE necesitan la **ETA**, la autorización electrónica de viaje: se pide en gov.uk o con la app oficial UK ETA, cuesta 20 libras (2026) y vale 2 años, o hasta que caduque el pasaporte. Hace falta el **pasaporte**: el documento de identidad solo se acepta en casos concretos.
 - **Moneda y pagos:** libra esterlina. Las tarjetas y el contactless funcionan casi en todas partes.
 - **Moverse por Londres:** metro y autobús pagando con la tarjeta contactless o con la Oyster, siempre la misma tarjeta, que tiene un tope de gasto diario.
 - **Trenes:** desde Londres Paddington salen los trenes a Oxford, a la línea de los Cotswolds hasta Moreton-in-Marsh y a Bath. Horarios y precios hay que comprobarlos en nationalrail.co.uk.
-- **Conducción:** se conduce por la izquierda. El carné de conducir italiano es válido sin permiso internacional. En Inglaterra el límite de alcohol es de 80 mg por 100 ml de sangre, pero mi consejo es uno solo: quien conduce no bebe. *Mi recuerdo: conducir por la izquierda para mí está bien, pero hay que entrenarse, digamos. Y en el campo, de vez en cuando, las carreteras pueden ser estrechas.*
+- **Conducción:** se conduce por la izquierda. El carné de conducir de un país de la UE es válido sin permiso internacional. En Inglaterra el límite de alcohol es de 80 mg por 100 ml de sangre, pero mi consejo es uno solo: quien conduce no bebe. *Mi recuerdo: conducir por la izquierda para mí está bien, pero hay que entrenarse, digamos. Y en el campo, de vez en cuando, las carreteras pueden ser estrechas.*
 - **Coche en Londres:** mejor no. En la zona central se paga la Congestion Charge, 18 libras al día (2026), más la ULEZ para los vehículos más contaminantes.
 - **Salud:** la TSE cubre la atención necesaria en el servicio público NHS; sigue siendo recomendable un seguro de viaje.
 - **Enchufes:** tipo G, con tres clavijas rectangulares. Hace falta un adaptador.
@@ -103,7 +103,7 @@ Después se sube al **Circus** y al **Royal Crescent**, los edificios georgianos
 - **Nada de coche en Londres.** Se recoge en Oxford y se devuelve en Bath.
 - **Pagar el metro con la tarjeta contactless.** Cuesta menos que los billetes sencillos.
 - **Llegar a Bibury y a Bourton antes de las 9.** A mediodía llegan los autocares.
-- **Mirar primero a la derecha al cruzar.** El tráfico llega del lado contrario que en Italia.
+- **Mirar primero a la derecha al cruzar.** El tráfico llega del lado contrario que en el resto de Europa.
 - **Quien conduce no bebe.** Ni siquiera una pinta en el pub del pueblo.
 
 ## Chiusura personale

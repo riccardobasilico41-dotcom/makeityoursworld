@@ -42,7 +42,7 @@ Poi il **Battistero**, l'edificio più antico della piazza. Dentro, la cupola è
 
 Il **Campanile di Giotto** solo se le gambe reggono una seconda salita: sono 414 scalini, la scala è più comoda di quella della cupola, e **il vantaggio è che da lì si vede la cupola**, cosa che dalla cupola ovviamente non si può fare.
 
-Nel pomeriggio siamo andati al **Museo dell'Opera del Duomo**, la parte che quasi tutti tagliano, ed è un errore. Ci sono **le Porte del Paradiso originali**, la **Maddalena** lignea di Donatello e la **Pietà Bandini**, l'ultima scultura di Michelangelo, incompiuta, che lui stesso prese a martellate e in cui probabilmente si è ritratto nel Nicodemo. C'è anche la ricostruzione a grandezza naturale della facciata medievale del Duomo, mai finita e poi demolita.
+Nel pomeriggio siamo andati al **Museo dell'Opera del Duomo**, la parte che quasi tutti tagliano, ed è un errore. Ci sono **le Porte del Paradiso originali**, la **Maddalena** lignea di Donatello e la **Pietà Bandini**, una delle ultime sculture di Michelangelo, incompiuta, che lui stesso prese a martellate e in cui probabilmente si è ritratto nel Nicodemo. C'è anche la ricostruzione a grandezza naturale della facciata medievale del Duomo, mai finita e poi demolita.
 
 Abbiamo chiuso la giornata in **Piazza della Signoria** e nella **Loggia dei Lanzi**, un museo di scultura all'aperto, gratuito e sempre aperto, con il **Perseo** di Cellini e il **Ratto delle Sabine** del Giambologna. Il David in piazza è una copia.
 

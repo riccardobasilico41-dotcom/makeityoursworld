@@ -623,7 +623,7 @@ export const destinazioniPeru: Destinazione[] = [
             nome: "Tren desde Ollantaytambo o Cusco",
             sintesi:
               "La vía clásica: tren PeruRail o IncaRail hasta Aguas Calientes, luego autobús lanzadera hasta la entrada. Las salidas desde Ollantaytambo son más numerosas y más económicas que las de Cusco/Poroy.",
-            costo: "tren 70-500 $ ida y vuelta según la clase (Expedition/Voyager las económicas, Vistadome panorámico, Hiram Bingham de lujo), más 24 $ de autobús lanzadera I/V y la entrada al sitio (152 soles para extranjeros adultos en los circuitos sin montaña, 2026)",
+            costo: "tren 70-500 $ por trayecto según la clase (Expedition/Voyager las económicas, Vistadome panorámico, Hiram Bingham de lujo), más 24 $ de autobús lanzadera I/V y la entrada al sitio (152 soles para extranjeros adultos en los circuitos sin montaña, 2026)",
             durata: "1 día desde Ollantaytambo, mejor 2 con noche en Aguas Calientes",
             pro: [
               "No requiere preparación física, apto para todos",
@@ -732,7 +732,7 @@ export const destinazioniPeru: Destinazione[] = [
       "Aguas Calientes (Machu Picchu Pueblo) es la única base que permite entrar en el primer turno sin depender del primer tren del día; como alternativa Ollantaytambo o el Valle Sagrado para una visita en el día.",
     doveMangiare:
       "Aguas Calientes vive del turismo y los precios lo demuestran: los restaurantes de la calle principal son caros y mediocres, mejor bajar hacia el mercado para comer a una fracción del precio. Conviene de todos modos llevarse agua y algo de comer para la visita, porque dentro del sitio no se puede consumir comida.",
-    comeArrivare: "No hay carretera que llegue a Machu Picchu: se va a Aguas Calientes en tren PeruRail o IncaRail desde Ollantaytambo (1 h 30 aprox. junto al Urubamba) o desde Cusco/Poroy, o a pie por el Camino Inca, el Salkantay o la vía de Hidroeléctrica (véase la comparación de arriba). El tren cuesta 70-500 $ ida y vuelta según la clase y en temporada alta se agota con semanas de antelación. Del pueblo a la entrada del sitio hay bus lanzadera, unos 25 minutos y 24 $ ida y vuelta, o 1 h 30-2 h a pie por una escalinata en el bosque.",
+    comeArrivare: "No hay carretera que llegue a Machu Picchu: se va a Aguas Calientes en tren PeruRail o IncaRail desde Ollantaytambo (1 h 30 aprox. junto al Urubamba) o desde Cusco/Poroy, o a pie por el Camino Inca, el Salkantay o la vía de Hidroeléctrica (véase la comparación de arriba). El tren cuesta 70-500 $ por trayecto según la clase y en temporada alta se agota con semanas de antelación. Del pueblo a la entrada del sitio hay bus lanzadera, unos 25 minutos y 24 $ ida y vuelta, o 1 h 30-2 h a pie por una escalinata en el bosque.",
     comeSpostarsi:
       "De Aguas Calientes a la entrada del sitio: autobús lanzadera Consettur, unos 25 minutos y 24 $ ida y vuelta, o 1 h 30-2 h a pie cuesta arriba. Dentro del sitio se circula solo por el circuito asignado.",
     periodoMigliore:

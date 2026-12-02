@@ -353,7 +353,7 @@ export const destinazioniCina: Destinazione[] = [
       },
       {
         domanda: "Do you need a visa for China?",
-        risposta: "Not for Italians: entry is visa-free for up to 30 days, under an exemption extended until 31 December 2026. You need a passport with at least six months' validity.",
+        risposta: "Not for Italians: entry is visa-free for up to 30 days, under an exemption extended until 31 December 2026 (if you travel from 2027 on, check again). You need a passport with at least six months' validity.",
       },
       {
         domanda: "How do you pay in Beijing?",

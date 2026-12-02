@@ -16,7 +16,7 @@ export const arabiaSaudita: Paese = {
   stileViaggio: ['archeologia', 'deserto', 'montagna', 'paese in trasformazione'],
   scheda: {
     documenti:
-      "Passport with at least 6 months of remaining validity. Italian citizens apply for the **electronic tourist visa** on the official portal visa.visitsaudi.com: it costs about 535 riyals (around €130, with the mandatory health insurance included), usually arrives within a few hours or days, and is valid for **one year with multiple entries**, with stays of up to 90 days each. There is also a free route: the **stopover visa** for those flying with Saudia or flynas, valid for 4 days and tied to the purchase of the ticket. It is covered in detail in the comparison of Gulf stopover programs.",
+      "Passport with at least 6 months of remaining validity. Citizens of the EU, the UK, the US and many other countries apply for the **electronic tourist visa** on the official portal visa.visitsaudi.com: it costs about 535 riyals (around €130, with the mandatory health insurance included), usually arrives within a few hours or days, and is valid for **one year with multiple entries**, with stays of up to 90 days each. There is also a free route: the **stopover visa** for those flying with Saudia or flynas, valid for 4 days and tied to the purchase of the ticket. It is covered in detail in the comparison of Gulf stopover programs.",
     valuta: 'Saudi riyal (SAR), pegged to the US dollar.',
     pagamenti:
       "The country has gone digital fast: in cities, cards and contactless work everywhere, even in taxis and in many small shops. Cash is needed in the souqs and in the villages of the interior. ATMs are widespread and accept foreign cards without problems.",
@@ -33,12 +33,12 @@ export const arabiaSaudita: Paese = {
     lingua:
       "Arabic. In cities, hotels and tourist sites English is widely spoken, much more than you'd expect, but in the interior and in villages it drops off quickly. A translation app on your phone and a few words of Arabic help a lot.",
     elettricita: '230V, British three-pin type G sockets, like the rest of the Gulf.',
-    fusoOrario: 'UTC+3: 1 hour ahead of Italy during daylight saving time, 2 in winter.',
+    fusoOrario: 'UTC+3: 1 hour ahead of Central European Time in summer, 2 in winter.',
     clima:
       "Three countries in one. The desert interior has mild winters with cold nights and summers above 50 degrees (122°F). The Red Sea coast, at Jeddah, is hot and very humid almost all year. The Asir mountains, around Abha, rise above 2,000 meters (6,600 ft): cool climate, fog, summer rain and terraced fields. It is the part of the country that defies every expectation.",
     festivita:
       "Here **Ramadan** is stricter than in the rest of the Gulf: during the day almost everything closes, eating and drinking in public in daylight is forbidden for everyone, including non-Muslims, and life shifts to the night. On **Eid al-Fitr** and **Eid al-Adha** the country comes to a halt and transport is stormed. During the Hajj huge crowds move toward the west of the country and prices go up. National Day is September 23, Founding Day is February 22.",
-    emergenze: 'Police 999, ambulance 997, fire brigade 998; in the main cities the single number 911 is also active. The Italian Embassy is in Riyadh, and there is a Consulate General in Jeddah.',
+    emergenze: 'Police 999, ambulance 997, fire brigade 998; in the main cities the single number 911 is also active. Most embassies are in Riyadh, and several countries also have a consulate in Jeddah.',
     primaDiPartire: {
       documento: 'Passport valid for at least 6 months from arrival.',
       visto: 'Tourist e-visa at visa.visitsaudi.com, health insurance included: valid one year, up to 90 days in total. UK citizens can also use the ETA or the electronic visa waiver.',

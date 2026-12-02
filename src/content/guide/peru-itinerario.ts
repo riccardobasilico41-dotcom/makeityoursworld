@@ -321,7 +321,7 @@ export const guidaPeru: Guida = {
       ],
       mangiare: [],
       dormire: 'Una notte ad Aguas Calientes, l\'unica base che permette di entrare al primo turno senza dipendere dal primo treno. Nome non annotato.',
-      costiNoti: ['Treno: 70-500 dollari andata e ritorno secondo la classe (dati del sito)'],
+      costiNoti: ['Treno: 70-500 dollari a tratta secondo la classe (dati del sito)'],
     },
     {
       numero: 9,

@@ -27,7 +27,7 @@ El sur de India es casi otro país. Se hablan otras lenguas, se come sobre hojas
 - **Ropa:** hombros y rodillas cubiertos en templos y mezquitas; los dhotis y los pañuelos se compran por pocas rupias allí mismo. En las playas de los pueblos, nada de biquini fuera de las zonas turísticas.
 - **Conectividad:** SIM de Airtel o Jio a la llegada a Delhi; buena cobertura, débil en algunos valles de Munnar.
 - **Electricidad:** 230 V, enchufes C, D y M. Se recomienda un adaptador universal.
-- **Huso horario:** UTC+5:30, 3 horas y media por delante de Italia con el horario de verano, 4 y media en invierno.
+- **Huso horario:** UTC+5:30, 3 horas y media por delante de la España peninsular con el horario de verano, 4 y media en invierno.
 
 ## Itinerario giorno per giorno
 

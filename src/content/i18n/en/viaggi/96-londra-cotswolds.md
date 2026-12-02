@@ -17,11 +17,11 @@ You only need the car for three days. In the city it would be a burden, between 
 
 ## Scheda pratica
 - **When to go:** Late spring or early autumn, with long days and fewer crowds than in August
-- **Documents:** the United Kingdom is not in the European Union. Since April 2, 2025, Italian citizens need an **ETA**, the electronic travel authorisation: you apply on gov.uk or with the official UK ETA app, it costs £20 (2026) and is valid for 2 years, or until your passport expires. You need a **passport**: the ID card is accepted only in special cases.
+- **Documents:** the United Kingdom is not in the European Union. Since April 2, 2025, EU citizens need an **ETA** (US citizens since January 2025), the electronic travel authorisation: you apply on gov.uk or with the official UK ETA app, it costs £20 (2026) and is valid for 2 years, or until your passport expires. You need a **passport**: the ID card is accepted only in special cases.
 - **Currency and payments:** pound sterling. Cards and contactless work almost everywhere.
 - **Getting around London:** Tube and buses, paying with a contactless card or an Oyster card, always the same card, which has a daily spending cap.
 - **Trains:** trains leave London Paddington for Oxford, for the Cotswolds line to Moreton-in-Marsh and for Bath. Check times and prices on nationalrail.co.uk.
-- **Driving:** you drive on the left. The Italian driving licence is valid with no international permit. In England the alcohol limit is 80 mg per 100 ml of blood, but my advice is simple: whoever drives doesn't drink. *My memory: driving on the left is fine for me, but it takes some practice, let's say. And in the countryside the roads can get narrow now and then.*
+- **Driving:** you drive on the left. EU and US driving licences are valid for visitors with no international permit. In England the alcohol limit is 80 mg per 100 ml of blood, but my advice is simple: whoever drives doesn't drink. *My memory: driving on the left is fine for me, but it takes some practice, let's say. And in the countryside the roads can get narrow now and then.*
 - **A car in London:** better not. In the central zone you pay the Congestion Charge, £18 a day (2026), plus the ULEZ for the most polluting vehicles.
 - **Health:** the EHIC covers necessary treatment in the public NHS service; travel insurance is still recommended.
 - **Sockets:** type G, with three rectangular pins. You need an adapter.
@@ -103,7 +103,7 @@ Then you walk up to the **Circus** and the **Royal Crescent**, the eighteenth-ce
 - **No car in London.** Pick it up in Oxford and return it in Bath.
 - **Pay for the Tube with a contactless card.** It costs less than single tickets.
 - **Reach Bibury and Bourton before 9.** The coaches arrive in the middle of the day.
-- **Look right first when crossing.** Traffic comes from the opposite side compared with Italy.
+- **Look right first when crossing.** Traffic comes from the opposite side compared with continental Europe and the US.
 - **Whoever drives doesn't drink.** Not even a pint at the village pub.
 
 ## Chiusura personale

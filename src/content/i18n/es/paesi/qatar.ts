@@ -6,7 +6,7 @@ export const qatar: Paese = {
   continente: 'Medio Oriente',
   titolo: 'Catar: la escala que cuesta catorce dólares',
   descrizione:
-    "Una península más pequeña que los Abruzos con uno de los programas de escala más baratos del mundo: Qatar Airways ofrece hoteles de cuatro y cinco estrellas en Doha a cifras que en otros sitios no cubren ni el desayuno. En quince años Doha ha pasado de ser una escala anónima a la ciudad del museo de Jean Nouvel, del de I. M. Pei y de un zoco restaurado que, a diferencia de muchos de la región, sigue funcionando como mercado.",
+    "Una península poco más grande que Asturias con uno de los programas de escala más baratos del mundo: Qatar Airways ofrece hoteles de cuatro y cinco estrellas en Doha a cifras que en otros sitios no cubren ni el desayuno. En quince años Doha ha pasado de ser una escala anónima a la ciudad del museo de Jean Nouvel, del de I. M. Pei y de un zoco restaurado que, a diferencia de muchos de la región, sigue funcionando como mercado.",
   periodoMigliore:
     "de noviembre a marzo. El verano catarí es de los más duros del planeta: se superan los 45 grados, con una humedad costera que hace imposible estar fuera, y en algunos barrios hasta las aceras están climatizadas.",
   durataConsigliata:
@@ -16,7 +16,7 @@ export const qatar: Paese = {
   stileViaggio: ['stopover', 'musei', 'architettura', 'deserto'],
   scheda: {
     documenti:
-      "Pasaporte con al menos 6 meses de validez restante. A los ciudadanos italianos se les concede el visado gratis a la llegada al aeropuerto de Doha, con billete de vuelta confirmado: por lo general vale 30 días, ampliables hasta 90 pagando el seguro médico. No hace falta ningún trámite antes de partir, y por eso el programa de escala funciona sin complicaciones.",
+      "Pasaporte con al menos 6 meses de validez restante. A los ciudadanos de la UE se les concede el visado gratis a la llegada al aeropuerto de Doha, con billete de vuelta confirmado: por lo general vale 30 días, ampliables hasta 90 pagando el seguro médico. No hace falta ningún trámite antes de partir, y por eso el programa de escala funciona sin complicaciones.",
     valuta: "Riyal catarí (QAR), vinculado al dólar estadounidense.",
     pagamenti: "Se aceptan tarjetas en todas partes. El efectivo solo hace falta para los taxis más viejos y en el zoco, donde pagar en efectivo ayuda a regatear.",
     connettivita:
@@ -30,12 +30,12 @@ export const qatar: Paese = {
       "Alto para los alojamientos fuera del programa de escala y para el alcohol, que se encuentra casi solo en los hoteles y está muy gravado. El transporte, los museos y la comida de barrio cuestan poco. El zoco Waqif tiene restaurantes para todos los bolsillos.",
     lingua: "El árabe es la lengua oficial, pero en la práctica se habla inglés: como en los Emiratos, los cataríes son una minoría en su propio país y la mayoría de los residentes son extranjeros.",
     elettricita: "240 V, enchufes de tipo G británicos de tres polos: el mismo adaptador que en los Emiratos.",
-    fusoOrario: "UTC+3: 1 hora más que en Italia con el horario de verano, 2 en invierno.",
+    fusoOrario: "UTC+3: 1 hora más que en la España peninsular con el horario de verano, 2 en invierno.",
     clima:
       "Desértico y costero. De noviembre a marzo es la temporada buena, con 20-28 grados; en abril la temperatura empieza a subir, y entre junio y septiembre se superan los 45 con una humedad altísima. En primavera puede haber tormentas de arena. Llueve poquísimo, y casi solo en invierno.",
     festivita:
       "Durante el **Ramadán** valen las mismas reglas que en los Emiratos, aplicadas por lo general de forma más estricta: muchos restaurantes cerrados de día, mejor no comer ni beber en público a la luz del sol, y la vida que se traslada toda a la noche. La Fiesta Nacional es el 18 de diciembre.",
-    emergenze: "Número único de emergencias 999. La Embajada de Italia está en Doha.",
+    emergenze: "Número único de emergencias 999. La mayoría de las embajadas están en Doha: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez a la entrada.',
       visto: 'Visado turístico gratuito a la llegada a Doha con billete de vuelta confirmado: 30 días, prorrogables hasta 90 pagando el seguro médico.',

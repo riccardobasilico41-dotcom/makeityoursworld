@@ -79,7 +79,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "A Florida itinerary for 10 days, almost 1,800 km from the Keys to Orlando: Key West, Everglades, theme parks, Cape Canaveral. With the 270€ shared kitty.",
     socialTitle: "1,800 km from the Keys to Orlando: Florida in 10 days and 7 mistakes to avoid",
     editorialHook:
-      "The \"toll by plate\" lanes on the highway are for SunPass holders: in a rental car, avoid them.",
+      "Florida tolls are cashless: in a rental car the rental company bills them, fee included.",
     editorialHookType: 'mistakes',
   },
   'transilvania-express': {

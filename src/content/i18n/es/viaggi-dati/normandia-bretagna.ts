@@ -24,7 +24,7 @@ export const normandiaBretagnaMeta: TripMeta = {
     'El tiempo sigue siendo una variable en cada mes: se lleva siempre el chubasquero',
     'La bahía del Mont-Saint-Michel no se cruza solo por las arenas movedizas',
     'Las distancias en Bretaña son más largas de lo que sugiere el mapa',
-    'El museo del Tapiz de Bayeux está afectado por una larga obra de reforma',
+    'El Tapiz de Bayeux está en el British Museum de Londres hasta julio de 2027 y el museo de Bayeux está cerrado por obras hasta el otoño de 2027',
   ],
   budgetTotale: undefined,
   viaggioInBreve: {

@@ -197,7 +197,7 @@ export const guida: GuidaMeraviglia = {
     {
       tipo: 'Jordan Pass',
       prezzo: '70, 75 u 80 JOD (unos 85, 91 o 97 €)',
-      include: 'Petra durante 1, 2 o 3 días según la versión, más de 40 lugares del país y la tasa del visado para estancias de al menos 3 noches',
+      include: 'Petra durante 1, 2 o 3 días según la versión, más de 40 lugares del país y la tasa del visado para estancias de al menos 2 noches consecutivas',
       dove: 'Online en jordanpass.jo, antes de llegar',
     },
     {
@@ -277,7 +277,7 @@ export const guida: GuidaMeraviglia = {
     },
     {
       domanda: '¿Compensa el Jordan Pass para Petra?',
-      risposta: 'Casi siempre sí para estancias de al menos tres noches: desde 70 JOD incluye Petra (50 JOD sola) y la tasa del visado, además de Jerash, Wadi Rum y decenas de lugares más. Hay que comprarlo online antes de llegar.',
+      risposta: 'Casi siempre sí para estancias de al menos dos noches consecutivas: desde 70 JOD incluye Petra (50 JOD sola) y la tasa del visado, además de Jerash, Wadi Rum y decenas de lugares más. Hay que comprarlo online antes de llegar.',
     },
     {
       domanda: '¿Se puede visitar Petra en el día desde Amán o Áqaba?',

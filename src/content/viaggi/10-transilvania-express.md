@@ -98,7 +98,7 @@ Le zone sono pensate per pubblici diversi: quella con i giochi d'acqua e le pisc
 - Le **saline sotterranee di Salina Turda**, con il laghetto navigabile e i giochi alla base.
 - La **Transfăgărășan**, la strada panoramica per eccellenza della Romania.
 - Il centro storico UNESCO di **Sighișoara**, con la casa natale del Conte Dracula.
-- **Chicca poco turistica:** la Fortezza di Râșnov a Brașov, molto meno affollata del Castello di Bran e altrettanto bella, con un'atmosfera più «epica» che «vampiresca».
+- **Chicca poco turistica:** la Fortezza di Râșnov, a 15 km da Brașov, molto meno affollata del Castello di Bran e altrettanto bella, con un'atmosfera più «epica» che «vampiresca».
 
 ## Dove abbiamo dormito
 **Bucarest, arrivo — Hotel Duke Romana** *(zona Piața Romană)*

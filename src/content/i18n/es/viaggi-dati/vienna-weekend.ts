@@ -90,6 +90,6 @@ export const viennaWeekendMeta: TripMeta = {
     { etichetta: 'Belvedere', valore: 'unos 20-25 € el Belvedere Superior con «El beso» de Klimt' },
     { etichetta: 'Ópera Estatal', valore: 'de unos 13 € a 18 € las entradas de pie, a la venta solo el mismo día' },
     { etichetta: 'Alojamiento', valore: 'en la media europea; el Innere Stadt cuesta más que los distritos limítrofes' },
-    { etichetta: 'Transporte', valore: 'billete sencillo unos 2,40 €, de un día unos 6 €, 48 horas unos 14 €' },
+    { etichetta: 'Transporte', valore: 'billete sencillo 3,20 € (2026); 24 horas, 7 días o Vienna City Card de 48-72 horas' },
   ],
 }

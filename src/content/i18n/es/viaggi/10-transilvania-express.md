@@ -13,8 +13,8 @@ El recuerdo más fuerte de este viaje es la Transfăgărășan. El foliage nos a
 
 ## Scheda pratica
 - **Cuándo ir:** clima frío, a menudo lluvioso o nevado, «perfecto para entrar en el mood Transilvania», como dice el Vade Mecum oficial. El tiempo puede hacer cambiar el itinerario sobre la marcha, sobre todo por la Transfăgărășan (ver más abajo).
-- **Documentos/visado:** a los ciudadanos italianos les basta el documento de identidad electrónico (CIE) o el pasaporte en vigor, sin visado. Rumanía está en el espacio Schengen desde 2024, pero sigue fuera del euro.
-- **Carné de conducir:** el italiano es válido, sin conversiones ni permisos internacionales.
+- **Documentos/visado:** a los ciudadanos de la UE les basta el documento nacional de identidad o el pasaporte en vigor, sin visado. Rumanía está en el espacio Schengen desde 2024, pero sigue fuera del euro.
+- **Carné de conducir:** el de cualquier país de la UE es válido, sin conversiones ni permisos internacionales.
 - **Presupuesto indicativo:** un presupuesto inicial recomendado de 80-90 €, que se guarda en efectivo (en lei) desde los primeros días para las actividades organizadas, más un gasto medio personal de 120-150 € (más si se añade la media jornada en las Termas el último día).
 - **Cómo me moví:** coche de alquiler self-drive durante todo el viaje (recogida y devolución en Bucarest en Avis, Gran Hotel Bucuresti), Uber/Bolt/taxi para los desplazamientos por la ciudad.
 - **Moneda:** leu rumano (RON), cambio indicativo 1 € = 4,98 RON. En los centros turísticos se aceptan tarjetas, pero durante todo el viaje hace falta efectivo en lei: conviene sacar 500-700 LEI en un único cajero al inicio del tour.
@@ -98,7 +98,7 @@ Las zonas están pensadas para públicos distintos: la de toboganes y piscinas d
 - Las **salinas subterráneas de Salina Turda**, con el lago navegable y los juegos en la base.
 - La **Transfăgărășan**, la carretera panorámica por excelencia de Rumanía.
 - El centro histórico UNESCO de **Sighișoara**, con la casa natal del Conde Drácula.
-- **Joya poco turística:** la Fortaleza de Râșnov en Brașov, mucho menos concurrida que el Castillo de Bran e igual de bonita, con una atmósfera más «épica» que «vampírica».
+- **Joya poco turística:** la Fortaleza de Râșnov, a 15 km de Brașov, mucho menos concurrida que el Castillo de Bran e igual de bonita, con una atmósfera más «épica» que «vampírica».
 
 ## Dove abbiamo dormito
 **Bucarest, llegada — Hotel Duke Romana** *(zona Piața Romană)*

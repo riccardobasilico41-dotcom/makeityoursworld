@@ -40,7 +40,7 @@ A chi cerca natura estrema e accetta infrastrutture meno affidabili in cambio di
 | Quota | Cusco 3.400 m, Puno 3.812 m | La Paz 3.640 m, Potosí oltre 4.000, Sud Lípez fino a 4.800 |
 | Facilità | media: circuito turistico rodato | bassa: blocchi stradali, voli interni che saltano |
 
-Le cifre sono a persona e al giorno, con la camera doppia divisa in due. In Perù pesano il treno per Machu Picchu, tra 70 e 500 $ andata e ritorno, e i lodge amazzonici, 300-400 $ per tre notti. In Bolivia le voci vere sono il tour di Uyuni e la discesa della Carretera de la Muerte.
+Le cifre sono a persona e al giorno, con la camera doppia divisa in due. In Perù pesano il treno per Machu Picchu, tra 70 e 500 $ a tratta, e i lodge amazzonici, 300-400 $ per tre notti. In Bolivia le voci vere sono il tour di Uyuni e la discesa della Carretera de la Muerte.
 
 ## Le stagioni: secco d'inverno, Salar a specchio d'estate
 
@@ -112,7 +112,7 @@ People after extreme landscapes who accept less reliable infrastructure in excha
 | Altitude | Cusco 3,400 m, Puno 3,812 m | La Paz 3,640 m, Potosí over 4,000, Sur Lípez up to 4,800 |
 | Ease | medium: established tourist circuit | low: road blockades, domestic flights that get cancelled |
 
-Figures are per person per day, sharing a double room. In Peru the train to Machu Picchu ($70-500 return) and Amazon lodges ($300-400 for three nights) weigh most. In Bolivia the real costs are the Uyuni tour and the Death Road ride.
+Figures are per person per day, sharing a double room. In Peru the train to Machu Picchu ($70-500 each way) and Amazon lodges ($300-400 for three nights) weigh most. In Bolivia the real costs are the Uyuni tour and the Death Road ride.
 
 ## Seasons: dry in winter, a mirror Salar in summer
 
@@ -184,7 +184,7 @@ A quien busca naturaleza extrema y acepta infraestructuras menos fiables a cambi
 | Altitud | Cusco 3.400 m, Puno 3.812 m | La Paz 3.640 m, Potosí más de 4.000, Sur Lípez hasta 4.800 |
 | Facilidad | media: circuito turístico rodado | baja: bloqueos de carreteras, vuelos internos que se cancelan |
 
-Las cifras son por persona y día, compartiendo habitación doble. En Perú pesan el tren a Machu Picchu, entre 70 y 500 $ ida y vuelta, y los lodges amazónicos, 300-400 $ por tres noches. En Bolivia los gastos de verdad son el tour de Uyuni y la bajada por la Carretera de la Muerte.
+Las cifras son por persona y día, compartiendo habitación doble. En Perú pesan el tren a Machu Picchu, entre 70 y 500 $ por trayecto, y los lodges amazónicos, 300-400 $ por tres noches. En Bolivia los gastos de verdad son el tour de Uyuni y la bajada por la Carretera de la Muerte.
 
 ## Las temporadas: seco en invierno, Salar espejo en verano
 

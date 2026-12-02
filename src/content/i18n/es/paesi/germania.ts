@@ -16,13 +16,13 @@ export const germania: Paese = {
   stileViaggio: ['città', 'storia', 'memoria', 'vita notturna'],
   scheda: {
     documenti:
-      "Alemania está en la Unión Europea y en el espacio Schengen: para los ciudadanos italianos basta con el documento de identidad electrónico (CIE) o el pasaporte, sin trámites para estancias turísticas de menos de tres meses.",
+      "Alemania está en la Unión Europea y en el espacio Schengen: para los ciudadanos de la UE basta con el documento nacional de identidad o el pasaporte, sin trámites para estancias turísticas de menos de tres meses.",
     valuta:
-      "Euro, como en Italia: no hay que hacer ninguna conversión, a diferencia de otros destinos de Europa central como Polonia o Hungría.",
+      "Euro: no hay que hacer ninguna conversión, a diferencia de otros destinos de Europa central como Polonia o Hungría.",
     pagamenti:
       "Contra lo que cabría esperar de una economía avanzada como la alemana, el efectivo sigue estando más extendido que en muchos otros países europeos: algunos restaurantes, bares y tiendas pequeñas, sobre todo fuera del centro turístico, todavía no aceptan tarjeta o solo la aceptan a partir de un importe mínimo. Mejor llevar siempre algo de efectivo; en los supermercados y la gran distribución, la tarjeta y el contactless funcionan sin problemas.",
     connettivita:
-      "Con una SIM italiana el roaming de la UE está incluido en las tarifas normales, sin necesidad de una SIM local. Buena cobertura 4G/5G en toda la ciudad, con alguna zona de red más débil en el metro.",
+      "Con una SIM de un país de la UE el roaming está incluido en las tarifas normales, sin necesidad de una SIM local. Buena cobertura 4G/5G en toda la ciudad, con alguna zona de red más débil en el metro.",
     salute:
       "Tarjeta sanitaria europea (TSE) válida. No se exige ninguna vacuna. El agua del grifo es potable en todo Berlín.",
     sicurezza:
@@ -31,13 +31,13 @@ export const germania: Paese = {
       "Red BVG entre las más eficientes y extensas de Europa: U-Bahn (metro), S-Bahn (ferrocarril urbano), tranvías y autobuses cubren toda la ciudad a tarifas contenidas respecto a otras capitales occidentales. El billete hay que validarlo (sellarlo) antes de subir en las estaciones sin torniquetes: los controles de paisano son frecuentes y las multas, altas. No hace falta coche de alquiler para una estancia centrada en Berlín.",
     costoVita: "Medio para los estándares de Europa occidental, en todo caso más accesible que París, Londres o Ámsterdam: comida informal 8-15 €, cena en un restaurante normal 15-25 € por persona, billete sencillo de la BVG unos 3 €.",
     lingua: "Alemán. El inglés está muy extendido, sobre todo entre los más jóvenes y en los barrios céntricos: por su historia reciente de ciudad internacional, Berlín es quizá el lugar de Alemania donde es más fácil arreglárselas solo con inglés.",
-    elettricita: "230V, 50Hz, enchufes de tipo C y F: los enchufes italianos encajan sin problemas, no hace falta adaptador.",
-    fusoOrario: "UTC+1 (CET), la misma zona horaria que Italia todo el año, horario de verano incluido: ninguna diferencia horaria.",
+    elettricita: "230V, 50Hz, enchufes de tipo C y F: las clavijas europeas encajan sin problemas, no hace falta adaptador.",
+    fusoOrario: "UTC+1 (CET), la misma zona horaria que la España peninsular todo el año, horario de verano incluido: ninguna diferencia horaria.",
     clima:
       "Continental, con influencias oceánicas. Inviernos fríos, a menudo cerca o por debajo de cero de diciembre a febrero, con posibilidad de nieve; veranos entre templados y calurosos de junio a agosto, el periodo de máxima afluencia turística. Primavera y otoño siguen siendo las estaciones más equilibradas para recorrer la ciudad a pie entre un museo y otro.",
     festivita:
       "La Ley de cierre de comercios (Ladenschlussgesetz) hace del domingo un día con casi todas las tiendas cerradas en toda Alemania, Berlín incluida (son excepciones los bares, restaurantes, farmacias y los establecimientos de las grandes estaciones de tren): un detalle práctico que hay que tener en cuenta en el programa, sobre todo si se piensa ir de compras o hacer gestiones. En diciembre los mercados de Navidad están repartidos por decenas de puntos de la ciudad. El 3 de octubre (Día de la Unidad Alemana, aniversario de la reunificación de 1990) es la fiesta nacional principal.",
-    emergenze: "Número único europeo 112. La Embajada de Italia está en Berlín.",
+    emergenze: "Número único europeo 112. La mayoría de las embajadas están en Berlín: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Ciudadanos UE: pasaporte o DNI en vigor. Reino Unido y EE. UU.: pasaporte expedido hace menos de 10 años y válido 3 meses tras salir del espacio Schengen.',
       visto: 'Sin visado para ciudadanos UE. Reino Unido y EE. UU.: sin visado hasta 90 días cada 180, con registro EES (huellas y foto) en la primera entrada. ETIAS aún no está operativo.',

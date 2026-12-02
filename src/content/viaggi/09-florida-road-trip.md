@@ -13,7 +13,7 @@ Il colpo di caldo umido appena scesi dall'aereo a Miami è stato il primo assagg
 
 ## Scheda pratica
 - **Quando andare:** clima caldo-umido tutto l'anno, con estati molto piovose; il tour può cambiare in caso di meteo avverso (uragani e tempeste tropicali in stagione).
-- **Documenti/visto:** passaporto con validità residua oltre la data di rientro. Per i cittadini UE/UK niente visto: basta l'**ESTA** (autorizzazione elettronica di viaggio, valida 2 anni; **dal 30 settembre 2025 costa 40,27 $**, quasi il doppio dei 21 $ di prima), da richiedere online su [esta.cbp.dhs.gov](https://esta.cbp.dhs.gov/esta/) quando si prenota il volo. Il modulo chiede dati su alloggio e contatto in USA, ma si possono lasciare in bianco. Chi è stato a Cuba dopo il 2011 deve invece richiedere un visto vero e proprio (150-250 €, tempi 30-45 giorni): in quel caso l'ESTA non vale.
+- **Documenti/visto:** passaporto con validità residua oltre la data di rientro. Per i cittadini UE/UK niente visto: basta l'**ESTA** (autorizzazione elettronica di viaggio, valida 2 anni; **dal 30 settembre 2025 costa 40,27 $**, quasi il doppio dei 21 $ di prima), da richiedere online su [esta.cbp.dhs.gov](https://esta.cbp.dhs.gov/esta/) quando si prenota il volo. Il modulo chiede dati su alloggio e contatto in USA, ma si possono lasciare in bianco. Chi è stato a Cuba dal 12 gennaio 2021 in poi deve invece richiedere un visto vero e proprio (150-250 €, tempi 30-45 giorni): in quel caso l'ESTA non vale.
 - **Patente:** quella italiana è valida per guidare in Florida fino a 30 giorni (quella spagnola idem, quella britannica fino a 3 mesi).
 - **Budget indicativo:** cassa comune di partenza consigliata 270 € a persona (copre attività e spese legate all'auto), a cui si aggiungono il biglietto del parco a tema di Orlando (130-260 $ a seconda di stagione e numero di parchi) e il Kennedy Space Center (circa 70 $). Spesa media personale nel resto del viaggio: 900-1.000 $ a testa. Il cibo in Florida è caro: fast food o cena semplice sui 20 $, ristorante economico 35 $, ristorante vero 50 $ e oltre, più il 7% di tasse e il 18-20% di mancia (spesso già inclusa nel conto: bisogna sempre controllare e chiedere conti separati).
 - **Come mi sono spostato:** auto a noleggio (fornitore principale Sixt) per quasi tutto il viaggio, presa al Giorno 2 e riconsegnata l'ultimo giorno a Miami; Uber/Lyft per gli spostamenti serali in città (circa 30-40 $ dall'aeroporto a Miami Beach, 15 $ tra Mid Beach e South Beach).
@@ -52,7 +52,7 @@ Colazione molto presto, prima del caldo: la giornata è lunga. Le Everglades son
 
 L'**Everglades Airboat Tour** è incluso nel GoCity Pass: va prenotato prima su [gocity.com](https://gocity.com/en/miami/attractions/everglades-alligator-farm-and-airboat-ride) e si presenta il pass alla biglietteria dell'Everglades Alligator Farm, arrivando non oltre il primo pomeriggio.
 
-La Route 40 porta a Naples, un'ora e mezza e 80 miglia, e lungo la strada ci si può fermare a **Shark Valley** (30 $ ad auto, bici a 22 $ o trenino a 28 $ su una strada chiusa alle auto, meglio prenotare), all'**Oasis Visitor Center**, con gli alligatori nel canale, oppure d'inverno vedere i lamantini al **Nathaniel Reed Visitor Center** e gli uccelli sul **Marsh Trail** del Ten Thousand Islands Wildlife Refuge.
+La US-41, la Tamiami Trail, porta a Naples, un'ora e mezza e 80 miglia, e lungo la strada ci si può fermare a **Shark Valley** (30 $ ad auto, bici a 22 $ o trenino a 28 $ su una strada chiusa alle auto, meglio prenotare), all'**Oasis Visitor Center**, con gli alligatori nel canale, oppure d'inverno vedere i lamantini al **Nathaniel Reed Visitor Center** e gli uccelli sul **Marsh Trail** del Ten Thousand Islands Wildlife Refuge.
 
 **Naples** è una località di mare molto elegante, con ristoranti e negozi cari. Il check-in si fa prima o dopo la spiaggia, vicino al **Naples Pier** o al **Lowdermill Park**; attenzione ai parcheggi, spesso riservati ai clienti del negozio davanti. A cena, **Alberto's on 5th** (ottima pasta, pizza mediocre), **Taqueria San Julian** o **Michelbob's Ribs and Steaks**, e dopo una passeggiata tra i bar della 5th Ave.
 
@@ -83,7 +83,7 @@ Check-out all'alba, colazione veloce da **Keke's** o da Starbucks e un'ora di st
 
 Le tappe principali: il **Rocket Garden**, dieci minuti; l'**Apollo/Saturn V Center**, due ore col bus, con la ricostruzione della sala di controllo che lancia il razzo e poi il razzo vero, enorme, con tute spaziali originali e rocce lunari; l'**Atlantis Building**, un'ora e mezza, con uno shuttle vero, la sua storia e il simulatore; le mostre temporanee, il cinema **IMAX**, **Heroes and Legends**, con la storia degli astronauti americani in 3D, e l'**incontro con un astronauta**, mezz'ora (gli orari cambiano: conviene controllarli).
 
-Da Cape Canaveral a Miami Beach sono tre ore e un quarto, 200 miglia sulla Florida Turnpike, che ha i caselli: le corsie «toll by plate» sono per chi ha il SunPass e vanno evitate. Si può pranzare a **Cocoa Beach**, a mezz'ora dallo Space Center, poi fermarsi a **West Palm Beach**, con la lussuosa Worth Avenue e il Norton Museum of Art (18 $, da prenotare), a **Boca Raton** per il Morikami Japanese Garden (15 $, chiuso il lunedì) o a **Fort Lauderdale** per lo shopping al Florida Swap Shop.
+Da Cape Canaveral a Miami Beach sono tre ore e un quarto, 200 miglia sulla Florida Turnpike, che è a pedaggio elettronico: senza SunPass il conto arriva dalla foto della targa e il noleggiatore lo addebita con una sua commissione. Si può pranzare a **Cocoa Beach**, a mezz'ora dallo Space Center, poi fermarsi a **West Palm Beach**, con la lussuosa Worth Avenue e il Norton Museum of Art (18 $, da prenotare), a **Boca Raton** per il Morikami Japanese Garden (15 $, chiuso il lunedì) o a **Fort Lauderdale** per lo shopping al Florida Swap Shop.
 
 A Miami si parcheggia: in strada a Mid Beach costa 3 $ l'ora a qualsiasi ora, nei parcheggi coperti della zona 2 $ l'ora, gratis tra la notte fonda e la mattina presto (spesso serve un'app e si paga con la carta). La serata è tranquilla oppure, per chi vuole, di nuovo tra Lincoln Rd e Ocean Dr.
 
@@ -149,7 +149,7 @@ A Orlando ho alloggiato in una villa privata in affitto stile Airbnb/VRBO, la so
 
 ## Consigli pratici / errori da non ripetere
 - Telefonare sempre a ristoranti e attrazioni per prenotare: alle email rispondono di rado.
-- Attenzione alle corsie "toll by plate" in autostrada: sono riservate a chi ha il SunPass; senza il dispositivo vanno evitate.
+- Pedaggi senza contanti: al ritiro dell'auto conviene chiedere come il noleggiatore addebita il Toll-By-Plate e quanto costa la sua commissione.
 - Il limite di velocità è controllato con rigore, ma in genere si tollerano 5-10 miglia orarie sopra il limite.
 - Parcheggio quasi sempre a pagamento e mai economico: conviene scaricare in anticipo l'app richiesta da molti parcheggi.
 - Controllare con ogni hotel se la colazione è inclusa e se c'è una **resort fee** (tassa extra sulla camera, a Key West anche fino a 30 $/camera) da pagare con la cassa comune.

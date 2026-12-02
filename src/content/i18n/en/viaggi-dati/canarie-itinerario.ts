@@ -24,7 +24,7 @@ export const canarieItinerarioMeta: TripMeta = {
   criticita: [
     "The free permit for the last stretch on foot to the Teide summit is limited (200 people a day) and must be booked up to 56 days ahead: without it, you stop at the upper cable car station",
     "At Timanfaya you can't get off the bus or walk freely on the lava, for safety (the ground stays hot a few meters below the surface) and environmental protection",
-    "The Canaries are one hour behind mainland Spain and Italy (UTC+0 versus UTC+1) all year: a detail that causes confusion with flights and connections",
+    "The Canaries are one hour behind mainland Spain and Central Europe (UTC+0 versus UTC+1) all year: a detail that causes confusion with flights and connections",
     "Four islands are left out of this itinerary (Fuerteventura, La Palma, La Gomera, El Hierro), to concentrate on three covered calmly instead of seven seen superficially",
   ],
   budgetTotale: undefined,

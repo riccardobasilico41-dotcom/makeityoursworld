@@ -14,8 +14,8 @@ At two in the morning, in front of the plane wreck at Sólheimasandur, there was
 ## Scheda pratica
 - **When to go:** summer. The weather stays changeable anyway, between 10 and 20°C by day,
   and at night it can drop to 0°C, with a lot of humidity.
-- **Documents/visa:** none, Iceland is in the Schengen area; an ID card valid
-  for travel abroad is enough (better to bring your passport too). Driver's license for
+- **Documents/visa:** none, Iceland is in the Schengen area; EU/EEA citizens can travel on a
+  national ID card valid for travel abroad (better to bring your passport too), everyone else needs a passport. Driver's license for
   whoever drives.
 - **How I got around:** flight to Keflavík, rental car (Sixt), rented tent
   on site.
@@ -35,7 +35,7 @@ Departure day from Italy. There are direct flights to Keflavík, mostly seasonal
 
 Pack warm, waterproof layers even in July, because at night it drops close to 0°C, and a sleep mask: with the midnight sun the tent never gets dark. On arrival, before leaving the baggage hall, there's the Keflavík duty-free, where alcohol costs much less than at Vínbúðin, the state shops that hold the monopoly on the island. *The day before, check the weather, roads and the state of the volcanic area on safetravel.is and vedur.is.*
 
-**In practice:** direct flight Italy-Keflavík about 4 hours · book car and tent well ahead for July and August · card with a PIN for fuel · alcohol from the arrivals duty-free.
+**In practice:** direct flight to Keflavík about 4 hours from Italy, less from the UK · book car and tent well ahead for July and August · card with a PIN for fuel · alcohol from the arrivals duty-free.
 
 ### Day 1 — Arrival in Keflavík and the eruption seen up close
 We landed in Keflavík in the late afternoon, and the first Iceland was the unromantic one of the airport area. Bus 55 takes you in about twenty minutes to the *Kellir* stop (€4 per person), a stone's throw from the Konvin Hotel: just long enough to drop the backpacks and we went out for dinner.
@@ -247,7 +247,7 @@ With an afternoon flight you can use the morning for one last hot soak: the **Bl
   people) and remembering to bring alcohol and coffee/moka pots from home (in Iceland
   they're extremely expensive and hard to find).
 - Data roaming is included in EU/EEA plans; usually the plans also include
-  calls to Italy.
+  calls back home.
 - Car rules: always two people who can drive per car, always close the
   doors because of the wind, respect the limits (fines are steep and, if the car is a shared rental,
   they have to be settled with whoever was driving).

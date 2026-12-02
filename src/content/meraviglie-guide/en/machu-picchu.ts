@@ -203,7 +203,7 @@ export const guida: GuidaMeraviglia = {
     },
     {
       tipo: "PeruRail or IncaRail train",
-      prezzo: "from about $70 to over $500 return (about €60-430)",
+      prezzo: "from about $70 to over $500 each way (about €60-430)",
       include: "Ollantaytambo or Cusco to Aguas Calientes; the price depends on class, time and date",
       dove: "perurail.com and incarail.com",
     },

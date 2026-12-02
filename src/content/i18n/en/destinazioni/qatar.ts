@@ -82,7 +82,7 @@ export const destinazioniQatar: Destinazione[] = [
             pro: [
               "You leave the city, which is the part almost nobody does",
               "Khor Al Adaid, where the sea enters the desert, is one of the few places in the world like it",
-              "In three days you see all of Qatar: it's smaller than Abruzzo",
+              "In three days you see all of Qatar: it's a little smaller than Connecticut",
             ],
             contro: ["After four days the country runs out", "For the desert and the north you need a 4x4 or a tour", "Transfer costs outside the city add up to the hotel costs"],
             perChi: "Those who want to make the layover a real stop, and those who have already seen Doha city.",

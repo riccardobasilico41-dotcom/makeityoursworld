@@ -21,13 +21,13 @@ El hilo conductor, además de la costa atlántica, es la comida: el pintxo vasco
 - **Camino del Norte:** unos 825-865 km de Irún a Santiago de Compostela, atravesando el País Vasco (~175 km), Cantabria (~170 km), Asturias (~280 km) y Galicia (~220 km). Es más exigente y está menos equipado que el Camino Francés, con tramos costeros expuestos.
 - **Santiago, la Compostela:** para obtener el certificado oficial de peregrinación hay que haber recorrido a pie al menos los últimos 100 km (200 en bici), con las credenciales selladas a lo largo del recorrido.
 - **Coche:** imprescindible para este itinerario, que sigue la costa durante cientos de km tocando pueblos pequeños y mal conectados por el transporte público.
-- **Electricidad y moneda:** euro, enchufes de tipo C/F idénticos a los de Italia.
+- **Electricidad y moneda:** euro, enchufes de tipo C/F.
 - **Del aeropuerto al centro:** a la ida se suele aterrizar en **Bilbao (BIO)**: el autobús directo de Pesa a San Sebastián tarda aproximadamente 1h15 y cuesta unos 14-17 €, salidas cada hora aproximadamente, billete en la máquina u online; el Bizkaibus A3247 lleva al centro de Bilbao en unos 20 minutos, unos 5 € (menos con la tarjeta Barik); el taxi a San Sebastián cuesta unos 170-190 € · más cerca de San Sebastián están los pequeños aeropuertos de **Hondarribia (EAS)** y **Biarritz (BIQ)** · a la vuelta desde **Santiago (SCQ)** el autobús a la Praza de Galicia y la estación tarda unos 20 minutos, alrededor de 1 €, el taxi unos 23 € con tarifa fija · el error típico es el alquiler solo de ida Bilbao-Santiago sin haber comprobado el suplemento de devolución.
 
 ## Itinerario giorno per giorno
 
 ### Día 1 — Llegada a San Sebastián: la Parte Vieja
-Aterrizamos en Bilbao (el aeropuerto mejor conectado con Italia) y nos trasladamos a **San Sebastián** (unas 1h20 en autobús o en coche). El autobús directo sale frente a llegadas y deja en el centro de San Sebastián; quien alquila el coche desde el principio debe saber que en la ciudad aparcar es caro y conviene dejarlo en un parking los dos primeros días. El centro se recorre a pie, y los barrios están cerca unos de otros.
+Aterrizamos en Bilbao (el aeropuerto con más vuelos internacionales del Norte) y nos trasladamos a **San Sebastián** (unas 1h20 en autobús o en coche). El autobús directo sale frente a llegadas y deja en el centro de San Sebastián; quien alquila el coche desde el principio debe saber que en la ciudad aparcar es caro y conviene dejarlo en un parking los dos primeros días. El centro se recorre a pie, y los barrios están cerca unos de otros.
 
 Por la tarde, la primera vuelta por la **Parte Vieja**, el casco histórico con la mayor densidad de bares de pintxos de la ciudad, encajado entre el puerto, el río Urumea y el **Monte Urgull**. Se pasa por la **Basílica de Santa María**, con su fachada barroca al fondo de una calle estrecha, y por la **Plaza de la Constitución**, cuyos balcones numerados recuerdan la época en que la plaza acogía corridas de toros. Quien aún tiene piernas sube al Urgull por los senderos del parque, hasta la estatua del Sagrado Corazón, con la bahía a sus pies.
 

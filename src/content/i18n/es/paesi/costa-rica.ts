@@ -12,7 +12,7 @@ export const costaRica: Paese = {
   budgetIndicativo: 'unos 250 € por cabeza de actividades extra, además de vuelos y alojamiento',
   scheda: {
     documenti:
-      'Pasaporte con al menos 90 días de validez restante desde la entrada (mejor 6 meses). Sin visado para turismo hasta 180 días para los ciudadanos italianos. El billete de salida del país es una condición de entrada y en el aeropuerto lo comprueban siempre: hay que reservarlo antes de embarcar.',
+      'Pasaporte con al menos 90 días de validez restante desde la entrada (mejor 6 meses). Sin visado para turismo hasta 180 días para los ciudadanos de la UE. El billete de salida del país es una condición de entrada y en el aeropuerto lo comprueban siempre: hay que reservarlo antes de embarcar.',
     valuta:
       'Colón costarricense (CRC), orientativamente 1 € = 600 CRC. El dólar estadounidense funciona como moneda paralela y se acepta casi en todas partes. Los bancos cambian euros pero a tipos penalizadores: conviene llegar con dólares o sacar dinero allí.',
     pagamenti:
@@ -28,12 +28,12 @@ export const costaRica: Paese = {
     costoVita:
       'Es el país más caro de Centroamérica continental. Las actividades cuestan bastante (un día de rafting o tirolina va de 60 a 120$ por persona), y quien viaja con un tour organizado cuenta con 350-500 € en total de extras.',
     lingua: 'Español; el inglés está muy extendido en todo el sector turístico.',
-    elettricita: '120V, 60Hz, enchufes de tipo A y B (estándar norteamericano): hace falta un adaptador desde Italia.',
-    fusoOrario: 'UTC-6 todo el año, sin horario de verano: 8 horas menos que en Italia en horario de verano, 7 en invierno.',
+    elettricita: '120V, 60Hz, enchufes de tipo A y B (estándar norteamericano): hace falta un adaptador para las clavijas europeas.',
+    fusoOrario: 'UTC-6 todo el año, sin horario de verano: 8 horas menos que en la España peninsular en horario de verano, 7 en invierno.',
     clima:
       'Estación seca de diciembre a abril en el altiplano y la costa del Pacífico, el mejor periodo para trekking y actividades al aire libre. De junio a noviembre llegan las tormentas tropicales, con inundaciones, corrimientos de tierra y transportes en riesgo. La costa caribeña sigue un ciclo propio y puede llover en cualquier mes. Para las ballenas en Uvita las mejores ventanas son enero-marzo y julio-octubre.',
     festivita: 'Las semanas en torno a Navidad y la Semana Santa son los periodos punta internos, con precios más altos y establecimientos llenos: hay que reservarlos con mucha antelación.',
-    emergenze: 'Número único 911. La Embajada de Italia está en San José.',
+    emergenze: 'Número único 911. La mayoría de las embajadas están en San José: localiza antes de salir la de tu país.',
     primaDiPartire: {
       documento: 'Pasaporte en buen estado con al menos 90 días de validez a la entrada, y billete de vuelta.',
       visto: 'Sin visado por turismo hasta 180 días; la duración exacta la decide el agente a la llegada.',

@@ -22,7 +22,7 @@ export const berlinoWeekendMeta: TripMeta = {
   ],
   criticita: [
     'Berlin is much more spread out than Paris or Kraków: getting around almost always requires public transport',
-    'The north wing of the Pergamonmuseum, with the Pergamon Altar Hall, has been closed since 2023 for renovation, with no reopening expected soon',
+    'The Pergamonmuseum has been fully closed since October 2023: the north wing reopens on 4 June 2027, the Ishtar Gate around 2037',
     'On Sundays almost all shops are closed because of the German opening-hours law (Ladenschlussgesetz)',
     'At Checkpoint Charlie the actors dressed as soldiers ask for payment afterward for photos',
   ],
@@ -70,7 +70,7 @@ export const berlinoWeekendMeta: TripMeta = {
       pernottamento: 'Berlin',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'single museum ticket about €12-14, combined Museum Island ticket about €24-29; check in advance which Pergamonmuseum rooms are open',
+      costiNoti: 'single museum ticket about €12-14, combined Museum Island ticket about €24-29; Pergamonmuseum closed until 2027',
       destinazioneSlug: 'berlino',
       immagine: '/images/viaggi/berlino-weekend/giorno-03-isola-musei.jpg',
       imageAlt: 'Aerial view of the Bode-Museum and the Pergamonmuseum on Museum Island, with the Spree surrounding them',

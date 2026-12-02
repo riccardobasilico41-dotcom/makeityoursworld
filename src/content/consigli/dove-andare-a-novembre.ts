@@ -50,7 +50,7 @@ In Arabia Saudita a novembre comincia la stagione buona in tutto il Paese, con R
 A novembre in Guatemala torna la stagione secca, con massime sui 24 °C sugli altopiani. Il 1° novembre a Sumpango si fanno volare gli aquiloni giganti. Il [Centro America in 32 giorni](/viaggi/centro-america-itinerario) parte da [Antigua](/destinazioni/guatemala/antigua-guatemala) e dal [lago Atitlán](/destinazioni/guatemala/lago-atitlan); il Guatemala è tra i Paesi più economici della regione, circa 105 € al giorno.
 
 ### Florida
-Finita la stagione degli uragani, la Florida a novembre è asciutta e mite, sui 26 °C a Orlando e più calda a Miami. È un mese ideale per il [road trip di dieci giorni](/viaggi/florida-road-trip) tra le [Keys](/destinazioni/florida/key-west-marathon) e le [Everglades](/destinazioni/florida/everglades-naples). Il budget medio è alto, circa 225 € al giorno con tasse e mance da aggiungere.
+Con la stagione degli uragani agli ultimi giorni (chiude il 30 novembre), la Florida a novembre è asciutta e mite, sui 26 °C a Orlando e più calda a Miami. È un mese ideale per il [road trip di dieci giorni](/viaggi/florida-road-trip) tra le [Keys](/destinazioni/florida/key-west-marathon) e le [Everglades](/destinazioni/florida/everglades-naples). Il budget medio è alto, circa 225 € al giorno con tasse e mance da aggiungere.
 
 ## Da evitare a novembre
 
@@ -115,7 +115,7 @@ In Saudi Arabia November starts the good season across the country, with Riyadh 
 In November Guatemala's dry season returns, with highs around 24 °C in the highlands. On 1 November giant kites fly in Sumpango. The [32-day Central America trip](/viaggi/centro-america-itinerario) starts from [Antigua](/destinazioni/guatemala/antigua-guatemala) and [Lake Atitlán](/destinazioni/guatemala/lago-atitlan); Guatemala is one of the cheapest countries in the region, around €105 a day.
 
 ### Florida
-With hurricane season over, Florida in November is dry and mild, around 26 °C in Orlando and warmer in Miami. It is an ideal month for the [ten-day road trip](/viaggi/florida-road-trip) between the [Keys](/destinazioni/florida/key-west-marathon) and the [Everglades](/destinazioni/florida/everglades-naples). The mid-range budget is high, around €225 a day, plus taxes and tips.
+With hurricane season in its last weeks (it ends on 30 November), Florida in November is dry and mild, around 26 °C in Orlando and warmer in Miami. It is an ideal month for the [ten-day road trip](/viaggi/florida-road-trip) between the [Keys](/destinazioni/florida/key-west-marathon) and the [Everglades](/destinazioni/florida/everglades-naples). The mid-range budget is high, around €225 a day, plus taxes and tips.
 
 ## Places to avoid in November
 
@@ -180,7 +180,7 @@ En Arabia Saudí noviembre abre la buena temporada en todo el país, con Riad en
 En noviembre vuelve la época seca a Guatemala, con máximas de unos 24 °C en el altiplano. El 1 de noviembre en Sumpango vuelan los barriletes gigantes. La [Centroamérica en 32 días](/viaggi/centro-america-itinerario) sale de [Antigua](/destinazioni/guatemala/antigua-guatemala) y del [lago Atitlán](/destinazioni/guatemala/lago-atitlan); Guatemala es de los países más baratos de la región, unos 105 € al día.
 
 ### Florida
-Terminada la temporada de huracanes, Florida en noviembre está seca y templada, con unos 26 °C en Orlando y más calor en Miami. Es un mes ideal para el [road trip de diez días](/viaggi/florida-road-trip) entre los [Cayos](/destinazioni/florida/key-west-marathon) y los [Everglades](/destinazioni/florida/everglades-naples). El presupuesto medio es alto, unos 225 € al día, más impuestos y propinas.
+Con la temporada de huracanes en sus últimas semanas (termina el 30 de noviembre), Florida en noviembre está seca y templada, con unos 26 °C en Orlando y más calor en Miami. Es un mes ideal para el [road trip de diez días](/viaggi/florida-road-trip) entre los [Cayos](/destinazioni/florida/key-west-marathon) y los [Everglades](/destinazioni/florida/everglades-naples). El presupuesto medio es alto, unos 225 € al día, más impuestos y propinas.
 
 ## Qué evitar en noviembre
 

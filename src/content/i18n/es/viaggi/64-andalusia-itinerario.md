@@ -21,7 +21,7 @@ Nueve días bastan para hacer las cuatro paradas a un ritmo humano, sin las pris
 - **El tapeo:** en Sevilla se cena a menudo yendo de un bar a otro, tapa tras tapa. En **Granada la tapa llega gratis con cada consumición**: es una de las pocas ciudades españolas donde todavía ocurre siempre.
 - **Flamenco, cómo elegirlo:** los tablaos más turísticos tienden a espectáculos estandarizados y amplificados para grandes grupos; los más pequeños y sin amplificación, a menudo en Triana (Sevilla) o en las casas-cueva del Sacromonte (Granada), devuelven algo más cercano a la tradición. Un precio alto no garantiza un flamenco más tradicional.
 - **El calor:** incluso en la ventana recomendada (marzo-mayo, septiembre-octubre) las horas centrales en Sevilla y Córdoba pueden ser pesadas: conviene programar los monumentos al aire libre a primera hora de la mañana o a última de la tarde.
-- **Electricidad y moneda:** euro, enchufes de tipo C/F idénticos a los de Italia. Ninguna sorpresa en este aspecto.
+- **Electricidad y moneda:** euro, enchufes de tipo C/F.
 - **Del aeropuerto al centro:** en Sevilla San Pablo (SVQ) el autobús EA de Tussam va a Santa Justa, Prado de San Sebastián y Plaza de Armas en unos 35 minutos, cada 20-30 minutos de las 5:20 a la 1:15 aproximadamente, unos 4 €, que se pagan a bordo también con tarjeta contactless · taxi con tarifa fija al centro, unos 25 € de día y 28 € de noche y en festivos · Uber, Cabify y Bolt funcionan · saliendo desde Málaga (AGP), el Cercanías C1 une María Zambrano y el centro en unos 12 minutos, unos 2 €, cada 20 minutos; el autobús A Express cuesta unos 4 €, el taxi unos 20-25 € · para evitar sorpresas, conviene comprobar siempre que el taxi aplique la tarifa fija.
 
 ## Itinerario giorno per giorno

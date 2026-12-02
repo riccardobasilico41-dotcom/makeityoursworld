@@ -16,7 +16,7 @@ export const emiratiArabiUniti: Paese = {
   stileViaggio: ['stopover', 'architettura', 'deserto', 'città'],
   scheda: {
     documenti:
-      "Pasaporte con al menos 6 meses de validez restante. A los ciudadanos italianos no les hace falta visado por adelantado: a la llegada reciben gratis un permiso válido 180 días, con varias entradas y un total de 90 días de estancia. Es una de las normas de entrada más sencillas del mundo, y es también el motivo por el que aquí los stopovers funcionan sin trámites.",
+      "Pasaporte con al menos 6 meses de validez restante. A los ciudadanos de la UE no les hace falta visado por adelantado: a la llegada reciben gratis un permiso válido 180 días, con varias entradas y un total de 90 días de estancia. Es una de las normas de entrada más sencillas del mundo, y es también el motivo por el que aquí los stopovers funcionan sin trámites.",
     valuta: "Dírham de los Emiratos (AED), ligado al dólar estadounidense. Se cambia en todas partes, pero hacen falta pocos billetes.",
     pagamenti: "Las tarjetas se usan casi en todas partes, también sin contacto: se puede pasar una semana sin tocar el efectivo. Algunos zocos y algunos taxis de barrio todavía prefieren el efectivo, así que conviene llevar algo.",
     connettivita:
@@ -32,12 +32,12 @@ export const emiratiArabiUniti: Paese = {
     lingua:
       "La lengua oficial es el árabe, pero la que se usa de verdad es el inglés. Los emiratíes son una minoría en su país, en torno al 10-12 % de la población, y la mayor parte de los residentes procede de India, Pakistán, Bangladés y Filipinas. En la práctica se habla inglés en todas partes, a menudo como segunda lengua para ambos.",
     elettricita: "230 V, 50 Hz, enchufes británicos de tipo G de tres clavijas rectangulares: hace falta adaptador, y el europeo no sirve.",
-    fusoOrario: "UTC+4: 2 horas por delante de Italia con el horario de verano, 3 en invierno. Cómodo para los stopovers hacia Asia, menos para los de la vuelta.",
+    fusoOrario: "UTC+4: 2 horas por delante de la España peninsular con el horario de verano, 3 en invierno. Cómodo para los stopovers hacia Asia, menos para los de la vuelta.",
     clima:
       "Desértico. De noviembre a marzo es perfecto, con 24-28 grados de día y noches frescas. A partir de abril la temperatura sube rápido y entre junio y septiembre se superan a menudo los 45 grados, con la humedad de la costa que hace el aire irrespirable. Llueve poquísimo, pero cuando llueve la ciudad entra en crisis, porque el desagüe no está pensado para eso. Algunas veces al año las tormentas de arena reducen la visibilidad.",
     festivita:
       "Durante el **Ramadán** muchos restaurantes siguen cerrados de día o sirven solo en zonas reservadas, comer y beber en público a plena luz del sol es desaconsejable (en ciertos contextos incluso sancionado) y todos los horarios se desplazan hacia la noche. En cambio, las noches de Ramadán son el momento más interesante del año, porque el iftar se convierte en un evento social abierto a todos. La Fiesta Nacional es el 2 de diciembre.",
-    emergenze: "Policía 999, ambulancia 998, bomberos 997. La Embajada de Italia está en Abu Dabi, y en Dubái hay un Consulado general.",
+    emergenze: "Policía 999, ambulancia 998, bomberos 997. Las embajadas están en Abu Dabi, y muchos países tienen consulado en Dubái: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez desde la entrada y en buen estado: cada vez se deniega más la entrada con documentos dañados.',
       visto: 'Sin visado para turismo: hasta 90 días cada 180, con sello gratuito a la llegada. Para estancias más largas u otros motivos hace falta visado.',

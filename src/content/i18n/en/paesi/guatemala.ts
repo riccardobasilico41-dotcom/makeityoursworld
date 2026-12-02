@@ -14,7 +14,7 @@ export const guatemala: Paese = {
     "among the cheapest countries in the region: hostels and comedores for a few euros, tourist shuttles between the main stops around €15-30 per leg, the Acatenango trek around €60-120",
   scheda: {
     documenti:
-      "Passport with at least 6 months of validity remaining from entry. For Italian and EU citizens no visa for tourist stays of up to 90 days. The yellow fever vaccine is mandatory only for those arriving from a country at risk of transmission.",
+      "Passport with at least 6 months of validity remaining from entry. For EU, UK and US citizens no visa for tourist stays of up to 90 days. The yellow fever vaccine is mandatory only for those arriving from a country at risk of transmission.",
     valuta:
       "Guatemalan quetzal (GTQ), roughly €1 = 8-9 GTQ. Watch out for a little-known rule: you cannot bring more than 10,000 US dollars (or the equivalent) in cash into the country, and those who break it risk severe penalties.",
     pagamenti:
@@ -30,14 +30,14 @@ export const guatemala: Paese = {
     costoVita:
       "Among the cheapest countries in Central America: a hostel bed and meals at comedores cost a few euros, shuttles between the main stops around €15-30 per leg.",
     lingua: "Spanish, alongside more than twenty Maya languages still alive (K'iche', Kaqchikel, Q'eqchi', Tz'utujil and others). English is widespread only in tourist settings.",
-    elettricita: "120V, 60Hz, type A and B sockets (North American standard): you need an adapter from Italy.",
-    fusoOrario: 'UTC-6 year-round, with no daylight saving time: 7 hours behind Italy during daylight saving time, 8 in winter.',
+    elettricita: "120V, 60Hz, type A and B sockets (North American standard): European plugs need an adapter.",
+    fusoOrario: 'UTC-6 year-round, with no daylight saving time: 7 hours behind Central European Time, 8 when Europe is on summer time.',
     clima:
       "The dry season, from November to April, is the best for traveling; from May to October it rains almost every afternoon, mountain roads are harder and at Semuc Champey the water is less clear. The climate changes a lot with altitude: Antigua and Atitlán are cool in the evening, the Petén is hot and humid all year.",
     festivita:
       "Antigua's Semana Santa, with its sawdust carpets and processions, is among the most famous in Latin America: beautiful, but with much higher prices and crowds. On November 1, in Sumpango and Santiago Sacatepéquez, the giant kite festival is held for the Día de Todos los Santos.",
     emergenze:
-      "Useful numbers: 110 for the national police, 1500 for the tourist police (Asistur), 122/123 for the fire department and ambulance. The Italian Embassy is in Guatemala City.",
+      "Useful numbers: 110 for the national police, 1500 for the tourist police (Asistur), 122/123 for the fire department and ambulance. Most embassies are in Guatemala City.",
     primaDiPartire: {
       documento: 'Passport valid for at least 6 months on arrival, with 2 blank pages.',
       visto: 'EU and UK citizens: no visa for tourism up to 90 days, shared with El Salvador, Honduras and Nicaragua. Fill in an online traveller declaration before entering and leaving.',

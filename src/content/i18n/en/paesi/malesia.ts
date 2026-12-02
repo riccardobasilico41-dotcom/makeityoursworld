@@ -16,7 +16,7 @@ export const malesia: Paese = {
   stileViaggio: ['gastronomia', 'città coloniali', 'isole', 'multiculturale'],
   scheda: {
     documenti:
-      "Passport with at least 6 months of remaining validity. No visa for Italian citizens for up to 90 days, but since January 1, 2024 the **MDAC** (Malaysia Digital Arrival Card) is mandatory: a free online declaration to fill in within the three days before arrival, required of all foreigners and for any means of entry, air, land or sea. It isn't a visa and doesn't replace one. It's a formality, but without it you get stuck at passport control. It must be filled in on the official Malaysian Immigration portal, beware of sites that charge for it.",
+      "Passport with at least 6 months of remaining validity. No visa for citizens of Italy and most EU countries, the UK and the US for up to 90 days, but since January 1, 2024 the **MDAC** (Malaysia Digital Arrival Card) is mandatory: a free online declaration to fill in within the three days before arrival, required of all foreigners and for any means of entry, air, land or sea. It isn't a visa and doesn't replace one. It's a formality, but without it you get stuck at passport control. It must be filled in on the official Malaysian Immigration portal, beware of sites that charge for it.",
     valuta: "Malaysian ringgit (MYR). Easy to exchange at the airport and at city money changers, which have better rates than banks.",
     pagamenti:
       "Cards are accepted in hotels, malls and restaurants, but cash remains essential for food courts, markets and local transport, that is, for the best part of the trip. ATMs are everywhere. On the spot it's worth activating Touch 'n Go, the digital wallet used by everyone: it's needed for tolls, some transport and plenty of stalls, though for foreigners registration isn't always immediate.",
@@ -32,12 +32,12 @@ export const malesia: Paese = {
     lingua:
       "Malay (bahasa melayu), but English is widespread and well spoken almost everywhere: it's probably the easiest country in Southeast Asia in this respect. You also constantly hear Mandarin Chinese, Hokkien, Cantonese and Tamil, often on the same street.",
     elettricita: "240V, 50Hz, type G sockets, the same British three rectangular pin ones: you need an adapter and it's not the European one.",
-    fusoOrario: 'UTC+8 for the whole country: 6 hours ahead of Italy during daylight saving time, 7 in winter.',
+    fusoOrario: 'UTC+8 for the whole country: 6 hours ahead of Central European Time in summer, 7 in winter.',
     clima:
       "Equatorial, hot and humid all year, with stable temperatures around 30 degrees and afternoon downpours in any season. What makes the difference are the monsoons, and they have to be read in reverse between the two coasts: on the west coast (Penang, Langkawi, Malacca) the best period runs from December to March; on the east coast and at the Perhentians the northeast monsoon, from November to February, shuts almost everything down and the good season is May to September. In the Cameron Highlands, at 1,500 meters, it's around 15-20 degrees and the evenings are cold.",
     festivita:
       "The country follows several calendars at once, and it's a strength: Chinese New Year (January-February), Hindu Deepavali (October-November) and Muslim Hari Raya are all celebrated. During Ramadan many Malay places close during the day, but the Chinese and Indian neighborhoods stay open as usual, and the Ramadan evening bazaars are one of the best food moments of the year. On Hari Raya and Chinese New Year days transport is stormed and many businesses close for days.",
-    emergenze: 'Police and ambulance 999. The Italian Embassy is in Kuala Lumpur.',
+    emergenze: 'Police and ambulance 999. Foreign embassies are in Kuala Lumpur.',
     primaDiPartire: {
       documento: 'Passport with at least 6 months\' validity from arrival and undamaged: checks are strict and allow no exceptions.',
       visto: 'No visa for tourism up to 90 days. Everyone must submit the MDAC arrival card online within 3 days before arrival. UK: same rules.',

@@ -17,13 +17,13 @@ If you have a few more days, you can carry on into the countryside. The **Peak D
 
 ## Scheda pratica
 - **When to go:** May to September, with long days and a better chance of sun in the parks. The Premier League runs from mid-August to May: if you're coming for a match, pick those months.
-- **Documents:** the United Kingdom is not in the European Union. Italian citizens need an **ETA**, the electronic travel authorisation: you apply on gov.uk or with the official UK ETA app, it costs £20 (2026) and is valid for 2 years. You need a **passport**.
+- **Documents:** the United Kingdom is not in the European Union. EU and US citizens need an **ETA**, the electronic travel authorisation: you apply on gov.uk or with the official UK ETA app, it costs £20 (2026) and is valid for 2 years. You need a **passport**.
 - **Currency and payments:** pound sterling. Cards and contactless work almost everywhere, trams and buses included.
 - **Trains:** Manchester Piccadilly-Liverpool Lime Street in about an hour, with Northern trains roughly every half hour and TransPennine Express too. For the Lake District there are direct Northern trains from Manchester Piccadilly and the airport to Windermere; for the Peak District, the Hope Valley line, also Northern, to Edale and Hope. Times and fares on nationalrail.co.uk.
 - **Trams and buses in Manchester:** the Bee Network. The Metrolink tram is paid with a contactless card, with a daily cap of £7.10 across all zones (£4.90 outside the morning peak); buses cost at most £2 a journey. Fares are frozen for the whole of 2026.
 - **Buses in Liverpool:** a single journey costs at most £2 with any operator; the Solo day ticket for all Merseyside buses costs £5.90 (2026).
 - **Match tickets:** only from the clubs' official channels. In the UK, selling a football match ticket without the club's authorisation is a criminal offence. Full details in the Premier League section below.
-- **Driving:** only for the extension, and only if you want to. You drive on the left, and the Italian driving licence is valid with no international permit. Whoever drives doesn't drink. *My memory: driving on the left is fine for me, but it takes practice. And in the countryside the roads can be narrow.*
+- **Driving:** only for the extension, and only if you want to. You drive on the left, and EU and US driving licences are valid for visitors with no international permit. Whoever drives doesn't drink. *My memory: driving on the left is fine for me, but it takes practice. And in the countryside the roads can be narrow.*
 - **Health:** the EHIC covers necessary treatment in the public NHS service; travel insurance is still recommended.
 - **Sockets:** type G, with three rectangular pins. You need an adapter.
 - **Weather:** it rains often, in every season. Always a waterproof jacket, and walking boots for the extension.

@@ -478,7 +478,7 @@ export const guidaEgittoCompleto: Guida = {
         { voce: 'Zone da evitare', valore: 'Sinai fuori dai resort di Sharm e da Santa Caterina, confini con Libia, Sudan e Gaza, deserto fuori dai percorsi turistici.', fonti: ['vs'] },
         { voce: 'Salute', valore: 'Epatite A e B, tetano e tifo dopo il parere del medico. Solo acqua in bottiglia, niente ghiaccio. Dengue segnalata nell\'Alto Egitto e sulla costa sud del Mar Rosso: repellente.', fonti: ['vs'] },
         { voce: 'Abbigliamento', valore: 'Spalle e ginocchia coperte fuori dai resort, foulard per le donne nelle moschee; a Siwa coperti anche alle sorgenti.', fonti: ['articolo'] },
-        { voce: 'Fuso orario', valore: 'Un\'ora avanti all\'Italia d\'inverno; Viaggiare Sicuri indica la stessa ora quando in Italia c\'è l\'ora legale.', fonti: ['vs'] },
+        { voce: 'Fuso orario', valore: 'Un\'ora avanti all\'Italia quasi tutto l\'anno: dal 2023 anche l\'Egitto ha l\'ora legale, da fine aprile a fine ottobre.', fonti: ['vs'] },
       ],
     },
   ],

@@ -41,9 +41,9 @@ export const esperienzeGermania: Esperienza[] = [
       "Buying online with a booked time slot is recommended, especially for the Pergamonmuseum and the Neues Museum on weekends and in high season, to avoid queues at the ticket office.",
     cosaPortare: 'No special equipment; it is worth checking online which rooms are open.',
     perChiEAdatta:
-      "Suitable for anyone interested in history and archaeology. You should know beforehand that the north wing of the Pergamonmuseum, with the Pergamon Altar Hall, has been closed since 2023 for extensive renovation, and reopening is not expected soon; other sections remain open, including the Ishtar Gate. It's worth checking the official website before putting it in the plan, so you don't find the very room you wanted to see closed.",
+      "Suitable for anyone interested in history and archaeology. You should know beforehand that the Pergamonmuseum has been fully closed since October 2023: the north wing, with the Pergamon Altar, reopens on 4 June 2027, the Ishtar Gate around 2037. Meanwhile, Pergamonmuseum. Das Panorama, opposite the island, shows the panorama of ancient Pergamon.",
     giudizio: 'da-verificare',
-    alternative: ["Focus on the Neues Museum and the Altes Museum, open in full, if your main goal was the Pergamonmuseum room that's now closed"],
+    alternative: ["Focus on the Neues Museum and the Altes Museum, open in full, while the Pergamonmuseum stays closed"],
     tripSlugs: ['berlino-weekend'],
     imageAlt: 'The Ishtar Gate in blue glazed bricks with lions, bulls and dragons in relief, reconstructed inside the Pergamonmuseum in Berlin',
     immagine: '/images/germania/museumsinsel-pergamon.jpg',

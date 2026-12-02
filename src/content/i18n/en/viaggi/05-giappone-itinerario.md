@@ -14,7 +14,7 @@ I arrived in Tokyo for the sakura bloom, but a few days off the peak: the cherry
 A spoiler, though: the classic route is packed with tourists everywhere, Kyoto above all. And Tokyo would deserve a holiday of its own.
 
 ## Scheda pratica
-- **When to go:** early April. Spring weather, between 8°C and 18°C (46-64°F), like spring in Italy. The cherry blossom (sakura) in Tokyo usually peaks between late March and early April: those who arrive in early April risk finding the fading phase (falling petals), but the areas farther north or at altitude, like Chureito, near Mount Fuji, which usually blooms a week after Tokyo, can offer the full show.
+- **When to go:** early April. Spring weather, between 8°C and 18°C (46-64°F), like a southern European spring. The cherry blossom (sakura) in Tokyo usually peaks between late March and early April: those who arrive in early April risk finding the fading phase (falling petals), but the areas farther north or at altitude, like Chureito, near Mount Fuji, which usually blooms a week after Tokyo, can offer the full show.
 - **Documents/visa:** no visa needed for tourism up to 90 days, just a passport valid for the stay and a return ticket.
 - **Currency:** Japanese yen, approximate rate €1 = 160 yen. It's a good idea to exchange some cash before leaving: many small places don't accept cards.
 - **Budget:** around €600-750 for the whole stay on the ground (excluding flights and public transport passes), very variable depending on the restaurants you choose.
@@ -141,7 +141,7 @@ Food is probably the real thread of this trip, and it's worth approaching it wit
 - **Reservations are more complicated than expected.** Many Japanese restaurants, especially the best ones, have very few seats (sometimes 6-10 covers) and don't speak English on the phone. For larger groups it's almost always necessary to book days or weeks in advance, often by email or through the hotel concierge. The simpler places (ramen, small izakaya, neighborhood trattorias) instead don't take reservations: you show up and wait in line (even 30-60 minutes at the most famous places), but that's often exactly where you eat best.
 - **Izakaya are the most practical solution when you're a group.** They are the Japanese equivalent of pubs: you share lots of small dishes in the middle of the table, the bill is easily split (just ask "betsu betsu no okaikei wo onegaishimasu" for separate bills), and many offer **tabehodai/nomihodai** deals (all-you-can-eat/drink for 1h30-2h at a fixed price), handy when you're many and don't want to handle a complicated bill. Note: the deal applies to the whole table, you can't choose it for only some of the diners.
 - **The cover charge**: many restaurants apply a small "otoshi" (an unrequested opening nibble, a sort of cover charge) of about 300-500 yen per person: it's normal, not a rip-off.
-- **The bill never includes taxes**: 10% has to be added to the total.
+- **Displayed prices already include the 10% consumption tax** (8% on takeaway food): what you read is what you pay.
 - **A few more addresses**, for those who want to widen the list beyond the places already mentioned in the plan: in Tokyo high-end izakaya like Tanakada (Nishi-Azabu) are excellent for a special occasion; in Kyoto Muromachi Kaji is a kappo-izakaya much appreciated for its kaiseki-style dishes in a more casual version. Both are listed by the Michelin Guide as Bib Gourmand (good value), and need to be booked in advance.
 
 ## Onsen: The Other Side of the Trip

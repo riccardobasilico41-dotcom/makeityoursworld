@@ -11,11 +11,11 @@ export const svezia: Paese = {
   durataConsigliata: "7 días para cubrir Estocolmo (solo tránsito), Kiruna y Abisko sin prisas",
   budgetIndicativo: "1.500 € por persona para un presupuesto básico, 1.800 € para un nivel más cómodo (vuelos, alojamientos, transportes internos, excursiones y comidas incluidos)",
   scheda: {
-    documenti: "Suecia está en la Unión Europea y en el espacio Schengen: para los ciudadanos italianos basta el documento de identidad electrónico (CIE).",
+    documenti: "Suecia está en la Unión Europea y en el espacio Schengen: para los ciudadanos de la UE basta el documento nacional de identidad.",
     valuta: "Corona sueca (SEK): Suecia no ha adoptado el euro. Cambio indicativo 1 € = 11 SEK.",
     pagamenti:
       "Es uno de los países más cashless del mundo: se paga con tarjeta en todas partes y muchas tiendas ni siquiera aceptan efectivo. No hace falta cambiar antes de salir. Las bebidas alcohólicas de más de 3,5 grados solo se compran en las tiendas estatales Systembolaget, con horarios limitados y cerradas los domingos.",
-    connettivita: "Roaming de la UE incluido en las tarifas italianas. Buena cobertura en Kiruna y en Abisko a lo largo del ferrocarril, más incierta en el parque nacional.",
+    connettivita: "Roaming de la UE incluido en las tarifas de los operadores de la UE. Buena cobertura en Kiruna y en Abisko a lo largo del ferrocarril, más incierta en el parque nacional.",
     salute: "Vale la tarjeta sanitaria europea (TSE). Estándares sanitarios altísimos.",
     sicurezza:
       "País seguro; el verdadero riesgo es el frío extremo. Con temperaturas muy por debajo de cero durante toda la estancia hacen falta ropa técnica por capas, protección para manos y pies y atención al tiempo de exposición durante las esperas nocturnas de la aurora.",
@@ -24,11 +24,11 @@ export const svezia: Paese = {
     costoVita:
       "Caro, y en Nochevieja carísimo: aproximadamente 1.500 € por persona para un presupuesto básico y 1.800 € para un nivel más cómodo, con vuelos, alojamientos, transportes internos, excursiones y comidas incluidos. El mismo itinerario en febrero-marzo cuesta mucho menos.",
     lingua: "Sueco; casi todo el mundo habla inglés.",
-    elettricita: "230 V, 50 Hz, enchufes de tipo C y F: idénticos a los italianos.",
-    fusoOrario: "La misma hora que en Italia todo el año.",
+    elettricita: "230 V, 50 Hz, enchufes de tipo C y F: idénticos a los españoles.",
+    fusoOrario: "La misma hora que en la España peninsular todo el año.",
     clima:
       "La temporada de la aurora boreal va de finales de septiembre a finales de marzo. Abisko tiene un microclima seco, el llamado «agujero azul» creado por las montañas de alrededor, que reduce las nubes y lo convierte en uno de los puntos con más probabilidades del mundo. Nochevieja es la época más cara; en febrero y marzo las probabilidades de aurora son las mismas, los precios mucho más bajos y las horas de luz más numerosas.",
-    emergenze: "Número único europeo 112. La Embajada de Italia está en Estocolmo.",
+    emergenze: "Número único europeo 112. La mayoría de las embajadas están en Estocolmo: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Ciudadanos UE: pasaporte o DNI en vigor. Reino Unido y EE. UU.: pasaporte expedido hace menos de 10 años y válido 3 meses tras salir del espacio Schengen.',
       visto: 'Sin visado para ciudadanos UE. Reino Unido y EE. UU.: sin visado hasta 90 días cada 180, con registro EES (huellas y foto) en la primera entrada. ETIAS aún no está operativo.',

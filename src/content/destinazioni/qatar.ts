@@ -86,7 +86,7 @@ export const destinazioniQatar: Destinazione[] = [
             pro: [
               'Si esce dalla città, che è la parte che quasi nessuno fa',
               'Khor Al Adaid, dove il mare entra nel deserto, è uno dei pochi posti al mondo fatti così',
-              'In tre giorni il Qatar si vede tutto: è più piccolo dell\'Abruzzo',
+              'In tre giorni il Qatar si vede tutto: è grande poco più dell\'Abruzzo',
             ],
             contro: ['Oltre i quattro giorni il paese finisce', 'Per il deserto e il nord servono un 4x4 o un tour', 'Ai costi dell\'hotel si sommano quelli dei trasferimenti fuori città'],
             perChi: 'Chi vuole fare dello scalo una tappa vera, e chi ha già visto Doha città.',

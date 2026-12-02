@@ -21,7 +21,7 @@ Nine days are enough to do all four stops at a human pace, without the rushing t
 - **The tapeo:** in Seville you often have dinner going from bar to bar, tapa after tapa. In **Granada the tapa comes free with every drink**: it is one of the few Spanish cities where this still always happens.
 - **Flamenco, how to choose:** the more touristy tablaos tend toward standardized, amplified shows for large groups; the smaller ones without amplification, often in Triana (Seville) or in the cave houses of Sacromonte (Granada), give you something closer to the tradition. A high price does not guarantee a more traditional flamenco.
 - **The heat:** even in the recommended window (March-May, September-October) the middle hours in Seville and Córdoba can be heavy: plan outdoor monuments for early morning or late afternoon.
-- **Electricity and currency:** euro, type C/F sockets identical to Italy. No surprises on that front.
+- **Electricity and currency:** euro, standard continental European type C/F sockets. No surprises on that front.
 - **From the airport to the centre:** at Seville San Pablo (SVQ) Tussam's EA bus goes to Santa Justa, Prado de San Sebastián and Plaza de Armas in about 35 minutes, every 20-30 minutes from about 5:20 to 1:15, about €4, payable on board, contactless card included · fixed-fare taxi to the centre, about €25 by day and €28 at night and on holidays · Uber, Cabify and Bolt work · leaving from Málaga (AGP), the C1 Cercanías train links María Zambrano and the centre in about 12 minutes, about €2, every 20 minutes; the A Express bus costs about €4, a taxi about €20-25 · to avoid trouble, always check that the taxi applies the fixed fare.
 
 ## Itinerario giorno per giorno

@@ -14,7 +14,7 @@ export const belize: Paese = {
     "el país más caro de la región: el dólar beliceño está vinculado 2:1 al dólar estadounidense y los precios se parecen más a los del Caribe que a los de Centroamérica (inmersiones en el Blue Hole 300-400 $, cueva ATM 100-140 $)",
   scheda: {
     documenti:
-      "Pasaporte válido; la mayoría de los visitantes, italianos incluidos, entra sin visado para estancias turísticas de hasta 30 días. Pueden pedir el billete de vuelta y la prueba de contar con fondos suficientes. A la salida hay una tasa de salida, normalmente ya incluida en el billete de avión, que en cambio se paga aparte si se sale por tierra hacia Guatemala o México.",
+      "Pasaporte válido; la mayoría de los visitantes, ciudadanos de la UE incluidos, entra sin visado para estancias turísticas de hasta 30 días. Pueden pedir el billete de vuelta y la prueba de contar con fondos suficientes. A la salida hay una tasa de salida, normalmente ya incluida en el billete de avión, que en cambio se paga aparte si se sale por tierra hacia Guatemala o México.",
     valuta:
       "Dólar beliceño (BZD), vinculado al dólar estadounidense con cambio fijo 2:1. Los dólares americanos se aceptan casi en todas partes: se puede viajar con USD en efectivo sin cambiar nada, y a menudo el cambio llega en BZD.",
     pagamenti:
@@ -31,14 +31,14 @@ export const belize: Paese = {
       "El país más caro de Centroamérica, con precios más cercanos a los del Caribe que a los de los países vecinos: se piensa en dólares, sobre todo en las islas y para las actividades de submarinismo.",
     lingua:
       "Inglés, única lengua oficial: es la antigua Honduras Británica y el único país anglófono de la región. También están extendidos el criollo beliceño, el español, el garífuna y algunas lenguas mayas.",
-    elettricita: "110-120 V, 60 Hz, enchufes de tipo A y B (estándar norteamericano): hace falta un adaptador desde Italia.",
-    fusoOrario: "UTC-6 todo el año, sin horario de verano: 7 horas menos que en Italia en horario de verano, 8 en invierno.",
+    elettricita: "110-120 V, 60 Hz, enchufes de tipo A y B (estándar norteamericano): hace falta un adaptador para las clavijas europeas.",
+    fusoOrario: "UTC-6 todo el año, sin horario de verano: 7 horas menos que en la España peninsular, 8 cuando en Europa rige el horario de verano.",
     clima:
       "La estación seca, de diciembre a abril, es la mejor por el mar transparente y la visibilidad bajo el agua. De junio a noviembre es la estación de lluvias, que coincide con la de los huracanes: precios más bajos, pero se corre un riesgo real de perder jornadas o de encontrar cierres (la cueva ATM puede cerrar tras lluvias intensas).",
     festivita:
       "El Garifuna Settlement Day, el 19 de noviembre, es la fiesta más sentida de la costa sur (Dangriga, Hopkins) y celebra la llegada del pueblo garífuna. En septiembre las September Celebrations, entre el 10 (Battle of St. George's Caye) y el 21 (independencia), implican a todo el país.",
     emergenze:
-      "Número único 911. En Belice no hay una representación diplomática italiana residente: la asistencia consular depende de la sede competente para la zona, que conviene consultar en Viaggiare Sicuri antes de salir.",
+      "Número único 911. Muchos países no tienen embajada residente en Belice: la asistencia consular depende de la sede competente para la zona, que conviene consultar en las recomendaciones de viaje del Ministerio de Asuntos Exteriores de tu país antes de salir.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez a la entrada.',
       visto: 'Sin visado por turismo hasta 30 días, con billete de ida y vuelta y dinero suficiente para la estancia. Quien sale por tierra o mar paga 40 BZD (20 USD) de tasa.',

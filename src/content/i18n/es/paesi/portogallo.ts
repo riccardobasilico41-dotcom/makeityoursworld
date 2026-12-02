@@ -16,13 +16,13 @@ export const portogallo: Paese = {
   stileViaggio: ['città', 'storia', 'mare', 'gastronomia'],
   scheda: {
     documenti:
-      "Portugal está en la Unión Europea y en el espacio Schengen: a los ciudadanos italianos les basta el documento de identidad electrónico (CIE) o el pasaporte, sin trámites para estancias turísticas de menos de tres meses.",
+      "Portugal está en la Unión Europea y en el espacio Schengen: a los ciudadanos de la UE les basta el documento nacional de identidad o el pasaporte, sin trámites para estancias turísticas de menos de tres meses.",
     valuta:
-      "Euro (€), como en Italia: no hace falta cambiar.",
+      "Euro (€): no hace falta cambiar si vienes de la eurozona.",
     pagamenti:
       "Tarjetas y contactless funcionan en todas partes, incluso en las tiendas pequeñas y en los quioscos del centro. Algo de efectivo viene bien para los vendedores ambulantes y los cafés pequeños de barrio.",
     connettivita:
-      "Con una SIM italiana el roaming de la UE está incluido en las tarifas normales. En la ciudad la cobertura 4G/5G es buena; puede bajar un poco en las colinas boscosas de los alrededores de Sintra.",
+      "Con una SIM de un país de la UE el roaming está incluido en las tarifas normales. En la ciudad la cobertura 4G/5G es buena; puede bajar un poco en las colinas boscosas de los alrededores de Sintra.",
     salute:
       "La tarjeta sanitaria europea (TEAM) es válida. No se exige ninguna vacuna. En Lisboa el agua del grifo es potable.",
     sicurezza:
@@ -31,13 +31,13 @@ export const portogallo: Paese = {
       "El centro se visita bien a pie, pero Lisboa está sobre siete colinas y las cuestas son muchas y de verdad. Por eso existen los tranvías históricos (el 28 sobre todos), los funiculares (elevadores) y un ascensor panorámico, el Elevador de Santa Justa, además de metro, autobuses y trenes de cercanías, que casi siempre se pagan con la tarjeta contactless Viva Viagem/Navegante. Para Sintra, la forma más sencilla y económica es el tren regional desde la estación de Rossio, unos 40 minutos. Para una estancia entre Lisboa y Sintra no hace falta coche de alquiler.",
     costoVita: "Medio-bajo para los estándares de Europa occidental: comida sencilla 10-12 €, cena normal 15-20 € por persona, un café (bica) con un pastel de nata a menudo por menos de 3 €.",
     lingua: "Portugués. El inglés está extendido en el casco antiguo, en los hoteles y entre los más jóvenes; unas pocas palabras de portugués (bom dia, obrigado/a) siempre gustan.",
-    elettricita: "230 V, 50 Hz, enchufes de tipo C y F: los enchufes italianos de dos polos encajan sin problema, para los de tres polos con toma de tierra puede hacer falta un adaptador.",
-    fusoOrario: "UTC+0 (WET): una hora menos que en Italia todo el año, también con el horario de verano. Cuando en Italia son las 12:00, en Lisboa son las 11:00.",
+    elettricita: "230 V, 50 Hz, enchufes de tipo C y F: las clavijas europeas de dos polos encajan sin problema, para los de tres polos con toma de tierra puede hacer falta un adaptador.",
+    fusoOrario: "UTC+0 (WET): una hora menos que en la España peninsular todo el año, también con el horario de verano (la misma hora que en Canarias). Cuando en Madrid son las 12:00, en Lisboa son las 11:00.",
     clima:
       "Mediterráneo con influencia atlántica. Los veranos, de junio a agosto, son calurosos y secos, pero el viento los hace menos bochornosos que en el Mediterráneo interior. Los inviernos, de noviembre a marzo, son suaves y lluviosos, rara vez por debajo de los 5 °C. Para caminar todo el día entre las colinas las mejores estaciones son primavera y otoño.",
     festivita:
       "Junio es el mes de las Festas de Lisboa, que culminan en la noche de San Antonio (12-13 de junio): sardinas a la parrilla en la calle, música y fiestas de barrio por toda la Alfama. Son muy bonitas de vivir, pero la ciudad está mucho más llena de lo normal. El 10 de junio es la Fiesta Nacional de Portugal.",
-    emergenze: "Número único europeo 112. La Embajada de Italia está en Lisboa.",
+    emergenze: "Número único europeo 112. La mayoría de las embajadas están en Lisboa: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Ciudadanos UE: pasaporte o DNI en vigor. Reino Unido y EE. UU.: pasaporte expedido hace menos de 10 años y válido 3 meses tras salir del espacio Schengen.',
       visto: 'Sin visado para ciudadanos UE. Reino Unido y EE. UU.: sin visado hasta 90 días cada 180, con registro EES (huellas y foto) en la primera entrada. ETIAS aún no está operativo.',

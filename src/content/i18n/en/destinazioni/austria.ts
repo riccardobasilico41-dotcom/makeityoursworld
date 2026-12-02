@@ -340,7 +340,7 @@ export const destinazioniAustria: Destinazione[] = [
       },
       {
         domanda: "Is a day pass for public transport worth it?",
-        risposta: "Yes, if you take more than two rides a day: a single costs about €2.40, a day pass about €6 and a 48-hour pass about €14. The old town is walkable anyway.",
+        risposta: "Yes, if you take more than two rides a day: a single costs €3.20 since 2026, and the 24-hour ticket pays for itself in about three rides. The old town is walkable anyway.",
       },
       {
         domanda: "Where is the best area to stay in Vienna?",

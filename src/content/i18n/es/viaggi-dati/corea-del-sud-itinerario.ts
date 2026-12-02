@@ -22,7 +22,7 @@ export const coreaDelSudItinerarioMeta: TripMeta = {
     'En la DMZ hace falta el pasaporte original: en el control no se acepta ninguna copia',
     'Las haenyeo no salen a una hora fija: dependen de mareas, temporada y veda biológica, y las únicas salidas previsibles son las demostraciones organizadas',
     'Varias cosas tienen cupo y hay que reservarlas: Jardín Secreto de Changdeokgung, senderos de cima del Hallasan, templestay',
-    'Para alquilar el coche en Jeju hace falta el carné de conducir internacional, que se tramita en Italia antes de salir',
+    'Para alquilar el coche en Jeju hace falta el carné de conducir internacional, que se tramita en tu país antes de salir (en España, en la DGT)',
   ],
   budgetTotale: undefined,
   viaggioInBreve: {

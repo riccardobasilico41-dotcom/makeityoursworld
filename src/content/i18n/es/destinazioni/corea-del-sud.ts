@@ -356,7 +356,7 @@ export const destinazioniCoreaDelSud: Destinazione[] = [
       },
       {
         domanda: "¿Hace falta el K-ETA para entrar en Corea?",
-        risposta: "Para los italianos, la exención del K-ETA está prorrogada hasta el 31 de diciembre de 2026: basta con el pasaporte en vigor, sin visado, hasta 90 días. De todos modos se puede solicitar voluntariamente, por unos 10.000 wones, para pasar más rápido a la llegada.",
+        risposta: "Para los italianos, la exención del K-ETA está prorrogada hasta el 31 de diciembre de 2026 (si viajas a partir de 2027, compruébalo de nuevo): basta con el pasaporte en vigor, sin visado, hasta 90 días. De todos modos se puede solicitar voluntariamente, por unos 10.000 wones, para pasar más rápido a la llegada.",
       },
     ],
     esperienzeSlugs: ['gyeongbokgung-hanbok', 'gwangjang-cibo-strada', 'jjimjilbang'],

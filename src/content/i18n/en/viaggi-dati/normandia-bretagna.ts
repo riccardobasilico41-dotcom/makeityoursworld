@@ -24,7 +24,7 @@ export const normandiaBretagnaMeta: TripMeta = {
     'The weather remains a variable in every month: always bring the rain gear',
     'The bay of Mont-Saint-Michel is not crossed alone because of the quicksand',
     'Distances in Brittany are longer than the map suggests',
-    'The Bayeux Tapestry museum is affected by a long renovation project',
+    'The Bayeux Tapestry is at the British Museum in London until July 2027, and the Bayeux museum is closed for works until autumn 2027',
   ],
   budgetTotale: undefined,
   viaggioInBreve: {

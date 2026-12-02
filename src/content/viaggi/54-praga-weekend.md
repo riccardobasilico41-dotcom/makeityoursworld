@@ -39,7 +39,7 @@ La sera siamo rimasti in centro, ma con attenzione: i ristoranti sulla piazza e 
 **In pratica:** salita alla torre del Municipio Vecchio con biglietto a parte, circa 350 CZK, più circa 100 CZK per l'ascensore · lo spettacolo dell'orologio dura meno di un minuto e la piazza si riempie qualche minuto prima dell'ora · Chiesa di Tyn con orari ridotti, ingresso dai portici sul lato della piazza · per cena, hospoda a qualche isolato, controllando menù e prezzi prima di ordinare.
 
 ### Giorno 2 — Ponte Carlo, Malá Strana e il Castello di Praga
-Abbiamo attraversato il **Ponte Carlo** presto al mattino, prima delle 8, per evitare il grosso della folla. Sono 516 metri gotici, costruiti a partire dal 1357 su commissione di Carlo IV, con oltre settanta statue barocche (tutte copie: gli originali sono al riparo nei musei). La più antica e venerata è quella di **San Giovanni Nepomuceno**, del 1683.
+Abbiamo attraversato il **Ponte Carlo** presto al mattino, prima delle 8, per evitare il grosso della folla. Sono 516 metri gotici, costruiti a partire dal 1357 su commissione di Carlo IV, con una trentina di statue barocche (tutte copie: gli originali sono al riparo nei musei). La più antica e venerata è quella di **San Giovanni Nepomuceno**, del 1683.
 
 Dall'altra parte siamo entrati a **Malá Strana**, il quartiere barocco ai piedi del Castello: la Chiesa di San Nicola con la cupola verde, il **Muro di John Lennon**, coperto di graffiti da decenni, e l'**Isola di Kampa** sulla Moldava, con i suoi scorci sul fiume.
 
