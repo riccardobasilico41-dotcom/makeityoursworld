@@ -1,6 +1,7 @@
 import { siteConfig } from './site-config'
 import { LOCALE, type Lingua } from './i18n/config'
 import { localizza } from './i18n/percorsi'
+import { SITO } from './i18n/sito'
 
 /**
  * Helper per i dati strutturati schema.org. Restituiscono oggetti da passare a
@@ -13,6 +14,9 @@ function url(percorso: string, lingua: Lingua): string {
   return `${siteConfig.url}${localizza(percorso, lingua)}`
 }
 
+const ID_AUTORE = `${siteConfig.url}/#riccardo-basilico`
+const idSito = (lingua: Lingua) => `${url('/', lingua)}#sito`
+
 const T = {
   it: { jobTitle: 'Osteopata', knowsAbout: ['Viaggi', 'Itinerari di viaggio', 'Trekking', 'Osteopatia'] },
   en: { jobTitle: 'Osteopath', knowsAbout: ['Travel', 'Travel itineraries', 'Trekking', 'Osteopathy'] },
@@ -23,7 +27,7 @@ const T = {
 export function autore(lingua: Lingua) {
   return {
     '@type': 'Person',
-    '@id': `${siteConfig.url}/#riccardo-basilico`,
+    '@id': ID_AUTORE,
     name: 'Riccardo Basilico',
     alternateName: 'Rick',
     jobTitle: T[lingua].jobTitle,
@@ -35,6 +39,46 @@ export function autore(lingua: Lingua) {
 
 /** Versione italiana, tenuta per compatibilità. */
 export const AUTORE = autore('it')
+
+/**
+ * Dati del sito, nel layout di ogni pagina: WebSite (con la ricerca dell'archivio viaggi, che legge
+ * ?q=) e Blog, entrambi pubblicati da Rick. È un diario personale, non un'azienda: niente Organization
+ * inventata, l'editore è la persona. Gli @id legano questi nodi all'autore degli articoli.
+ */
+export function sitoJsonLd(lingua: Lingua) {
+  const home = url('/', lingua)
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': idSito(lingua),
+        name: siteConfig.brandName,
+        url: home,
+        description: SITO[lingua].description,
+        inLanguage: LOCALE[lingua].html,
+        publisher: { '@id': ID_AUTORE },
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: { '@type': 'EntryPoint', urlTemplate: `${url('/viaggi', lingua)}?q={search_term_string}` },
+          'query-input': 'required name=search_term_string',
+        },
+      },
+      {
+        '@type': 'Blog',
+        '@id': `${home}#blog`,
+        name: siteConfig.brandName,
+        description: SITO[lingua].description,
+        url: home,
+        inLanguage: LOCALE[lingua].html,
+        isPartOf: { '@id': idSito(lingua) },
+        author: { '@id': ID_AUTORE },
+        publisher: { '@id': ID_AUTORE },
+      },
+      autore(lingua),
+    ],
+  }
+}
 
 /** Autore, per la Home (il WebSite è già nel layout): dice a Google e ai motori AI chi c'è dietro il diario. */
 export function autoreJsonLd(lingua: Lingua) {
@@ -86,13 +130,10 @@ export function articoloViaggioJsonLd(
     url: url(percorso, lingua),
     image: `${url(percorso, lingua)}/opengraph-image`,
     inLanguage: LOCALE[lingua].html,
+    mainEntityOfPage: url(percorso, lingua),
     author: autore(lingua),
     publisher: autore(lingua),
-    isPartOf: {
-      '@type': 'Blog',
-      name: siteConfig.brandName,
-      url: siteConfig.url,
-    },
+    isPartOf: { '@id': `${url('/', lingua)}#blog` },
     articleSection: sezioni,
     ...(pubblicato ? { datePublished: pubblicato } : {}),
     ...(aggiornato ? { dateModified: aggiornato } : {}),
@@ -119,7 +160,9 @@ export function paginaLuogoJsonLd(
     name: nome,
     url: url(percorso, lingua),
     inLanguage: LOCALE[lingua].html,
+    isPartOf: { '@id': idSito(lingua) },
     author: autore(lingua),
+    publisher: { '@id': ID_AUTORE },
     ...(pubblicato ? { datePublished: pubblicato } : {}),
     ...(aggiornato ? { dateModified: aggiornato } : {}),
     about: { ...luogo, url: url(percorso, lingua) },
@@ -200,5 +243,55 @@ export function faqJsonLd(voci: DomandaRisposta[], lingua: Lingua) {
       name: v.domanda,
       acceptedAnswer: { '@type': 'Answer', text: v.risposta },
     })),
+  }
+}
+
+/**
+ * L'itinerario come TouristTrip: le tappe in ordine (ItemList), con il link alla scheda della
+ * destinazione quando esiste. Accompagna il BlogPosting della pagina viaggio, che resta il
+ * racconto; questo è il percorso, leggibile dai motori di risposta («itinerario di 7 giorni in…»).
+ * Sotto le due tappe non si emette nulla.
+ */
+export function viaggioTuristicoJsonLd(
+  {
+    titolo,
+    descrizione,
+    percorso,
+    tappe,
+    tipi,
+  }: {
+    titolo: string
+    descrizione: string
+    percorso: string
+    tappe: { nome: string; percorso?: string }[]
+    /** Stili del viaggio già tradotti (es. «Natura», «Città»): diventano touristType. */
+    tipi?: string[]
+  },
+  lingua: Lingua,
+) {
+  if (tappe.length < 2) return null
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'TouristTrip',
+    name: titolo,
+    description: descrizione,
+    url: url(percorso, lingua),
+    inLanguage: LOCALE[lingua].html,
+    ...(tipi?.length ? { touristType: tipi } : {}),
+    provider: { '@id': ID_AUTORE },
+    itinerary: {
+      '@type': 'ItemList',
+      numberOfItems: tappe.length,
+      itemListOrder: 'https://schema.org/ItemListOrderAscending',
+      itemListElement: tappe.map((t, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: {
+          '@type': 'Place',
+          name: t.nome,
+          ...(t.percorso ? { url: url(t.percorso, lingua) } : {}),
+        },
+      })),
+    },
   }
 }

@@ -1,6 +1,17 @@
 import type { NextConfig } from "next";
+import guidePdf from "./src/content/guide-pdf.json";
+import { siteConfig } from "./src/lib/site-config";
 
 const nextConfig: NextConfig = {
+  // Le guide PDF (public/guide-pdf/<slug>.pdf, in italiano) ripetono il testo della pagina del viaggio:
+  // l'header Link rel="canonical" dice a Google che l'originale è la pagina HTML, così il PDF non le
+  // ruba la posizione né conta come contenuto duplicato. Resta scaricabile e linkato come prima.
+  async headers() {
+    return Object.keys(guidePdf).map((slug) => ({
+      source: `/guide-pdf/${slug}.pdf`,
+      headers: [{ key: "Link", value: `<${siteConfig.url}/it/viaggi/${slug}>; rel="canonical"` }],
+    }));
+  },
   images: {
     // 50 solo per le filigrane (decorative, quasi trasparenti); 75 è il valore di sempre
     qualities: [50, 75],

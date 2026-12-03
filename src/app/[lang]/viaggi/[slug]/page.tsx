@@ -9,7 +9,6 @@ import { notFound } from 'next/navigation'
 import { listaPerViaggio, copertina as copertinaViaggio, editoriale } from '@/lib/i18n/contenuti'
 import { linguaCorrente } from '@/lib/i18n/server'
 import { type Lingua } from '@/lib/i18n/config'
-import { etichetta } from '@/lib/i18n/etichette'
 
 /** Vecchi indirizzi con «-360» (titoli rinominati il 30/10/2026): redirect permanente al nuovo. */
 import { Prose } from '@/components/Prose'
@@ -50,7 +49,11 @@ import { getPaese, getTripMeta } from '@/lib/geo'
 import type { ViaggioInBreve, TripMeta } from '@/lib/types'
 import { getContinente, slugify } from '@/lib/utils'
 import { JsonLd } from '@/components/JsonLd'
-import { articoloViaggioJsonLd, breadcrumbJsonLd, faqJsonLd } from '@/lib/structured-data'
+import { articoloViaggioJsonLd, breadcrumbJsonLd, faqJsonLd, viaggioTuristicoJsonLd } from '@/lib/structured-data'
+import { linkDestinazione } from '@/lib/link-destinazione'
+import { RelatedContent } from '@/components/RelatedContent'
+import { getAllConsigli } from '@/lib/consigli'
+import { etichetta, etichette } from '@/lib/i18n/etichette'
 import type { EditorialMeta } from '@/content/viaggi-editorial'
 import { getHeroVideo } from '@/content/viaggi-hero-video'
 import { pageMetadata, primoTitoloCheSta, titoloSeoViaggio } from '@/lib/seo'
@@ -109,6 +112,8 @@ const T = {
     treEsperienzePiuBelle: 'Le tre esperienze più belle',
     cosaCambierei: 'Cosa cambierei oggi',
     aChiLoConsiglio: 'A chi lo consiglio',
+    guideCollegate: 'Guide nate da questo viaggio',
+    guida: 'Guida',
   },
   en: {
     faqGiorni: (p: string) => `How many days do you need for a trip to ${p}?`,
@@ -156,6 +161,8 @@ const T = {
     treEsperienzePiuBelle: 'The three best experiences',
     cosaCambierei: 'What I would change today',
     aChiLoConsiglio: 'Who I recommend it to',
+    guideCollegate: 'Guides born from this trip',
+    guida: 'Guide',
   },
   es: {
     faqGiorni: (p: string) => `¿Cuántos días hacen falta para un viaje a ${p}?`,
@@ -203,6 +210,8 @@ const T = {
     treEsperienzePiuBelle: 'Las tres mejores experiencias',
     cosaCambierei: 'Qué cambiaría hoy',
     aChiLoConsiglio: 'A quién se lo recomiendo',
+    guideCollegate: 'Guías nacidas de este viaje',
+    guida: 'Guía',
   },
 } satisfies Record<Lingua, Record<string, string | ((p: string) => string)>>
 
@@ -318,6 +327,20 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
             lingua,
           ),
           breadcrumbJsonLd(briciole, lingua),
+          // il percorso: le tappe in ordine, con la scheda della destinazione quando c'è
+          viaggioTuristicoJsonLd(
+            {
+              titolo: viaggio.titolo,
+              descrizione: viaggio.descrizione,
+              percorso: `/viaggi/${viaggio.slug}`,
+              tappe: conPaesiDelleDestinazioni(meta).tappeMappa.map((tp) => ({
+                nome: tp.nome.replace(PREFISSO_TAPPA, '').trim(),
+                percorso: linkDestinazione(tp.destinazioneSlug, tp.paeseSlug, meta.paeseSlug) ?? undefined,
+              })),
+              tipi: etichette(meta.stile, lingua),
+            },
+            lingua,
+          ),
           // domande che si cercano davvero («how many days», «trip cost»), con le risposte già in pagina
           faqJsonLd(
             [
@@ -759,6 +782,19 @@ function SignatureViaggioContent({
             <FirmaAutore />
             <ProssimaDestinazione slug={viaggio.slug} lingua={lingua} />
             <AltreGuidePaese slug={viaggio.slug} lingua={lingua} />
+            {/* gli articoli del blog che citano questo viaggio: prima il link andava solo da loro a qui */}
+            <RelatedContent
+              titolo={t.guideCollegate}
+              items={getAllConsigli()
+                .filter((c) => c.viaggi.includes(viaggio.slug))
+                .slice(0, 6)
+                .map((c) => ({
+                  href: `/consigli/${c.slug}`,
+                  eyebrow: t.guida,
+                  titolo: c.testi[lingua].titolo,
+                  sottotitolo: c.testi[lingua].descrizione,
+                }))}
+            />
             <DomandeViaggio viaggio={viaggio.slug} lingua={lingua} domande={domande} />
             {giscusAttivo && (
               <CommentiGiscus

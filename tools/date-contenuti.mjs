@@ -1,4 +1,4 @@
-// Scrive src/content/date-contenuti.json: per viaggi, Paesi (destinazioni), meraviglie e consigli
+// Scrive src/content/date-contenuti.json: per viaggi, Paesi (destinazioni), esperienze, meraviglie e consigli
 // la data del primo commit (pubblicato) e dell'ultimo (aggiornato) che ha toccato i loro testi,
 // in qualsiasi lingua. Serve a datePublished/dateModified e alla data visibile in pagina.
 // Parte da solo con `npm run build` (prebuild); va lanciato anche prima di ogni commit
@@ -30,7 +30,7 @@ function date(files) {
   return { pubblicato: log[log.length - 1], aggiornato: modificato ? oggi : log[0] }
 }
 
-const out = { viaggi: {}, paesi: {}, meraviglie: {}, consigli: {} }
+const out = { viaggi: {}, paesi: {}, esperienze: {}, meraviglie: {}, consigli: {} }
 
 for (const f of fs.readdirSync(base + 'viaggi').filter((x) => x.endsWith('.md')).sort()) {
   const slug = f.replace(/^\d+-/, '').replace(/\.md$/, '')
@@ -41,6 +41,12 @@ for (const f of fs.readdirSync(base + 'viaggi').filter((x) => x.endsWith('.md'))
 for (const f of fs.readdirSync(base + 'destinazioni').filter((x) => x.endsWith('.ts')).sort()) {
   const d = date(LINGUE.map((l) => `${base}${l}destinazioni/${f}`))
   if (d) out.paesi[f.replace(/\.ts$/, '')] = d
+}
+
+// esperienze: un file per Paese, la data vale per tutte le schede di quel Paese
+for (const f of fs.readdirSync(base + 'esperienze').filter((x) => x.endsWith('.ts')).sort()) {
+  const d = date(LINGUE.map((l) => `${base}${l}esperienze/${f}`))
+  if (d) out.esperienze[f.replace(/\.ts$/, '')] = d
 }
 
 const meraviglieBase = LINGUE.map((l) => `${base}${l}meraviglie.ts`)

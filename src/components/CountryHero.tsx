@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { ArrowRight, CalendarDays, Clock, Compass, Wallet } from 'lucide-react'
 import { InfoPratiche } from './scheda/Blocchi'
 import { HeaderAction, PageHeader } from './ui/PageHeader'
@@ -26,6 +27,7 @@ export async function CountryHero({
   destinazioniHref,
   area,
   viaggio,
+  meta,
 }: {
   paese: Paese
   tripHref: string
@@ -35,6 +37,8 @@ export async function CountryHero({
   area?: { slug: string; nome: string }
   /** Dati reali del viaggio principale: le voci assenti non compaiono. */
   viaggio?: { durata?: string; periodo?: string; budget?: string; stile?: string[] }
+  /** Riga sotto l'apertura (es. la data di aggiornamento della scheda). */
+  meta?: ReactNode
 }) {
   const lingua = await linguaCorrente()
   const t = T[lingua]
@@ -89,6 +93,7 @@ export async function CountryHero({
         media={media}
         pieno
         credito={credito}
+        meta={meta}
       />
       {rapide.length > 0 && <InfoPratiche id="info-rapide" titolo={t.rapide} voci={rapide} avviso={false} />}    </>
   )

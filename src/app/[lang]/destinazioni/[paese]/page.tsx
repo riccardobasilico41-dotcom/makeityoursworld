@@ -22,7 +22,8 @@ import { PrimaDiPartire } from '@/components/scheda/PrimaDiPartire'
 import { FaqPaese } from '@/components/FaqPaese'
 import { MappaPaeseSezione } from '@/components/MappaPaeseSezione'
 import { JsonLd } from '@/components/JsonLd'
-import { breadcrumbJsonLd } from '@/lib/structured-data'
+import { breadcrumbJsonLd, paginaLuogoJsonLd } from '@/lib/structured-data'
+import { dateContenuto, dataLeggibile, ETICHETTA_AGGIORNATO } from '@/lib/date-contenuti'
 import { getAllPaesi, getPaese, getDestinazioniByPaese, getEsperienzeByPaese, getTripMeta } from '@/lib/geo'
 import { getAllViaggi, getViaggioBySlug } from '@/lib/viaggi'
 import { areaDelPaese, conPaesiDelleDestinazioni, datiFiltroViaggio, paesiDelViaggio } from '@/lib/viaggi-filtri'
@@ -209,13 +210,23 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
   const areaDati = areaSlug ? getArea(areaSlug) : undefined
   const area = areaDati ? { slug: areaDati.slug, nome: areaDati.nome[lingua] } : undefined
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Country',
-    name: paese.nome,
-    description: paese.descrizione,
-    inLanguage: LOCALE[lingua].html,
-  }
+  // la scheda del Paese come pagina con autore e date (su Country non esistono), il Paese in `about`
+  const date = dateContenuto('paesi', paeseSlug)
+  const jsonLd = paginaLuogoJsonLd(
+    {
+      nome: paese.nome,
+      percorso: `/destinazioni/${paeseSlug}`,
+      pubblicato: date?.pubblicato,
+      aggiornato: date?.aggiornato,
+      luogo: {
+        '@type': 'Country',
+        name: paese.nome,
+        description: paese.descrizione,
+        inLanguage: LOCALE[lingua].html,
+      },
+    },
+    lingua,
+  )
 
   return (
     <>
@@ -236,6 +247,13 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
         tripHref={tripPrincipale ? `/viaggi/${tripPrincipale.slug}` : '/viaggi'}
         destinazioniHref={destinazioni.length > 0 ? '#destinazioni' : undefined}
         area={area}
+        meta={
+          date ? (
+            <p className="text-sm">
+              {ETICHETTA_AGGIORNATO[lingua]} <time dateTime={date.aggiornato}>{dataLeggibile(date.aggiornato, lingua)}</time>
+            </p>
+          ) : undefined
+        }
         viaggio={
           tripPrincipale
             ? {
