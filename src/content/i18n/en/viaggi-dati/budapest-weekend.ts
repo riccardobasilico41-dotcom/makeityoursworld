@@ -70,7 +70,7 @@ export const budapestWeekendMeta: TripMeta = {
       pernottamento: 'Budapest',
       statoPernottamento: 'da-confermare',
       intensita: 'leggero',
-      costiNoti: 'bath admission roughly €20-30, towel and slippers for rent if not brought from home',
+      costiNoti: 'Széchenyi admission 13,200-15,800 HUF (about €36-43, 2026), towel and slippers for rent if not brought from home',
       destinazioneSlug: 'budapest',
       immagine: '/images/viaggi/budapest-weekend/giorno-03-szechenyi.jpg',
       imageAlt: 'The yellow facade and dome of the Széchenyi Baths seen from the outdoor pool, at sunset',
@@ -86,7 +86,7 @@ export const budapestWeekendMeta: TripMeta = {
     },
   ],
   budget: [
-    { etichetta: 'Baths', valore: 'about €20-30 per person per entry, towel and slippers often for rent' },
+    { etichetta: 'Baths', valore: 'Széchenyi about €36-43 per person (13,200-15,800 HUF, 2026), smaller baths less, towel and slippers often for rent' },
     { etichetta: 'Parliament', valore: 'paid guided tour, to be booked online in advance' },
     { etichetta: 'Danube cruise', valore: 'about €15-25 per person for the basic sightseeing ride' },
     { etichetta: 'Accommodation', valore: 'low-to-mid range among European capitals, rising in recent years' },

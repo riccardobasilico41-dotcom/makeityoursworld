@@ -3412,7 +3412,7 @@ export const destinazioniGiappone: Destinazione[] = [
       { nome: "Jingisukan", testo: "Lamb and vegetables cooked on a dome-shaped grill." },
       { nome: "Soup curry", testo: "Curry in broth with whole vegetables, born in Sapporo." },
     ],
-    comeArrivare: "From New Chitose airport the JR Rapid Airport train reaches Sapporo station in 33-37 minutes, about 1,230 yen, roughly from 6:40 to 23:20; a reserved seat costs about 840 yen more. Buses to the centre take 70-80 minutes, about 1,300 yen, and a taxi costs 15,000-20,000 yen. From Tokyo the flight takes about an hour and a half; the Shinkansen only goes as far as Shin-Hakodate-Hokuto, in the south of the island. In blizzards trains stop: allow some margin.",
+    comeArrivare: "From New Chitose airport the JR Rapid Airport train reaches Sapporo station in 33-37 minutes, about 1,230 yen, roughly from 6:40 to 23:20; a reserved seat costs 1,000 yen more (800 if booked ticketless). Buses to the centre take 70-80 minutes, about 1,300 yen, and a taxi costs 15,000-20,000 yen. From Tokyo the flight takes about an hour and a half; the Shinkansen only goes as far as Shin-Hakodate-Hokuto, in the south of the island. In blizzards trains stop: allow some margin.",
     costi: "TV Tower 1,200 yen; Clock Tower 350; Mount Moiwa ropeway and mini cable car 2,100 yen round trip; Okurayama chairlift 1,000; Shiroi Koibito Park 800; beer museum free. Daily budget per person, indicative: low €50-70 (business hotel, subway and ramen); mid €100-150 (central hotel, admissions, crab at the market); high €250 and up. During the Yuki Matsuri hotels cost much more.",
     luoghi: [
       {
@@ -3756,7 +3756,7 @@ export const destinazioniGiappone: Destinazione[] = [
     periodoMigliore: "January-February",
     erroriDaEvitare: ["Underestimating the cold: in Furano it often drops well below zero"],
     comeArrivare: "The nearest airport is Asahikawa: the bus to Furano takes about an hour and costs 790 yen, and also stops at the base of the slopes. From Sapporo by train you take the limited express to Takikawa and then the local Nemuro line train, about 2.5-3 hours in total depending on connections; there's also the Chuo Bus coach. Between Furano and Biei the train takes about 40 minutes and costs 800 yen. The slopes are about 3 km from the station, 5-10 minutes by taxi.",
-    costi: "Furano lift pass 8,000 yen a day in the 2025-26 season (2026-27 prices on the resort's website); Asahidake ropeway 2,800 yen round trip from November to May, 3,500 from June to October. Daily budget per person, indicative: low €80-110 (guesthouse, lift pass, simple food); mid €150-220 (hotel at the base, lift pass, rental); high €300 and up.",
+    costi: "Furano lift pass 8,000 yen a day in the 2025-26 season (2026-27 prices on the resort's website); Asahidake ropeway 3,000 yen round trip from November to May, 3,500 from June to October. Daily budget per person, indicative: low €80-110 (guesthouse, lift pass, simple food); mid €150-220 (hotel at the base, lift pass, rental); high €300 and up.",
     luoghi: [
       {
         nome: "Furano ski slopes",
@@ -3775,7 +3775,7 @@ export const destinazioniGiappone: Destinazione[] = [
         come: "By car or on an organised trip; in winter off-piste is done with a guide.",
         quando: "Clear days; in summer from July for the flowers.",
         tempo: "half a day",
-        costo: "Ropeway 2,800 yen round trip, 1,700 one way November-May (about €16)",
+        costo: "Ropeway 3,000 yen round trip, 1,800 one way November-May (about €17)",
         orari: "In winter first car at 9:00, last descent around 16:00; closed for maintenance from 16 November to 10 December 2026",
         url: "https://asahidake.hokkaido.jp/en/",
         lat: 43.66389,

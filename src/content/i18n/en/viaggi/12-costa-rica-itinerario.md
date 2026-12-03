@@ -15,14 +15,14 @@ Overall Costa Rica is beautiful. Incredible nature, surfing, animals everywhere.
 
 ## Scheda pratica
 - **When to go:** tropical climate all year, hot and humid, with possible rain especially on the coasts; in case of bad weather the itinerary may change. November is one of the months when you're less likely to meet whales at Uvita (the best season is January-March or July-October), but for the rest of the country it remains a good period.
-- **Documents/visa:** passport with at least 6 months of remaining validity. For tourist stays up to 180 days no visa is needed, but you must already hold the plane ticket out of the country.
-- **Currency:** Costa Rican colón (CRC), approximate rate €1 = 600 CRC. In tourist areas cards are accepted, but with high fees. Better to bring cash from home (better still US dollars, which circulate alongside the colón) and exchange only at banks or authorized exchange offices: in tourist centers, on the street, there are scams with "more favorable" rates that end in counterfeit bills.
+- **Documents/visa:** passport with at least 90 days of remaining validity from entry (6 months is safer). For tourist stays up to 180 days no visa is needed, but you must already hold the plane ticket out of the country.
+- **Currency:** Costa Rican colón (CRC), approximate rate €1 = about 480 CRC (December 2026). In tourist areas cards are accepted, but with high fees. Better to bring cash from home (better still US dollars, which circulate alongside the colón) and exchange only at banks or authorized exchange offices: in tourist centers, on the street, there are scams with "more favorable" rates that end in counterfeit bills.
 - **Approximate budget:** on top of flights and accommodation, figure a realistic spend of about €250 each for the extra activities. Activities in Costa Rica are expensive compared with the rest of Central America: a day of rafting or ziplining can cost $60-120 per person. I can confirm it: activities are very expensive and you almost always pay in dollars.
 - **Tips:** at restaurants they're already included (10%). For tour guides $5-10 per person is recommended; for the driver, who took us around for almost the whole itinerary, we left about $25 per person at the end of the trip.
 - **Getting around:** we hired a van with a driver for all the main transfers (active from early morning until evening, also usable for trips near the hotel on days with more free time), plus boats for Tortuguero and some excursions. In San José, and for the airport-center transfer, **Uber is much better than taxis**: it costs about a third less and is safer, because you can check the license plate of the incoming car.
 - **Safety:** it gave me a good impression. I never felt particularly in danger, but as in every Central American country, keep your eyes open. In the evening San José can be a bit dangerous, especially for women on their own. Better to always go out with company or by Uber and avoid the center after sunset (Barrio Escalante and La California, the neighborhoods where you usually sleep, remain safe and lively in the evening too). The same goes for Puerto Viejo at night.
 - **From the airport to the centre:** **Juan Santamaría (SJO)** airport is in Alajuela, about twenty kilometres from San José, half an hour to an hour depending on traffic · **Uber** about $15-25, from the pickup point shown in the app · orange **Taxi Aeropuerto** cabs, the only ones allowed to pick up outside arrivals, metered, about $25-35 · **TUASA** public buses to San José from the road in front of the terminal, roughly every 10 minutes from 4am to 10pm, fare of about 700 colones paid to the driver. On the way out people offer "cheaper" rides: ignore them and use only the orange taxis or the app.
-- **SIM/data:** a local 5 GB SIM costs about $5 (about 3,000 colones). In San José there are Claro or Kölbi stores, also at the airport (open from early morning until evening, cash only; it's better to pay in colones, the exchange rate is better).
+- **SIM/data:** a local 5 GB SIM costs about $5 (about 2,200 colones). In San José there are Claro or Kölbi stores, also at the airport (open from early morning until evening, cash only; it's better to pay in colones, the exchange rate is better).
 - **Food:** the food is ordinary, a mix of American and Central American, with lots of chicken, rice and beans. The fruit, on the other hand, is incredible. The food can be spicy; if you don't like that, just always say «no spicy» when you order. The staple dish is the **casado** (rice, beans, meat or fish, vegetables and fried plantain), found everywhere in the sodas (the cheap typical restaurants).
 - **Luggage:** compact 40/50/60 liter backpack or duffel bag, no wheeled suitcase. A large backpack as a "depot" and a smaller one to fill every day come in handy. You need comfortable shoes (no demanding treks, but lots of walking), water shoes mandatory for waterfalls and snorkeling, a rain jacket or poncho mandatory, high-protection mosquito repellent, sunscreen (very expensive on site) and a type A/B adapter (120V).
 - **On time, which is relative here:** it's one of the truest things I learned on this trip. In Costa Rica **Google Maps is not reliable** for real travel times: traffic, roads and unexpected events are part of the trip, like the very long waits at restaurants. That's why at lunch you often choose a lunch box or a menu ordered in advance, so as not to lose the best hours at the waterfalls.
@@ -57,7 +57,7 @@ In the Cahuita area I also recommend the **Jaguar Rescue Center**, in Puerto Vie
 
 For dinner you choose among the **Beach Break Bar and Restaurant** at Playa Cocles, the tacos of **Tasty Waves**, the pizza of **Amimodo** and the **Koki Beach Restaurant**, more elegant and more expensive, where in the evening you often see a sloth crossing the roof. Afterwards, at **Selina**, the hotel-hostel where the town's nightlife is concentrated, there's karaoke.
 
-**In practice:** the Playa Blanca sector, at the entrance to Cahuita village, is by donation; the Puerto Vargas sector has a fixed fee · local guide to book at least a week ahead, payment in cash · Jaguar Rescue Center by guided tour only, to book online
+**In practice:** the Playa Blanca sector, at the entrance to Cahuita village, is by donation; the Puerto Vargas sector has a fixed fee · local guide to book at least a week ahead, payment in cash · Jaguar Rescue Center by guided tour only, to book online, Monday to Saturday (closed on Sundays)
 
 ### Day 4 — To Tortuguero, between river and jungle
 A quick breakfast and off: an hour and a half by van to the port of **Moin**, then three hours by boat to **Tortuguero**, along canals immersed in the jungle. The ride is already a spectacle, with crocodiles, caimans, birds and monkeys on the banks. Tortuguero is gorgeous, it looks a lot like the Amazon and it's fantastic for nature. We had lunch on board with a typical casado.
@@ -134,6 +134,8 @@ The guided visit, included, lasts one to two hours, depending on pace and encoun
 
 What remained was the last long transfer, three and a half or four hours, to **San José**, with a stop for souvenirs. The farewell dinner was at the **Costa Rica Beer Factory**, where we'd stopped the first night, for a last toast all together with craft beer.
 
+*This is where the route splits. If you're carrying on to Panama, after Manuel Antonio you head for the Paso Canoas border instead of going back to San José; if you're flying home, follow days 12 and 13. Both options are explained in «Continuing to Panama».*
+
 **In practice:** Manuel Antonio about 18 dollars, only with an online ticket on the SINAC portal, closed on Tuesdays · no food in plastic bags and no alcohol, backpacks are checked · Manuel Antonio to San José about 3.5 to 4 hours
 
 ### Day 13 — Check-out and return
@@ -209,15 +211,31 @@ Overall Costa Rica is beautiful: incredible nature, surf, animals everywhere. At
 The only thing: activities are really expensive and you almost always pay in dollars. And at the end, instead of heading back to San José, we went to the border, crossed the bridge and the Panama adventure began.
 
 ## Continuing to Panama
-An option, instead of ending the trip in San José: from the Cahuita area you carry on to Panama. We went to the border, crossed the bridge, and the Panama adventure began. If you want to combine the two countries, this is how you get there from Costa Rica.
+For the last days there's a choice.
+
+- **Option A, carry on to Panama.** Instead of going back to San José after Manuel Antonio, you cross the border. From the Pacific coast, where this itinerary ends, the nearest crossing is **Paso Canoas**, on the Pan-American Highway. The one we used is the Caribbean crossing, **Sixaola-Guabito**, towards Bocas del Toro: it suits those who end the loop on the Caribbean coast, for example by moving Puerto Viejo and Cahuita to the end, because Uvita to Puerto Viejo is a long day on the road via San José.
+- **Option B, go back to San José** for the flight, as on days 12 and 13.
+
+We went to the border, crossed the bridge, and the Panama adventure began.
+
+**From the Caribbean: Sixaola-Guabito, towards Bocas del Toro**
 
 - **Puerto Viejo or Cahuita → Sixaola:** an hour to an hour and a half by local bus to Sixaola, the Costa Rican border town. Alternatively, there are door-to-door shuttles all the way to Bocas.
 - **Costa Rica exit tax:** leaving by land costs $8 per person, paid online on the Banco de Costa Rica website or at the BCR kiosks at the Sixaola border post, in dollars or colones.
 - **The bridge:** since 2021 there's the new binational bridge over the Sixaola River, which replaced the old railway bridge. You walk across in a few minutes.
-- **Entering Panama, at Guabito:** passport valid for at least six months. They may ask for an onward ticket, especially if you arrive by land from Costa Rica, and proof of at least $1,000 or a credit card. Panama is one hour ahead of Costa Rica.
+- **Entering Panama, at Guabito:** passport valid for at least three months on arrival (six is safer). They may ask for an onward ticket, especially if you arrive by land from Costa Rica, and proof of at least $1,000 or a credit card. Panama is one hour ahead of Costa Rica.
 - **Guabito → Bocas del Toro:** bus or shared taxi to Changuinola and then to Almirante. From there the water taxi reaches Bocas Town in about half an hour.
 
 The border offices close in the late afternoon: to reach Bocas the same day, set off early in the morning.
+
+**From the Pacific: Paso Canoas, towards David and Boquete**
+
+- **Uvita → Paso Canoas:** about two hours by car along the Costanera and the Pan-American Highway. Costa Rican rental cars usually can't cross the border: drop the car first and continue by bus or taxi.
+- **Exit tax:** $8 per person here too, online on the Banco de Costa Rica website or at the border post.
+- **Entering Panama:** the same documents as at Guabito.
+- **Paso Canoas → David:** about an hour by bus; from David you go on to Boquete or fly to Panama City.
+
+In 2026 truckers' blockades closed Paso Canoas for days at a time: check local news before you set off.
 
 ## Tag
 `#costarica` `#puravida` `#tortuguero` `#arenal` `#monteverde` `#uvita` `#manuelantonio` `#americacentrale` `#natura`

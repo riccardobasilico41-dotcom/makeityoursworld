@@ -27,7 +27,7 @@ La scelta delle tappe è il punto su cui si sbaglia di più. Dieci giorni non ba
 - **Elettricità:** 230V, prese C, D e M. Adattatore universale consigliato.
 - **Fuso orario:** UTC+5:30, 3 ore e mezza avanti rispetto all'Italia con l'ora legale, 4 e mezza in inverno.
 - **Ritmo:** cinque città in dieci giorni, con due trasferimenti lunghi in auto (Agra-Jaipur e Jodhpur-Udaipur) resi più leggeri da tappe lungo la strada.
-- **Dall'aeroporto al centro:** a Delhi Indira Gandhi (DEL) la metro Airport Express (linea arancione) parte dal Terminal 3 e arriva alla stazione New Delhi in circa 20 minuti, circa 60-65 rupie, dalle 4:45 alle 23:30 circa, gettone o QR alla biglietteria; dal Terminal 1 si raggiunge il T3 con la navetta o in taxi · taxi prepagato dal banco della Delhi Police dentro gli arrivi, circa 500-700 rupie per Connaught Place, il 25% in più tra le 23 e le 5 · Uber e Ola dall'area di ritiro segnalata, circa 400-700 rupie · da evitare chi si offre fuori dagli arrivi e chi dice che l'hotel è chiuso o pieno.
+- **Dall'aeroporto al centro:** a Delhi Indira Gandhi (DEL) la metro Airport Express (linea arancione) parte dal Terminal 3 e arriva alla stazione New Delhi in circa 20 minuti, circa 60-65 rupie, dalle 5 alle 23:30 circa, gettone o QR alla biglietteria; dal Terminal 1 si raggiunge il T3 con la navetta o in taxi · taxi prepagato dal banco della Delhi Police dentro gli arrivi, circa 500-700 rupie per Connaught Place, il 25% in più tra le 23 e le 5 · Uber e Ola dall'area di ritiro segnalata, circa 400-700 rupie · da evitare chi si offre fuori dagli arrivi e chi dice che l'hotel è chiuso o pieno.
 
 ## Itinerario giorno per giorno
 
@@ -85,7 +85,7 @@ Il **Forte di Mehrangarh** è il più impressionante del Rajasthan: mura alte fi
 
 Il pomeriggio è per il quartiere blu di **Navchokiya** e Brahmpuri, tra templi, cortili e scalinate, fino al pozzo a gradini di **Toorji ka Jhalra**, restaurato e circondato da caffè. Per chi vuole un'attività in più c'è la zipline sulle mura del forte, che passa sopra i bastioni e i laghetti.
 
-**In pratica:** Mehrangarh circa 600 rupie con audioguida per gli stranieri · Jaswant Thada biglietto a parte, poche decine di rupie per gli indiani, di più per gli stranieri · le scale dei vicoli blu non sono adatte ai trolley.
+**In pratica:** Mehrangarh 800 rupie con audioguida per gli stranieri · Jaswant Thada biglietto a parte, poche decine di rupie per gli indiani, di più per gli stranieri · le scale dei vicoli blu non sono adatte ai trolley.
 
 ### Giorno 9 — Da Jodhpur a Udaipur passando per il tempio di Ranakpur
 Il trasferimento più lungo del viaggio si fa in auto con autista, spezzandolo con una delle soste più belle del Rajasthan: il **tempio giainista di Ranakpur**, del Quattrocento, con 1.444 colonne di marmo scolpite tutte diverse e una luce che entra dai cortili interni. I non giainisti possono entrare solo nella fascia di mezzogiorno-pomeriggio: per questo conviene partire da Jodhpur in mattinata, per arrivare giusto all'apertura.
@@ -136,7 +136,7 @@ Prezzi a persona in camera doppia, voli intercontinentali esclusi (dall'Italia a
 - **Fascia economica (40-60 € al giorno):** guesthouse e haveli semplici, treni in CC e 3A, tuk-tuk e autista solo per i trasferimenti, pasti nei ristoranti locali.
 - **Fascia media (90-140 € al giorno):** hotel heritage, autista per i giorni di trasferimento, guida autorizzata per Taj e forti, ristoranti con terrazza.
 - **Fascia alta (da 250 € al giorno):** palazzi-hotel, autista per tutto il viaggio, guide private.
-- **Ingressi principali per stranieri:** Taj Mahal circa 1.300 rupie con il mausoleo, Forte di Agra circa 650, Fatehpur Sikri circa 600, Humayun e Qutub Minar circa 600 ciascuno, Amber 1.000, Hawa Mahal, Jantar Mantar e Nahargarh 600 ciascuno, City Palace di Jaipur circa 700, Mehrangarh circa 600, City Palace di Udaipur 400-700. In tutto, contare 9.000-11.000 rupie a testa (circa 90-110 €) per gli ingressi del viaggio (tariffe stranieri 2026, indicative).
+- **Ingressi principali per stranieri:** Taj Mahal circa 1.300 rupie con il mausoleo, Forte di Agra circa 650, Fatehpur Sikri circa 600, Humayun e Qutub Minar circa 600 ciascuno, Amber 1.000, Hawa Mahal, Jantar Mantar e Nahargarh 600 ciascuno, City Palace di Jaipur circa 700, Mehrangarh 800, City Palace di Udaipur 400-700. In tutto, contare 9.000-11.000 rupie a testa (circa 90-110 €) per gli ingressi del viaggio (tariffe stranieri 2026, indicative).
 
 ## Truffe comuni e sicurezza
 - **«Il tuo hotel è chiuso»:** tassisti e tuk-tuk dicono che l'hotel è pieno, chiuso o bruciato per portarti in un altro su commissione. Si risponde chiamando l'hotel, o si usa il transfer dell'hotel stesso.

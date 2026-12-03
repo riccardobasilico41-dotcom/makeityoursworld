@@ -23,11 +23,11 @@ We went in August, which every guide marks as the wrong season for Raja Ampat. I
 - **Bali tourist levy:** 150,000 IDR per person, paid online on the official Love Bali site (lovebali.baliprov.go.id).
 - **Domestic flights:** from Denpasar to Manado you fly direct, when the route is running, or via Makassar. Sorong has direct flights from Manado, Makassar and Jakarta. Garuda's direct Sorong-Denpasar flight is seasonal: in 2026 it was suspended from April and reinstated from October 25 until March 2027. In the months without it, you connect through Makassar or Jakarta. Routes change often: check them when you book and always leave a margin between flights.
 - **Sorong-Waisai ferry:** about 2 hours. The early-afternoon departure (2 pm) usually runs every day, the morning one not always. Tickets are bought at the port, economy or VIP: check times and prices on the spot. In Waisai the homestay boat picks you up.
-- **Raja Ampat permit (PIN):** it's mandatory and you pay it in Sorong, at the tourism office, or at Waisai port; it's often included in dive packages. Keep the receipt, because it's checked at several spots. The amount for foreigners changed in 2026 and the figures you find don't match: check it at the time.
+- **Raja Ampat regency fee and marine park fee:** these are two separate payments, both mandatory. Since 2026 the regency entry fee is 1,000,000 IDR per person for foreigners, about €50 at the December 2026 exchange rate, once per visit, free under 12: you pay it online on the regency's system or, as a fallback, at the counter in Waisai port. The marine park fee is extra, sold on kkprajaampat.id, and the amount only shows during checkout. Dive resorts and liveaboards often include both: ask in writing. Keep the receipts, because they're checked at several spots.
 - **Cash:** there are no ATMs on the Raja Ampat islands. Withdraw in Sorong or Waisai, before heading out to the islands.
 - **Time zones:** Bali and Sulawesi are on WITA (UTC+8), Raja Ampat is on WIT (UTC+9). You lose an hour flying to Sorong.
 - **Health:** no mandatory vaccinations. For Raja Ampat and Papua, see a travel medicine clinic before you go. Hospitals in the Papua region are few: according to gov.uk a serious emergency may require evacuation. You need insurance that covers it.
-- **Safety:** gov.uk advises caution in the Papua region, especially in Highland Papua and Central Papua, far from Raja Ampat, which is in Southwest Papua province. Before you leave, check your government's latest travel advice (e.g. GOV.UK, travel.state.gov).
+- **Safety:** Italy's foreign ministry advises against travel to the Papua region because of armed separatist groups, without distinguishing between provinces. gov.uk places the fighting mainly in Highland Papua and Central Papua, far from Raja Ampat, which is in Southwest Papua province. Make sure your insurance covers the area. Before you leave, check your government's latest travel advice (e.g. GOV.UK, travel.state.gov).
 - **At sea:** Raja Ampat's currents are strong and must be taken seriously. Some spots are only done at the right times, with a guide.
 - **From the airport to the centre:** at **Bali (DPS)** there are no trains: at the official taxi counter in arrivals the fare is fixed by zone, about 300,000-500,000 IDR to Ubud (1-1.5 hours), while Grab and Gojek, from the signposted pickup zone, cost about 200,000-300,000 IDR; the most relaxed option is a driver sent by your accommodation · whoever offers «transport?» just past customs is not official, and money changers outside banks often cheat · at **Manado (MDC)** the centre is about half an hour away and Grab works · at **Sorong (SOQ)** the ferry port for Waisai is 10-15 minutes by taxi, price to be agreed first.
 
@@ -73,7 +73,7 @@ By boat from the Manado pier to **Bunaken National Marine Park**. The crossing i
 
 For diving, compare operators, looking at safety, small groups and the state of the gear more than the price. Snorkelers get dropped at the more sheltered parts of the walls, because in the middle of the channel the current can be strong. Lunch is on the island or on the boat, and you're back in Manado in the afternoon. *There's a flight the next day: divers must respect the safety interval between the last dive and take-off.*
 
-**In practice:** boat Manado to Bunaken about 30-60 minutes · park entry for foreigners about 50,000 IDR per day, often included in tours · reef-safe sunscreen and a UV shirt · night in Manado, near the airport.
+**In practice:** boat Manado to Bunaken about 30-60 minutes · park entry for foreigners about 150,000 IDR per person, often included in tours · reef-safe sunscreen and a UV shirt · night in Manado, near the airport.
 
 ### Day 7 — Flight to Sorong, ferry to Waisai and Kri
 Morning flight from Manado to **Sorong**, then the 2 pm ferry to **Waisai**, about 2 hours. The flight takes just under an hour and a half, but flying east you lose an hour to the time zone. From the airport to Sorong port is a short taxi ride: get there with time to spare, buy the tickets and make a last withdrawal, because there are no ATMs on the islands. In Waisai you buy the park permit, and the homestay boat takes you to **Kri**.
@@ -136,7 +136,7 @@ Three islands in twelve days can be done, but every island deserves at least a w
 
 ## Practical tips / mistakes not to repeat
 - **Don't book tight connections** between domestic flights: routes and times change.
-- **Buy the Raja Ampat permit only at official points** (Sorong or Waisai port) and keep the receipt.
+- **Pay the Raja Ampat regency fee and marine park fee only through official channels** (online or at the Waisai port counter) and keep the receipts.
 - **Withdraw cash in Sorong or Waisai:** there are no ATMs on the islands.
 - **Stay in Raja Ampat homestays:** they cost less than resorts and the money reaches the families.
 - **Factor in the wind** from May to September: some longer transfers and some canceled outings.

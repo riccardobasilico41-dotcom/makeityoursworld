@@ -154,7 +154,7 @@ export const costaRica360Meta: TripMeta = {
     },
     {
       titoloGiorno: 'Día 12 — Parque Nacional Manuel Antonio y regreso a San José',
-      tratta: 'Uvita → Manuel Antonio → San José (1h30 + 3h30-4h)',
+      tratta: 'Uvita → Manuel Antonio → San José (1h30 + 3h30-4h); o bien hacia Panamá por la frontera de Paso Canoas',
       pernottamento: 'Casa Boutique Las Orquídeas',
       statoPernottamento: 'provato',
       intensita: 'intenso',

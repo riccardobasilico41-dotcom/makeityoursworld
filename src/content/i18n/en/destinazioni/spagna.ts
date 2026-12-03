@@ -1667,7 +1667,7 @@ export const destinazioniSpagna: Destinazione[] = [
     comeSpostarsi: "The metro (Euskotren/Metro Bilbao line) is efficient for reaching the Guggenheim and outlying areas; the historic center is covered on foot.",
     periodoMigliore: "June-September, like the rest of the North: cool and rainy climate all year, with summer as the most stable window.",
     costi:
-      "Guggenheim €12 full price in November 2026 (the rate changes with exhibitions and was higher in summer), free under 18; Museo de Bellas Artes €12, free on Tuesdays; combined ticket for both museums €16. Vizcaya Bridge: gondola crossing €0.60, walkway €11. A round of pintxos with a drink costs about €20-30 per person. Indicative daily budget per person, sharing a double room: low €70-90, mid €120-160, high over €230.",
+      "Guggenheim €15 full price, €7.50 for students aged 18-26 and over-65s, free under 18 (2026); Museo de Bellas Artes €12, free on Tuesdays; combined ticket for both museums €20. Vizcaya Bridge: gondola crossing €0.60, walkway €11. A round of pintxos with a drink costs about €20-30 per person. Indicative daily budget per person, sharing a double room: low €70-90, mid €120-160, high over €230.",
     erroriDaEvitare: [
       "Visiting the Guggenheim on a Monday without checking first: the museum is closed almost every Monday, except for a seasonal summer extension",
       "Treating Bilbao as a quick stop between San Sebastián and Cantabria: the Casco Viejo deserves at least a full evening",
@@ -1680,7 +1680,7 @@ export const destinazioniSpagna: Destinazione[] = [
         "come": "Metro to Moyúa and then on foot, or tram to the Guggenheim stop. You can also just see the outside, which is free, with the riverside walk.",
         "quando": "Tuesday to Sunday 10am-7pm; until 8pm in Holy Week and from 15 June to 13 September. Closed on Mondays, except for some special openings, including the summer Mondays. Closed on 25 December and 1 January. Early in the morning the light on the titanium is best.",
         "tempo": "2-3 hours inside, 30 minutes for the exterior",
-        "costo": "€12 full price, free under 18 (rate on the official website in November 2026: it changes with the season and the exhibitions)",
+        "costo": "€15 full price, €7.50 for students aged 18-26 and over-65s, free under 18 (December 2026); 50% off from 4 to 7 pm on the last day of each exhibition",
         "url": "https://www.guggenheim-bilbao.eus/",
         "consiglio": "Buy the ticket online and see the Serra rooms first; then the exterior at sunset.",
         "orari": "Tuesday-Sunday 10am-7pm; until 8pm in Holy Week and from 15 June to 13 September. Closed on Mondays, except summer Mondays and a few dates (2026). Closed 25 December and 1 January; closes at 5pm on 24 and 31 December.",
@@ -1704,7 +1704,7 @@ export const destinazioniSpagna: Destinazione[] = [
         "come": "Metro to Plaza Elíptica or tram to Abandoibarra or Guggenheim. The museum is in Doña Casilda park, on Plaza Eduardo Chillida.",
         "quando": "On Tuesdays entry is free but only some rooms are open: for the full collection pick another day.",
         "tempo": "1.5-2 hours",
-        "costo": "€12 full, €6 reduced, free under 18; combined with the Guggenheim €16 (2026)",
+        "costo": "€12 full, €6 reduced, free under 18; combined with the Guggenheim €20 (2026)",
         "orari": "Monday and Wednesday-Saturday 10am-7pm (collections close at 6pm); Tuesday 10am-6pm with fewer spaces; Sunday 10am-3pm. Closed 25 December, 1 and 6 January.",
         "lat": 43.26597,
         "lng": -2.93785,
@@ -1942,7 +1942,7 @@ export const destinazioniSpagna: Destinazione[] = [
       },
       {
         "domanda": "How much does the Guggenheim Bilbao cost?",
-        "risposta": "In November 2026 a full ticket costs €12, reduced €6, free under 18; the price changes with exhibitions. There is a €16 combined ticket with the Museo de Bellas Artes."
+        "risposta": "In December 2026 a full ticket costs €15, €7.50 for students aged 18-26 and over-65s, free under 18. There is a €20 combined ticket with the Museo de Bellas Artes."
       },
       {
         "domanda": "Do you need to book San Juan de Gaztelugatxe?",

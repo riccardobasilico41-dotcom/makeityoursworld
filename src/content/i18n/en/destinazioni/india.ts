@@ -1951,7 +1951,7 @@ export const destinazioniIndia: Destinazione[] = [
     comeSpostarsi: "On foot and by tuk-tuk; boats on the lake.",
     periodoMigliore: "October-March; after the monsoon the lakes are full.",
     costi:
-      "City Palace 400 rupees, about €4, one rate for Indians and foreigners (2023); boat to Jag Mandir 600 rupees, 800 at sunset (April 2025-March 2026); at Ranakpur non-Jains are usually admitted from noon. Daily budget per person sharing a double: €40-60 in guesthouses on the ghats, €90-140 in heritage hotels with a view, from €250 in lakeside palaces.",
+      "City Palace 400-700 rupees for foreigners depending on the source, with the camera and the crystal gallery extra (no up-to-date official price list: check citypalacemuseum.org); boat to Jag Mandir 600 rupees, 800 at sunset (April 2025-March 2026); at Ranakpur non-Jains are usually admitted from noon. Daily budget per person sharing a double: €40-60 in guesthouses on the ghats, €90-140 in heritage hotels with a view, from €250 in lakeside palaces.",
     erroriDaEvitare: ["Arriving at Ranakpur early in the morning: non-Jains only enter from noon", "Wearing leather at Ranakpur"],
     luoghi: [
       {

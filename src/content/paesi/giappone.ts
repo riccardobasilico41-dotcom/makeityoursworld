@@ -13,7 +13,7 @@ export const giappone: Paese = {
   scheda: {
     documenti:
       'Passaporto valido per tutta la durata del soggiorno, integro e ben leggibile: un documento rovinato può creare problemi al controllo immigrazione. Nessun visto per turismo fino a 90 giorni; è obbligatorio il biglietto di ritorno o di uscita dal paese. Conviene registrarsi su Visit Japan Web prima di partire, per avere i QR di immigrazione e dogana e saltare le code. Il sistema JESTA, di cui si parla spesso, non è ancora in vigore: l\'avvio è annunciato per l\'anno fiscale 2028.',
-    valuta: 'Yen giapponese (JPY), cambio indicativo 1 € = 160 yen. Conviene cambiare una parte di contanti prima di partire.',
+    valuta: 'Yen giapponese (JPY), cambio indicativo 1 € = 175 yen (al cambio di dicembre 2026). Conviene cambiare una parte di contanti prima di partire.',
     pagamenti:
       'Le carte sono sempre più accettate, ma il Giappone resta un paese dove i contanti servono: molti ristoranti piccoli, templi e mercati non prendono carte. I bancomat più affidabili per le carte estere sono quelli dei 7-Eleven e degli uffici postali. Utile una IC card ricaricabile (Suica o Pasmo) per metro, bus e konbini: costa 2.000 yen, di cui 500 di deposito rimborsabile.',
     connettivita:

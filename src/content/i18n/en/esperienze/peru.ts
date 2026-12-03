@@ -12,7 +12,7 @@ export const esperienzePeru: Esperienza[] = [
     percheFarla: "It's the only way to see Machu Picchu from above and understand its layout: from inside the citadel you can't perceive the shape of the whole. I did it and it's beautiful, but you have to book in time.",
     durata: 'about 2-3 hours round trip, on top of the site visit',
     periodo: 'all year, with assigned time slots; in the rainy season the steps become slippery',
-    costo: 'the circuit that includes Huayna Picchu or Machu Picchu Mountain costs about 200 soles (around $54), versus about 152 soles for the basic circuit',
+    costo: 'the circuit that includes Huayna Picchu or Machu Picchu Mountain costs about 211 soles (around $61), versus about 163 soles for the basic circuit',
     comePrenotare:
       "Only on the official Ministry of Culture portal, tuboleto.cultura.pe. Check availability at least 2-3 months ahead in any season and 3-4 months for the high season (June, July, August): spots are very few and go fast.",
     cosaPortare: 'Shoes with good grip, water, and the awareness that some stretches are narrow and exposed.',
@@ -87,7 +87,7 @@ export const esperienzePeru: Esperienza[] = [
     percheFarla: "Because it's the only moment of the lake tour when you leave the tourist circuit of the Uros and stay with the people who live there: for me it's the memory of the lake that stuck with me most.",
     durata: '2 days, 1 night, starting from the port of Puno',
     periodo: 'all year; from May to September the days are sunnier but the nights are freezing',
-    costo: 'roughly $30-60 per person for the two-day tour, among the best value for money in Peru',
+    costo: 'roughly $65-120 per person for the two-day tour, depending on the operator, among the best value for money in Peru',
     comePrenotare: "Through the Puno agencies, even the day before; it's best to pick one that works directly with the families on the island.",
     cosaPortare:
       "Heavy clothes for the night (at 12,500 feet (3,800 meters) there's no heating in the houses), a flashlight, cash in small bills and, if you like, a small useful gift for the host family: groceries rather than souvenirs.",

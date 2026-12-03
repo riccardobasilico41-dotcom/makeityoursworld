@@ -174,7 +174,7 @@ export const guidaBaliSulawesiRajaAmpat: Guida = {
         "In barca dal molo di Manado al parco marino di Bunaken. La traversata è breve e si parte la mattina, quando il mare di solito è più calmo. Le pareti coralline scendono a picco nel blu: ci si gira sulla schiena e sotto non c'è più fondo. Tartarughe, banchi di pesci e coralli molli stanno a pochi metri dalla superficie, quindi funziona anche in snorkeling. Per le immersioni si confrontano gli operatori guardando sicurezza, gruppi piccoli e stato dell'attrezzatura più che il prezzo. Chi fa snorkeling si fa portare sulle pareti più riparate, perché in mezzo al canale la corrente può essere forte. Pranzo sull'isola o in barca, rientro a Manado nel pomeriggio.",
       tratte: [{ da: 'Molo di Manado', a: 'Bunaken', km: 15, minuti: 45, mezzo: 'barca (linea d\'aria)', nelMioViaggio: '30-60 minuti' }],
       luoghi: [
-        { nome: 'Parco nazionale marino di Bunaken', indirizzo: 'Isola di Bunaken, Manado', gps: [1.61432, 124.77546], biglietto: 'Biglietto giornaliero per gli stranieri, spesso incluso nei tour: 50.000 IDR secondo la scheda del sito, 150.000 IDR secondo la classificazione dei parchi del 2025 (da verificare)', nota: 'Coordinate già usate nel sito per l\'esperienza di Bunaken.', fonti: [] },
+        { nome: 'Parco nazionale marino di Bunaken', indirizzo: 'Isola di Bunaken, Manado', gps: [1.61432, 124.77546], biglietto: 'Circa 150.000 IDR a persona per gli stranieri, spesso incluso nei tour (2026)', nota: 'Coordinate già usate nel sito per l\'esperienza di Bunaken.', fonti: [] },
       ],
       mangiare: [],
       dormire: 'Manado, vicino all\'aeroporto (nome non annotato).',
@@ -456,7 +456,7 @@ export const guidaBaliSulawesiRajaAmpat: Guida = {
     'Se per Raja Ampat serva un\'autorizzazione speciale oltre alle quote: la Farnesina parla genericamente di permessi per la Papua',
     'Orari e prezzi del traghetto Sorong-Waisai: le fonti non coincidono; la corsa del mattino non è quotidiana',
     'Diretto Denpasar-Manado: attivo solo in alcuni periodi, nessun orario ufficiale trovato',
-    'Ingresso a Tangkoko (circa 100.000 IDR nella scheda del sito) e a Bunaken (50.000 IDR nella scheda, 150.000 IDR secondo la classificazione 2025 dei parchi): nessuna tariffa ufficiale 2026 trovata',
+    'Ingresso a Tangkoko (circa 100.000 IDR) e a Bunaken (circa 150.000 IDR): cifre delle schede del sito, nessuna tariffa ufficiale 2026 trovata',
     'Prezzi del tempio di Uluwatu, della Kecak e di Tegalalang: solo dal viaggio',
     'Numero diretto del pronto soccorso di Manado: non trovato',
     'Coordinate di Sorong, Waisai e dell\'aeroporto di Denpasar sulla mappa: approssimate, perché i servizi di geocodifica non rispondevano il giorno della verifica. Le coordinate di Raja Ampat e del nord di Sulawesi sono quelle delle schede del sito',

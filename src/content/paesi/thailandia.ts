@@ -13,7 +13,7 @@ export const thailandia: Paese = {
   scheda: {
     documenti:
       'Passaporto con almeno 6 mesi di validità residua. Una modifica recente: dal 15 settembre 2026 l\'esenzione dal visto per i cittadini italiani è tornata a 30 giorni per ingresso, dopo il periodo in cui era stata estesa a 60. È obbligatoria anche la Thailand Digital Arrival Card (TDAC), da compilare online nelle 72 ore precedenti l\'arrivo e da mostrare alla frontiera. Può essere richiesta la prova di fondi: 20.000 THB a persona, 40.000 per nucleo familiare.',
-    valuta: 'Baht thailandese (THB), indicativamente 1 € = 35-40 THB.',
+    valuta: 'Baht thailandese (THB), circa 1 € = 37 THB al cambio di dicembre 2026.',
     pagamenti:
       'I bancomat sono ovunque, ma quasi tutte le banche thailandesi applicano una commissione fissa di circa 220 THB (6 € circa) su ogni prelievo con carta estera: conviene prelevare poche volte e importi consistenti. I 7-Eleven, aperti 24 ore e ovunque, servono per quasi tutto, ma per legge gli alcolici si vendono dalle 11 a mezzanotte (dal 29 maggio 2026).',
     connettivita:

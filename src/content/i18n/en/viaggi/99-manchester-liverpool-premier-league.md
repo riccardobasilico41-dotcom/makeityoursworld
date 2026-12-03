@@ -2,7 +2,7 @@
 
 **Stato bozza:** 🟡 in progress (areas Rick has visited many times, put together into one practical route; practical information checked in November 2026, to recheck before departure; first-person memories only those given by Rick, none invented)
 **Periodo del viaggio:**
-**Durata:** 4 days, 3 nights, plus an optional 3-day extension in the Peak District and the Lake District
+**Durata:** 4 days, 3 nights; with the optional 3-day extension in the Peak District and the Lake District, 7 days and 6 nights in all
 **Compagni di viaggio:** itinerary designed for a couple or a group of friends, all by train, tram and bus; a car is only needed if you want to explore the national parks freely
 **Categoria:** Europa · Inghilterra · Manchester · Liverpool · calcio · Premier League · Lake District · Peak District · natura · treno
 
@@ -118,7 +118,7 @@ Seeing a match in England is an experience in itself: the pub beforehand, the st
 - **Manchester:** in the centre, between Piccadilly, the Northern Quarter and Deansgate, so you have everything on foot and the trains to the airport and Liverpool close by. Salford Quays is handy for Old Trafford but far from the evening life.
 - **Liverpool:** around Liverpool ONE and the waterfront, walking distance from the Royal Albert Dock and Lime Street station. On home match weekends prices go up: book as soon as you know the date.
 - **Peak District:** you go back to sleep in Manchester; if you stay, there are pubs with rooms in Castleton and the Hope Valley.
-- **Lake District:** Ambleside or Grasmere the first night, Keswick the second. In the summer months and at weekends the B&Bs fill up early.
+- **Lake District:** Ambleside or Grasmere for the night of Day 6; Keswick if you add a night before heading home. In the summer months and at weekends the B&Bs fill up early.
 
 ## Where to eat
 - **In Manchester** the Northern Quarter and Ancoats are the areas for eating and drinking. Mackie Mayor, the old meat market turned food hall, is a stone's throw from the Northern Quarter.

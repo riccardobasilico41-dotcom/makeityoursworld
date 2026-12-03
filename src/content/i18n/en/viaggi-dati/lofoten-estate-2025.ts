@@ -103,8 +103,8 @@ export const lofotenEstate2025Meta: TripMeta = {
     {
       titoloGiorno: 'Day 7 — Bodø and Back to Oslo',
       tratta: 'Moskenes → ferry → Bodø → Misten/Kjerringøy → Bodø → flight → Oslo',
-      pernottamento: 'no overnight stay (return the same day)',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Citybox Hotel',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       destinazioneSlug: 'oslo',
       immagine: '/images/viaggi/lofoten-estate-2025/giorno-7-saltstraumen.jpg',

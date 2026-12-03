@@ -2,9 +2,9 @@ import type { Guida } from './types'
 
 /**
  * Guida PDF «Montenegro in 10 giorni». Il racconto viene da
- * src/content/viaggi/70-montenegro-itinerario.md, che è scritto in voce di guida
- * («Nessuna esperienza personale compare nel testo»): qui le giornate sono in
- * forma impersonale, senza ricordi dell'autore.
+ * src/content/viaggi/70-montenegro-itinerario.md. Il viaggio è di Rick (confermato),
+ * ma il testo è in voce di guida e i ricordi del diario non sono ancora annotati:
+ * qui le giornate restano in forma impersonale.
  *
  * Verifica del 2 dicembre 2026:
  * - Ingresso, registrazione, tassa di soggiorno, guida, frontiere, sanità, emergenze e
@@ -450,7 +450,6 @@ export const guidaMontenegroItinerario: Guida = {
     'Tariffa auto del traghetto Kamenari-Lepetane (circa 5 €): l\'operatore non pubblica un listino online',
     'Tassa di soggiorno per comune (circa 1 € a Kotor, Budva e Tivat): nessuna delibera 2026 trovata',
     'Prezzi di cattedrale di San Trifone, barche di Perast e del lago, rafting, zipline, pedaggi di Sozina e Smokovac-Mateševo, noleggi e supplementi per l\'uscita dal paese: da guide e dal viaggio',
-    'Convenzione sanitaria Italia-Montenegro: non confermata; la scheda paese del sito la cita, il viaggio l\'ha tolta. Chiedere alla propria ASL',
     'Telefono dell\'ospedale di Kotor e strutture sanitarie a Žabljak e Cetinje: non trovati su fonti ufficiali',
     'Date di apertura 2027 della strada panoramica del Durmitor',
     'Coordinate controllate sulle schede del sito: Nominatim non rispondeva il 2 dicembre 2026; Šćepan Polje e il tratto del rafting sono approssimati',

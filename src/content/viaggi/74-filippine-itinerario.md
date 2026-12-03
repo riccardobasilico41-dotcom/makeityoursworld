@@ -31,8 +31,8 @@ Le Filippine sono un Paese di isole, e il viaggio si costruisce intorno agli spo
 
 ### Come muoversi tra le isole
 - **Dall'aeroporto al centro:** a **Manila Ninoy Aquino (MNL)**, con terminal diversi e lontani tra loro, Pasay è a 15-30 minuti e Makati a 30-60, di più col traffico. **Grab** dalla zona di prelievo segnalata, circa 300-500 PHP per Makati · **taxi gialli** dell'aeroporto con tassametro, più cari ma regolari, circa 400-600 PHP · bus **UBE Express** verso Pasay e Makati, circa 150-200 PHP, comodo con poco bagaglio · i taxi bianchi senza tassametro e chi offre «corse a prezzo fisso» negli arrivi chiedono cifre fuori mercato · a **Cebu-Mactan (CEB)** Grab o taxi con tassametro, 30-60 minuti fino alla città.
-- **Voli interni:** Cebu Pacific e Philippine Airlines collegano Manila e Cebu con tutte le isole. Biglietti indicativamente 40-120 € a tratta, bagaglio in stiva spesso a parte. Le compagnie low cost cambiano spesso gli orari: conviene controllare la mail il giorno prima. AirSwift vola su El Nido da Manila, comodo ma più caro.
-- **Manila-El Nido:** volo su **Puerto Princesa** (1h20) e poi van condiviso fino a El Nido, 5-6 ore, indicativamente 600-800 PHP. In alternativa il volo diretto AirSwift.
+- **Voli interni:** Cebu Pacific e Philippine Airlines collegano Manila e Cebu con tutte le isole. Biglietti indicativamente 40-120 € a tratta, bagaglio in stiva spesso a parte. Le compagnie low cost cambiano spesso gli orari: conviene controllare la mail il giorno prima. Su El Nido vola Cebgo (la ex AirSwift), comodo ma più caro: dal 29 marzo 2026 parte da Clark, a nord di Manila, e non più dall'aeroporto di Manila.
+- **Manila-El Nido:** volo su **Puerto Princesa** (1h20) e poi van condiviso fino a El Nido, 5-6 ore, indicativamente 600-800 PHP. In alternativa il volo diretto Cebgo da Clark.
 - **El Nido-Coron:** traghetto veloce (Montenegro Lines, Phimal e altre compagnie), 3,5-4 ore, indicativamente 1.800-3.500 PHP a persona secondo compagnia e classe. I traghetti lenti impiegano 7-9 ore. Partono al mattino e vengono annullati con mare mosso. Oppure la **spedizione in barca di 3-5 giorni** tra le isole, con notti in campi sulla spiaggia (vedi le varianti).
 - **Coron-Cebu:** volo diretto da Busuanga su Cebu, circa 1h15; senza diretto, via Manila.
 - **Cebu-Moalboal:** auto privata (3 ore, indicativamente 3.000-4.000 PHP) o bus Ceres dal South Bus Terminal (4 ore, meno di 250 PHP).
@@ -64,12 +64,12 @@ Con il volo del mattino siamo arrivati a **Puerto Princesa**, la capitale di Pal
 
 I van si prenotano online o all'uscita dell'aeroporto di Puerto Princesa, e conviene sceglierne uno che parta presto per non arrivare con il buio. *La strada è lunga e piena di curve nella parte finale: chi soffre l'auto prende posto davanti e porta acqua e qualcosa da mangiare.* A El Nido le zone dove dormire sono il paese, comodo per i tour e i ristoranti ma rumoroso, e **Corong-Corong**, più tranquilla e con il tramonto davanti. Le agenzie in paese vendono i tour A, B, C e D a prezzi simili: si prenota la sera per il giorno dopo.
 
-**In pratica:** volo Manila-Puerto Princesa indicativamente 40-90 € · van condiviso per El Nido indicativamente 600-800 PHP, 5-6 ore · tassa ambientale (ETDF) 400 PHP, valida 10 giorni · in alternativa volo diretto AirSwift su El Nido, più caro.
+**In pratica:** volo Manila-Puerto Princesa indicativamente 40-90 € · van condiviso per El Nido indicativamente 600-800 PHP, 5-6 ore · tassa ambientale (ETDF) 400 PHP, valida 10 giorni · in alternativa volo diretto Cebgo da Clark su El Nido, più caro.
 
 ### Giorno 3 — El Nido: le lagune del Tour A
-Il **Tour A** è quello delle lagune. Siamo partiti in bangka, la barca con i bilancieri, verso l'isola di **Miniloc**: la **Big Lagoon**, che si attraversa in kayak tra pareti di calcare, la **Small Lagoon**, in cui si entra nuotando da una fessura nella roccia, la **Secret Lagoon** e le spiagge di Shimizu e 7 Commando per il pranzo. La Big Lagoon ha ingressi a fasce orarie per limitare le barche: si prenota il giorno prima.
+Il **Tour A** è quello delle lagune. Siamo partiti in bangka, la barca con i bilancieri, verso l'isola di **Miniloc**: la **Big Lagoon**, che si attraversa in kayak tra pareti di calcare, la **Secret Lagoon** e le spiagge di Shimizu e 7 Commando per il pranzo. La **Small Lagoon**, in cui si entra nuotando da una fessura nella roccia, dal 2018 fa parte del Tour D: chi la vuole vedere aggiunge quel giro. La Big Lagoon ha ingressi a fasce orarie per limitare le barche: si prenota il giorno prima.
 
-Le barche partono dalla spiaggia del paese a metà mattina e rientrano nel tardo pomeriggio, dopo cinque o sei soste tra lagune e spiagge. Il pranzo si cucina a bordo e si mangia su una spiaggia: pesce alla griglia, riso, frutta. *Nella Small Lagoon si entra con la bassa marea o a nuoto: chi non è sicuro in acqua tiene il giubbotto, che le barche hanno a bordo.* L'acqua delle lagune è più bassa e calma del mare aperto, e il momento migliore è la mattina, quando la luce entra tra le pareti e le barche sono ancora poche.
+Le barche partono dalla spiaggia del paese a metà mattina e rientrano nel tardo pomeriggio, dopo cinque o sei soste tra lagune e spiagge. Il pranzo si cucina a bordo e si mangia su una spiaggia: pesce alla griglia, riso, frutta. *Nella Big Lagoon le barche non entrano: si va a nuoto o in kayak, e chi non è sicuro in acqua tiene il giubbotto, che le barche hanno a bordo.* L'acqua delle lagune è più bassa e calma del mare aperto, e il momento migliore è la mattina, quando la luce entra tra le pareti e le barche sono ancora poche.
 
 **In pratica:** Tour A indicativamente 1.200-1.800 PHP a persona con pranzo · ingresso alla Big Lagoon circa 200 PHP e kayak 150-200 PHP, a parte · scarpe da scoglio, maschera propria, sacca impermeabile · rientro nel tardo pomeriggio.
 
@@ -172,11 +172,11 @@ Le lezioni si prenotano il giorno prima nelle scuole lungo la strada principale,
 **In pratica:** lezione di surf con istruttore e tavola indicativamente 500-1.000 PHP l'ora · Cloud 9 e le onde di reef sono per surfisti esperti · ultima sera: bagaglio pronto per il volo del mattino · restituire lo scooter la sera.
 
 ### Giorno 18 — Rientro da Siargao
-Volo mattutino da Siargao su **Manila** o **Cebu** e coincidenza con il volo internazionale. Con i voli interni filippini conviene lasciare almeno quattro-cinque ore tra l'arrivo del volo da Siargao e la partenza del volo per l'Europa, e, se il biglietto lo consente, è ancora meglio dormire una notte a Manila o a Cebu.
+Volo mattutino da Siargao su **Cebu** o **Clark** e coincidenza con il volo internazionale: nel 2026 non ci sono voli diretti Siargao-Manila, e per Manila si fa scalo. Con i voli interni filippini conviene lasciare almeno quattro-cinque ore tra l'arrivo del volo da Siargao e la partenza del volo per l'Europa, e, se il biglietto lo consente, è ancora meglio dormire una notte a Cebu, a Clark o a Manila.
 
 Per l'aeroporto di Sayak si parte da General Luna con almeno un'ora di anticipo sul check-in, prenotando il van il giorno prima. *I voli interni hanno franchigie di bagaglio spesso più basse di quelli internazionali: maschera, pinne e souvenir possono far superare il limite, e il supplemento in aeroporto costa di più.* Se si vola via Manila, bisogna controllare se l'arrivo e la partenza sono nello stesso terminal: in caso contrario c'è un trasferimento in navetta o in auto che, con il traffico, può richiedere molto tempo.
 
-**In pratica:** volo Siargao-Manila o Cebu indicativamente 50-120 € · margine di almeno 4-5 ore per la coincidenza internazionale · a Manila il terminal del volo interno e quello internazionale possono essere diversi · van per l'aeroporto prenotato il giorno prima.
+**In pratica:** volo Siargao-Cebu o Clark indicativamente 50-120 € · margine di almeno 4-5 ore per la coincidenza internazionale · a Manila il terminal del volo interno e quello internazionale possono essere diversi · van per l'aeroporto prenotato il giorno prima.
 
 ## Dove dormire
 - **Manila:** fascia media: hotel di Pasay vicino all'aeroporto o a Makati, 50-90 €.
@@ -229,7 +229,7 @@ Ordine di grandezza: **1.600-2.600 € a persona** in due, voli internazionali e
 Le Filippine sono un viaggio di mare per chi ama stare in acqua: quasi ogni giorno una barca, uno snorkeling o un'immersione. Per il canyoning di Kawasan siamo partiti al mattino presto, per evitare la folla. Qualche imprevisto tra traghetti e voli va messo in conto: un giorno di margine e un occhio alla stagione dei tifoni.
 
 ## Nota su questa bozza
-Guida costruita su ricerca documentale: scheda Viaggiare Sicuri, portale ufficiale eTravel e Bureau of Immigration, siti di compagnie aeree e di traghetti, uffici turistici locali, guide recenti. **Non contiene esperienze dirette.** Prezzi di tour, traghetti e tasse ambientali cambiano spesso e sono indicativi; orari dei voli interni e dei traghetti vanno ricontrollati vicino alla partenza.
+Viaggio fatto da Rick; le informazioni pratiche sono state verificate su scheda Viaggiare Sicuri, portale ufficiale eTravel e Bureau of Immigration, siti di compagnie aeree e di traghetti, uffici turistici locali, guide recenti. Prezzi di tour, traghetti e tasse ambientali cambiano spesso e sono indicativi; orari dei voli interni e dei traghetti vanno ricontrollati vicino alla partenza.
 
 ## Materiale grezzo (appunti, non ancora editato)
 **Note di redazione:**

@@ -21,11 +21,11 @@ export const montenegro: Paese = {
     connettivita:
       "European roaming at domestic rates doesn't apply: with an EU SIM, data can cost a lot. Tourist SIMs from One, Crnogorski Telekom and m:tel at the airport and in kiosks, or an eSIM. Good coverage on the coast and in the towns, poor in some areas of Durmitor and in the Tara canyon.",
     salute:
-      "No vaccinations required. The European health insurance card is not valid (Montenegro has bilateral health agreements with some countries, Italy among them), so travel insurance is advisable. Ticks in mountain meadows; strong sun in summer.",
+      "No vaccinations required. The European health insurance card is not valid and treatment is often paid in cash, so take travel insurance that covers medical costs and repatriation. Ticks in mountain meadows; strong sun in summer.",
     sicurezza:
       "A safe country for tourists. Petty theft in the crowded coastal resorts in summer; the main risk is driving on narrow mountain roads, with reckless overtaking and high speeds from locals.",
     trasportiInterni:
-      "Rental car from Tivat or Podgorica (€30-60 a day in summer), with headlights on in daytime, an alcohol limit of 0.03% (0.3 g/l) and frequent checks. To leave the country you need written authorization from the rental company and a green card. Kamenari-Lepetane ferry across the Bay, about €5 for the car, day and night. Buses between the main towns, train Bar-Podgorica-north. Overnight ferries Bari-Bar from Italy.",
+      "Rental car from Tivat or Podgorica (€30-60 a day in summer), with headlights on in daytime, an alcohol limit of 0.03% (0.3 g/l) and frequent checks. To leave the country you need written authorization from the rental company and a green card. Kamenari-Lepetane ferry across the Bay, about €5 for the car, day and night. Buses between the main towns, train Bar-Podgorica-north. The Bari-Bar ferry from Italy has run only in summer in recent years, and in summer 2026 there was no direct service: travelers with a car go via Durrës, in Albania, or via Croatia.",
     costoVita:
       "Cheaper than Croatia and Italy, but with high prices on the coast in July-August. A meal in a konoba €15-30, a double room €40-150 depending on range.",
     lingua:
@@ -40,7 +40,7 @@ export const montenegro: Paese = {
       "Police 122, ambulance 124, fire brigade 123, single European number 112. Foreign embassies are in Podgorica.",
     primaDiPartire: {
       documento: 'EU citizens: passport, or national ID card for stays of up to 30 days. UK and US: passport issued less than 10 years ago and valid 3 months beyond departure.',
-      visto: 'No visa for up to 90 days; not in the EU or Schengen. Register within 24 hours: hotels do it, in private lets it\'s up to you. UK: 90 days in any 180.',
+      visto: 'No visa for up to 90 days; not in the EU or Schengen. Hotels register you; in private lets it\'s up to you, within 24 hours according to the UK government (the Italian foreign ministry says 48): best do it on arrival. UK: 90 days in any 180.',
       vaccini: 'None required. Recommended: routine vaccines up to date (including measles), hepatitis A and B.',
       sim: 'No EU or UK roaming deal, so home data can be costly. Local prepaid SIMs are sold on arrival, including short tourist bundles.',
       pagamenti: 'Euro. Cards are accepted in most hotels, restaurants, bars, petrol stations and supermarkets; ATMs in every town.',

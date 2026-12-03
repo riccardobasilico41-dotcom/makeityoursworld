@@ -34,7 +34,7 @@ export const irlandaDelNord: Paese = {
     clima:
       'Oceánico como en el resto de la isla: veranos frescos, inviernos suaves, lluvia frecuente y viento en la costa de Antrim. De primavera a otoño los días son largos.',
     festivita: 'El 12 de julio es festivo en Irlanda del Norte: muchas tiendas cierran y hay desfiles de la Orden de Orange.',
-    emergenze: 'Funcionan tanto el 999 como el 112.',
+    emergenze: 'Funcionan tanto el 999 como el 112. Para los ciudadanos italianos es competente el Consulado General de Italia en Edimburgo, que cubre Escocia e Irlanda del Norte: Italy House, 20-22 East London Street, Edinburgh EH7 4BQ (consolato.edimburgo@esteri.it, consedimburgo.esteri.it). Los viajeros de otras nacionalidades deben localizar antes de salir el consulado de su país.',
     primaDiPartire: {
       documento: 'Hace falta pasaporte: el DNI no se acepta, ni siquiera llegando desde la República de Irlanda.',
       visto: 'Sin visado, pero hace falta la ETA (20 £, unida al pasaporte) aunque se llegue en coche desde la República; exentos los residentes legales en Irlanda. También para EE. UU.',

@@ -17,7 +17,7 @@ export const brightonSevenSistersMeta: TripMeta = {
   ritmo:
     'Il primo giorno è una lunga passeggiata lungo il Tamigi e dentro Richmond Park, con il treno da Londra. Il secondo è leggero, a piedi per Brighton. Il terzo è una camminata di circa 6 chilometri sulle scogliere, su e giù per le colline, con il bus all\'andata e al ritorno.',
   trasporti:
-    'Treno da Londra Waterloo a Kingston e da Richmond a Waterloo il primo giorno. Poi treno da Londra Victoria o London Bridge a Brighton, oppure da Gatwick. Bus 12 e 12X da Brighton a Seven Sisters Country Park, bus da East Dean o da Birling Gap per il ritorno, treno per Londra.',
+    'Treno da Londra Waterloo a Kingston e da Richmond a Waterloo il primo giorno. Poi treno da Londra Victoria o London Bridge a Brighton, oppure da Gatwick. Bus 12, 12A e 12X da Brighton a Seven Sisters Country Park, bus da East Dean o da Birling Gap per il ritorno, treno per Londra.',
   stile: ['mare', 'città', 'natura', 'trekking', 'parchi'],
   adattoA: [
     'chi è a Londra e vuole un giorno o un weekend al mare',

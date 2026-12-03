@@ -170,7 +170,7 @@ Prezzi a persona in camera doppia, voli esclusi (dall'Italia a Tivat o Podgorica
 Il Montenegro è un viaggio di contrasti a distanza ravvicinata: le pietre veneziane di Kotor e il silenzio di un lago glaciale, l'acqua calma delle Bocche e le rapide del Tara, la folla della costa in agosto e i pastori sull'altopiano del Durmitor. Dieci giorni bastano per vedere entrambe le metà, e per capire perché chi lo visita spesso torna, magari attraversando una frontiera in più.
 
 ## Nota su questa bozza
-Itinerario e informazioni pratiche costruiti con ricerca documentale (ente nazionale del turismo, parchi nazionali del Montenegro, Viaggiare Sicuri, noleggiatori, guide e blog recenti), aggiornati a ottobre 2026. Prezzi di mura, parchi, traghetti, noleggi e alloggi cambiano spesso e sono indicativi: vanno riverificati prima di partire. Nessuna esperienza personale compare nel testo: apertura e chiusura sono scritte in voce di guida, in attesa dei ricordi dell'autore.
+Itinerario e informazioni pratiche costruiti con ricerca documentale (ente nazionale del turismo, parchi nazionali del Montenegro, Viaggiare Sicuri, noleggiatori, guide e blog recenti), aggiornati a ottobre 2026. Prezzi di mura, parchi, traghetti, noleggi e alloggi cambiano spesso e sono indicativi: vanno riverificati prima di partire. Il viaggio è di Rick (confermato): il testo è in voce di guida e i suoi ricordi si aggiungono dal diario.
 
 ## Materiale grezzo (appunti, non ancora editato)
 **Note di redazione (ottobre 2026):** Ricordi personali da aggiungere dal diario. Da integrare: alloggi usati e prezzi pagati, noleggiatore, operatore di rafting. Foto dei giorni da recuperare.

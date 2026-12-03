@@ -36,7 +36,7 @@ export const esperienzeGermania: Esperienza[] = [
       "Es una de las concentraciones de museos más importantes de Europa, en un área que se atraviesa a pie en pocos minutos, con obras de nivel mundial que van del antiguo Egipto a Mesopotamia y hasta la pintura europea del siglo XIX.",
     durata: 'media jornada para una visita que toque al menos dos museos con calma; una jornada entera para verlos todos',
     periodo: 'todo el año, porque es todo en interior',
-    costo: "entrada por museo, orientativamente 12-14 €; entrada combinada para toda la isla (Museumsinsel-Ticket) en torno a 24-29 €",
+    costo: "entrada por museo hasta 14 € (Neues Museum 14 €); entrada de un día para toda la isla (Museumsinsel-Ticket) 24 €",
     comePrenotare:
       "Se aconseja comprar online con hora reservada, sobre todo para el Pergamonmuseum y el Neues Museum los fines de semana y en temporada alta, para evitar colas en taquilla.",
     cosaPortare: 'Ningún equipamiento especial; conviene comprobar online qué salas están abiertas.',

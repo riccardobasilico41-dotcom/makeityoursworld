@@ -18,7 +18,7 @@ export const provenzaCamargueMeta: TripMeta = {
   puntiForti: [
     'El Pont du Gard, con el baño en el río bajo los arcos romanos',
     'Los flamencos y los caballos blancos de la Camarga',
-    'Las Gargantas del Verdon, el cañón más profundo de Europa',
+    'Las Gargantas del Verdon, uno de los cañones más profundos de Europa',
   ],
   criticita: [
     'La lavanda tiene una ventana de floración corta y distinta en cada meseta',

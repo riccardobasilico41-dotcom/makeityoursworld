@@ -20,7 +20,7 @@ export const destinazioniNorvegia: Destinazione[] = [
       'Museo Astrup Fearnley (edificio de Renzo Piano)',
       'Oslo Opera House, con subida al tejado para la vista sobre la ciudad y el mar',
       "El Vigeland Park (Frognerparken), el mayor parque de esculturas del mundo obra de un solo artista: más de 200 estatuas de bronce, granito y hierro de Gustav Vigeland, entrada libre y siempre abierto. Es la atracción más visitada de toda Noruega",
-      "La península de Bygdøy, con el Fram Museum (dedicado al barco polar usado por Nansen y Amundsen) y el Kon-Tiki Museum (la balsa de Thor Heyerdahl): el Viking Ship Museum de la misma península, en cambio, está cerrado por una reforma que debería durar hasta 2027, con los barcos vikingos en traslado hacia el nuevo Museum of the Viking Age: antes de programar la visita conviene comprobar la fecha de reapertura",
+      "La península de Bygdøy, con el Fram Museum (dedicado al barco polar usado por Nansen y Amundsen) y el Kon-Tiki Museum (la balsa de Thor Heyerdahl): el Viking Ship Museum de la misma península, en cambio, está cerrado, con los barcos vikingos en traslado hacia el nuevo Museum of the Viking Age, cuya apertura se ha aplazado a 2028: antes de programar la visita conviene comprobar la fecha de reapertura",
     ],
     cosaFare: [
       'Paseo a pie desde el Palacio Real hasta Aker Brygge y la Ópera',
@@ -41,7 +41,7 @@ export const destinazioniNorvegia: Destinazione[] = [
       "Flytoget unos 276 NOK por trayecto, tren regional unos 125 NOK. Parque Vigeland y tejado de la Ópera gratis; Fram 180 NOK (unos 17 €), Munch y Nasjonalmuseet 220 NOK cada uno (unos 20 €). Crucero por el Oslofjord de 1,5-2 horas: orientativamente 45-70 € por persona. Presupuesto diario por persona, sin alojamiento: bajo 60-80 € (supermercado, transporte, atracciones gratuitas), medio 110-150 € (comida fuera, cena media, un museo), alto más de 200 €.",
     erroriDaEvitare: [
       'Si se va a Café Sara en fin de semana, reservar: por la noche es un local muy concurrido',
-      'Programar la visita al Viking Ship Museum de Bygdøy sin informarse antes: está cerrado por reforma, con reapertura prevista no antes de 2027',
+      'Programar la visita al Viking Ship Museum de Bygdøy sin informarse antes: está cerrado, y el nuevo Museum of the Viking Age no abrirá hasta 2028',
     ],
     miaEsperienza:
       "Oslo para mí fue una parada breve pero agradable en ambos extremos del viaje: una tarde de paseo tranquilo el primer día, y una última cena relajada en Café Sara al regreso, después de una semana de trekking.",
@@ -87,11 +87,11 @@ export const destinazioniNorvegia: Destinazione[] = [
       },
       {
         nome: "Península de Bygdøy: Fram y Kon-Tiki",
-        testo: "El Museo Fram guarda el barco polar de Nansen y Amundsen, intacto y visitable a bordo. Al lado el Museo Kon-Tiki expone la balsa con la que Thor Heyerdahl cruzó el Pacífico en 1947. El museo de los barcos vikingos está cerrado por reforma hasta 2027: comprobar la reapertura.",
+        testo: "El Museo Fram guarda el barco polar de Nansen y Amundsen, intacto y visitable a bordo. Al lado el Museo Kon-Tiki expone la balsa con la que Thor Heyerdahl cruzó el Pacífico en 1947. El museo de los barcos vikingos está cerrado: el nuevo Museum of the Viking Age abrirá en 2028.",
         come: "En transporte público desde el centro (rutas y billetes en la app Ruter). Los museos están a pocos minutos unos de otros.",
         quando: "Mañana, para tener las salas con menos grupos.",
         tempo: "3-4 horas",
-        costo: "Fram 180 NOK, Kon-Tiki unos 180 NOK, entrada combinada unos 325 NOK (2026), unos 30 €",
+        costo: "Fram y Kon-Tiki 180 NOK cada uno; entrada combinada de los dos 325 NOK, unos 30 € (2026)",
         orari: "Fram abierto todos los días del año de 10 a 17 (2026)",
         lat: 59.90333,
         lng: 10.69944,
@@ -290,7 +290,7 @@ export const destinazioniNorvegia: Destinazione[] = [
       },
       {
         domanda: "¿Está abierto el Museo de Barcos Vikingos?",
-        risposta: "No: la sede de Bygdøy está cerrada por obras y el nuevo Museum of the Viking Age no abrirá antes de 2027. Bygdøy se visita igualmente por el Fram, el Kon-Tiki y el Norsk Folkemuseum."
+        risposta: "No: la sede de Bygdøy está cerrada por obras y el nuevo Museum of the Viking Age abrirá en 2028 (aplazamiento anunciado en noviembre de 2026). Bygdøy se visita igualmente por el Fram, el Kon-Tiki y el Norsk Folkemuseum."
       },
       {
         domanda: "¿Merece la pena el Oslo Pass?",
@@ -1581,7 +1581,7 @@ export const destinazioniNorvegia: Destinazione[] = [
     comeArrivare: "Vuelo directo o con escala a Tromsø. El aeropuerto de Tromsø-Langnes está a unos 5 km del centro. El Flybussen cuesta unas 125 NOK (200 ida y vuelta), billete en la app o a bordo con tarjeta, y llega a Storgata y a los hoteles principales en 15-20 minutos, con salidas ligadas a las llegadas. Los buses urbanos 40 y 42 cuestan unas 48 NOK pero son más lentos y por la noche pasan poco; un taxi cuesta unas 250-350 NOK, unos diez minutos.",
     comeSpostarsi: 'A pie por el centro; minibús/autocar organizados para las excursiones fuera de la ciudad.',
     periodoMigliore: 'de finales de septiembre a finales de marzo para la aurora, con noche polar (poca luz diurna) entre diciembre y enero',
-    costi: "Fjellheisen: 645 NOK (unos 55 €) ida y vuelta adultos, 310 NOK (unos 27 €) niños de 3 a 15 años (2026). Polaria: unas 400-450 NOK (35-39 €). Polar Museum: 130 NOK (unos 11 €). Aurora chase en minibús: 100-160 € por persona. Husky sledding: 170-320 € por persona. Experiencia sami con renos: desde 145 € por persona. Avistamiento de ballenas: 130-260 € por persona. Doble en hotel céntrico en temporada alta: 140-170 €/noche. Orientativamente, por persona y día: 70-110 € con albergue y compra en el supermercado; 180-260 € con hotel céntrico para dos y una cena fuera; 350-500 € añadiendo una excursión organizada al día.",
+    costi: "Fjellheisen: 645 NOK (unos 60 €) ida y vuelta adultos, 310 NOK (unos 29 €) niños de 3 a 15 años (2026). Polaria: unas 400-450 NOK (37-42 €). Polar Museum: 130 NOK (unos 12 €). Aurora chase en minibús: unas 1.200-2.200 NOK, 110-210 € por persona. Husky sledding: 170-320 € por persona. Experiencia sami con renos: desde unas 1.900 NOK, unos 180 €, por persona. Avistamiento de ballenas: 130-260 € por persona. Doble en hotel céntrico en temporada alta: 140-170 €/noche. Orientativamente, por persona y día: 70-110 € con albergue y compra en el supermercado; 180-260 € con hotel céntrico para dos y una cena fuera; 350-500 € añadiendo una excursión organizada al día.",
     erroriDaEvitare: [
       'Reservar las excursiones nocturnas con un mínimo de antelación, sobre todo en los meses de máxima afluencia (noviembre-marzo)',
       'Subestimar el viento en el paseo marítimo: se nota más de lo previsto',
@@ -1622,7 +1622,7 @@ export const destinazioniNorvegia: Destinazione[] = [
         come: "A pie desde el centro, junto al puerto.",
         quando: "De día, sobre todo si llueve.",
         tempo: "1,5 horas",
-        costo: "400-450 NOK, unos 35-39 €",
+        costo: "400-450 NOK, unos 37-42 €",
         orari: "10-17 (noviembre de 2026); comida y entrenamiento de las focas a las 10:30 y a las 12:30",
         lat: 69.6437,
         lng: 18.9501,
@@ -1635,7 +1635,7 @@ export const destinazioniNorvegia: Destinazione[] = [
         come: "A pie desde el centro.",
         quando: "De día.",
         tempo: "1 hora",
-        costo: "130 NOK adultos, unos 11 €; gratis menores de 18 años",
+        costo: "130 NOK adultos, unos 12 €; gratis menores de 18 años",
         orari: "todos los días 10-18 (2026); cerrado el 1 y el 17 de mayo",
         lat: 69.65221,
         lng: 18.96343,
@@ -1658,7 +1658,7 @@ export const destinazioniNorvegia: Destinazione[] = [
         come: "Reservado con operador, salida en minibús desde el centro.",
         quando: "De finales de septiembre a finales de marzo, noche con pocas nubes.",
         tempo: "una noche",
-        costo: "100-160 € por persona",
+        costo: "unas 1.200-2.200 NOK, 110-210 € por persona (al cambio de diciembre de 2026)",
         consiglio: "Fue la primera vez que vi la aurora moverse en el cielo."
       },
       {
@@ -1667,7 +1667,7 @@ export const destinazioniNorvegia: Destinazione[] = [
         come: "Reserva con operador; traslado en minibús.",
         quando: "Invierno, con nieve.",
         tempo: "media jornada",
-        costo: "huskies 170-320 € por persona; renos con guía sami desde 145 €",
+        costo: "huskies 170-320 € por persona; renos con guía sami desde unas 1.900 NOK, unos 180 €",
         consiglio: "Vestirse en capas: se hacen muchas paradas."
       },
       {

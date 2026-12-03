@@ -22,7 +22,7 @@ export const polonia: Paese = {
   durataConsigliata:
     '3-4 giorni per Cracovia, il centro storico e le due gite fuori porta più comuni (Auschwitz-Birkenau e la Miniera di sale di Wieliczka); non è pensata per essere estesa a un tour di tutta la Polonia.',
   budgetIndicativo:
-    'tra le capitali europee più economiche: pasti, alloggi e trasporti pubblici costano una frazione che nell\'Europa occidentale. Le voci fisse sono la Miniera di Wieliczka (circa 120 PLN, poco più di 25 €) e i trasporti verso Auschwitz (bus o treno, poche decine di PLN); l\'ingresso ad Auschwitz-Birkenau è gratuito.',
+    'tra le capitali europee più economiche: pasti, alloggi e trasporti pubblici costano una frazione che nell\'Europa occidentale. Le voci fisse sono la Miniera di Wieliczka (intero circa 143-159 PLN secondo la stagione, 32-36 € circa; ridotto da 121 PLN) e i trasporti verso Auschwitz (bus o treno, poche decine di PLN); l\'ingresso ad Auschwitz-Birkenau è gratuito.',
   stileViaggio: ['città', 'storia', 'memoria', 'gastronomia'],
   scheda: {
     documenti:

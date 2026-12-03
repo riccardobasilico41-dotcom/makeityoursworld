@@ -38,7 +38,7 @@ export const spagnaNordItinerarioMeta: TripMeta = {
   tappeMappa: [
     { nome: 'San Sebastián (Donostia)', destinazioneSlug: 'san-sebastian' },
     { nome: 'Bilbao', destinazioneSlug: 'bilbao' },
-    { nome: 'Cantabria y Asturias (Costa Verde)' },
+    { nome: 'Costa de Cantabria y Costa Verde asturiana' },
     { nome: 'Santiago de Compostela', destinazioneSlug: 'santiago-compostela-camino-del-norte' },
   ],
   giorni: [
@@ -92,7 +92,7 @@ export const spagnaNordItinerarioMeta: TripMeta = {
     },
     {
       titoloGiorno: 'Día 6 — Cantabria y Asturias: la Costa Verde',
-      tratta: 'Santander → Llanes → Gijón, a lo largo de la Costa Verde asturiana',
+      tratta: 'Santander → Comillas → Llanes → Gijón, por la costa de Cantabria y luego la Costa Verde asturiana',
       pernottamento: 'Llanes o Gijón',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
@@ -120,7 +120,7 @@ export const spagnaNordItinerarioMeta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Vuelos intercontinentales/internacionales', valore: undefined },
-    { etichetta: 'Coche de alquiler', valore: 'para todo el recorrido de unos 550 km costeros, 8 días' },
+    { etichetta: 'Coche de alquiler', valore: 'para todo el recorrido de unos 750 km, casi todos junto a la costa, 8 días' },
     { etichetta: 'Guggenheim Bilbao', valore: '15 € por persona (2026)' },
     { etichetta: 'Pintxos y txikiteo', valore: 'entre 25 y 35 € por persona por velada en San Sebastián o Bilbao' },
     { etichetta: 'Alojamiento', valore: 'en la media española en las ciudades, más contenido en los pueblos costeros de Cantabria y Asturias' },

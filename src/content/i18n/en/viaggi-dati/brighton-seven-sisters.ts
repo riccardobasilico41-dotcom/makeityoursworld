@@ -10,7 +10,7 @@ export const brightonSevenSistersMeta: TripMeta = {
   ritmo:
     'The first day is a long walk along the Thames and through Richmond Park, with the train from London. The second is easy, on foot around Brighton. The third is a clifftop walk of about 6 km, up and down the hills, with the bus there and back.',
   trasporti:
-    'Train from London Waterloo to Kingston and from Richmond back to Waterloo on the first day. Then the train from London Victoria or London Bridge to Brighton, or from Gatwick. The 12 and 12X buses from Brighton to Seven Sisters Country Park, a bus from East Dean or Birling Gap for the return, and the train to London.',
+    'Train from London Waterloo to Kingston and from Richmond back to Waterloo on the first day. Then the train from London Victoria or London Bridge to Brighton, or from Gatwick. The 12, 12A and 12X buses from Brighton to Seven Sisters Country Park, a bus from East Dean or Birling Gap for the return, and the train to London.',
   stile: ['mare', 'città', 'natura', 'trekking', 'parchi'],
   adattoA: [
     'anyone in London who wants a day or a weekend by the sea',

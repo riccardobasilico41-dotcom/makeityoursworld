@@ -66,7 +66,7 @@ The islands are interchangeable, and the calendar is the easiest way to choose. 
 ### Nusa Penida and Nusa Lembongan
 **What to do and see:** on Nusa Penida, Kelingking Beach, Broken Beach, Angel's Billabong, Diamond Beach and snorkeling with manta rays at Manta Point. On Nusa Lembongan, the mangroves, Devil's Tear and the Yellow Bridge to Nusa Ceningan. Nusa Penida is a victim of its own success: by midday Kelingking is a line of people on a steep trail.
 
-**Getting there and around:** fast boats from Sanur, about half an hour, with several departures a day. Local boats run between Lembongan and Penida. On the island the roads are narrow and steep: a driver is better. On arrival you pay a local tax, separate from Bali's.
+**Getting there and around:** fast boats from Sanur, about half an hour, with several departures a day. Local boats run between Lembongan and Penida. On the island the roads are narrow and steep: a driver is better. Since 1 September 2026 you pay an island entry fee at the port, separate from Bali's, plus a ticket for each main site (also sold online with a QR code before you leave).
 
 **When to go:** like Bali, April-October, with calmer seas for the crossings.
 
@@ -157,13 +157,13 @@ The islands are interchangeable, and the calendar is the easiest way to choose. 
 ### Raja Ampat
 **What to do and see:** snorkeling and diving around Kri, Arborek, Cape Kri and the Fam Islands, the Piaynemo viewpoint, the homestay villages. Further south, Misool, with a liveaboard. It's the most beautiful place I've seen underwater, and also the hardest to reach. If you want to stay on Arborek, you'll find homestays on the local homestay portal, stayrajaampat.com (for example Worisun and Adefiro). Staying in homestays instead of resorts is the right choice, because that model keeps the park's protection going.
 
-**Getting there and around:** fly to Sorong from Jakarta, Makassar and Manado, or from Bali on Garuda's direct flight in the months it runs (in 2026-2027 from late October to March). Then the ferry to Waisai, about 2 hours, with an early-afternoon departure and, not every day, a morning one. Between the islands, only homestay boats, private boats or liveaboards. The park permit (PIN) is mandatory and is paid in Sorong or at Waisai port: the amount for foreigners changed in 2026. There are no ATMs on the islands.
+**Getting there and around:** fly to Sorong from Jakarta, Makassar and Manado, or from Bali on Garuda's direct flight in the months it runs (in 2026-2027 from late October to March). Then the ferry to Waisai, about 2 hours, with an early-afternoon departure and, not every day, a morning one. Between the islands, only homestay boats, private boats or liveaboards. Two mandatory fees: the regency entry fee, 1,000,000 IDR per person for foreigners since 2026 (online or at the Waisai port counter), and the marine park fee, paid separately on kkprajaampat.id. There are no ATMs on the islands.
 
 **When to go:** October-April, with calmer seas, manta rays and big pelagics. From May to September the southeast winds blow: transfers take longer and outings to exposed areas can be canceled. We went in August: the sea was spectacular anyway, ten days without rain, but the wind made itself felt. And in summer you see fewer big pelagics.
 
 **How many days:** a week at the very least. With less, you spend more time traveling than in the water.
 
-**In practice:** Sorong-Waisai ferry about 2 hours · park permit paid in Sorong or Waisai · withdraw all the cash for your stay in Sorong, there are no ATMs on the islands · book homestays ahead, usually full board, with boat transfers paid separately.
+**In practice:** Sorong-Waisai ferry about 2 hours · regency fee and marine park fee paid online or in Waisai · withdraw all the cash for your stay in Sorong, there are no ATMs on the islands · book homestays ahead, usually full board, with boat transfers paid separately.
 
 **Read more:** [the Raja Ampat page](/destinations/indonesia/raja-ampat), [the Raja Ampat liveaboard](/experiences/indonesia/raja-ampat-liveaboard-diving), [Bali, Sulawesi and Raja Ampat in 12 days](/trips/bali-sulawesi-raja-ampat-itinerary).
 

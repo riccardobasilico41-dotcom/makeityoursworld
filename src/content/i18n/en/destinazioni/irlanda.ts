@@ -41,7 +41,7 @@ export const destinazioniIrlanda: Destinazione[] = [
         come: "In the centre, on foot. Timed ticket from the official website.",
         quando: "First thing in the morning, before the groups.",
         tempo: "1-1.5 hours",
-        costo: "from €19 (Book of Kells and Old Library, 45 minutes); Book of Kells Experience from €25 (2026)",
+        costo: "from €19 (Book of Kells and Old Library, 45 minutes); Book of Kells Experience from €21.50; price varies by day and time slot (2026)",
         orari: "Mon-Thu 8:30-18:30, Fri-Sat 8:30-19:00, Sun 9:00-18:30",
         lat: 53.34371,
         lng: -6.25443,

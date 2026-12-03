@@ -1667,7 +1667,7 @@ export const destinazioniSpagna: Destinazione[] = [
     comeSpostarsi: "Metro (línea Euskotren/Metro Bilbao) eficiente para llegar al Guggenheim y a las zonas periféricas; el casco histórico se recorre a pie.",
     periodoMigliore: "junio-septiembre, como el resto del Norte: clima fresco y lluvioso todo el año, con el verano como ventana más estable.",
     costi:
-      "Guggenheim 12 € la entrada general en noviembre de 2026 (la tarifa cambia con las exposiciones y en verano fue más alta), gratis para menores de 18; Museo de Bellas Artes 12 €, gratis los martes; entrada conjunta de los dos museos 16 €. Puente de Vizcaya: travesía en barquilla 0,60 €, pasarela 11 €. Una ronda de pintxos con bebida cuesta unos 20-30 € por persona. Presupuesto orientativo diario por persona, compartiendo habitación doble: bajo 70-90 €, medio 120-160 €, alto más de 230 €.",
+      "Guggenheim 15 € la entrada general, 7,50 € para estudiantes de 18 a 26 años y mayores de 65, gratis para menores de 18 (2026); Museo de Bellas Artes 12 €, gratis los martes; entrada conjunta de los dos museos 20 €. Puente de Vizcaya: travesía en barquilla 0,60 €, pasarela 11 €. Una ronda de pintxos con bebida cuesta unos 20-30 € por persona. Presupuesto orientativo diario por persona, compartiendo habitación doble: bajo 70-90 €, medio 120-160 €, alto más de 230 €.",
     erroriDaEvitare: [
       "Visitar el Guggenheim en lunes sin comprobarlo antes: el museo cierra casi todos los lunes, salvo una ampliación estacional de verano",
       "Tratar Bilbao como una parada fugaz entre San Sebastián y Cantabria: el Casco Viejo merece al menos una noche entera",
@@ -1680,7 +1680,7 @@ export const destinazioniSpagna: Destinazione[] = [
         "come": "Metro hasta Moyúa y luego a pie, o tranvía hasta la parada Guggenheim. Se puede ver solo el exterior, que es libre, con el paseo junto a la ría.",
         "quando": "De martes a domingo de 10 a 19 h; hasta las 20 h en Semana Santa y del 15 de junio al 13 de septiembre. Cerrado los lunes, salvo algunas aperturas extraordinarias, entre ellas los lunes de verano. Cerrado el 25 de diciembre y el 1 de enero. A primera hora de la mañana la luz sobre el titanio es mejor.",
         "tempo": "2-3 horas dentro, 30 minutos el exterior",
-        "costo": "12 € la entrada general, gratis para menores de 18 (tarifa de la web oficial en noviembre de 2026: cambia según la temporada y las exposiciones)",
+        "costo": "15 € la entrada general, 7,50 € para estudiantes de 18 a 26 años y mayores de 65, gratis para menores de 18 (diciembre de 2026); el último día de cada exposición, de 16 a 19 h, 50% de descuento",
         "url": "https://www.guggenheim-bilbao.eus/",
         "consiglio": "Comprar la entrada online y ver primero las salas de Serra; luego el exterior al atardecer.",
         "orari": "Martes a domingo 10-19; hasta las 20 en Semana Santa y del 15 de junio al 13 de septiembre. Lunes cerrado, salvo los lunes de verano y algunas fechas (2026). Cerrado el 25 de diciembre y el 1 de enero; el 24 y el 31 de diciembre cierra a las 17.",
@@ -1704,7 +1704,7 @@ export const destinazioniSpagna: Destinazione[] = [
         "come": "Metro hasta Plaza Elíptica o tranvía hasta Abandoibarra o Guggenheim. El museo está en el parque de Doña Casilda, en la plaza Eduardo Chillida.",
         "quando": "Los martes la entrada es gratuita pero solo abren algunas salas: para la colección completa conviene otro día.",
         "tempo": "1 hora y media-2 horas",
-        "costo": "12 € general, 6 € reducida, gratis para menores de 18; conjunta con el Guggenheim 16 € (2026)",
+        "costo": "12 € general, 6 € reducida, gratis para menores de 18; conjunta con el Guggenheim 20 € (2026)",
         "orari": "Lunes y de miércoles a sábado 10-19 (las colecciones cierran a las 18); martes 10-18 con espacios reducidos; domingo 10-15. Cerrado el 25 de diciembre y el 1 y 6 de enero.",
         "lat": 43.26597,
         "lng": -2.93785,
@@ -1942,7 +1942,7 @@ export const destinazioniSpagna: Destinazione[] = [
       },
       {
         "domanda": "¿Cuánto cuesta el Guggenheim Bilbao?",
-        "risposta": "En noviembre de 2026 la entrada general cuesta 12 €, la reducida 6 €, gratis para menores de 18; el precio cambia con las exposiciones. Con el Museo de Bellas Artes hay una entrada conjunta de 16 €."
+        "risposta": "En diciembre de 2026 la entrada general cuesta 15 €, 7,50 € para estudiantes de 18 a 26 años y mayores de 65, gratis para menores de 18. Con el Museo de Bellas Artes hay una entrada conjunta de 20 €."
       },
       {
         "domanda": "¿Hace falta reservar para San Juan de Gaztelugatxe?",

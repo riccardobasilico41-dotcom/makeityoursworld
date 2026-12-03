@@ -12,7 +12,7 @@
 Se devo scegliere un solo momento per aprire questo racconto, scelgo lo squalo balena di Holbox: otto ore in barca per nuotare accanto al pesce più grande del mondo, un'esperienza che costa parecchio ma vale ogni euro speso, e che resta il vero momento clou di tredici giorni passati ad attraversare lo Yucatán da una costa all'altra. Tra rovine maya, cenote turchesi e feste fino a tardi, è stato un viaggio che alternava cultura e vita notturna senza mai fermarsi davvero.
 
 ## Scheda pratica
-- **Quando andare:** clima tropicale, caldo e umido tutto l'anno, con piogge rare ma possibili, soprattutto sulla costa caraibica. La bioluminescenza a Punta Mosquito (Holbox) si vede meglio da aprile a novembre e dipende da fasi lunari e meteo; la schiusa delle tartarughe lungo la costa (per esempio a Xcacel, vicino a Tulum) va da aprile a ottobre.
+- **Quando andare:** clima tropicale, caldo e umido tutto l'anno, con piogge rare ma possibili, soprattutto sulla costa caraibica. La bioluminescenza a Punta Mosquito (Holbox) si vede meglio da maggio a settembre, soprattutto tra giugno e agosto e dipende da fasi lunari e meteo; la schiusa delle tartarughe lungo la costa (per esempio a Xcacel, vicino a Tulum) va da aprile a ottobre.
 - **Documenti/visto:** passaporto con almeno 6 mesi di validità residua. Per soggiorni fino a 180 giorni non serve il visto turistico, ma bisogna avere già il biglietto aereo di andata e ritorno.
 - **Moneta:** peso messicano (MXN), cambio indicativo 1 € = 20 MXN. Meglio cambiare o prelevare in banca (serve il passaporto) che ai banchi di cambio per strada nelle zone turistiche, dove girano truffe con banconote false. Nei posti turistici le carte sono accettate, ma spesso con commissioni fino al 10%. A Holbox c'è un solo bancomat su tutta l'isola, quindi conviene arrivarci con abbastanza contanti.
 - **SIM/dati:** una SIM TelCel si compra nei chioschi o nei negozi OXXO/7-Eleven, circa 150 MXN + 200 MXN di ricarica (ce n'è uno proprio vicino al terminal ADO di Cancún). In alternativa, un'eSIM (Airalo, Holafly) da attivare prima di partire.
@@ -51,13 +51,13 @@ In giornata siamo arrivati a Valladolid, all'hotel Waye. La sera sono uscito in 
 **In pratica:** Cancún-Río Lagartos circa 3 ore di strada, poi un'ora fino a Ek Balam e mezz'ora fino a Valladolid · Ek Balam tra i siti più cari dello Yucatán, circa 690 pesos per gli stranieri nel 2026, più il parcheggio · cenote Xcanché con ingresso a parte · costume e asciugamano nello zaino.
 
 ### Giorno 3 — Valladolid → Mérida
-Partenza presto verso **Chichén Itzá**. Sono entrato in mattinata, con circa due ore per la visita completa. Il sito è aperto tutti i giorni dalle 8:00 alle 17:00, con ultimo ingresso alle 16:00; l'ingresso si paga con carta/Revolut alla cassa, e all'ufficio dietro l'ingresso c'è un timbro gratuito per il passaporto.
+Partenza presto verso **Chichén Itzá**. Sono entrato in mattinata, con circa due ore per la visita completa. Il sito è aperto tutti i giorni dalle 8:00 alle 16:00, con ultimo ingresso alle 15:00 (orario INAH 2026); l'ingresso si paga con carta/Revolut alla cassa, e all'ufficio dietro l'ingresso c'è un timbro gratuito per il passaporto.
 
 Sosta a **Izamal** per la piramide e il convento, con una pausa all'OXXO vicino al convento per rifocillarmi. Nota pratica: Izamal è cara, meglio non perdere troppo tempo (né soldi) tra i souvenir, tanto il pranzo vero arriva più avanti.
 
 Pranzo (tardi) al **cenote Ik Kil**, che chiude alle 17; anche qui si paga con carta/Revolut alla cassa. Siamo arrivati a Mérida prima di cena, all'hotel Ontico, e abbiamo cenato alla **Mezcalería**, un locale molto grande dove non serve prenotare. A Mérida ho usato anche il servizio lavanderia dell'hotel: comodo, a metà viaggio.
 
-**In pratica:** Chichén Itzá con biglietto unico da circa 700 pesos per gli stranieri dal 2026, aperto dalle 8 alle 17 · arrivare all'apertura, prima dei pullman da Cancún · Ik Kil e Izamal lungo la strada per Mérida · Chichén Itzá-Mérida circa 2 ore.
+**In pratica:** Chichén Itzá con biglietto unico da 697 pesos per gli stranieri dal 27 marzo 2026, aperto dalle 8 alle 16 con ultimo ingresso alle 15 · arrivare all'apertura, prima dei pullman da Cancún · Ik Kil e Izamal lungo la strada per Mérida · Chichén Itzá-Mérida circa 2 ore.
 
 ### Giorno 4 — Mérida, giornata break: Playa Progreso
 Giornata senza transfer, dedicata a un'escursione a **Playa Progreso**, con partenza in mattinata. Al beach club **El Adiós** ho chiesto di Ana: con una consumazione i lettini in spiaggia sono gratis. A Progreso c'è anche il **museo del meteorite**, e poco distante **Isla C. Olimpios**, una spiaggia alternativa molto bella e meno battuta.
@@ -75,7 +75,7 @@ Nel primo pomeriggio siamo ripartiti, con tappa a **Becal** per i sombreros arti
 
 Nel tardo pomeriggio, **Temazcal Yax Ha**: circa 450 MXN, una cerimonia in mezzo alla selva, con una piscina per chi preferisce non partecipare al rito. La cena inclusa è comoda, direttamente al temazcal, in serata. A Campeche, all'hotel Drake, siamo arrivati a cena già fatta.
 
-**In pratica:** Mérida-Uxmal circa un'ora, poi altre 2 ore e mezza fino a Campeche con le soste · Uxmal circa 590 pesos per gli stranieri nel 2026 · Temazcal Yax Ha circa 450 pesos, cena inclusa · portare costume e cambio asciutto per la sera.
+**In pratica:** Mérida-Uxmal circa un'ora, poi altre 2 ore e mezza fino a Campeche con le soste · Uxmal 566 pesos per gli stranieri nel 2026 (105 INAH più 461 di quota statale) · Temazcal Yax Ha circa 450 pesos, cena inclusa · portare costume e cambio asciutto per la sera.
 
 ### Giorno 6 — Campeche → Mahahual
 È il transfer più lungo di tutto il viaggio, da costa a costa (est-ovest), con un cambio di fuso orario. I ritmi sono serrati e serve puntualità per non perdere la tappa successiva (una sosta al sito archeologico di Balam Ku, lungo il tragitto).

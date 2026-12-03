@@ -70,7 +70,7 @@ export const berlinoWeekendMeta: TripMeta = {
       pernottamento: 'Berlin',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'single museum ticket about €12-14, combined Museum Island ticket about €24-29; Pergamonmuseum closed until 2027',
+      costiNoti: 'single museum ticket up to €14 (Neues Museum €14), Museum Island day ticket €24; Pergamonmuseum closed until 2027',
       destinazioneSlug: 'berlino',
       immagine: '/images/viaggi/berlino-weekend/giorno-03-isola-musei.jpg',
       imageAlt: 'Aerial view of the Bode-Museum and the Pergamonmuseum on Museum Island, with the Spree surrounding them',
@@ -87,10 +87,10 @@ export const berlinoWeekendMeta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Reichstag', valore: 'free, with mandatory online reservation' },
-    { etichetta: 'Museum Island', valore: 'about €12-14 per single museum, €24-29 for the combined ticket' },
+    { etichetta: 'Museum Island', valore: 'up to €14 per single museum, €24 for the day ticket covering the whole island' },
     { etichetta: 'Memorials and the Wall', valore: 'free entry at Bernauer Straße, the Topography of Terror and the East Side Gallery' },
     { etichetta: 'Accommodation', valore: 'mid-range for Western Europe, more affordable than Paris or London' },
-    { etichetta: 'Transport', valore: 'single BVG ticket about €3, very extensive and efficient network' },
+    { etichetta: 'Transport', valore: 'single BVG ticket (zones AB) €4, very extensive and efficient network' },
     { etichetta: 'Food', valore: 'currywurst and döner kebab a few euros, regular dinner €15-25 per person' },
   ],
 }

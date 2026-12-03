@@ -13,7 +13,7 @@ export const giappone: Paese = {
   scheda: {
     documenti:
       "A passport valid for the whole length of the stay, intact and clearly legible: a damaged document can cause problems at immigration control. No visa for tourism up to 90 days; a return or onward ticket out of the country is required. It's a good idea to register on Visit Japan Web before leaving, to get the immigration and customs QR codes and skip the lines. The JESTA system, which is often talked about, is not yet in force: the launch is announced for fiscal year 2028.",
-    valuta: "Japanese yen (JPY), approximate rate €1 = 160 yen. It's a good idea to exchange some cash before leaving.",
+    valuta: "Japanese yen (JPY), approximate rate €1 = 175 yen (December 2026 rate). It's a good idea to exchange some cash before leaving.",
     pagamenti:
       "Cards are increasingly accepted, but Japan is still a country where you need cash: many small restaurants, temples and markets don't take cards. The most reliable ATMs for foreign cards are those at 7-Eleven and post offices. A rechargeable IC card (Suica or Pasmo) is useful for metro, buses and konbini: it costs 2,000 yen, of which 500 is a refundable deposit.",
     connettivita:

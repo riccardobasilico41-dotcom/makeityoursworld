@@ -127,7 +127,7 @@ export const capitaliBalticheMeta: TripMeta = {
       pernottamento: 'Tallinn, Old Town',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'four towers of the city walls (Kiek in de Kök) €12',
+      costiNoti: 'four towers of the city walls (Kiek in de Kök included) €12; whole museum with the bastion passages €16',
       destinazioneSlug: 'tallinn',
       immagine: '/images/viaggi/capitali-baltiche/giorno-8-tallinn-mura.jpg',
       imageAlt: 'The medieval city walls of Tallinn with the Kiek in de Kök and Neitsitorn towers, seen from the park below',

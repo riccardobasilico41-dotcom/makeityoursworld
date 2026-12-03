@@ -267,7 +267,7 @@ export const guidaCapitaliBaltiche: Guida = {
       { voce: 'Estonia, emergenze', valore: '112', fonti: ['vs-ee'] },
     ],
     ambasciata: [
-      { nome: 'Ambasciata d\'Italia a Vilnius', cosa: 'Cellulare di emergenza fuori orario +370 682 62006', indirizzo: 'Žvejų g. 14A, LT-09310 Vilnius', telefono: '+370 5 212 0620 · consolare.vilnius@esteri.it', stato: 'ufficiale', avviso: 'Viaggiare Sicuri riporta la mail generale come ambasciata.vilnius@esteri.lt, probabile refuso: per le pratiche usa quella consolare.', fonti: ['vs-lt'] },
+      { nome: 'Ambasciata d\'Italia a Vilnius', cosa: 'Cellulare di emergenza fuori orario +370 682 62006', indirizzo: 'Žvejų g. 14A, LT-09310 Vilnius', telefono: '+370 5 212 0620 · ambasciata.vilnius@esteri.it · consolare.vilnius@esteri.it', stato: 'ufficiale', fonti: ['vs-lt'] },
       { nome: 'Ambasciata d\'Italia a Riga', cosa: 'Cellulare per le emergenze +371 2927 3027', indirizzo: 'Teātra iela 9, LV-1050 Riga', telefono: '+371 6721 6069 · consolare.riga@esteri.it', web: 'ambriga.esteri.it', stato: 'ufficiale', fonti: ['vs-lv'] },
       { nome: 'Ambasciata d\'Italia a Tallinn', cosa: 'Cellulare di reperibilità fuori orario +372 516 5723', indirizzo: 'Vene 2, 15075 Tallinn', telefono: '+372 627 6160 · consolare.tallinn@esteri.it', web: 'ambtallinn.esteri.it', stato: 'ufficiale', fonti: ['vs-ee'] },
     ],

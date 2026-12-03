@@ -29,10 +29,10 @@ export const destinazioniIndonesia: Destinazione[] = [
       "Guesthouses along the Bohorok river at Bukit Lawang, handy for an early start on the trek; homestays on Samosir island for Lake Toba.",
     doveMangiare:
       "You eat simply and almost everywhere well: nasi padang (display cases with many ready dishes: you point at what you want and pay only for what you touch) is the local institution and was born right here, in West Sumatra. Around Lake Toba pork appears, rare in the rest of Muslim Indonesia, because the Batak are Christian. Sumatran coffee, drunk in the warungs on the road to Berastagi, is highly regarded and costs little.",
-    comeArrivare: "For the north, fly to Medan's Kualanamu airport (KNO) from Jakarta, Kuala Lumpur or Singapore. The Railink train reaches Medan in about 35-45 minutes; for Bukit Lawang you need a private car instead, about 3-4 hours for 650,000-700,000 IDR (about €37-40), almost always sent by the guesthouse. For Lake Toba there is also Silangit airport, about an hour and a half from Parapat, with direct flights to Jakarta. For Bukittinggi and West Sumatra, fly to Padang (PDG): from there it's about 3 hours by car, with a private car at about 500,000 IDR (about €28).",
+    comeArrivare: "For the north, fly to Medan's Kualanamu airport (KNO) from Jakarta, Kuala Lumpur or Singapore. The Railink train reaches Medan in about 35-45 minutes; for Bukit Lawang you need a private car instead, about 3-4 hours for 650,000-700,000 IDR (about €33-35), almost always sent by the guesthouse. For Lake Toba there is also Silangit airport, about an hour and a half from Parapat, with direct flights to Jakarta. For Bukittinggi and West Sumatra, fly to Padang (PDG): from there it's about 3 hours by car, with a private car at about 500,000 IDR (about €25).",
     comeSpostarsi: "Private car or bus between Medan, Bukit Lawang, Berastagi and Lake Toba; ferry to Samosir island.",
     periodoMigliore: "June-September, the driest season for trekking",
-    costi: "Among the cheapest islands in the archipelago, especially for accommodation and guided treks. Budget: about €25-35 a day with guesthouses on the river or the lake, warungs and buses. Mid-range: €60-90 with better rooms, a driver for the long legs (800,000-900,000 IDR, about €45-50, from Bukit Lawang to Berastagi) and the two-day trek. High: over €130 with lakeside resorts, a private driver for every leg and private treks.",
+    costi: "Among the cheapest islands in the archipelago, especially for accommodation and guided treks. Budget: about €25-35 a day with guesthouses on the river or the lake, warungs and buses. Mid-range: €60-90 with better rooms, a driver for the long legs (800,000-900,000 IDR, about €40-45, from Bukit Lawang to Berastagi) and the two-day trek. High: over €130 with lakeside resorts, a private driver for every leg and private treks.",
     erroriDaEvitare: [
       "Relying on uncertified guides for the orangutan trek: unregulated close contact is dangerous for both visitors and animals",
       "Underestimating travel times on mountain roads that are often in poor condition",
@@ -101,7 +101,7 @@ export const destinazioniIndonesia: Destinazione[] = [
       {
         nome: "Lake Toba",
         testo: "The largest volcanic lake in the world, about 1,130 km², born of an enormous eruption. Cool water, green shores, villages and a large island in the middle, Samosir.",
-        come: "From Medan by car or bus to Parapat, several hours on the road, then a ferry to Tuk Tuk on Samosir Island. From Berastagi to Parapat it's about 3 hours, with a driver at 700,000-800,000 IDR (about €40-45). The passenger ferry Parapat-Tuk Tuk takes about 45 minutes; the car ferry leaves from Ajibata and lands at Tomok.",
+        come: "From Medan by car or bus to Parapat, several hours on the road, then a ferry to Tuk Tuk on Samosir Island. From Berastagi to Parapat it's about 3 hours, with a driver at 700,000-800,000 IDR (about €35-40). The passenger ferry Parapat-Tuk Tuk takes about 45 minutes; the car ferry leaves from Ajibata and lands at Tomok.",
         quando: "All year, better in the morning and in the dry season.",
         tempo: "2-3 days",
         lat: 2.68,
@@ -114,7 +114,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "By rented scooter or car from Tuk Tuk, along the road that circles the island.",
         quando: "In the morning. The Sigale-gale puppet dances are staged mostly for visitors, in some villages.",
         tempo: "1 day",
-        costo: "Scooter rental 70,000-100,000 IDR a day, about €4-6 (2026).",
+        costo: "Scooter rental 70,000-100,000 IDR a day, about €3.50-5 (2026).",
         lat: 2.58333,
         lng: 98.81667,
         consiglio: "Rent a scooter and circle the island slowly, stopping in villages."
@@ -367,11 +367,11 @@ export const destinazioniIndonesia: Destinazione[] = [
     doveMangiare:
       "Yogyakarta is the place to try gudeg, the sweet jackfruit stew that is the city's signature dish and divides whoever tastes it. For the rest, the street beats the restaurants: nasi goreng and mie goreng from the evening carts, sate ayam and tempeh (invented right here in Java), fried and eaten as a snack. Around Bromo and Ijen the offer is minimal and meals are had at the guesthouse: it's not the part of the trip where you eat well.",
     comeArrivare:
-      "From Europe you land in Jakarta (CGK) and connect to a domestic flight of about 1 hour 20 minutes to Yogyakarta, leaving a few hours' margin for delays and immigration. Yogyakarta airport (YIA) is on the coast, about 45 km from the city: the KA Bandara train reaches Tugu station in about 40 minutes for around IDR 20,000 (about €1; about 50,000 for the faster YIA Xpress), the DAMRI bus costs around IDR 80,000, and Grab or a taxi about IDR 250,000-350,000 (€15-20) in over an hour. For Bromo and Ijen you continue by train to Surabaya Gubeng (4-5 hours) and Probolinggo (another 2 hours).",
+      "From Europe you land in Jakarta (CGK) and connect to a domestic flight of about 1 hour 20 minutes to Yogyakarta, leaving a few hours' margin for delays and immigration. Yogyakarta airport (YIA) is on the coast, about 45 km from the city: the KA Bandara train reaches Tugu station in about 40 minutes for around IDR 20,000 (about €1; about 50,000 for the faster YIA Xpress), the DAMRI bus costs around IDR 80,000, and Grab or a taxi about IDR 250,000-350,000 (€13-18) in over an hour. For Bromo and Ijen you continue by train to Surabaya Gubeng (4-5 hours) and Probolinggo (another 2 hours).",
     comeSpostarsi:
       "Train between the main cities (an efficient Jakarta-Yogyakarta-Surabaya network), car with driver for the excursions to Bromo and Ijen.",
     periodoMigliore: "May-September, clearer skies for dawn at Bromo",
-    costi: "Entry: Borobudur and Prambanan about USD 25 each for foreigners, with the Borobudur climb extra; Bromo about IDR 255,000; Ijen IDR 100,000-150,000 (2025-26). Budget: about €25-35 a day with guesthouses, warungs, trains and public minivans. Mid-range: €50-80 with a hotel in Prawirotaman, a car with driver for the temples and a shared jeep at Bromo. High: over €150 with upscale hotels and private volcano tours.",
+    costi: "Entry: Borobudur and Prambanan about USD 25 each for foreigners, with the Borobudur climb extra; Bromo about IDR 255,000; Ijen IDR 150,000 (2026). Budget: about €25-35 a day with guesthouses, warungs, trains and public minivans. Mid-range: €50-80 with a hotel in Prawirotaman, a car with driver for the temples and a shared jeep at Bromo. High: over €150 with upscale hotels and private volcano tours.",
     erroriDaEvitare: [
       "Climbing Kawah Ijen without a gas mask: sulfur fumes are dangerous",
       "Underestimating Jakarta traffic when planning your transfers",
@@ -389,7 +389,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         orari: "Structure climb every day 8:30am-5pm, in time slots. On Mondays the temple area may be closed for maintenance: check the official website.",
         lat: -7.608,
         lng: 110.204,
-        url: "https://ticket.borobudurpark.com/en",
+        url: "https://ticket.injourneydestination.id/en/",
         consiglio: "Book the climbing ticket well ahead, because places are limited.",
       },
       {
@@ -402,7 +402,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         orari: "Every day from 6:30am; closes in the late afternoon, with last entry about an hour before.",
         lat: -7.75222,
         lng: 110.49167,
-        url: "https://ticket.borobudurpark.com/en",
+        url: "https://ticket.injourneydestination.id/en/",
         consiglio: "Check ballet dates: in some periods it is held at sunset with the towers lit.",
       },
       {
@@ -411,7 +411,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "From Cemoro Lawang or Surabaya by 4x4 jeep booked the evening before. You leave in the middle of the night. The ticket is bought online on the park's official website, before the visit. From the Sea of Sand you walk up to the crater rim, with a final staircase of about 250 steps.",
         quando: "At dawn; from April to October the sky is clearer. Before setting off, check that the park is open: in 2026 it stayed closed for weeks after a fire.",
         tempo: "half a day",
-        costo: "Foreigner entry about IDR 255,000, around €15 (2026), higher at weekends, booked online. Shared jeep about IDR 700,000-900,000 per vehicle (€40-50), split between 4-6 people.",
+        costo: "Foreigner entry about IDR 255,000, around €13 (2026), higher at weekends, booked online. Shared jeep about IDR 700,000-900,000 per vehicle (€35-45), split between 4-6 people.",
         lat: -7.94167,
         lng: 112.95,
         url: "https://bromotenggersemeru.org/",
@@ -423,8 +423,8 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "From Banyuwangi or Licin by car to Paltuding, then on foot to the crater rim and, where allowed, down towards the lake. A real gas mask is needed. Tickets are bought online; the park also asks for a recent medical certificate (hotels and tours often arrange it).",
         quando: "The Paltuding gate opens at 2am and closes at noon; the blue fire is only visible in the dark, before dawn. The crater closes one day a month for cleaning and in bad weather or volcanic activity.",
         tempo: "half a day",
-        costo: "Foreigners IDR 100,000 on weekdays and IDR 150,000 at weekends and on holidays, about €6-9 (2025).",
-        orari: "Paltuding gate from 2am to noon. Closed for maintenance on the first Friday of the month and with fumes, bad weather or volcanic activity.",
+        costo: "Foreigners IDR 150,000, about €7.50 (2026), electronic payment only.",
+        orari: "Paltuding gate from 2am to noon. Closed for maintenance on the first Friday of the month and with fumes, bad weather, volcanic activity or fires (in 2026 from 4 to 27 September).",
         lat: -8.0575,
         lng: 114.2415,
         url: "https://ayoketamannasional.kehutanan.go.id/en/taman-wisata-alam/kawah-ijen",
@@ -436,7 +436,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "On foot or by becak from Malioboro.",
         quando: "In the morning. The Kraton has reduced hours on ceremony days.",
         tempo: "2 hours",
-        costo: "Kraton about IDR 25,000 for foreigners, Taman Sari separately about IDR 25,000: around €1.50 each (2025).",
+        costo: "Kraton about IDR 25,000 for foreigners, Taman Sari separately about IDR 25,000: around €1 each (2025).",
         orari: "Kraton Tuesday to Sunday 9am-2pm, closed on Mondays and during court ceremonies.",
         lat: -7.80569,
         lng: 110.36406,
@@ -461,7 +461,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         orari: "Every day from 7am.",
         lat: -7.77,
         lng: 110.48889,
-        url: "https://ticket.borobudurpark.com/en",
+        url: "https://ticket.injourneydestination.id/en/",
       },
       {
         nome: "Candi Sewu",
@@ -472,7 +472,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         costo: "Included in the Prambanan ticket.",
         lat: -7.74393,
         lng: 110.49284,
-        url: "https://ticket.borobudurpark.com/en",
+        url: "https://ticket.injourneydestination.id/en/",
       },
       {
         nome: "Madakaripura Waterfall",
@@ -706,7 +706,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "From Denpasar or the south by car with a driver or by scooter: times depend heavily on traffic. The rice fields are visited on foot.",
         quando: "In the morning, before the groups.",
         tempo: "1 day",
-        costo: "Tegalalang about 25,000 IDR, about €1.5, depending on the access point; swings extra.",
+        costo: "Tegalalang about 25,000 IDR, about €1, depending on the access point; swings extra.",
         lat: -8.4335,
         lng: 115.279,
         consiglio: "Head a little inland and you find the flower offerings in front of houses and temples in daily use again.",
@@ -717,7 +717,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "On foot from central Ubud.",
         quando: "In the morning.",
         tempo: "1 hour",
-        costo: "About 130,000 IDR for foreign adults since April 2026, about €7.",
+        costo: "About 130,000 IDR for foreign adults since April 2026, about €6.50.",
         orari: "Daily, about 9:00-18:00.",
         lat: -8.5188,
         lng: 115.2585,
@@ -730,7 +730,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "From Canggu or Seminyak by car or scooter; allow extra time for traffic. There are macaques everywhere.",
         quando: "At sunset.",
         tempo: "2-3 hours",
-        costo: "Temple about 50,000 IDR, about €3; Kecak about 150,000 IDR, about €8, separate ticket.",
+        costo: "Temple about 50,000 IDR, about €2.50; Kecak about 150,000 IDR, about €7.50, separate ticket.",
         orari: "The Kecak starts every evening around 18:00; in peak months seats sell out.",
         lat: -8.8291,
         lng: 115.0849,
@@ -752,7 +752,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "With a local guide, effectively mandatory, starting from Toya Bungkah or nearby villages; many agencies pick you up at your hotel between 2 and 3 a.m.",
         quando: "Leave in the middle of the night to be at the top for sunrise.",
         tempo: "Half a day",
-        costo: "Permit about 100,000 IDR per person, about €5.5, plus the guide.",
+        costo: "Permit about 100,000 IDR per person, about €5, plus the guide.",
         lat: -8.242,
         lng: 115.375,
         consiglio: "Bring a jacket: it is cold at the top.",
@@ -784,7 +784,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "About 2 hours by car from Ubud. Private cars are left at the terminal, then a mandatory shuttle takes you to the entrance.",
         quando: "At dawn, when the queue is shortest and Agung is clearest.",
         tempo: "Half a day including the journey",
-        costo: "About 100,000 IDR plus 50,000 for the return shuttle, about €8 in total (2026), cash only; sarong included.",
+        costo: "About 100,000 IDR plus 50,000 for the return shuttle, about €7.50 in total (2026), cash only; sarong included.",
         lat: -8.3915,
         lng: 115.6305,
         consiglio: "The \"mirror\" reflection in the photos is the photographer's trick with a piece of glass: there is no lake.",
@@ -802,7 +802,7 @@ export const destinazioniIndonesia: Destinazione[] = [
       {
         nome: "Sidemen",
         testo: "A valley of rice terraces at the foot of Gunung Agung, less touristy than Tegalalang, with villages of songket weavers. There is no monument to tick off: you walk among the fields and stop at a warung with a view of the volcano.",
-        come: "From Ubud about 1h15-1h30 by road, by scooter or with a driver (return about 350,000 IDR, about €20).",
+        come: "From Ubud about 1h15-1h30 by road, by scooter or with a driver (return about 350,000 IDR, about €18).",
         quando: "Early morning or late afternoon.",
         tempo: "Half a day, or a night",
         lat: -8.48,
@@ -835,7 +835,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "By car, in the Bedugul area, on the road between the south and Munduk or Lovina.",
         quando: "Early morning, when the lake is still.",
         tempo: "1 hour",
-        costo: "About 100,000 IDR for foreigners since July 2026, about €5.5, cash or card.",
+        costo: "About 100,000 IDR for foreigners since July 2026, about €5, cash or card.",
         lat: -8.2752,
         lng: 115.1668,
       },
@@ -988,7 +988,7 @@ export const destinazioniIndonesia: Destinazione[] = [
       },
       {
         domanda: "What do you need to enter Bali?",
-        risposta: "A passport valid for six months, an online e-VOA (about 500,000 IDR, about €35), the All Indonesia Arrival Card and the 150,000 IDR Love Bali tourist levy, paid online at lovebali.baliprov.go.id.",
+        risposta: "A passport valid for six months, an online e-VOA (about 500,000 IDR, about €25), the All Indonesia Arrival Card and the 150,000 IDR Love Bali tourist levy, paid online at lovebali.baliprov.go.id.",
       },
       {
         domanda: "Scooter or driver in Bali?",
@@ -1036,11 +1036,11 @@ export const destinazioniIndonesia: Destinazione[] = [
     doveMangiare:
       "Sulawesi has very spicy cooking, especially in the north around Manado: the dish to know is rica-rica, based on chili in quantities that are not negotiable. In Makassar you eat coto makassar, a beef soup served at breakfast, and grilled fish on the seafront in the evening. In Tana Toraja pork and buffalo appear, because the area is Christian: pa'piong, meat cooked inside a bamboo tube, often has to be ordered in advance.",
     comeArrivare:
-      "There are two airports: Makassar (UPG), the hub for the south, and Manado (MDC), the gateway to the north. From Makassar to Rantepao the night bus leaves in the evening from the Daya terminal and arrives early in the morning after about 9-10 hours, for 200,000-350,000 IDR depending on class (about €11-19); the flight to Toraja airport takes about 55 minutes, but flights are few and can be cancelled. From Denpasar to Manado there is a direct flight of about 2.5 hours when the route is running, otherwise you connect via Makassar in 4-5 hours. From Manado airport to Tomohon it's 1-1.5 hours by car; for Bunaken the boat from the Manado pier takes 30-60 minutes.",
+      "There are two airports: Makassar (UPG), the hub for the south, and Manado (MDC), the gateway to the north. From Makassar to Rantepao the night bus leaves in the evening from the Daya terminal and arrives early in the morning after about 9-10 hours, for 200,000-350,000 IDR depending on class (about €10-18); the flight to Toraja airport takes about 55 minutes, but flights are few and can be cancelled. From Denpasar to Manado there is a direct flight of about 2.5 hours when the route is running, otherwise you connect via Makassar in 4-5 hours. From Manado airport to Tomohon it's 1-1.5 hours by car; for Bunaken the boat from the Manado pier takes 30-60 minutes.",
     comeSpostarsi: "Bus or car with driver for Tana Toraja; boat from the Manado pier for Bunaken. To organize everything I recommend Wale Adventure (wale-adventure.com), a local tour operator: kind and good at what they do, with private tours all over the island and a vanilla farm you can visit (I built their website).",
     periodoMigliore: "May-October",
     costi:
-      "Tangkoko about 100,000 IDR a day for foreigners (about €5), more at weekends, guide extra; Bunaken about 50,000 IDR a day (about €3), often included in tours (2026). Budget: about €30-40 a day with guesthouses, warungs and buses. Mid-range: €70-110 with hotels in Rantepao and Manado, a driver and a guide. High: over €150 with a dive resort on Bunaken and private tours.",
+      "Tangkoko about 100,000 IDR a day for foreigners (about €5), more at weekends, guide extra; Bunaken about 150,000 IDR per person (about €7.50), often included in tours (2026). Budget: about €30-40 a day with guesthouses, warungs and buses. Mid-range: €70-110 with hotels in Rantepao and Manado, a driver and a guide. High: over €150 with a dive resort on Bunaken and private tours.",
     erroriDaEvitare: [
       "Attending funeral ceremonies without a guide to explain the etiquette: they are private events, open to visitors only with certain rules of respect",
     ],
@@ -1113,7 +1113,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "By boat from Manado harbour. Packages of one or more nights.",
         quando: "In the months with the calmest sea: ask the dive operators.",
         tempo: "2-3 days",
-        costo: "Park entry for foreigners about 50,000 IDR a day, about €3 (2026), often included in tours.",
+        costo: "Park entry for foreigners about 150,000 IDR per person, about €7.50 (2026), often included in tours.",
         lat: 1.61667,
         lng: 124.75,
         consiglio: "Whoever arrives after Toraja experiences it as a counterweight: two different faces of the island.",
@@ -1332,11 +1332,11 @@ export const destinazioniIndonesia: Destinazione[] = [
       "Gili Trawangan for evening life, Gili Air for the balance between services and calm, Gili Meno for silence; in Lombok, Kuta is the southern base for surf and beaches, Senaru and Sembalun are the two villages from which the Rinjani treks start.",
     doveMangiare:
       "The dish of Lombok is ayam taliwang, grilled chicken in a chili sauce that shows no mercy. On the Gilis the evening market on Trawangan is a good, cheap place: the fish is displayed on ice, you choose it and wait for it to be grilled. In the seaside restaurants you pay mostly for the view.",
-    comeArrivare: "Lombok International Airport (LOP) is at Praya, in the south of the island, with flights from Bali in just under an hour and from Jakarta. From the airport Kuta Lombok is about half an hour by car, Senaru about 3 hours. From Bali, fast boats leave from Padang Bai (1.5-2 hours, 350,000-475,000 IDR one way, about €18-25) or from the pricier Sanur, and land on the Gilis or at Bangsal; in rough seas sailings are cancelled or delayed. From Bangsal the public boat to the Gilis takes about 30 minutes and costs little. Buy tickets from the company or from well-known platforms, not from sellers at the port.",
+    comeArrivare: "Lombok International Airport (LOP) is at Praya, in the south of the island, with flights from Bali in just under an hour and from Jakarta. From the airport Kuta Lombok is about half an hour by car, Senaru about 3 hours. From Bali, fast boats leave from Padang Bai (1.5-2 hours, 350,000-475,000 IDR one way, about €18-24) or from the pricier Sanur, and land on the Gilis or at Bangsal; in rough seas sailings are cancelled or delayed. From Bangsal the public boat to the Gilis takes about 30 minutes and costs little. Buy tickets from the company or from well-known platforms, not from sellers at the port.",
     comeSpostarsi: "Only cidomo (horse-drawn carts) or bicycle on the Gilis, where motor vehicles are banned; car or scooter on the rest of Lombok.",
     periodoMigliore:
       "the dry season; the Rinjani closes in the rainy season, dates are on the park's official E-Rinjani app",
-    costi: "Fast boat Padang Bai-Gili 350,000-475,000 IDR one way (about €18-25), bike hire on the Gilis about 50,000 IDR a day (about €2.50). Budget: about €25-35 a day with guesthouses, warungs and public boats. Mid-range: €60-90 with a bungalow with pool, restaurants and a couple of boat trips. High-end: over €150 with beachfront resorts and private transfers. The Rinjani trek is paid separately to the operator.",
+    costi: "Fast boat Padang Bai-Gili 350,000-475,000 IDR one way (about €18-24), bike hire on the Gilis about 50,000 IDR a day (about €2.50). Budget: about €25-35 a day with guesthouses, warungs and public boats. Mid-range: €60-90 with a bungalow with pool, restaurants and a couple of boat trips. High-end: over €150 with beachfront resorts and private transfers. The Rinjani trek is paid separately to the operator.",
     erroriDaEvitare: [
       "Underestimating the effort and altitude of the Rinjani trek",
       "Attempting the trek without a guide: it is mandatory by law",
@@ -1351,7 +1351,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         quando: "In the dry season. Meno is the quietest at any time.",
         tempo: "2-3 days",
         consiglio: "Choose the island by character: party on Trawangan, calm on Meno.",
-        costo: "Fast boat from Padang Bai 350,000-475,000 IDR one way, about €18-25 (2026); the public boat between the three islands costs a few euros. Bike hire about 50,000 IDR a day, about €2.50.",
+        costo: "Fast boat from Padang Bai 350,000-475,000 IDR one way, about €18-24 (2026); the public boat between the three islands costs a few euros. Bike hire about 50,000 IDR a day, about €2.50.",
         lat: -8.35034,
         lng: 116.03626,
       },
@@ -1371,7 +1371,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         quando: "In the dry season. With rain, bad weather or after accidents the park may close the trails: check the E-Rinjani app or the park's official channels before booking.",
         tempo: "several days",
         consiglio: "The camp on the rim is windy and you sleep little: waking above the clouds with the lake below pays off everything.",
-        orari: "Closed every year from January to the end of March, and sometimes at other times after accidents or bad weather.",
+        orari: "Closed every year from January to the end of March, and sometimes at other times after accidents, bad weather or fires (in September 2026 some trails closed because of a fire).",
         lat: -8.41441,
         lng: 116.45977,
       },
@@ -1609,7 +1609,7 @@ export const destinazioniIndonesia: Destinazione[] = [
       },
       {
         domanda: "When is Rinjani closed?",
-        risposta: "Every year from January to the end of March, in the rainy season. It can also close at other times after accidents or bad weather: check the E-Rinjani app before booking.",
+        risposta: "Every year from January to the end of March, in the rainy season. It can also close at other times after accidents, bad weather or fires, as in late September 2026: check the E-Rinjani app before booking.",
       },
       {
         domanda: "How do you get from Bali to the Gilis?",
@@ -1717,7 +1717,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         quando: "In the months with the calmest sea; ask the crew.",
         tempo: "half a day",
         consiglio: "Strong currents between islands: listen to the crew's instructions.",
-        costo: "For diving the park tax is separate: 25,000 IDR per activity, about €1.30 (2026).",
+        costo: "For diving the park tax is separate: 25,000 IDR per activity, about €1 (2026).",
         lat: -8.4948,
         lng: 119.75884,
       },
@@ -1921,7 +1921,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "From the village of Moni by motorbike or car to the car park, about 12 km and half an hour, then around twenty minutes on foot on an easy path with steps to the highest viewpoint. Alarm before dawn.",
         quando: "At dawn, before the mist rises. Clouds can cover everything for the first hour and then suddenly clear.",
         tempo: "3 hours",
-        costo: "Foreigners about IDR 150,000 on weekdays, around €9 (2025), more at weekends; in cash.",
+        costo: "Foreigners about IDR 150,000 on weekdays, around €7.50 (2025), more at weekends; in cash. After the earthquake of 15 August 2026 the park reopened on 25 August with limited trails: ask in Moni before going up.",
         lat: -8.76611,
         lng: 121.81417,
         url: "https://ayoketamannasional.kehutanan.go.id/en/taman-nasional/kelimutu",
@@ -2155,9 +2155,9 @@ export const destinazioniIndonesia: Destinazione[] = [
     periodoMigliore:
       "there is no truly wrong season: there are two different experiences. From October to April the currents bring an upwelling of plankton-rich water that draws mantas and the other big pelagics, the sea is calmer and liveaboards operate at full strength: it's the safest window and the one with the most wildlife. From May to September southeast winds blow, which raise the sea especially in the Dampier Strait and on crossings toward Misool: transfers between islands can get longer and outings in the most exposed areas can be cancelled, and many liveaboards move elsewhere in this period. In exchange, summer has far fewer people. For rain there's no seasonal rule: it rains all year here, in short, unpredictable showers. What decides when to go is the wind and what you want to see underwater.",
     costi:
-      "Raja Ampat regency tourism fee 1,000,000 IDR per person for foreigners, about €55 (2026), paid once per stay; the marine park fee is separate and its amount changed in 2026, so ask your homestay before you leave. Budget: about €60-90 a day per person with a full-board homestay and shared boat trips. Mid-range: €150-250 with a dive resort and dives. High: over €300 a day on a liveaboard.",
+      "Raja Ampat regency tourism fee 1,000,000 IDR per person for foreigners, about €50 (2026), paid once per stay; the marine park fee is separate, sold on kkprajaampat.id, and the amount only shows during checkout. Italy's foreign ministry advises against travel to the Papua region without distinguishing between provinces: check that your insurance covers the area. Budget: about €60-90 a day per person with a full-board homestay and shared boat trips. Mid-range: €150-250 with a dive resort and dives. High: over €300 a day on a liveaboard.",
     erroriDaEvitare: [
-      "Not calculating the cost and time needed to get the mandatory marine park permit (PIN Raja Ampat)",
+      "Not working out the cost and time of the regency fee and the marine park fee, both mandatory",
       "Underestimating internal transport costs: flights and boats to this area are among the priciest in the country",
       "Going in summer expecting the same big pelagics as in winter: mantas and sharks are much less frequent when plankton doesn't rise to the surface",
       "Not allowing buffer days if you travel from May to September: wind can cancel an outing or lengthen a transfer between islands, especially toward Misool",
@@ -2229,7 +2229,7 @@ export const destinazioniIndonesia: Destinazione[] = [
       {
         nome: "Piaynemo",
         testo: "Raja Ampat's iconic viewpoint, with mushroom-shaped limestone islands rising from a turquoise lagoon. Reached by a wooden staircase.",
-        come: "By boat from the islands of Waisai or from homestays. The marine park permit (PIN Raja Ampat) is paid.",
+        come: "By boat from the islands of Waisai or from homestays. You need the regency fee and the marine park fee.",
         quando: "At sunset, but it is the only time you meet anyone else.",
         tempo: "half a day",
         costo: "Covered by the Raja Ampat permits; the village may ask a small fee per boat.",
@@ -2394,7 +2394,7 @@ export const destinazioniIndonesia: Destinazione[] = [
       }
     ],
     attenzioni: [
-      "The marine park permit (PIN Raja Ampat) is mandatory: work out its cost and time.",
+      "The regency fee and the marine park fee are mandatory: work out their cost and time.",
       "Wind can lengthen transfers and cancel trips to exposed areas: ask operators which season is best.",
       "There are no ATMs on the islands: withdraw in Sorong or Waisai.",
       "Currents are strong: always follow the guide's instructions."
@@ -2476,13 +2476,13 @@ export const destinazioniIndonesia: Destinazione[] = [
     doveDormire:
       "On Siberut in the uma of the host family, on a mat under a mosquito net. On Sipora simple homestays, or pricier resorts and surf camps.",
     comeArrivare:
-      "Fly to Padang's Minangkabau airport (PDG) from Jakarta, Bali or Kuala Lumpur: a return ticket from Jakarta or Bali costs about 130-200 USD. The Minangkabau Ekspres train takes about 40 minutes, for about 10,000 IDR, to Pulau Air station, near the port; by Grab or Gojek it's about 100,000-150,000 IDR. From the port at the mouth of the Batang Arau the Mentawai Fast ferry leaves: about 3.5 hours to Tuapejat (Sipora) and about 4 to Siberut, at about 300,000-400,000 IDR (about €17-22), with a surcharge for surfboards. Times and prices change often: check them on the operator's official page, and buy the ticket the day before at the port. No confirmed regular flights show up for the Mentawai airport.",
+      "Fly to Padang's Minangkabau airport (PDG) from Jakarta, Bali or Kuala Lumpur: a return ticket from Jakarta or Bali costs about 130-200 USD. The Minangkabau Ekspres train takes about 40 minutes, for about 10,000 IDR, to Pulau Air station, near the port; by Grab or Gojek it's about 100,000-150,000 IDR. From the port at the mouth of the Batang Arau the Mentawai Fast ferry leaves: about 3.5 hours to Tuapejat (Sipora) and about 4 to Siberut, at about 300,000-400,000 IDR (about €15-20), with a surcharge for surfboards. Times and prices change often: check them on the operator's official page, and buy the ticket the day before at the port. No confirmed regular flights show up for the Mentawai airport.",
     comeSpostarsi:
       "On Siberut minivan, motorized canoe on the river and trekking through mud. Between the islands and to the breaks, private boat or transfers organized by operators and surf camps.",
     periodoMigliore:
       "May to early September for the Siberut jungle, May-September for the biggest swells; from November to January it rains a lot",
     costi:
-      "jungle stays with local operators are sold as packages, prices from the operator; surfers pay a compulsory surf tax, with the amount given at booking. Budget: about €50-70 a day with simple homestays on Sipora and the public ferry. Mid-range: €100-150 with a better homestay, a few shared boat trips and the Siberut jungle package (from €480 per person for 6 days with a stop on Sipora). High: over €250 with a resort or surf camp and a private boat, which costs roughly 1,500,000-3,000,000 IDR a day (about €85-170).",
+      "jungle stays with local operators are sold as packages, prices from the operator; surfers pay a compulsory surf tax, with the amount given at booking. Budget: about €50-70 a day with simple homestays on Sipora and the public ferry. Mid-range: €100-150 with a better homestay, a few shared boat trips and the Siberut jungle package (from €480 per person for 6 days with a stop on Sipora). High: over €250 with a resort or surf camp and a private boat, which costs roughly 1,500,000-3,000,000 IDR a day (about €75-150).",
     erroriDaEvitare: [
       "Treating the visit as a show: you are a guest in a family's home, you ask permission before every photo and you don't pay for poses or costumes",
       "Leaving without buffer days: with a red Syahbandar flag the ferries don't go out",
@@ -2507,10 +2507,10 @@ export const destinazioniIndonesia: Destinazione[] = [
       {
         nome: "Muara Siberut",
         testo: "Siberut's main port, where the ferry from Padang arrives. From here transport leaves for the inland villages and the river canoes. Past the port, phone coverage becomes unreliable.",
-        come: "Mentawai Fast ferry from Padang, about 4 hours. According to the jungle operator the public sailings leave on Tuesday, Thursday and Saturday, but always reconfirm them.",
+        come: "Mentawai Fast ferry from Padang. Under the official timetable in force since April 11, 2026 the direct sailing runs only on Thursday, 07:00-11:00; on Tuesday and Saturday it goes via Sikabaluan and arrives at 13:45. There are no sailings on Monday. The timetable changes without notice: always reconfirm it.",
         quando: "Early morning departure: those heading to the jungle reach the uma in the afternoon.",
         tempo: "half a day in transit",
-        costo: "Ferry about 300,000-400,000 IDR per person, about €17-22 (2026).",
+        costo: "Ferry about 300,000-400,000 IDR per person, about €15-20 (2026).",
         lat: -1.5968,
         lng: 99.2138,
         url: "https://www.mentawaifast.com/",
@@ -2519,10 +2519,10 @@ export const destinazioniIndonesia: Destinazione[] = [
       {
         nome: "Tuapejat and Sipora",
         testo: "The capital of the Mentawai and the island with the nicest beaches. After the Siberut jungle it is the sea and rest part.",
-        come: "Mentawai Fast ferry from Padang, only on some days of the week. Times and prices change often: check them on the operator's page. The crossing takes about 3.5 hours.",
+        come: "Mentawai Fast ferry from Padang, about 3.5 hours. Under the timetable in force since April 11, 2026 it leaves Padang on Wednesday and Friday at 7 and on Sunday at 10; from Tuapejat to Padang on Wednesday, Friday and Sunday at 15:00. There are no sailings on Monday. Times and prices change often: check them on the operator's page.",
         quando: "In the months with the calmest sea, after asking operators.",
         tempo: "2-3 days",
-        costo: "Ferry about 300,000-400,000 IDR per person, about €17-22, plus the surfboard surcharge (2026).",
+        costo: "Ferry about 300,000-400,000 IDR per person, about €15-20, plus the surfboard surcharge (2026).",
         lat: -2.0308,
         lng: 99.5867,
         url: "https://www.mentawaifast.com/",
@@ -2542,7 +2542,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         come: "By private boat or transfers organized by surf camps. Mandatory surf fee. Beginners have beach breaks with lessons and rentals.",
         quando: "Swells and the best season depend on your level: ask the surf camps before fixing dates.",
         tempo: "at least 5 days",
-        costo: "Beginner lessons and rentals about 500,000-1,000,000 IDR a day, about €28-55 (2026). Surf tax extra, amount to confirm with your accommodation.",
+        costo: "Beginner lessons and rentals about 500,000-1,000,000 IDR a day, about €25-50 (2026). Surf tax extra, amount to confirm with your accommodation.",
         consiglio: "The famous reefs are not for beginners: choose breaks by level."
       },
       {
@@ -2608,7 +2608,7 @@ export const destinazioniIndonesia: Destinazione[] = [
           "Day 2: beach and snorkeling, or a surf lesson on beach breaks",
           "Day 3: boat to Lance's Left and HTs in Katiet bay",
           "Day 4: Telescopes in the morning or a slow reserve day",
-          "Day 5: Tuapejat-Padang ferry in the early afternoon"
+          "Day 5: the 15:00 Tuapejat-Padang ferry"
         ]
       },
       {
@@ -2616,7 +2616,7 @@ export const destinazioniIndonesia: Destinazione[] = [
         tappe: [
           "Day 1: Padang, ferry to Siberut",
           "Day 2-5: jungle with the Mentawai family",
-          "Day 6: return and ferry to Tuapejat",
+          "Day 6: back to the coast and boat to Sipora",
           "Day 7-8: beaches or surf at Sipora",
           "Day 9: return to Padang"
         ]
@@ -2670,7 +2670,7 @@ export const destinazioniIndonesia: Destinazione[] = [
       {
         nome: "Bukittinggi and the Ngarai Sianok canyon",
         distanza: "about 3 hours by car from Padang",
-        come: "Private car, about 500,000 IDR (about €28), agreed in advance. Better with a night there, if your margin days allow.",
+        come: "Private car, about 500,000 IDR (about €25), agreed in advance. Better with a night there, if your margin days allow.",
         testo: "The city of the Minangkabau highlands, cool after the heat of the coast, with the Jam Gadang clock tower, the Ngarai Sianok canyon and the Japanese tunnels of Lobang Jepang."
       },
       {

@@ -156,7 +156,7 @@ export const capitaliBalticheMeta: TripMeta = {
       pernottamento: 'Tallinn, Città Vecchia',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'quattro torri delle mura cittadine (Kiek in de Kök) 12 €',
+      costiNoti: 'quattro torri delle mura cittadine (Kiek in de Kök compresa) 12 €; museo completo con i passaggi dei bastioni 16 €',
       destinazioneSlug: 'tallinn',
       immagine: '/images/viaggi/capitali-baltiche/giorno-8-tallinn-mura.jpg',
       imageAlt: 'Le mura cittadine medievali di Tallinn con le torri Kiek in de Kök e Neitsitorn, viste dal parco sottostante',

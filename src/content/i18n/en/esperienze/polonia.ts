@@ -14,7 +14,7 @@ export const esperienzePolonia: Esperienza[] = [
     durata: 'about 3.5 hours for the guided route across both sites, plus round-trip transport from Krakow (about 1h30 each way by bus, slightly less on an organized tour)',
     periodo: 'all year; summer brings heat and more visitors, winter an intense cold on a route that is largely outdoors and shadeless at Birkenau',
     costo:
-      "entry to the Museum is free. The cost is that of transport (regular bus about 34 PLN each way, train to Oświęcim about 16.50 PLN) or of an organized tour with transfer, guide and ticket included, usually a few tens of euros per person.",
+      "the tour with a museum educator for individuals costs 150 PLN in a foreign language (about €34 at the December 2026 exchange rate; 140 PLN in Polish), with headphones and the shuttle to Birkenau. Entry is free only without a guide, with a limited number of passes at restricted times. Transport is extra: regular bus about 34 PLN each way, train to Oświęcim about 16.50 PLN; or an organized tour with transfer and guide, usually a few tens of euros per person.",
     comePrenotare:
       "Required in advance, online only on the official site visit.auschwitz.org: entry cards (including the free ones for the tour without a guide) can be reserved up to three months ahead and can no longer be bought on site. Slots, especially those in the guided time bands and in high season, sell out weeks ahead.",
     cosaPortare: "An ID document (the name on the entry card must match), comfortable clothing suited to the season (there is almost no shade at Birkenau) and a small backpack: there is a size limit for luggage allowed in, with paid storage for larger pieces.",
@@ -37,8 +37,8 @@ export const esperienzePolonia: Esperienza[] = [
     percheFarla:
       "There's no other visit like it in the area: you descend hundreds of steps into a world dug by hand over seven centuries of work, with an underground cathedral that is both an active place of worship and a masterpiece of folk sculpture.",
     durata: 'standard Tourist Route 2-3 hours; there is also the more demanding Miners\' Route, of about 3 hours, with hands-on activities (you dig and move through narrower spaces)',
-    periodo: 'all year: the mine has a constant temperature of around 57-61°F (14-16°C) whatever the season on the surface, so it is also a good option on the hottest or coldest days',
-    costo: 'standard Tourist Route ticket around 120 PLN (about €25-28), with discounts; tours with transport from Krakow included start from about €50-60 per person',
+    periodo: 'all year: the mine has a constant temperature of around 63-64°F (17-18°C) whatever the season on the surface, so it is also a good option on the hottest or coldest days',
+    costo: 'Tourist Route: full price about 143-159 PLN depending on the season (about €32-36 at the December 2026 exchange rate), reduced from 121 PLN; tours with transport from Krakow included start from about €50-60 per person',
     comePrenotare: 'Online booking in advance is recommended, especially on weekends and in high season, to choose a time slot and reduce the wait on site.',
     cosaPortare: 'A sweatshirt or light jacket even in summer, because of the constant temperature underground; comfortable shoes for the more than 800 steps of the descent (you come back up by elevator).',
     perChiEAdatta: 'Suitable for almost everyone; less so for those with severe claustrophobia, given the long time spent underground in at times narrow spaces.',

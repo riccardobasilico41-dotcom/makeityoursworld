@@ -20,7 +20,7 @@ export const destinazioniPolonia: Destinazione[] = [
     giorniConsigliati: '3-4 giorni, comprese le gite fuori porta ad Auschwitz-Birkenau e alla Miniera di sale di Wieliczka',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Ci sono stato con amici in un weekend lungo, tre notti, tutto a piedi e con i mezzi: Rynek Główny e il Wawel, Kazimierz e Podgórze, e l'ultimo giorno la Miniera di sale di Wieliczka.",
+      "Ci sono stato con amici in un weekend lungo, tre notti, tutto a piedi e con i mezzi: Rynek Główny e il Wawel, Kazimierz e Podgórze, e l'ultimo giorno la Miniera di sale di Wieliczka. E una giornata ad Auschwitz-Birkenau, che non ho dimenticato.",
     introduzione:
       'La capitale polacca fino al 1596 e l\'unica grande città del paese uscita quasi intatta dalla Seconda guerra mondiale: il centro storico, patrimonio UNESCO dal 1978 (nella prima lista mai compilata), conserva la struttura medievale con Rynek Główny, una delle piazze del mercato più grandi d\'Europa, il colle del castello di Wawel e, poco più a sud, Kazimierz, l\'ex quartiere ebraico oggi tra i più vivi della città.',
     percheAndarci:
@@ -333,7 +333,7 @@ export const destinazioniPolonia: Destinazione[] = [
         "risposta": "È consigliato, soprattutto nel weekend: i biglietti sono a orario sul sito della miniera e i tour nelle lingue diverse da polacco e inglese si comprano solo online."
       }
     ],
-    esperienzeSlugs: ['wieliczka-miniera-di-sale', 'kazimierz-food-vodka-tour'],
+    esperienzeSlugs: ['wieliczka-miniera-di-sale', 'kazimierz-food-vodka-tour', 'auschwitz-birkenau-visita-guidata'],
     tripSlugs: ['cracovia-weekend'],
     imageAlt: 'La Sukiennice illuminata di sera sulla piazza del Mercato di Cracovia, con la torre gotica della Basilica di Santa Maria a sinistra',
     immagine: '/images/polonia/cracovia.jpg',
@@ -347,7 +347,7 @@ export const destinazioniPolonia: Destinazione[] = [
     giorniConsigliati: 'mezza giornata, come gita da Cracovia',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Ci sono stato durante il weekend a Cracovia con amici: una giornata intera dedicata solo a questo, senza altri programmi. Siamo rientrati a Cracovia nel tardo pomeriggio.",
+      "Ci sono stato anni fa, con amici, durante un weekend a Cracovia: una giornata intera dedicata solo a questo. È stata un'esperienza particolarmente significativa, che non mi sento di rifare. Ma credo sia importante andarci almeno una volta, per vedere cosa è successo e non dimenticare.",
     introduzione:
       'L\'ex campo di concentramento e sterminio nazista tedesco, in funzione dal 1940 al 1945 nei pressi della città polacca di Oświęcim, a ovest di Cracovia. È composto da due siti distinti collegati da un servizio navetta: Auschwitz I, il campo originario e oggi sede del museo principale, e Auschwitz II-Birkenau, il campo di sterminio più esteso costruito a partire dal 1941 a poca distanza. Dal 1947 il sito è un museo statale polacco, dal 1979 Patrimonio dell\'Umanità UNESCO.',
     percheAndarci:
@@ -367,7 +367,7 @@ export const destinazioniPolonia: Destinazione[] = [
     comeSpostarsi: 'Tra Auschwitz I e Birkenau funziona una navetta gratuita frequente; a piedi si cammina molto, su terreno in gran parte scoperto.',
     periodoMigliore:
       'tutto l\'anno, con considerazioni diverse: d\'estate fa caldo e i percorsi (soprattutto a Birkenau, quasi privo di ombra) diventano faticosi; d\'inverno il freddo intenso restituisce forse più di ogni altra stagione la durezza del luogo. L\'alta stagione (giugno-agosto) è anche il periodo con più difficoltà a trovare uno slot di ingresso libero.',
-    costi: "L'ingresso al Memoriale è gratuito con il pass nominativo. La visita guidata per singoli visitatori costa 150 PLN, circa 35 €, in lingua straniera (140 PLN in polacco; tariffe 2026, cuffie incluse). Budget per la giornata: basso circa 20-30 € (pass gratuito, bus andata e ritorno, pranzo); medio circa 50-70 € (visita con educatore, bus, pasti); alto da 120 € in su (tour organizzato o transfer privato da Cracovia).",
+    costi: "L'ingresso al Memoriale è gratuito con il pass nominativo. La visita guidata per singoli visitatori costa 150 PLN, circa 34 €, in lingua straniera (140 PLN in polacco; tariffe 2026, cuffie incluse). Budget per la giornata: basso circa 20-30 € (pass gratuito, bus andata e ritorno, pranzo); medio circa 50-70 € (visita con educatore, bus, pasti); alto da 120 € in su (tour organizzato o transfer privato da Cracovia).",
     erroriDaEvitare: [
       'Presentarsi senza prenotazione online: le entry card, gratuite, vanno riservate in anticipo sul sito ufficiale visit.auschwitz.org: non si acquistano più in loco',
       'Non controllare gli orari stagionali: nelle ore centrali della giornata l\'ingresso è consentito solo con una guida-educatore del Museo o un tour organizzato; il tour libero senza guida è possibile solo nelle fasce orarie residue, più tardi nel pomeriggio secondo la stagione',
@@ -382,7 +382,7 @@ export const destinazioniPolonia: Destinazione[] = [
         "come": "Dalla stazione degli autobus di Cracovia, bus o minibus fino a Oświęcim, oppure treno fino alla stazione e poi bus o a piedi. La visita comincia sempre da qui.",
         "quando": "Il pass nominativo va prenotato online; per gran parte della giornata si entra solo con guida.",
         "tempo": "mezza giornata; il tour guidato standard dura circa 3 ore e mezza",
-        "costo": "l'ingresso è libero ma richiede il pass per fascia oraria; visita guidata per singoli 150 PLN, circa 35 € (2026)",
+        "costo": "l'ingresso è libero ma richiede il pass per fascia oraria; visita guidata per singoli 150 PLN, circa 34 € (2026)",
         "orari": "Ingresso dalle 7:30; ultimo ingresso alle 14:00 a dicembre, 15:00 a novembre e gennaio, 16:00 a febbraio, 17:00 a marzo e ottobre, 18:00 ad aprile, maggio e settembre, 19:00 da giugno ad agosto. Si può restare 90 minuti dopo l'ultimo ingresso. Chiuso il 1° gennaio, il 25 dicembre e la domenica di Pasqua.",
         "lat": 50.0264,
         "lng": 19.204,
@@ -560,7 +560,7 @@ export const destinazioniPolonia: Destinazione[] = [
       },
       {
         "domanda": "Quanto costa la visita?",
-        "risposta": "L'ingresso è gratuito con il pass. La visita guidata per singoli costa 150 PLN, circa 35 €, in lingua straniera, 140 PLN in polacco (2026), con le cuffie e il trasferimento a Birkenau."
+        "risposta": "L'ingresso è gratuito con il pass. La visita guidata per singoli costa 150 PLN, circa 34 €, in lingua straniera, 140 PLN in polacco (2026), con le cuffie e il trasferimento a Birkenau."
       },
       {
         "domanda": "Si può visitare senza guida?",

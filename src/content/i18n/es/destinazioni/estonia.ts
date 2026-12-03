@@ -38,7 +38,7 @@ export const destinazioniEstonia: Destinazione[] = [
       'El casco histórico se recorre entero a pie. El transporte público une el centro con Kadriorg y Telliskivi, con billetes baratos que se compran en la app o en las taquillas.',
     periodoMigliore:
       'de mayo a septiembre, por el clima más suave y los días larguísimos cerca del solsticio; de junio a agosto es la temporada más concurrida en el casco antiguo. El invierno (noviembre-marzo) es frío y oscuro, pero la nieve sobre los tejados medievales y los mercadillos de Navidad en la Plaza del Ayuntamiento tienen su encanto.',
-    costi: "Algo más cara que Vilna y Riga, mucho menos que Helsinki. Presupuesto diario por persona con habitación doble compartida: 60-80 € gastando poco (habitación sencilla u hostal, comidas en Telliskivi), 110-160 € de gama media (hotel de 3 estrellas, un museo o una torre, cena en restaurante), más de 220 € con hotel de 4-5 estrellas en el casco antiguo. Entradas 2026: Kiek in de Kök 16 €, Kumu 16 €, Lennusadam 22 €, Torre de la TV 18-19 €.",
+    costi: "Algo más cara que Vilna y Riga, mucho menos que Helsinki. Presupuesto diario por persona con habitación doble compartida: 60-80 € gastando poco (habitación sencilla u hostal, comidas en Telliskivi), 110-160 € de gama media (hotel de 3 estrellas, un museo o una torre, cena en restaurante), más de 220 € con hotel de 4-5 estrellas en el casco antiguo. Entradas 2026: Kiek in de Kök 16 € el museo completo (12 € solo las cuatro torres), Kumu 16 €, Lennusadam 22 €, Torre de la TV 18-19 €.",
     erroriDaEvitare: [
       'Quedarse en el casco antiguo: Kadriorg y Telliskivi muestran la Tallin zarista y la contemporánea, que el centro medieval por sí solo no cuenta',
       'Subir a Toompea y saltarse los dos miradores (Kohtuotsa y Patkuli): están a pocos pasos el uno del otro y miran la ciudad baja desde ángulos distintos',
@@ -90,12 +90,12 @@ export const destinazioniEstonia: Destinazione[] = [
         come: "A pie, por Müürivahe.",
         quando: "De día, con buenas condiciones.",
         tempo: "1-2 horas",
-        costo: "Kiek in de Kök 16 €, pasadizos de los bastiones 10 € (2026); de octubre a abril cerrado los lunes, abierto 11-18",
+        costo: "entrada completa 16 € (todo el museo, pasadizos de los bastiones incluidos); solo las cuatro torres (Kiek in de Kök, Torre de la Doncella, Marstal, Torre de la Puerta) 12 €; solo pasadizos de los bastiones 10 € (2026); de octubre a abril cerrado los lunes, abierto 11-18",
         orari: "11-18; de octubre a abril cerrado los lunes. Hasta finales de 2026 a la Torre de la Doncella y al adarve se entra por la Kiek in de Kök",
         lat: 59.4347,
         lng: 24.74127,
         url: "https://www.linnamuuseum.ee",
-        consiglio: "Juntar Kiek in de Kök y los pasadizos de los bastiones en la misma visita."
+        consiglio: "Para ver torres y pasadizos de los bastiones en la misma visita conviene la entrada completa de 16 €."
       },
       {
         nome: "Iglesia de San Olaf (Oleviste kirik)",

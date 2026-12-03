@@ -75,7 +75,7 @@ export const messicoBeachLifeMeta: TripMeta = {
       pernottamento: 'Ontico Urban Design Hotel',
       statoPernottamento: 'provato',
       intensita: 'intenso',
-      costiNoti: 'Chichén Itzá 614 MXN/persona · cenote Ik Kil 320 MXN',
+      costiNoti: 'Chichén Itzá 697 MXN para extranjeros (boleto único desde el 27/3/2026; en el viaje se pagaron 614) · cenote Ik Kil 320 MXN pagados en el viaje',
       destinazioneSlug: 'merida',
       immagine: '/images/viaggi/messico-beach-life/giorno-3-merida-paseo-montejo.jpg',
       imageAlt: 'Una de las elegantes mansiones coloniales del Paseo de Montejo, la avenida monumental de Mérida',

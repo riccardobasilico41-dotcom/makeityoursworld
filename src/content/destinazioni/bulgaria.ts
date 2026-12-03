@@ -23,10 +23,10 @@ export const destinazioniBulgaria: Destinazione[] = [
     doveDormire:
       'Ho scelto un hotel a pochi minuti a piedi dalla stazione della gondola: la mattina arrivavo alle piste in fretta e la sera ero a due passi dal centro storico. Non era una struttura di marca né particolarmente ricercata, solo una base pratica per la settimana sulla neve.\n\nAlternative vicino alla gondola. Economiche: Hotel Dumanov (vicino alla stazione a valle), La Vien Guest House (5 minuti a piedi, gestione familiare). Fascia media: Hotel Ida (piscina interna e idromassaggio), MPM Hotel Sport (accesso quasi diretto alle piste). Lusso: Kempinski Hotel Grand Arena Bansko (accanto alla gondola), Premier Luxury Mountain Resort.',
     doveMangiare: 'Abbiamo mangiato nelle mehane del centro storico: kapama, banitsa e shopska salata, sempre con la rakia.',
-    comeArrivare: "Si vola su Sofia, l'aeroporto internazionale più comodo, a circa 160 km da Bansko: in auto sono 2-2 ore e 30 lungo l'autostrada Struma e poi la valle fino a Razlog. Chi va solo a sciare usa spesso i transfer condivisi (circa 15-30 € a persona) o privati (circa 80-90 € per auto), da prenotare in anticipo. Il bus pubblico costa circa 20-22 € ma richiede il passaggio dalla stazione centrale di Sofia; il treno fino a Blagoevgrad e poi il minibus è la via più lenta.",
+    comeArrivare: "Si vola su Sofia, l'aeroporto internazionale più comodo, a circa 170 km da Bansko: in auto sono 2-2 ore e 30 lungo l'autostrada Struma e poi la valle fino a Razlog. Chi va solo a sciare usa spesso i transfer condivisi (circa 15-30 € a persona) o privati (circa 80-90 € per auto), da prenotare in anticipo. Il bus pubblico costa circa 20-22 € ma richiede il passaggio dalla stazione centrale di Sofia; il treno fino a Blagoevgrad e poi il minibus è la via più lenta.",
     comeSpostarsi: 'Una gondola porta dal centro alle piste; tra una pista e l\'altra ci si sposta con gli sci.',
     periodoMigliore: 'da dicembre alla primavera, con innevamento artificiale; date della stagione sul sito ufficiale',
-    costi: "Budget giornaliero a persona, indicativo: basso 50-70 € (pensione, mehane, skipass), medio 90-130 € (hotel vicino alla gondola, noleggio attrezzatura, cene fuori), alto da 200 €. Lo skipass giornaliero per adulti costava circa 33 € nella stagione 2025/26; una birra locale circa 1,50-2 €, una cena in mehana 15-20 € a testa. Nelle baite in quota i prezzi sono molto più alti. Dal 2026 si paga in euro.",
+    costi: "Budget giornaliero a persona, indicativo: basso 50-70 € (pensione, mehane, skipass), medio 90-130 € (hotel vicino alla gondola, noleggio attrezzatura, cene fuori), alto da 200 €. Lo skipass giornaliero per adulti costa 45 € nella stagione 2026/27; una birra locale circa 1,50-2 €, una cena in mehana 15-20 € a testa. Nelle baite in quota i prezzi sono molto più alti. Dal 2026 si paga in euro.",
     erroriDaEvitare: ['Comprare lo skipass alla cassa: online, con qualche giorno di anticipo, costa meno', 'Aspettarsi piste da Alpi: a Bansko si va per l\'esperienza e per il prezzo, non per il livello del comprensorio'],
     miaEsperienza:
       'Non mi aspettavo grandi cose dallo sci in Bulgaria, ed è quello che ho trovato: piste carine e ben tenute, niente di esagerato rispetto alle Alpi. Il bello sta proprio qui. Ci si va per l\'esperienza esotica di sciare in un angolo d\'Europa fuori dai soliti circuiti, più che per lo sci in sé.',
@@ -37,8 +37,8 @@ export const destinazioniBulgaria: Destinazione[] = [
         come: "Stazione della gondola a pochi minuti a piedi dal centro; skipass in biglietteria o online.",
         quando: "Inverno; alla mattina presto la gondola ha code.",
         tempo: "giornata intera",
-        costo: "skipass giornaliero adulti circa 33 € nella stagione 2025/26; listino 2026/27 sul sito ufficiale",
-        orari: "Stagione dal 1° dicembre 2026 all'11 aprile 2027; gondola 8:30-17, seggiovie 8:45-16:15.",
+        costo: "skipass giornaliero adulti 45 €, stagionale 870 € (2026/27); con il noleggio completo da Ulen 10% di sconto sullo skipass",
+        orari: "Stagione dal 1° dicembre 2026 all'11 aprile 2027, con apertura degli impianti annunciata per il 3 dicembre; gondola 8:30-17, seggiovie 8:45-16:15.",
         lat: 41.82709,
         lng: 23.4775,
         url: "https://banskoski.com",
@@ -152,22 +152,22 @@ export const destinazioniBulgaria: Destinazione[] = [
     ],
     attenzioni: [
       "La Bulgaria usa l'euro dal 1° gennaio 2026: confrontare con i prezzi in lev dei vecchi dati.",
-      "Da Sofia sono circa 160 km: usare transfer prenotati, non taxi di strada.",
+      "Da Sofia sono circa 170 km: usare transfer prenotati, non taxi di strada.",
       "Il comprensorio ha code in alta stagione: arrivare presto alla gondola.",
       "In auto d'inverno serve l'attrezzatura invernale (gomme da neve, catene se richieste)."
     ],
     faq: [
       {
         domanda: "Quando si scia a Bansko?",
-        risposta: "La stagione 2026/27 va dal 1° dicembre 2026 all'11 aprile 2027, con innevamento artificiale su gran parte delle piste. Le date possono cambiare secondo il meteo."
+        risposta: "La stagione 2026/27 va dal 1° dicembre 2026 all'11 aprile 2027, con apertura degli impianti annunciata per il 3 dicembre, con innevamento artificiale su gran parte delle piste. Le date possono cambiare secondo il meteo."
       },
       {
         domanda: "Quanto costa lo skipass?",
-        risposta: "Il giornaliero per adulti costava circa 33 € nella stagione 2025/26. Comprandolo online con qualche giorno di anticipo si risparmia fino al 25% rispetto alla cassa."
+        risposta: "Il giornaliero per adulti costa 45 € nella stagione 2026/27, lo stagionale 870 €. Chi noleggia l'attrezzatura completa da Ulen ha il 10% di sconto sullo skipass."
       },
       {
         domanda: "Come si arriva da Sofia?",
-        risposta: "In auto in 2-2 ore e 30 (circa 160 km), con transfer condiviso o privato, oppure con il bus pubblico dalla stazione centrale di Sofia, più lento ed economico."
+        risposta: "In auto in 2-2 ore e 30 (circa 170 km), con transfer condiviso o privato, oppure con il bus pubblico dalla stazione centrale di Sofia, più lento ed economico."
       },
       {
         domanda: "In Bulgaria si paga in euro?",

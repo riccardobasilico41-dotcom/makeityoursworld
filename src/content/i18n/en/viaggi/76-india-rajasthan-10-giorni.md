@@ -27,7 +27,7 @@ Choosing the stops is where people go wrong most often. Ten days isn't enough fo
 - **Electricity:** 230V, plug types C, D and M. A universal adapter is recommended.
 - **Time zone:** UTC+5:30, 3.5 hours ahead of Central European Time in summer, 4.5 in winter.
 - **Pace:** five cities in ten days, with two long car transfers (Agra-Jaipur and Jodhpur-Udaipur) made lighter by stops along the way.
-- **From the airport to the centre:** at Delhi Indira Gandhi (DEL) the Airport Express metro (orange line) leaves from Terminal 3 and reaches New Delhi station in about 20 minutes, about 60-65 rupees, from about 4:45 to 23:30, token or QR at the ticket office; from Terminal 1 you reach T3 by shuttle or taxi · prepaid taxi from the Delhi Police desk inside arrivals, about 500-700 rupees to Connaught Place, 25% more between 23:00 and 5:00 · Uber and Ola from the signed pick-up area, about 400-700 rupees · avoid anyone touting outside arrivals and anyone who says your hotel is closed or full.
+- **From the airport to the centre:** at Delhi Indira Gandhi (DEL) the Airport Express metro (orange line) leaves from Terminal 3 and reaches New Delhi station in about 20 minutes, about 60-65 rupees, from about 5:00 to 23:30, token or QR at the ticket office; from Terminal 1 you reach T3 by shuttle or taxi · prepaid taxi from the Delhi Police desk inside arrivals, about 500-700 rupees to Connaught Place, 25% more between 23:00 and 5:00 · Uber and Ola from the signed pick-up area, about 400-700 rupees · avoid anyone touting outside arrivals and anyone who says your hotel is closed or full.
 
 ## Itinerario giorno per giorno
 
@@ -85,7 +85,7 @@ Jodhpur is understood from above. You sleep in one of the havelis of the old cit
 
 The afternoon is for the blue quarter of **Navchokiya** and Brahmpuri, among temples, courtyards and staircases, as far as the stepwell of **Toorji ka Jhalra**, restored and surrounded by cafés. For anyone who wants one more activity there's the zipline on the fort walls, which passes over the bastions and the little lakes.
 
-**In practice:** Mehrangarh about 600 rupees with audio guide for foreigners · Jaswant Thada separate ticket, a few tens of rupees for Indians, more for foreigners · the stairs of the blue alleys aren't suitable for wheeled suitcases.
+**In practice:** Mehrangarh 800 rupees with audio guide for foreigners · Jaswant Thada separate ticket, a few tens of rupees for Indians, more for foreigners · the stairs of the blue alleys aren't suitable for wheeled suitcases.
 
 ### Day 9 — From Jodhpur to Udaipur via the Ranakpur temple
 The longest transfer of the trip is done by car with a driver, breaking it up with one of the finest stops in Rajasthan: the fifteenth-century **Jain temple of Ranakpur**, with 1,444 marble columns, each carved differently, and light coming in from the inner courtyards. Non-Jains can only enter in the midday-to-afternoon window: that's why it's best to leave Jodhpur in the morning, to arrive right at opening.
@@ -136,7 +136,7 @@ Prices per person in a double room, intercontinental flights excluded (from Ital
 - **Budget (€40-60 a day):** simple guesthouses and havelis, trains in CC and 3A, tuk-tuks and a driver only for the transfers, meals in local restaurants.
 - **Mid-range (€90-140 a day):** heritage hotels, a driver for the transfer days, an authorized guide for the Taj and the forts, restaurants with a terrace.
 - **High-end (from €250 a day):** palace hotels, a driver for the whole trip, private guides.
-- **Main entrance fees for foreigners:** Taj Mahal about 1,300 rupees with the mausoleum, Agra Fort about 650, Fatehpur Sikri about 600, Humayun and Qutub Minar about 600 each, Amber 1,000, Hawa Mahal, Jantar Mantar and Nahargarh 600 each, Jaipur City Palace about 700, Mehrangarh about 600, Udaipur City Palace 400-700. In all, count 9,000-11,000 rupees per person (about €90-110) for the trip's entrance fees (2026 foreigner rates, indicative).
+- **Main entrance fees for foreigners:** Taj Mahal about 1,300 rupees with the mausoleum, Agra Fort about 650, Fatehpur Sikri about 600, Humayun and Qutub Minar about 600 each, Amber 1,000, Hawa Mahal, Jantar Mantar and Nahargarh 600 each, Jaipur City Palace about 700, Mehrangarh 800, Udaipur City Palace 400-700. In all, count 9,000-11,000 rupees per person (about €90-110) for the trip's entrance fees (2026 foreigner rates, indicative).
 
 ## Common scams and safety
 - **"Your hotel is closed":** taxi and tuk-tuk drivers say the hotel is full, closed or burned down to take you to another one for a commission. The answer is to call the hotel, or use the hotel's own transfer.

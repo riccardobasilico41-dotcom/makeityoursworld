@@ -20,7 +20,7 @@ export const maldive: Paese = {
     '80-150 € al giorno a persona sulle isole locali, 200-400 € combinando isola locale e resort, da 400 € in su solo resort; voli intercontinentali esclusi',
   scheda: {
     documenti:
-      'Passaporto con almeno 6 mesi di validità. Visto turistico gratuito di 30 giorni all\'arrivo, con biglietto di ritorno, prenotazione dell\'alloggio e mezzi sufficienti. La dichiarazione online IMUGA (Traveller Declaration) è obbligatoria nelle 96 ore prima dell\'arrivo e prima della partenza. È vietato importare alcol, carne di maiale, droghe, materiale pornografico e oggetti di culto destinati all\'esposizione. Conviene controllare la scheda Maldive di Viaggiare Sicuri.',
+      'Passaporto con almeno 6 mesi di validità. Visto turistico gratuito di 30 giorni all\'arrivo, con biglietto di ritorno, prenotazione dell\'alloggio e mezzi sufficienti. La dichiarazione online IMUGA (Traveller Declaration) è obbligatoria nelle 96 ore prima dell\'arrivo (dal 15 agosto 2024 non serve più alla partenza). È vietato importare alcol, carne di maiale, droghe, materiale pornografico e oggetti di culto destinati all\'esposizione. Conviene controllare la scheda Maldive di Viaggiare Sicuri.',
     valuta:
       'Rufiyaa maldiviana (MVR), circa 15,4 per un dollaro. Il dollaro USA è accettato ovunque nel turismo, ma solo banconote in buono stato e stampate dal 2013 in poi.',
     pagamenti:
@@ -42,7 +42,7 @@ export const maldive: Paese = {
     clima:
       'Tropicale, 27-31 °C tutto l\'anno, acqua a 27-29 °C. Monsone di nord-est (Iruvai, dicembre-aprile): secco, mare calmo, visibilità ottima. Monsone di sud-ovest (Hulhangu, maggio-novembre): più vento, onde e piogge a scrosci, alternate a giornate di sole, con il picco tra giugno e luglio.',
     festivita:
-      'Il venerdì è il giorno di festa: negozi chiusi a metà giornata per la preghiera e niente traghetti sulle tratte lunghe. Durante il Ramadan (nel 2027 indicativamente dall\'8 febbraio al 9 marzo) sulle isole locali molti locali chiudono di giorno. Festa dell\'indipendenza il 26 luglio.',
+      'Il venerdì è il giorno di festa: negozi chiusi a metà giornata per la preghiera e niente traghetti sulle tratte lunghe. Durante il Ramadan (nel 2027 indicativamente dall\'8 febbraio all\'8 marzo, con la festa di fine digiuno il 9 o il 10) sulle isole locali molti locali chiudono di giorno. Festa dell\'indipendenza il 26 luglio.',
     emergenze:
       'Polizia 119, ambulanza 102, guardia costiera 191. L\'Italia non ha un\'ambasciata residente alle Maldive: è competente l\'Ambasciata d\'Italia a Colombo (Sri Lanka). Prima di partire conviene registrarsi su Dove Siamo nel Mondo.',
     primaDiPartire: {

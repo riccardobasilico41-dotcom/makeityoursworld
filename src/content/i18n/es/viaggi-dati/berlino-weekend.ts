@@ -70,7 +70,7 @@ export const berlinoWeekendMeta: TripMeta = {
       pernottamento: 'Berlín',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'entrada a un museo 12-14 € aprox., entrada combinada Isla de los Museos 24-29 € aprox.; Pergamonmuseum cerrado hasta 2027',
+      costiNoti: 'entrada a un museo hasta 14 € (Neues Museum 14 €), entrada de un día para la Isla de los Museos 24 €; Pergamonmuseum cerrado hasta 2027',
       destinazioneSlug: 'berlino',
       immagine: '/images/viaggi/berlino-weekend/giorno-03-isola-musei.jpg',
       imageAlt: 'Vista aérea del Bode-Museum y del Pergamonmuseum en la Isla de los Museos, con el Spree rodeándolos',
@@ -87,10 +87,10 @@ export const berlinoWeekendMeta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Reichstag', valore: 'gratuito, con reserva online obligatoria' },
-    { etichetta: 'Isla de los Museos', valore: 'unos 12-14 € por museo, 24-29 € la entrada combinada' },
+    { etichetta: 'Isla de los Museos', valore: 'hasta 14 € por museo, 24 € la entrada de un día para toda la isla' },
     { etichetta: 'Memoriales y Muro', valore: 'entrada libre en Bernauer Straße, Topografía del Terror y East Side Gallery' },
     { etichetta: 'Alojamiento', valore: 'gama media para Europa occidental, más accesible que París o Londres' },
-    { etichetta: 'Transporte', valore: 'billete sencillo de la BVG unos 3 €, red muy extensa y eficiente' },
+    { etichetta: 'Transporte', valore: 'billete sencillo de la BVG (zonas AB) 4 €, red muy extensa y eficiente' },
     { etichetta: 'Comida', valore: 'currywurst y döner kebab por pocos euros, cena normal 15-25 € por persona' },
   ],
 }

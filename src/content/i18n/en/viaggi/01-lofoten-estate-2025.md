@@ -80,7 +80,7 @@ In the afternoon, as soon as the sky opened up, we walked from **Nesland toward 
 **In practice:** Å Fishing Village Museum with an entry ticket, guided tours in summer · Anita's Seafood in Sakrisøy, open in summer, you order at the counter · in Nusfjord in summer you pay a ticket to enter the village
 
 ### Day 7 — Bodø and Back to Oslo
-Wake-up before dawn for the morning ferry from **Moskenes** to Bodø, three and a half hours of sailing (at the port 40 minutes early). In Bodø we had breakfast at Melkebaren, where the service is slow. Then **Mjelle** beach, pleasant but unremarkable after what we'd seen in the previous days, and the ten-minute ferry to **Misten and Kjerringøy**, staying in the car (at the pier half an hour early). Kjerringøy didn't thrill me, but it honestly fills a few hours. *Note: if Bodø/Glimt is playing at home, going to the stadium may be worth it.*
+Wake-up before dawn for the morning ferry from **Moskenes** to Bodø, about three and a quarter hours of sailing (at the port 40 minutes early). In Bodø we had breakfast at Melkebaren, where the service is slow. Then **Mjelle** beach, pleasant but unremarkable after what we'd seen in the previous days, and the ten-minute ferry to **Misten and Kjerringøy**, staying in the car (at the pier half an hour early). Kjerringøy didn't thrill me, but it honestly fills a few hours. *Note: if Bodø/Glimt is playing at home, going to the stadium may be worth it.*
 
 We came back on the early afternoon ferry, treated ourselves to a bit of beach between the Bobil Plats and Nils Fredrik campsites, then fuel, car return and the flight to Oslo, landing in the evening. The last dinner was at **Café Sara**, a simple place open late, perfect after a flight (on weekends it's best to book).
 

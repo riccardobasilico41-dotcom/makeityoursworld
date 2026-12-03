@@ -23,7 +23,7 @@ export const guidaBudapestWeekend: Guida = {
   intro: [
     "Quattro giorni e tre notti a Budapest con amici, senza auto: a piedi tra Buda e Pest, in metro, tram e bus per il resto. Un giorno sul colle di Buda, uno per il Parlamento e il quartiere ebraico, uno intero alle terme, l'ultimo tra l'Isola Margherita, la Basilica e il Danubio di sera.",
     "Sul sito c'è il racconto del viaggio. Qui ci sono indirizzi, orari, prezzi in fiorini con il cambio in euro, le coordinate da aprire nel telefono, i numeri utili con ambasciata e ospedali, e un frasario di ungherese con la pronuncia.",
-    "I prezzi li ho ricontrollati il 2 dicembre 2026 sulle fonti elencate in fondo. Due cose sono cambiate rispetto a quando abbiamo scritto il viaggio: le Terme Gellért sono chiuse per restauro fino al 2028 e il Mercato Centrale ora apre anche la domenica.",
+    "I prezzi li ho ricontrollati il 2 dicembre 2026 sulle fonti elencate in fondo. Due cose da sapere subito: le Terme Gellért sono chiuse per restauro fino al 2028, e il Mercato Centrale ora apre anche la domenica, dalle 10 alle 16.",
   ],
   cosaInPiu: [
     "Una scheda per ogni giorno con orari, biglietti 2026 in fiorini, indirizzi e coordinate GPS",
@@ -206,7 +206,7 @@ export const guidaBudapestWeekend: Guida = {
       mangiare: [],
       dormire: 'Stesso alloggio, lato Pest.',
       costiNoti: ['Széchenyi lun-gio: 13.200 HUF; prima delle 9: 10.500 HUF', 'Rudas lun-gio: 12.000 HUF'],
-      nota: "Viaggiare Sicuri segnala furti in piscine e terme: in vasca porta solo il braccialetto dell'armadietto. Le tariffe nel viaggio (20-30 €) oggi sono superate.",
+      nota: "Viaggiare Sicuri segnala furti in piscine e terme: in vasca porta solo il braccialetto dell'armadietto.",
     },
     {
       numero: 4,

@@ -54,7 +54,7 @@ export const settimanaBiancaMeta: TripMeta = {
       pernottamento: 'Alojamiento junto a las pistas',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'forfait diario Dolomiti Superski en torno a 86 € en temporada alta',
+      costiNoti: 'forfait de un día Dolomiti Superski 2026/27: 89 € en temporada alta',
       destinazioneSlug: 'sciare-in-italia',
       immagine: '/images/viaggi/settimana-bianca/giorno-02-piste.jpg',
       imageAlt: "Esquiadores en una pista de la Valon en Alta Badia, sobre un mar de nubes",
@@ -108,7 +108,7 @@ export const settimanaBiancaMeta: TripMeta = {
     },
   ],
   budget: [
-    { etichetta: 'Forfait Dolomiti Superski', valore: 'diario en torno a 86 € en temporada alta, unos 77 € en baja; de temporada en torno a 970 €' },
+    { etichetta: 'Forfait Dolomiti Superski', valore: '2026/27: un día adulto 89 € en temporada alta, 80 € en temporada normal; 6 días 453 € o 407 €; de temporada 990 € en preventa hasta el 24/12/2026, luego 1.060 €' },
     { etichetta: 'Alquiler de equipo', valore: '25-45 € al día por un equipo completo, menos en los paquetes semanales' },
     { etichetta: 'Paquete forfait + alojamiento', valore: 'ahorra de forma real respecto a reservar por separado' },
     { etichetta: 'Comidas en altura', valore: 'más altas que en el valle, pero no a los niveles de Francia y Suiza' },

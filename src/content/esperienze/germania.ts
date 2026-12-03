@@ -44,7 +44,7 @@ export const esperienzeGermania: Esperienza[] = [
       'È una delle concentrazioni di musei più importanti d\'Europa, in un\'area che si attraversa a piedi in pochi minuti, con opere di livello mondiale che vanno dall\'antico Egitto alla Mesopotamia fino alla pittura europea dell\'Ottocento.',
     durata: 'mezza giornata per una visita che tocchi almeno due musei con calma; una giornata intera per vederli tutti',
     periodo: 'tutto l\'anno, perché è tutta al chiuso',
-    costo: 'biglietto per singolo museo indicativamente 12-14 €, biglietto cumulativo per l\'intera isola (Museumsinsel-Ticket) intorno ai 24-29 €',
+    costo: 'biglietto per singolo museo fino a 14 € (Neues Museum 14 €), biglietto giornaliero per l\'intera isola (Museumsinsel-Ticket) 24 €',
     comePrenotare:
       'Consigliato l\'acquisto online con orario prenotato, soprattutto per il Pergamonmuseum e il Neues Museum nei weekend e in alta stagione, per evitare code alla cassa.',
     cosaPortare: 'Nessuna attrezzatura particolare; conviene controllare online quali sale sono aperte.',

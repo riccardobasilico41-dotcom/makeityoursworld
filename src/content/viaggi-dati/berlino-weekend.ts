@@ -81,7 +81,7 @@ export const berlinoWeekendMeta: TripMeta = {
       pernottamento: 'Berlino',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'biglietto singolo museo 12-14 € circa, biglietto cumulativo Isola dei Musei 24-29 € circa; Pergamonmuseum chiuso fino al 2027',
+      costiNoti: 'biglietto singolo museo fino a 14 € (Neues Museum 14 €), biglietto giornaliero Isola dei Musei 24 €; Pergamonmuseum chiuso fino al 2027',
       destinazioneSlug: 'berlino',
       immagine: '/images/viaggi/berlino-weekend/giorno-03-isola-musei.jpg',
       imageAlt: 'Veduta aerea del Bode-Museum e del Pergamonmuseum sull\'Isola dei Musei, con la Sprea che li circonda',
@@ -98,10 +98,10 @@ export const berlinoWeekendMeta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Reichstag', valore: 'gratuito, con prenotazione online obbligatoria' },
-    { etichetta: 'Isola dei Musei', valore: 'circa 12-14 € a museo singolo, 24-29 € il biglietto cumulativo' },
+    { etichetta: 'Isola dei Musei', valore: 'fino a 14 € a museo singolo, 24 € il biglietto giornaliero per tutta l\'isola' },
     { etichetta: 'Memoriali e Muro', valore: 'ingresso libero a Bernauer Straße, Topografia del Terrore ed East Side Gallery' },
     { etichetta: 'Alloggio', valore: 'fascia media per l\'Europa occidentale, più accessibile di Parigi o Londra' },
-    { etichetta: 'Trasporti', valore: 'biglietto BVG singolo circa 3 €, rete molto estesa ed efficiente' },
+    { etichetta: 'Trasporti', valore: 'biglietto BVG singolo (zone AB) 4 €, rete molto estesa ed efficiente' },
     { etichetta: 'Cibo', valore: 'currywurst e döner kebab pochi euro, cena normale 15-25 € a testa' },
   ],
 }

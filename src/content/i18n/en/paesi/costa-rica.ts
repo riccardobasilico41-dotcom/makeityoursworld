@@ -14,7 +14,7 @@ export const costaRica: Paese = {
     documenti:
       "Passport with at least 90 days of remaining validity from entry (6 months is safer). No visa for tourism up to 180 days for EU, UK and US citizens. The onward ticket out of the country is an entry requirement and they always check it at the airport: book it before boarding.",
     valuta:
-      "Costa Rican colón (CRC), roughly €1 = 600 CRC. The US dollar works as a parallel currency and is accepted almost everywhere. Banks exchange euros but at poor rates: it's better to arrive with dollars or withdraw on the spot.",
+      "Costa Rican colón (CRC), about 480 CRC to the euro at the December 2026 rate. The US dollar works as a parallel currency and is accepted almost everywhere. Banks exchange euros but at poor rates: it's better to arrive with dollars or withdraw on the spot.",
     pagamenti:
       "Cards are accepted in tourist areas, often with high fees. Exchange only at banks or authorized offices: in tourist centers, on the street, there are offers with \"better\" rates that end up as counterfeit bills. At restaurants the tip is already included (10%); for tour guides figure $5-10 per person, for the driver who follows the whole trip about $25 each at the end of the trip.",
     connettivita:

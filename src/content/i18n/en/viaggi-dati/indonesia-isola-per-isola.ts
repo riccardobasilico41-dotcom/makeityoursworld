@@ -60,7 +60,7 @@ export const indonesiaIsolaPerIsolaMeta: TripMeta = {
     { etichetta: 'Bali tourist levy', valore: '150,000 IDR per person' },
     { etichetta: 'Komodo National Park entry', valore: '250,000 IDR per person for foreigners, trekking and snorkeling included' },
     { etichetta: 'Sorong-Waisai ferry', valore: 'ticket at the port, economy or VIP' },
-    { etichetta: 'Raja Ampat permit (PIN)', valore: 'mandatory, paid in Sorong or Waisai' },
+    { etichetta: 'Raja Ampat regency and marine park fees', valore: 'regency fee 1,000,000 IDR per person for foreigners, online or in Waisai; marine park fee extra' },
     { etichetta: 'Domestic flights', valore: undefined },
   ],
 }

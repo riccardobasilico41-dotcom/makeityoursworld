@@ -31,8 +31,8 @@ It's a sea trip for people who love being in the water: almost every day there's
 
 ### Getting around the islands
 - **From the airport to the centre:** at **Manila Ninoy Aquino (MNL)**, with separate terminals far apart, Pasay is 15-30 minutes away and Makati 30-60, more in traffic. **Grab** from the marked pickup zone, about 300-500 PHP to Makati · yellow airport **taxis** with a meter, pricier but legitimate, about 400-600 PHP · **UBE Express** bus to Pasay and Makati, about 150-200 PHP, handy with light luggage · white taxis without a meter and anyone offering "fixed-price rides" in arrivals ask out-of-market sums · at **Cebu-Mactan (CEB)** Grab or metered taxi, 30-60 minutes to the city.
-- **Domestic flights:** Cebu Pacific and Philippine Airlines connect Manila and Cebu with all the islands. Tickets roughly €40-120 per leg, checked baggage often extra. Low-cost airlines change schedules often: check your email the day before. AirSwift flies to El Nido from Manila, convenient but pricier.
-- **Manila-El Nido:** flight to **Puerto Princesa** (1h20) and then a shared van to El Nido, 5-6 hours, roughly 600-800 PHP. Or the direct AirSwift flight.
+- **Domestic flights:** Cebu Pacific and Philippine Airlines connect Manila and Cebu with all the islands. Tickets roughly €40-120 per leg, checked baggage often extra. Low-cost airlines change schedules often: check your email the day before. Cebgo (formerly AirSwift) flies to El Nido, convenient but pricier: since 29 March 2026 it leaves from Clark, north of Manila, no longer from Manila airport.
+- **Manila-El Nido:** flight to **Puerto Princesa** (1h20) and then a shared van to El Nido, 5-6 hours, roughly 600-800 PHP. Or the direct Cebgo flight from Clark.
 - **El Nido-Coron:** fast ferry (Montenegro Lines, Phimal and other companies), 3.5-4 hours, roughly 1,800-3,500 PHP per person depending on company and class. Slow ferries take 7-9 hours. They leave in the morning and get canceled in rough seas. Or the **3-5 day boat expedition** among the islands, with nights at beach camps (see the variants).
 - **Coron-Cebu:** direct flight from Busuanga to Cebu, about 1h15; with no direct, via Manila.
 - **Cebu-Moalboal:** private car (3 hours, roughly 3,000-4,000 PHP) or Ceres bus from the South Bus Terminal (4 hours, under 250 PHP).
@@ -64,12 +64,12 @@ On the morning flight we reached **Puerto Princesa**, the capital of Palawan, an
 
 Vans are booked online or at the exit of Puerto Princesa airport; pick one that leaves early so you don't arrive after dark. *The road is long and winding in the last stretch: if you get car sick, sit at the front and bring water and something to eat.* In El Nido the places to stay are the town, handy for tours and restaurants but noisy, and **Corong-Corong**, quieter and facing the sunset. The agencies in town sell tours A, B, C and D at similar prices: book in the evening for the next day.
 
-**In practice:** Manila-Puerto Princesa flight roughly €40-90 · shared van to El Nido roughly 600-800 PHP, 5-6 hours · environmental fee (ETDF) 400 PHP, valid 10 days · alternatively the direct AirSwift flight to El Nido, more expensive.
+**In practice:** Manila-Puerto Princesa flight roughly €40-90 · shared van to El Nido roughly 600-800 PHP, 5-6 hours · environmental fee (ETDF) 400 PHP, valid 10 days · alternatively the direct Cebgo flight from Clark to El Nido, more expensive.
 
 ### Day 3 — El Nido: the Tour A lagoons
-**Tour A** is the lagoon one. We set off in a bangka, the outrigger boat, toward **Miniloc** island: the **Big Lagoon**, crossed by kayak among limestone walls, the **Small Lagoon**, which you enter by swimming through a gap in the rock, the **Secret Lagoon** and the beaches of Shimizu and 7 Commando for lunch. The Big Lagoon has timed-slot entries to limit the boats: book the day before.
+**Tour A** is the lagoon one. We set off in a bangka, the outrigger boat, toward **Miniloc** island: the **Big Lagoon**, crossed by kayak among limestone walls, the **Secret Lagoon** and the beaches of Shimizu and 7 Commando for lunch. The **Small Lagoon**, which you enter by swimming through a gap in the rock, has been part of Tour D since 2018: if you want to see it, add that tour. The Big Lagoon has timed-slot entries to limit the boats: book the day before.
 
-The boats leave from the town beach mid-morning and return in the late afternoon, after five or six stops among lagoons and beaches. Lunch is cooked on board and eaten on a beach: grilled fish, rice, fruit. *You enter the Small Lagoon at low tide or by swimming: if you're not confident in the water, keep the life jacket the boats carry on board.* The lagoons' water is shallower and calmer than the open sea, and the best moment is the morning, when the light falls between the walls and there are still few boats.
+The boats leave from the town beach mid-morning and return in the late afternoon, after five or six stops among lagoons and beaches. Lunch is cooked on board and eaten on a beach: grilled fish, rice, fruit. *Boats don't go into the Big Lagoon: you swim or kayak in, and if you're not confident in the water you keep the life jacket the boats carry on board.* The lagoons' water is shallower and calmer than the open sea, and the best moment is the morning, when the light falls between the walls and there are still few boats.
 
 **In practice:** Tour A roughly 1,200-1,800 PHP per person with lunch · Big Lagoon entry about 200 PHP and kayak 150-200 PHP, extra · reef shoes, your own mask, dry bag · back in the late afternoon.
 
@@ -172,11 +172,11 @@ Lessons are booked the day before at the schools along the main road, and the ti
 **In practice:** surf lesson with instructor and board roughly 500-1,000 PHP an hour · Cloud 9 and the reef waves are for experienced surfers · last evening: bag ready for the morning flight · return the scooter in the evening.
 
 ### Day 18 — Return from Siargao
-Morning flight from Siargao to **Manila** or **Cebu** and connection with the international flight. With Philippine domestic flights it's best to leave at least four to five hours between the arrival of the Siargao flight and the departure of the flight to Europe, and, if the ticket allows, it's even better to spend a night in Manila or Cebu.
+Morning flight from Siargao to **Cebu** or **Clark** and connection with the international flight: in 2026 there are no direct Siargao-Manila flights, so Manila means a stopover. With Philippine domestic flights it's best to leave at least four to five hours between the arrival of the Siargao flight and the departure of the flight to Europe, and, if the ticket allows, it's even better to spend a night in Cebu, Clark or Manila.
 
 Leave General Luna for Sayak airport at least an hour before check-in, booking the van the day before. *Domestic flights often have lower baggage allowances than international ones: masks, fins and souvenirs can push you over the limit, and paying the excess at the airport costs more.* If you fly via Manila, check whether arrival and departure are at the same terminal: if not, there's a shuttle or car transfer that can take a long time in traffic.
 
-**In practice:** Siargao-Manila or Cebu flight roughly €50-120 · at least 4-5 hours' margin for the international connection · in Manila the domestic and international terminals may be different · van to the airport booked the day before.
+**In practice:** Siargao-Cebu or Clark flight roughly €50-120 · at least 4-5 hours' margin for the international connection · in Manila the domestic and international terminals may be different · van to the airport booked the day before.
 
 ## Where to stay
 - **Manila:** mid-range: hotels in Pasay near the airport or in Makati, €50-90.

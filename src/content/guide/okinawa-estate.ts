@@ -386,7 +386,7 @@ export const guidaOkinawaEstate: Guida = {
       luoghi: [
         {
           nome: 'Terminal dei traghetti di Ishigaki (Ishigaki Port Ritō Terminal)',
-          biglietto: "Per Iriomote, Anei Kanko: 3.970 yen per Uehara e 3.040 per Ohara a tratta, più il supplemento carburante, che cambia ogni mese. Yaeyama Kanko ha tariffe simili",
+          biglietto: "Per Iriomote, Anei Kanko: 3.290 yen per Uehara e 2.520 per Ohara a tratta, supplemento carburante compreso (2026). Yaeyama Kanko ha tariffe simili",
           gps: [24.338, 124.156],
           nota: "Con il mare grosso le corse per Uehara sono le prime a saltare e si viene sbarcati a Ohara, con una navetta per il nord: chiedi la sera prima. Le compagnie vendono anche pass di più giorni.",
           fonti: ['anei-tariffe', 'osm'],
@@ -420,7 +420,7 @@ export const guidaOkinawaEstate: Guida = {
       luoghi: [
         {
           nome: 'Traghetto per Taketomi',
-          biglietto: 'Anei Kanko 1.160 yen a tratta più il supplemento carburante',
+          biglietto: 'Anei Kanko 970 yen a tratta, supplemento carburante compreso (2026)',
           nota: 'Corse frequenti: prendi le prime, prima dei gruppi.',
           fonti: ['anei-tariffe'],
         },
@@ -564,7 +564,7 @@ export const guidaOkinawaEstate: Guida = {
         { nome: 'Villaggio di Zamami, traghetti', cosa: 'Ferry Zamami e Queen Zamami: prenotazioni online o al telefono 10:00-17:00', telefono: '+81 98-868-4567 · +81 98-987-2614', web: 'vill.zamami.okinawa.jp', stato: 'ufficiale', fonti: ['zamami'] },
         { nome: 'Castello di Shuri', cosa: 'Biglietti e prenotazione dell\'interno del Seiden', telefono: '+81 98-886-2020', web: 'oki-park.jp/shurijo/en', stato: 'ufficiale', fonti: ['shuri'] },
         { nome: 'Okinawa Churaumi Aquarium', cosa: 'Orari del giorno, aperture serali d\'estate', telefono: '+81 980-48-3748', web: 'churaumi.okinawa/en', stato: 'ufficiale', fonti: ['churaumi'] },
-        { nome: 'Anei Kanko', cosa: 'Traghetti da Ishigaki per Taketomi, Iriomote e le altre Yaeyama', web: 'aneikankou.co.jp', stato: 'non-provato', avviso: 'Tariffe lette su un rivenditore, supplemento carburante a parte: controlla il sito della compagnia.', fonti: ['anei-tariffe'] },
+        { nome: 'Anei Kanko', cosa: 'Traghetti da Ishigaki per Taketomi, Iriomote e le altre Yaeyama', web: 'aneikankou.co.jp', stato: 'non-provato', avviso: 'Il supplemento carburante cambia ogni mese: controlla la tariffa sul sito della compagnia prima di partire.', fonti: ['anei-tariffe'] },
         { nome: 'Yaeyama Kanko Ferry', cosa: 'Traghetti da Ishigaki per Taketomi e Iriomote', web: 'yaeyama.co.jp', stato: 'non-provato', avviso: 'Il sito non si è lasciato consultare: tariffe non verificate.', fonti: [] },
       ],
     },
@@ -581,7 +581,7 @@ export const guidaOkinawaEstate: Guida = {
       { voce: 'Castello di Nakijin', costo: 'circa 1.000 yen' },
       { voce: 'Auto a noleggio (isola principale e Miyako)', nota: 'più pedaggi, benzina e parcheggi' },
       { voce: 'Barca con il fondo trasparente a Kabira', costo: '1.300-1.700 yen' },
-      { voce: 'Traghetti per Iriomote e Taketomi andata e ritorno', costo: 'circa 8.300-10.300 yen', nota: 'più il supplemento carburante' },
+      { voce: 'Traghetti per Iriomote e Taketomi andata e ritorno', costo: 'circa 7.000-8.500 yen', nota: 'supplemento carburante compreso' },
       { voce: 'Kayak con guida a Iriomote' },
       { voce: 'Hotel (12 notti)', nota: 'Naha 60-140 €, Zamami 80-180 €, Motobu 90-200 €, Miyako e Ishigaki 70-160 € in centro' },
       { voce: 'Ristoranti e izakaya' },
@@ -625,7 +625,6 @@ export const guidaOkinawaEstate: Guida = {
     "Orari del castello di Shuri dopo la riapertura e durata delle fasce per l'interno del Seiden: il sito del parco non li mostra in chiaro",
     "Biglietti e orari di Nakijin, museo della pace, Himeyuri e faro di Higashi-Hennazaki: presi dalle schede del sito, non ricontrollati",
     'Orari di apertura di Churaumi (verificato solo il biglietto) e date delle aperture serali estive',
-    "Tariffe ufficiali dei traghetti Ishigaki-Taketomi e Ishigaki-Iriomote: le cifre di Anei Kanko vengono da un rivenditore e il supplemento carburante cambia ogni mese; la scheda del sito riporta cifre diverse (970, 3.290 e 2.520 yen)",
     "Tempi dei voli Naha-Miyako e Miyako-Ishigaki, prezzi di Yui Rail, bus dell'aeroporto di Ishigaki e barche di Kabira",
     "Permesso d'ingresso per Pinaisara e le altre aree a numero chiuso di Iriomote: nessuna pagina ufficiale trovata",
     'Stagione della medusa habu e regole delle reti: nessuna fonte ufficiale puntuale',
@@ -640,7 +639,7 @@ export const guidaOkinawaEstate: Guida = {
     { id: 'churaumi', titolo: 'Okinawa Churaumi Aquarium, informazioni e tariffe', url: 'https://churaumi.okinawa/en/guide/info/' },
     { id: 'zamami', titolo: 'Villaggio di Zamami, traghetti e prenotazioni', url: 'https://www.vill.zamami.okinawa.jp/' },
     { id: 'zamami-tariffe', titolo: 'Villaggio di Zamami, tariffe delle navi (25/11/2025)', url: 'https://www.vill.zamami.okinawa.jp/sempaku/ryokin_jikoku/' },
-    { id: 'anei-tariffe', titolo: 'Veltra, biglietti Anei Kanko da Ishigaki (rivenditore, 2026)', url: 'https://www.veltra.com/jp/japan/okinawa/ishigaki_yaeyama/a/186764' },
+    { id: 'anei-tariffe', titolo: 'Anei Kanko, tariffe dei traghetti da Ishigaki (sito ufficiale, 2026)', url: 'https://aneikankou.co.jp/' },
     { id: 'jma-baiu', titolo: 'Japan Meteorological Agency, stagione delle piogge', url: 'https://www.data.jma.go.jp/cpd/baiu/kako_baiu01.html' },
     { id: 'jma-tifoni', titolo: 'Japan Meteorological Agency, medie dei tifoni 1991-2020', url: 'https://www.data.jma.go.jp/yoho/typhoon/statistics/average/average.html' },
     { id: 'okinawa-medico', titolo: 'Prefettura di Okinawa, centro di supporto medico multilingue', url: 'https://www.pref.okinawa.jp/site/bunka-sports/kankoshinko/ukeire/iryoutuyakukorusentar.html' },

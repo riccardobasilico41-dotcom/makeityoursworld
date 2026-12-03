@@ -85,15 +85,16 @@ export const guidaTourDuMontBlanc: Guida = {
       titolo: 'Col du Bonhomme e Les Chapieux',
       paginaSito: '/destinazioni/francia/montagne-francesi',
       racconto:
-        "La tappa dei primi grandi panorami. Da Les Contamines si sale presto lungo l'antica strada romana oltre Notre-Dame de la Gorge, poi tra pascoli e laghetti fino al Col du Bonhomme, circa 2.330 metri. Poco sopra c'è il Col de la Croix du Bonhomme, il punto più alto della giornata; da lì si scende a Les Chapieux, oppure si resta in quota per il Col des Fours, più esposto. La parte alta è quella dove il tempo cambia più in fretta: conviene esserci entro la tarda mattinata. A inizio estate sotto i colli restano nevai ripidi, duri al mattino.",
+        "La tappa dei primi grandi panorami. Da Les Contamines si sale presto lungo l'antica strada romana oltre Notre-Dame de la Gorge, si passa dal Refuge de la Balme, circa 1.700 metri, l'ultima sosta prima dei colli, poi tra pascoli e laghetti fino al Col du Bonhomme, circa 2.330 metri. Poco sopra c'è il Col de la Croix du Bonhomme, il punto più alto della giornata; da lì si scende a Les Chapieux, oppure si resta in quota per il Col des Fours, più esposto. La parte alta è quella dove il tempo cambia più in fretta: conviene esserci entro la tarda mattinata. A inizio estate sotto i colli restano nevai ripidi, duri al mattino.",
       tratte: [{ da: 'Les Contamines', a: 'Les Chapieux (Col du Bonhomme)', km: 18, minuti: 450, mezzo: 'a piedi', nelMioViaggio: 'sette-otto ore, oltre mille metri di salita' }],
       luoghi: [
         { nome: 'Notre-Dame de la Gorge', gps: [45.7934, 6.7202], nota: 'Chiesa barocca a fine strada, inizio della salita.', fonti: ['osm'] },
-        { nome: 'Refuge de la Croix du Bonhomme', gps: [45.72209, 6.7173], nota: 'Chiuso per una ristrutturazione completa dal 17 agosto 2026, riapertura prevista nel 2029. Niente pausa al rifugio, niente posti letto: porta acqua e cibo per tutta la tappa.', fonti: ['croix-bonhomme', 'ffcam-cb'] },
+        { nome: 'Refuge de la Balme', gps: [45.7574, 6.7110], web: 'montourdumontblanc.com', nota: 'Circa 1.700 m, a metà salita. Con la Croix du Bonhomme chiusa è l\'ultimo punto per mangiare e riempire le borracce prima di Les Chapieux. Ha anche posti letto (circa 40) per spezzare la tappa; nel 2026 era aperto dal 13 giugno al 14 settembre.', fonti: ['tmb-balme', 'osm'] },
+        { nome: 'Refuge de la Croix du Bonhomme', gps: [45.72209, 6.7173], nota: 'Chiuso per una ristrutturazione completa dal 17 agosto 2026, riapertura prevista nel 2029. Niente pausa al rifugio, niente posti letto: la sosta si fa più in basso, al Refuge de la Balme.', fonti: ['croix-bonhomme', 'ffcam-cb'] },
         { nome: 'Les Chapieux', gps: [45.6969, 6.7368], nota: 'Piccolo villaggio con pochi posti letto: si prenotano con largo anticipo, come i rifugi.', fonti: ['osm'] },
       ],
       mangiare: [],
-      dormire: 'Les Chapieux (nomi delle strutture non annotati nel viaggio).',
+      dormire: 'Les Chapieux (nomi delle strutture non annotati nel viaggio). Per spezzare la tappa: Refuge de la Balme, prenotabile sul sito ufficiale del TMB.',
       nota: 'Il Col des Fours è da evitare con nebbia o neve. Con la Croix du Bonhomme chiusa, la variante alta resta senza punto di appoggio.',
     },
     {
@@ -385,6 +386,7 @@ export const guidaTourDuMontBlanc: Guida = {
     { id: 'osrm-foot', titolo: 'Router pedonale OSRM su OpenStreetMap (FOSSGIS)', url: 'https://routing.openstreetmap.de' },
     { id: 'tmb-apertura', titolo: 'Tour du Mont-Blanc, apertura delle prenotazioni 2027', url: 'https://www2.montourdumontblanc.com/en/actualites/when-refuge-bookings-open-for-the-season' },
     { id: 'tmb-mottets', titolo: 'Tour du Mont-Blanc, Refuge des Mottets', url: 'https://www2.montourdumontblanc.com/en/refuges/refuge-des-mottets' },
+    { id: 'tmb-balme', titolo: 'Tour du Mont-Blanc, Refuge de la Balme', url: 'https://montourdumontblanc.com/en/refuges/refuge-de-la-balme' },
     { id: 'croix-bonhomme', titolo: 'FFRandonnée, chiusura del Refuge de la Croix du Bonhomme', url: 'https://www.ffrandonnee.fr/s-informer/actualites/le-refuge-de-la-croix-du-bonhomme-bientot-ferme-pour-travaux-de-renovation' },
     { id: 'ffcam-cb', titolo: 'FFCAM, ristrutturazione della Croix du Bonhomme', url: 'https://don.ffcam.fr/en/renovation-of-the-croix-du-bonhomme-mountain-hut-ffcam/' },
     { id: 'alltrails-2027', titolo: 'AllTrails, cosa può cambiare sul TMB nel 2027', url: 'https://www.alltrails.com/blog/planning-to-hike-the-tour-du-mont-blanc-in-2027-heres-what-might-change-and-why' },

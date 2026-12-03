@@ -10,7 +10,7 @@ export const destinazioniPolonia: Destinazione[] = [
     giorniConsigliati: '3-4 days, including the day trips to Auschwitz-Birkenau and the Wieliczka Salt Mine',
     visitataPersonalmente: true,
     miaEsperienza:
-      "I went with friends for a long weekend, three nights, all on foot and by public transport: Rynek Główny and Wawel, Kazimierz and Podgórze, and on the last day the Wieliczka Salt Mine.",
+      "I went with friends for a long weekend, three nights, all on foot and by public transport: Rynek Główny and Wawel, Kazimierz and Podgórze, and on the last day the Wieliczka Salt Mine. And a day at Auschwitz-Birkenau, which I have not forgotten.",
     introduzione:
       "Poland's capital until 1596 and the only major city in the country to come out of World War II almost intact: the historic center, a UNESCO site since 1978 (on the very first list ever compiled), preserves its medieval layout, with Rynek Główny, one of the largest market squares in Europe, Wawel Castle hill and, a little to the south, Kazimierz, the former Jewish quarter now among the liveliest in the city.",
     percheAndarci:
@@ -323,7 +323,7 @@ export const destinazioniPolonia: Destinazione[] = [
         "risposta": "It is recommended, especially at weekends: tickets are timed on the mine's website, and tours in languages other than Polish and English are sold online only."
       }
     ],
-    esperienzeSlugs: ['wieliczka-miniera-di-sale', 'kazimierz-food-vodka-tour'],
+    esperienzeSlugs: ['wieliczka-miniera-di-sale', 'kazimierz-food-vodka-tour', 'auschwitz-birkenau-visita-guidata'],
     tripSlugs: ['cracovia-weekend'],
     imageAlt: "The Sukiennice lit up in the evening on Krakow's Market Square, with the Gothic tower of St. Mary's Basilica on the left",
     immagine: '/images/polonia/cracovia.jpg',
@@ -337,7 +337,7 @@ export const destinazioniPolonia: Destinazione[] = [
     giorniConsigliati: 'half a day, as a trip from Krakow',
     visitataPersonalmente: true,
     miaEsperienza:
-      "I went during the weekend in Krakow with friends: a whole day set aside just for this, with no other plans. We got back to Krakow in the late afternoon.",
+      "I went years ago, with friends, during a weekend in Krakow: a whole day set aside just for this. It was a deeply meaningful experience, and not one I feel like repeating. But I think it matters to go at least once, to see what happened and not forget.",
     introduzione:
       "The former German Nazi concentration and extermination camp, in operation from 1940 to 1945 near the Polish town of Oświęcim, west of Krakow. It consists of two separate sites linked by a shuttle service: Auschwitz I, the original camp and today home to the main museum, and Auschwitz II-Birkenau, the larger extermination camp built from 1941 a short distance away. Since 1947 the site has been a Polish state museum, and since 1979 a UNESCO World Heritage Site.",
     percheAndarci:
@@ -357,7 +357,7 @@ export const destinazioniPolonia: Destinazione[] = [
     comeSpostarsi: 'Between Auschwitz I and Birkenau a frequent free shuttle runs; on foot you walk a lot, on largely uncovered ground.',
     periodoMigliore:
       "all year, with different considerations: in summer it is hot and the routes (especially at Birkenau, almost without shade) become tiring; in winter the intense cold perhaps conveys the harshness of the place more than any other season. High season (June-August) is also when it's hardest to find a free entry slot.",
-    costi: "Entry to the Memorial is free with the named pass. The guided tour for individual visitors costs 150 PLN, about €35, in a foreign language (140 PLN in Polish; 2026 rates, headphones included). Budget for the day: low about €20-30 (free pass, return bus, lunch); mid about €50-70 (tour with an educator, bus, meals); high from €120 up (organised tour or private transfer from Kraków).",
+    costi: "Entry to the Memorial is free with the named pass. The guided tour for individual visitors costs 150 PLN, about €34, in a foreign language (140 PLN in Polish; 2026 rates, headphones included). Budget for the day: low about €20-30 (free pass, return bus, lunch); mid about €50-70 (tour with an educator, bus, meals); high from €120 up (organised tour or private transfer from Kraków).",
     erroriDaEvitare: [
       'Showing up without an online reservation: the entry cards, which are free, must be reserved in advance on the official site visit.auschwitz.org: they are no longer sold on site',
       "Not checking the seasonal hours: in the middle hours of the day entry is allowed only with a Museum guide-educator or an organized tour; the independent visit without a guide is possible only in the remaining time slots, later in the afternoon depending on the season",
@@ -372,7 +372,7 @@ export const destinazioniPolonia: Destinazione[] = [
         "come": "From the Kraków bus station, bus or minibus to Oświęcim, or train to the station and then bus or on foot. The visit always starts here.",
         "quando": "The named pass must be booked online; for most of the day entry is only with a guide.",
         "tempo": "half a day; the standard guided tour lasts about three and a half hours",
-        "costo": "entry is free but requires a timed pass; guided tour for individuals 150 PLN, about €35 (2026)",
+        "costo": "entry is free but requires a timed pass; guided tour for individuals 150 PLN, about €34 (2026)",
         "orari": "Entry from 7:30; last entry at 14:00 in December, 15:00 in November and January, 16:00 in February, 17:00 in March and October, 18:00 in April, May and September, 19:00 from June to August. Visitors may stay 90 minutes after last entry. Closed on 1 January, 25 December and Easter Sunday.",
         "lat": 50.0264,
         "lng": 19.204,
@@ -550,7 +550,7 @@ export const destinazioniPolonia: Destinazione[] = [
       },
       {
         "domanda": "How much does the visit cost?",
-        "risposta": "Entry is free with the pass. The guided tour for individuals costs 150 PLN, about €35, in a foreign language, 140 PLN in Polish (2026), including headphones and the transfer to Birkenau."
+        "risposta": "Entry is free with the pass. The guided tour for individuals costs 150 PLN, about €34, in a foreign language, 140 PLN in Polish (2026), including headphones and the transfer to Birkenau."
       },
       {
         "domanda": "Can you visit without a guide?",

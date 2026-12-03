@@ -14,7 +14,7 @@ export const costaRica: Paese = {
     documenti:
       'Pasaporte con al menos 90 días de validez restante desde la entrada (mejor 6 meses). Sin visado para turismo hasta 180 días para los ciudadanos de la UE. El billete de salida del país es una condición de entrada y en el aeropuerto lo comprueban siempre: hay que reservarlo antes de embarcar.',
     valuta:
-      'Colón costarricense (CRC), orientativamente 1 € = 600 CRC. El dólar estadounidense funciona como moneda paralela y se acepta casi en todas partes. Los bancos cambian euros pero a tipos penalizadores: conviene llegar con dólares o sacar dinero allí.',
+      'Colón costarricense (CRC), unos 480 CRC por euro al cambio de diciembre de 2026. El dólar estadounidense funciona como moneda paralela y se acepta casi en todas partes. Los bancos cambian euros pero a tipos penalizadores: conviene llegar con dólares o sacar dinero allí.',
     pagamenti:
       'Las tarjetas se aceptan en las zonas turísticas, a menudo con comisiones altas. Conviene cambiar solo en bancos o casas de cambio autorizadas: en los centros turísticos, por la calle, circulan ofertas con tipos "más favorables" que acaban en billetes falsos. En el restaurante la propina ya está incluida (10%); para los guías de los tours se calculan 5-10$ por persona, para el conductor que acompaña todo el recorrido unos 25$ por cabeza al final del viaje.',
     connettivita:

@@ -2176,7 +2176,7 @@ export const destinazioniFrancia: Destinazione[] = [
       {
         "titolo": "1 day",
         "tappe": [
-          "Morning: Chenonceau at opening time, with a timed ticket booked in advance",
+          "Morning: Chenonceau at opening time, with the ticket already bought online",
           "Lunch in Amboise, in the streets below the château",
           "Afternoon: Clos Lucé and Leonardo's tomb in the chapel of the Château of Amboise",
           "Evening: dinner in Amboise or a bike ride along the riverbank"
@@ -2291,7 +2291,7 @@ export const destinazioniFrancia: Destinazione[] = [
       },
       {
         "domanda": "Do you need to book tickets?",
-        "risposta": "For Chenonceau it's worth booking a timed entry online, especially in summer; Chambord and Clos Lucé also sell tickets online. Cheverny sells tickets on site only."
+        "risposta": "For Chenonceau it pays to buy the ticket online, especially in summer, and to book the audio guide if you want one; Chambord and Clos Lucé also sell tickets online. Cheverny sells tickets on site only."
       },
       {
         "domanda": "How much does it cost to visit the châteaux?",
@@ -2737,7 +2737,7 @@ export const destinazioniFrancia: Destinazione[] = [
       "**Car, with a driver who doesn't taste**, or **guided day excursions**, which exist in all these regions and solve the problem. Two alternatives that work: in **Alsace** the Route des Vins is done very well **by bicycle**, because the villages are a few kilometers apart and there is a cycle network; in **Burgundy** a cycle path along the Côte links the vineyard towns. **Spitting during tastings is the professional norm, and nobody takes offense.**",
     periodoMigliore:
       "**September and October**, for the harvest and the colors. Good to know: **during the harvest many properties suspend or reduce visits** because they are working, so ask first. **May and June** are excellent for the landscape and easier for bookings. **Alsace in December** is a case apart: the Christmas markets (Strasbourg's is the oldest in France) fill the villages and push prices up.",
-    costi: "Highly variable. In Champagne and Burgundy, visits to the big houses and the best-known domaines are expensive and must be booked: at Moët & Chandon the basic visit costs about €62. In the minor appellations and at small producers you spend little or nothing, and in Alsace the tasting is often paid for by buying a few bottles. **Burgundy is the hardest and most expensive region of all**: many domaines don't receive the public, and those that do want to be contacted beforehand. Indicative daily budget per person, sharing a double room and excluding a car: low €80-110 (Alsace, Jura), mid €150-220, high over €350 with visits to the big houses and starred dinners.",
+    costi: "Highly variable. In Champagne and Burgundy, visits to the big houses and the best-known domaines are expensive and must be booked: at Moët & Chandon the basic visit (Impériale) costs about €48, the Signature €65. In the minor appellations and at small producers you spend little or nothing, and in Alsace the tasting is often paid for by buying a few bottles. **Burgundy is the hardest and most expensive region of all**: many domaines don't receive the public, and those that do want to be contacted beforehand. Indicative daily budget per person, sharing a double room and excluding a car: low €80-110 (Alsace, Jura), mid €150-220, high over €350 with visits to the big houses and starred dinners.",
     erroriDaEvitare: [
       "**Showing up without an appointment.** In France cellars are not shops: the visit is arranged, and in Burgundy you often don't get one",
       "Going at harvest without asking first: it is the most beautiful time, and it is the one when many producers don't receive visitors",
@@ -2894,7 +2894,7 @@ export const destinazioniFrancia: Destinazione[] = [
         come: "Regional train from Reims in about half an hour; from the station to the Avenue on foot.",
         quando: "Spring and autumn; harvest between late August and September.",
         tempo: "half a day",
-        costo: "Avenue free; at Moët & Chandon the basic visit costs about €62 (2026)",
+        costo: "Avenue free; at Moët & Chandon the basic visit (Impériale) costs about €48, the Signature €65 (2026)",
         lat: 49.0412,
         lng: 3.9697,
         consiglio: "The Avenue de Champagne takes an unhurried hour on foot.",
@@ -3154,7 +3154,7 @@ export const destinazioniFrancia: Destinazione[] = [
       },
       {
         domanda: "How much does a tasting cost in France?",
-        risposta: "At small Alsace producers it is often free or included with a purchase. At the big Champagne houses you pay a few tens of euros: at Moët & Chandon the basic visit costs about €62.",
+        risposta: "At small Alsace producers it is often free or included with a purchase. At the big Champagne houses you pay a few tens of euros: at Moët & Chandon the basic visit (Impériale) costs about €48, the Signature €65.",
       },
       {
         domanda: "When is the best time for the harvest?",
@@ -3179,11 +3179,11 @@ export const destinazioniFrancia: Destinazione[] = [
     giorniConsigliati: '6-8 days',
     visitataPersonalmente: true,
     introduzione:
-      "In the popular imagination Provence means two weeks of lavender in bloom. In reality it is an enormous territory, with the deepest canyon in Europe, the highest concentration of Roman monuments outside Italy, a national park of limestone cliffs on the sea and a mountain painted eighty times by the same painter.",
+      "In the popular imagination Provence means two weeks of lavender in bloom. In reality it is an enormous territory, with one of the deepest canyons in Europe, the highest concentration of Roman monuments outside Italy, a national park of limestone cliffs on the sea and a mountain painted eighty times by the same painter.",
     percheAndarci:
       "Here the light changed the history of painting (Cézanne, Van Gogh, the Fauves), and you understand why right away: the mistral cleans the air and the colors become saturated, almost unnatural. And an hour apart from each other are a Roman aqueduct nearly fifty meters high and a gorge where the water is emerald green between walls seven hundred meters tall.",
     cosaVedere: [
-      "The **Gorges du Verdon**, the deepest canyon in Europe, with Lake Sainte-Croix at the exit and the scenic road along the rim",
+      "The **Gorges du Verdon**, one of the deepest canyons in Europe, with Lake Sainte-Croix at the exit and the scenic road along the rim",
       "The **Luberon** with its perched villages: **Gordes**, **Roussillon** with the ocher quarries and the trail among the red earths, Ménerbes, Bonnieux, Lacoste",
       "The **Valensole plateau** and that of **Sault**, the two great lavender landscapes, which bloom and are cut at different times",
       "**Avignon** with the **Palace of the Popes**, the largest Gothic palace in the world, and the bridge left half-built",
@@ -3298,7 +3298,7 @@ export const destinazioniFrancia: Destinazione[] = [
       },
     ],
     miaEsperienza:
-      "In Provence expectations get sorted out in a day, as long as you do one thing: leave the Luberon. The perched villages are gorgeous, but that is where everything is concentrated. In August at Gordes you drive around forty minutes to park and then walk in line along a street of shops. An hour away are the Gorges du Verdon, the deepest canyon in Europe, which almost nobody puts on the plan. You walk along the bottom between vertical walls hundreds of meters high, with the emerald-green water beside you and tunnels cut into the rock to cross with a flashlight. Or there are the Romans. The Nîmes arena is the best-preserved Roman amphitheater in the world and they still put on shows there; the Pont du Gard was part of an aqueduct that carried water fifty kilometers with an average gradient of twenty-five centimeters per kilometer, a margin of error that today you get with a laser. On lavender there is only one thing to know: it has a calendar, and the calendar doesn't wait. It blooms and it is cut, and anyone who arrives in August thinking of purple fields finds the stubble and can't believe it.",
+      "In Provence expectations get sorted out in a day, as long as you do one thing: leave the Luberon. The perched villages are gorgeous, but that is where everything is concentrated. In August at Gordes you drive around forty minutes to park and then walk in line along a street of shops. An hour away are the Gorges du Verdon, one of the deepest canyons in Europe, which almost nobody puts on the plan. You walk along the bottom between vertical walls hundreds of meters high, with the emerald-green water beside you and tunnels cut into the rock to cross with a flashlight. Or there are the Romans. The Nîmes arena is the best-preserved Roman amphitheater in the world and they still put on shows there; the Pont du Gard was part of an aqueduct that carried water fifty kilometers with an average gradient of twenty-five centimeters per kilometer, a margin of error that today you get with a laser. On lavender there is only one thing to know: it has a calendar, and the calendar doesn't wait. It blooms and it is cut, and anyone who arrives in August thinking of purple fields finds the stubble and can't believe it.",
     luoghi: [
       {
         "nome": "Verdon Gorge",
@@ -3644,7 +3644,7 @@ export const destinazioniFrancia: Destinazione[] = [
       "**Car or bicycle.** The roads are few and straight, and many tracks are dirt and closed to traffic. The bike is perfect because there isn't a meter of elevation change, but **the wind matters quite a lot**: with the mistral, pedaling into the wind on the digue is very hard.",
     periodoMigliore:
       "**April-May and September-October.** In spring there are the migration, the flamingos in full activity and the flowers in the salt meadows; in autumn the light is better and there is nobody. **Summer has two serious problems: the humid heat and the mosquitoes**, which in the Camargue decide whether an outdoor evening is possible or not. Strong repellent and long sleeves at sunset.",
-    costi: "Low. Much of the reserve is **free to access**, the trails and scenic roads cost nothing, the Pont de Gau bird park costs €8.50 and the towers and ramparts of Aigues-Mortes €9. The main expense is horse rides and visits to the manades. Indicative daily budget per person, sharing a double room and excluding car hire: low €60-90, mid €110-160, high over €250 in a boutique mas.",
+    costi: "Low. Much of the reserve is **free to access**, the trails and scenic roads cost nothing, the Pont de Gau bird park costs about €8.50 and the towers and ramparts of Aigues-Mortes €9. The main expense is horse rides and visits to the manades. Indicative daily budget per person, sharing a double room and excluding car hire: low €60-90, mid €110-160, high over €250 in a boutique mas.",
     erroriDaEvitare: [
       "**Coming in summer without repellent.** The Camargue mosquitoes have the reputation they deserve, and at sunset they make the wetlands impracticable",
       "Expecting spectacular landscapes: the Camargue is extremely flat and must be looked at up close (birds, light, horizon). Anyone seeking panoramas is disappointed",
@@ -4769,7 +4769,7 @@ export const destinazioniFrancia: Destinazione[] = [
       "A short traverse in the **Vanoise** or the **Écrins**, less well known and far less crowded",
     ],
     doveDormire:
-      "**In mountain huts**: it is the point of these routes. The rules are almost everywhere the same: **half board**, dinner at a fixed time, dormitories, **sleeping bag liner mandatory**, early quiet and often **cash only**. **Huts on the Tour du Mont Blanc for summer are booked from January-February**, and this constraint decides the whole itinerary: the route is built on availability, not the other way around.",
+      "**In mountain huts**: it is the point of these routes. The rules are almost everywhere the same: **half board**, dinner at a fixed time, dormitories, **sleeping bag liner mandatory**, early quiet and often **cash only**. **Huts on the Tour du Mont Blanc are booked the autumn before** (for summer 2027 the official platform opened on 15 October 2026), and this constraint decides the whole itinerary: the route is built on availability, not the other way around.",
     doveMangiare:
       "In the huts the food is repetitive and hearty (soups, polenta, cheeses, cakes), and after three days you love it. In the valley there is Savoyard cooking: **raclette**, **fondue**, **tartiflette**, **Beaufort** and **Reblochon**, and the white wines of Savoy. In Corsica it is another thing altogether: **charcuterie** from free-range pigs, **brocciu** (a fresh whey cheese), **chestnuts** in every form.",
     comeArrivare:
@@ -4780,7 +4780,7 @@ export const destinazioniFrancia: Destinazione[] = [
       "**Mid-June to mid-September**, the window when the huts are open and the high passes are clear of snow. **July and August are the busiest months**, and on the Tour du Mont Blanc you feel the crowd. **The best month is September**: clear air, fewer people, huts still open in the first half of the month. In June the snowfields left on the high passes are a serious problem. **The GR20 is hiked roughly from June to September**, with the central months very hot on the low stretches.",
     costi: "The main expense is half board in mountain huts, which in France sits at the top end of the Alps. Lifts are expensive and have to be budgeted separately: the Aiguille du Midi return costs between €60.20 and €83 depending on the date, the Montenvers-Mer de Glace ticket with train, gondola and ice cave €51.30. From Geneva to Chamonix direct buses cost about €15-30. Public mountain rescue is in principle free, but **insurance covering repatriation and medical costs still makes sense**. Indicative daily budget per person on the Tour du Mont Blanc, with half board in a hut or gîte d'étape: low €70-90 in dormitories, mid €100-140, high over €200 with hotels in the villages and luggage transfer.",
     erroriDaEvitare: [
-      "**Booking the Tour du Mont Blanc huts in May for August.** They run out from January-February, and it is the constraint on which the whole trip is built",
+      "**Booking the Tour du Mont Blanc huts in May for August.** Bookings open in mid-October of the year before and the most popular huts fill up fast: it is the constraint on which the whole trip is built",
       "Underestimating the elevation: on the TMB the stages often have eight or nine hundred meters of ascent and as much descent",
       "Starting late: **at altitude in summer afternoon thunderstorms are regular and violent**, and the rule is to reach the hut before the afternoon",
       "Going up without cash: many huts have no card line",
@@ -4887,7 +4887,7 @@ export const destinazioniFrancia: Destinazione[] = [
           },
         ],
         raccomandazione:
-          "For a first multi-day trek: the **Tour du Mont Blanc in a shortened version**, three or four stages, to understand what it means to walk several days in a row sleeping in huts. With experience and fitness: **the full TMB**, booking the huts in January. For those who want real mountains without crowds: **Vanoise or Écrins**. The **GR20** only knowing well what you are getting into.",
+          "For a first multi-day trek: the **Tour du Mont Blanc in a shortened version**, three or four stages, to understand what it means to walk several days in a row sleeping in huts. With experience and fitness: **the full TMB**, booking the huts as soon as bookings open, in mid-October of the year before. For those who want real mountains without crowds: **Vanoise or Écrins**. The **GR20** only knowing well what you are getting into.",
       },
     ],
     miaEsperienza:
@@ -4896,13 +4896,13 @@ export const destinazioniFrancia: Destinazione[] = [
       {
         nome: "Tour du Mont Blanc",
         testo: "About 165-170 km around the massif, through France, Italy and Switzerland, with over 10,000 metres of ascent. Usually done in 9-14 days, hut to hut, anticlockwise.",
-        come: "Start from Les Houches or Chamonix; buses and trains for the returns. From Chamonix to Les Houches, local bus or the Mont-Blanc Express train in 10-15 minutes, free with the guest card.",
+        come: "Start from Les Houches or Chamonix; buses and trains for the returns. From Chamonix to Les Houches, local bus or the Mont-Blanc Express train in 10-15 minutes: with the guest card the train is free, the bus only discounted.",
         quando: "July to mid-September; the huts open only in summer.",
         tempo: "9-14 days",
         costo: "Trail free; you pay for huts and transport",
         lat: 45.8908,
         lng: 6.7992,
-        consiglio: "Huts must be booked months in advance.",
+        consiglio: "Huts must be booked months in advance. The Refuge de la Croix du Bonhomme is closed for works until 2029: on the Les Contamines-Les Chapieux stage the last stop before the pass is the Refuge de la Balme.",
       },
       {
         nome: "Lac Blanc and Grand Balcon",
@@ -5066,7 +5066,7 @@ export const destinazioniFrancia: Destinazione[] = [
       {
         nome: "Chamonix",
         perChi: "those who want the mountains",
-        testo: "Well served, with cable cars and trains. The guest card given by lodgings includes the valley's buses and train.",
+        testo: "Well served, with cable cars and trains. The guest card given by lodgings makes the valley train between Servoz and Vallorcine free and gives discounts on buses.",
       },
       {
         nome: "Les Houches",
@@ -5130,7 +5130,7 @@ export const destinazioniFrancia: Destinazione[] = [
       },
       {
         domanda: "When do you book the TMB huts?",
-        risposta: "From January-February for the summer: the most popular ones, such as Bonatti and Elisabetta on the Italian side, fill up first. The itinerary is built around hut availability.",
+        risposta: "The autumn before: for summer 2027 the official platform montourdumontblanc.com opened bookings on 15 October 2026. The most popular ones, such as Bonatti and Elisabetta on the Italian side, fill up first. The itinerary is built around hut availability.",
       },
       {
         domanda: "How much does the Aiguille du Midi cost?",

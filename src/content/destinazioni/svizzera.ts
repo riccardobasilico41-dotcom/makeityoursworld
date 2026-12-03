@@ -36,10 +36,10 @@ export const destinazioniSvizzera: Destinazione[] = [
       'Sulle rive dei due laghi, a pochi minuti dal centro, ci sono diversi campeggi attrezzati per van: è la zona della guida con più posti legali per dormire.',
     doveMangiare:
       'Rösti, fondue e raclette con i formaggi d\'alpeggio locali sono la base della cucina della regione. Un pasto semplice in un ristorante di fascia media di rado costa meno di 25-30 CHF a persona.',
-    comeArrivare: "Uscita autostradale diretta da Berna (circa un'ora) o dal Vallese via Grimsel-Furka. Senza auto si atterra di solito a Zurigo: dalla stazione sotto il terminal il treno FFS arriva a Interlaken Ost in circa 2 ore, con cambio a Berna e partenze ogni mezz'ora; il biglietto pieno in seconda classe costa circa 75-80 CHF (circa 80-86 €), molto meno con i Supersaver dell'app FFS. Da Ginevra servono circa 3 ore. Interlaken ha due stazioni: West per il centro e il Lago di Thun, Ost per il Lago di Brienz e i treni verso Lauterbrunnen e Grindelwald.",
+    comeArrivare: "Uscita autostradale diretta da Berna (circa un'ora) o dal Vallese per il Grimsel d'estate, oppure tutto l'anno con il treno navetta del Lötschberg tra Goppenstein e Kandersteg. Senza auto si atterra di solito a Zurigo: dalla stazione sotto il terminal il treno FFS arriva a Interlaken Ost in circa 2 ore, con cambio a Berna e partenze ogni mezz'ora; il biglietto pieno in seconda classe costa circa 75-80 CHF (circa 80-86 €), molto meno con i Supersaver dell'app FFS. Da Ginevra servono circa 3 ore. Interlaken ha due stazioni: West per il centro e il Lago di Thun, Ost per il Lago di Brienz e i treni verso Lauterbrunnen e Grindelwald.",
     comeSpostarsi: 'A piedi nel centro; il van serve per raggiungere le altre zone, tutte entro 20-30 minuti di guida.',
     periodoMigliore: 'da giugno a settembre, con luglio-agosto più caldo e affollato.',
-    costi: "Campeggi 35-50 CHF/notte; giro in battello da circa 20-30 CHF a tratta singola. Budget giornaliero a persona: basso 100-140 € (campeggio od ostello, spesa da Coop o Migros, una salita in funicolare), medio 220-320 € (hotel di fascia media in doppia, un ristorante, una funivia), alto da 450 € in su.",
+    costi: "Campeggi circa 45-65 CHF/notte per un van e due persone (listini 2026); giro in battello da circa 20-30 CHF a tratta singola. Budget giornaliero a persona: basso 100-140 € (campeggio od ostello, spesa da Coop o Migros, una salita in funicolare), medio 220-320 € (hotel di fascia media in doppia, un ristorante, una funivia), alto da 450 € in su.",
     erroriDaEvitare: [
       'Arrivare senza aver prenotato, o almeno individuato, un campeggio per la prima notte',
       'Fare la spesa nei minimarket delle valli, molto più cari, invece che nei supermercati di Interlaken',
@@ -248,7 +248,7 @@ export const destinazioniSvizzera: Destinazione[] = [
         nome: "Campeggi sui due laghi",
         testo: "Fra Unterseen, Bönigen e le rive dei laghi ci sono diversi campeggi a pochi minuti dal centro, la soluzione più economica della zona. In bassa stagione i campeggi TCS hanno offerte da circa 25 CHF a notte per due persone.",
         perChi: "chi viaggia in van o in tenda",
-        fascia: "piazzola 35-50 CHF (circa 37-53 €)"
+        fascia: "piazzola circa 45-65 CHF (circa 49-70 €)"
       }
     ],
     sapori: [
@@ -855,7 +855,7 @@ export const destinazioniSvizzera: Destinazione[] = [
     comeArrivare: "Da Interlaken Ost si prende il treno per Grindelwald Terminal e poi la cabinovia Eiger Express fino a Eigergletscher, dove parte la Jungfraubahn: in tutto circa 1 ora e mezza. La via classica passa invece per Lauterbrunnen e Wengen, o per Grindelwald Grund, con cambio a Kleine Scheidegg, e richiede circa 2 ore e 20. Chi arriva in van lo lascia a Grindelwald Terminal o a Lauterbrunnen.",
     comeSpostarsi: 'A piedi tra le terrazze e le gallerie panoramiche in quota.',
     periodoMigliore: 'tutto l\'anno, con orari e frequenze diversi fra alta e bassa stagione; di solito le mattine sono più serene dei pomeriggi.',
-    costi: "Biglietto andata e ritorno da Interlaken Ost circa 224-261 CHF (circa 240-280 €) secondo la stagione, sconto del 15% con il Good Morning Ticket da maggio a ottobre 2026, posto riservato 10 CHF. Budget basso: in van e campeggio, con la spesa al supermercato, circa 80-110 € al giorno a persona oltre al biglietto. Al ristorante un pasto semplice parte da 25-30 CHF a persona (circa 27-32 €); in quota i prezzi salgono.",
+    costi: "Biglietto andata e ritorno da Interlaken Ost circa 271 CHF da maggio a ottobre (261,20 CHF più 10 CHF di posto riservato, obbligatorio in quella stagione) e circa 224 CHF da novembre, cioè circa 245-295 € al cambio di dicembre 2026; sconto del 15% con il Good Morning Ticket da maggio a ottobre 2026. Budget basso: in van e campeggio, con la spesa al supermercato, circa 80-110 € al giorno a persona oltre al biglietto. Al ristorante un pasto semplice parte da 25-30 CHF a persona (circa 27-32 €); in quota i prezzi salgono.",
     erroriDaEvitare: [
       'Partire nel primo pomeriggio: di solito le nuvole si formano dopo mezzogiorno e coprono la vista',
       'Non prenotare online: alla cassa i biglietti costano di solito di più',
@@ -1081,7 +1081,7 @@ export const destinazioniSvizzera: Destinazione[] = [
     faq: [
       {
         "domanda": "Quanto costa salire al Jungfraujoch?",
-        "risposta": "Da Interlaken Ost l'andata e ritorno costa indicativamente 224-261 CHF secondo la stagione, cioè circa 240-280 €. Con Swiss Travel Pass o abbonamento metà prezzo si paga meno, e il Good Morning Ticket del primo treno ha il 15% di sconto dal 1 maggio al 31 ottobre 2026."
+        "risposta": "Da Interlaken Ost l'andata e ritorno costa circa 271 CHF da maggio a ottobre (261,20 CHF più 10 CHF di posto riservato obbligatorio) e circa 224 CHF da novembre, cioè circa 245-295 € al cambio di dicembre 2026. Con Swiss Travel Pass o abbonamento metà prezzo si paga meno, e il Good Morning Ticket del primo treno ha il 15% di sconto dal 1 maggio al 31 ottobre 2026."
       },
       {
         "domanda": "Quanto tempo serve?",
@@ -1180,7 +1180,7 @@ export const destinazioniSvizzera: Destinazione[] = [
         "quando": "Mattina, con la luce migliore. Chiusa al vento forte.",
         "tempo": "2-3 ore",
         "costo": "Andata e ritorno 115 CHF da Stechelberg e 91,40 CHF da Mürren, validi fino al 12/12/2026; forti sconti con Swiss Travel Pass.",
-        "orari": "Tutto l'anno; con tempesta il servizio può essere ridotto o sospeso. La tratta diretta Stechelberg-Mürren è ferma per manutenzione dal 16 al 20 novembre 2026: si passa da Gimmelwald.",
+        "orari": "Tutto l'anno; con tempesta il servizio può essere ridotto o sospeso. La tratta diretta Stechelberg-Mürren è ferma per revisione dal 30 novembre all'11 dicembre 2026: si passa da Gimmelwald, con corse ogni 15 minuti.",
         "lat": 46.5572,
         "lng": 7.8353,
         "url": "https://www.schilthorn.ch/",
@@ -1261,7 +1261,7 @@ export const destinazioniSvizzera: Destinazione[] = [
         "quando": "La mattina presto, per prendere la prima funivia.",
         "tempo": "30 minuti",
         "costo": "Andata e ritorno per lo Schilthorn 115 CHF (circa 123 €), fino al 12/12/2026.",
-        "orari": "La funivia diretta per Mürren è ferma per manutenzione dal 16 al 20 novembre 2026.",
+        "orari": "La funivia diretta per Mürren è ferma per revisione dal 30 novembre all'11 dicembre 2026: si sale via Gimmelwald.",
         "lat": 46.5555,
         "lng": 7.9014,
         "url": "https://schilthorn.ch/"
@@ -1408,16 +1408,17 @@ export const destinazioniSvizzera: Destinazione[] = [
     ],
     doveDormire: 'Nessuna sosta prevista: è una giornata di trasferimento tra la Jungfrau Region e il Vallese.',
     doveMangiare: 'Pochi rifugi e punti di ristoro sui passi, con prezzi da alta quota isolata: conviene avere provviste nel van.',
-    comeArrivare: "Da Interlaken si guida lungo il Lago di Brienz fino a Meiringen e Innertkirchen, dove inizia la salita del Grimsel; dalla zona di Lauterbrunnen e Mürren servono circa 2-3 ore fino ai passi con le soste. Dal valico si scende a Gletsch e si risale alla Furka. In bus, d'estate i bus postali collegano Meiringen, il Grimsel e Oberwald.",
+    comeArrivare: "Da Interlaken si guida lungo il Lago di Brienz fino a Meiringen e Innertkirchen, dove inizia la salita del Grimsel; dalla zona di Lauterbrunnen e Mürren servono circa 2-3 ore fino ai passi con le soste. Dal valico si scende a Gletsch e si risale alla Furka. Per Zermatt la Furka è una deviazione: si torna a Gletsch e si scende per la valle di Goms verso Briga e Visp. Con i passi chiusi da Interlaken al Vallese si va con il treno navetta del Lötschberg, tra Kandersteg e Goppenstein, aperto tutto l'anno. In bus, d'estate i bus postali collegano Meiringen, il Grimsel e Oberwald.",
     comeSpostarsi: 'Solo in auto o van; non esiste un collegamento pubblico diretto lungo l\'intero tracciato.',
     periodoMigliore: 'da giugno a ottobre; le date di apertura cambiano ogni anno secondo la neve rimasta.',
     costi: "La strada è senza pedaggio; per arrivarci in autostrada serve la vignetta annuale da circa 40 CHF. Benzina indicativamente 2,00-2,15 CHF al litro, diesel 2,25-2,45 CHF. Gelmerbahn 40 CHF andata e ritorno (circa 43 €). Budget basso: in van, con la spesa fatta a valle, circa 80-110 € al giorno a persona; sui passi rifugi e ristoranti hanno prezzi da alta quota.",
     erroriDaEvitare: [
       'Programmare il trasferimento senza controllare prima che i due passi siano aperti, soprattutto a inizio giugno o a fine ottobre',
       'Non sapere che il Furka ha un\'alternativa in treno-navetta (Furka Autoverlad) quando il passo è chiuso alla circolazione ordinaria',
+      'Pensare che la Furka stia sulla strada per Zermatt: da Gletsch porta verso Andermatt, ed è una deviazione di andata e ritorno. A passi chiusi, per il Vallese c\'è il treno navetta del Lötschberg (Kandersteg-Goppenstein, 28-31 CHF a tratta per auto e camper fino a 5 t)',
     ],
     miaEsperienza:
-      "Grimselpass e Furkapass sono stati il trasferimento in van con gli amici dalla Jungfrau Region verso il Vallese, sulla strada per Zermatt.",
+      "Grimselpass e Furkapass sono stati il trasferimento in van con gli amici dalla Jungfrau Region verso il Vallese, con la deviazione alla Furka prima di scendere verso Zermatt.",
     luoghi: [
       {
         "nome": "Passo del Grimsel",
@@ -1690,11 +1691,11 @@ export const destinazioniSvizzera: Destinazione[] = [
     costi: "Parcheggio Täsch da 17 CHF/giorno; Gornergrat a parte, non incluso nel parcheggio. Budget giornaliero a persona: basso 120-160 € (ostello o alloggio a Täsch, spesa al supermercato, Sunnegga o Schwarzsee), medio 280-400 € (hotel in doppia a Zermatt, ristorante, Gornergrat), alto da 550 € in su.",
     erroriDaEvitare: [
       'Provare a entrare a Zermatt in van o in auto: il divieto c\'è e viene controllato',
-      'Non mettere in conto il tempo di guida per arrivarci: oltre due ore da Interlaken anche passando per Grimsel-Furka',
+      'Non mettere in conto il tempo di guida per arrivarci: circa due ore da Interlaken con il treno navetta del Lötschberg, tre-quattro passando per il Grimsel',
       'Dare per scontato il Cervino libero dalle nuvole: se ne forma di proprie anche quando intorno il cielo è pulito',
     ],
     miaEsperienza:
-      "Zermatt è stata l'ultima tappa del nostro giro in van con gli amici, arrivati dai passi del Grimsel e della Furka: il van si lascia a Täsch e l'ultimo tratto si fa in treno.",
+      "Zermatt è stata l'ultima tappa del nostro giro in van con gli amici, arrivati dal Grimsel, con la deviazione alla Furka: il van si lascia a Täsch e l'ultimo tratto si fa in treno.",
     luoghi: [
       {
         nome: "Gornergrat",

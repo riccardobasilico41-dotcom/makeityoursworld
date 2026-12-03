@@ -36,7 +36,7 @@ export const norvegia: Paese = {
       documento: 'DNI o pasaporte en vigor durante toda la estancia. Las Svalbard están fuera de Schengen y allí hay controles fronterizos.',
       visto: 'Sin visado para la UE. Reino Unido y EE. UU.: sin visado hasta 90 días de cada 180 en Schengen, con huellas y foto EES en la primera entrada. ETIAS aún no activo.',
       vaccini: 'Ninguna obligatoria. Vacunas de rutina al día, sarampión incluido; se pueden valorar hepatitis A y B, y la de garrapatas solo si se pasa mucho tiempo al aire libre.',
-      prese: '220V, enchufes europeos continentales, como en España: no hace falta adaptador.',
+      prese: '230 V, enchufes europeos continentales, como en España: no hace falta adaptador.',
       sim: 'Noruega está en el Espacio Económico Europeo: el roaming funciona como en casa, dentro de los límites de tu tarifa. Otra opción es una SIM de prepago local (kontantkort).',
       pagamenti: 'Casi sin efectivo: se paga con tarjeta incluso importes pequeños. Algunas oficinas de correos y tiendas no aceptan tarjetas de crédito extranjeras, pero sí de débito.',
       mance: 'No es muy habitual. En bares y restaurantes, por un buen servicio, se deja entre un 5 y un 15%, siempre opcional.',

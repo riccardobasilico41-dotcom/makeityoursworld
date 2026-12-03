@@ -129,7 +129,7 @@ In the early afternoon you leave for **Jodhpur**, about four and a half hours, a
 
 The afternoon is for the blue lanes of **Navchokiya** and **Brahmpuri**, among temples, courtyards and stairways, down to the **Toorji ka Jhalra** stepwell, restored and surrounded by cafés: a good place for a break in the shade. *The blue lanes are people's homes: take photos discreetly and ask before photographing anyone.* In the evening the **Ghanta Ghar**, the clock tower with the Sardar market around it, and a makhaniya lassi, the city's thick, spiced lassi.
 
-**In practice:** Mehrangarh about 600 rupees with audio guide · Jaswant Thada separate ticket · the zipline over the walls is paid separately · stepped lanes: no wheeled suitcases.
+**In practice:** Mehrangarh 800 rupees for foreigners, audio guide included · Jaswant Thada separate ticket · the zipline over the walls is paid separately · stepped lanes: no wheeled suitcases.
 
 ### Day 14 — Toward Jaisalmer and the night in the Thar Desert
 The transfer to **Jaisalmer** is the longest with the driver: about five hours through an ever drier landscape. Leave the big bag at the hotel in Jaisalmer, and in the afternoon head out to the dunes of **Sam** or **Khuri**, 40-50 kilometers away, to sleep in a tented camp. A camel ride at sunset, dinner around the fire with the music of the Manganiyar, the desert musicians, and a night under a sky with very little artificial light.

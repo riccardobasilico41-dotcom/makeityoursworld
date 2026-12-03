@@ -129,7 +129,7 @@ El **Fuerte de Mehrangarh** se visita por la mañana, con la audioguía incluida
 
 La tarde es para los callejones azules de **Navchokiya** y **Brahmpuri**, entre templos, patios y escalinatas, hasta el pozo escalonado de **Toorji ka Jhalra**, restaurado y rodeado de cafés: un buen sitio para una pausa a la sombra. *Los callejones azules son casas habitadas: se fotografía con discreción y se pregunta antes de retratar a las personas.* Por la noche, el **Ghanta Ghar**, la torre del reloj con el mercado de Sardar alrededor, y un makhaniya lassi, el lassi espeso y especiado de la ciudad.
 
-**En la práctica:** Mehrangarh unas 600 rupias con audioguía · Jaswant Thada entrada aparte · la tirolina sobre las murallas se paga aparte · callejones con escalones: nada de maletas con ruedas.
+**En la práctica:** Mehrangarh 800 rupias para extranjeros, audioguía incluida · Jaswant Thada entrada aparte · la tirolina sobre las murallas se paga aparte · callejones con escalones: nada de maletas con ruedas.
 
 ### Día 14 — Hacia Jaisalmer y la noche en el desierto del Thar
 El traslado a **Jaisalmer** es el más largo con el conductor: unas cinco horas por un paisaje cada vez más seco. El equipaje grande se deja en el hotel de Jaisalmer y por la tarde se sale hacia las dunas de **Sam** o de **Khuri**, a 40-50 kilómetros, para dormir en un campamento de tiendas. Paseo en camello al atardecer, cena alrededor del fuego con la música de los Manganiyar, los músicos del desierto, y una noche bajo un cielo con poquísima luz artificial.

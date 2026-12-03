@@ -33,7 +33,7 @@ export const creditiGiornoFoto: Record<string, Record<string, CreditoImmagine>> 
       licenza: 'Pexels License',
       fonteUrl: 'https://www.pexels.com/photo/charming-alley-in-stockholm-s-gamla-stan-37376994/',
     },
-    'Giorno 5 — Vasamuseet, Stadshuset e ABBA The Museum': {
+    'Giorno 5 — Vasamuseet, ABBA The Museum e Djurgården': {
       autore: 'Richard Mortel (Wikimedia Commons)',
       licenza: 'CC BY 2.0',
       fonteUrl: 'https://commons.wikimedia.org/wiki/File:Swedish_warship_Vasa,_sank_1628,_Vasamuseet,_Stockholm_(4)_(35433872524).jpg',
@@ -4215,12 +4215,7 @@ export const creditiGiornoFoto: Record<string, Record<string, CreditoImmagine>> 
       licenza: 'CC BY-SA 4.0',
       fonteUrl: 'https://commons.wikimedia.org/wiki/File:Lance%27s_Right.jpg',
     },
-    'Giorno 12 — Sipora, giorno lento o di riserva': {
-      autore: 'S Kartika (Wikimedia Commons)',
-      licenza: 'CC BY-SA 4.0',
-      fonteUrl: 'https://commons.wikimedia.org/wiki/File:Pantai_Jati_1.jpg',
-    },
-    'Giorno 13 — Traghetto veloce da Tuapejat a Padang': {
+    'Giorno 12 — Sipora, ultima mattina e traghetto per Padang': {
       autore: 'Naila Fathinah (Wikimedia Commons)',
       licenza: 'CC BY-SA 4.0',
       fonteUrl: 'https://commons.wikimedia.org/wiki/File:Dermaga_Penyeberangan_Kapal_Feri_Cepat.jpg',

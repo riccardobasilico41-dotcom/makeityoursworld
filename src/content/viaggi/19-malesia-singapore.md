@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche completi e verificati; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare — mancano date esatte, nomi degli alloggi e prezzi effettivamente pagati)
 **Periodo del viaggio:**
 **Durata:** 14 giorni, 13 notti
-**Compagni di viaggio:** con amici, in autonomia, con autobus interurbani, un volo interno e il bus di frontiera per Singapore
+**Compagni di viaggio:** con amici, in autonomia, con autobus interurbani, il treno ETS e il bus di frontiera per Singapore
 **Categoria:** Asia · Malesia · Singapore · gastronomia · città coloniali · giungla
 
 ---
@@ -13,7 +13,7 @@ La Malesia è il paese più sottovalutato del sud-est asiatico e probabilmente i
 
 ## Scheda pratica
 - **Quando andare:** questo itinerario segue la **costa ovest**, quindi la finestra è **da dicembre a marzo**. La regola che confonde tutti è che le due coste malesi hanno monsoni opposti: la costa est e le Perhentian vanno da maggio a settembre e **chiudono quasi del tutto da novembre a febbraio**. Scegliere la costa viene prima di scegliere le date.
-- **Documenti, Malesia:** passaporto con 6 mesi di validità residua, nessun visto per gli italiani fino a 90 giorni, ma la **MDAC (Malaysia Digital Arrival Card)** è obbligatoria dal 2024: dichiarazione online gratuita da compilare entro i tre giorni precedenti l'arrivo, per qualsiasi via d'ingresso. Si fa sul portale ufficiale dell'Immigrazione: i siti che la fanno pagare sono intermediari.
+- **Documenti, Malesia:** passaporto con 6 mesi di validità residua, nessun visto per gli italiani fino a 90 giorni, ma la **MDAC (Malaysia Digital Arrival Card)** è obbligatoria dal 1° gennaio 2024 (introdotta il 1° dicembre 2023): dichiarazione online gratuita da compilare entro i tre giorni precedenti l'arrivo, per qualsiasi via d'ingresso. Si fa sul portale ufficiale dell'Immigrazione: i siti che la fanno pagare sono intermediari.
 - **Documenti, Singapore:** stessa logica. Nessun visto fino a 90 giorni, ma la **SG Arrival Card** è obbligatoria e va presentata entro i tre giorni precedenti sul portale ICA o dall'app MyICA. **Serve anche entrando via terra dalla Malesia**, ed è proprio ciò che dimentica chi arriva in autobus da Malacca.
 - **Moneta:** ringgit in Malesia, dollaro di Singapore a Singapore. In Malesia le carte funzionano in hotel e ristoranti ma **il contante è indispensabile ai food court e ai banchi di strada**, cioè per la parte migliore del viaggio. A Singapore è l'opposto: si paga con carta contactless perfino ai tornelli della metropolitana, senza comprarne una locale.
 - **Trasporti:** gli autobus interurbani malesi sono comodi, puntuali ed economici: è il mezzo normale. Il treno ETS copre bene la dorsale ovest. I voli interni costano pochissimo. Nelle città, **Grab** risolve tutto e funziona con carta estera.
@@ -90,7 +90,7 @@ Per il pomeriggio c'è il **Kek Lok Si**, il complesso buddista più grande dell
 
 Il meccanismo da capire è questo: ogni banco fa una cosa sola da trent'anni, ha un orario proprio e chiude quando finisce. Presentarsi alle due davanti a un banco celebre e trovarlo chiuso è la norma. In alternativa, mezza giornata al **Penang National Park**, il parco nazionale più piccolo al mondo, fino a Monkey Beach. Si prende l'autobus pubblico fino a Teluk Bahang, ci si registra all'ingresso e si segue il sentiero costiero nella foresta, un'ora e mezza circa; per il ritorno i pescatori offrono la barca. *Si parte presto, con acqua e repellente, e niente cibo in vista per via delle scimmie.*
 
-**In pratica:** molti banchi chiudono quando finiscono: arrivare presto · piatti da pochi ringgit fino a una decina · Penang National Park ingresso libero con registrazione, autobus 101 da George Town a Teluk Bahang circa un'ora · barca di ritorno da Monkey Beach da contrattare prima.
+**In pratica:** molti banchi chiudono quando finiscono: arrivare presto · piatti da pochi ringgit fino a una decina · Penang National Park con registrazione all'ingresso e tariffa di conservazione per gli stranieri (circa 50 ringgit gli adulti, solo contanti: verificare all'ingresso), autobus 101 da George Town a Teluk Bahang circa un'ora · barca di ritorno da Monkey Beach da contrattare prima.
 
 ### Giorno 10 — Verso Malacca
 Poi siamo scesi a **Malacca**, il porto che per secoli ha controllato lo stretto più strategico d'Asia: conquistata dai portoghesi nel 1511, poi olandese, poi britannica. Tre dominazioni europee sovrapposte in pochi isolati. Il trasferimento da Penang occupa gran parte della giornata: in autobus si scende lungo tutta la costa ovest, direttamente o cambiando a Kuala Lumpur, mentre il treno ETS arriva solo fino alla capitale e da lì si prosegue in autobus per un paio d'ore. Gli autobus arrivano a **Melaka Sentral**, a pochi minuti di Grab dal centro storico.
@@ -105,7 +105,7 @@ La visita del museo è guidata, a gruppi piccoli, e conviene presentarsi presto.
 
 Il pomeriggio caldo è adatto a una pausa in camera o a un giro in battello sul fiume. La sera, quando i pullman dei visitatori in giornata sono ripartiti, la città cambia del tutto: è la ragione per dormirci invece di passarci. Per cena ci sono i satay celup, gli spiedini da cuocere da sé nella pentola di salsa di arachidi al centro del tavolo, che si mangiano in compagnia. *Se si capita da venerdì a domenica c'è il mercato notturno di Jonker Street, il momento migliore e insieme il più affollato.*
 
-**In pratica:** Baba & Nyonya Heritage Museum con visite guidate, chiuso il martedì, aperto circa 10-16.15 nei giorni feriali e 10-16.45 nel fine settimana, biglietto circa 20-25 ringgit · mercato notturno di Jonker Street venerdì, sabato e domenica dalla sera · satay celup e ristoranti nyonya senza prenotazione, ma nel fine settimana c'è coda.
+**In pratica:** Baba & Nyonya Heritage Museum con visite guidate, chiuso il martedì, aperto circa 10-16.15 nei giorni feriali e 10-16.45 nel fine settimana, biglietto 25 ringgit per gli adulti · mercato notturno di Jonker Street venerdì, sabato e domenica dalla sera · satay celup e ristoranti nyonya senza prenotazione, ma nel fine settimana c'è coda.
 
 ### Giorno 12 — Verso Singapore
 **Abbiamo preso l'autobus diretto Malacca-Singapore, 4-5 ore compresa la frontiera.** Si scende dal mezzo due volte, all'uscita dalla Malesia e all'ingresso a Singapore, e la **SG Arrival Card va già compilata**: è l'errore più comune di chi arriva via terra. Gli autobus partono da Melaka Sentral o da punti in centro, a seconda della compagnia, e arrivano a fermate diverse di Singapore: conviene sceglierne uno che lasci vicino all'alloggio. Il tempo dipende quasi tutto dalla coda alla frontiera di Woodlands. *Venerdì sera, fine settimana lunghi e vigilie di festività sono i momenti da evitare.*
@@ -191,7 +191,7 @@ Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026
 - Anno e date esatte del viaggio.
 - Nomi degli alloggi effettivamente usati e prezzi pagati.
 - Quali banchi di Penang e quali centri hawker di Singapore sono stati provati davvero.
-- Se sono state fatte anche le Cameron Highlands (Taman Negara è confermata dal ricordo di Rick del 10/11/2026).
+- Ricordi personali delle Cameron Highlands da aggiungere: la visita è confermata da Rick (dicembre 2026), come Taman Negara (ricordo del 10/11/2026).
 
 **Fonti della sezione sanguisughe (verificate il 10/11/2026):** Healthline, «How to remove a leech» (healthline.com/health/how-to-remove-a-leech); nib, «Treatments for leech bites» (nib.com.au/the-checkup/treatments-for-leech-bites); StatPearls (statpearls.com); trailhiking.com.au, «Leeches: how to identify, avoid and remove them».
 - Se è stata aggiunta un'isola, e quale.

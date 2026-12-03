@@ -15,14 +15,14 @@ En general Costa Rica es preciosa. Naturaleza increíble, surf, animales por tod
 
 ## Scheda pratica
 - **Cuándo ir:** clima tropical todo el año, cálido y húmedo, con posibles lluvias sobre todo en las costas; si hace mal tiempo, el itinerario puede cambiar. Noviembre es uno de los meses en los que es menos probable encontrar ballenas en Uvita (la mejor temporada es enero-marzo o julio-octubre), pero para el resto del país sigue siendo una buena época.
-- **Documentos/visado:** pasaporte con al menos 6 meses de validez restante. Para estancias turísticas de hasta 180 días no hace falta visado, pero hay que tener ya el billete de avión de salida del país.
-- **Moneda:** colón costarricense (CRC), cambio orientativo 1 € = 600 CRC. En las zonas turísticas se aceptan tarjetas, pero con comisiones altas. Mejor llevar efectivo desde casa (mejor aún dólares estadounidenses, que circulan junto al colón) y cambiar solo en bancos o casas de cambio autorizadas: en los centros turísticos, por la calle, circulan estafas con tipos «más favorables» que acaban en billetes falsos.
+- **Documentos/visado:** pasaporte con al menos 90 días de validez restante desde la entrada (mejor 6 meses). Para estancias turísticas de hasta 180 días no hace falta visado, pero hay que tener ya el billete de avión de salida del país.
+- **Moneda:** colón costarricense (CRC), cambio orientativo 1 € = unos 480 CRC (diciembre de 2026). En las zonas turísticas se aceptan tarjetas, pero con comisiones altas. Mejor llevar efectivo desde casa (mejor aún dólares estadounidenses, que circulan junto al colón) y cambiar solo en bancos o casas de cambio autorizadas: en los centros turísticos, por la calle, circulan estafas con tipos «más favorables» que acaban en billetes falsos.
 - **Presupuesto orientativo:** además de vuelos y alojamiento, para las actividades extra cuenta con un gasto realista de unos 250 € por cabeza. Las actividades en Costa Rica son caras comparadas con el resto de Centroamérica: un día de rafting o de tirolina puede costar 60-120 $ por persona. Lo confirmo: las actividades son carísimas y casi siempre se paga en dólares.
 - **Propinas:** en los restaurantes ya están incluidas (10%). Para los guías de los tours se aconsejan 5-10 $ por persona; al conductor, que nos acompañó durante casi todo el itinerario, le dejamos unos 25 $ por persona al final del viaje.
 - **Cómo se viaja:** alquilamos una van con conductor para todos los traslados principales (activa desde primera hora de la mañana hasta la noche, utilizable también para desplazamientos cerca del hotel en los días con más tiempo libre), más los barcos para Tortuguero y para algunas excursiones. En San José, y para el traslado aeropuerto-centro, **Uber es mucho mejor que los taxis**: cuesta un tercio menos y es más seguro, porque se puede comprobar la matrícula del coche que llega.
 - **Seguridad:** a mí me dio una buena impresión. Nunca me sentí especialmente en peligro, pero como en todos los países de Centroamérica, siempre ojos abiertos. De noche San José puede ser un poco peligrosa, sobre todo para las mujeres solas. Mejor moverse siempre acompañado o en Uber y evitar el centro después de anochecer (Barrio Escalante y La California, los barrios donde normalmente se duerme, siguen siendo seguros y animados también por la noche). Lo mismo vale para Puerto Viejo de noche.
 - **Del aeropuerto al centro:** el aeropuerto **Juan Santamaría (SJO)** está en Alajuela, a unos veinte kilómetros de San José, de media hora a una hora según el tráfico · **Uber** unos 15-25 $, desde el punto de recogida que indica la app · **Taxi Aeropuerto** naranjas, los únicos autorizados a recoger delante de llegadas, con taxímetro, unos 25-35 $ · autobuses públicos **TUASA** a San José desde la calle frente a la terminal, más o menos cada 10 minutos de 4 a 22, billete de unos 700 colones al conductor. A la salida se acerca gente ofreciendo viajes «más baratos»: mejor ignorarlos y usar solo los taxis naranjas o la app.
-- **SIM/datos:** una SIM local de 5 GB cuesta unos 5 $ (unos 3.000 colones). En San José hay tiendas Claro o Kölbi, también en el aeropuerto (abierto desde primera hora hasta la noche, solo efectivo; conviene pagar en colones, el cambio es mejor).
+- **SIM/datos:** una SIM local de 5 GB cuesta unos 5 $ (unos 2.200 colones). En San José hay tiendas Claro o Kölbi, también en el aeropuerto (abierto desde primera hora hasta la noche, solo efectivo; conviene pagar en colones, el cambio es mejor).
 - **Comida:** la comida es normal, una mezcla entre estadounidense y centroamericana, con mucho pollo, arroz y frijoles. La fruta, en cambio, es increíble. La cocina puede ser picante; a quien no le guste le basta decir siempre «no spicy» al pedir. El plato base es el **casado** (arroz, frijoles, carne o pescado, verduras y plátano frito), omnipresente en las sodas (los restaurantes típicos económicos).
 - **Equipaje:** mochila compacta de 40/50/60 litros o duffel bag, nada de maleta con ruedas. Resulta útil una mochila grande como «depósito» y una más pequeña que llenar cada día. Hacen falta zapatos cómodos (nada de trekkings exigentes, pero muchos kilómetros a pie), escarpines imprescindibles para cascadas y snorkel, chubasquero o capa de lluvia imprescindible, repelente de mosquitos de alta protección, crema solar (allí cuesta carísima) y un adaptador tipo A/B (120V).
 - **Sobre el tiempo, que aquí es relativo:** es una de las cosas más ciertas que aprendí en este viaje. En Costa Rica **Google Maps no es fiable** para los tiempos reales: tráfico, carreteras e imprevistos forman parte del viaje, como las esperas larguísimas en el restaurante. Por eso a la hora de comer a menudo se elige el lunch box o el menú pedido con antelación, para no perder las mejores horas en las cascadas.
@@ -57,7 +57,7 @@ En la zona de Cahuita recomiendo también el **Jaguar Rescue Center**, en Puerto
 
 La cena se elige entre el **Beach Break Bar and Restaurant** en Playa Cocles, los tacos de **Tasty Waves**, la pizza de **Amimodo** y el **Koki Beach Restaurant**, más elegante y más caro, donde por la noche es habitual ver un perezoso cruzando el tejado. Después, en el **Selina**, el hotel-hostal donde se concentra la vida nocturna del pueblo, hay karaoke.
 
-**En la práctica:** el sector de Playa Blanca, a la entrada del pueblo de Cahuita, es con donación voluntaria; el de Puerto Vargas tiene tarifa fija · guía local a reservar al menos una semana antes, pago en efectivo · Jaguar Rescue Center solo con visita guiada, a reservar online
+**En la práctica:** el sector de Playa Blanca, a la entrada del pueblo de Cahuita, es con donación voluntaria; el de Puerto Vargas tiene tarifa fija · guía local a reservar al menos una semana antes, pago en efectivo · Jaguar Rescue Center solo con visita guiada, a reservar online, de lunes a sábado (cerrado los domingos)
 
 ### Día 4 — Hacia Tortuguero, entre río y selva
 Desayuno rápido y en marcha: una hora y media de van hasta el puerto de **Moín**, luego tres horas de barco hasta **Tortuguero**, entre canales sumergidos en la selva. El trayecto ya es un espectáculo, con cocodrilos, caimanes, aves y monos en las orillas. Tortuguero es precioso, se parece mucho a la Amazonia y es fantástico para la naturaleza. Comimos a bordo un casado típico.
@@ -134,6 +134,8 @@ La visita guiada, incluida, dura una o dos horas, según el ritmo y los encuentr
 
 Quedaba el último largo traslado, tres horas y media o cuatro, hasta **San José**, con una parada para los souvenirs. La cena de despedida fue en la **Costa Rica Beer Factory**, por donde se había pasado la primera noche, para un último brindis todos juntos con la cerveza artesanal.
 
+*Aquí el camino se divide. Quien sigue hacia Panamá, después de Manuel Antonio va hacia la frontera de Paso Canoas en vez de volver a San José; quien vuelve a casa sigue los días 12 y 13. Las dos opciones se explican en «Seguir hacia Panamá».*
+
 **En la práctica:** Manuel Antonio unos 18 dólares, solo con entrada online en el portal del SINAC, cerrado los martes · nada de comida en bolsas de plástico ni alcohol, las mochilas se revisan · Manuel Antonio-San José unas 3 horas y media-4 horas
 
 ### Día 13 — Check-out y regreso
@@ -209,15 +211,31 @@ En general Costa Rica es preciosa: naturaleza increíble, surf, animales por tod
 Lo único: las actividades son carísimas y casi siempre se paga en dólares. Y al final, en vez de volver a San José, fuimos a la frontera, cruzamos el puente y empezó la aventura en Panamá.
 
 ## Seguir hacia Panamá
-Una opción, en vez de cerrar el viaje en San José: desde la zona de Cahuita se sigue hacia Panamá. Nosotros fuimos a la frontera, cruzamos el puente y empezó la aventura en Panamá. Si quieres unir los dos países, desde Costa Rica llegas así.
+Para los últimos días hay dos opciones.
+
+- **Opción A, seguir hacia Panamá.** En vez de volver a San José después de Manuel Antonio, se cruza la frontera. Desde la costa del Pacífico, donde termina este itinerario, el paso más cercano es **Paso Canoas**, en la Panamericana. El que usamos nosotros es el del Caribe, **Sixaola-Guabito**, hacia Bocas del Toro: conviene a quien cierra el viaje en la costa caribeña, por ejemplo dejando Puerto Viejo y Cahuita para el final, porque de Uvita a Puerto Viejo es un día largo de carretera pasando por San José.
+- **Opción B, volver a San José** para el vuelo, como en los días 12 y 13.
+
+Nosotros fuimos a la frontera, cruzamos el puente y empezó la aventura en Panamá.
+
+**Desde el Caribe: Sixaola-Guabito, hacia Bocas del Toro**
 
 - **Puerto Viejo o Cahuita → Sixaola:** una hora, una hora y media de bus local hasta Sixaola, el pueblo fronterizo costarricense. Como alternativa hay shuttles puerta a puerta hasta Bocas.
 - **Impuesto de salida de Costa Rica:** quien sale por tierra paga 8 $ por persona, en línea en la web del Banco de Costa Rica o en los quioscos del BCR del puesto fronterizo de Sixaola, en dólares o colones.
 - **El puente:** desde 2021 está el nuevo puente binacional sobre el río Sixaola, que sustituyó al viejo puente ferroviario. Se cruza a pie en pocos minutos.
-- **Entrada a Panamá, en Guabito:** pasaporte con al menos seis meses de validez. Pueden pedir el billete de salida, sobre todo a quien llega por tierra desde Costa Rica, y la prueba de tener al menos 1.000 $ o una tarjeta de crédito. Panamá va una hora por delante de Costa Rica.
+- **Entrada a Panamá, en Guabito:** pasaporte con al menos tres meses de validez a la llegada (mejor seis). Pueden pedir el billete de salida, sobre todo a quien llega por tierra desde Costa Rica, y la prueba de tener al menos 1.000 $ o una tarjeta de crédito. Panamá va una hora por delante de Costa Rica.
 - **Guabito → Bocas del Toro:** bus o taxi colectivo hasta Changuinola y luego hasta Almirante. Desde allí la lancha (water taxi) llega a Bocas Town en una media hora.
 
 Las oficinas de frontera cierran a última hora de la tarde: para llegar a Bocas en el día conviene salir temprano por la mañana.
+
+**Desde el Pacífico: Paso Canoas, hacia David y Boquete**
+
+- **Uvita → Paso Canoas:** unas dos horas en coche por la Costanera y la Panamericana. Los coches de alquiler costarricenses normalmente no pueden cruzar la frontera: se devuelve el coche antes y se sigue en bus o taxi.
+- **Impuesto de salida:** también aquí 8 $ por persona, en línea en la web del Banco de Costa Rica o en el puesto fronterizo.
+- **Entrada a Panamá:** los mismos documentos que en Guabito.
+- **Paso Canoas → David:** una hora de bus; desde David se sigue a Boquete o se vuela a Ciudad de Panamá.
+
+En 2026 los bloqueos de los camioneros cerraron Paso Canoas durante días: antes de salir conviene revisar las noticias locales.
 
 ## Tag
 `#costarica` `#puravida` `#tortuguero` `#arenal` `#monteverde` `#uvita` `#manuelantonio` `#americacentrale` `#natura`

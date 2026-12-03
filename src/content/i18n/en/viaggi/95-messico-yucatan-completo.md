@@ -17,7 +17,7 @@ We chose a loop rather than a one-way route with a return flight from Villahermo
 
 ## Scheda pratica
 - **When to go:** November to April, the dry season. From May the humid heat becomes intense, especially at sites with no shade. June to November is the Atlantic hurricane season. In late October and early November Mérida and the villages of Yucatán celebrate Hanal Pixán.
-- **Documents:** you need a passport, no visa for tourism up to 180 days. On arrival you may be asked for a return or onward ticket and your accommodation booking. In Quintana Roo (Cancún, Bacalar) you pay the **Visitax**, 20.99 dollars per person, online only (2026).
+- **Documents:** you need a passport, no visa for tourism up to 180 days. On arrival you may be asked for a return or onward ticket and your accommodation booking. In Quintana Roo (Cancún, Bacalar) you pay the **Visitax**, about 285-295 pesos per person (2.5 UMA in 2026), online only.
 - **Money:** Mexican peso (MXN). Cash for small villages, cenotes, boats and the roads of the Calakmul reserve; at Chichén Itzá I paid by card.
 - **Time zone:** Quintana Roo (Cancún, Bacalar) is one hour ahead of Yucatán, Campeche and Chiapas. It matters when you book a train or an entry on the day you cross.
 - **Getting around:** a rental car is the simplest way to do the whole loop, Calakmul included. Alternatively you combine the Tren Maya, first-class ADO buses and local tours. Never drive in the evening or at night: government travel advice asks this, and also recommends main highways over secondary roads. The Foreign Office adds to stay away from isolated roads and use toll roads (cuotas) whenever possible.
@@ -198,8 +198,8 @@ Just the suggested areas here. Where I slept is on the destination pages.
 
 ## Indicative budget 2026
 Inland Yucatán, Campeche and Chiapas cost much less than the Riviera Maya.
-- **Site admissions, per person, for foreigners:** about 2,900 MXN plus Chichén Itzá: Ek Balam 691, Uxmal 566, Kabah 155, Labná 145, Sayil 145, Edzná 210, Fuerte de San Miguel 145, Palenque 210 plus 215 park fee, Calakmul 210 plus 215 reserve fee.
-- **Quintana Roo Visitax:** 20.99 dollars per person.
+- **Site admissions, per person, for foreigners:** about 2,900 MXN for the sites below, about 3,600 with Chichén Itzá (697) and about 3,900 adding Balam Ku and Becán: Ek Balam 691, Uxmal 566, Kabah 155, Labná 145, Sayil 145, Edzná 210, Fuerte de San Miguel 145, Palenque 210 plus 215 park fee, Calakmul 210 plus 215 reserve fee.
+- **Quintana Roo Visitax:** about 285-295 pesos per person (2.5 UMA in 2026).
 - **Tren Maya, rental car, accommodation:** prices only show up when you book.
 
 ## Chiusura personale

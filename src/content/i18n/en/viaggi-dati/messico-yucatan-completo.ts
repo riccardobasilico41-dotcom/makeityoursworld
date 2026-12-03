@@ -210,8 +210,8 @@ export const messicoYucatanCompletoMeta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Intercontinental flights', valore: undefined },
-    { etichetta: 'Site admissions', valore: 'about 2,900 MXN per person for foreigners (Ek Balam, Uxmal, Kabah, Labná, Sayil, Edzná, Fuerte de San Miguel, Palenque and Calakmul with park fees, 2026), plus Chichén Itzá' },
-    { etichetta: 'Quintana Roo Visitax', valore: '20.99 dollars per person, online only (2026)' },
+    { etichetta: 'Site admissions', valore: 'about 2,900 MXN per person for foreigners (Ek Balam, Uxmal, Kabah, Labná, Sayil, Edzná, Fuerte de San Miguel, Palenque and Calakmul with park fees, 2026); about 3,600 with Chichén Itzá, about 3,900 with Balam Ku and Becán' },
+    { etichetta: 'Quintana Roo Visitax', valore: 'about 285-295 pesos per person (2.5 UMA in 2026), online only' },
     { etichetta: 'Tren Maya', valore: undefined },
     { etichetta: 'Rental car', valore: undefined },
   ],

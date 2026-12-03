@@ -21,10 +21,10 @@ export const destinazioniBulgaria: Destinazione[] = [
     doveDormire:
       "I chose a hotel a few minutes' walk from the gondola station: in the morning I got to the slopes quickly and in the evening I was a couple of steps from the old town. It wasn't a branded or particularly refined place, just a practical base for the week on the snow.\n\nAlternatives near the gondola. Budget: Hotel Dumanov (near the lower station), La Vien Guest House (5 minutes on foot, family-run). Mid-range: Hotel Ida (indoor pool and hot tub), MPM Hotel Sport (almost direct access to the slopes). Luxury: Kempinski Hotel Grand Arena Bansko (next to the gondola), Premier Luxury Mountain Resort.",
     doveMangiare: "We ate in the mehanas of the old town: kapama, banitsa and shopska salata, always with rakia.",
-    comeArrivare: "You fly into Sofia, the most convenient international airport, about 160 km from Bansko: by car it takes 2 to 2.5 hours along the Struma motorway and then up the valley to Razlog. Those going only to ski often use shared transfers (about €15-30 per person) or private ones (about €80-90 per car), to be booked ahead. The public bus costs about €20-22 but means going via Sofia's central station; the train to Blagoevgrad and then a minibus is the slowest option.",
+    comeArrivare: "You fly into Sofia, the most convenient international airport, about 170 km from Bansko: by car it takes 2 to 2.5 hours along the Struma motorway and then up the valley to Razlog. Those going only to ski often use shared transfers (about €15-30 per person) or private ones (about €80-90 per car), to be booked ahead. The public bus costs about €20-22 but means going via Sofia's central station; the train to Blagoevgrad and then a minibus is the slowest option.",
     comeSpostarsi: "A gondola takes you from the center to the slopes; between one run and the next you get around on your skis.",
     periodoMigliore: "from December to spring, with artificial snow; season dates on the official website",
-    costi: "Daily budget per person, as a guide: low €50-70 (guesthouse, mehanas, lift pass), mid €90-130 (hotel near the gondola, equipment hire, dinners out), high from €200. The adult day pass cost about €33 in the 2025/26 season; a local beer about €1.50-2, a dinner in a mehana €15-20 per person. Prices in the mountain huts are much higher. Since 2026 you pay in euros.",
+    costi: "Daily budget per person, as a guide: low €50-70 (guesthouse, mehanas, lift pass), mid €90-130 (hotel near the gondola, equipment hire, dinners out), high from €200. The adult day pass costs €45 in the 2026/27 season; a local beer about €1.50-2, a dinner in a mehana €15-20 per person. Prices in the mountain huts are much higher. Since 2026 you pay in euros.",
     erroriDaEvitare: ["Buying the ski pass at the ticket window: online, a few days ahead, it costs less", "Expecting Alpine slopes: you go to Bansko for the experience and the price, not for the level of the ski area"],
     miaEsperienza:
       "I didn't expect much from skiing in Bulgaria, and that's what I found: nice, well-kept slopes, nothing over the top compared to the Alps. That's exactly the charm. You go for the exotic experience of skiing in a corner of Europe off the usual circuits, more than for the skiing itself.",
@@ -35,8 +35,8 @@ export const destinazioniBulgaria: Destinazione[] = [
         come: "Gondola station a few minutes on foot from the centre; ski pass at the ticket office or online.",
         quando: "Winter; early in the morning there are queues at the gondola.",
         tempo: "full day",
-        costo: "adult day pass about €33 in the 2025/26 season; 2026/27 prices on the official website",
-        orari: "Season from 1 December 2026 to 11 April 2027; gondola 8:30-17:00, chairlifts 8:45-16:15.",
+        costo: "adult day pass €45, season pass €870 (2026/27); 10% off the pass with full equipment hire from Ulen",
+        orari: "Season from 1 December 2026 to 11 April 2027, with the lifts due to open on 3 December; gondola 8:30-17:00, chairlifts 8:45-16:15.",
         lat: 41.82709,
         lng: 23.4775,
         url: "https://banskoski.com",
@@ -150,22 +150,22 @@ export const destinazioniBulgaria: Destinazione[] = [
     ],
     attenzioni: [
       "Bulgaria has used the euro since 1 January 2026: compare with older lev prices.",
-      "Sofia is about 160 km away: use pre-booked transfers, not street taxis.",
+      "Sofia is about 170 km away: use pre-booked transfers, not street taxis.",
       "The ski area has queues in high season: reach the gondola early.",
       "By car in winter you need winter equipment (snow tyres, chains if required)."
     ],
     faq: [
       {
         domanda: "When can you ski in Bansko?",
-        risposta: "The 2026/27 season runs from 1 December 2026 to 11 April 2027, with artificial snow on most slopes. Dates may change with the weather."
+        risposta: "The 2026/27 season runs from 1 December 2026 to 11 April 2027, with the lifts due to open on 3 December, with artificial snow on most slopes. Dates may change with the weather."
       },
       {
         domanda: "How much is the lift pass?",
-        risposta: "The adult day pass cost about €33 in the 2025/26 season. Buying online a few days ahead saves up to 25% compared with the ticket office."
+        risposta: "The adult day pass costs €45 in the 2026/27 season, the season pass €870. Renting a full set of gear from Ulen gives 10% off the lift pass."
       },
       {
         domanda: "How do you get there from Sofia?",
-        risposta: "By car in 2 to 2.5 hours (about 160 km), by shared or private transfer, or by public bus from Sofia's central station, slower and cheaper."
+        risposta: "By car in 2 to 2.5 hours (about 170 km), by shared or private transfer, or by public bus from Sofia's central station, slower and cheaper."
       },
       {
         domanda: "Do you pay in euros in Bulgaria?",

@@ -36,7 +36,7 @@ export const esperienzeGermania: Esperienza[] = [
       "It's one of the most important concentrations of museums in Europe, in an area you cross on foot in a few minutes, with world-class works ranging from ancient Egypt to Mesopotamia to nineteenth-century European painting.",
     durata: 'half a day for a visit that takes in at least two museums at a relaxed pace; a full day to see them all',
     periodo: 'all year, because it is all indoors',
-    costo: 'single museum ticket roughly €12-14, combined ticket for the whole island (Museumsinsel-Ticket) around €24-29',
+    costo: 'single museum ticket up to €14 (Neues Museum €14), day ticket for the whole island (Museumsinsel-Ticket) €24',
     comePrenotare:
       "Buying online with a booked time slot is recommended, especially for the Pergamonmuseum and the Neues Museum on weekends and in high season, to avoid queues at the ticket office.",
     cosaPortare: 'No special equipment; it is worth checking online which rooms are open.',

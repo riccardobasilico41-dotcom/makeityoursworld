@@ -31,12 +31,12 @@ export const esperienzeRepubblicaCeca: Esperienza[] = [
     nome: 'Jewish Town Ticket: el barrio judío de Josefov',
     localita: 'Josefov, Staré Město, Praga',
     cosE:
-      "La entrada única del Museo Judío de Praga que da acceso a seis sitios históricos de Josefov: la Sinagoga Vieja-Nueva (Staronová synagoga, la sinagoga activa más antigua de Europa, con entrada aparte), el Antiguo Cementerio Judío con sus miles de lápidas superpuestas, y las sinagogas Pinkas, Maisel, Klausen y Española, cada una hoy sede de una exposición distinta sobre la historia de la comunidad judía checa.",
+      "La entrada única del Museo Judío de Praga que da acceso a seis sitios históricos de Josefov: la Sinagoga Vieja-Nueva (Staronová synagoga, la sinagoga activa más antigua de Europa, incluida en la entrada desde 2024), el Antiguo Cementerio Judío con sus miles de lápidas superpuestas, y las sinagogas Pinkas, Maisel, Klausen y Española, cada una hoy sede de una exposición distinta sobre la historia de la comunidad judía checa.",
     percheFarla:
       "Josefov, en el corazón de Staré Město, conserva una de las colecciones de sinagogas históricas mejor preservadas de Europa. Paradójicamente se salvó porque los nazis quisieron conservarla como «museo de una raza extinguida», y eso es lo que da al barrio un peso histórico que un paseo por sus elegantes calles de hoy no transmite.",
     durata: 'unas 2-3 horas para visitar con calma todos los sitios incluidos en la entrada',
     periodo: "todo el año; algunos sitios cierran por las festividades judías y el sábado (Shabbat), así que conviene comprobarlo antes",
-    costo: "Jewish Town Ticket en torno a 600 CZK por adulto; la Sinagoga Vieja-Nueva requiere una entrada aparte",
+    costo: "Jewish Town Ticket 600 CZK por adulto (unos 25 € al cambio de diciembre de 2026), 400 CZK estudiantes menores de 26 años, 200 CZK niños de 7 a 15 años; incluye también la Sinagoga Vieja-Nueva",
     comePrenotare: "Se compra online en la web del Museo Judío de Praga o en las taquillas de las sinagogas Española, Klausen o Pinkas; fuera de los fines de semana de temporada alta no hace falta reservar con mucha antelación.",
     cosaPortare: "Ningún equipamiento especial; ropa respetuosa para entrar en los lugares de culto.",
     perChiEAdatta: "Para quien quiere entender la historia de la comunidad judía de Praga, más allá de la superficie del barrio; menos para quien solo tiene media jornada y quiere ver también el resto de Staré Město.",

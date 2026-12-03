@@ -9,7 +9,7 @@ export const bulgaria: Paese = {
     "Five or six days on the honest, inexpensive slopes of Bansko, with the final twist of Rila Monastery, the largest and most important Orthodox monastery in Bulgaria. An exotic ski interlude, away from the usual Alpine circuit.",
   periodoMigliore: 'ski season, December-April',
   durataConsigliata: '5-6 days',
-  budgetIndicativo: "day ski pass €35-40, dinner in a mehana €15-20 per person: among the cheapest ski destinations in Europe",
+  budgetIndicativo: "adult day pass in Bansko €45 (2026/27), dinner in a mehana €15-20 per person: among the cheapest ski destinations in Europe",
   scheda: {
     documenti:
       "Bulgaria is in the European Union and since 2025 has fully joined the Schengen area, land borders included: EU citizens only need a national ID card. EU driving licences are valid.",
@@ -21,14 +21,14 @@ export const bulgaria: Paese = {
     salute: "The European Health Insurance Card (EHIC) is valid for EU citizens. No vaccinations are required.",
     sicurezza: "A quiet country for travelers. Against pickpockets in the crowded areas of Sofia, normal precautions are enough.",
     trasportiInterni:
-      "You fly into Sofia, the only convenient airport for Bansko (about 160 km, 2-2.5 hours by car). From there the options are a rental car (the most flexible, useful for the stop at Rila Monastery), a shared shuttle at €15-30 per person, a private transfer at €80-90 per car, or the public bus, around €20, which however requires a change in downtown Sofia and 3-5 hours in all.",
+      "You fly into Sofia, the only convenient airport for Bansko (about 170 km, 2-2.5 hours by car). From there the options are a rental car (the most flexible, useful for the stop at Rila Monastery), a shared shuttle at €15-30 per person, a private transfer at €80-90 per car, or the public bus, around €20, which however requires a change in downtown Sofia and 3-5 hours in all.",
     costoVita:
-      "It's among the cheapest ski destinations in Europe: day ski pass around €35-40, dinner in a mehana €15-20 per person. With the euro the price level hasn't changed much.",
+      "It's among the cheapest ski destinations in Europe: adult day pass in Bansko €45 in the 2026/27 season, dinner in a mehana €15-20 per person. With the euro the price level hasn't changed much.",
     lingua: "Bulgarian, written in Cyrillic: for road signs it helps to recognize a few letters. English is widespread among young people and in Bansko's tourism sector.",
     elettricita: '230V, 50Hz, type C and F sockets, the standard continental European ones.',
     fusoOrario: "UTC+2: one hour ahead of Central European Time all year, because daylight saving time follows the same European calendar.",
     clima:
-      "The ski season runs from December 1 to mid-April, with artificial snow on over 90% of the slopes: there is snow even in the driest years. In summer the same area is good for trekking in the Pirin massif.",
+      "The ski season runs from December to mid-April (in Bansko in 2026/27 from December 3 to April 11), with artificial snow on over 90% of the slopes: there is snow even in the driest years. In summer the same area is good for trekking in the Pirin massif.",
     emergenze: 'Single European emergency number 112. Most embassies are in Sofia.',
     primaDiPartire: {
       documento: 'EU citizens: valid passport or ID card in good condition. UK and US: passport issued less than 10 years ago and valid 3 months beyond your departure from Schengen.',

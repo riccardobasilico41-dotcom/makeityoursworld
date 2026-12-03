@@ -46,7 +46,7 @@ export const guidaPragaWeekend: Guida = {
       titolo: 'Staré Město e la Piazza della Città Vecchia',
       paginaSito: '/destinazioni/repubblica-ceca/praga',
       racconto:
-        'Abbiamo cominciato dal cuore della città, la Piazza della Città Vecchia, con la torre del municipio e l\'Orologio Astronomico del 1410: ogni ora sfilano i dodici Apostoli e lo scheletro della Morte tira la corda della campana. Di fronte la Chiesa di Týn con le due guglie scure, poco distante San Nicola. Poi ci siamo persi tra le vie di Staré Město fino alla Torre delle Polveri e alla Casa Municipale. La sera siamo rimasti in centro, ma lontano dai ristoranti della piazza.',
+        'Abbiamo cominciato dal cuore della città, la Piazza della Città Vecchia, con la torre del municipio e l\'Orologio Astronomico del 1410: ogni ora, dalle 9 alle 23, sfilano i dodici Apostoli e lo scheletro della Morte tira la corda della campana. Di fronte la Chiesa di Týn con le due guglie scure, poco distante San Nicola. Poi ci siamo persi tra le vie di Staré Město fino alla Torre delle Polveri e alla Casa Municipale. La sera siamo rimasti in centro, ma lontano dai ristoranti della piazza.',
       tratte: [
         { da: 'Aeroporto Václav Havel (PRG)', a: 'Piazza della Città Vecchia', km: 17, minuti: 32, mezzo: 'bus 59 fino a Nádraží Veleslavín, poi metro A', nelMioViaggio: 'circa 35 minuti con un biglietto da 90 minuti' },
       ],
@@ -156,9 +156,10 @@ export const guidaPragaWeekend: Guida = {
           nome: 'Sinagoga Vecchia-Nuova (Staronová synagoga)',
           indirizzo: 'Červená 2, 110 00 Praha 1',
           orari: 'Dal 18 ottobre al 31 dicembre 2026: 09:00-17:00 (il 24/12 fino alle 14:00). Chiude un\'ora prima dell\'inizio dello Shabbat',
+          biglietto: 'Compresa nel biglietto del Museo Ebraico da 600 CZK dal 2024; l\'ingresso separato non si vende più',
           gps: [50.0903, 14.4189],
-          nota: 'È ancora in uso per il culto ed è gestita dalla Comunità ebraica, non dal Museo. Le fonti non concordano se oggi sia compresa nel biglietto del Museo: chiedilo al Visitor Centre prima di pagare. Uomini a capo coperto: la kippah si trova all\'ingresso.',
-          fonti: ['jmp-orari', 'osm'],
+          nota: 'È ancora in uso per il culto ed è gestita dalla Comunità ebraica, non dal Museo. Uomini a capo coperto: la kippah si trova all\'ingresso.',
+          fonti: ['jmp-biglietti', 'jmp-orari', 'osm'],
         },
         {
           nome: 'Antico Cimitero Ebraico',
@@ -524,7 +525,6 @@ export const guidaPragaWeekend: Guida = {
   ],
   nonVerificato: [
     'Listino 2026 del Castello: hrad.cz non era raggiungibile; il prezzo di 450 CZK viene dal listino ufficiale in vigore dal 1/3/2024 e da Prague City Tourism',
-    'Se la Sinagoga Vecchia-Nuova sia compresa nel biglietto del Museo Ebraico (le fonti non concordano) e quanto costi da sola',
     'Prezzo dell\'ascensore della torre del municipio: le pagine di Prague City Tourism non concordano',
     'Se Castello e torre del municipio siano gratuiti o solo scontati con il Prague Visitor Pass',
     'Orari 2027 del Museo Ebraico da gennaio, chiusure per le feste ebraiche del 2027, date dei mercatini di Natale 2026',

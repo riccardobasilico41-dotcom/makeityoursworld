@@ -14,7 +14,7 @@ What stayed with me from this trip are mostly flashes rather than a minute-by-mi
 ## Scheda pratica
 - **When to go:** aurora season, from late September to late March. It's the heart of the Arctic winter, with polar night in the middle months (December-January) and therefore darkness for much of the day.
 - **Documents/visa:** none, Norway is in the Schengen area.
-- **Budget:** Norway is expensive and Tromsø is no exception. A double in a central hotel in high season costs around €140-170/night; organized excursions (aurora, husky, Sami, whale watching) range from €100 to €320 per person depending on the activity.
+- **Budget:** Norway is expensive and Tromsø is no exception. A double in a central hotel in high season costs around €140-170/night; organized excursions (aurora, husky, Sami, whale watching) range from €110 to €320 per person depending on the activity.
 - **How I got around:** direct flight or with a connection to Tromsø, then everything on foot in the center and with organized minibuses/coaches for excursions outside the city.
 - **Climate:** intense cold, wind on the waterfront, little daylight in the depths of winter.
 - **Logistics base:** a single base in the city center, the Storgata/harbor area, handy on foot for everything and the meeting point for almost all the organized excursions.
@@ -25,16 +25,16 @@ What stayed with me from this trip are mostly flashes rather than a minute-by-mi
 ### Day 1 — Arrival in Tromsø
 We landed and settled in the center. We did our first tour of the city on foot, between Storgata (the main pedestrian street, full of shops, bars and restaurants) and the harbor. Between afternoon and evening we stopped by the **Arctic Cathedral** (Ishavskatedralen), the symbol of the city overlooking the fjord: a white iceberg-shaped structure, with one of the largest mosaic stained-glass windows in Europe, which lights up in the evening. After dark you can come back just to see it lit up from outside.
 
-If you have time and energy left, the **Fjellheisen** (the cable car up Mount Storsteinen, 465 m) is also a good first evening: a cabin every 30 minutes, 4-5 minutes up, open until midnight in winter, round-trip ticket 495 NOK (about €43) for adults. From up there, on a clear evening, you can try to spot the aurora without leaving the city.
+If you have time and energy left, the **Fjellheisen** (the cable car up Mount Storsteinen, 465 m) is also a good first evening: a cabin every 30 minutes, 4-5 minutes up, open until midnight in winter, round-trip ticket 645 NOK for adults (about €60 at the December 2026 exchange rate). From up there, on a clear evening, you can try to spot the aurora without leaving the city.
 
-**In practice:** from the airport to the centre by bus or taxi, a few kilometres · the Arctic Cathedral is across the fjord, reachable on foot over the bridge or by bus · Fjellheisen 495 NOK return, open until midnight in winter · shoe spikes help on icy pavements.
+**In practice:** from the airport to the centre by bus or taxi, a few kilometres · the Arctic Cathedral is across the fjord, reachable on foot over the bridge or by bus · Fjellheisen 645 NOK return, open until midnight in winter · shoe spikes help on icy pavements.
 
 ### Day 2 — Aurora Chase by Minibus
 We devoted the evening to chasing the northern lights with a guide in a minibus (small groups, usually 8-16 people). You leave the city to get away from light pollution and chase clear sky, even for a couple of hours if needed: sometimes along the coast, sometimes inland, on some evenings even across the border, in Finland. The excursion adapts to the evening's weather, so departure and destination are decided at the last minute by the guides, based on the forecasts and the aurora index. We went out twice: the first time we stayed just outside the city, the second we had to go a good deal farther, practically toward Sweden.
 
-Well-known operators in the area are Chasing Lights and Tromsø Friluftsenter. It's a long outing, 6-8 hours, around €100-160 per person; several tours include a stop with a fire and hot tea and a few night photography tips.
+Well-known operators in the area are Chasing Lights and Tromsø Friluftsenter. It's a long outing, 6-8 hours. By minibus it costs about 1,200-2,200 NOK per person depending on the operator (€110-210 at the December 2026 exchange rate); several tours include a stop with a fire and hot tea and a few night photography tips.
 
-**In practice:** departure in the evening, back after midnight · €100-160 per person, book a few days ahead and pick a flexible date · thermal layers, gloves, a hat and warm shoes, though many tours lend suits · spare batteries, they drain fast in the cold.
+**In practice:** departure in the evening, back after midnight · about 1,200-2,200 NOK (€110-210) per person, book a few days ahead and pick a flexible date · thermal layers, gloves, a hat and warm shoes, though many tours lend suits · spare batteries, they drain fast in the cold.
 
 ### Day 3 — Husky Sledding
 We spent the day among the snowy landscapes outside the city, on a husky-drawn sled excursion. It's run by centers such as Tromsø Villmarkssenter (about 200 Alaskan huskies, on the island of Kvaløya). After a 25-minute transfer from the center you get a thermal suit and boots, then you set off. In the most common format you're driven by an experienced musher (the sled ride itself lasts about 45 minutes), but there are also "drive it yourself" formats for anyone who wants to take the reins.
@@ -46,24 +46,24 @@ After the ride there's a visit to the kennel with coffee and cake, and you can m
 ### Day 4 — Sami Culture and Reindeer
 We did an excursion with a Sami guide (operators like Tromsø Arctic Reindeer), with a meeting point usually at the bus terminal at Tromsø harbor (Prostneset). It's half a day among hundreds of grazing reindeer: you feed them by hand and take a ride on a reindeer-drawn sled.
 
-Then everyone gathers in a traditional tent (lavvu), heated by a fire in the middle, with stories about Sami culture, a traditional dinner and often a joik (the traditional Sami song) performed by the guides. The price starts at €145 per person for the basic version and goes up to €250-260 for the longer ones.
+Then everyone gathers in a traditional tent (lavvu), heated by a fire in the middle, with stories about Sami culture, a traditional dinner and often a joik (the traditional Sami song) performed by the guides. Prices start at about 1,900 NOK per person (about €180 at the December 2026 exchange rate) for the short version and go above 2,300 NOK (about €220) for the longer ones; they vary with the season.
 
-**In practice:** meeting point usually at the Prostneset bus terminal · half a day · from €145 per person for the basic version to €250-260 for the longer ones · traditional dinner included, flag allergies or diets beforehand · photos of people only after asking permission.
+**In practice:** meeting point usually at the Prostneset bus terminal · half a day · from about €180 per person for the short version, over €220 for the longer ones · traditional dinner included, flag allergies or diets beforehand · photos of people only after asking permission.
 
 ### Day 5 — Free Time and Departure
-We had the last morning free in the city before the flight home. It's a good time for a more relaxed visit to **Polaria** (the Arctic center with a panoramic cinema, seal pool and aquariums, 400-450 NOK / about €35-39, open 10-5) or the **Polar Museum** (dedicated to the history of Norwegian polar expeditions, 130 NOK / about €11, open 11-5), both an easy walk from the center.
+We had the last morning free in the city before the flight home. It's a good time for a more relaxed visit to **Polaria** (the Arctic center with a panoramic cinema, seal pool and aquariums, 400-450 NOK / about €37-42, open 10-5) or the **Polar Museum** (dedicated to the history of Norwegian polar expeditions, 130 NOK / about €12, open 10-6), both an easy walk from the center.
 
 Polaria and the Polar Museum are close to the centre and you can do both in a morning if your flight is in the afternoon: start with Polaria at opening time, when the seal pool is less crowded, and finish with the museum. *Check your flight before heading out: heavy snow or wind can change the schedule, and it's best to leave your bags at the hotel after check-out.* For a last lunch, Storgata and the harbour have cafés and restaurants a few steps away, and if there's time left you can take a last walk along the fjord in the Arctic midday light.
 
-**In practice:** Polaria 400-450 NOK, open 10-5 · Polar Museum 130 NOK, open 11-5 · Tromsø airport a few kilometres from the centre, by bus or taxi · arrive with the usual margin for European flights, security is quick but snow can slow traffic.
+**In practice:** Polaria 400-450 NOK, open 10-5 · Polar Museum 130 NOK, open 10-6 · Tromsø airport a few kilometres from the centre, by bus or taxi · arrive with the usual margin for European flights, security is quick but snow can slow traffic.
 
 ## What to see / what to do
-- **Fjellheisen**, the cable car up Mount Storsteinen (465 m): views over the city and fjords, and in winter another excellent spot from which to try to see the aurora without leaving the city. Round trip 495 NOK (€43) adults, 280 NOK (€24) children aged 3-15; open 9:00 am-midnight, a cabin every 30 minutes.
+- **Fjellheisen**, the cable car up Mount Storsteinen (465 m): views over the city and fjords, and in winter another excellent spot from which to try to see the aurora without leaving the city. Round trip 645 NOK (about €60) adults, 310 NOK (about €29) children aged 3-15 (2026); open 9:00 am-midnight, a cabin every 30 minutes.
 - **Arctic Cathedral**, the city's architectural symbol, beautiful in the evening when it lights up.
-- **Polaria** (400-450 NOK / €35-39, 10:00 am-5:00 pm) and **Polar Museum** (130 NOK / €11, 11:00 am-5:00 pm), for the history of Norwegian polar expeditions and Arctic wildlife.
-- **Aurora chase by minibus:** €100-160 per person, 6-8 hour evening outing.
+- **Polaria** (400-450 NOK / €37-42, 10:00 am-5:00 pm) and **Polar Museum** (130 NOK / €12, 10:00 am-6:00 pm), for the history of Norwegian polar expeditions and Arctic wildlife.
+- **Aurora chase by minibus:** about €110-210 per person, 6-8 hour evening outing.
 - **Husky sledding at Tromsø Villmarkssenter:** €170-320 per person, half a day.
-- **Sami experience with reindeer:** from €145 per person, half a day.
+- **Sami experience with reindeer:** from about €180 per person, half a day.
 - **Worth considering for a next trip (not done this time):** winter whale watching toward Skjervøy (orca and humpback season roughly from mid-October to late January, full day, €130-260 per person) and a night in a glass igloo in the Lyngenfjord with Lyngen North (about 1h30-2h from Tromsø, €380-420 a night for 2 people, to be booked well in advance because the igloos are few).
 
 ## Dove abbiamo dormito
@@ -83,12 +83,12 @@ Local cuisine revolves a lot around king crab (kongekrabbe) and dried cod (tørr
 | Item | Approximate price |
 |---|---|
 | Accommodation (central double, per night) | €140-170 |
-| Fjellheisen (round trip) | €43 |
-| Polaria | €35-39 |
-| Polar Museum | €11 |
-| Minibus aurora chase | €100-160 |
+| Fjellheisen (round trip) | €60 |
+| Polaria | €37-42 |
+| Polar Museum | €12 |
+| Minibus aurora chase | €110-210 |
 | Husky sledding | €170-320 |
-| Sami experience with reindeer | €145-260 |
+| Sami experience with reindeer | from about €180 |
 | Whale watching (optional) | €130-260 |
 
 ## Chiusura personale

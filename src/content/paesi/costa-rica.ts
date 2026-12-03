@@ -14,7 +14,7 @@ export const costaRica: Paese = {
     documenti:
       'Passaporto con almeno 90 giorni di validità residua dall\'ingresso (meglio 6 mesi). Nessun visto per turismo fino a 180 giorni per i cittadini italiani. Il biglietto di uscita dal paese è una condizione d\'ingresso e in aeroporto lo controllano sempre: va prenotato prima di imbarcarsi.',
     valuta:
-      'Colón costaricano (CRC), indicativamente 1 € = 600 CRC. Il dollaro USA funziona come valuta parallela ed è accettato quasi ovunque. Le banche cambiano euro ma a tassi penalizzanti: conviene arrivare con dollari o prelevare in loco.',
+      'Colón costaricano (CRC), circa 480 CRC per euro al cambio di dicembre 2026. Il dollaro USA funziona come valuta parallela ed è accettato quasi ovunque. Le banche cambiano euro ma a tassi penalizzanti: conviene arrivare con dollari o prelevare in loco.',
     pagamenti:
       'Le carte si accettano nelle zone turistiche, spesso con commissioni alte. Conviene cambiare solo in banche o uffici autorizzati: nei centri turistici, per strada, girano offerte con tassi "più favorevoli" che finiscono in banconote false. Al ristorante la mancia è già inclusa (10%); per le guide dei tour si considerano 5-10$ a persona, per l\'autista che segue tutto il giro circa 25$ a testa a fine viaggio.',
     connettivita:

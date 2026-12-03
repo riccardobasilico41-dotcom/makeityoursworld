@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-El Tour del Mont Blanc rodea por completo el macizo más alto de los Alpes en unos ciento setenta kilómetros, atravesando Francia, Italia y Suiza. No es técnico, pero las etapas son largas: la limitación que lo estructura todo es la reserva de los refugios, que para el verano hay que hacer en enero-febrero.
+El Tour del Mont Blanc rodea por completo el macizo más alto de los Alpes en unos ciento setenta kilómetros, atravesando Francia, Italia y Suiza. No es técnico, pero las etapas son largas: la limitación que lo estructura todo es la reserva de los refugios, que hay que hacer en cuanto se abre, a mediados de octubre del año anterior (para el verano de 2027, el 15 de octubre de 2026).
 
 ## Scheda pratica
 - **Cuándo ir:** **de mediados de junio a mediados de septiembre, con septiembre como mejor mes**
@@ -18,22 +18,22 @@ El Tour del Mont Blanc rodea por completo el macizo más alto de los Alpes en un
 - **Saco sábana obligatorio** en todos los refugios.
 - **Efectivo** para los refugios sin cobertura.
 - **Tormentas de tarde habituales**: se sale temprano para llegar al refugio antes de primera hora de la tarde.
-- **Del aeropuerto al centro:** se vuela a **Ginebra (GVA)**, a 1h15-1h40 de Chamonix: autobuses directos (FlixBus, AlpyBus, Swiss Tours y otros) unos 15-30 € por persona, que conviene reservar online, con pocas salidas por la tarde-noche · lanzaderas compartidas puerta a puerta unos 40-50 € por persona, traslados privados más de 200 € por vehículo · de Chamonix a Les Houches autobús local o tren Mont-Blanc Express en 10-15 minutos, gratis con la tarjeta de huésped que dan alojamientos y campings · como alternativa **Turín (TRN)** o **Milán Malpensa (MXP)** para quien sale de Courmayeur, a 2-3 horas · el error típico es reservar el último autobús de la noche: con un vuelo retrasado uno se queda en tierra.
+- **Del aeropuerto al centro:** se vuela a **Ginebra (GVA)**, a 1h15-1h40 de Chamonix: autobuses directos (FlixBus, AlpyBus, Swiss Tours y otros) unos 15-30 € por persona, que conviene reservar online, con pocas salidas por la tarde-noche · lanzaderas compartidas puerta a puerta unos 40-50 € por persona, traslados privados más de 200 € por vehículo · de Chamonix a Les Houches autobús local o tren Mont-Blanc Express en 10-15 minutos: con la tarjeta de huésped que dan alojamientos y campings el tren es gratis y el autobús solo tiene descuento · como alternativa **Turín (TRN)** o **Milán Malpensa (MXP)** para quien sale de Courmayeur, a 2-3 horas · el error típico es reservar el último autobús de la noche: con un vuelo retrasado uno se queda en tierra.
 
 ## Itinerario giorno per giorno
 ### Día 1 — Les Houches, salida
-Salimos de **Les Houches**, cerca de Chamonix, hacia Les Contamines-Montjoie. La vuelta mide unos ciento setenta kilómetros y no es técnica, pero las etapas son largas y el ritmo lo marcan dos cosas: los refugios reservados en enero-febrero y las tormentas de la tarde. Cada día salimos temprano, para estar en el refugio antes de primera hora de la tarde.
+Salimos de **Les Houches**, cerca de Chamonix, hacia Les Contamines-Montjoie. La vuelta mide unos ciento setenta kilómetros y no es técnica, pero las etapas son largas y el ritmo lo marcan dos cosas: los refugios reservados con meses de antelación y las tormentas de la tarde. Cada día salimos temprano, para estar en el refugio antes de primera hora de la tarde.
 
 La primera etapa sube al **Col de Voza**, a unos 1.650 metros, y luego baja hacia Bionnassay y el fondo del valle de **Les Contamines**. Quien quiera ahorrarse la primera subida puede tomar el teleférico de Bellevue desde Les Houches; quien tenga piernas y tiempo puede elegir la variante del **Col de Tricot**, más dura, que pasa bajo el glaciar de Bionnassay por el puente colgante. En total son entre dieciséis y veinte kilómetros según la variante, con mucha bajada: el primer día sirve también para saber si la mochila pesa demasiado. *Mejor descubrirlo aquí, donde todavía hay un pueblo con tiendas, que el cuarto día.*
 
 **En la práctica:** a Les Houches se llega desde Chamonix en tren o autobús en pocos minutos · etapa de seis a siete horas, más larga con la variante del Tricot · en Les Contamines hay tiendas y cajeros: conviene llevar efectivo antes de los refugios más aislados.
 
 ### Día 2 — Hacia el Col du Bonhomme
-Con la subida al **Col du Bonhomme** llegaron los primeros grandes panoramas sobre el macizo. Aquí las etapas de 800-900 metros de desnivel son lo normal. Desde Les Contamines se sale temprano por la antigua calzada romana que sube más allá de la iglesia de **Notre-Dame de la Gorge**, y luego entre pastos y pequeños lagos hasta el collado, a unos 2.330 metros. Un poco más arriba está el **Col de la Croix du Bonhomme** con su refugio, el punto más alto del día; desde allí se baja al pueblo de **Les Chapieux**, o se sigue por lo alto pasando por el Col des Fours, más expuesto.
+Con la subida al **Col du Bonhomme** llegaron los primeros grandes panoramas sobre el macizo. Aquí las etapas de 800-900 metros de desnivel son lo normal. Desde Les Contamines se sale temprano por la antigua calzada romana que sube más allá de la iglesia de **Notre-Dame de la Gorge**, pasa por el **Refuge de la Balme**, a unos 1.700 metros, y sigue entre pastos y pequeños lagos hasta el collado, a unos 2.330 metros. Un poco más arriba está el **Col de la Croix du Bonhomme**, el punto más alto del día: el refugio del collado está cerrado por obras desde agosto de 2026 y debería reabrir en 2029; desde allí se baja al pueblo de **Les Chapieux**, o se sigue por lo alto pasando por el Col des Fours, más expuesto.
 
-Es una etapa larga, de unos dieciocho a veintiún kilómetros, y la parte alta es donde el tiempo cambia más rápido. Conviene llegar al Col de la Croix du Bonhomme antes del final de la mañana, hacer la pausa en el refugio y bajar hacia Les Chapieux antes de que se formen las nubes de la tarde. *A principios de verano bajo los collados suelen quedar neveros empinados: con la nieve dura por la mañana hay que ir con cuidado, y quien tenga bastones que los use.*
+Es una etapa larga, de unos dieciocho a veintiún kilómetros, y la parte alta es donde el tiempo cambia más rápido. La pausa se hace en el Refuge de la Balme, donde se llenan las cantimploras: más arriba no hay ningún punto de apoyo hasta Les Chapieux. Conviene llegar al Col de la Croix du Bonhomme antes del final de la mañana y bajar antes de que se formen las nubes de la tarde. *A principios de verano bajo los collados suelen quedar neveros empinados: con la nieve dura por la mañana hay que ir con cuidado, y quien tenga bastones que los use.*
 
-**En la práctica:** más de mil metros de subida, por encima de la media de la vuelta, y siete u ocho horas de marcha · el Col des Fours es mejor evitarlo con niebla o nieve · Les Chapieux es un pueblo diminuto con pocas camas, que hay que reservar con mucha antelación, como los refugios.
+**En la práctica:** más de mil metros de subida, por encima de la media de la vuelta, y siete u ocho horas de marcha · el Col des Fours es mejor evitarlo con niebla o nieve · quien quiera partir la etapa duerme en el Refuge de la Balme, abierto más o menos de mediados de junio a mediados de septiembre y reservable en la web oficial del TMB · Les Chapieux es un pueblo diminuto con pocas camas, que hay que reservar con mucha antelación, como los refugios.
 
 ### Día 3 — Entrada en Italia, Val Veny
 Pasamos a Italia, y la vertiente se abrió sobre prados amplísimos, con la pared del Mont Blanc vista entera a lo lejos. Desde Les Chapieux se remonta el valle hacia la Ville des Glaciers y el refugio des Mottets, y luego una larga serie de zetas lleva al **Col de la Seigne**, a unos 2.520 metros, la frontera con Italia.
@@ -95,13 +95,13 @@ Desde allí se baja a La Flégère y se llega a Chamonix a pie o en teleférico.
 - **GR20 en Córcega:** para quien busque un trekking más duro y técnico, como viaje aparte.
 
 ## Dove abbiamo dormito
-Cada noche en refugio, reservado desde enero-febrero para el verano.
+Cada noche en refugio, reservado con meses de antelación.
 
 ## Dove abbiamo mangiato
 Sopas y polenta en el refugio; en el valle raclette, tartiflette y los quesos saboyanos.
 
 ## Consejos prácticos / errores que no hay que repetir
-- **Reservar los refugios en enero-febrero**, no en mayo.
+- **Reservar los refugios en cuanto se abren las reservas**, a mediados de octubre del año anterior, no en mayo.
 - **Salir temprano cada día** por las tormentas de la tarde.
 - **No subestimar el desnivel**: las etapas de 800-900 metros son lo normal.
 

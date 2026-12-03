@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-There is a Spain that disproves every cliché about Spain: it isn't hot, it rains often, the landscape is green instead of ochre, and the language you hear in the street (Euskera, in the Basque Country) has no proven link to any other living language in the world. This is the North: San Sebastián and Bilbao in the Basque Country, the coast of Cantabria and Asturias, and finally Galicia, where all the Caminos de Santiago end. A coastal road trip of about 550 km, to be driven following more or less the route of the Camino del Norte, the coastal variant of the Camino de Santiago.
+There is a Spain that disproves every cliché about Spain: it isn't hot, it rains often, the landscape is green instead of ochre, and the language you hear in the street (Euskera, in the Basque Country) has no proven link to any other living language in the world. This is the North: San Sebastián and Bilbao in the Basque Country, the coast of Cantabria and Asturias, and finally Galicia, where all the Caminos de Santiago end. A coastal road trip of about 750 km, to be driven following more or less the route of the Camino del Norte, the coastal variant of the Camino de Santiago.
 
 The common thread, besides the Atlantic coast, is food: the Basque pintxo in San Sebastián and Bilbao, Asturian fabada, Galician pulpo á feira. Eight days are not enough to walk the entire Camino del Norte (it is almost 900 km), but they are enough to see its most beautiful spots by car and maybe walk a stretch.
 
@@ -22,7 +22,7 @@ The common thread, besides the Atlantic coast, is food: the Basque pintxo in San
 - **Santiago, the Compostela:** to get the official pilgrimage certificate you must have walked at least the last 100 km (200 by bike), with your credentials stamped along the way.
 - **Car:** essential for this itinerary, which follows the coast for hundreds of km, touching small towns poorly connected by public transport.
 - **Electricity and currency:** euro, standard continental European type C/F sockets.
-- **From the airport to the centre:** on the way out you usually land at **Bilbao (BIO)**: the direct Pesa bus to San Sebastián takes about 1h15 and costs about €14-17, roughly hourly, ticket from the machine or online; the Bizkaibus A3247 reaches central Bilbao in about 20 minutes, about €5 (less with the Barik card); a taxi to San Sebastián costs about €170-190 · closer to San Sebastián are the small airports of **Hondarribia (EAS)** and **Biarritz (BIQ)** · on the way back from **Santiago (SCQ)** the bus to Praza de Galicia and the station takes about 20 minutes, about €1, a taxi about €23 at a fixed fare · the typical mistake is a one-way Bilbao-Santiago rental without checking the drop-off fee.
+- **From the airport to the centre:** on the way out you usually land at **Bilbao (BIO)**: the direct Pesa bus to San Sebastián takes about 1h15 and costs about €14-17, roughly hourly, ticket from the machine or online; the Bizkaibus A3247 reaches central Bilbao in about 20 minutes, about €5 (less with the Barik card); a taxi to San Sebastián costs about €170-190 · closer to San Sebastián are the small airports of **Hondarribia (EAS)** and **Biarritz (BIQ)** · on the way back from **Santiago (SCQ)** the bus to Praza de Galicia and the station takes about 35 minutes, about €1, a taxi about €23 at a fixed fare · the typical mistake is a one-way Bilbao-Santiago rental without checking the drop-off fee.
 
 ## Itinerario giorno per giorno
 
@@ -68,7 +68,7 @@ The Altamira museum is a couple of kilometres from the village. The Neocueva rep
 **In practice:** Altamira museum and Neocueva closed on Mondays, entry about €3, free for some categories · Santillana is car-free in the center, parking at the entrance to the village · in Santander, sleep near El Sardinero or in the center.
 
 ### Day 6 — Cantabria and Asturias: the Costa Verde
-We continued along the Asturian **Costa Verde**, among cliffs, beaches and small fishing harbours. Leave Santander early and follow the Cantabrian motorway, turning off toward the sea when you like: **Comillas**, with Gaudí's Capricho, and **San Vicente de la Barquera** are short stops along the way. In Asturias the first stop is **Llanes**, with its medieval center on the sea.
+We continued along the coast of Cantabria and then the Asturian **Costa Verde**, among cliffs, beaches and small fishing harbours. Leave Santander early and follow the Cantabrian motorway, turning off toward the sea when you like: **Comillas**, with Gaudí's Capricho, and **San Vicente de la Barquera**, both still in Cantabria, are short stops along the way. Once over the border, in Asturias the first stop is **Llanes**, with its medieval center on the sea.
 
 In Llanes you walk the **Paseo de San Pedro**, the grassy clifftop path, and go down to the harbour to see the **Cubos de la Memoria**, the breakwater blocks painted by Agustín Ibarrola. Then on to **Gijón**, the largest city in Asturias: the fishermen's quarter of **Cimadevilla** on the headland, Chillida's sculpture *Elogio del Horizonte* at the top and the long San Lorenzo beach. The evening is for cider poured from a height in the sidrerías. Those who want to add a mountain detour can stop at the **Picos de Europa**. *The road to the Covadonga lakes, in the Picos, is closed to private cars at peak times and you go up by shuttle bus.*
 

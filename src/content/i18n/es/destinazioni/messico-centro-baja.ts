@@ -142,7 +142,7 @@ export const destinazioniMessicoCentroBaja: Destinazione[] = [
         "come": "Autobús Autobuses Teotihuacán desde la Terminal del Norte, alrededor de una hora, o tour; entrada INAH.",
         "quando": "A la apertura de las 8, antes del calor y de los grupos; el domingo está lleno.",
         "tempo": "Media jornada",
-        "costo": "210 MXN para extranjeros, unos 10 € (2026). Según noticias de agosto de 2026 la Pirámide de la Luna está cerrada hasta nuevo aviso: preguntar en taquilla.",
+        "costo": "210 MXN para extranjeros, unos 10 € (2026). No se sube a las pirámides: la del Sol está cerrada al ascenso desde hace años, la de la Luna desde abril de 2026, hasta nuevo aviso. Preguntar en taquilla.",
         "orari": "Todos los días 8-17, último acceso a las 16.30.",
         "lat": 19.693,
         "lng": -98.844,

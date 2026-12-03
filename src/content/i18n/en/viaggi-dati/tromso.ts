@@ -77,10 +77,10 @@ export const tromsoMeta: TripMeta = {
   budget: [
     { etichetta: 'Flights', valore: undefined },
     { etichetta: 'Accommodation (central double, approximate)', valore: '€140-170/night' },
-    { etichetta: 'Fjellheisen + Polaria + Polar Museum', valore: '€90-95 per person' },
-    { etichetta: 'Minibus aurora chase', valore: '€100-160 per person' },
+    { etichetta: 'Fjellheisen + Polaria + Polar Museum', valore: '€110-115 per person' },
+    { etichetta: 'Minibus aurora chase', valore: '€110-210 per person' },
     { etichetta: 'Husky sledding', valore: '€170-320 per person' },
-    { etichetta: 'Sami experience with reindeer', valore: '€145-260 per person' },
+    { etichetta: 'Sami experience with reindeer', valore: 'from about €180 per person' },
     { etichetta: 'Food', valore: undefined },
     { etichetta: 'Total', valore: undefined },
   ],

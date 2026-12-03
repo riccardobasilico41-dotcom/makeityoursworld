@@ -119,7 +119,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Bus o taxi hacia la zona sur de La Paz.",
         "quando": "Mañana, con mejor luz.",
         "tempo": "1-2 horas",
-        "costo": "Unos 15 bolivianos (unos 2 €)",
+        "costo": "Unos 15 bolivianos (alrededor de 1 €)",
         "lat": -16.56762,
         "lng": -68.09379,
         "consiglio": "A esta altura hasta un paseo corto cansa: ve despacio."
@@ -320,7 +320,7 @@ export const destinazioniBolivia: Destinazione[] = [
     comeSpostarsi: "Solo en 4x4 con conductor, en el marco del tour organizado: no es una zona para recorrer por cuenta propia.",
     periodoMigliore:
       "Dos estaciones, dos experiencias distintas. De mayo a octubre el salar está seco y es transitable por completo, con cielos limpios y noches gélidas. De enero a marzo una lámina de agua lo transforma en el espejo gigante de las fotografías más famosas, pero algunas zonas, Isla Incahuasi incluida, pueden volverse inaccesibles.",
-    costi: "Tour compartido de 3 días unos 200-350 dólares por persona según la agencia y la categoría, con alojamiento y comidas. Aparte, en efectivo: reserva Eduardo Avaroa unos 150 bolivianos (unos 20 €), Isla Incahuasi unos 30 bolivianos (unos 4 €), termas de Polques pocos bolivianos, baños de pago a lo largo del camino. En Uyuni un día cuesta poco: presupuesto bajo unos 20-30 € (albergue y comidas sencillas), medio 50-80 € (hotel de sal o en el pueblo).",
+    costi: "Tour compartido de 3 días unos 200-350 dólares por persona según la agencia y la categoría, con alojamiento y comidas. Aparte, en efectivo: reserva Eduardo Avaroa unos 150 bolivianos (unos 12 €), Isla Incahuasi unos 30 bolivianos (unos 2 €), termas de Polques pocos bolivianos, baños de pago a lo largo del camino. En Uyuni un día cuesta poco: presupuesto bajo unos 20-30 € (albergue y comidas sencillas), medio 50-80 € (hotel de sal o en el pueblo).",
     erroriDaEvitare: [
       "Elegir el operador solo por el precio: los vehículos y el mantenimiento marcan una diferencia real en pistas aisladas a 4.500 metros, donde una avería es un problema serio",
       "Ir de enero a marzo esperando verlo todo: con el agua el efecto espejo es espectacular pero varias paradas se pierden",
@@ -347,7 +347,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Parada del tour en 4x4 desde el salar, con un breve sendero de subida.",
         "quando": "Temporada seca; en la temporada de lluvias puede ser difícil de alcanzar.",
         "tempo": "1-2 horas",
-        "costo": "Unos 30 bolivianos (unos 4 €), en efectivo",
+        "costo": "Unos 30 bolivianos (unos 2 €), en efectivo",
         "lat": -20.24278,
         "lng": -67.62528,
         "consiglio": "El sendero da la mejor vista del salar desde un punto elevado."
@@ -582,7 +582,7 @@ export const destinazioniBolivia: Destinazione[] = [
     comeArrivare: "Bus desde Puno (Perú) con paso por la frontera de Kasani, unas 3-4 horas en total: el paso cierra por la noche, la aduana para a mediodía y para entrar en Bolivia hoy hace falta un prerregistro en línea. Desde La Paz unas 3,5-4 horas en bus turístico o minibús, con la travesía del estrecho de Tiquina: el vehículo cruza en una balsa de madera y los pasajeros cruzan aparte en una lancha, pagando pocos bolivianos. En Copacabana hay pocos cajeros: mejor llegar con efectivo.",
     comeSpostarsi: "Barcas colectivas desde Copacabana a la Isla del Sol; en la isla no hay vehículos: se camina, siempre cuesta arriba.",
     periodoMigliore: "mayo-octubre por el sol; a 3.800 metros las noches son frías todo el año",
-    costi: "Presupuesto bajo unos 15-25 € al día (albergue o habitación sencilla, trucha en el malecón, lanchas colectivas); medio unos 35-60 € (hotel con vista al lago en Copacabana, comidas en restaurante, un guía en Tiwanaku); alto desde 90 € (hotel mejor, lancha privada a la Isla del Sol y la Isla de la Luna, coche con conductor desde La Paz). En efectivo: boleto único de Tiwanaku unos 100 bolivianos (unos 13 €) para extranjeros, con sitios y museos; lancha de Tiquina pocos bolivianos; pequeños peajes de las comunidades en la Isla del Sol.",
+    costi: "Presupuesto bajo unos 15-25 € al día (albergue o habitación sencilla, trucha en el malecón, lanchas colectivas); medio unos 35-60 € (hotel con vista al lago en Copacabana, comidas en restaurante, un guía en Tiwanaku); alto desde 90 € (hotel mejor, lancha privada a la Isla del Sol y la Isla de la Luna, coche con conductor desde La Paz). En efectivo: boleto único de Tiwanaku unos 100 bolivianos (unos 8 €) para extranjeros, con sitios y museos; lancha de Tiquina pocos bolivianos; pequeños peajes de las comunidades en la Isla del Sol.",
     erroriDaEvitare: [
       "Programar la Isla del Sol en el día desde Copacabana: los horarios de las barcas dejan pocas horas útiles y se pierde la mejor parte",
       "Dar por hecho el acceso a toda la isla: las tensiones entre comunidades han limitado a ratos el paso hacia la parte norte, así que conviene preguntar en el lugar",
@@ -698,7 +698,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Con tour o taxi desde la carretera a La Paz. Se recorre a pie; se recomienda guía.",
         "quando": "Por la mañana.",
         "tempo": "2-3 horas",
-        "costo": "Boleto único unos 100 bolivianos (unos 13 €) para extranjeros, con Kalasasaya, Puma Punku y los museos",
+        "costo": "Boleto único unos 100 bolivianos (unos 8 €) para extranjeros, con Kalasasaya, Puma Punku y los museos",
         "url": "https://tiwanaku.gob.bo/",
         "lat": -16.5547893,
         "lng": -68.6734268,
@@ -914,7 +914,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Unos 25 minutos desde el centro en bus turístico o taxi.",
         "quando": "Mañana.",
         "tempo": "2 horas",
-        "costo": "Unos 30 bolivianos (unos 4 €) con el guía",
+        "costo": "Unos 30 bolivianos (unos 2 €) con el guía",
         "lat": -19.00046,
         "lng": -65.23743,
         "consiglio": "Lleva calzado cómodo y un sombrero: la visita es al aire libre."
@@ -995,7 +995,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "A pie desde el centro de Potosí.",
         "quando": "Mañana.",
         "tempo": "1-2 horas",
-        "costo": "Unos 40 bolivianos (unos 5 €), solo con guía",
+        "costo": "Unos 40 bolivianos (unos 3 €), solo con guía",
         "orari": "Visitas por turnos guiados; desde 2026 el edificio está en obras de restauración: comprueba los turnos antes",
         "lat": -19.58824,
         "lng": -65.75415,
@@ -1209,10 +1209,10 @@ export const destinazioniBolivia: Destinazione[] = [
     ],
     doveDormire: 'Rurrenabaque como base; durante los tours se duerme en lodges junto al río, básicos pero con mosquiteras.',
     doveMangiare: 'Comidas incluidas en los tours.',
-    comeArrivare: "Vuelo de La Paz a Rurrenabaque, unos 45 minutos en aviones pequeños: hoy la ruta la vuela sobre todo EcoJet, con pocos vuelos a la semana, y las cancelaciones por el tiempo son frecuentes también fuera de la estación de lluvias, porque basta la nubosidad baja para impedir el aterrizaje. El aeropuerto está a pocos minutos del pueblo en taxi o motocarro. La alternativa es un bus de 18-20 horas por una carretera de montaña exigente. Para las pampas se sigue con unas 3 horas de pista de tierra hasta Santa Rosa del Yacuma, y luego en barca.",
+    comeArrivare: "Vuelo de La Paz a Rurrenabaque, unos 45 minutos en aviones pequeños: en 2026 la ruta la vuela solo EcoJet, con pocos vuelos a la semana, y las cancelaciones por el tiempo son frecuentes también fuera de la estación de lluvias, porque basta la nubosidad baja para impedir el aterrizaje. El aeropuerto está a pocos minutos del pueblo en taxi o motocarro. La alternativa es un bus de 18-20 horas por una carretera de montaña exigente. Para las pampas se sigue con unas 3 horas de pista de tierra hasta Santa Rosa del Yacuma, y luego en barca.",
     comeSpostarsi: 'Solo en barca y a pie, en el marco de los tours organizados.',
     periodoMigliore: "mayo-octubre, estación seca: menos mosquitos, carreteras y pistas transitables y fauna concentrada junto a los ríos",
-    costi: "Presupuesto bajo unos 30-45 € al día (albergue en Rurrenabaque y tour de pampas económico, unos 100-200 $ por 3 días todo incluido); medio unos 50-90 € (operador con buenas reseñas sobre el trato a los animales, tour en el Madidi de 3-4 días a 150-300 $); alto desde 120 € al día (lodges comunitarios en el corazón del Madidi, vuelos desde La Paz). Aparte, en efectivo: entrada al área protegida de las pampas unos 150 bolivianos (unos 20 €), a menudo no incluida en el precio del tour.",
+    costi: "Presupuesto bajo unos 30-45 € al día (albergue en Rurrenabaque y tour de pampas económico, unos 100-200 $ por 3 días todo incluido); medio unos 50-90 € (operador con buenas reseñas sobre el trato a los animales, tour en el Madidi de 3-4 días a 150-300 $); alto desde 120 € al día (lodges comunitarios en el corazón del Madidi, vuelos desde La Paz). Aparte, en efectivo: entrada al área protegida de las pampas unos 150 bolivianos (unos 12 €), a menudo no incluida en el precio del tour.",
     erroriDaEvitare: [
       "Contar con el vuelo de regreso sin margen: los vuelos a Rurrenabaque se cancelan a menudo por el tiempo, y la alternativa es un autobús de casi veinte horas",
       "Elegir el operador más barato sin informarse: en las pampas algunas prácticas con caimanes y anacondas son dañinas para los animales",
@@ -1227,7 +1227,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Tour organizado de 3 días desde Rurrenabaque: unas 3 horas de pista de tierra hasta Santa Rosa del Yacuma, luego barca por el río y noches en lodge.",
         "quando": "En la temporada seca. Las mejores salidas son a primera hora de la mañana y a última de la tarde.",
         "tempo": "3 días, 2 noches",
-        "costo": "Tour todo incluido: el precio cambia entre agencias, compara varias en Rurrenabaque. La entrada al área protegida, unos 150 bolivianos (unos 20 €) en efectivo, suele ir aparte",
+        "costo": "Tour todo incluido: el precio cambia entre agencias, compara varias en Rurrenabaque. La entrada al área protegida, unos 150 bolivianos (unos 12 €) en efectivo, suele ir aparte",
         "consiglio": "Rick vio más animales con menos esfuerzo que en cualquier otro sitio. Si el guía saca caimanes del agua o busca anacondas para que las toquen, di que no."
       },
       {
@@ -1255,7 +1255,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Unas 3 horas de pista de tierra desde Rurrenabaque, con el transporte del tour.",
         "quando": "El primer y el último día del tour de las pampas.",
         "tempo": "Una parada breve",
-        "costo": "Entrada a las pampas unos 150 bolivianos (unos 20 €), en efectivo",
+        "costo": "Entrada a las pampas unos 150 bolivianos (unos 12 €), en efectivo",
         "lat": -14.079683,
         "lng": -66.7924102,
         "consiglio": "Ten preparados bolivianos en efectivo: la entrada a menudo no está incluida en el precio del tour."

@@ -46,7 +46,7 @@ Quien está en un dominio cercano puede pasar el día en **Chamonix**: la subida
 
 La **Vallée Blanche** sale de aquí y es un descenso fuera de pista de unos veinte kilómetros por glaciares, para esquiadores seguros en pistas negras y con un guía de alta montaña, que lleva cuerda y material y conoce las grietas. Se baja hacia el Mer de Glace y se vuelve con el tren del Montenvers, o esquiando hasta el pueblo si la nieve lo permite.
 
-**En la práctica:** la Aiguille du Midi cuesta unos 83 € ida y vuelta: mejor reservar la hora de subida online · la Vallée Blanche se reserva con una compañía de guías de Chamonix, con días de margen por si hace mal tiempo · quien no esquía puede bajar al Mer de Glace con el tren del Montenvers.
+**En la práctica:** la Aiguille du Midi cuesta unos 83 € ida y vuelta: mejor reservar la hora de subida online · cada año el teleférico cierra por mantenimiento de principios de noviembre a mediados de diciembre (en 2026 hasta el 18 de diciembre) · la Vallée Blanche se reserva con una compañía de guías de Chamonix, con días de margen por si hace mal tiempo · quien no esquía puede bajar al Mer de Glace con el tren del Montenvers.
 
 ### Día 5 — Esquí libre
 Volvimos al dominio. Para quien quiera salirse de la pista batida, hay media jornada de esquí de montaña o de raquetas en un valle lateral. La mañana se esquía en pista y la tarde se dedica a la salida: las escuelas de esquí y las oficinas de guías organizan medias jornadas de **esquí de montaña** con material de alquiler, y paseos con raquetas por bosques y pastos cerca de las estaciones, aptos también para quien no esquía.

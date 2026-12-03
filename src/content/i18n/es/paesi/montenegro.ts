@@ -21,11 +21,11 @@ export const montenegro: Paese = {
     connettivita:
       'El roaming europeo a tarifa nacional no se aplica: con las SIM de la UE los datos pueden costar mucho. SIM turísticas One, Crnogorski Telekom y m:tel en el aeropuerto y en los quioscos, o eSIM. Buena cobertura en la costa y en las ciudades, escasa en algunas zonas del Durmitor y en el cañón del Tara.',
     salute:
-      'Ninguna vacuna requerida. La tarjeta sanitaria europea no es válida; algunos países (Italia, por ejemplo) tienen un convenio sanitario bilateral, pero conviene en cualquier caso un seguro de viaje. Garrapatas en los prados de montaña; sol fuerte en verano.',
+      'Ninguna vacuna requerida. La tarjeta sanitaria europea no es válida y la atención se paga a menudo en efectivo: conviene un seguro con gastos médicos y repatriación. Garrapatas en los prados de montaña; sol fuerte en verano.',
     sicurezza:
       'País seguro para los turistas. Pequeños hurtos en las localidades concurridas de la costa en verano; el riesgo principal es conducir por carreteras de montaña estrechas, con adelantamientos arriesgados y altas velocidades de los locales.',
     trasportiInterni:
-      'Coche de alquiler desde Tivat o Podgorica (30-60 € al día en verano), con las luces encendidas de día, límite de alcohol de 0,3 g/l y controles frecuentes. Para salir del país hacen falta autorización escrita de la empresa de alquiler y carta verde. Ferri Kamenari-Lepetane en la bahía, unos 5 € por el coche, de día y de noche. Autobuses entre las ciudades principales, tren Bar-Podgorica-norte. Ferris nocturnos Bari-Bar desde Italia en algunas temporadas.',
+      'Coche de alquiler desde Tivat o Podgorica (30-60 € al día en verano), con las luces encendidas de día, límite de alcohol de 0,3 g/l y controles frecuentes. Para salir del país hacen falta autorización escrita de la empresa de alquiler y carta verde. Ferri Kamenari-Lepetane en la bahía, unos 5 € por el coche, de día y de noche. Autobuses entre las ciudades principales, tren Bar-Podgorica-norte. El ferri Bari-Bar desde Italia en los últimos años solo ha navegado en verano, y en el verano de 2026 no hubo conexiones directas: con coche propio se pasa por Durrës, en Albania, o por Croacia.',
     costoVita:
       'Más económico que Croacia e Italia, pero con precios altos en la costa en julio-agosto. Una comida en una konoba 15-30 €, una doble 40-150 € según la gama.',
     lingua:
@@ -40,7 +40,7 @@ export const montenegro: Paese = {
       'Policía 122, ambulancia 124, bomberos 123, número único europeo 112. Las embajadas están en Podgorica: localiza antes de salir la de tu país.',
     primaDiPartire: {
       documento: 'Ciudadanos UE: mejor pasaporte; con DNI la estancia puede limitarse a 30 días. Reino Unido y EE. UU.: pasaporte de menos de 10 años y válido 3 meses tras la salida.',
-      visto: 'Sin visado hasta 90 días; no es UE ni Schengen. Registro en 24 horas: en el hotel lo hacen ellos, en casas particulares tú. Reino Unido: 90 días cada 180.',
+      visto: 'Sin visado hasta 90 días; no es UE ni Schengen. Registro: en el hotel lo hacen ellos; en casas particulares te toca a ti, en 24 horas según el gobierno británico (48 según la Farnesina italiana): mejor hacerlo al llegar. Reino Unido: 90 días cada 180.',
       vaccini: 'Ninguna obligatoria. Recomendadas: vacunas de rutina al día (sarampión incluido), hepatitis A y B.',
       sim: 'Sin roaming de la UE: con tu SIM los datos pueden salir caros. Al llegar se compran SIM de prepago locales, también con ofertas turísticas de pocos días.',
       pagamenti: 'Euro. Tarjetas aceptadas en casi todos los hoteles, restaurantes, bares, gasolineras y supermercados; cajeros en todas las ciudades.',

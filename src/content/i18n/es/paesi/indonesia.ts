@@ -15,8 +15,8 @@ export const indonesia: Paese = {
     "cambia mucho de una isla a otra: va desde el presupuesto contenido de Sumatra y Flores hasta los costes más altos de Raja Ampat, por la logística y el permiso obligatorio",
   scheda: {
     documenti:
-      "Pasaporte con al menos 6 meses de validez restante y en buen estado. Para turismo hace falta el visado a la llegada: se puede obtener en el aeropuerto al llegar o, mejor, solicitar online el e-VOA en evisa.imigrasi.go.id al menos una semana antes. Cuesta unos 500.000 IDR (unos 35 €) y da derecho al autogate. Desde octubre de 2025 es obligatoria también la All Indonesia Arrival Card, un formulario electrónico que se rellena antes de la llegada.",
-    valuta: "Rupia indonesia (IDR), orientativamente 1 € = 17.000-18.000 IDR. Se manejan cifras con muchos ceros: cuidado con no confundir los billetes de 10.000 y de 100.000.",
+      "Pasaporte con al menos 6 meses de validez restante y en buen estado. Para turismo hace falta el visado a la llegada: se puede obtener en el aeropuerto al llegar o, mejor, solicitar online el e-VOA en evisa.imigrasi.go.id al menos una semana antes. Cuesta unos 500.000 IDR (unos 25 €) y da derecho al autogate. Desde octubre de 2025 es obligatoria también la All Indonesia Arrival Card, un formulario electrónico que se rellena antes de la llegada.",
+    valuta: "Rupia indonesia (IDR), unos 20.000 IDR por 1 € al cambio de diciembre de 2026. Se manejan cifras con muchos ceros: cuidado con no confundir los billetes de 10.000 y de 100.000.",
     pagamenti:
       "Se aceptan tarjetas en Bali, en las grandes ciudades de Java y en los resorts; fuera de ahí hace falta efectivo. Los cajeros están extendidos en Bali y Java, y son raros o inexistentes en Raja Ampat, en el interior de Flores y en las islas menores: conviene llegar ya aprovisionado.",
     connettivita:

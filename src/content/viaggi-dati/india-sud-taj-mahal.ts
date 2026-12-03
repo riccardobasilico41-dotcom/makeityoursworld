@@ -6,8 +6,10 @@ import type { TripMeta } from '@/lib/types'
 // `titoloGiorno` deve combaciare esattamente con le intestazioni
 // "### Giorno N — ..." del markdown.
 //
-// NON è un viaggio fatto da Rick: proposta costruita sulla ricerca, in voce di
-// guida, senza ricordi. Pernottamenti 'consigliato' (zone suggerite). Prima
+// Viaggio fatto da Rick (confermato il 6/11/2026 e di nuovo a dicembre 2026):
+// luoghi visitati da lui, rimessi in fila in un percorso pratico. Le giornate
+// sono in voce di guida, senza ricordi in prima persona finché non li dà lui.
+// Pernottamenti 'consigliato' (zone suggerite, non hotel usati). Prima
 // Delhi e Agra (giorni 1-4), poi il Sud, Hampi compreso (giorni 15-16), con
 // rientro da Bangalore. Lo slug resta 'india-sud-taj-mahal' per non rompere
 // gli indirizzi esistenti.

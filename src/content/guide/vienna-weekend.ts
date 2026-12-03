@@ -186,7 +186,7 @@ export const guidaViennaWeekend: Guida = {
           telefono: '+43 1 811 13-0',
           web: 'schoenbrunn.at',
           gps: [48.18452, 16.31187],
-          nota: "I vecchi «Tour Imperiale» e «Grand Tour» citati nel viaggio non si chiamano più così e il prezzo di base non è più 26 €. Dal 6 novembre 2026 al 6 gennaio 2027, dalle 16:30, c'è il percorso luminoso Imperial Lights (da 24 €).",
+          nota: "Dal 6 novembre 2026 al 6 gennaio 2027, dalle 16:30, c'è il percorso luminoso Imperial Lights (da 24 €).",
           fonti: ['schoenbrunn', 'schoenbrunn-orari', 'osm'],
         },
         {
@@ -513,10 +513,10 @@ export const guidaViennaWeekend: Guida = {
     { titolo: 'Giro dei caffè storici viennesi', path: '/esperienze/austria/vienna-giro-caffe-storici' },
   ],
   nonVerificato: [
-    "Prezzi dei posti in piedi all'Opera senza BT-Card (13-18 € secondo una pianta 2025/26 non consultata direttamente) e la vendita in biglietteria 80 minuti prima dello spettacolo",
+    "Prezzi dei posti in piedi all'Opera senza BT-Card: 13-18 € nel viaggio e nella scheda del sito, non letti sul sito della Staatsoper",
     'Riapertura della Collezione d\'argenteria della Hofburg e data di riapertura di Café Central',
     'Prezzo 2026 della terrazza della Gloriette (chiusa da novembre a marzo)',
-    'Prezzo del biglietto ÖBB aeroporto-città e della S7 durante i lavori',
+    'Prezzo del biglietto ÖBB aeroporto-città (circa 5 € nel viaggio) durante i lavori sulla S7',
     'Orari al pubblico della sezione consolare dell\'Ambasciata',
     'Tariffe Wiener Linien dal 1° gennaio 2027 (lette da estratti dell\'annuncio)',
     'Orari invernali completi della Riesenrad (il sito ufficiale e wien.info non concordano)',

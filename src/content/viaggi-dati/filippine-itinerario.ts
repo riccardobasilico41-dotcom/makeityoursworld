@@ -13,7 +13,7 @@ export const filippineItinerarioMeta: TripMeta = {
   ritmo:
     'Medio: quasi ogni giorno una barca o uno snorkeling, con cinque giornate di trasferimento tra isole (voli, traghetti, van) e un giorno impegnativo di canyoning; i giorni a Siargao sono i più lenti.',
   trasporti:
-    'In autonomia: quattro voli interni (Manila-Puerto Princesa, Busuanga-Cebu, Bohol o Cebu-Siargao, Siargao-Manila o Cebu), van Puerto Princesa-El Nido, traghetto veloce El Nido-Coron, OceanJet Cebu-Bohol, bangka per l\'island hopping, tricycle e scooter sulle isole.',
+    'In autonomia: quattro voli interni (Manila-Puerto Princesa, Busuanga-Cebu, Bohol o Cebu-Siargao, Siargao-Cebu o Clark), van Puerto Princesa-El Nido, traghetto veloce El Nido-Coron, OceanJet Cebu-Bohol, bangka per l\'island hopping, tricycle e scooter sulle isole.',
   stile: ['mare', 'island hopping', 'snorkeling', 'immersioni', 'surf'],
   adattoA: [
     'chi ama stare in acqua ogni giorno',
@@ -66,7 +66,7 @@ export const filippineItinerarioMeta: TripMeta = {
     { titoloGiorno: 'Giorno 15 — Siargao: Naked, Daku e Guyam', pernottamento: 'Siargao, General Luna', statoPernottamento: 'consigliato', intensita: 'leggero', costiNoti: 'island hopping 1.500-2.000 PHP', destinazioneSlug: 'siargao', immagine: '/images/filippine/siargao-isola-guyam.jpg', imageAlt: 'L\'isolotto di Guyam a Siargao, un ciuffo di palme da cocco su un anello di sabbia bianca, visto dalla prua di una bangka' },
     { titoloGiorno: 'Giorno 16 — Siargao: la laguna di Sugba e Magpupungko', pernottamento: 'Siargao, General Luna', statoPernottamento: 'consigliato', intensita: 'medio', costiNoti: 'barca per Sugba 1.600-2.500 PHP a barca', destinazioneSlug: 'siargao', immagine: '/images/viaggi/filippine-itinerario/giorno-16-siargao.jpg', imageAlt: 'La spiaggia di Magpupungko a Siargao con la piattaforma di roccia scoperta dalla bassa marea' },
     { titoloGiorno: 'Giorno 17 — Siargao: surf e ultimo giorno di mare', pernottamento: 'Siargao, General Luna', statoPernottamento: 'consigliato', intensita: 'leggero', costiNoti: 'lezione di surf 500-1.000 PHP l\'ora', destinazioneSlug: 'siargao', immagine: '/images/viaggi/filippine-itinerario/giorno-17-siargao.jpg', imageAlt: 'La passerella e la torre di legno sul reef di Cloud 9, lo spot di surf di Siargao' },
-    { titoloGiorno: 'Giorno 18 — Rientro da Siargao', tratta: 'Siargao → Manila o Cebu → Italia', intensita: 'leggero', destinazioneSlug: 'siargao', immagine: '/images/viaggi/filippine-itinerario/giorno-17-siargao.jpg', imageAlt: 'La passerella e la torre di legno sul reef di Cloud 9, lo spot di surf di Siargao' },
+    { titoloGiorno: 'Giorno 18 — Rientro da Siargao', tratta: 'Siargao → Cebu o Clark → Italia (nessun volo diretto per Manila)', intensita: 'leggero', destinazioneSlug: 'siargao', immagine: '/images/viaggi/filippine-itinerario/giorno-17-siargao.jpg', imageAlt: 'La passerella e la torre di legno sul reef di Cloud 9, lo spot di surf di Siargao' },
   ],
   budget: [
     { etichetta: 'Voli intercontinentali', valore: undefined },

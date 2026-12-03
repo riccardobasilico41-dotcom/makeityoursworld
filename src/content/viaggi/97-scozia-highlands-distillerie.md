@@ -1,4 +1,4 @@
-# Scozia in auto: Edimburgo, Highlands e distillerie in due settimane
+# Scozia in auto: Edimburgo, Highlands e distillerie in 12 giorni
 
 **Stato bozza:** 🟡 in lavorazione (itinerario costruito sul viaggio di Rick, fatto a luglio in auto, e completato con la ricerca: informazioni pratiche, orari e prezzi delle distillerie verificati a novembre 2026; foto di repertorio da Wikimedia Commons)
 **Periodo del viaggio:** luglio
@@ -15,7 +15,7 @@ Il giro parte da **Edimburgo**, passa per **Glasgow** e il **Loch Lomond**, scen
 
 Il meteo è imprevedibile: sole, pioggia e vento possono arrivare nella stessa ora. Conviene tenere la giacca impermeabile in macchina anche ad agosto, e non costruire le giornate su un solo panorama.
 
-Chi ha qualche giorno in più può salire fino al nord del nord, sulla **North Coast 500**, la strada che fa il giro dell'estremo nord della Scozia. Io l'ho fatta, ed è mozzafiato. È spiegata più sotto, come variante da 4-5 giorni.
+Chi ha qualche giorno in più può salire fino al nord del nord, sulla **North Coast 500**, la strada che fa il giro dell'estremo nord della Scozia. Io l'ho fatta, ed è bellissima. È spiegata più sotto, come variante da 4-5 giorni.
 
 E una regola vale per tutto il viaggio, distillerie comprese. In Scozia il limite di alcol alla guida è più basso che in Inghilterra, ma il mio consiglio è più semplice ancora: **tolleranza zero**. Chi guida non beve, nemmeno l'assaggio.
 
@@ -129,7 +129,7 @@ Le distillerie le ho fatte, ed è una parte del viaggio da non saltare. In Scozi
 
 **Le famose**
 - **Oban** (Oban, giorno 4): tour classico di 1 ora da 24 sterline. Aperta tutti i giorni: aprile 10-18, da maggio a settembre 10-19, ottobre 10-18, da novembre a marzo 10-17. Il programma dei tour è in revisione: va ricontrollato.
-- **Talisker** (Carbost, Skye, giorno 8): tour con degustazione di 1 ora da 22 sterline. Da marzo a ottobre 10-17, da novembre a febbraio 10-16:30. Manutenzione dall'11 ottobre al 1° novembre 2026, con alcune esperienze sospese.
+- **Talisker** (Carbost, Skye, giorno 8): tour con degustazione di 1 ora da 22 sterline. Da marzo a ottobre 10-17, da novembre a febbraio 10-16:30. Chiusa il 25 e 26 dicembre e l'1 e 2 gennaio; d'inverno può chiudere all'ultimo per il maltempo.
 - **Glenfiddich**, **The Macallan** e **The Glenlivet** (Speyside, giorno 10): visite su prenotazione dai siti ufficiali, dove vanno controllati prezzi e orari.
 - **Cardhu** (Knockando, Speyside): tour da 18 sterline per «A Nip Round», di 1 ora, e da 23 per il «Flavour Journey», di 1 ora e mezza. Da maggio a settembre 10-18; gennaio e febbraio aperta da giovedì a lunedì. Non ci si arriva con i mezzi pubblici.
 
@@ -150,7 +150,7 @@ Sulla costa sud dell'isola ci sono tre distillerie una vicina all'altra: **Laphr
 - **Laphroaig:** da marzo a ottobre tutti i giorni 9:45-17 (2026). Tour e prezzi sul sito ufficiale.
 
 ## Variante North Coast 500: il nord del nord
-La **North Coast 500** è un anello di 516 miglia, circa 830 km, che parte e arriva a Inverness e fa il giro dell'estremo nord della Scozia. Tutto di fila sarebbero 11-13 ore di guida, ma la maggior parte di chi la fa ci mette 5-7 giorni. Io l'ho fatta: per me è una strada mozzafiato.
+La **North Coast 500** è un anello di 516 miglia, circa 830 km, che parte e arriva a Inverness e fa il giro dell'estremo nord della Scozia. Tutto di fila sarebbero 11-13 ore di guida, ma la maggior parte di chi la fa ci mette 5-7 giorni. Io l'ho fatta: per me è una strada bellissima.
 
 Con 4-5 giorni in più si entra dal lato ovest, partendo da Skye dopo il giorno 8, e si esce a Inverness, dove si riprende l'itinerario dallo Speyside. Le tappe qui sotto sono una proposta:
 - **Giorno A:** da Skye ad **Applecross** sul **Bealach na Bà**, il passo con i tornanti stretti e la vista su Skye, poi le montagne di **Torridon**.
@@ -192,7 +192,7 @@ Io ci sono andato a luglio, ma consiglio anche l'autunno: con il foliage la Scoz
 ## Chiusura personale
 La Scozia l'ho girata in auto, a luglio. La guida a sinistra per me è ok, ma bisogna allenarsi, diciamo, e in campagna ogni tanto le strade sono strette. Glencoe è bellissima, Loch Ness un po' meh; a Oban da Ee-Usk ho mangiato un pesce buonissimo, e a Glenfinnan ci sono andato apposta per il treno di Harry Potter.
 
-Se hai quattro o cinque giorni in più, fai la North Coast 500: è mozzafiato. E alla guida tolleranza zero: chi guida non beve. Io ci sono andato a luglio, ma anche l'autunno, con il foliage, è bellissimo.
+Se hai quattro o cinque giorni in più, fai la North Coast 500: è bellissima. E alla guida tolleranza zero: chi guida non beve. Io ci sono andato a luglio, ma anche l'autunno, con il foliage, è bellissimo.
 
 ## Nota su questa bozza
 **Provenienza e fonti (spostato dalla chiusura, 10/11/2026):** L'itinerario segue il viaggio di Rick, fatto a luglio in auto: Edimburgo, Glasgow di passaggio, Loch Lomond e Glencoe, Oban e le Ebridi, Glenfinnan, Skye, Inverness e Loch Ness, le distillerie, i Cairngorms e la North Coast 500, con la guida a sinistra, il pesce di Ee-Usk e il meteo imprevedibile. Pernottamenti, la variante di Islay e l'ordine delle tappe della North Coast 500 sono proposte costruite sulla ricerca. Le informazioni pratiche vengono da fonti ufficiali: gov.uk (ETA, ingresso, patente, limiti alcol), VisitScotland (guida, strade a una corsia, North Coast 500, meteo), il sito della North Coast 500, la City of Edinburgh Council (tassa di soggiorno), il Castello di Edimburgo, West Coast Railways (Jacobite), CalMac (traghetti per Islay), i siti delle distillerie su malts.com e laphroaig.com, Spirit of Speyside (driver's dram) ed Ee-Usk, verificate a novembre 2026. Tempi di guida indicativi.

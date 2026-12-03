@@ -23,11 +23,11 @@ Fuimos en agosto, que en todas las guías aparece como la temporada equivocada p
 - **Tasa turística de Bali:** 150.000 IDR por persona, que se paga online en la web oficial Love Bali (lovebali.baliprov.go.id).
 - **Vuelos internos:** de Denpasar a Manado se vuela directo, cuando la ruta está activa, o con escala en Makassar. Sorong tiene vuelos directos desde Manado, Makassar y Yakarta. El directo de Garuda entre Sorong y Denpasar es estacional: en 2026 se suspendió desde abril y se reactivó del 25 de octubre hasta marzo de 2027. En los meses sin directo se pasa por Makassar o Yakarta. Las rutas cambian a menudo: revísalas al reservar y deja siempre margen entre un vuelo y otro.
 - **Ferri Sorong-Waisai:** unas 2 horas. La salida de primera hora de la tarde (a las 14) suele haberla todos los días, la de la mañana no siempre. El billete se compra en el puerto, en economy o VIP: horarios y precios se comprueban allí. En Waisai te recoge la barca del homestay.
-- **Permiso de Raja Ampat (PIN):** es obligatorio y se paga en Sorong, en la oficina de turismo, o en el puerto de Waisai; a menudo va incluido en los paquetes de buceo. Guarda el recibo, porque lo controlan en varios puntos. El importe para extranjeros cambió en 2026 y las cifras que se encuentran no coinciden: hay que comprobarlo en el momento.
+- **Tasa del distrito y cuota del parque marino de Raja Ampat:** son dos pagos distintos, ambos obligatorios. La tasa de entrada del distrito cuesta desde 2026 1.000.000 IDR por persona para extranjeros, unos 50 € al cambio de diciembre de 2026, una vez por visita, gratis para menores de 12 años: se paga online en el sistema del distrito o, como plan B, en la ventanilla del puerto de Waisai. La cuota del parque marino va aparte, se compra en kkprajaampat.id y el importe solo aparece durante el pedido. Los dive resorts y los liveaboards a menudo las incluyen: pídelo por escrito. Guarda los recibos, porque los controlan en varios puntos.
 - **Efectivo:** en Raja Ampat no hay cajeros en las islas. Se saca dinero en Sorong o en Waisai, antes de salir hacia las islas.
 - **Husos horarios:** Bali y Célebes están en WITA (UTC+8), Raja Ampat en WIT (UTC+9). Se pierde una hora volando a Sorong.
 - **Salud:** ninguna vacuna obligatoria. Para Raja Ampat y Papúa, pasa por un centro de medicina del viajero antes de salir. Los hospitales en la región de Papúa son pocos: según gov.uk una emergencia grave puede requerir evacuación. Hace falta un seguro que la cubra.
-- **Seguridad:** gov.uk pide prudencia en la región de Papúa, sobre todo en Highland Papua y Central Papua, lejos de Raja Ampat, que está en la provincia de Papúa Suroccidental. Antes de salir consulta las recomendaciones de viaje del Ministerio de Asuntos Exteriores de tu país.
+- **Seguridad:** el Ministerio de Exteriores italiano desaconseja viajar a la región de Papúa por los grupos armados separatistas, sin distinguir entre provincias. gov.uk sitúa los enfrentamientos sobre todo en Highland Papua y Central Papua, lejos de Raja Ampat, que está en la provincia de Papúa Suroccidental. Comprueba que el seguro cubra la zona. Antes de salir consulta las recomendaciones de viaje del Ministerio de Asuntos Exteriores de tu país.
 - **En el mar:** las corrientes de Raja Ampat son fuertes y hay que respetarlas en serio. Algunos puntos se hacen solo a las horas adecuadas, con el guía.
 - **Del aeropuerto al centro:** en **Bali (DPS)** no hay trenes: en el mostrador oficial de taxis de llegadas la tarifa es fija por zona, unos 300.000-500.000 IDR a Ubud (1-1,5 horas), mientras que Grab y Gojek, desde la zona de recogida señalizada, cuestan unos 200.000-300.000 IDR; lo más tranquilo es el conductor que manda el alojamiento · quien ofrece «transport?» nada más salir de la aduana no es oficial, y los cambistas fuera de los bancos suelen engañar · en **Manado (MDC)** el centro está a una media hora y Grab funciona · en **Sorong (SOQ)** el puerto de los ferris a Waisai está a 10-15 minutos en taxi, con el precio pactado antes.
 
@@ -73,7 +73,7 @@ En barco desde el muelle de Manado al **Parque Marino Nacional de Bunaken**. La 
 
 Para bucear conviene comparar operadores, mirando la seguridad, los grupos pequeños y el estado del equipo más que el precio. Quien hace snorkel pide que lo lleven a los tramos de pared más resguardados, porque en medio del canal la corriente puede ser fuerte. Se come en la isla o en el barco y se vuelve a Manado por la tarde. *Al día siguiente hay vuelo: quien bucea debe respetar el intervalo de seguridad entre la última inmersión y el despegue.*
 
-**En la práctica:** barco Manado-Bunaken unos 30-60 minutos · entrada al parque para extranjeros unas 50.000 IDR al día, a menudo incluida en los tours · crema solar reef-safe y camiseta anti-UV · noche en Manado, cerca del aeropuerto.
+**En la práctica:** barco Manado-Bunaken unos 30-60 minutos · entrada al parque para extranjeros unas 150.000 IDR por persona, a menudo incluida en los tours · crema solar reef-safe y camiseta anti-UV · noche en Manado, cerca del aeropuerto.
 
 ### Día 7 — Vuelo a Sorong, ferri a Waisai y Kri
 Vuelo de la mañana de Manado a **Sorong**, luego el ferri de las 14 a **Waisai**, unas 2 horas. El vuelo dura poco menos de hora y media, pero volando al este se pierde una hora por el huso horario. Del aeropuerto al puerto de Sorong hay poco en taxi: se llega con margen, se compran los billetes y se saca dinero por última vez, porque en las islas no hay cajeros. En Waisai se compra el permiso del parque, y la barca del homestay lleva a **Kri**.
@@ -136,7 +136,7 @@ Tres islas en doce días se pueden hacer, pero cada isla merece al menos una sem
 
 ## Consejos prácticos / errores que no repetir
 - **No fijar conexiones ajustadas** entre vuelos internos: rutas y horarios cambian.
-- **Comprar el permiso de Raja Ampat solo en los puntos oficiales** (Sorong o puerto de Waisai) y guardar el recibo.
+- **Pagar la tasa del distrito y la cuota del parque de Raja Ampat solo por los canales oficiales** (online o en la ventanilla del puerto de Waisai) y guardar los recibos.
 - **Sacar dinero en Sorong o Waisai:** en las islas no hay cajeros.
 - **Dormir en los homestays** de Raja Ampat: cuestan menos que los resorts y el dinero llega a las familias.
 - **Contar con el viento** de mayo a septiembre: algún traslado más largo y alguna salida anulada.

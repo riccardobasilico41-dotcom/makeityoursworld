@@ -623,7 +623,7 @@ export const destinazioniPeru: Destinazione[] = [
             nome: "Tren desde Ollantaytambo o Cusco",
             sintesi:
               "La vía clásica: tren PeruRail o IncaRail hasta Aguas Calientes, luego autobús lanzadera hasta la entrada. Las salidas desde Ollantaytambo son más numerosas y más económicas que las de Cusco/Poroy.",
-            costo: "tren 70-500 $ por trayecto según la clase (Expedition/Voyager las económicas, Vistadome panorámico, Hiram Bingham de lujo), más 24 $ de autobús lanzadera I/V y la entrada al sitio (152 soles para extranjeros adultos en los circuitos sin montaña, 2026)",
+            costo: "tren 70-500 $ por trayecto según la clase (Expedition/Voyager las económicas, Vistadome panorámico, Hiram Bingham de lujo), más 24 $ de autobús lanzadera I/V y la entrada al sitio (163 soles para extranjeros adultos en los circuitos sin montaña, 2026)",
             durata: "1 día desde Ollantaytambo, mejor 2 con noche en Aguas Calientes",
             pro: [
               "No requiere preparación física, apto para todos",
@@ -737,7 +737,7 @@ export const destinazioniPeru: Destinazione[] = [
       "De Aguas Calientes a la entrada del sitio: autobús lanzadera Consettur, unos 25 minutos y 24 $ ida y vuelta, o 1 h 30-2 h a pie cuesta arriba. Dentro del sitio se circula solo por el circuito asignado.",
     periodoMigliore:
       "mayo-septiembre por los cielos despejados, pero es también el periodo en el que todo se agota antes. Abril y octubre son un buen compromiso entre clima y afluencia",
-    costi: "Para el día de la visita, sin el tren: presupuesto bajo unos 100-130 € por persona (albergue en Aguas Calientes, entrada, bus lanzadera, menú del día en el mercado); medio 200-300 € (hotel de gama media, tren Expedition o Voyager, guía); alto desde 700 € (tren Vistadome o Hiram Bingham y hotel de lujo). Entrada para extranjeros adultos (2026): 152 soles para los circuitos sin montaña, 200 soles para las rutas con Huayna Picchu, la Montaña Machu Picchu o la Gran Caverna. Desde el 1 de mayo de 2026 se anunció una subida de 11 soles para los extranjeros adultos: comprueba la cifra final al comprar. Hay tres circuitos y diez rutas, con aforo limitado (4.500 entradas al día, 5.600 en temporada alta). El único vendedor oficial es el portal del Ministerio de Cultura, tuboleto.cultura.pe: todo lo demás son revendedores con recargo.",
+    costi: "Para el día de la visita, sin el tren: presupuesto bajo unos 100-130 € por persona (albergue en Aguas Calientes, entrada, bus lanzadera, menú del día en el mercado); medio 200-300 € (hotel de gama media, tren Expedition o Voyager, guía); alto desde 700 € (tren Vistadome o Hiram Bingham y hotel de lujo). Entrada para extranjeros adultos (2026): 163 soles para los circuitos sin montaña, 211 soles para las rutas con Huayna Picchu, la Montaña Machu Picchu o la Gran Caverna. Desde el 1 de mayo de 2026 se anunció una subida de 11 soles para los extranjeros adultos: comprueba la cifra final al comprar. Hay tres circuitos y diez rutas, con aforo limitado (4.500 entradas al día, 5.600 en temporada alta). El único vendedor oficial es el portal del Ministerio de Cultura, tuboleto.cultura.pe: todo lo demás son revendedores con recargo.",
     erroriDaEvitare: [
       "Reservar tarde: para el Huayna Picchu hacen falta 2-3 meses de antelación en cualquier temporada, 3-4 en los meses punta, y las plazas se agotan rápido",
       "Comprar las entradas a revendedores no oficiales a precios inflados en lugar de en tuboleto.cultura.pe",
@@ -753,7 +753,7 @@ export const destinazioniPeru: Destinazione[] = [
         "come": "Se llega a Aguas Calientes en tren o a pie, luego bus o subida a pie. Dentro del sitio el recorrido es obligatorio: el circuito se elige al comprar y no se puede ir libremente. Las normas sobre guía y circuitos están en el portal oficial.",
         "quando": "El primer turno es el más tranquilo y compensa el madrugón. La temporada seca es también la que agota antes las entradas.",
         "tempo": "3-4 horas",
-        "costo": "152 soles para extranjeros adultos en los circuitos sin montaña (2026). Comprueba la tarifa actual en el portal oficial, el único donde comprar",
+        "costo": "163 soles para extranjeros adultos en los circuitos sin montaña (2026). Comprueba la tarifa actual en el portal oficial, el único donde comprar",
         "orari": "Todos los días, entradas con hora cada hora de 6:00 a 15:00. Se puede entrar hasta 30 minutos después de la hora del boleto, 45 del 1 de junio al 15 de octubre y el 30-31 de diciembre",
         "lat": -13.16333,
         "lng": -72.54556,
@@ -766,7 +766,7 @@ export const destinazioniPeru: Destinazione[] = [
         "come": "Entrada aparte con horarios fijos y plazas muy limitadas. La subida parte desde dentro del sitio: tómatela con calma, es empinada.",
         "quando": "Horarios de mañana. Reserva con mucha antelación, sobre todo en temporada alta.",
         "tempo": "2-3 horas",
-        "costo": "200 soles para extranjeros adultos, unos 50 €, ciudadela incluida (Circuito 3, ruta 3-A, 2026)",
+        "costo": "211 soles para extranjeros adultos, unos 56 €, ciudadela incluida (Circuito 3, ruta 3-A, 2026)",
         "orari": "En el control de la montaña se entra a la hora impresa en el boleto, sin tolerancia",
         "lat": -13.1575,
         "lng": -72.54722,
@@ -779,7 +779,7 @@ export const destinazioniPeru: Destinazione[] = [
         "come": "Entrada aparte de cupo limitado, mismas reglas de reserva que Huayna Picchu. La subida parte desde el sitio.",
         "quando": "Franjas horarias por la mañana; reserva con mucha antelación.",
         "tempo": "3-4 horas de subida y bajada",
-        "costo": "200 soles para extranjeros adultos, unos 50 €, ciudadela incluida (Circuito 1, ruta 1-A, 2026)",
+        "costo": "211 soles para extranjeros adultos, unos 56 €, ciudadela incluida (Circuito 1, ruta 1-A, 2026)",
         "orari": "En el control de la montaña se entra a la hora impresa en el boleto, sin tolerancia",
         "lat": -13.17448,
         "lng": -72.54197,
@@ -829,7 +829,7 @@ export const destinazioniPeru: Destinazione[] = [
         "come": "Con la ruta 3-C del Circuito 3, a la venta solo en temporada alta. Sale del mismo control que el Huayna Picchu.",
         "quando": "Mañana, en los primeros horarios.",
         "tempo": "3-4 horas",
-        "costo": "200 soles para extranjeros adultos, unos 50 €, ciudadela incluida (2026)",
+        "costo": "211 soles para extranjeros adultos, unos 56 €, ciudadela incluida (2026)",
         "orari": "En el control se entra a la hora impresa en el boleto, sin tolerancia",
         "url": "https://tuboleto.cultura.pe/",
         "consiglio": "Agua y calzado de trekking: se bajan y se suben cientos de escalones."

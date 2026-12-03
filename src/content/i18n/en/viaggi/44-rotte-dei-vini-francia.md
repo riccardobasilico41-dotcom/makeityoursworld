@@ -52,7 +52,7 @@ We moved on to Champagne, and here everything changes: the big houses have to be
 
 **Reims Cathedral**, where the kings of France were crowned for centuries, is visited in the afternoon: the façade with the **Smiling Angel**, the soaring naves and, in the axial chapel, **Chagall's windows**, all played in blue. Next door is the **Palais du Tau**, the former archbishops' residence, with the coronation treasury. In the evening you eat in the center, around Place Drouet-d'Erlon.
 
-**In practice:** entry to the cathedral is free, the Palais du Tau has a separate ticket · if you travel by car, leave it at the hotel: central Reims is walkable · to sleep, Reims or Épernay, both handy for the houses.
+**In practice:** entry to the cathedral is free, the Palais du Tau is closed for works and is due to reopen on 20 March 2027, with a separate ticket · if you travel by car, leave it at the hotel: central Reims is walkable · to sleep, Reims or Épernay, both handy for the houses.
 
 ### Day 6 — A Champagne crayère
 At one house we went down into the **crayères**, the chalk galleries dug by the Romans, and the tasting came together with an explanation of riddling. In Alsace wine is told through conversation; here you watch a technical process. For a snack, jambon de Reims and pink biscuits. The best-known **crayères** are on the Saint-Nicaise hill, home to houses such as **Pommery**, **Ruinart**, **Taittinger** and **Veuve Clicquot**: the Champagne hillsides, houses and cellars have been a UNESCO World Heritage site since 2015.
@@ -66,7 +66,7 @@ We went to **Épernay**, where the galleries run under the street itself. Here y
 
 Visits are booked on the houses' websites, while the smaller ones often welcome visitors more informally. In the afternoon you drive up through the vines to **Hautvillers**, the village of Dom Pérignon's abbey, with a view over the whole Marne valley. On the way back you can stop at a small grower, who often receives visitors even without a booking. *In the vineyard hills the roads are narrow and poorly signposted: a navigation app helps more than road maps.*
 
-**In practice:** at Moët & Chandon the basic visit costs about €62 and must be booked · the Avenue de Champagne takes an unhurried hour on foot · whoever drives between houses spits at tastings, the others take the train between Reims and Épernay.
+**In practice:** at Moët & Chandon the basic visit (Impériale) costs about €48, the Signature €65 and must be booked · the Avenue de Champagne takes an unhurried hour on foot · whoever drives between houses spits at tastings, the others take the train between Reims and Épernay.
 
 ### Day 8 — Return
 From Reims to Paris it's less than an hour by train. Burgundy is left for the next trip: it's harder and more expensive, with a welcome opposite to the Alsatian one. The last morning is free for whatever was left out: a smaller house, a stroll through the **Boulingrin** covered market in Reims, or a stop at the **Verzenay Lighthouse**, among the vines of the Montagne de Reims, with its wine museum and a wide view over the rows.

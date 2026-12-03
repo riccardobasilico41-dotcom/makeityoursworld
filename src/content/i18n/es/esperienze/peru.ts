@@ -12,7 +12,7 @@ export const esperienzePeru: Esperienza[] = [
     percheFarla: "Es la única forma de ver Machu Picchu desde arriba y entender su trazado: desde dentro de la ciudadela no se percibe la forma del conjunto. Yo lo hice y es preciosísimo, pero hay que reservar con tiempo.",
     durata: "unas 2-3 horas ida y vuelta, además de la visita al sitio",
     periodo: "todo el año, con franjas horarias asignadas; en la estación de lluvias los escalones se vuelven resbaladizos",
-    costo: "el circuito que incluye el Huayna Picchu o la Montaña Machu Picchu cuesta unos 200 soles (54 $ aprox.), frente a los unos 152 soles del circuito básico",
+    costo: "el circuito que incluye el Huayna Picchu o la Montaña Machu Picchu cuesta unos 211 soles (unos 61 $), frente a los unos 163 soles del circuito básico",
     comePrenotare:
       "Solo en el portal oficial del Ministerio de Cultura, tuboleto.cultura.pe. Hay que comprobar la disponibilidad con al menos 2-3 meses de antelación en cualquier temporada y 3-4 meses para los meses punta (junio, julio, agosto): las plazas son poquísimas y se agotan rápido.",
     cosaPortare: "Zapatos con buen agarre, agua, y la conciencia de que algunos tramos son estrechos y expuestos.",
@@ -87,7 +87,7 @@ export const esperienzePeru: Esperienza[] = [
     percheFarla: "Porque es el único momento del recorrido por el lago en el que se sale del circuito turístico de los Uros y se está con quien vive allí: para mí es el recuerdo del lago que más se me quedó grabado.",
     durata: "2 días, 1 noche, saliendo del puerto de Puno",
     periodo: "todo el año; de mayo a septiembre los días son más soleados pero las noches son gélidas",
-    costo: "unos 30-60 $ por persona por el tour de dos días, una de las mejores relaciones calidad-precio de Perú",
+    costo: "unos 65-120 $ por persona por el tour de dos días, según el operador, una de las mejores relaciones calidad-precio de Perú",
     comePrenotare: "A través de las agencias de Puno, incluso el día antes; conviene elegir una que trabaje directamente con las familias de la isla.",
     cosaPortare:
       "Ropa de abrigo para la noche (a 3.800 metros no hay calefacción en las casas), linterna, efectivo en billetes pequeños y, si se quiere, un pequeño regalo útil para la familia anfitriona: más alimentos que recuerdos.",

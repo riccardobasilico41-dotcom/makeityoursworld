@@ -127,7 +127,7 @@ export const capitaliBalticheMeta: TripMeta = {
       pernottamento: 'Tallin, casco antiguo',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: "cuatro torres de las murallas de la ciudad (Kiek in de Kök) 12 €",
+      costiNoti: "cuatro torres de las murallas de la ciudad (Kiek in de Kök incluida) 12 €; museo completo con los pasadizos de los bastiones 16 €",
       destinazioneSlug: 'tallinn',
       immagine: '/images/viaggi/capitali-baltiche/giorno-8-tallinn-mura.jpg',
       imageAlt: "Las murallas medievales de Tallin con las torres Kiek in de Kök y Neitsitorn, vistas desde el parque de abajo",

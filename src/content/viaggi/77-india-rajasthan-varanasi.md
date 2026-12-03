@@ -129,7 +129,7 @@ Il **Forte di Mehrangarh** si visita al mattino, con l'audioguida inclusa nel bi
 
 Il pomeriggio è per i vicoli blu di **Navchokiya** e **Brahmpuri**, tra templi, cortili e scalinate, fino al pozzo a gradini di **Toorji ka Jhalra**, restaurato e circondato da caffè: un buon posto per una pausa all'ombra. *I vicoli blu sono case abitate: si fotografa con discrezione e si chiede prima di ritrarre le persone.* La sera il **Ghanta Ghar**, la torre dell'orologio con il mercato di Sardar intorno, e un makhaniya lassi, il lassi denso e speziato della città.
 
-**In pratica:** Mehrangarh circa 600 rupie con audioguida · Jaswant Thada biglietto a parte · la zipline sulle mura è a pagamento a parte · vicoli a scalinata: niente trolley.
+**In pratica:** Mehrangarh 800 rupie per gli stranieri, audioguida compresa · Jaswant Thada biglietto a parte · la zipline sulle mura è a pagamento a parte · vicoli a scalinata: niente trolley.
 
 ### Giorno 14 — Verso Jaisalmer e la notte nel deserto del Thar
 Il trasferimento verso **Jaisalmer** è il più lungo con l'autista: circa cinque ore in un paesaggio sempre più secco. Il bagaglio grande si lascia in hotel a Jaisalmer, e nel pomeriggio si parte per le dune di **Sam** o di **Khuri**, a 40-50 chilometri, per dormire in un campo tendato. Giro in cammello al tramonto, cena intorno al fuoco con la musica dei Manganiyar, i musicisti del deserto, e una notte sotto un cielo con pochissima luce artificiale.

@@ -21,7 +21,7 @@ export const ungheria: Paese = {
   durataConsigliata:
     '3-4 giorni per Budapest, il lato Buda e il lato Pest, con una giornata dedicata alle terme; non è pensata per essere estesa al resto dell\'Ungheria.',
   budgetIndicativo:
-    'tra le capitali europee più economiche, pur non essendo più "low cost" come un tempo: pasti e trasporti pubblici costano una frazione dell\'Europa occidentale. Le voci fisse sono l\'ingresso alle terme (variabile secondo l\'impianto e il giorno, indicativamente 20-30 €) e, se scelto, il noleggio di telo e ciabatte se non portati da casa.',
+    'tra le capitali europee più economiche, pur non essendo più "low cost" come un tempo: pasti e trasporti pubblici costano una frazione dell\'Europa occidentale. Le voci fisse sono l\'ingresso alle terme (variabile secondo l\'impianto e il giorno: a Széchenyi circa 36-43 € nel 2026) e, se scelto, il noleggio di telo e ciabatte se non portati da casa.',
   stileViaggio: ['città', 'terme', 'vita notturna', 'gastronomia'],
   scheda: {
     documenti:

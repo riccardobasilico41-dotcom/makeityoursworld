@@ -33,7 +33,7 @@ export const destinazioniDanimarca: Destinazione[] = [
     doveMangiare:
       'Torvehallerne, el mercado cubierto cerca de Nørreport, para smørrebrød, pescado y productos locales en versión street food de calidad. Nyhavn es escenográfico, pero los precios son los de la vista: mejor elegir con atención o parar para un café mirando el canal. Para algo más informal e internacional está Reffen, la zona de street food en el paseo marítimo (abierta de primavera a otoño).',
     comeArrivare:
-      "Aeropuerto de Copenhague-Kastrup (CPH), de los mejor conectados del norte de Europa, a unos 20 minutos del centro en metro. Hay vuelos directos desde las principales ciudades italianas. En tren desde Italia no hay una conexión directa cómoda: quien prefiere no volar pasa por Alemania con varios transbordos. Desde el aeropuerto el metro M2, que funciona las 24 horas, llega a Kongens Nytorv en unos 15 minutos y el tren a la estación central en 13; el billete de 3 zonas cuesta unos 30 DKK (unos 4 €), en las máquinas o en la app DOT Billetter. Desde Estocolmo el tren directo SJ tarda 5-5h30; desde Oslo está el ferry nocturno DFDS, de unas 17 horas.",
+      "Aeropuerto de Copenhague-Kastrup (CPH), de los mejor conectados del norte de Europa, a unos 20 minutos del centro en metro. Hay vuelos directos desde las principales ciudades italianas. En tren desde Italia no hay una conexión directa cómoda: quien prefiere no volar pasa por Alemania con varios transbordos. Desde el aeropuerto el metro M2, que funciona las 24 horas, llega a Kongens Nytorv en unos 15 minutos y el tren a la estación central en 13; el billete de 3 zonas cuesta unos 30 DKK (unos 4 €), en las máquinas o en la app Rejsebillet. Desde Estocolmo el tren directo SJ tarda 5-5h30; desde Oslo está el ferry nocturno DFDS, de unas 17 horas.",
     comeSpostarsi:
       'La bici de alquiler, la opción más acorde con la ciudad, luego metro, S-tog (trenes de cercanías) y autobús con billete integrado por zonas. El casco antiguo se recorre bien también a pie.',
     periodoMigliore:
@@ -291,7 +291,7 @@ export const destinazioniDanimarca: Destinazione[] = [
       },
       {
         domanda: "¿Cómo se va del aeropuerto de Kastrup al centro?",
-        risposta: "El metro M2, que funciona las 24 horas, llega a Kongens Nytorv en unos 15 minutos; el tren lleva a la estación central en 13. El billete de 3 zonas cuesta unos 30 DKK, en las máquinas o en la app DOT Billetter."
+        risposta: "El metro M2, que funciona las 24 horas, llega a Kongens Nytorv en unos 15 minutos; el tren lleva a la estación central en 13. El billete de 3 zonas cuesta unos 30 DKK, en las máquinas o en la app Rejsebillet, que desde diciembre de 2025 sustituye a DOT Billetter."
       },
       {
         domanda: "¿El Tivoli abre todo el año?",

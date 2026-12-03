@@ -390,7 +390,7 @@ export const guidaMarocco: Guida = {
     {
       titolo: 'Soldi',
       righe: [
-        { voce: 'Valuta', valore: 'Dirham marocchino (MAD). A metà 2026 1 € valeva circa 10,6-10,7 MAD: 100 MAD sono circa 9,4 €.', fonti: ['eur-mad'] },
+        { voce: 'Valuta', valore: 'Dirham marocchino (MAD). Il 2 dicembre 2026 1 € valeva circa 10,97 MAD: 100 MAD sono circa 9,10 €.', fonti: ['eur-mad'] },
         { voce: 'Regola chiave', valore: 'È vietato uscire dal Marocco con dirham. A fine viaggio si riconvertono solo quelli cambiati prima, mostrando le ricevute: conservale.', fonti: ['vs'] },
         { voce: 'Contanti', valore: 'Indispensabili fuori da Marrakech e Agadir: kasbah, hammam, piccoli ristoranti, mance e guide locali vogliono contanti.' },
         { voce: 'Mance', valore: 'Nel nostro viaggio: 150-200 MAD in tutto per un tour guidato di mezza giornata, 200 MAD alla guida locale di Tamnougalt.' },
@@ -548,7 +548,7 @@ export const guidaMarocco: Guida = {
       { voce: 'Souvenir (turbanti, pashmine)' },
     ],
     nota: 'Le cifre sono quelle annotate nel viaggio, a maggio. Il prezzo del pacchetto con la guida e gli alberghi non è nei miei appunti: quelle righe le riempi tu.',
-    cambio: 'Cambio di riferimento: 1 € ≈ 10,6 MAD (luglio 2026). Per 100 MAD conta circa 9,5 €.',
+    cambio: 'Cambio di riferimento: 1 € ≈ 10,97 MAD (2/12/2026; la BCE non pubblica il dirham). Per 100 MAD conta circa 9,10 €.',
     cambioFonti: ['eur-mad'],
   },
   valigia: [
@@ -671,7 +671,7 @@ export const guidaMarocco: Guida = {
     { id: 'lesblancs', titolo: 'Arrival Guides, Les Blancs (Agadir)', url: 'https://www.arrivalguides.com/en/Travelguide/agadir/dining/les-blancs-113211' },
     { id: 'triskala', titolo: 'Lonely Planet, ristoranti di Essaouira', url: 'https://www.lonelyplanet.com/articles/a-food-lovers-guide-to-essaouiras-best-restaurants' },
     { id: 'ranch', titolo: 'Fodor\'s, Ranch de Diabat', url: 'https://fodors.fodors.com/world/africa-and-middle-east/morocco/the-southern-atlantic-coast/things-to-do/sports-activities/horseback-and-camel-riding-285453860' },
-    { id: 'eur-mad', titolo: 'Clock7, cambio EUR/MAD (13/07/2026)', url: 'https://www.clock7.com/currency/mad-to-eur/' },
+    { id: 'eur-mad', titolo: 'ExchangeRate-API, EUR/MAD al 2/12/2026', url: 'https://open.er-api.com/v6/latest/EUR' },
     { id: 'ora', titolo: 'Morocco World News, ritorno a GMT+1 dopo il Ramadan 2026', url: 'https://www.moroccoworldnews.com/2026/03/282617/reminder-morocco-returns-to-gmt1-on-march-22/' },
     { id: 'ramadan', titolo: 'Timeanddate, inizio del Ramadan in Marocco', url: 'https://timeanddate.com/holidays/morocco/ramadan-begins' },
     { id: 'osm', titolo: 'OpenStreetMap (coordinate, geocoder Photon)', url: 'https://photon.komoot.io' },

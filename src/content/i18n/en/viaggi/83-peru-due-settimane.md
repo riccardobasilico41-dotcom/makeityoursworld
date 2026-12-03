@@ -47,7 +47,7 @@ Morning flight to **Arequipa**, about an hour and a half. The city is built of *
 
 In the evening the **Plaza de Armas** with the cathedral lit up and arcades on the other sides of the square, and for dinner **arequipeña** cooking, different from the rest of Peru: rocoto relleno and chupe de camarones in the picanterías. *The most traditional picanterías often open only at lunchtime: if they're closed in the evening, catch up when you're back from the Colca.* The historic center around the square is the place to sleep, as you can walk everywhere. It's also the right evening to book the two-day Colca tour, comparing prices and reviews of several agencies.
 
-**In practice:** Lima-Arequipa flight about 1 hour 30 · Santa Catalina about 40 soles, optional guide extra, open every day except a few holidays · sleep in the historic center · book the Colca tour here.
+**In practice:** Lima-Arequipa flight about 1 hour 30 · Santa Catalina 50 soles for foreign adults (2026), optional guide extra, open every day except a few holidays · sleep in the historic center · book the Colca tour here.
 
 ### Day 4 — Toward the Colca Canyon
 You set off for the **Colca Canyon**, one of the deepest in the world, on a two-day tour or by the regular bus to **Chivay**, about 3-4 hours by road. It's the first real jump in altitude of the trip: the road crosses the **Salinas y Aguada Blanca** reserve, where vicuñas and alpacas graze, and at the **Patapampa** viewpoint, the Mirador de los Andes, it goes above 4,800 metres. Go up slowly and drink a lot; coca tea at the stops helps. *Some people get a headache at the pass: it's normal, and it usually eases as you descend towards Chivay.*
@@ -75,7 +75,7 @@ By boat from the port of Puno to the floating islands of the **Uros**, built of 
 
 In the afternoon you reach **Amantaní**, where we slept in a family's home. We had dinner with them and climbed to the temple of **Pachatata** for sunset. The climb is short but takes you above 4,000 metres, and you need a torch to come down in the dark. The island's families take turns hosting the tour travellers; a small useful gift for the house, such as fruit, rice or notebooks for the children, is always welcome. *At 3,800 metres with no heating the night is freezing: you need heavy clothes.*
 
-**In practice:** 2-day tour with boat, meals and family homestay about 65-75 dollars · island entry fees and totora boat in cash, ask whether included · torch, hat, sunscreen and warm layers.
+**In practice:** 2-day tour with boat, meals and family homestay about 65-120 dollars depending on the operator · island entry fees and totora boat in cash, ask whether included · torch, hat, sunscreen and warm layers.
 
 ### Day 8 — Amantaní at dawn and back to Puno
 The morning with the family, then back by boat to Puno, arriving around midday. Amantaní isn't comfortable: shared bathroom, hot water not guaranteed. But it's the only point on the trip where you step off the tourist circuit, and it's the moment on the lake that stayed with me most. The crossing takes a few hours. *On the lake, at this altitude, the sun burns even when it's cold: keep sunscreen and a hat in your daypack.*
@@ -117,7 +117,7 @@ In line for the first **shuttle bus** (25 minutes, about $24 round trip), or on 
 
 The citadel is visited along the circuit assigned with your ticket, one-way, so stop for photos at the high points at the start, because you can't go back. I also did **Huayna Picchu** and it's beautiful, but it has to be booked months ahead, and anyone who suffers from vertigo should think hard about it. Tripods, drones and large bags aren't allowed inside. In the afternoon the train to Ollantaytambo and from there the transfer to Cusco for the night, about an hour and a half to two hours by road.
 
-**In practice:** entry about 152 soles for foreign adults, only on tuboleto.cultura.pe · Huayna Picchu and Montaña with a combined ticket, book months ahead · book the return train together with the outbound one · sleep in Cusco.
+**In practice:** entry about 163 soles for foreign adults, only on tuboleto.cultura.pe · Huayna Picchu and Montaña with a combined ticket, book months ahead · book the return train together with the outbound one · sleep in Cusco.
 
 ### Day 14 — Flight to Lima and journey home
 Cusco-Lima flight, about an hour and twenty minutes, and connection with the intercontinental flight. Leave a few hours' margin between the two flights: weather delays in Cusco are not rare, and a morning domestic flight leaves more time to recover. If you have a few free hours before leaving, take a last walk in the center or at the San Pedro market.

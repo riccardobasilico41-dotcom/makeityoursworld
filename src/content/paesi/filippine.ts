@@ -19,7 +19,7 @@ export const filippine: Paese = {
     documenti:
       'Passaporto con almeno 6 mesi di validità residua. I cittadini italiani entrano senza visto per turismo fino a 30 giorni, prorogabili negli uffici del Bureau of Immigration; serve un biglietto di uscita dal Paese entro il periodo consentito, che le compagnie aeree controllano all\'imbarco. La registrazione sul portale ufficiale eTravel (etravel.gov.ph) è obbligatoria e gratuita, va fatta nelle 72 ore prima dell\'arrivo e dà un QR code da mostrare in aeroporto: attenzione ai siti che la fanno pagare.',
     valuta:
-      'Peso filippino (PHP), indicativamente 63-67 pesos per un euro (fine 2026).',
+      'Peso filippino (PHP), circa 69 pesos per un euro al cambio di dicembre 2026.',
     pagamenti:
       'Carte accettate negli hotel, nei ristoranti delle città e nei resort; tra i filippini sono diffusissimi GCash e Maya. Sulle isole i contanti sono indispensabili, per le escursioni in barca, i tricycle e le tasse ambientali: a El Nido, Coron e Siargao gli ATM sono pochi, a volte vuoti, e prendono commissioni di 250-500 PHP a prelievo. Conviene arrivare a Palawan e Siargao già con i contanti.',
     connettivita:
@@ -29,7 +29,7 @@ export const filippine: Paese = {
     sicurezza:
       'Le mete turistiche di Palawan, Visayas e Siargao si visitano con la normale prudenza. Viaggiare Sicuri sconsiglia le zone occidentali e centrali di Mindanao e l\'arcipelago di Sulu per terrorismo e rapimenti; a Manila serve attenzione a borseggi e truffe. Il rischio più concreto è quello naturale: tifoni da giugno a novembre, terremoti e vulcani attivi. Con il mare grosso le barche si fermano, e durante le allerte la guardia costiera sospende le partenze.',
     trasportiInterni:
-      'Voli interni Cebu Pacific, Philippine Airlines e AirSwift (El Nido) tra Manila, Cebu, Puerto Princesa, Busuanga (Coron), Tagbilaran (Bohol) e Siargao; il bagaglio spesso si paga a parte. Traghetti veloci OceanJet tra Cebu e Bohol, fast craft tra El Nido e Coron. Van tra Puerto Princesa ed El Nido, bus Ceres a Cebu, tricycle e scooter sulle isole. A Manila, Grab per auto e taxi.',
+      'Voli interni Cebu Pacific, Philippine Airlines e Cebgo (la ex AirSwift, che dal 29 marzo 2026 vola su El Nido da Clark e non più da Manila) tra Manila, Clark, Cebu, Puerto Princesa, Busuanga (Coron), Tagbilaran (Bohol) e Siargao; il bagaglio spesso si paga a parte. Traghetti veloci OceanJet tra Cebu e Bohol, fast craft tra El Nido e Coron. Van tra Puerto Princesa ed El Nido, bus Ceres a Cebu, tricycle e scooter sulle isole. A Manila, Grab per auto e taxi.',
     costoVita:
       'Basso per il cibo locale e i trasporti via terra (un pasto in una carinderia costa 2-4 €), medio per alloggi e ristoranti turistici, che a El Nido e Siargao sono saliti molto. Le escursioni in barca costano 20-40 € a persona, più le tasse ambientali.',
     lingua: 'Filippino (tagalog) e inglese, entrambe ufficiali: l\'inglese si parla quasi ovunque. Nelle Visayas si parla cebuano.',
@@ -39,7 +39,7 @@ export const filippine: Paese = {
       'Tropicale. Stagione secca (amihan) da dicembre a maggio, calda da marzo a maggio; stagione delle piogge (habagat) da giugno a novembre, con tifoni più frequenti tra agosto e ottobre, soprattutto a Luzon e nelle Visayas orientali. Mare a 27-30 °C tutto l\'anno.',
     festivita:
       'La Settimana Santa (Pasqua) e il periodo di Natale-Capodanno riempiono voli, traghetti e resort: conviene prenotare con mesi di anticipo. A gennaio ci sono il Sinulog a Cebu e l\'Ati-Atihan a Kalibo.',
-    emergenze: 'Numero unico 911. Ambasciata d\'Italia a Manila (Makati).',
+    emergenze: 'Numero unico 911. Ambasciata d\'Italia a Manila, nel quartiere di McKinley Hill a Taguig.',
     primaDiPartire: {
       documento: 'Passaporto con almeno 6 mesi di validità dal giorno d\'arrivo, più biglietto di ritorno o di uscita dal paese.',
       visto: 'Nessun visto fino a 30 giorni, prorogabili sul posto. Obbligatoria la registrazione gratuita eTravel nelle 72 ore prima dell\'arrivo, con QR. UK: stesse regole.',

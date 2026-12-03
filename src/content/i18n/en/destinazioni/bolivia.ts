@@ -119,7 +119,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Bus or taxi to the southern part of La Paz.",
         "quando": "Morning, with better light.",
         "tempo": "1-2 hours",
-        "costo": "About 15 bolivianos (about €2)",
+        "costo": "About 15 bolivianos (about €1)",
         "lat": -16.56762,
         "lng": -68.09379,
         "consiglio": "At this altitude even a short walk tires you: go slowly."
@@ -320,7 +320,7 @@ export const destinazioniBolivia: Destinazione[] = [
     comeSpostarsi: "Only in a 4x4 with a driver, as part of the organized tour: it's not an area to explore independently.",
     periodoMigliore:
       "Two seasons, two different experiences. From May to October the salar is dry and can be crossed in full, with clear skies and freezing nights. From January to March a film of water turns it into the giant mirror of the most famous photographs, but some areas, Isla Incahuasi included, can become inaccessible.",
-    costi: "Shared 3-day tour about 200-350 dollars per person depending on the agency and category, with lodging and meals. Extra, in cash: Eduardo Avaroa reserve about 150 bolivianos (about €20), Isla Incahuasi about 30 bolivianos (about €4), Polques hot springs a few bolivianos, paid toilets along the way. A day in Uyuni costs little: low budget about €20-30 (hostel and simple meals), mid-range €50-80 (salt hotel or hotel in town).",
+    costi: "Shared 3-day tour about 200-350 dollars per person depending on the agency and category, with lodging and meals. Extra, in cash: Eduardo Avaroa reserve about 150 bolivianos (about €12), Isla Incahuasi about 30 bolivianos (about €2), Polques hot springs a few bolivianos, paid toilets along the way. A day in Uyuni costs little: low budget about €20-30 (hostel and simple meals), mid-range €50-80 (salt hotel or hotel in town).",
     erroriDaEvitare: [
       "Choosing the operator on price alone: vehicles and maintenance make a real difference on isolated tracks at 4,500 meters, where a breakdown is a serious problem",
       "Going in January-March expecting to see everything: with the water the mirror effect is spectacular but several stops are dropped",
@@ -347,7 +347,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "A stop on the 4x4 tour from the salt flat, with a short climbing path.",
         "quando": "Dry season; in the rainy season it can become hard to reach.",
         "tempo": "1-2 hours",
-        "costo": "About 30 bolivianos (about €4), in cash",
+        "costo": "About 30 bolivianos (about €2), in cash",
         "lat": -20.24278,
         "lng": -67.62528,
         "consiglio": "The path gives the best view of the salt flat from a raised position."
@@ -582,7 +582,7 @@ export const destinazioniBolivia: Destinazione[] = [
     comeArrivare: "Bus from Puno (Peru) with a crossing at the Kasani border, about 3-4 hours in total: the crossing closes in the evening, the customs office breaks for lunch, and entering Bolivia now requires online pre-registration. From La Paz about 3.5-4 hours by tourist bus or minibus, crossing the Tiquina Strait: the vehicle goes over on a wooden barge while passengers cross separately on a small boat, paying a few bolivianos. Copacabana has few ATMs: arrive with cash.",
     comeSpostarsi: 'Shared boats from Copacabana to Isla del Sol; on the island there are no vehicles: you walk, always uphill.',
     periodoMigliore: 'May-October for the sun; at 3,800 meters nights are cold all year',
-    costi: "Low budget about €15-25 a day (hostel or simple room, trucha on the lakefront, shared boats); mid-range about €35-60 (lake-view hotel in Copacabana, restaurant meals, a guide at Tiwanaku); high from €90 (better hotel, private boat to Isla del Sol and Isla de la Luna, car with driver from La Paz). In cash: Tiwanaku single ticket about 100 bolivianos (about €13) for foreigners, covering sites and museums; Tiquina boat a few bolivianos; small community tolls on Isla del Sol.",
+    costi: "Low budget about €15-25 a day (hostel or simple room, trucha on the lakefront, shared boats); mid-range about €35-60 (lake-view hotel in Copacabana, restaurant meals, a guide at Tiwanaku); high from €90 (better hotel, private boat to Isla del Sol and Isla de la Luna, car with driver from La Paz). In cash: Tiwanaku single ticket about 100 bolivianos (about €8) for foreigners, covering sites and museums; Tiquina boat a few bolivianos; small community tolls on Isla del Sol.",
     erroriDaEvitare: [
       "Planning Isla del Sol as a day trip from Copacabana: boat schedules leave few useful hours and you miss the best part",
       "Taking access to the whole island for granted: tensions between communities have at times limited passage to the northern part, so it's best to ask on the spot",
@@ -698,7 +698,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "By tour or taxi from the La Paz road. You walk around; a guide is recommended.",
         "quando": "Morning.",
         "tempo": "2-3 hours",
-        "costo": "Single ticket about 100 bolivianos (about €13) for foreigners, with Kalasasaya, Puma Punku and the museums",
+        "costo": "Single ticket about 100 bolivianos (about €8) for foreigners, with Kalasasaya, Puma Punku and the museums",
         "url": "https://tiwanaku.gob.bo/",
         "lat": -16.5547893,
         "lng": -68.6734268,
@@ -914,7 +914,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "About 25 minutes from the centre by tourist bus or taxi.",
         "quando": "Morning.",
         "tempo": "2 hours",
-        "costo": "About 30 bolivianos (about €4) with the guide",
+        "costo": "About 30 bolivianos (about €2) with the guide",
         "lat": -19.00046,
         "lng": -65.23743,
         "consiglio": "Bring comfortable shoes and a hat: the visit is outdoors."
@@ -995,7 +995,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "On foot from the centre of Potosí.",
         "quando": "Morning.",
         "tempo": "1-2 hours",
-        "costo": "About 40 bolivianos (about €5), guided only",
+        "costo": "About 40 bolivianos (about €3), guided only",
         "orari": "Guided visits in slots; from 2026 the building is undergoing restoration work: check the slots beforehand",
         "lat": -19.58824,
         "lng": -65.75415,
@@ -1209,10 +1209,10 @@ export const destinazioniBolivia: Destinazione[] = [
     ],
     doveDormire: 'Rurrenabaque as a base; during the tours you sleep in lodges along the river, basic but with mosquito nets.',
     doveMangiare: 'Meals included in the tours.',
-    comeArrivare: "Flight from La Paz to Rurrenabaque, about 45 minutes on small planes: today the route is flown mainly by EcoJet, with few flights a week, and weather cancellations are frequent even outside the rainy season, because low cloud is enough to prevent landing. The airport is a few minutes from town by taxi or motocarro. The alternative is an 18-20 hour bus along a demanding mountain road. For the pampas you continue with about 3 hours of dirt road to Santa Rosa del Yacuma, then by boat.",
+    comeArrivare: "Flight from La Paz to Rurrenabaque, about 45 minutes on small planes: in 2026 the route is flown only by EcoJet, with few flights a week, and weather cancellations are frequent even outside the rainy season, because low cloud is enough to prevent landing. The airport is a few minutes from town by taxi or motocarro. The alternative is an 18-20 hour bus along a demanding mountain road. For the pampas you continue with about 3 hours of dirt road to Santa Rosa del Yacuma, then by boat.",
     comeSpostarsi: 'Only by boat and on foot, as part of organized tours.',
     periodoMigliore: 'May-October, dry season: fewer mosquitoes, passable roads and tracks, and wildlife concentrated along the rivers',
-    costi: "Low budget about €30-45 a day (hostel in Rurrenabaque and a budget pampas tour, roughly $100-200 for 3 days all inclusive); mid-range about €50-90 (operator with good reviews on animal treatment, 3-4 day Madidi tour at $150-300); high from €120 a day (community lodges deep in Madidi, flights from La Paz). On top, in cash: pampas protected area entry about 150 bolivianos (about €20), often not included in the tour price.",
+    costi: "Low budget about €30-45 a day (hostel in Rurrenabaque and a budget pampas tour, roughly $100-200 for 3 days all inclusive); mid-range about €50-90 (operator with good reviews on animal treatment, 3-4 day Madidi tour at $150-300); high from €120 a day (community lodges deep in Madidi, flights from La Paz). On top, in cash: pampas protected area entry about 150 bolivianos (about €12), often not included in the tour price.",
     erroriDaEvitare: [
       "Counting on the return flight with no margin: flights to Rurrenabaque are often canceled because of weather, and the alternative is a bus of almost twenty hours",
       "Choosing the cheapest operator without checking: in the pampas some practices with caimans and anacondas are harmful to the animals",
@@ -1227,7 +1227,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Organised 3-day tour from Rurrenabaque: about 3 hours of dirt road to Santa Rosa del Yacuma, then a boat along the river and nights in a lodge.",
         "quando": "In the dry season. The best outings are early morning and late afternoon.",
         "tempo": "3 days, 2 nights",
-        "costo": "All-inclusive tour: prices vary between agencies, compare several in Rurrenabaque. Protected area entry, about 150 bolivianos (about €20) in cash, is often extra",
+        "costo": "All-inclusive tour: prices vary between agencies, compare several in Rurrenabaque. Protected area entry, about 150 bolivianos (about €12) in cash, is often extra",
         "consiglio": "Rick saw more animals with less effort than anywhere else. If the guide pulls caimans out of the water or looks for anacondas to be touched, say no."
       },
       {
@@ -1255,7 +1255,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "About 3 hours of dirt road from Rurrenabaque, with the tour transport.",
         "quando": "On the first and last day of the pampas tour.",
         "tempo": "A short stop",
-        "costo": "Pampas entry about 150 bolivianos (about €20), in cash",
+        "costo": "Pampas entry about 150 bolivianos (about €12), in cash",
         "lat": -14.079683,
         "lng": -66.7924102,
         "consiglio": "Have bolivianos in cash ready: the entry is often not included in the tour price."

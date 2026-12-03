@@ -114,7 +114,7 @@ export const esperienzeItalia: Esperienza[] = [
     durata: 'una giornata intera, 5-6 ore effettive senza contare le soste',
     periodo:
       'da dicembre ad aprile, con la stagione completa. **Va fatto partendo presto, entro le nove**: gli ultimi impianti chiudono nel primo pomeriggio, e chi parte tardi rischia di restare dalla parte sbagliata del massiccio.',
-    costo: 'compreso nello skipass Dolomiti Superski, con il giornaliero attorno agli 86 € in alta stagione',
+    costo: 'compreso nello skipass Dolomiti Superski, con il giornaliero adulto 2026/27 a 89 € in alta stagione e 80 € in stagione ordinaria',
     comePrenotare:
       'Non si prenota. Serve però lo skipass Dolomiti Superski (o almeno quello valido per tutte le aree attraversate) e serve controllare il meteo: con vento forte gli impianti dei passi chiudono e il giro si interrompe, lasciando a valle dalla parte opposta rispetto all\'auto.',
     cosaPortare:
@@ -427,7 +427,7 @@ export const esperienzeItalia: Esperienza[] = [
     perChiEAdatta:
       'Serve allenamento. L\'accesso dall\'alto comporta una discesa di circa seicento metri di dislivello e la stessa risalita alla fine, quando si è già stanchi: è la parte che in tanti sottovalutano. L\'accesso dal ponte è quasi pianeggiante ma più lungo.',
     miaEsperienza:
-      'Gorropu ribalta l\'idea di Sardegna. Si arriva dopo aver guidato su strade di montagna strette nel Supramonte, si scende per due ore in un vallone secco, e a un certo punto le pareti si stringono: da lì in poi si cammina sul fondo di una gola dove il cielo è una striscia, la temperatura scende di parecchi gradi rispetto a fuori e i massi sotto i piedi sono grandi come automobili. Nel punto più profondo le pareti superano i cinquecento metri e stanno a poche decine di metri l\'una dall\'altra. Non c\'è nessun altro: sta in una regione conosciuta per il mare, e ci va una frazione minima delle persone che riempiono le cale a quaranta chilometri di distanza. La parte da mettere in conto è la risalita: se si scende da Genna \'e Silana si perdono seicento metri di dislivello all\'andata, e tutta quella quota va recuperata alla fine della giornata, con il sole e senz\'acqua lungo il percorso. È il motivo per cui ogni anno il soccorso interviene su quel sentiero.',
+      'Gorropu ribalta l\'idea di Sardegna. Si arriva dopo aver guidato su strade di montagna strette nel Supramonte, si scende per due ore in un vallone secco, e a un certo punto le pareti si stringono: da lì in poi si cammina sul fondo di una gola dove il cielo è una striscia, la temperatura scende di parecchi gradi rispetto a fuori e i massi sotto i piedi sono grandi come automobili. Nel punto più profondo le pareti arrivano a circa cinquecento metri e stanno a poche decine di metri l\'una dall\'altra. Non c\'è nessun altro: sta in una regione conosciuta per il mare, e ci va una frazione minima delle persone che riempiono le cale a quaranta chilometri di distanza. La parte da mettere in conto è la risalita: se si scende da Genna \'e Silana si perdono seicento metri di dislivello all\'andata, e tutta quella quota va recuperata alla fine della giornata, con il sole e senz\'acqua lungo il percorso. È il motivo per cui ogni anno il soccorso interviene su quel sentiero.',
     giudizio: 'imperdibile',
     alternative: [
       'La Valle della Luna e il Supramonte di Orgosolo, per l\'interno sardo con meno fatica',

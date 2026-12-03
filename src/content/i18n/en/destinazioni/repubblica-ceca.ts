@@ -24,7 +24,7 @@ export const destinazioniRepubblicaCeca: Destinazione[] = [
       "Vyšehrad, the hilltop fortress south of the center, less visited than the Castle but with over a thousand years of history (according to the founding legend of Prague, it's where Princess Libuše prophesied its birth) and some of the widest views over the city and the Vltava",
     ],
     cosaFare: [
-      "Stop in Old Town Square on the hour, between 8 and 23, for the procession of the Orloj's mechanical Apostles and the skeleton of Death pulling the rope",
+      "Stop in Old Town Square on the hour, between 9:00 and 23:00, for the procession of the Orloj's mechanical Apostles and the skeleton of Death pulling the rope",
       "Cross Charles Bridge early, before 8, to avoid the bulk of the crowd that fills it during the day",
       "Climb the Lesser Town Bridge Tower (Malostranská mostecká věž), at the end of Charles Bridge on the Malá Strana side, for a view from above that is less crowded than the one from the Old Town tower",
       "Walk along the Vyšehrad walls at sunset, for a view of the city that is much quieter than the one from the Castle",
@@ -99,7 +99,7 @@ export const destinazioniRepubblicaCeca: Destinazione[] = [
       },
       {
         nome: "Josefov and the Jewish Museum",
-        testo: "The former Jewish quarter in the heart of Staré Město, with five synagogues and the Old Jewish Cemetery run by the Jewish Museum, including the Spanish and Pinkas synagogues. One ticket covers all the museum's sites; the Old-New Synagogue, still used for worship, needs a separate or combined ticket.",
+        testo: "The former Jewish quarter in the heart of Staré Město, with five synagogues and the Old Jewish Cemetery run by the Jewish Museum, including the Spanish and Pinkas synagogues. One ticket covers all the museum's sites and, since 2024, the Old-New Synagogue too, still used for worship.",
         come: "On foot from Old Town Square.",
         quando: "Open every day except Saturdays and Jewish holidays; early morning, before the groups.",
         tempo: "2-3 hours",
@@ -108,7 +108,7 @@ export const destinazioniRepubblicaCeca: Destinazione[] = [
         lat: 50.08972,
         lng: 14.41861,
         url: "https://www.jewishmuseum.cz",
-        consiglio: "The Old-New Synagogue has a separate ticket.",
+        consiglio: "The Old-New Synagogue is included in the single ticket: a separate entry is no longer sold.",
       },
       {
         nome: "Vyšehrad",

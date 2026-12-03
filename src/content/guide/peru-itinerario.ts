@@ -267,7 +267,7 @@ export const guidaPeru: Guida = {
         {
           nome: 'Salineras de Maras',
           indirizzo: 'Pichingoto, Maras',
-          biglietto: 'A parte, circa 10 soles nel mio viaggio',
+          biglietto: 'A parte, circa 20 soles per gli stranieri, in contanti',
           pass: 'non incluso',
           gps: [-13.30008, -72.15624],
           nota: 'Tariffa e orari attuali non verificati su fonte ufficiale.',
@@ -290,7 +290,7 @@ export const guidaPeru: Guida = {
       ],
       mangiare: [],
       dormire: 'Ollantaytambo, seconda notte.',
-      costiNoti: ['Saline di Maras: circa 10 soles'],
+      costiNoti: ['Saline di Maras: circa 20 soles'],
     },
     {
       numero: 8,
@@ -337,7 +337,7 @@ export const guidaPeru: Guida = {
       luoghi: [
         {
           nome: 'Llaqta di Machu Picchu',
-          biglietto: 'Stranieri: 152 soles (studenti 77, minori 3-17 anni 70). Rotte 1-A Montaña, 3-A Huayna Picchu e 3-C Gran Caverna: 200 soles. Dal 1° maggio 2026 si aggiungono 11 soles di tariffa SERNANP per la conservazione',
+          biglietto: 'Stranieri: 163 soles dal 1° maggio 2026, cioè 152 più 11 di tariffa SERNANP per la conservazione (studenti 77 e minori 3-17 anni 70 di tariffa base). Rotte 1-A Montaña, 3-A Huayna Picchu e 3-C Gran Caverna: circa 211 soles',
           pass: 'non incluso',
           web: 'tuboleto.cultura.pe',
           gps: [-13.16434, -72.54501],
@@ -346,7 +346,7 @@ export const guidaPeru: Guida = {
         },
         {
           nome: 'Huayna Picchu (rotta 3-A del Circuito 3)',
-          biglietto: '200 soles per gli stranieri, quota giornaliera a parte e molto ridotta',
+          biglietto: 'Circa 211 soles per gli stranieri, cittadella compresa; quota giornaliera a parte e molto ridotta',
           pass: 'non incluso',
           gps: [-13.15666, -72.54599],
           nota: 'In alta stagione finisce con mesi di anticipo. Gradini stretti ed esposti.',
@@ -361,7 +361,7 @@ export const guidaPeru: Guida = {
       ],
       mangiare: [],
       dormire: 'Cusco, centro storico o San Blas.',
-      costiNoti: ['Bus navetta: circa 24 dollari andata e ritorno nel mio viaggio', 'Ingresso alla cittadella: 152 soles; 200 con Huayna Picchu o Montaña'],
+      costiNoti: ['Bus navetta: circa 24 dollari andata e ritorno nel mio viaggio', 'Ingresso alla cittadella: 163 soles; circa 211 con Huayna Picchu o Montaña'],
       nota: 'Dentro il sito non si mangia: porta acqua e qualcosa per dopo.',
     },
     {
@@ -447,7 +447,7 @@ export const guidaPeru: Guida = {
       ],
       mangiare: [],
       dormire: 'Amantaní in casa di una famiglia (giorno 11), poi Puno (giorno 12).',
-      costiNoti: ['Tour di due giorni con homestay: indicativamente 30-60 dollari a persona (dati del sito)'],
+      costiNoti: ['Tour di due giorni con homestay: circa 65-120 dollari a persona secondo l\'operatore'],
       nota:
         'In linea d\'aria Puno-Uros sono 7 km, Uros-Taquile 31, Taquile-Amantaní 14, Amantaní-Puno 39. Tempi di navigazione non verificati: dipendono dalla barca del tour. Porta contanti in tagli piccoli, sulle isole non si paga con la carta.',
     },
@@ -843,7 +843,7 @@ export const guidaPeru: Guida = {
       righe: [
         { voce: 'Dove', valore: 'Solo tuboleto.cultura.pe, direttamente o tramite agenzie registrate. Pagamento immediato e intero. Tutto il resto sono rivenditori con ricarico.', fonti: ['andina-regole-2026'] },
         { voce: 'Circuiti', valore: '1 Panoramico: 1-A Montaña Machu Picchu, 1-B terrazza superiore, 1-C Intipunku e 1-D Ponte Inca (solo alta stagione). 2 Classico: 2-A percorso disegnato, 2-B terrazza inferiore. 3 Realeza: 3-A Huayna Picchu, 3-B percorso disegnato, 3-C Gran Caverna e 3-D Huchuy Picchu (solo alta stagione).', fonti: ['andina-regole-2026', 'andina-mp-2026'] },
-        { voce: 'Prezzi per stranieri', valore: '152 soles (studenti 77, minori 3-17 anni 70); 200 soles per 1-A, 3-A e 3-C. Dal 1° maggio 2026 più 11 soles di tariffa SERNANP. Le tariffe da 64 soles che si leggono in giro sono per peruviani, residenti e cittadini della Comunità Andina.', fonti: ['tusne', 'eltiempo-sernanp', 'andina-2026-en'] },
+        { voce: 'Prezzi per stranieri', valore: '163 soles dal 1° maggio 2026: 152 più 11 di tariffa SERNANP (studenti 77 e minori 3-17 anni 70 di tariffa base). Circa 211 soles per 1-A, 3-A e 3-C, quota SERNANP compresa. Le tariffe da 64 soles che si leggono in giro sono per peruviani, residenti e cittadini della Comunità Andina.', fonti: ['tusne', 'eltiempo-sernanp', 'andina-2026-en'] },
         { voce: 'Regole', valore: 'Biglietto nominativo con il numero del passaporto, da mostrare anche all\'ingresso. Data e nome non si cambiano, il numero di passaporto si corregge una volta sola. Niente rimborsi, salvo forza maggiore documentata. La guida è raccomandata.', fonti: ['andina-regole-2026'] },
         { voce: 'Posti', valore: '5.600 al giorno in alta stagione (1° gennaio, 2-5 aprile, 19 giugno-2 novembre, 30-31 dicembre 2026), 4.500 negli altri giorni. Huayna Picchu e Montaña hanno quote a parte, molto ridotte.', fonti: ['andina-2026-en'] },
         { voce: 'Anticipo', valore: 'Il sito consiglia 2-3 mesi per Huayna Picchu, 3-4 per giugno-agosto. Per il 2026 la vendita è partita il 17 novembre 2025.', fonti: ['andina-mp-2026'] },
@@ -996,13 +996,13 @@ export const guidaPeru: Guida = {
       { voce: 'Voli Italia-Lima andata e ritorno', nota: 'nessun diretto, 18-24 ore con scali (Viaggiare Sicuri)' },
       { voce: 'Voli interni', nota: 'Lima-Cusco, Arequipa-Lima, Lima-Puerto Maldonado e ritorno' },
       { voce: 'Boleto Turístico del Cusco integrale', costo: '130 soles' },
-      { voce: 'Saline di Maras', costo: 'circa 10 soles' },
-      { voce: 'Treno per Machu Picchu', costo: '70-500 dollari A/R', nota: 'secondo la classe' },
+      { voce: 'Saline di Maras', costo: 'circa 20 soles' },
+      { voce: 'Treno per Machu Picchu', costo: '70-500 dollari a tratta', nota: 'secondo la classe' },
       { voce: 'Bus navetta Machu Picchu', costo: 'circa 24 dollari A/R' },
-      { voce: 'Machu Picchu, cittadella', costo: '152 soles + 11', nota: '200 + 11 con Huayna Picchu o Montaña' },
+      { voce: 'Machu Picchu, cittadella', costo: '163 soles', nota: 'circa 211 con Huayna Picchu o Montaña' },
       { voce: 'Bus turistico Cusco-Puno' },
       { voce: 'Raqchi', costo: '20 soles' },
-      { voce: 'Tour Titicaca con notte ad Amantaní', costo: '30-60 dollari' },
+      { voce: 'Tour Titicaca con notte ad Amantaní', costo: '65-120 dollari', nota: 'secondo l\'operatore' },
       { voce: 'Sillustani', costo: '15 soles' },
       { voce: 'Bus Puno-Arequipa' },
       { voce: 'Santa Catalina', costo: '6-50 soles', nota: 'secondo la categoria' },

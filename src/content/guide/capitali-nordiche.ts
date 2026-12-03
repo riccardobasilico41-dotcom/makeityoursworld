@@ -412,7 +412,7 @@ export const guidaCapitaliNordiche: Guida = {
     { titolo: 'Fram e Kon-Tiki a Bygdøy', path: '/esperienze/norvegia/bygdoy-musei-fram-kontiki' },
   ],
   nonVerificato: [
-    'Treni diretti SJ Copenaghen-Stoccolma a dicembre 2026: le fonti dicono sospesi fino all\'autunno 2026, non ho trovato conferma della ripresa; tempi e prezzi del Stoccolma-Oslo nel 2027',
+    'Tempi e prezzi del treno Stoccolma-Oslo nel 2027',
     'Date della stagione di Natale 2026 di Tivoli (13 novembre-3 gennaio): da fonti turistiche, il sito ufficiale mostra solo il calendario giorno per giorno',
     'Prezzi 2026 di ABBA The Museum, delle visite guidate e della torre dello Stadshuset: i siti ufficiali li mostrano solo in fase di acquisto',
     'Prezzi dei biglietti SL di Stoccolma e Ruter di Oslo: fonti non ufficiali discordanti',

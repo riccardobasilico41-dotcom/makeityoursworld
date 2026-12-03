@@ -30,13 +30,13 @@ export const messico: Paese = {
     fusoOrario:
       "Watch out for a classic trap: Quintana Roo (Cancún, Tulum, Holbox) is on UTC-5, while Yucatán and Campeche are on UTC-6. On the Holbox-Chichén Itzá-Tulum route you change time zones several times.",
     clima:
-      "Hot, humid tropical climate all year, with a dry season roughly from November to April. The hurricane season runs from June to November. The bioluminescence at Punta Mosquito (Holbox) is best seen from April to November, depending on the moon phases; sea turtle hatching along the coast runs from April to October.",
+      "Hot, humid tropical climate all year, with a dry season roughly from November to April. The hurricane season runs from June to November. The bioluminescence at Punta Mosquito (Holbox) is best seen from May to September, peaking from June to August, depending on the moon phases; sea turtle hatching along the coast runs from April to October.",
     festivita:
       "Between late October and early November the Hanal Pixán is celebrated, the Maya version of the Día de los Muertos, with altars and traditional dinners in several Yucatán communities. It's much less touristy than the celebrations in the capital.",
     emergenze: 'Single number 911. Foreign embassies are in Mexico City, and many countries have consulates in Cancún too.',
     primaDiPartire: {
       documento: 'EU citizens: passport valid at least 6 months on arrival. UK: valid for your stay (180 days advised). Keep your accommodation and onward flight bookings handy.',
-      visto: 'No visa for tourism up to 180 days; the border officer sets your length of stay. Quintana Roo (Cancún, Tulum) charges the Visitax, US$20.99 per person, paid online.',
+      visto: 'No visa for tourism up to 180 days; the border officer sets your length of stay. Quintana Roo (Cancún, Tulum) charges the Visitax, about 285-295 pesos per person (2.5 UMA in 2026), paid online.',
       vaccini: 'None required. Recommended: hepatitis A and B, typhoid and routine vaccines, including measles.',
       prese: '110 V, 60 Hz, US-style flat-pin sockets: bring an adapter, as they\'re hard to find locally.',
       pagamenti: 'Carry just the cash you need for the day plus a credit card, and use cash machines when needed; always ask for a receipt.',

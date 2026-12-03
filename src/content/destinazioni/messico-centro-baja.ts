@@ -155,7 +155,7 @@ export const destinazioniMessicoCentroBaja: Destinazione[] = [
         "come": "Bus Autobuses Teotihuacán dalla Terminal del Norte, circa un'ora, o tour; ingresso INAH.",
         "quando": "All'apertura delle 8, prima del caldo e dei gruppi; la domenica è affollata.",
         "tempo": "Mezza giornata",
-        "costo": "210 MXN per gli stranieri, circa 10 € (2026). Secondo notizie dell'agosto 2026 la Piramide della Luna è chiusa fino a nuovo avviso: chiedere in biglietteria.",
+        "costo": "210 MXN per gli stranieri, circa 10 € (2026). Non si sale sulle piramidi: quella del Sole è chiusa alla salita da anni, quella della Luna dall'aprile 2026, fino a nuovo avviso. Chiedere in biglietteria.",
         "orari": "Tutti i giorni 8-17, ultimo ingresso alle 16.30.",
         "lat": 19.693,
         "lng": -98.844,

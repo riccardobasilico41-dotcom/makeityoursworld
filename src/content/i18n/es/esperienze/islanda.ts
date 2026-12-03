@@ -46,7 +46,7 @@ export const esperienzeIslanda: Esperienza[] = [
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['islanda-2024'],
-    imageAlt: 'La boca eruptiva del Litli-Hrútur, en la península de Reykjanes, con la lava naranja y el humo sobre el campo de lava negra',
+    imageAlt: 'Una boca eruptiva en la península de Reykjanes, con la lava naranja y el humo sobre el campo de lava negra',
     immagine: '/images/islanda/eruzione-litli-hrutur-riccardo.jpg',
   },
   {

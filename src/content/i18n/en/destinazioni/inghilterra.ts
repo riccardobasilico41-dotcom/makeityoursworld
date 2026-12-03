@@ -2401,14 +2401,14 @@ export const destinazioniInghilterra: Destinazione[] = [
     erroriDaEvitare: [
       'Looking for a quiet evening in the centre on a Saturday: Kemp Town or Hove are better',
       'Going through London when you land at Gatwick: Brighton is closer',
-      'Trying to pay cash at the Royal Pavilion: it only takes cards',
+      'Counting on the Royal Pavilion café for a break: it is closed until further notice',
     ],
     // GUIDA-START
     luoghi: [
       {
         "nome": "Royal Pavilion",
         "testo": "King George IV's pleasure palace, with Indian-style domes and minarets outside and Chinese-style interiors, with dragons, huge chandeliers and the great kitchen. It is the symbol of Brighton.",
-        "come": "Ten minutes' walk from the station. Tickets online with a 5% discount, cards only; official guided tour on Saturdays at 2pm.",
+        "come": "Ten minutes' walk from the station. Tickets online with a 5% discount; official guided tour on Saturdays at 2pm. The café inside is closed until further notice.",
         "quando": "In the morning, at opening time.",
         "tempo": "1.5 hours",
         "costo": "£21.50 (about €25, 2026); two for one with a dated train ticket",
@@ -2589,7 +2589,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       {
         "nome": "Seven Sisters",
         "distanza": "about 1 hour by bus",
-        "come": "Bus 12 or 12X to Seven Sisters Country Park, at Exceat.",
+        "come": "Bus 12, 12A or 12X to Seven Sisters Country Park, at Exceat.",
         "testo": "The white chalk cliffs on the Channel, to walk as far as Birling Gap."
       },
       {
@@ -2634,7 +2634,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       },
       {
         "domanda": "How do you get from Brighton to the Seven Sisters?",
-        "risposta": "On bus 12 or 12X to Seven Sisters Country Park, at Exceat, in about an hour. On Sundays and bank holidays the 13X also stops at Birling Gap."
+        "risposta": "On bus 12, 12A or 12X to Seven Sisters Country Park, at Exceat, in about an hour. On Sundays and bank holidays the 13X also stops at Birling Gap."
       },
       {
         "domanda": "How do you get to Brighton from Gatwick?",
@@ -2674,9 +2674,9 @@ export const destinazioniInghilterra: Destinazione[] = [
       'A pub lunch in Alfriston or East Dean',
     ],
     comeArrivare:
-      'From Brighton, Brighton & Hove buses 12 and 12X stop in front of the Seven Sisters Country Park visitor centre, at Exceat; the 12X runs up to every 12 minutes. By train from London you can get to Seaford, from where you walk to the park in about an hour, or to Eastbourne, at the other end. By car there are pay car parks at Exceat and Birling Gap.',
+      'From Brighton, Brighton & Hove buses 12, 12A and 12X stop in front of the Seven Sisters Country Park visitor centre, at Exceat; the 12X runs up to every 12 minutes. By train from London you can get to Seaford, from where you walk to the park in about an hour, or to Eastbourne, at the other end. By car there are pay car parks at Exceat and Birling Gap.',
     comeSpostarsi:
-      'On foot along the coast. On Sundays and bank holidays the 13X bus stops at Birling Gap and Beachy Head every 15 minutes; on other days you catch the bus at East Dean, a couple of kilometres from Birling Gap.',
+      'On foot along the coast. On Sundays and bank holidays the 13X bus stops at Birling Gap and Beachy Head (times and frequency on buses.co.uk); on other days you catch the bus at East Dean, a couple of kilometres from Birling Gap.',
     periodoMigliore: 'May to September, on a day with no rain and little wind',
     costi:
       'The path is free; you only pay for parking and the bus. If you stay in Brighton, the budget is the same as for the city.',
@@ -3128,7 +3128,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       },
       {
         "domanda": "Is Richmond Park open in the evening?",
-        "risposta": "The pedestrian gates usually stay open day and night, but in November and February, during the deer cull, they close from 8pm to 7.30am. Cars can enter from 7.30am until dusk."
+        "risposta": "The pedestrian gates usually stay open day and night, but in November and February, during the deer cull, they close from 8pm to 7.30am, except on Friday and Saturday nights. Cars can enter from 7.30am (7am in summer time) until dusk."
       },
       {
         "domanda": "How long does it take from Waterloo to Kingston?",

@@ -26,11 +26,11 @@ export const montenegro: Paese = {
     connettivita:
       'Il roaming europeo a tariffa nazionale non si applica: con le SIM italiane i dati possono costare molto. SIM turistiche One, Crnogorski Telekom e m:tel in aeroporto e nei chioschi, o eSIM. Copertura buona sulla costa e nelle città, scarsa in alcune zone del Durmitor e nel canyon del Tara.',
     salute:
-      'Nessuna vaccinazione richiesta. La tessera sanitaria europea non è valida; esiste una convenzione sanitaria bilaterale con l\'Italia, ma conviene comunque un\'assicurazione di viaggio. Zecche nei prati di montagna; sole forte d\'estate.',
+      'Nessuna vaccinazione richiesta. La tessera sanitaria europea non è valida e le cure si pagano spesso in contanti: Viaggiare Sicuri raccomanda una polizza con spese mediche e rimpatrio sanitario. Zecche nei prati di montagna; sole forte d\'estate.',
     sicurezza:
       'Paese sicuro per i turisti. Piccoli furti nelle località affollate della costa in estate; il rischio principale è la guida su strade di montagna strette, con sorpassi azzardati e velocità alte dei locali.',
     trasportiInterni:
-      'Auto a noleggio da Tivat o Podgorica (30-60 € al giorno in estate), con fari accesi di giorno, limite di alcol 0,3 g/l e controlli frequenti. Per uscire dal paese servono autorizzazione scritta del noleggio e carta verde. Traghetto Kamenari-Lepetane sulle Bocche, circa 5 € per l\'auto, giorno e notte. Bus tra le città principali, treno Bar-Podgorica-nord. Traghetti notturni Bari-Bar dall\'Italia.',
+      'Auto a noleggio da Tivat o Podgorica (30-60 € al giorno in estate), con fari accesi di giorno, limite di alcol 0,3 g/l e controlli frequenti. Per uscire dal paese servono autorizzazione scritta del noleggio e carta verde. Traghetto Kamenari-Lepetane sulle Bocche, circa 5 € per l\'auto, giorno e notte. Bus tra le città principali, treno Bar-Podgorica-nord. Il traghetto Bari-Bar negli ultimi anni ha navigato solo d\'estate, e nell\'estate 2026 non c\'erano collegamenti diretti dall\'Italia: si passa da Durazzo, in Albania, o dalla Croazia.',
     costoVita:
       'Più economico della Croazia e dell\'Italia, ma con prezzi alti sulla costa in luglio-agosto. Un pasto in konoba 15-30 €, una doppia 40-150 € secondo la fascia.',
     lingua:
@@ -45,7 +45,7 @@ export const montenegro: Paese = {
       'Polizia 122, ambulanza 124, vigili del fuoco 123, numero unico europeo 112. Ambasciata d\'Italia a Podgorica.',
     primaDiPartire: {
       documento: 'Passaporto, oppure carta d\'identità elettronica (CIE) per soggiorni fino a 30 giorni. UK e USA: passaporto emesso da meno di 10 anni e valido 3 mesi oltre la partenza.',
-      visto: 'Nessun visto fino a 90 giorni; non è UE né Schengen. Registrazione entro 24 ore: in hotel la fa la struttura, da privati tocca a te. UK: 90 giorni ogni 180.',
+      visto: 'Nessun visto fino a 90 giorni; non è UE né Schengen. Registrazione: in hotel la fa la struttura; da privati tocca a te, entro 48 ore secondo Viaggiare Sicuri (altre fonti dicono 24: meglio subito). UK: 90 giorni ogni 180.',
       vaccini: 'Nessuna obbligatoria. Consigliate: vaccinazioni di routine in regola (morbillo compreso), epatite A e B.',
       sim: 'Niente roaming UE: con la SIM italiana i costi possono essere alti. All\'arrivo si comprano SIM prepagate locali, anche con offerte turistiche di pochi giorni.',
       pagamenti: 'Euro. Carte accettate in gran parte di hotel, ristoranti, bar, distributori e supermercati; bancomat in tutte le città.',

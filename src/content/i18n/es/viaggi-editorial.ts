@@ -88,7 +88,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "Cinco días en coche desde Bucarest en el puente de Halloween: Peleș, Bran, pueblos sajones, la mina de sal de Turda y la Transfăgărășan, con osos.",
     socialTitle: "Osos en la Transfăgărășan: Transilvania en 5 días y 5 errores a evitar",
     editorialHook:
-      "La Transfăgărășan suele estar abierta solo del 20 de junio al 31 de octubre: hay que comprobarlo en la web oficial antes de salir.",
+      "La Transfăgărășan no tiene fechas fijas: suele abrir entre finales de junio y julio y cierra con la primera nieve. Hay que comprobar su estado antes de salir.",
     editorialHookType: 'before-you-go',
   },
   'bulgaria-bansko-rila': {
@@ -846,7 +846,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'itinerary',
   },
   'scozia-highlands-distillerie': {
-    seoTitle: "Escocia en coche en dos semanas: Highlands, Skye y destilerías",
+    seoTitle: "Escocia en coche en 12 días: Highlands, Skye y destilerías",
     seoDescription:
       "De Edimburgo a Oban, Glencoe, Skye, el Lago Ness y Speyside, con las destilerías y la variante North Coast 500. Conducción por la izquierda.",
     socialTitle: "Escocia en coche: Highlands, Skye, destilerías y la carretera del norte",

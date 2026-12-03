@@ -70,7 +70,7 @@ export const budapestWeekendMeta: TripMeta = {
       pernottamento: 'Budapest',
       statoPernottamento: 'da-confermare',
       intensita: 'leggero',
-      costiNoti: 'entrada a las termas de forma indicativa 20-30 €, toalla y chancletas de alquiler si no se llevan de casa',
+      costiNoti: 'entrada al Széchenyi 13.200-15.800 HUF (unos 36-43 €, 2026), toalla y chancletas de alquiler si no se llevan de casa',
       destinazioneSlug: 'budapest',
       immagine: '/images/viaggi/budapest-weekend/giorno-03-szechenyi.jpg',
       imageAlt: 'La fachada amarilla y la cúpula de las Termas de Széchenyi vistas desde la piscina exterior, al atardecer',
@@ -86,7 +86,7 @@ export const budapestWeekendMeta: TripMeta = {
     },
   ],
   budget: [
-    { etichetta: 'Termas', valore: 'unos 20-30 € por persona por entrada, toalla y chancletas a menudo de alquiler' },
+    { etichetta: 'Termas', valore: 'Széchenyi unos 36-43 € por persona (13.200-15.800 HUF, 2026), termas menores menos, toalla y chancletas a menudo de alquiler' },
     { etichetta: 'Parlamento', valore: 'tour guiado de pago, que se reserva online con antelación' },
     { etichetta: 'Crucero por el Danubio', valore: 'unos 15-25 € por persona por el paseo panorámico básico' },
     { etichetta: 'Alojamiento', valore: 'gama medio-baja entre las capitales europeas, en aumento en los últimos años' },

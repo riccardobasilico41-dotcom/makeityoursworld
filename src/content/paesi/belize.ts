@@ -47,7 +47,7 @@ export const belize: Paese = {
       'Numero unico 911. In Belize non c\'è una rappresentanza diplomatica italiana residente: l\'assistenza consolare fa capo alla sede competente per l\'area, che conviene controllare su Viaggiare Sicuri prima di partire.',
     primaDiPartire: {
       documento: 'Passaporto con almeno 6 mesi di validità all\'ingresso. UK: bastano 3 mesi, ma alcune compagnie aeree ne chiedono 6.',
-      visto: 'Niente visto per turismo fino a 30 giorni, con biglietto di andata e ritorno e soldi sufficienti per il soggiorno. Chi esce via terra o mare paga 40 BZD (20 USD) di tassa.',
+      visto: 'Niente visto per turismo fino a 30 giorni, con biglietto di andata e ritorno e soldi sufficienti per il soggiorno. Chi esce via terra o mare paga 40 BZD (20 USD) di tassa. Prima dell\'arrivo e della partenza si compila il modulo digitale di immigrazione e dogana sul portale ufficiale belizetravel.immigration.gov.bz.',
       vaccini: 'Febbre gialla obbligatoria solo se arrivi da paesi a rischio (non dall\'Italia). Consigliate epatite A e B; tifo per chi va in zone rurali o resta a lungo.',
       pagamenti: 'Il dollaro USA è accettato quasi ovunque, al cambio fisso di 1 USD = 2 BZD: non serve cambiare.',
       lingua: 'Inglese (ufficiale) e spagnolo.',

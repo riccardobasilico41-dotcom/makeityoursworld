@@ -503,7 +503,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
       tratte: [],
       senzaStrada: 'Giornata a piedi tra il forte e la città vecchia; tuk-tuk per salire al forte.',
       luoghi: [
-        { nome: 'Forte di Mehrangarh', gps: [26.29806, 73.01889], orari: 'Museo tutti i giorni 9-17', biglietto: 'Circa 600 rupie per gli stranieri con l\'audioguida (alcune fonti danno 800)', web: 'mehrangarh.org', pass: 'non incluso', nota: 'Gestito da un trust privato. La zipline sulle mura si paga a parte.', fonti: ['mehrangarh', 'mehrangarh-museo'] },
+        { nome: 'Forte di Mehrangarh', gps: [26.29806, 73.01889], orari: 'Museo tutti i giorni 9-17', biglietto: '800 rupie per gli stranieri, audioguida compresa', web: 'mehrangarh.org', pass: 'non incluso', nota: 'Gestito da un trust privato. La zipline sulle mura si paga a parte.', fonti: ['mehrangarh', 'mehrangarh-museo'] },
         { nome: 'Jaswant Thada', gps: [26.30389, 73.02528], orari: '9-17', biglietto: 'Biglietto a parte', web: 'mehrangarh.org', fonti: ['mehrangarh'] },
         { nome: 'Toorji ka Jhalra e Ghanta Ghar', gps: [26.29715, 73.02301], biglietto: 'Gratuito', nota: 'I vicoli blu sono case abitate: si fotografa con discrezione. Scalinate ovunque, niente trolley.', fonti: [] },
       ],
@@ -796,7 +796,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
     'Orari dei treni: Shiv Ganga, Swatantrata Senani e Marudhar vanno ricontrollati su NTES con la data del viaggio',
     'Tariffe dell\'ASI per Humayun, Qutub Minar e Sarnath: le fonti oscillano tra 550 e 600 rupie (Delhi) e il listino ufficiale 2026 non è pubblicato',
     'Biglietto composito del Rajasthan: le fonti di gennaio 2026 danno il pass statale da 5.500 rupie per 10 giorni, altre citano ancora un composito di Jaipur da due giorni',
-    'Prezzo del Mehrangarh per gli stranieri (600 o 800 rupie) e del City Palace di Udaipur (400-700 rupie): manca un listino ufficiale',
+    'Prezzo del City Palace di Udaipur (400-700 rupie): manca un listino ufficiale',
     'Tariffa e orari della metro Airport Express e dei taxi prepagati di Delhi',
     'Orari esatti dei turni di safari a Ranthambore: cambiano ogni mese',
     'Voli stagionali da Jaisalmer: compagnie, giorni e date di apertura dell\'aeroporto',

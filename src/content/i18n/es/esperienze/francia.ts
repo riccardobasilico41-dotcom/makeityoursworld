@@ -837,7 +837,7 @@ export const esperienzeFrancia: Esperienza[] = [
     nome: 'Las Gargantas del Verdon',
     localita: 'Gorges du Verdon, Alpes-de-Haute-Provence y Var',
     cosE:
-      "El cañón más profundo de Europa, excavado por el río Verdon, con paredes de roca caliza que en algunos tramos superan los setecientos metros y un agua verde esmeralda por las partículas de cal en suspensión.",
+      "Uno de los cañones más profundos de Europa, excavado por el río Verdon, con paredes de roca caliza que en algunos tramos llegan a unos setecientos metros y un agua verde esmeralda por las partículas de cal en suspensión.",
     percheFarla:
       "Es uno de los paisajes más espectaculares de Francia, y se puede vivir de tres maneras: a pie por el fondo, en kayak desde el lago de Sainte-Croix o desde arriba por la carretera panorámica.",
     durata: 'una jornada para la carretera panorámica; una jornada entera o más para el fondo del cañón',
@@ -1086,7 +1086,7 @@ export const esperienzeFrancia: Esperienza[] = [
       "Es una de las subidas en teleférico más espectaculares de Europa, va bien también para quien no esquía, y lleva directo a la alta montaña, con el Mont Blanc a dos pasos.",
     durata: 'dos-tres horas entre subida, terraza y bajada',
     periodo:
-      "todo el año, pero **con viento fuerte la terraza exterior puede cerrar**: conviene comprobarlo el mismo día.",
+      "todo el año salvo el cierre por mantenimiento entre principios de noviembre y mediados de diciembre (en 2026 hasta el 18 de diciembre); **con viento fuerte la terraza exterior puede cerrar**: conviene comprobarlo el mismo día.",
     costo: 'entrada del teleférico cara, de las más caras de Europa para una instalación turística',
     comePrenotare: 'En temporada alta es casi imprescindible reservar en línea la franja horaria: sin ella, las colas superan las dos horas.',
     cosaPortare:
@@ -1143,13 +1143,13 @@ export const esperienzeFrancia: Esperienza[] = [
     costo:
       "media pensión en refugio cada noche, con tarifas en la franja alta de los Alpes; hay que contar también las comidas de picnic y los posibles teleféricos",
     comePrenotare:
-      "**Los refugios para el verano se reservan desde enero-febrero**: es la restricción sobre la que se construye todo el itinerario, porque las etapas encajan entre sí y mover una suele significar rehacer todas las reservas.",
+      "**Los refugios se reservan el otoño anterior** (para el verano de 2027 la plataforma oficial abrió el 15 de octubre de 2026): es la restricción sobre la que se construye todo el itinerario, porque las etapas encajan entre sí y mover una suele significar rehacer todas las reservas.",
     cosaPortare:
       "Mochila de 30-40 litros, saco sábana (obligatorio en todos los refugios), botas rodadas, capas para la noche en altura, cuando se baja cerca de cero, chubasquero, linterna frontal y **efectivo** para los refugios donde la tarjeta no funciona porque no hay cobertura.",
     perChiEAdatta:
       "Hacen falta entrenamiento y costumbre de caminar varios días seguidos con la mochila, no técnica alpinista: no hay tramos equipados obligatorios, pero las etapas son largas (a menudo 800-900 metros de desnivel) y hay que tomárselas en serio.",
     miaEsperienza:
-      "El Tour du Mont Blanc se entiende atravesando las tres vertientes una tras otra. La francesa es vertical y helada, con el macizo que se cierne de cerca; la italiana se abre sobre praderas amplísimas, con la pared que desde lejos se ve entera; la suiza es ordenada, verde, cuidada casi como un jardín. Tres maneras del todo distintas de estar bajo la misma cima. Me sorprendió sobre todo lo internacional que es: en el refugio se duerme con personas de diez nacionalidades que hacen la misma vuelta en sentido contrario, y ocurre reencontrarlas en un collado tres días después. La regla que lo decide todo, sin embargo, es burocrática: los refugios se llenan ya en enero-febrero, y quien se acuerda en junio, incluso para septiembre, a menudo ya no encuentra plaza en las etapas principales.",
+      "El Tour du Mont Blanc se entiende atravesando las tres vertientes una tras otra. La francesa es vertical y helada, con el macizo que se cierne de cerca; la italiana se abre sobre praderas amplísimas, con la pared que desde lejos se ve entera; la suiza es ordenada, verde, cuidada casi como un jardín. Tres maneras del todo distintas de estar bajo la misma cima. Me sorprendió sobre todo lo internacional que es: en el refugio se duerme con personas de diez nacionalidades que hacen la misma vuelta en sentido contrario, y ocurre reencontrarlas en un collado tres días después. La regla que lo decide todo, sin embargo, es burocrática: las reservas abren a mediados de octubre del año anterior y los refugios se llenan pronto, y quien se acuerda en junio, incluso para septiembre, a menudo ya no encuentra plaza en las etapas principales.",
     giudizio: 'imperdibile',
     alternative: [
       'Una versión reducida de 3-5 etapas solo en la vertiente francesa o en la italiana',

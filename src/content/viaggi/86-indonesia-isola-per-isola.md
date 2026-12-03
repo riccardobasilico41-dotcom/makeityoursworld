@@ -66,7 +66,7 @@ Le isole sono intercambiabili, e il calendario è il modo più semplice per sceg
 ### Nusa Penida e Nusa Lembongan
 **Cosa fare e vedere:** a Nusa Penida Kelingking Beach, Broken Beach, Angel's Billabong, Diamond Beach e lo snorkeling con le mante a Manta Point. A Nusa Lembongan le mangrovie, Devil's Tear e lo Yellow Bridge per Nusa Ceningan. Nusa Penida è vittima del proprio successo: Kelingking a metà giornata è una coda di persone su un sentiero ripido.
 
-**Come arrivare e muoversi:** barche veloci da Sanur, circa mezz'ora, con più corse al giorno. Tra Lembongan e Penida ci sono barche locali. Sull'isola le strade sono strette e ripide: meglio un driver. All'arrivo si paga una tassa locale, separata da quella di Bali.
+**Come arrivare e muoversi:** barche veloci da Sanur, circa mezz'ora, con più corse al giorno. Tra Lembongan e Penida ci sono barche locali. Sull'isola le strade sono strette e ripide: meglio un driver. Dal 1° settembre 2026 al porto si paga una tassa d'ingresso all'isola, separata da quella di Bali, più un biglietto per ogni sito principale (si può comprare anche online con QR prima di partire).
 
 **Quando andare:** come Bali, aprile-ottobre, con il mare più calmo per le traversate.
 
@@ -157,13 +157,13 @@ Le isole sono intercambiabili, e il calendario è il modo più semplice per sceg
 ### Raja Ampat
 **Cosa fare e vedere:** snorkeling e immersioni tra Kri, Arborek, Cape Kri e le isole Fam, il belvedere di Piaynemo, i villaggi degli homestay. Più a sud Misool, con un liveaboard. È il posto più bello che ho visto sott'acqua, e anche il più faticoso da raggiungere. Chi vuole dormire ad Arborek trova gli homestay sul portale degli homestay locali, stayrajaampat.com (per esempio Worisun e Adefiro). Dormire negli homestay invece che nei resort è la scelta giusta, perché quel modello tiene in piedi la protezione del parco.
 
-**Come arrivare e muoversi:** volo su Sorong da Giacarta, Makassar e Manado, o da Bali con il diretto Garuda nei mesi in cui è attivo (nel 2026-2027 da fine ottobre a marzo). Poi traghetto per Waisai, circa 2 ore, con una partenza nel primo pomeriggio e, non tutti i giorni, una al mattino. Tra le isole solo barche degli homestay, barche private o liveaboard. Il permesso del parco (PIN) è obbligatorio e si paga a Sorong o al porto di Waisai: l'importo per gli stranieri è cambiato nel 2026. Sulle isole non ci sono bancomat.
+**Come arrivare e muoversi:** volo su Sorong da Giacarta, Makassar e Manado, o da Bali con il diretto Garuda nei mesi in cui è attivo (nel 2026-2027 da fine ottobre a marzo). Poi traghetto per Waisai, circa 2 ore, con una partenza nel primo pomeriggio e, non tutti i giorni, una al mattino. Tra le isole solo barche degli homestay, barche private o liveaboard. Si pagano due quote obbligatorie: la tassa d'ingresso del distretto, dal 2026 1.000.000 IDR a persona per gli stranieri (online o allo sportello del porto di Waisai), e la quota del parco marino, a parte, su kkprajaampat.id. Sulle isole non ci sono bancomat.
 
 **Quando andare:** ottobre-aprile, con mare più calmo, mante e grandi pelagici. Da maggio a settembre soffiano i venti da sud-est: i trasferimenti si allungano e le uscite nelle zone esposte possono saltare. Ci siamo stati ad agosto: il mare è stato clamoroso lo stesso, dieci giorni senza pioggia, ma il vento si è fatto sentire. E d'estate i grandi pelagici si vedono meno.
 
 **Quanti giorni:** una settimana come minimo. Con meno, si passa più tempo in viaggio che in acqua.
 
-**In pratica:** traghetto Sorong-Waisai circa 2 ore · permesso del parco da pagare a Sorong o a Waisai · prelevare a Sorong tutti i contanti del soggiorno, sulle isole non ci sono bancomat · homestay da prenotare in anticipo, di solito a pensione completa, con i trasferimenti in barca pagati a parte.
+**In pratica:** traghetto Sorong-Waisai circa 2 ore · tassa del distretto e quota del parco marino da pagare online o a Waisai · prelevare a Sorong tutti i contanti del soggiorno, sulle isole non ci sono bancomat · homestay da prenotare in anticipo, di solito a pensione completa, con i trasferimenti in barca pagati a parte.
 
 **Per approfondire:** [la scheda di Raja Ampat](/destinazioni/indonesia/raja-ampat), [il liveaboard a Raja Ampat](/esperienze/indonesia/diving-liveaboard-raja-ampat), [Bali, Sulawesi e Raja Ampat in 12 giorni](/viaggi/bali-sulawesi-raja-ampat).
 
@@ -225,7 +225,7 @@ Il consiglio è uno: scegli una o due isole in base al mese e dagli almeno una s
 ## Nota su questa bozza
 Testo di provenienza e fonti tolto dalla chiusura (10/11/2026): Da Rick vengono i ricordi di ogni isola, ripresi dalle schede destinazione del sito, il messaggio che ogni isola merita almeno una settimana e che le destinazioni sono intercambiabili, e i contatti consigliati. Il resto viene dalle schede del sito e dalla ricerca del 5 novembre 2026: Love Bali per la tassa turistica, ANTARA per le tariffe del parco di Komodo, Wikivoyage e operatori per Raja Ampat, i comunicati del parco del Rinjani riportati da ANTARA, CNN Indonesia, Detik e Metro TV per la chiusura e la riapertura del 2026 e per l'app E-Rinjani, le notizie sulla rotta stagionale Garuda Denpasar-Sorong, gov.uk per documenti, sicurezza, barche e vulcani, Wikipedia e Wikivoyage per Tanjung Puting e la strada per Toraja. Prezzi, orari, chiusure e tasse locali vanno ricontrollati prima di partire.
 
-Tolti dal testo gli importi «da verificare» di tassa surf e permesso di Raja Ampat. Per il PIN di Raja Ampat a novembre 2026 le fonti non ufficiali indicano 1.000.000 IDR per gli stranieri (prima 700.000): da confermare su kkprajaampat.com.
+Tolti dal testo gli importi «da verificare» di tassa surf e permesso di Raja Ampat. Raja Ampat (agg. 3/12/2026): il milione di IDR è la tassa d'ingresso del distretto (Perda 34/2025), non il permesso del parco; la quota del parco marino è a parte su kkprajaampat.id.
 
 ## Tag
 `#indonesia` `#guida` `#bali` `#nusapenida` `#lombok` `#gili` `#giava` `#sumatra` `#mentawai` `#komodo` `#flores` `#sulawesi` `#rajaampat` `#borneo` `#asia`

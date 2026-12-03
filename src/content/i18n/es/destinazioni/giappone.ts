@@ -3410,7 +3410,7 @@ export const destinazioniGiappone: Destinazione[] = [
       { nome: "Jingisukan", testo: "Cordero y verduras cocinados en una plancha abombada." },
       { nome: "Soup curry", testo: "Curry en caldo con verduras enteras, nacido en Sapporo." },
     ],
-    comeArrivare: "Desde el aeropuerto de New Chitose el tren JR Rapid Airport llega a la estación de Sapporo en 33-37 minutos, unos 1.230 yenes, aproximadamente de 6.40 a 23.20; el asiento reservado cuesta unos 840 yenes más. Los autobuses al centro tardan 70-80 minutos, unos 1.300 yenes, y el taxi cuesta 15.000-20.000 yenes. Desde Tokio el vuelo dura una hora y media; el Shinkansen solo llega hasta Shin-Hakodate-Hokuto, en el sur de la isla. Con las ventiscas los trenes paran: conviene dejar margen.",
+    comeArrivare: "Desde el aeropuerto de New Chitose el tren JR Rapid Airport llega a la estación de Sapporo en 33-37 minutos, unos 1.230 yenes, aproximadamente de 6.40 a 23.20; el asiento reservado cuesta 1.000 yenes más (800 con la reserva sin billete en papel). Los autobuses al centro tardan 70-80 minutos, unos 1.300 yenes, y el taxi cuesta 15.000-20.000 yenes. Desde Tokio el vuelo dura una hora y media; el Shinkansen solo llega hasta Shin-Hakodate-Hokuto, en el sur de la isla. Con las ventiscas los trenes paran: conviene dejar margen.",
     costi: "TV Tower 1.200 yenes; Clock Tower 350; teleférico y minifunicular del monte Moiwa 2.100 yenes ida y vuelta; telesilla de Okurayama 1.000; Shiroi Koibito Park 800; museo de la cerveza con entrada libre. Presupuesto diario por persona, orientativo: bajo 50-70 € (hotel business, metro y ramen); medio 100-150 € (hotel céntrico, entradas, cangrejo en el mercado); alto 250 € o más. En los días del Yuki Matsuri los hoteles cuestan mucho más.",
     luoghi: [
       {
@@ -3754,7 +3754,7 @@ export const destinazioniGiappone: Destinazione[] = [
     periodoMigliore: "enero-febrero",
     erroriDaEvitare: ["Subestimar el frío: en Furano se baja a menudo muy por debajo de cero"],
     comeArrivare: "El aeropuerto más cercano es Asahikawa: el autobús a Furano tarda una hora y cuesta 790 yenes, y para también en la base de las pistas. Desde Sapporo en tren se toma el limited express hasta Takikawa y luego el tren local de la línea Nemuro, en total unas 2 horas y media-3 horas según los enlaces; también está el autobús de la Chuo Bus. Entre Furano y Biei el tren tarda unos 40 minutos y cuesta 800 yenes. Las pistas están a unos 3 km de la estación, 5-10 minutos en taxi.",
-    costi: "Forfait de Furano 8.000 yenes al día en la temporada 2025-26 (los precios 2026-27 están en la web de la estación); teleférico de Asahidake 2.800 yenes ida y vuelta de noviembre a mayo, 3.500 de junio a octubre. Presupuesto diario por persona, orientativo: bajo 80-110 € (pensión, forfait, comida sencilla); medio 150-220 € (hotel en la base, forfait, alquiler); alto 300 € o más.",
+    costi: "Forfait de Furano 8.000 yenes al día en la temporada 2025-26 (los precios 2026-27 están en la web de la estación); teleférico de Asahidake 3.000 yenes ida y vuelta de noviembre a mayo, 3.500 de junio a octubre. Presupuesto diario por persona, orientativo: bajo 80-110 € (pensión, forfait, comida sencilla); medio 150-220 € (hotel en la base, forfait, alquiler); alto 300 € o más.",
     luoghi: [
       {
         nome: "Pistas de Furano",
@@ -3773,7 +3773,7 @@ export const destinazioniGiappone: Destinazione[] = [
         come: "En coche o con una salida organizada; en invierno el fuera de pista se hace con guía.",
         quando: "Los días despejados; en verano desde julio por las flores.",
         tempo: "medio día",
-        costo: "Teleférico 2.800 yenes ida y vuelta, 1.700 solo ida de noviembre a mayo (unos 16 €)",
+        costo: "Teleférico 3.000 yenes ida y vuelta, 1.800 solo ida de noviembre a mayo (unos 17 €)",
         orari: "En invierno primera subida a las 9, última bajada hacia las 16; parado por mantenimiento del 16 de noviembre al 10 de diciembre de 2026",
         url: "https://asahidake.hokkaido.jp/en/",
         lat: 43.66389,

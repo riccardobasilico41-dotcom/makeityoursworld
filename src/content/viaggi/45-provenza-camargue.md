@@ -16,7 +16,7 @@ Provenza, Camargue e Occitania sono tre paesaggi mediterranei diversi messi in u
 - **Lavanda**: la finestra è stretta e cambia da altopiano ad altopiano, conviene controllare lo stato pochi giorni prima.
 - **Calanques**: d'estate l'accesso cambia giorno per giorno per il rischio incendi, va controllato sempre.
 - **Vignetta Crit'Air** per Marsiglia e Aix.
-- **Dall'aeroporto al centro:** l'aeroporto più usato è **Marsiglia Provenza (MRS)**. · **Navetta A1** (ex linea 91) per la stazione Saint-Charles: circa 15 € con le tariffe 2026, 25-50 minuti, ogni 10-20 minuti dalle 4 circa a tarda sera, biglietto alle macchinette o online · **treno**: navetta gratuita fino alla stazione Vitrolles Aéroport Marseille Provence, poi TER per Saint-Charles in circa 15-20 minuti oppure per Avignone, dove comincia l'itinerario, in circa un'ora · **taxi** col tassametro: circa 60 € di giorno e 70 € di notte per Marsiglia · l'auto a noleggio conviene ritirarla in aeroporto, evitando di entrare in città.
+- **Dall'aeroporto al centro:** l'aeroporto più usato è **Marsiglia Provenza (MRS)**. · **Navetta A1** (ex linea 91) per la stazione Saint-Charles: circa 15 € con le tariffe 2026, 25-50 minuti, ogni 10-20 minuti dalle 4 circa a tarda sera, biglietto alle macchinette o online · **treno**: bus LeBus 13 (a pagamento, circa 5-10 minuti) fino alla stazione Vitrolles Aéroport Marseille Provence, poi TER per Saint-Charles in circa 15-20 minuti oppure per Avignone, dove comincia l'itinerario, in circa un'ora · **taxi** col tassametro: circa 60 € di giorno e 70 € di notte per Marsiglia · l'auto a noleggio conviene ritirarla in aeroporto, evitando di entrare in città.
 
 ## Itinerario giorno per giorno
 ### Giorno 1 — Avignone
@@ -24,7 +24,7 @@ Siamo partiti dalla Provenza dei papi: ad **Avignone**, il Palazzo dei Papi, il 
 
 Poi si scende al **Ponte Saint-Bénezet**, il ponte della canzone, interrotto a metà sul Rodano, e si sale al giardino del **Rocher des Doms**, da cui si vedono il fiume e il ponte dall'alto. Il pomeriggio è per il centro dentro le mura, la piazza dell'Orologio e le vie intorno a Les Halles, il mercato coperto. *A luglio c'è il Festival: la città è bellissima e piena, e i prezzi per dormire salgono molto.*
 
-**In pratica:** Palazzo dei Papi circa 14,50 €, biglietto combinato con il ponte circa 17 €, con il ponte valido 24 ore dal primo ingresso · il centro si gira a piedi, l'auto conviene lasciarla nei parcheggi fuori dalle mura · per dormire Avignone o Saint-Rémy, come base per i primi giorni.
+**In pratica:** Palazzo dei Papi 16 €, biglietto combinato con giardini e ponte 19,50 € (tariffe dall'agosto 2026), con il ponte valido 24 ore dal primo ingresso · il centro si gira a piedi, l'auto conviene lasciarla nei parcheggi fuori dalle mura · per dormire Avignone o Saint-Rémy, come base per i primi giorni.
 
 ### Giorno 2 — Pont du Gard e Nîmes
 Il **Pont du Gard** si guarda dal basso, e d'estate con il bagno nel fiume. Poi siamo andati a **Nîmes**, con l'arena romana e la Maison Carrée. Conviene arrivare al Pont du Gard presto, quando la luce batte sull'acquedotto e i parcheggi sono ancora vuoti. Si attraversa il ponte al livello inferiore, si scende sulla riva del Gardon per vederlo dal basso, e chi ha tempo segue i sentieri tra la macchia che portano ai resti dell'acquedotto e ai punti panoramici.
@@ -45,7 +45,7 @@ Una giornata intera nel delta: i fenicotteri a Pont de Gau, una passeggiata a ca
 
 Poi la **passeggiata a cavallo**, con i cavalli bianchi della Camargue, tra stagni e spiagge: molti maneggi lungo la strada per Saintes-Maries offrono uscite di un'ora o due anche per chi non è mai salito in sella. Il pomeriggio è per **Saintes-Maries-de-la-Mer**, con la chiesa fortificata: dal tetto si vede tutto il delta e il mare. Verso sera si torna verso gli stagni, quando la luce si abbassa e gli uccelli si muovono di più.
 
-**In pratica:** Pont de Gau aperto tutti i giorni, ingresso circa 8,50 €, orari ridotti d'inverno da controllare sul sito del parco · per il cavallo conviene scegliere un maneggio con uscite in piccoli gruppi e prenotare il giorno prima · a fine maggio e a ottobre Saintes-Maries ospita grandi pellegrinaggi: il paese si riempie.
+**In pratica:** Pont de Gau aperto tutti i giorni, ingresso circa 8,50 € (da verificare sul sito del parco), orari ridotti d'inverno da controllare sul sito del parco · per il cavallo conviene scegliere un maneggio con uscite in piccoli gruppi e prenotare il giorno prima · a fine maggio e a ottobre Saintes-Maries ospita grandi pellegrinaggi: il paese si riempie.
 
 ### Giorno 5 — Aigues-Mortes e le Alpilles
 Le mura di **Aigues-Mortes** e le saline rosa, poi le Alpilles e **Saint-Rémy-de-Provence**. **Aigues-Mortes** è una città fortificata del Duecento, costruita da Luigi IX per avere un porto sul Mediterraneo: si sale sulle mura e si fa il giro completo dei bastioni, con le **saline** che si allungano verso il mare.
@@ -62,11 +62,11 @@ A pochi minuti c'è l'**abbazia di Sénanque**, che a luglio si trova circondata
 **In pratica:** Sentiero delle ocre circa 3,50 €, trenta minuti per il percorso breve e un'ora per quello lungo · scarpe chiuse e vestiti che non temono la polvere rossa · per dormire Gordes o Apt come base per il Luberon.
 
 ### Giorno 7 — Le Gole del Verdon
-È la sorpresa del viaggio: pochi lo mettono in programma, e il **Verdon** resta uno dei paesaggi più spettacolari di Francia, con un'acqua di un verde che sembra ritoccato. Si cammina sul fondo del canyon oppure si entra in kayak dal lago di Sainte-Croix. La giornata si organizza in base a cosa si sceglie. Chi cammina fa il **sentiero Blanc-Martel**, una dozzina di chilometri sul fondo delle gole, con scale e gallerie, partendo presto: servono sei-sette ore e una torcia per i tunnel.
+È la sorpresa del viaggio: pochi lo mettono in programma, e il **Verdon** resta uno dei paesaggi più spettacolari di Francia, con un'acqua di un verde che sembra ritoccato. Si cammina sul fondo del canyon oppure si entra in kayak dal lago di Sainte-Croix. La giornata si organizza in base a cosa si sceglie. Chi cammina fa il **sentiero Blanc-Martel**, circa quindici chilometri sul fondo delle gole, con scale e gallerie, partendo presto: servono sei-sette ore e una torcia per i tunnel.
 
 Chi preferisce l'acqua noleggia un kayak o un pedalò al **Pont du Galetas**, sul **lago di Sainte-Croix**, e risale l'ingresso del canyon tra pareti verticali. In entrambi i casi la sera si percorre la **Route des Crêtes** sopra La Palud, con i belvedere sul canyon, e ci si ferma a **Moustiers-Sainte-Marie**, il paese della ceramica con la stella appesa tra due rocce.
 
-**In pratica:** per il Blanc-Martel una navetta stagionale riporta al punto di partenza, con date da controllare ogni anno · kayak e pedalò si noleggiano a ore, d'estate meglio arrivare all'apertura · le strade delle gole sono strette e lente: contare tempi doppi rispetto alla mappa.
+**In pratica:** per il Blanc-Martel c'è una navetta stagionale da prenotare online: la mattina porta da La Palud-sur-Verdon allo Chalet de la Maline, il pomeriggio riporta da Point Sublime a La Palud, quindi l'auto si lascia in paese · date e tratti del sentiero chiusi per frane si controllano ogni anno sul sito della navetta del parco · kayak e pedalò si noleggiano a ore, d'estate meglio arrivare all'apertura · le strade delle gole sono strette e lente: contare tempi doppi rispetto alla mappa.
 
 ### Giorno 8 — Aix-en-Provence e Marsiglia
 Il Cours Mirabeau ad **Aix**, poi **Marsiglia**: il Vieux-Port, Le Panier, il MuCEM e la bouillabaisse. Per Aix e Marsiglia serve la vignetta Crit'Air. La mattina ad **Aix-en-Provence** si passa sul **Cours Mirabeau**, il viale dei platani e delle fontane, e nella città vecchia, con i mercati nelle piazze. Gli appassionati di Cézanne salgono al suo atelier, sulla collina a nord del centro.
@@ -83,7 +83,7 @@ Si parte presto, con molta acqua e scarpe da trekking. Dalla parte di Marsiglia 
 **In pratica:** l'accesso del giorno si controlla sul sito della prefettura o sull'app Mes Calanques · per Sugiton la prenotazione apre tre giorni prima e si annulla da sola se il massiccio viene chiuso · per dormire Cassis, comoda sia per i sentieri sia per le barche.
 
 ### Giorno 10 — Un castello cataro o Carcassonne, e partenza
-Chi prosegue verso ovest chiude con un castello cataro o con **Carcassonne** di sera, prima del rientro. Dalla Provenza a **Carcassonne** ci sono più di tre ore d'autostrada, per cui conviene partire la mattina. Chi sceglie un **castello cataro** punta su **Peyrepertuse** o **Quéribus**, arroccati sulle creste delle Corbières, a un'ora e mezza circa da Carcassonne: si sale a piedi dal parcheggio, con il vento che spesso soffia forte, e la vista si apre fino ai Pirenei.
+Chi prosegue verso ovest chiude con un castello cataro o con **Carcassonne** di sera, prima del rientro. Da Cassis a **Carcassonne** ci sono circa tre ore e tre quarti d'autostrada, per cui conviene partire la mattina. Chi sceglie un **castello cataro** punta su **Peyrepertuse** o **Quéribus**, arroccati sulle creste delle Corbières, a un'ora e mezza circa da Carcassonne: si sale a piedi dal parcheggio, con il vento che spesso soffia forte, e la vista si apre fino ai Pirenei.
 
 Chi va direttamente a Carcassonne entra nella **Cité**, la città fortificata sulla collina, e visita il castello comtale e il giro delle mura nel pomeriggio. Le vie interne sono piene di negozi di souvenir, ma basta salire sul camminamento per tornare al medioevo, con la doppia cinta di mura e le torri coniche. La sera la Cité si svuota dei gruppi e le mura illuminate sono il modo giusto di chiudere il viaggio.
 

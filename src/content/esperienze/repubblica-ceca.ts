@@ -38,12 +38,12 @@ export const esperienzeRepubblicaCeca: Esperienza[] = [
     nome: 'Jewish Town Ticket: il quartiere ebraico di Josefov',
     localita: 'Josefov, Staré Město, Praga',
     cosE:
-      'Il biglietto unico del Museo Ebraico di Praga che dà accesso a sei siti storici di Josefov: la Sinagoga Vecchia-Nuova (Staronová synagoga, la più antica sinagoga attiva d\'Europa, con biglietto separato), l\'Antico Cimitero Ebraico con le sue migliaia di lapidi sovrapposte, e le sinagoghe Pinkas, Maisel, Klausen e Spagnola, ciascuna oggi sede di un\'esposizione diversa sulla storia della comunità ebraica ceca.',
+      'Il biglietto unico del Museo Ebraico di Praga che dà accesso a sei siti storici di Josefov: la Sinagoga Vecchia-Nuova (Staronová synagoga, la più antica sinagoga attiva d\'Europa, compresa nel biglietto dal 2024), l\'Antico Cimitero Ebraico con le sue migliaia di lapidi sovrapposte, e le sinagoghe Pinkas, Maisel, Klausen e Spagnola, ciascuna oggi sede di un\'esposizione diversa sulla storia della comunità ebraica ceca.',
     percheFarla:
       'Josefov, nel cuore di Staré Město, conserva una delle collezioni di sinagoghe storiche meglio preservate d\'Europa. Paradossalmente si è salvata perché i nazisti la vollero conservare come "museo di una razza estinta", ed è questo a dare al quartiere un peso storico che una passeggiata tra le sue eleganti vie di oggi non trasmette.',
     durata: 'circa 2-3 ore per visitare tutti i siti inclusi nel biglietto con calma',
     periodo: 'tutto l\'anno; alcuni siti chiudono per le festività ebraiche e il sabato (Shabbat), quindi conviene controllare prima',
-    costo: 'Jewish Town Ticket attorno ai 600 CZK per adulto; la Sinagoga Vecchia-Nuova richiede un biglietto a parte',
+    costo: 'Jewish Town Ticket 600 CZK per adulto (circa 25 € al cambio di dicembre 2026), 400 CZK studenti fino a 26 anni, 200 CZK bambini 7-15 anni; comprende anche la Sinagoga Vecchia-Nuova',
     comePrenotare: 'Si compra online sul sito del Museo Ebraico di Praga o alle biglietterie delle sinagoghe Spagnola, Klausen o Pinkas; fuori dai weekend di alta stagione non serve prenotare con largo anticipo.',
     cosaPortare: 'Nessuna attrezzatura particolare; abbigliamento rispettoso per l\'ingresso nei luoghi di culto.',
     perChiEAdatta: 'A chi vuole capire la storia della comunità ebraica praghese, oltre la superficie del quartiere; meno a chi ha solo mezza giornata e vuole vedere anche il resto di Staré Město.',

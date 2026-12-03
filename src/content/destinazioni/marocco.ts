@@ -2099,7 +2099,7 @@ export const destinazioniMarocco: Destinazione[] = [
         nome: 'Volubilis',
         testo:
           'Abitata già nel III secolo a.C., forse capitale del regno di Mauretania, diventò romana quando Roma annesse la Mauretania nel 44 d.C. Alla fine del II secolo aveva circa 20.000 abitanti e viveva di olio d\'oliva. Verso il 285 cadde in mano alle tribù locali e Roma non la riprese più. Restano il Decumano Massimo, la basilica, il Campidoglio, l\'Arco di Caracalla del 217 e i mosaici nelle case, come le Fatiche di Ercole e Orfeo.',
-        come: 'Circa 30 km a nord di Meknès (mezz\'ora di strada) e circa 70 km da Fès (un\'ora e mezza), in auto con autista o taxi. Si visita a piedi lungo il percorso del sito.',
+        come: 'Circa 30 km a nord di Meknès (mezz\'ora di strada) e circa 90 km da Fès (un\'ora e mezza), in auto con autista o taxi. Si visita a piedi lungo il percorso del sito.',
         quando: 'Mattina presto: il sito è aperto e quasi senza ombra.',
         tempo: 'un paio d\'ore',
         consiglio: 'Cappello, acqua e scarpe chiuse. Una guida aiuta a leggere le rovine.',

@@ -79,7 +79,7 @@ export const esperienzeBolivia: Esperienza[] = [
     durata: '3 días, 2 noches (existe también la versión de un día solo por el salar)',
     periodo:
       "mayo-octubre para el salar seco y transitable por completo; enero-marzo para el efecto espejo, aunque con varias paradas inaccesibles",
-    costo: 'unos 150-250 $ por persona según el operador, más la entrada a la reserva Eduardo Avaroa',
+    costo: 'unos 200-350 $ por persona según el operador, más la entrada a la reserva Eduardo Avaroa',
     comePrenotare:
       "A través de las agencias de Uyuni o de La Paz. La agencia se elige por el mantenimiento de los vehículos, no por el precio: se viaja por pistas aisladas a más de 4.500 metros, donde una avería seria es un problema difícil de resolver.",
     cosaPortare:

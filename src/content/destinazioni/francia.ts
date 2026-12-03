@@ -2182,7 +2182,7 @@ export const destinazioniFrancia: Destinazione[] = [
       {
         "titolo": "1 giorno",
         "tappe": [
-          "Mattina: Chenonceau all'apertura, con il biglietto a orario già prenotato",
+          "Mattina: Chenonceau all'apertura, con il biglietto già comprato online",
           "Pranzo ad Amboise, nelle vie sotto il castello",
           "Pomeriggio: Clos Lucé e la tomba di Leonardo nella cappella del castello di Amboise",
           "Sera: cena ad Amboise o un giro in bici lungo l'argine"
@@ -2297,7 +2297,7 @@ export const destinazioniFrancia: Destinazione[] = [
       },
       {
         "domanda": "Bisogna prenotare i biglietti?",
-        "risposta": "Per Chenonceau conviene prenotare l'orario d'ingresso online, soprattutto d'estate; anche Chambord e il Clos Lucé si comprano online. Cheverny vende i biglietti solo sul posto."
+        "risposta": "Per Chenonceau conviene comprare il biglietto online, soprattutto d'estate, e prenotare l'audioguida se serve; anche Chambord e il Clos Lucé si comprano online. Cheverny vende i biglietti solo sul posto."
       },
       {
         "domanda": "Quanto costa entrare nei castelli?",
@@ -2743,7 +2743,7 @@ export const destinazioniFrancia: Destinazione[] = [
       '**Auto, con un guidatore che non assaggia**, oppure **escursioni accompagnate in giornata**, che in tutte queste regioni esistono e risolvono il problema. Due alternative che funzionano: in **Alsazia** la Route des Vins si fa benissimo **in bicicletta**, perché i villaggi distano pochi chilometri e c\'è una rete ciclabile; in **Borgogna** una ciclabile lungo la Côte collega i paesi del vigneto. **Sputare durante le degustazioni è la norma professionale, e nessuno si offende.**',
     periodoMigliore:
       '**settembre e ottobre**, per la vendemmia e i colori. Da sapere: **durante la vendemmia molte proprietà sospendono o riducono le visite** perché stanno lavorando, quindi conviene chiedere prima. **Maggio e giugno** sono ottimi per il paesaggio e più facili per le prenotazioni. L\'**Alsazia a dicembre** è un caso a sé: i mercatini di Natale (quello di Strasburgo è il più antico di Francia) riempiono i villaggi e fanno salire i prezzi.',
-    costi: "Molto variabili. In Champagne e in Borgogna le visite alle grandi maison e ai domaine più noti sono care e vanno prenotate: da Moët & Chandon la visita base costa circa 62 €. Nelle denominazioni minori e dai piccoli produttori si spende poco o niente, e in Alsazia la degustazione spesso si paga con l'acquisto di qualche bottiglia. **La Borgogna è la regione più difficile e più cara di tutte**: molti domaine non ricevono il pubblico, e quelli che lo fanno vogliono essere contattati prima. Budget indicativo al giorno a persona, in doppia e senza auto: basso 80-110 € (Alsazia, Giura), medio 150-220 €, alto oltre 350 € con visite nelle grandi maison e cene stellate.",
+    costi: "Molto variabili. In Champagne e in Borgogna le visite alle grandi maison e ai domaine più noti sono care e vanno prenotate: da Moët & Chandon la visita base (Impériale) costa circa 48 €, la Signature 65 €. Nelle denominazioni minori e dai piccoli produttori si spende poco o niente, e in Alsazia la degustazione spesso si paga con l'acquisto di qualche bottiglia. **La Borgogna è la regione più difficile e più cara di tutte**: molti domaine non ricevono il pubblico, e quelli che lo fanno vogliono essere contattati prima. Budget indicativo al giorno a persona, in doppia e senza auto: basso 80-110 € (Alsazia, Giura), medio 150-220 €, alto oltre 350 € con visite nelle grandi maison e cene stellate.",
     erroriDaEvitare: [
       '**Presentarsi senza appuntamento.** In Francia le cantine non sono negozi: la visita si concorda, e in Borgogna spesso non la si ottiene',
       'Andare in vendemmia senza chiedere prima: è il periodo più bello, ed è quello in cui molti produttori non ricevono',
@@ -2900,7 +2900,7 @@ export const destinazioniFrancia: Destinazione[] = [
         come: "Treno regionale da Reims in circa mezz'ora; dalla stazione all'Avenue si va a piedi.",
         quando: "Primavera e autunno; vendemmia tra fine agosto e settembre.",
         tempo: "mezza giornata",
-        costo: "Avenue libera; da Moët & Chandon la visita base costa circa 62 € (2026)",
+        costo: "Avenue libera; da Moët & Chandon la visita base (Impériale) costa circa 48 €, la Signature 65 € (2026)",
         lat: 49.0412,
         lng: 3.9697,
         consiglio: "L'Avenue de Champagne si percorre a piedi in un'ora con calma.",
@@ -3160,7 +3160,7 @@ export const destinazioniFrancia: Destinazione[] = [
       },
       {
         domanda: "Quanto costa una degustazione in Francia?",
-        risposta: "Dai piccoli produttori alsaziani è spesso gratuita o compresa nell'acquisto. Nelle grandi maison della Champagne si pagano qualche decina di euro: da Moët & Chandon la visita base costa circa 62 €.",
+        risposta: "Dai piccoli produttori alsaziani è spesso gratuita o compresa nell'acquisto. Nelle grandi maison della Champagne si pagano qualche decina di euro: da Moët & Chandon la visita base (Impériale) costa circa 48 €, la Signature 65 €.",
       },
       {
         domanda: "Quando conviene andare per la vendemmia?",
@@ -3185,11 +3185,11 @@ export const destinazioniFrancia: Destinazione[] = [
     giorniConsigliati: '6-8 giorni',
     visitataPersonalmente: true,
     introduzione:
-      'Nell\'immaginario la Provenza coincide con due settimane di lavanda in fiore. In realtà è un territorio enorme, con il canyon più profondo d\'Europa, la più alta concentrazione di monumenti romani fuori dall\'Italia, un parco nazionale di falesie calcaree sul mare e una montagna dipinta ottanta volte dallo stesso pittore.',
+      'Nell\'immaginario la Provenza coincide con due settimane di lavanda in fiore. In realtà è un territorio enorme, con uno dei canyon più profondi d\'Europa, la più alta concentrazione di monumenti romani fuori dall\'Italia, un parco nazionale di falesie calcaree sul mare e una montagna dipinta ottanta volte dallo stesso pittore.',
     percheAndarci:
       'Qui la luce ha cambiato la storia della pittura (Cézanne, Van Gogh, i fauve), e si capisce subito perché: il mistral pulisce l\'aria e i colori diventano saturi, quasi innaturali. E a un\'ora l\'uno dall\'altra ci sono un acquedotto romano alto quasi cinquanta metri e una gola dove l\'acqua è verde smeraldo tra pareti di settecento metri.',
     cosaVedere: [
-      'Le **Gole del Verdon**, il canyon più profondo d\'Europa, con il lago di Sainte-Croix all\'uscita e la strada panoramica sul bordo',
+      'Le **Gole del Verdon**, uno dei canyon più profondi d\'Europa, con il lago di Sainte-Croix all\'uscita e la strada panoramica sul bordo',
       'Il **Luberon** con i villaggi arroccati: **Gordes**, **Roussillon** con le cave di ocra e il sentiero tra le terre rosse, Ménerbes, Bonnieux, Lacoste',
       'L\'**altopiano di Valensole** e quello di **Sault**, i due grandi paesaggi della lavanda, che fioriscono e si tagliano in periodi diversi',
       '**Avignone** con il **Palazzo dei Papi**, il più grande palazzo gotico del mondo, e il ponte rimasto a metà',
@@ -3304,7 +3304,7 @@ export const destinazioniFrancia: Destinazione[] = [
       },
     ],
     miaEsperienza:
-      'In Provenza le aspettative si sistemano in un giorno, a patto di fare una cosa: uscire dal Luberon. I villaggi arroccati sono bellissimi, ma è lì che si concentra tutto. In agosto a Gordes si gira quaranta minuti per parcheggiare e poi si cammina in fila per una via di negozi. A un\'ora di distanza ci sono le Gole del Verdon, il canyon più profondo d\'Europa, che quasi nessuno mette in programma. Si cammina sul fondo tra pareti verticali di centinaia di metri, con l\'acqua verde smeraldo accanto e tunnel scavati nella roccia da attraversare con la torcia. Oppure ci sono i romani. L\'arena di Nîmes è l\'anfiteatro romano meglio conservato del mondo e ci fanno ancora gli spettacoli; il Pont du Gard faceva parte di un acquedotto che portava l\'acqua per cinquanta chilometri con una pendenza media di venticinque centimetri al chilometro, un margine d\'errore che oggi si ottiene con il laser. Sulla lavanda c\'è una sola cosa da sapere: ha un calendario, e il calendario non aspetta. Fiorisce e viene tagliata, e chi arriva ad agosto pensando ai campi viola trova le stoppie e non ci crede.',
+      'In Provenza le aspettative si sistemano in un giorno, a patto di fare una cosa: uscire dal Luberon. I villaggi arroccati sono bellissimi, ma è lì che si concentra tutto. In agosto a Gordes si gira quaranta minuti per parcheggiare e poi si cammina in fila per una via di negozi. A un\'ora di distanza ci sono le Gole del Verdon, uno dei canyon più profondi d\'Europa, che quasi nessuno mette in programma. Si cammina sul fondo tra pareti verticali di centinaia di metri, con l\'acqua verde smeraldo accanto e tunnel scavati nella roccia da attraversare con la torcia. Oppure ci sono i romani. L\'arena di Nîmes è l\'anfiteatro romano meglio conservato del mondo e ci fanno ancora gli spettacoli; il Pont du Gard faceva parte di un acquedotto che portava l\'acqua per cinquanta chilometri con una pendenza media di venticinque centimetri al chilometro, un margine d\'errore che oggi si ottiene con il laser. Sulla lavanda c\'è una sola cosa da sapere: ha un calendario, e il calendario non aspetta. Fiorisce e viene tagliata, e chi arriva ad agosto pensando ai campi viola trova le stoppie e non ci crede.',
     luoghi: [
       {
         "nome": "Gole del Verdon",
@@ -3650,7 +3650,7 @@ export const destinazioniFrancia: Destinazione[] = [
       '**Auto o bicicletta.** Le strade sono poche e dritte, e molte piste sono sterrate e chiuse al traffico. La bici va benissimo perché non c\'è un metro di dislivello, ma **il vento conta parecchio**: con il mistral, pedalare controvento sulla digue è durissimo.',
     periodoMigliore:
       '**aprile-maggio e settembre-ottobre.** In primavera ci sono la migrazione, i fenicotteri in piena attività e i fiori nelle praterie salmastre; in autunno la luce è migliore e non c\'è nessuno. **L\'estate ha due problemi seri: il caldo umido e le zanzare**, che in Camargue decidono se una serata all\'aperto si può fare o no. Repellente forte e maniche lunghe al tramonto.',
-    costi: "Bassi. Gran parte della riserva è ad **accesso libero**, i sentieri e le strade panoramiche sono gratuiti, il parco ornitologico di Pont de Gau costa 8,50 € e le torri e le mura di Aigues-Mortes 9 €. La spesa principale sono le passeggiate a cavallo e le visite alle manades. Budget indicativo al giorno a persona, in doppia e senza noleggio auto: basso 60-90 €, medio 110-160 €, alto oltre 250 € in un mas di charme.",
+    costi: "Bassi. Gran parte della riserva è ad **accesso libero**, i sentieri e le strade panoramiche sono gratuiti, il parco ornitologico di Pont de Gau costa circa 8,50 € e le torri e le mura di Aigues-Mortes 9 €. La spesa principale sono le passeggiate a cavallo e le visite alle manades. Budget indicativo al giorno a persona, in doppia e senza noleggio auto: basso 60-90 €, medio 110-160 €, alto oltre 250 € in un mas di charme.",
     erroriDaEvitare: [
       '**Venire d\'estate senza repellente.** Le zanzare della Camargue hanno la fama che si meritano, e al tramonto rendono impraticabili le zone umide',
       'Aspettarsi paesaggi spettacolari: la Camargue è piattissima e va guardata da vicino (uccelli, luce, orizzonte). Chi cerca panorami resta deluso',
@@ -4775,7 +4775,7 @@ export const destinazioniFrancia: Destinazione[] = [
       'Una traversata breve in **Vanoise** o negli **Écrins**, meno noti e molto meno affollati',
     ],
     doveDormire:
-      '**In rifugio**: è il senso di questi percorsi. Le regole sono quasi ovunque le stesse: **mezza pensione**, cena a orario fisso, camerate, **sacco lenzuolo obbligatorio**, silenzio presto e spesso **solo contanti**. **I rifugi del Tour du Mont Blanc per l\'estate si prenotano da gennaio-febbraio**, e questo vincolo decide tutto l\'itinerario: il percorso si costruisce sulle disponibilità, non il contrario.',
+      '**In rifugio**: è il senso di questi percorsi. Le regole sono quasi ovunque le stesse: **mezza pensione**, cena a orario fisso, camerate, **sacco lenzuolo obbligatorio**, silenzio presto e spesso **solo contanti**. **I rifugi del Tour du Mont Blanc si prenotano dall\'autunno prima** (per l\'estate 2027 la piattaforma ufficiale ha aperto il 15 ottobre 2026), e questo vincolo decide tutto l\'itinerario: il percorso si costruisce sulle disponibilità, non il contrario.',
     doveMangiare:
       'In rifugio la cucina è ripetitiva e sostanziosa (zuppe, polenta, formaggi, torte), e dopo tre giorni la si ama. In valle c\'è la cucina savoiarda: **raclette**, **fondue**, **tartiflette**, **Beaufort** e **Reblochon**, e i vini bianchi di Savoia. In Corsica è tutta un\'altra cosa: **charcuterie** di maiale allevato allo stato brado, **brocciu** (un formaggio fresco di siero), **castagne** in ogni forma.',
     comeArrivare:
@@ -4786,7 +4786,7 @@ export const destinazioniFrancia: Destinazione[] = [
       '**da metà giugno a metà settembre**, la finestra in cui i rifugi sono aperti e i colli alti sono liberi dalla neve. **Luglio e agosto sono i mesi più affollati**, e sul Tour du Mont Blanc la folla si sente. **Il mese migliore è settembre**: aria limpida, meno gente, rifugi ancora aperti nella prima metà del mese. A giugno i nevai rimasti sui colli alti sono un problema serio. **Il GR20 si percorre indicativamente da giugno a settembre**, con i mesi centrali molto caldi nei tratti bassi.',
     costi: "La voce principale è la mezza pensione in rifugio, che in Francia sta nella fascia alta delle Alpi. Gli impianti di risalita sono cari e vanno messi in conto a parte: l'Aiguille du Midi andata e ritorno costa tra 60,20 e 83 € secondo la data, il biglietto Montenvers-Mer de Glace con treno, telecabina e grotta 51,30 €. Da Ginevra a Chamonix i bus diretti costano circa 15-30 €. Il soccorso pubblico è in linea di principio gratuito, ma **un'assicurazione che copra rimpatrio e spese mediche resta sensata**. Budget indicativo al giorno a persona sul Tour du Mont Blanc, con mezza pensione in rifugio o posto tappa: basso 70-90 € in camerata, medio 100-140 €, alto oltre 200 € con alberghi nei paesi e trasporto bagagli.",
     erroriDaEvitare: [
-      '**Prenotare a maggio i rifugi del Tour du Mont Blanc per agosto.** Finiscono da gennaio-febbraio, ed è il vincolo su cui si costruisce tutto il viaggio',
+      '**Prenotare a maggio i rifugi del Tour du Mont Blanc per agosto.** Le prenotazioni aprono a metà ottobre dell\'anno prima e i rifugi più richiesti si riempiono presto: è il vincolo su cui si costruisce tutto il viaggio',
       'Sottovalutare i dislivelli: sul TMB le tappe hanno spesso otto-novecento metri di salita e altrettanti di discesa',
       'Partire tardi: **in quota d\'estate i temporali del pomeriggio sono regolari e violenti**, e la regola è arrivare al rifugio prima del pomeriggio',
       'Salire senza contanti: molti rifugi non hanno linea',
@@ -4893,7 +4893,7 @@ export const destinazioniFrancia: Destinazione[] = [
           },
         ],
         raccomandazione:
-          'Al primo trekking a tappe: il **Tour du Mont Blanc in versione ridotta**, tre o quattro tappe, per capire cosa vuol dire camminare più giorni di fila dormendo in rifugio. Con esperienza e allenamento: **il TMB completo**, prenotando i rifugi a gennaio. Per chi vuole montagna vera senza folla: **Vanoise o Écrins**. Il **GR20** solo sapendo bene a cosa si va incontro.',
+          'Al primo trekking a tappe: il **Tour du Mont Blanc in versione ridotta**, tre o quattro tappe, per capire cosa vuol dire camminare più giorni di fila dormendo in rifugio. Con esperienza e allenamento: **il TMB completo**, prenotando i rifugi appena aprono, a metà ottobre dell\'anno prima. Per chi vuole montagna vera senza folla: **Vanoise o Écrins**. Il **GR20** solo sapendo bene a cosa si va incontro.',
       },
     ],
     miaEsperienza:
@@ -4902,13 +4902,13 @@ export const destinazioniFrancia: Destinazione[] = [
       {
         nome: "Tour du Mont Blanc",
         testo: "Circa 165-170 km intorno al massiccio, tra Francia, Italia e Svizzera, con oltre 10.000 metri di dislivello. Di solito si fa in 9-14 giorni, da rifugio a rifugio, in senso antiorario.",
-        come: "Partenza da Les Houches o Chamonix; bus e treni per i rientri. Da Chamonix a Les Houches bus locale o treno Mont-Blanc Express in 10-15 minuti, gratis con la carta d'ospite.",
+        come: "Partenza da Les Houches o Chamonix; bus e treni per i rientri. Da Chamonix a Les Houches bus locale o treno Mont-Blanc Express in 10-15 minuti: con la carta d'ospite il treno è gratis, il bus solo scontato.",
         quando: "Luglio-metà settembre; i rifugi sono aperti solo in estate.",
         tempo: "9-14 giorni",
         costo: "Sentiero libero; si pagano rifugi e trasporti",
         lat: 45.8908,
         lng: 6.7992,
-        consiglio: "I rifugi vanno prenotati con mesi di anticipo.",
+        consiglio: "I rifugi vanno prenotati con mesi di anticipo. Il Refuge de la Croix du Bonhomme è chiuso per lavori fino al 2029: sulla tappa Les Contamines-Les Chapieux l'ultima sosta prima del colle è il Refuge de la Balme.",
       },
       {
         nome: "Lac Blanc e Grand Balcon",
@@ -5072,7 +5072,7 @@ export const destinazioniFrancia: Destinazione[] = [
       {
         nome: "Chamonix",
         perChi: "chi vuole la montagna",
-        testo: "Ben servita, con funivie e treni. La carta d'ospite data dagli alloggi include bus e treno della valle.",
+        testo: "Ben servita, con funivie e treni. La carta d'ospite data dagli alloggi rende gratis il treno della valle tra Servoz e Vallorcine e dà sconti sui bus.",
       },
       {
         nome: "Les Houches",
@@ -5136,7 +5136,7 @@ export const destinazioniFrancia: Destinazione[] = [
       },
       {
         domanda: "Quando si prenotano i rifugi del TMB?",
-        risposta: "Da gennaio-febbraio per l'estate: i più richiesti, come il Bonatti e l'Elisabetta sul versante italiano, si riempiono per primi. L'itinerario si costruisce sulle disponibilità dei rifugi.",
+        risposta: "Dall'autunno prima: per l'estate 2027 la piattaforma ufficiale montourdumontblanc.com ha aperto le prenotazioni il 15 ottobre 2026. I più richiesti, come il Bonatti e l'Elisabetta sul versante italiano, si riempiono per primi. L'itinerario si costruisce sulle disponibilità dei rifugi.",
       },
       {
         domanda: "Quanto costa salire sull'Aiguille du Midi?",

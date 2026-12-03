@@ -52,7 +52,7 @@ Pasamos a Champaña, y aquí cambia todo: las grandes maisons hay que reservarla
 
 La **catedral de Reims**, donde durante siglos se coronó a los reyes de Francia, se visita por la tarde: la fachada con el **Ángel de la sonrisa**, las naves altísimas y, en la capilla axial, las **vidrieras de Chagall**, todas en tonos azules. Al lado está el **Palacio del Tau**, la antigua residencia de los arzobispos, con el tesoro de las coronaciones. Por la noche se cena en el centro, en torno a la plaza Drouet-d'Erlon.
 
-**En la práctica:** la entrada a la catedral es gratuita, el Palacio del Tau tiene entrada aparte · quien viaja en coche lo deja en el hotel: el centro de Reims se recorre a pie · para dormir, Reims o Épernay, las dos cómodas para las maisons.
+**En la práctica:** la entrada a la catedral es gratuita, el Palacio del Tau está cerrado por obras y debería reabrir el 20 de marzo de 2027, con entrada aparte · quien viaja en coche lo deja en el hotel: el centro de Reims se recorre a pie · para dormir, Reims o Épernay, las dos cómodas para las maisons.
 
 ### Día 6 — Una crayère de Champaña
 En una maison bajamos a las **crayères**, las galerías excavadas en la creta por los romanos, y la cata vino acompañada de la explicación del remuage. En Alsacia el vino se cuenta charlando; aquí se asiste a un proceso técnico. De merienda, jambon de Reims y biscuits rosas. Las **crayères** más conocidas están en la colina de Saint-Nicaise, sede de maisons como **Pommery**, **Ruinart**, **Taittinger** y **Veuve Clicquot**: las laderas, maisons y bodegas de Champaña son patrimonio de la UNESCO desde 2015.
@@ -66,7 +66,7 @@ Fuimos a **Épernay**, donde las galerías corren bajo la propia calle. Aquí se
 
 Las visitas se reservan en la web de las maisons, y las más pequeñas a menudo reciben de manera más informal. Por la tarde se sube entre viñas hacia **Hautvillers**, el pueblo de la abadía de Dom Pérignon, con vistas a todo el valle del Marne. A la vuelta se puede parar en un pequeño viticultor, que a menudo recibe sin reserva. *En las colinas del viñedo las carreteras son estrechas y están mal señalizadas: una app de navegación ayuda más que los mapas de carreteras.*
 
-**En la práctica:** en Moët & Chandon la visita básica cuesta unos 62 € y hay que reservarla · la Avenue de Champagne se recorre a pie en una hora con calma · quien conduce entre maisons escupe en la cata, los demás toman el tren entre Reims y Épernay.
+**En la práctica:** en Moët & Chandon la visita básica (Impériale) cuesta unos 48 €, la Signature 65 € y hay que reservarla · la Avenue de Champagne se recorre a pie en una hora con calma · quien conduce entre maisons escupe en la cata, los demás toman el tren entre Reims y Épernay.
 
 ### Día 8 — Regreso
 De Reims a París hay menos de una hora de tren. Borgoña queda para el próximo viaje: es más difícil y más cara, con una acogida opuesta a la alsaciana. La última mañana queda libre para lo que se haya quedado fuera: una maison más pequeña, una vuelta por el mercado cubierto del **Boulingrin** en Reims, o una parada en el **Faro de Verzenay**, entre las viñas de la Montagne de Reims, con su museo de la viña y una amplia vista sobre las hileras.

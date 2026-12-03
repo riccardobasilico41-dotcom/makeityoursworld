@@ -12,7 +12,7 @@ export const austria: Paese = {
   durataConsigliata:
     "3-4 days for the Innere Stadt, Schönbrunn, the Belvedere and the Prater; it isn't meant to be extended into a tour of the whole country.",
   budgetIndicativo:
-    "around the European average, higher than Prague and Krakow but lower than many Western European capitals: the main museums (Schönbrunn, Belvedere, Hofburg) have tickets around €20-25, public transport is cheap and efficient, and the standing tickets at the State Opera (starting from about €13) remain one of the cheapest ways in the world to see a top-level opera performance.",
+    "around the European average, higher than Prague and Krakow but lower than many Western European capitals: the main museums (Schönbrunn, Belvedere, Hofburg) have tickets around €20-30 (the full Schönbrunn ticket about €42), public transport is cheap and efficient, and the standing tickets at the State Opera (starting from about €13) remain one of the cheapest ways in the world to see a top-level opera performance.",
   stileViaggio: ['città', 'arte', 'musica', 'gastronomia'],
   scheda: {
     documenti:
@@ -28,7 +28,7 @@ export const austria: Paese = {
     sicurezza:
       "Vienna is one of the safest cities in the world for violent crime, consistently at the top of international rankings such as the Safe Cities Index. The real risk is pickpocketing: the city records several thousand cases a year, concentrated above all on the **U3 subway line** (especially between Stephansplatz and Westbahnhof), in crowded cars at rush hour and in the most touristy places such as **Stephansplatz, the Naschmarkt on weekends and the main stations**. The **fake police officer** scam also circulates here, as in other European capitals, where people ask to check your documents or wallet: a real officer doesn't do that on the street without reason. Otherwise, the usual precautions against pickpockets in crowded places are enough.",
     trasportiInterni:
-      "A subway (U-Bahn, five lines), tram and bus network among the most efficient and extensive in Europe, run by Wiener Linien. Single ticket €3.20 since 2026, then the 24-hour ticket, the 7-day ticket and the Vienna City Card for 48 or 72 hours: for a three-to-four-day weekend compare the current prices on wienerlinien.at with the number of rides you expect. The historic center can be covered on foot for the most part anyway. You don't need a rental car.",
+      "A subway (U-Bahn, five lines), tram and bus network among the most efficient and extensive in Europe, run by Wiener Linien. Single ticket €3.20 since 2026, then the 24-hour ticket (€10.20), the 7-day ticket and the Vienna City Card for 48 or 72 hours: for a three-to-four-day weekend compare the current prices on wienerlinien.at with the number of rides you expect. The historic center can be covered on foot for the most part anyway. You don't need a rental car.",
     costoVita: "Around the Western European average: a coffee in a historic café in the center €5-7, a normal meal €15-25 per person, standing tickets at the State Opera starting from about €13.",
     lingua: "German, with an Austrian accent and some expressions different from standard German. English is widely spoken in the center, in hotels and among younger people.",
     elettricita: "230V, 50Hz, type F (Schuko) sockets: European two-pin plugs (type C) almost always fit; three-pin grounded ones may require an adapter.",

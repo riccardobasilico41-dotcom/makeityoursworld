@@ -12,7 +12,7 @@ export const paesiBassi: Paese = {
   durataConsigliata:
     "3-4 días para el casco histórico, el anillo de canales y los museos principales; el resto de los Países Bajos queda fuera.",
   budgetIndicativo:
-    "Ámsterdam es una de las capitales más caras de Europa occidental, como París o Londres. Los gastos fijos que más pesan son las entradas de los museos mayores (Rijksmuseum y Museo Van Gogh, unos 20-25 € cada una) y la Casa de Ana Frank (unos 16 €, que hay que reservar con mucha antelación), más el alquiler de bici (10-15 € al día) y un crucero por los canales (15-20 €).",
+    "Ámsterdam es una de las capitales más caras de Europa occidental, como París o Londres. Los gastos fijos que más pesan son las entradas de los museos mayores (Rijksmuseum y Museo Van Gogh, unos 25 € cada una) y la Casa de Ana Frank (16,50 €, que hay que reservar con mucha antelación), más el alquiler de bici (unos 12-20 € al día) y un crucero por los canales (15-20 €).",
   stileViaggio: ['città', 'arte', 'storia', 'cicloturismo'],
   scheda: {
     documenti:

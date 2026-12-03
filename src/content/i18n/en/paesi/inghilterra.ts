@@ -33,7 +33,7 @@ export const inghilterra: Paese = {
     fusoOrario: 'UTC+0, UTC+1 in summer: one hour behind Central European Time all year round (the United Kingdom also has daylight saving time).',
     clima:
       'Temperate and changeable: it can rain in any month, and within the same day you go from sun to clouds. Summer is usually warm but rarely too hot. Dress in layers and keep a waterproof jacket.',
-    emergenze: 'Emergency number 999. Most embassies are in London.',
+    emergenze: '999 and 112 both work. Most embassies are in London: look up your own country\'s before leaving. For Italian citizens, the Italian Embassy is at Italy House, 4-5 Buckingham Gate, London SW1E 6JP (+44 20 7312 2200, amblondra.esteri.it), and the Italian Consulate in Manchester, reopened in 2022, is at The Chancery, 58 Spring Gardens, Manchester M2 1EW (consmanchester.esteri.it).',
     primaDiPartire: {
       documento: 'EU citizens need a passport valid for the whole stay; ID cards are accepted only in a few cases, such as EU Settlement Scheme status.',
       visto: 'No visa for tourism up to 6 months, but EU and US citizens need an ETA (£20, via GOV.UK or the UK ETA app, linked to the passport). British and Irish citizens don\'t need one.',

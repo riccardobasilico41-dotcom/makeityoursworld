@@ -2096,7 +2096,7 @@ export const destinazioniMarocco: Destinazione[] = [
         nome: 'Volubilis',
         testo:
           'Habitada ya en el siglo III a. C., quizá capital del reino de Mauritania, pasó a ser romana cuando Roma anexionó Mauritania en el 44 d. C. A finales del siglo II tenía unos 20.000 habitantes y vivía del aceite de oliva. Hacia el 285 cayó en manos de las tribus locales y Roma ya no la recuperó. Quedan el Decumano Máximo, la basílica, el Capitolio, el Arco de Caracalla del 217 y los mosaicos de las casas, como los Trabajos de Hércules y Orfeo.',
-        come: 'Unos 30 km al norte de Mequinez (media hora por carretera) y unos 70 km desde Fez (una hora y media), en coche con conductor o taxi. Se visita a pie siguiendo el recorrido del yacimiento.',
+        come: 'Unos 30 km al norte de Mequinez (media hora por carretera) y unos 90 km desde Fez (una hora y media), en coche con conductor o taxi. Se visita a pie siguiendo el recorrido del yacimiento.',
         quando: 'A primera hora: el yacimiento está al aire libre y casi sin sombra.',
         tempo: '2 horas',
         consiglio: 'Sombrero, agua y calzado cerrado. Un guía ayuda a leer las ruinas.',

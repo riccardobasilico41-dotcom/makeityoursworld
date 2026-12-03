@@ -17,7 +17,7 @@ export const esperienzePeru: Esperienza[] = [
     percheFarla: 'È l\'unico modo per vedere Machu Picchu dall\'alto e capirne l\'impianto: dalla cittadella non si percepisce la forma dell\'insieme. Io l\'ho fatto ed è bellissimo, ma va prenotato per tempo.',
     durata: 'circa 2-3 ore andata e ritorno, oltre alla visita del sito',
     periodo: 'tutto l\'anno, con fasce orarie assegnate; nella stagione delle piogge i gradini diventano scivolosi',
-    costo: 'il circuito che include Huayna Picchu o la Montaña Machu Picchu costa circa 200 soles (54$ circa), contro i circa 152 soles del circuito base',
+    costo: 'il circuito che include Huayna Picchu o la Montaña Machu Picchu costa circa 211 soles (circa 61 $), contro i circa 163 soles del circuito base',
     comePrenotare:
       'Solo sul portale ufficiale del Ministero della Cultura, tuboleto.cultura.pe. La disponibilità va controllata con almeno 2-3 mesi di anticipo in qualsiasi stagione e 3-4 mesi per i mesi di punta (giugno, luglio, agosto): i posti sono pochissimi e finiscono in fretta.',
     cosaPortare: 'Scarpe con buona presa, acqua, e la consapevolezza che alcuni tratti sono stretti ed esposti.',
@@ -92,7 +92,7 @@ export const esperienzePeru: Esperienza[] = [
     percheFarla: 'Perché è l\'unico momento del giro sul lago in cui si esce dal circuito turistico degli Uros e si sta con chi ci vive: per me è il ricordo del lago rimasto più impresso.',
     durata: '2 giorni, 1 notte, partendo dal porto di Puno',
     periodo: 'tutto l\'anno; da maggio a settembre le giornate sono più soleggiate ma le notti gelide',
-    costo: 'indicativamente 30-60$ a persona per il tour di due giorni, tra i migliori rapporti qualità-prezzo del Perù',
+    costo: 'indicativamente 65-120$ a persona per il tour di due giorni, secondo l\'operatore, tra i migliori rapporti qualità-prezzo del Perù',
     comePrenotare: 'Tramite le agenzie di Puno, anche il giorno prima; conviene sceglierne una che lavori direttamente con le famiglie dell\'isola.',
     cosaPortare:
       'Vestiti pesanti per la notte (a 3.800 metri non c\'è riscaldamento nelle case), torcia, contanti in piccoli tagli e, se si vuole, un piccolo dono utile per la famiglia ospitante: generi alimentari più che souvenir.',

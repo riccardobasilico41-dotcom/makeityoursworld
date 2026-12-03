@@ -72,7 +72,7 @@ export const destinazioniCostaRica: Destinazione[] = [
         "url": "https://www.teatronacional.go.cr/",
         "consiglio": "Book ahead if you want to attend a show.",
         "orari": "Visits and box office 9am-4pm",
-        "costo": "Building visit 3,500 colones for foreigners, about €6 (2026)",
+        "costo": "Building visit 3,500 colones for foreigners, about €7 (2026)",
         "lat": 9.93316,
         "lng": -84.07697
       },
@@ -82,7 +82,7 @@ export const destinazioniCostaRica: Destinazione[] = [
         "come": "On foot from the center: Plaza de la Cultura, between avenida 0 and 2, calle 5.",
         "quando": "Morning or a rainy afternoon.",
         "tempo": "1-1.5 hours",
-        "costo": "8,800 colones for foreigners, about €15; 6,950 for students (2026)",
+        "costo": "8,800 colones for foreigners, about €18; 6,950 for students (2026)",
         "url": "https://www.museosdelbancocentral.org/",
         "orari": "Daily 9am-4:30pm",
         "lat": 9.9335,
@@ -402,7 +402,7 @@ export const destinazioniCostaRica: Destinazione[] = [
         come: "Between Cocles and Playa Chiquita, by bike or tuk-tuk from town.",
         quando: "Morning, on the guided tour.",
         tempo: "1.5-2 hours",
-        orari: "Guided tours daily at 9.30 and 11.30 am; private tour at 2 pm, limited places",
+        orari: "Guided tours Monday to Saturday at 9.30 and 11.30 am; private tour at 2 pm, limited places. Closed on Sundays",
         lat: 9.6428,
         lng: -82.72347,
         url: "https://www.jaguarrescue.foundation/en-us/",
@@ -464,7 +464,7 @@ export const destinazioniCostaRica: Destinazione[] = [
         "Afternoon: Playa Cocles and happy hour",
       ] },
       { titolo: "2 days", tappe: [
-        "Day 1: bike along the coast to Punta Uva, Jaguar Rescue Center in the morning",
+        "Day 1: bike along the coast to Punta Uva, Jaguar Rescue Center in the morning (closed on Sundays)",
         "Day 2: full Cahuita tour with a guide, Bribri community and chocolate",
       ] },
       { titolo: "3 days", tappe: [

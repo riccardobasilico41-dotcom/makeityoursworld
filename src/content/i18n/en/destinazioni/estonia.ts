@@ -38,7 +38,7 @@ export const destinazioniEstonia: Destinazione[] = [
       "The old center is all walkable. Public transport links the center with Kadriorg and Telliskivi, with cheap tickets to buy in the app or at ticket offices.",
     periodoMigliore:
       "May to September, for the milder weather and very long days near the solstice; June to August is the busiest season in the Old Town. Winter (November to March) is cold and dark, but the snow on the medieval roofs and the Christmas market in Town Hall Square have their charm.",
-    costi: "A bit pricier than Vilnius and Riga, much cheaper than Helsinki. Daily budget per person with a shared double room: €60-80 on a tight budget (simple room or hostel, lunches in Telliskivi), €110-160 mid-range (3-star hotel, a museum or tower, restaurant dinner), over €220 with a 4-5-star hotel in the Old Town. 2026 admissions: Kiek in de Kök €16, Kumu €16, Lennusadam €22, TV Tower €18-19.",
+    costi: "A bit pricier than Vilnius and Riga, much cheaper than Helsinki. Daily budget per person with a shared double room: €60-80 on a tight budget (simple room or hostel, lunches in Telliskivi), €110-160 mid-range (3-star hotel, a museum or tower, restaurant dinner), over €220 with a 4-5-star hotel in the Old Town. 2026 admissions: Kiek in de Kök €16 for the whole museum (€12 for the four towers only), Kumu €16, Lennusadam €22, TV Tower €18-19.",
     erroriDaEvitare: [
       "Stopping at the Old Town: Kadriorg and Telliskivi show the tsarist and the contemporary Tallinn, which the medieval center alone doesn't tell",
       "Going up Toompea and skipping the two viewing platforms (Kohtuotsa and Patkuli): they're a few steps from each other and look at the lower town from different angles",
@@ -90,12 +90,12 @@ export const destinazioniEstonia: Destinazione[] = [
         come: "On foot, along Müürivahe.",
         quando: "Daytime, in good conditions.",
         tempo: "1-2 hours",
-        costo: "Kiek in de Kök €16, bastion passages €10 (2026); from October to April closed on Mondays, open 11-18",
+        costo: "full ticket €16 (the whole museum, bastion passages included); four towers only (Kiek in de Kök, Maiden Tower, Marstal, Gate Tower) €12; bastion passages only €10 (2026); from October to April closed on Mondays, open 11-18",
         orari: "11-18; closed on Mondays from October to April. Until the end of 2026 the Maiden Tower and the wall walk are reached through Kiek in de Kök",
         lat: 59.4347,
         lng: 24.74127,
         url: "https://www.linnamuuseum.ee",
-        consiglio: "Combine Kiek in de Kök and the bastion passages in one visit."
+        consiglio: "To see the towers and the bastion passages in one visit, the €16 full ticket is the better deal."
       },
       {
         nome: "St Olaf's Church (Oleviste kirik)",

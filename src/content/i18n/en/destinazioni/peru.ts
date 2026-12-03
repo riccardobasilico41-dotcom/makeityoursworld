@@ -623,7 +623,7 @@ export const destinazioniPeru: Destinazione[] = [
             nome: 'Train from Ollantaytambo or Cusco',
             sintesi:
               'The classic way: a PeruRail or IncaRail train to Aguas Calientes, then a shuttle bus to the entrance. Departures from Ollantaytambo are more numerous and cheaper than those from Cusco/Poroy.',
-            costo: 'train $70-500 each way depending on class (Expedition/Voyager are the cheap ones, Vistadome is panoramic, Hiram Bingham is luxury), plus $24 for the round-trip shuttle bus and entry to the site (152 soles for foreign adults on the circuits without a mountain, 2026)',
+            costo: 'train $70-500 each way depending on class (Expedition/Voyager are the cheap ones, Vistadome is panoramic, Hiram Bingham is luxury), plus $24 for the round-trip shuttle bus and entry to the site (163 soles for foreign adults on the circuits without a mountain, 2026)',
             durata: '1 day from Ollantaytambo, better 2 with a night in Aguas Calientes',
             pro: [
               'No physical preparation required, suitable for everyone',
@@ -737,7 +737,7 @@ export const destinazioniPeru: Destinazione[] = [
       'From Aguas Calientes to the site entrance: Consettur shuttle bus, about 25 minutes and $24 round trip, or 1h30-2h on foot, uphill. Inside the site you move only along the assigned circuit.',
     periodoMigliore:
       'May-September for clear skies, but it is also when everything sells out first. April and October are a good compromise between weather and crowds',
-    costi: "For the day of the visit, train excluded: low budget about €100-130 per person (hostel in Aguas Calientes, entrance, shuttle bus, menú del día at the market); mid-range €200-300 (mid-range hotel, Expedition or Voyager train, guide); high from €700 (Vistadome or Hiram Bingham train and a luxury hotel). Entrance for foreign adults (2026): 152 soles for the circuits without a mountain, 200 soles for the routes with Huayna Picchu, Machu Picchu Mountain or the Great Cavern. An 11-sol increase for foreign adults was announced from 1 May 2026: check the final figure when you buy. There are three circuits and ten routes, with a daily cap (4,500 entries a day, 5,600 in high season). The only official seller is the Ministry of Culture portal, tuboleto.cultura.pe: everything else is a reseller with a mark-up.",
+    costi: "For the day of the visit, train excluded: low budget about €100-130 per person (hostel in Aguas Calientes, entrance, shuttle bus, menú del día at the market); mid-range €200-300 (mid-range hotel, Expedition or Voyager train, guide); high from €700 (Vistadome or Hiram Bingham train and a luxury hotel). Entrance for foreign adults (2026): 163 soles for the circuits without a mountain, 211 soles for the routes with Huayna Picchu, Machu Picchu Mountain or the Great Cavern. An 11-sol increase for foreign adults was announced from 1 May 2026: check the final figure when you buy. There are three circuits and ten routes, with a daily cap (4,500 entries a day, 5,600 in high season). The only official seller is the Ministry of Culture portal, tuboleto.cultura.pe: everything else is a reseller with a mark-up.",
     erroriDaEvitare: [
       'Booking late: for Huayna Picchu you need 2-3 months ahead in any season, 3-4 in the high season, and the spots go fast',
       'Buying tickets from unofficial resellers at inflated prices instead of on tuboleto.cultura.pe',
@@ -753,7 +753,7 @@ export const destinazioniPeru: Destinazione[] = [
         "come": "You reach Aguas Calientes by train or on foot, then the shuttle bus or a climb on foot. Inside the site the route is fixed: you choose the circuit when you buy and cannot wander freely. Rules on guides and circuits are on the official portal.",
         "quando": "The first slot is the quietest and repays the early alarm. The dry season is also when tickets sell out first.",
         "tempo": "3-4 hours",
-        "costo": "152 soles for foreign adults on the circuits without a mountain (2026). Check the current fare on the official portal, the only place to buy",
+        "costo": "163 soles for foreign adults on the circuits without a mountain (2026). Check the current fare on the official portal, the only place to buy",
         "orari": "Every day, timed entries every hour from 6:00 to 15:00. You can enter up to 30 minutes after the time on the ticket, 45 from 1 June to 15 October and on 30-31 December",
         "lat": -13.16333,
         "lng": -72.54556,
@@ -766,7 +766,7 @@ export const destinazioniPeru: Destinazione[] = [
         "come": "Separate ticket with timed entry and very limited places. The climb starts inside the site: allow plenty of time, it is steep.",
         "quando": "Morning time slots. Book well ahead, especially in peak months.",
         "tempo": "2-3 hours",
-        "costo": "200 soles for foreign adults, about €50, citadel included (Circuit 3, route 3-A, 2026)",
+        "costo": "211 soles for foreign adults, about €56, citadel included (Circuit 3, route 3-A, 2026)",
         "orari": "At the mountain checkpoint you enter at the time printed on the ticket, with no tolerance",
         "lat": -13.1575,
         "lng": -72.54722,
@@ -779,7 +779,7 @@ export const destinazioniPeru: Destinazione[] = [
         "come": "Separate limited-entry ticket, same booking rules as Huayna Picchu. The climb starts from the site.",
         "quando": "Morning slots; book well ahead.",
         "tempo": "3-4 hours up and down",
-        "costo": "200 soles for foreign adults, about €50, citadel included (Circuit 1, route 1-A, 2026)",
+        "costo": "211 soles for foreign adults, about €56, citadel included (Circuit 1, route 1-A, 2026)",
         "orari": "At the mountain checkpoint you enter at the time printed on the ticket, with no tolerance",
         "lat": -13.17448,
         "lng": -72.54197,
@@ -829,7 +829,7 @@ export const destinazioniPeru: Destinazione[] = [
         "come": "With route 3-C of Circuit 3, sold only in high season. It starts from the same checkpoint as Huayna Picchu.",
         "quando": "Morning, in the first time slots.",
         "tempo": "3-4 hours",
-        "costo": "200 soles for foreign adults, about €50, citadel included (2026)",
+        "costo": "211 soles for foreign adults, about €56, citadel included (2026)",
         "orari": "At the checkpoint you enter at the time printed on the ticket, with no tolerance",
         "url": "https://tuboleto.cultura.pe/",
         "consiglio": "Water and hiking shoes: you go down and up hundreds of steps."

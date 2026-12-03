@@ -23,11 +23,11 @@ Ci siamo stati ad agosto, che su tutte le guide è segnato come la stagione sbag
 - **Tassa turistica di Bali:** 150.000 IDR a persona, da pagare online sul sito ufficiale Love Bali (lovebali.baliprov.go.id).
 - **Voli interni:** da Denpasar a Manado si vola diretti, quando la rotta è attiva, o con scalo a Makassar. Sorong ha voli diretti da Manado, Makassar e Giacarta. Il diretto Garuda tra Sorong e Denpasar è stagionale: nel 2026 è stato sospeso da aprile e riattivato dal 25 ottobre fino a marzo 2027. Nei mesi senza diretto si passa da Makassar o da Giacarta. Le rotte cambiano spesso: controllale quando prenoti e lascia sempre margine tra un volo e l'altro.
 - **Traghetto Sorong-Waisai:** circa 2 ore. La partenza del primo pomeriggio (alle 14) c'è di solito ogni giorno, quella del mattino non sempre. Il biglietto si compra al porto, in economy o VIP: orari e prezzi vanno controllati sul posto. A Waisai si viene presi dalla barca dell'homestay.
-- **Permesso di Raja Ampat (PIN):** è obbligatorio e si paga a Sorong, all'ufficio del turismo, o al porto di Waisai; spesso è incluso nei pacchetti diving. Tieni la ricevuta, perché la controllano in diversi punti. L'importo per gli stranieri è cambiato nel 2026 e le cifre che si trovano non coincidono: va verificato al momento.
+- **Tassa del distretto e quota del parco marino di Raja Ampat:** sono due pagamenti distinti, entrambi obbligatori. La tassa d'ingresso del distretto dal 2026 costa 1.000.000 IDR a persona per gli stranieri, circa 50 € al cambio di dicembre 2026, una volta per visita, gratis sotto i 12 anni: si paga online sul sistema del distretto o, come piano B, allo sportello del porto di Waisai. La quota del parco marino è a parte, si compra su kkprajaampat.id e l'importo compare solo durante l'ordine. Dive resort e liveaboard spesso le includono: chiedilo per iscritto. Tieni le ricevute, perché le controllano in diversi punti.
 - **Contanti:** a Raja Ampat non ci sono bancomat sulle isole. Si preleva a Sorong o a Waisai, prima di partire per le isole.
 - **Fusi orari:** Bali e Sulawesi sono in WITA (UTC+8), Raja Ampat è in WIT (UTC+9). Si perde un'ora volando a Sorong.
 - **Salute:** nessuna vaccinazione obbligatoria. Per Raja Ampat e la Papua passa da un ambulatorio di medicina dei viaggi prima di partire. Gli ospedali nella regione della Papua sono pochi: secondo gov.uk un'emergenza seria può richiedere l'evacuazione. Serve un'assicurazione che la copra.
-- **Sicurezza:** gov.uk invita alla prudenza nella regione della Papua, soprattutto in Highland Papua e Central Papua, lontane da Raja Ampat, che è nella provincia di Papua Barat Daya. Prima di partire controlla gli avvisi aggiornati su viaggiaresicuri.it.
+- **Sicurezza:** Viaggiare Sicuri sconsiglia i viaggi nella regione della Papua, per i gruppi armati separatisti, senza distinguere tra le province. gov.uk indica gli scontri soprattutto in Highland Papua e Central Papua, lontane da Raja Ampat, che è nella provincia di Papua Barat Daya. Prima di partire leggi la scheda aggiornata su viaggiaresicuri.it e controlla che l'assicurazione copra la zona.
 - **In mare:** le correnti di Raja Ampat sono forti e vanno rispettate sul serio. Certi punti si fanno solo negli orari giusti, con la guida.
 - **Dall'aeroporto al centro:** a **Bali (DPS)** non ci sono treni: al banco ufficiale dei taxi negli arrivi la tariffa è fissa per zona, circa 300.000-500.000 IDR per Ubud (1-1,5 ore), mentre Grab e Gojek, dalla zona di ritiro segnalata, costano circa 200.000-300.000 IDR; la soluzione più tranquilla è l'autista mandato dall'alloggio · chi offre «transport?» appena fuori dalla dogana non è ufficiale, e i cambiavalute fuori dalle banche spesso imbrogliano · a **Manado (MDC)** il centro è a circa mezz'ora e Grab funziona · a **Sorong (SOQ)** il porto dei traghetti per Waisai è a 10-15 minuti di taxi, prezzo da concordare prima.
 
@@ -73,7 +73,7 @@ In barca dal molo di Manado al **Bunaken National Marine Park**. La traversata �
 
 Per le immersioni conviene confrontare gli operatori, guardando sicurezza, gruppi piccoli e stato dell'attrezzatura più che il prezzo. Chi fa snorkeling si fa portare sui punti delle pareti più riparati, perché in mezzo al canale la corrente può essere forte. Si pranza sull'isola o in barca e si rientra a Manado nel pomeriggio. *Il giorno dopo c'è un volo: chi si immerge deve rispettare l'intervallo di sicurezza tra l'ultima immersione e il decollo.*
 
-**In pratica:** barca Manado-Bunaken circa 30-60 minuti · ingresso al parco per gli stranieri circa 50.000 IDR al giorno, spesso incluso nei tour · crema solare reef-safe e maglia anti-UV · notte a Manado, vicino all'aeroporto.
+**In pratica:** barca Manado-Bunaken circa 30-60 minuti · ingresso al parco per gli stranieri circa 150.000 IDR a persona, spesso incluso nei tour · crema solare reef-safe e maglia anti-UV · notte a Manado, vicino all'aeroporto.
 
 ### Giorno 7 — Volo per Sorong, traghetto per Waisai e Kri
 Volo del mattino da Manado a **Sorong**, poi il traghetto delle 14 per **Waisai**, circa 2 ore. Il volo dura un'ora e mezza scarsa, ma volando a est si perde un'ora per il fuso. Dall'aeroporto al porto di Sorong ci vuole poco in taxi: si arriva con margine, si comprano i biglietti e si fa un ultimo prelievo, perché sulle isole non ci sono bancomat. A Waisai si compra il permesso del parco, e la barca dell'homestay porta a **Kri**.
@@ -136,7 +136,7 @@ Tre isole in dodici giorni si fanno, ma ogni isola merita almeno una settimana. 
 
 ## Consigli pratici / errori da non ripetere
 - **Non fissare coincidenze strette** tra i voli interni: le rotte e gli orari cambiano.
-- **Comprare il permesso di Raja Ampat solo nei punti ufficiali** (Sorong o porto di Waisai) e tenere la ricevuta.
+- **Pagare tassa del distretto e quota del parco di Raja Ampat solo sui sistemi ufficiali** (online o allo sportello del porto di Waisai) e tenere le ricevute.
 - **Prelevare a Sorong o Waisai:** sulle isole non ci sono bancomat.
 - **Dormire negli homestay** di Raja Ampat: costano meno dei resort e fanno arrivare i soldi alle famiglie.
 - **Mettere in conto il vento** da maggio a settembre: qualche trasferimento più lungo e qualche uscita saltata.
@@ -153,7 +153,7 @@ In Indonesia sono tornato per la gente, per i posti e per i sorrisi. Dodici gior
 ## Nota su questa bozza
 Da Rick vengono i ricordi di Bali, di Bunaken e di Toraja, Tomohon e Tangkoko fatti con Wale Adventure, il viaggio a Raja Ampat di agosto 2026 con il vento e il mare senza pioggia, il consiglio sugli homestay e i contatti (Villa Jacques, Pande Wirta, Wale Adventure, Paparisa, Tanjung Mefiyai, Soul Scuba Divers). Il resto viene dalle schede destinazione del sito e dalla ricerca del 5 novembre 2026: Wikivoyage e operatori per il traghetto Sorong-Waisai, il permesso e le stagioni di Raja Ampat; le notizie sulla rotta stagionale Garuda Denpasar-Sorong (ottobre 2026); il sito di Wale Adventure per i tour nel nord di Sulawesi; Wikivoyage per la strada Makassar-Toraja e i funerali; gov.uk per la sicurezza nella regione della Papua. Voli, orari e l'importo del permesso di Raja Ampat vanno ricontrollati prima di partire.
 
-Permesso di Raja Ampat: a novembre 2026 le fonti non ufficiali indicano 1.000.000 IDR per gli stranieri (prima 700.000), da confermare su kkprajaampat.com; nei dati del viaggio tolte le diciture «da verificare».
+Raja Ampat (agg. 3/12/2026): il milione di IDR è la tassa d'ingresso del distretto (Perda Raja Ampat 34/2025), la quota del parco marino è a parte su kkprajaampat.id; nei dati del viaggio tolte le diciture «da verificare».
 
 ## Tag
 `#indonesia` `#bali` `#sulawesi` `#manado` `#bunaken` `#tangkoko` `#rajaampat` `#kri` `#piaynemo` `#snorkeling` `#immersioni` `#asia`

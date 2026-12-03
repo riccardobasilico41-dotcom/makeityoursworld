@@ -30,13 +30,13 @@ export const messico: Paese = {
     fusoOrario:
       "Ojo con una trampa clásica: Quintana Roo (Cancún, Tulum, Holbox) está en UTC-5, mientras que Yucatán y Campeche están en UTC-6. En el trayecto Holbox-Chichén Itzá-Tulum se cambia de huso varias veces.",
     clima:
-      "Clima tropical cálido y húmedo todo el año, con estación seca aproximadamente de noviembre a abril. La temporada de huracanes va de junio a noviembre. La bioluminiscencia en Punta Mosquito (Holbox) se ve mejor de abril a noviembre, según las fases lunares; la eclosión de las tortugas a lo largo de la costa va de abril a octubre.",
+      "Clima tropical cálido y húmedo todo el año, con estación seca aproximadamente de noviembre a abril. La temporada de huracanes va de junio a noviembre. La bioluminiscencia en Punta Mosquito (Holbox) se ve mejor de mayo a septiembre, sobre todo entre junio y agosto, según las fases lunares; la eclosión de las tortugas a lo largo de la costa va de abril a octubre.",
     festivita:
       "Entre finales de octubre y principios de noviembre se celebra el Hanal Pixán, la versión maya del Día de Muertos, con altares y cenas tradicionales en varias comunidades de Yucatán. Es mucho menos turístico que las celebraciones de la capital.",
     emergenze: "Número único 911. Las embajadas están en Ciudad de México, y muchos países tienen consulados en otras ciudades, entre ellas Cancún: localiza antes de salir la de tu país.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez a la llegada. Lleva a mano las reservas de alojamiento y del vuelo de salida.',
-      visto: 'Sin visado por turismo hasta 180 días, pero la duración la decide el agente de frontera. En Quintana Roo (Cancún, Tulum) se paga online la Visitax, 20,99 USD por persona.',
+      visto: 'Sin visado por turismo hasta 180 días, pero la duración la decide el agente de frontera. En Quintana Roo (Cancún, Tulum) se paga online la Visitax, unos 285-295 pesos por persona (2,5 UMA en 2026).',
       vaccini: 'Ninguna obligatoria. Recomendadas: hepatitis A y B, fiebre tifoidea y las de rutina, incluido el sarampión.',
       prese: '110 V, 60 Hz, enchufes de clavijas planas como en EE. UU.: lleva adaptador desde casa.',
       pagamenti: 'Mejor llevar el efectivo del día y una tarjeta de crédito, y sacar en cajeros cuando haga falta; pide siempre el recibo.',

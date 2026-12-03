@@ -1,4 +1,4 @@
-# Scotland by Car: Edinburgh, the Highlands and Distilleries in Two Weeks
+# Scotland by Car: Edinburgh, the Highlands and Distilleries in 12 Days
 
 **Stato bozza:** 🟡 work in progress (itinerary built on Rick's trip, done by car in July, and completed with research: practical information, distillery hours and prices checked in November 2026; stock photos from Wikimedia Commons)
 **Periodo del viaggio:** July
@@ -15,7 +15,7 @@ The loop starts in **Edinburgh**, goes through **Glasgow** and **Loch Lomond**, 
 
 The weather is unpredictable: sun, rain and wind can all come in the same hour. Keep a waterproof jacket in the car even in August, and don't build your days around a single view.
 
-If you have a few more days, you can go up to the far north, on the **North Coast 500**, the road that loops around the northern tip of Scotland. I drove it, and it's breathtaking. It's explained further down, as a 4-5 day variant.
+If you have a few more days, you can go up to the far north, on the **North Coast 500**, the road that loops around the northern tip of Scotland. I drove it, and it's beautiful. It's explained further down, as a 4-5 day variant.
 
 And one rule applies to the whole trip, distilleries included. In Scotland the drink-driving limit is lower than in England, but my advice is even simpler: **zero tolerance**. Whoever drives doesn't drink, not even a taste.
 
@@ -129,7 +129,7 @@ I did the distilleries, and they're a part of the trip not to skip. There are di
 
 **The famous ones**
 - **Oban** (Oban, day 4): 1-hour classic tour from £24. Open every day: April 10-18, May to September 10-19, October 10-18, November to March 10-17. The tour programme is under review: recheck it.
-- **Talisker** (Carbost, Skye, day 8): 1-hour tour with tasting from £22. March to October 10-17, November to February 10-16:30. Maintenance from October 11 to November 1, 2026, with some experiences suspended.
+- **Talisker** (Carbost, Skye, day 8): 1-hour tour with tasting from £22. March to October 10-17, November to February 10-16:30. Closed on 25 and 26 December and 1 and 2 January; in winter it can close at short notice because of the weather.
 - **Glenfiddich**, **The Macallan** and **The Glenlivet** (Speyside, day 10): visits by booking on the official websites, where you should check prices and hours.
 - **Cardhu** (Knockando, Speyside): tours from £18 for "A Nip Round", 1 hour, and from £23 for the "Flavour Journey", 1 hour and a half. May to September 10-18; January and February open Thursday to Monday. It can't be reached by public transport.
 
@@ -150,7 +150,7 @@ On the south coast of the island there are three distilleries close to one anoth
 - **Laphroaig:** March to October every day 9:45-17 (2026). Tours and prices on the official website.
 
 ## North Coast 500 variant: the far north
-The **North Coast 500** is a 516-mile loop, about 830 km, that starts and ends in Inverness and goes around the northern tip of Scotland. Driven in one go it would take 11-13 hours, but most people who do it take 5-7 days. I drove it: for me it's a breathtaking road.
+The **North Coast 500** is a 516-mile loop, about 830 km, that starts and ends in Inverness and goes around the northern tip of Scotland. Driven in one go it would take 11-13 hours, but most people who do it take 5-7 days. I drove it: for me it's a beautiful road.
 
 With 4-5 extra days you enter from the west side, leaving Skye after day 8, and come out at Inverness, where you pick up the itinerary again from Speyside. The stages below are a suggestion:
 - **Day A:** from Skye to **Applecross** over the **Bealach na Bà**, the pass with tight hairpins and a view of Skye, then the mountains of **Torridon**.
@@ -192,7 +192,7 @@ I went in July, but I recommend autumn too: with the foliage Scotland is beautif
 ## Chiusura personale
 I drove around Scotland in July. Driving on the left is fine for me, but it takes some practice, let's say, and in the countryside the roads can get narrow now and then. Glencoe is beautiful, Loch Ness a bit meh; in Oban I ate very good fish at Ee-Usk, and I went to Glenfinnan specifically for the Harry Potter train.
 
-If you have four or five extra days, do the North Coast 500: it's breathtaking. And zero tolerance at the wheel: whoever drives doesn't drink. I went in July, but autumn, with the foliage, is beautiful too.
+If you have four or five extra days, do the North Coast 500: it's beautiful. And zero tolerance at the wheel: whoever drives doesn't drink. I went in July, but autumn, with the foliage, is beautiful too.
 
 ## Tag
 `#scozia` `#edimburgo` `#highlands` `#skye` `#oban` `#lochness` `#speyside` `#distillerie` `#whisky` `#glencoe` `#glenfinnan` `#northcoast500` `#roadtrip` `#guidaasinistra` `#regnounito`

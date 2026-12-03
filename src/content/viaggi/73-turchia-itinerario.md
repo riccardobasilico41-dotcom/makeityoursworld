@@ -220,7 +220,7 @@ Ordine di grandezza: **2.000-3.000 € a persona** in due, voli internazionali e
 Sedici giorni da Istanbul ad Antalya: la città, la Cappadocia, le città antiche dell'Egeo e alla fine il mare tra Kaş e Kekova. Per un primo viaggio in Turchia va benissimo, e resta tanto da vedere per un secondo.
 
 ## Nota su questa bozza
-Guida costruita su ricerca documentale: scheda Viaggiare Sicuri, sito ufficiale dei musei statali turchi, siti di compagnie aeree e di bus, guide recenti. **Non contiene esperienze dirette.** Con l'inflazione turca i prezzi in lire cambiano di mese in mese e quelli dei musei in euro aumentano ogni anno: tutte le cifre sono indicative e vanno ricontrollate prima della partenza.
+Guida costruita su ricerca documentale: scheda Viaggiare Sicuri, sito ufficiale dei musei statali turchi, siti di compagnie aeree e di bus, guide recenti. Il viaggio è di Rick (confermato), ma il testo è in voce di guida: i ricordi diretti si aggiungono dal diario. Con l'inflazione turca i prezzi in lire cambiano di mese in mese e quelli dei musei in euro aumentano ogni anno: tutte le cifre sono indicative e vanno ricontrollate prima della partenza.
 
 ## Materiale grezzo (appunti, non ancora editato)
 **Note di redazione:**

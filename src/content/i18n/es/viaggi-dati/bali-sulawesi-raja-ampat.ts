@@ -26,7 +26,7 @@ export const baliSulawesiRajaAmpatMeta: TripMeta = {
     'Tres islas en doce días son una muestra: cada isla merecería al menos una semana',
     'Rutas y horarios de los vuelos internos cambian a menudo: nada de conexiones ajustadas',
     'De mayo a septiembre en Raja Ampat sopla el viento: traslados más largos y salidas que pueden anularse',
-    'El importe del permiso de Raja Ampat para extranjeros cambia a menudo: se paga allí, en Sorong o en Waisai',
+    'En Raja Ampat se pagan dos cuotas: la tasa del distrito (1.000.000 IDR para extranjeros desde 2026) y la cuota del parque marino, aparte',
     'No hay cajeros en las islas de Raja Ampat: sacar dinero en Sorong o Waisai',
     'Pocos hospitales en la región de Papúa: hace falta un seguro que cubra la evacuación',
     'Corrientes fuertes en Raja Ampat: algunos puntos se hacen solo a las horas adecuadas',
@@ -64,7 +64,7 @@ export const baliSulawesiRajaAmpatMeta: TripMeta = {
     { etichetta: 'Tasa turística de Bali', valore: '150.000 IDR por persona' },
     { etichetta: 'Tours por el norte de Célebes con Wale Adventure', valore: 'excursiones de un día a Tangkoko o Bunaken 62 € por persona, Tomohon 42 €, mínimo 2 personas (tarifas de su web)' },
     { etichetta: 'Ferri Sorong-Waisai', valore: 'billete en el puerto, economy o VIP' },
-    { etichetta: 'Permiso de Raja Ampat (PIN)', valore: 'obligatorio, se paga en Sorong o en Waisai; el importe para extranjeros cambió en 2026' },
+    { etichetta: 'Tasa del distrito y cuota del parque de Raja Ampat', valore: 'tasa del distrito 1.000.000 IDR por persona para extranjeros (unos 50 €), online o en Waisai; cuota del parque marino aparte en kkprajaampat.id' },
     { etichetta: 'Homestays en Raja Ampat', valore: undefined },
   ],
 }

@@ -408,7 +408,7 @@ export const guidaIndonesia: Guida = {
       tratte: [{ da: 'Ubud', a: 'Uluwatu', km: 54, minuti: 53, nelMioViaggio: '1h30-2 ore secondo il traffico' }],
       luoghi: [
         { nome: 'Pura Luhur Uluwatu', indirizzo: 'Jl. Raya Uluwatu, Pecatu, Kuta Selatan', gps: [-8.82937, 115.08434], nota: 'Biglietto del tempio e della Kecak separati. Kecak circa 150.000 IDR, spettacoli alle 18 e alle 19 (nel viaggio): arriva 30-45 minuti prima. Le scimmie del tempio rubano occhiali e cappelli.', fonti: ['osm'] },
-        { nome: 'Spiaggia di Padang Padang', indirizzo: 'Pecatu, Kuta Selatan', gps: [-8.84388, 115.18928], fonti: ['osm'] },
+        { nome: 'Spiaggia di Padang Padang', indirizzo: 'Pecatu, Kuta Selatan', gps: [-8.8112, 115.1036], fonti: ['osm'] },
         { nome: 'Spiaggia di Suluban', indirizzo: 'Pecatu, Kuta Selatan', gps: [-8.81555, 115.08832], fonti: ['osm'] },
         { nome: 'Spiaggia di Bingin', indirizzo: 'Pecatu, Kuta Selatan', gps: [-8.80567, 115.11307], fonti: ['osm'] },
       ],
@@ -429,7 +429,7 @@ export const guidaIndonesia: Guida = {
       luoghi: [
         { nome: 'Echo Beach', indirizzo: 'Canggu, Kuta Utara, Badung', gps: [-8.65481, 115.12489], fonti: ['osm'] },
         { nome: 'Spiaggia di Batu Bolong', indirizzo: 'Canggu, Kuta Utara, Badung', nota: 'Lezioni di surf per principianti, tavole a noleggio sul posto.', fonti: [] },
-        { nome: 'Tanah Lot', indirizzo: 'Beraban, Kediri, Tabanan', gps: [-8.62123, 115.08688], biglietto: 'Stranieri 100.000 IDR dal 1° aprile 2026 secondo la stampa locale (75.000 nel viaggio)', fonti: ['osm', 'templi-bali'] },
+        { nome: 'Tanah Lot', indirizzo: 'Beraban, Kediri, Tabanan', gps: [-8.62123, 115.08688], biglietto: 'Adulti stranieri 100.000 IDR dal 1° aprile 2026', fonti: ['osm', 'templi-bali'] },
       ],
       mangiare: [{ nome: 'Ristoranti di Canggu', cosa: 'Healthy food e cucina internazionale', indirizzo: 'Canggu, Berawa', stato: 'usato', fonti: [] }],
       dormire: 'Canggu (nome non annotato).',

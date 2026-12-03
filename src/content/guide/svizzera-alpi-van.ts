@@ -5,8 +5,10 @@ import type { Guida } from './types'
  * Il racconto viene da src/content/viaggi/52-svizzera-alpi-van.md e da
  * viaggi-dati/svizzera-alpi-van.ts. Il viaggio è modulare: le sette schede
  * «giorno» sono le sette zone dell'articolo, nello stesso ordine di `giorni`
- * in viaggi-dati (la pagina abbina la foto N alla zona N). Il markdown non ha
- * ricordi personali: il testo è impersonale.
+ * in viaggi-dati (la pagina abbina la foto N alla zona N). Il viaggio l'ha
+ * fatto Rick (confermato dall'autore): la prima persona si usa solo per i
+ * ricordi che il markdown racconta (il giro dei laghi, della Jungfrau, dei passi
+ * e di Zermatt); il resto è impersonale.
  *
  * Vignetta, dogana, pass, prezzi di impianti e numeri verificati sul web il
  * 2/12/2026 (UDSC, Viaggiare Sicuri, Swiss Travel System, gestori), con le fonti
@@ -64,7 +66,7 @@ export const guidaSvizzeraAlpiVan: Guida = {
       mangiare: [],
       dormire: "Campeggi sui due laghi, per esempio TCS Camping Interlaken o TCS Bönigen sul Lago di Brienz (nomi del viaggio non annotati). Prenota in luglio e agosto.",
       nota: 'La spesa grossa si fa il sabato: la domenica i Coop e Migros di paese sono chiusi. Aperti i negozi nelle grandi stazioni, Interlaken compresa.',
-      costiNoti: ['Piazzola van per due: 35-50 CHF secondo l\'articolo; i listini 2026 trovati per i campeggi della zona stanno più spesso tra 45 e 65 CHF'],
+      costiNoti: ['Piazzola van per due: circa 45-65 CHF a notte (listini 2026, più cari a luglio-agosto); offerte Stop & Go TCS in bassa stagione da circa 25 CHF'],
     },
     {
       numero: 2,
@@ -134,7 +136,7 @@ export const guidaSvizzeraAlpiVan: Guida = {
       ],
       luoghi: [
         { nome: 'Schilthorn e Piz Gloria', web: 'schilthorn.ch', biglietto: 'Andata e ritorno 115 CHF da Stechelberg, 91,40 CHF da Mürren; metà con la Half Fare Card (tariffe valide fino al 12/12/2026)', gps: [46.5572, 7.8353], fonti: ['schilthorn'] },
-        { nome: 'Mürren', gps: [46.5594, 7.8922], biglietto: 'Funivia Stechelberg-Mürren 23,60 CHF andata e ritorno', nota: 'Tratta diretta ferma per manutenzione fino all\'11/12/2026: si passa da Gimmelwald.', fonti: ['schilthorn'] },
+        { nome: 'Mürren', gps: [46.5594, 7.8922], biglietto: 'Funivia Stechelberg-Mürren 23,60 CHF andata e ritorno', nota: 'Tratta diretta ferma per la revisione annuale dal 30/11 all\'11/12/2026: si passa da Gimmelwald, con corse ogni 15 minuti.', fonti: ['schilthorn'] },
         { nome: 'Stechelberg', gps: [46.5555, 7.9014], nota: 'Parcheggio della funivia per il van.', fonti: ['osm'] },
         { nome: 'Via ferrata Mürren-Gimmelwald', nota: "Da giugno a fine ottobre, 2-3 ore, difficoltà K3-K4, kit omologato obbligatorio. La prima volta con una guida.", fonti: ['dest-muerren'] },
       ],
@@ -316,7 +318,7 @@ export const guidaSvizzeraAlpiVan: Guida = {
     righe: [
       { voce: 'Vignetta autostradale', costo: '40 CHF', nota: 'una volta per tutto l\'anno' },
       { voce: 'Carburante', nota: 'benzina e diesel oltre i 2 CHF al litro secondo l\'articolo' },
-      { voce: 'Campeggio, van e due persone', costo: '35-65 CHF a notte', nota: 'secondo zona e stagione' },
+      { voce: 'Campeggio, van e due persone', costo: '45-65 CHF a notte', nota: 'secondo zona e stagione' },
       { voce: 'Jungfraujoch A/R da Interlaken Ost', costo: 'oltre 260 CHF + 10 di posto', nota: 'estate 2026' },
       { voce: 'Schilthorn A/R da Stechelberg', costo: '115 CHF' },
       { voce: 'First A/R', costo: '72-76 CHF', nota: 'dall\'articolo, non confermato' },

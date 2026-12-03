@@ -34,7 +34,7 @@ export const scozia: Paese = {
     clima:
       'Unpredictable. Within the same hour you go from sun to rain and wind, especially on the west coast and the islands. In summer highs are usually between 12 and 19 degrees, in winter between 2 and 6. A waterproof jacket and layers even in August.',
     festivita: 'In August Edinburgh hosts its festivals, including the Fringe: hotels are full and prices high, so book well ahead.',
-    emergenze: 'Emergency number 999.',
+    emergenze: '999 and 112 both work. Look up your own country\'s consulate before leaving. For Italian citizens, the Italian Consulate General in Edinburgh has moved to Italy House, 20-22 East London Street, Edinburgh EH7 4BQ (+44 131 226 3631, consedimburgo.esteri.it).',
     primaDiPartire: {
       documento: 'EU citizens need a passport valid for the whole stay; ID cards are accepted only in a few cases, such as EU Settlement Scheme status.',
       visto: 'No visa for tourism up to 6 months, but EU and US citizens need an ETA (£20, via GOV.UK or the UK ETA app, linked to the passport). British and Irish citizens don\'t need one.',

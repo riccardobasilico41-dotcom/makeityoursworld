@@ -39,7 +39,7 @@ L’indice KP misura l’attività geomagnetica da 0 a 9. Ad Abisko e Tromsø, c
 
 ## Tour organizzato o fai da te?
 - **Aurora Sky Station (Abisko):** la sola seggiovia costa circa 350-450 SEK (35-40 €). Oggi la salita serale si vende come Night Visit, con guida e abbigliamento caldo inclusi, dalle 20.30 all’una, da fine ottobre a fine marzo. Va prenotata, e se il vento ferma la seggiovia il biglietto non viene rimborsato.
-- **Aurora chase in minibus (Tromsø):** gruppi di 8-16 persone, 6-8 ore, circa 100-160 € a persona, spesso con fuoco e tè caldo. Conviene dove il meteo cambia molto, perché la guida sa dove trovare il sereno.
+- **Aurora chase in minibus (Tromsø):** gruppi di 8-16 persone, 6-8 ore, circa 110-210 € a persona, spesso con fuoco e tè caldo. Conviene dove il meteo cambia molto, perché la guida sa dove trovare il sereno.
 - **Husky con caccia all’aurora (Abisko):** l’ho fatta la seconda sera, con ritiro allo STF Abisko Turiststation: un’ora o due di slitta e il cielo sopra la testa, circa 240 €.
 - **Fai da te:** con un’auto e le previsioni giuste si può fare, ma d’inverno vuol dire guidare di notte su neve e ghiaccio. Per una prima volta, una guida locale ti fa risparmiare tempo e serate perse.
 
@@ -106,7 +106,7 @@ The KP index measures geomagnetic activity from 0 to 9. In Abisko and Tromsø, w
 
 ## Guided tour or on your own?
 - **Aurora Sky Station (Abisko):** the chairlift alone costs about 350-450 SEK (€35-40). The evening ascent is now sold as the Night Visit, with a guide and warm clothing included, from 8.30pm to 1am, late October to late March. Book ahead, and if wind stops the chairlift the ticket is not refunded.
-- **Minibus aurora chase (Tromsø):** groups of 8-16, 6-8 hours, about €100-160 per person, often with a campfire and hot tea. Worth it where the weather changes a lot, because the guide knows where to find clear skies.
+- **Minibus aurora chase (Tromsø):** groups of 8-16, 6-8 hours, about €110-210 per person, often with a campfire and hot tea. Worth it where the weather changes a lot, because the guide knows where to find clear skies.
 - **Husky sledding with aurora hunting (Abisko):** I did it on the second evening, with pick-up at STF Abisko Turiststation: an hour or two on the sled with the sky overhead, about €240.
 - **On your own:** doable with a car and the right forecasts, but in winter it means driving at night on snow and ice. For a first time, a local guide saves you time and wasted evenings.
 
@@ -173,7 +173,7 @@ El índice KP mide la actividad geomagnética de 0 a 9. En Abisko y Tromsø, que
 
 ## ¿Tour organizado o por tu cuenta?
 - **Aurora Sky Station (Abisko):** solo la telesilla cuesta unos 350-450 SEK (35-40 €). Hoy la subida nocturna se vende como Night Visit, con guía y ropa de abrigo incluidas, de 20.30 a 1.00, de finales de octubre a finales de marzo. Hay que reservar, y si el viento detiene la telesilla no se devuelve la entrada.
-- **Caza de auroras en minibús (Tromsø):** grupos de 8-16 personas, 6-8 horas, unos 100-160 € por persona, a menudo con hoguera y té caliente. Compensa donde el tiempo cambia mucho, porque el guía sabe dónde encontrar el cielo despejado.
+- **Caza de auroras en minibús (Tromsø):** grupos de 8-16 personas, 6-8 horas, unos 110-210 € por persona, a menudo con hoguera y té caliente. Compensa donde el tiempo cambia mucho, porque el guía sabe dónde encontrar el cielo despejado.
 - **Trineo de huskies con caza de auroras (Abisko):** lo hice la segunda noche, con recogida en el STF Abisko Turiststation: una o dos horas de trineo con el cielo encima, unos 240 €.
 - **Por tu cuenta:** con coche y buenas previsiones se puede, pero en invierno significa conducir de noche sobre nieve y hielo. Para una primera vez, un guía local te ahorra tiempo y noches perdidas.
 

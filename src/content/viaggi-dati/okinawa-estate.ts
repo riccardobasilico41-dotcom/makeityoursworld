@@ -2,7 +2,7 @@ import type { TripMeta } from '@/lib/types'
 
 // Overlay di metadati strutturati per "Okinawa d'estate in 13 giorni" (src/content/viaggi/92-okinawa-estate.md).
 // `titoloGiorno` deve combaciare esattamente con le intestazioni "### Giorno N — ..." del markdown.
-// Itinerario-guida senza ricordi personali. Niente foto per ora.
+// Viaggio di Rick raccontato come itinerario-guida. Niente foto per ora.
 
 export const okinawaEstateMeta: TripMeta = {
   tripSlug: 'okinawa-estate',

@@ -1,4 +1,4 @@
-# Escocia en coche: Edimburgo, las Highlands y las destilerías en dos semanas
+# Escocia en coche: Edimburgo, las Highlands y las destilerías en 12 días
 
 **Stato bozza:** 🟡 en elaboración (itinerario construido sobre el viaje de Rick, hecho en coche en julio, y completado con la investigación: información práctica, horarios y precios de las destilerías verificados en noviembre de 2026; fotos de archivo de Wikimedia Commons)
 **Periodo del viaggio:** julio
@@ -15,7 +15,7 @@ La ruta sale de **Edimburgo**, pasa por **Glasgow** y el **Loch Lomond**, baja a
 
 El tiempo es imprevisible: sol, lluvia y viento pueden llegar en la misma hora. Conviene llevar la chaqueta impermeable en el coche incluso en agosto, y no construir los días sobre una sola vista.
 
-Quien tenga algunos días más puede subir hasta el norte del norte, por la **North Coast 500**, la carretera que da la vuelta al extremo norte de Escocia. Yo la hice, y es impresionante. Se explica más abajo, como variante de 4-5 días.
+Quien tenga algunos días más puede subir hasta el norte del norte, por la **North Coast 500**, la carretera que da la vuelta al extremo norte de Escocia. Yo la hice, y es preciosa. Se explica más abajo, como variante de 4-5 días.
 
 Y hay una regla que vale para todo el viaje, destilerías incluidas. En Escocia el límite de alcohol al volante es más bajo que en Inglaterra, pero mi consejo es todavía más sencillo: **tolerancia cero**. Quien conduce no bebe, ni siquiera la cata.
 
@@ -129,7 +129,7 @@ Yo hice las destilerías, y son una parte del viaje que no hay que saltarse. En 
 
 **Las famosas**
 - **Oban** (Oban, día 4): visita clásica de 1 hora desde 24 libras. Abierta todos los días: abril 10-18, de mayo a septiembre 10-19, octubre 10-18, de noviembre a marzo 10-17. El programa de visitas está en revisión: hay que volver a comprobarlo.
-- **Talisker** (Carbost, Skye, día 8): visita con cata de 1 hora desde 22 libras. De marzo a octubre 10-17, de noviembre a febrero 10-16:30. Mantenimiento del 11 de octubre al 1 de noviembre de 2026, con algunas experiencias suspendidas.
+- **Talisker** (Carbost, Skye, día 8): visita con cata de 1 hora desde 22 libras. De marzo a octubre 10-17, de noviembre a febrero 10-16:30. Cerrada el 25 y 26 de diciembre y el 1 y 2 de enero; en invierno puede cerrar sin aviso por el mal tiempo.
 - **Glenfiddich**, **The Macallan** y **The Glenlivet** (Speyside, día 10): visitas con reserva en las webs oficiales, donde hay que comprobar precios y horarios.
 - **Cardhu** (Knockando, Speyside): visitas desde 18 libras para «A Nip Round», de 1 hora, y desde 23 para el «Flavour Journey», de 1 hora y media. De mayo a septiembre 10-18; enero y febrero abierta de jueves a lunes. No se llega en transporte público.
 
@@ -150,7 +150,7 @@ En la costa sur de la isla hay tres destilerías una junto a otra: **Laphroaig**
 - **Laphroaig:** de marzo a octubre todos los días 9:45-17 (2026). Visitas y precios en la web oficial.
 
 ## Variante North Coast 500: el norte del norte
-La **North Coast 500** es un anillo de 516 millas, unos 830 km, que empieza y termina en Inverness y da la vuelta al extremo norte de Escocia. Seguida serían 11-13 horas de conducción, pero la mayoría de quienes la hacen tarda 5-7 días. Yo la hice: para mí es una carretera impresionante.
+La **North Coast 500** es un anillo de 516 millas, unos 830 km, que empieza y termina en Inverness y da la vuelta al extremo norte de Escocia. Seguida serían 11-13 horas de conducción, pero la mayoría de quienes la hacen tarda 5-7 días. Yo la hice: para mí es una carretera preciosa.
 
 Con 4-5 días más se entra por el lado oeste, saliendo de Skye después del día 8, y se sale en Inverness, donde se retoma el itinerario desde el Speyside. Las etapas de abajo son una propuesta:
 - **Día A:** de Skye a **Applecross** por el **Bealach na Bà**, el puerto de curvas cerradas con vistas a Skye, y luego las montañas de **Torridon**.
@@ -192,7 +192,7 @@ Yo fui en julio, pero recomiendo también el otoño: con el follaje Escocia es p
 ## Chiusura personale
 Escocia la recorrí en coche, en julio. Conducir por la izquierda para mí está bien, pero hay que entrenarse, digamos, y en el campo a veces las carreteras son estrechas. Glencoe es preciosa, el Lago Ness un poco meh; en Oban comí un pescado buenísimo en Ee-Usk, y a Glenfinnan fui a propósito por el tren de Harry Potter.
 
-Si tienes cuatro o cinco días más, haz la North Coast 500: es impresionante. Y al volante tolerancia cero: quien conduce no bebe. Yo fui en julio, pero también el otoño, con el follaje, es precioso.
+Si tienes cuatro o cinco días más, haz la North Coast 500: es preciosa. Y al volante tolerancia cero: quien conduce no bebe. Yo fui en julio, pero también el otoño, con el follaje, es precioso.
 
 ## Tag
 `#scozia` `#edimburgo` `#highlands` `#skye` `#oban` `#lochness` `#speyside` `#distillerie` `#whisky` `#glencoe` `#glenfinnan` `#northcoast500` `#roadtrip` `#guidaasinistra` `#regnounito`

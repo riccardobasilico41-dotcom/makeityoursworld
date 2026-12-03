@@ -687,7 +687,7 @@ export const destinazioniMalesia: Destinazione[] = [
       {
         nome: "Penang National Park e Monkey Beach",
         distanza: "circa 1 ora di autobus",
-        come: "Autobus 101 da George Town fino a Teluk Bahang; all'ingresso del parco ci si registra, poi sentiero nella foresta o barca a pagamento da contrattare prima.",
+        come: "Autobus 101 da George Town fino a Teluk Bahang; all'ingresso del parco ci si registra e gli stranieri pagano una tariffa di conservazione (circa 50 RM gli adulti, solo contanti: verificare all'ingresso), poi sentiero nella foresta o barca a pagamento da contrattare prima.",
         testo: "Il parco nazionale più piccolo della Malesia, istituito nel 2003, con foresta, spiagge e un lago meromittico. Monkey Beach si raggiunge in un'ora e mezza circa di sentiero; Pantai Kerachut è un sito di nidificazione delle tartarughe.",
       },
       {
@@ -761,7 +761,7 @@ export const destinazioniMalesia: Destinazione[] = [
     comeArrivare: "Malacca non ha voli di linea utili: si arriva in autobus. Dal terminal TBS di Kuala Lumpur gli autobus partono di continuo e arrivano a Melaka Sentral in circa 2 ore; dall'aeroporto KLIA ci sono autobus diretti, in circa 2-2,5 ore. Melaka Sentral è fuori città: da lì al centro storico si va in Grab in pochi minuti o con l'autobus locale. Per Singapore ci sono autobus diretti che impiegano circa 4-5 ore con la frontiera, da prenotare almeno il giorno prima.",
     comeSpostarsi: 'Il centro storico si gira a piedi. Per la stazione degli autobus, che è fuori città, servono un bus locale o Grab.',
     periodoMigliore: 'tutto l\'anno, con i mesi più asciutti a inizio anno. Il mercato notturno di Jonker Street c\'è solo nel fine settimana, il che condiziona la scelta dei giorni.',
-    costi: "Musei statali (Stadthuys, Museo Marittimo, Palazzo del Sultanato) 20 RM ciascuno per gli stranieri, Baba & Nyonya circa 20-25 RM, Menara Taming Sari da 20 RM (2026); St. Paul, la Porta de Santiago e i templi sono gratuiti. Budget: circa 30-40 € al giorno con guesthouse a Chinatown, cibo di strada e autobus. Medio: 60-90 € con un hotel in una casa storica e qualche cena nyonya. Alto: oltre 140 € con gli alberghi di lusso sul fiume.",
+    costi: "Musei statali (Stadthuys, Museo Marittimo, Palazzo del Sultanato) 20 RM ciascuno per gli stranieri, Baba & Nyonya 25 RM, Menara Taming Sari da 20 RM (2026); St. Paul, la Porta de Santiago e i templi sono gratuiti. Budget: circa 30-40 € al giorno con guesthouse a Chinatown, cibo di strada e autobus. Medio: 60-90 € con un hotel in una casa storica e qualche cena nyonya. Alto: oltre 140 € con gli alberghi di lusso sul fiume.",
     erroriDaEvitare: [
       'Andarci in un fine settimana aspettandosi tranquillità: da venerdì a domenica Malacca è una meta domestica molto frequentata',
       'Farla in giornata da Kuala Lumpur: si vede solo nelle ore peggiori e si perde la sera, che è il momento in cui la città funziona',
@@ -1371,7 +1371,7 @@ export const destinazioniMalesia: Destinazione[] = [
         quando: "All'apertura: più tardi si va con la coda dietro.",
         tempo: "2-3 ore",
         consiglio: "Andare all'apertura per avere la passerella quasi libera.",
-        orari: "Da sabato a giovedì 9:30-15:00, ultimo biglietto alle 14:00; chiusa il venerdì per manutenzione e con il maltempo. Riaperta il 22 giugno 2026 dopo la chiusura del 2024; non ammessi i bambini sotto i 7 anni.",
+        orari: "Da sabato a giovedì 9:30-15:00, ultimo biglietto alle 14:00; chiusa il venerdì per manutenzione e con il maltempo. Chiusa da settembre 2024; secondo operatori locali la nuova passerella di Seberang Ara è stata aperta il 22 giugno 2026, ma non c'è ancora un comunicato ufficiale: chiedere al quartier generale. Non ammessi i bambini sotto i 7 anni.",
         lat: 4.3928,
         lng: 102.4106,
       },
@@ -1539,7 +1539,7 @@ export const destinazioniMalesia: Destinazione[] = [
     faq: [
       {
         domanda: "La canopy walkway è aperta?",
-        risposta: "È stata riaperta il 22 giugno 2026 dopo la chiusura del 2024. Funziona da sabato a giovedì dalle 9:30 alle 15:00, è chiusa il venerdì e sospesa con il maltempo.",
+        risposta: "È chiusa da settembre 2024. Secondo operatori locali la nuova passerella è stata aperta il 22 giugno 2026, ma il parco non l'ha ancora confermato ufficialmente: va chiesto al quartier generale prima di organizzare la giornata. Quando è aperta funziona da sabato a giovedì dalle 9:30 alle 15:00, è chiusa il venerdì e sospesa con il maltempo.",
       },
       {
         domanda: "Come si arriva a Taman Negara da Kuala Lumpur?",

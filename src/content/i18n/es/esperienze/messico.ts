@@ -35,7 +35,7 @@ export const esperienzeMessico: Esperienza[] = [
       "Una salida nocturna a las aguas poco profundas de Punta Mosquito, donde microorganismos marinos emiten luz al mínimo movimiento del agua: moviendo las manos o los pies, el mar se ilumina de azul.",
     percheFarla: "Es uno de los espectáculos naturales más bonitos del viaje, y en otros sitios es difícil verlo con tanta facilidad.",
     durata: 'una noche (un par de horas, aproximadamente)',
-    periodo: 'mejor de abril a noviembre; depende de las fases lunares y del tiempo',
+    periodo: 'mejor de mayo a septiembre, sobre todo entre junio y agosto; depende de las fases lunares y del tiempo',
     costo: 'no lo apunté; los precios del kayak con guía están en la ficha de Holbox',
     comePrenotare: "por cuenta propia con los «carritos» locales hasta el punto, o con un tour organizado",
     cosaPortare: 'mucho repelente: en Punta Mosquito los mosquitos no dan tregua',

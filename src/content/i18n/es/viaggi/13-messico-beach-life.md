@@ -12,7 +12,7 @@
 Si tengo que elegir un solo momento para abrir este relato, elijo el tiburón ballena de Holbox: ocho horas en barca para nadar junto al pez más grande del mundo, una experiencia que cuesta bastante pero vale cada euro gastado, y que sigue siendo el verdadero momento estrella de trece días atravesando Yucatán de una costa a otra. Entre ruinas mayas, cenotes turquesa y fiestas hasta tarde, fue un viaje que alternaba cultura y vida nocturna sin pararse nunca de verdad.
 
 ## Scheda pratica
-- **Cuándo ir:** clima tropical, cálido y húmedo todo el año, con lluvias escasas pero posibles, sobre todo en la costa caribeña. La bioluminiscencia en Punta Mosquito (Holbox) se ve mejor de abril a noviembre y depende de las fases lunares y del tiempo; la eclosión de las tortugas a lo largo de la costa (por ejemplo en Xcacel, cerca de Tulum) va de abril a octubre.
+- **Cuándo ir:** clima tropical, cálido y húmedo todo el año, con lluvias escasas pero posibles, sobre todo en la costa caribeña. La bioluminiscencia en Punta Mosquito (Holbox) se ve mejor de mayo a septiembre, sobre todo entre junio y agosto y depende de las fases lunares y del tiempo; la eclosión de las tortugas a lo largo de la costa (por ejemplo en Xcacel, cerca de Tulum) va de abril a octubre.
 - **Documentos/visado:** pasaporte con al menos 6 meses de validez restante. Para estancias de hasta 180 días no hace falta visado turístico, pero hay que tener ya el billete de avión de ida y vuelta.
 - **Moneda:** peso mexicano (MXN), cambio orientativo 1 € = 20 MXN. Mejor cambiar o sacar dinero en un banco (hace falta el pasaporte) que en las casas de cambio de la calle en las zonas turísticas, donde circulan estafas con billetes falsos. En los sitios turísticos se aceptan tarjetas, pero a menudo con comisiones de hasta el 10 %. En Holbox hay un solo cajero en toda la isla, así que conviene llegar con suficiente efectivo.
 - **SIM/datos:** una SIM TelCel se compra en los quioscos o en las tiendas OXXO/7-Eleven, unos 150 MXN + 200 MXN de recarga (hay uno justo al lado de la terminal ADO de Cancún). Como alternativa, una eSIM (Airalo, Holafly) para activar antes de salir.
@@ -51,13 +51,13 @@ A lo largo del día llegamos a Valladolid, al hotel Waye. Por la noche salí por
 **En la práctica:** Cancún-Río Lagartos unas 3 horas de carretera, luego una hora hasta Ek Balam y media hora hasta Valladolid · Ek Balam está entre los sitios más caros de Yucatán, unos 690 pesos para extranjeros en 2026, más el estacionamiento · cenote Xcanché con entrada aparte · traje de baño y toalla en la mochila.
 
 ### Día 3 — Valladolid → Mérida
-Salida temprano hacia **Chichén Itzá**. Entré por la mañana, con unas dos horas para la visita completa. El sitio está abierto todos los días de 8:00 a 17:00, con última entrada a las 16:00; la entrada se paga con tarjeta/Revolut en la taquilla, y en la oficina detrás de la entrada hay un sello gratuito para el pasaporte.
+Salida temprano hacia **Chichén Itzá**. Entré por la mañana, con unas dos horas para la visita completa. El sitio está abierto todos los días de 8:00 a 16:00, con última entrada a las 15:00 (horario del INAH, 2026); la entrada se paga con tarjeta/Revolut en la taquilla, y en la oficina detrás de la entrada hay un sello gratuito para el pasaporte.
 
 Parada en **Izamal** para la pirámide y el convento, con una pausa en el OXXO cerca del convento para reponer fuerzas. Nota práctica: Izamal es cara, mejor no perder demasiado tiempo (ni dinero) entre los souvenirs, que la comida de verdad llega más adelante.
 
 Comida (tarde) en el **cenote Ik Kil**, que cierra a las 17; también aquí se paga con tarjeta/Revolut en la taquilla. Llegamos a Mérida antes de la cena, al hotel Ontico, y cenamos en la **Mezcalería**, un local muy grande donde no hace falta reservar. En Mérida usé también el servicio de lavandería del hotel: cómodo, a mitad de viaje.
 
-**En la práctica:** Chichén Itzá con boleto único de unos 700 pesos para extranjeros desde 2026, abierto de 8:00 a 17:00 · llegar a la apertura, antes de los autobuses desde Cancún · Ik Kil e Izamal en la carretera hacia Mérida · Chichén Itzá-Mérida unas 2 horas.
+**En la práctica:** Chichén Itzá con boleto único de 697 pesos para extranjeros desde el 27 de marzo de 2026, abierto de 8:00 a 16:00 con último acceso a las 15:00 · llegar a la apertura, antes de los autobuses desde Cancún · Ik Kil e Izamal en la carretera hacia Mérida · Chichén Itzá-Mérida unas 2 horas.
 
 ### Día 4 — Mérida, día de descanso: Playa Progreso
 Día sin traslados, dedicado a una excursión a **Playa Progreso**, con salida por la mañana. En el beach club **El Adiós** pregunté por Ana: con una consumición las tumbonas en la playa son gratis. En Progreso hay también el **museo del meteorito**, y no lejos **Isla C. Olimpios**, una playa alternativa muy bonita y menos concurrida.
@@ -75,7 +75,7 @@ A primera hora de la tarde volvimos a salir, con parada en **Becal** para los so
 
 A última hora de la tarde, **Temazcal Yax Ha**: unos 450 MXN, una ceremonia en medio de la selva, con una piscina para quien prefiere no participar en el rito. La cena incluida es cómoda, directamente en el temazcal, por la noche. A Campeche, al hotel Drake, llegamos con la cena ya hecha.
 
-**En la práctica:** Mérida-Uxmal una hora aproximadamente, luego otras 2 horas y media hasta Campeche con las paradas · Uxmal unos 590 pesos para extranjeros en 2026 · Temazcal Yax Ha unos 450 pesos, cena incluida · llevar traje de baño y ropa seca para la noche.
+**En la práctica:** Mérida-Uxmal una hora aproximadamente, luego otras 2 horas y media hasta Campeche con las paradas · Uxmal 566 pesos para extranjeros en 2026 (105 del INAH más 461 de cuota estatal) · Temazcal Yax Ha unos 450 pesos, cena incluida · llevar traje de baño y ropa seca para la noche.
 
 ### Día 6 — Campeche → Mahahual
 Es el traslado más largo de todo el viaje, de costa a costa (este-oeste), con un cambio de huso horario. Los ritmos son apretados y hace falta puntualidad para no perder la etapa siguiente (una parada en el sitio arqueológico de Balam Ku, por el camino).

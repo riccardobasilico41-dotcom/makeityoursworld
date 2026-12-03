@@ -2,7 +2,7 @@
 
 **Stato bozza:** 🟡 in lavorazione (zone che Rick ha visitato molte volte, rimesse in fila in un percorso pratico; informazioni pratiche verificate a novembre 2026 e da ricontrollare prima di partire; ricordi in prima persona solo quelli dati da Rick, nessuno inventato)
 **Periodo del viaggio:**
-**Durata:** 4 giorni, 3 notti, più 3 giorni di estensione facoltativa nel Peak District e nel Lake District
+**Durata:** 4 giorni, 3 notti; con i 3 giorni di estensione facoltativa nel Peak District e nel Lake District, 7 giorni e 6 notti in tutto
 **Compagni di viaggio:** itinerario pensato per una coppia o un gruppo di amici, tutto in treno, tram e bus; l'auto serve solo a chi vuole girare i parchi nazionali in libertà
 **Categoria:** Europa · Inghilterra · Manchester · Liverpool · calcio · Premier League · Lake District · Peak District · natura · treno
 
@@ -118,7 +118,7 @@ Vedere una partita in Inghilterra è un'esperienza a sé: il pub prima, la strad
 - **Manchester:** in centro, tra Piccadilly, il Northern Quarter e Deansgate, per avere tutto a piedi e il treno per l'aeroporto e per Liverpool vicino. Salford Quays è comoda per l'Old Trafford ma lontana dalla vita della sera.
 - **Liverpool:** intorno a Liverpool ONE e al waterfront, a piedi dal Royal Albert Dock e dalla stazione di Lime Street. Nei weekend con la partita in casa i prezzi salgono: conviene prenotare appena si sa la data.
 - **Peak District:** si torna a dormire a Manchester; chi resta trova pub con camere a Castleton e nella Hope Valley.
-- **Lake District:** Ambleside o Grasmere la prima notte, Keswick la seconda. Nei mesi estivi e nei fine settimana i B&B si riempiono presto.
+- **Lake District:** Ambleside o Grasmere per la notte del Giorno 6; Keswick per chi aggiunge una notte prima del rientro. Nei mesi estivi e nei fine settimana i B&B si riempiono presto.
 
 ## Dove mangiare
 - **A Manchester** il Northern Quarter e Ancoats sono le zone per mangiare e bere. Mackie Mayor, il vecchio mercato della carne trasformato in food hall, è a un passo dal Northern Quarter.

@@ -32,7 +32,7 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
   giorni: [
     {
       titoloGiorno: 'Día 1 — Llegada a Sofía y traslado a Bansko',
-      tratta: 'Sofía → Bansko (160 km, 2-2 h 30 de conducción)',
+      tratta: 'Sofía → Bansko (unos 170 km, 2-2 h 30 de conducción)',
       pernottamento: 'hotel a pocos minutos de la estación de la góndola',
       statoPernottamento: 'da-confermare',
       intensita: 'leggero',
@@ -46,7 +46,7 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
       pernottamento: 'hotel a pocos minutos de la estación de la góndola',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'Forfait diario 35-40 €',
+      costiNoti: 'Forfait de un día para adultos 45 € (2026/27); en el viaje rondaba los 35-40 €',
       destinazioneSlug: 'bansko',
       immagine: '/images/viaggi/bulgaria-bansko-rila/giorno-2-4-bansko-sci.jpg',
       imageAlt: 'Un telesilla de la Bansko Ski Zone sube hacia la cresta nevada cerca del Todorka Peak',
@@ -54,10 +54,10 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
     {
       titoloGiorno: 'Día 5 — Excursión al Monasterio de Rila',
       tratta: 'Bansko → Monasterio de Rila → hacia Sofía',
-      pernottamento: 'sin pernoctación (parada en el camino de regreso)',
-      statoPernottamento: 'provato',
+      pernottamento: 'noche cerca de Sofía antes del vuelo (alojamiento no anotado)',
+      statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'Museo de Historia Eclesiástica unos 4 €',
+      costiNoti: 'Museo de Historia Eclesiástica 5 € (2026)',
       destinazioneSlug: 'monastero-rila',
       immagine: '/images/viaggi/bulgaria-bansko-rila/giorno-5-rila-monastero.jpg',
       imageAlt: 'La Iglesia de la Natividad de la Virgen en el Monasterio de Rila, con las cúpulas y el pórtico completamente cubierto de frescos',

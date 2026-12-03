@@ -262,11 +262,11 @@ const base: Omit<Guida, 'fonti'> = {
       luoghi: [
         {
           nome: 'Rusutsu Resort, skipass 2026-27 (adulti 19-64 anni)',
-          orari: 'Stagione fino al 31 marzo 2027. Sci notturno da metà dicembre al 30 marzo, 16:00-20:00 (ultima risalita 19:45). Biglietteria centrale 8:15-16:45',
+          orari: 'Stagione dal 28 novembre 2026 al 31 marzo 2027. Sci notturno da metà dicembre al 30 marzo, 16:00-20:00 (ultima risalita 19:45). Biglietteria centrale 8:15-16:45',
           biglietto: '1 giorno in stagione regolare (19/12/2026-14/3/2027): 16.700 yen alla cassa, 13.200 online. 7.900 dal 28/11 all\'11/12 e 10.500 dal 12 al 18/12, solo alla cassa; 10.500 in primavera (15-31/3)',
           web: 'rusutsu.com',
           gps: [42.7487, 140.896],
-          nota: "L'acquisto online passa dall'app di Rusutsu. Il sito indica sia il 28 novembre sia il 1° dicembre come inizio stagione: controlla prima.",
+          nota: "L'acquisto online passa dall'app di Rusutsu. Gli impianti aprono il 28 novembre; il 1° dicembre che compare sul sito è l'apertura invernale del Westin, l'hotel del resort.",
           fonti: ['rusutsu-lift'],
         },
       ],
@@ -358,7 +358,7 @@ const base: Omit<Guida, 'fonti'> = {
     {
       titolo: 'Stagione e prenotazioni',
       righe: [
-        { voce: 'Stagione 2026-27', valore: "Niseko United apre il 28 novembre 2026; Grand Hirafu e Annupuri restano aperte fino al 5 maggio, Hanazono fino all'11 aprile, Niseko Village fino al 4 aprile. Rusutsu fino al 31 marzo. La neve polverosa più costante è tra la seconda metà di dicembre e febbraio.", fonti: ['niseko-lift', 'rusutsu-lift'] },
+        { voce: 'Stagione 2026-27', valore: "Niseko United apre il 28 novembre 2026; Grand Hirafu e Annupuri restano aperte fino al 5 maggio, Hanazono fino all'11 aprile, Niseko Village fino al 4 aprile. Rusutsu dal 28 novembre al 31 marzo. La neve polverosa più costante è tra la seconda metà di dicembre e febbraio.", fonti: ['niseko-lift', 'rusutsu-lift'] },
         { voce: 'Yuki Matsuri', valore: 'Dal 4 all\'11 febbraio 2027: hotel di Sapporo pieni e più cari.', fonti: ['yuki-matsuri'] },
         { voce: 'Alloggi', valore: "A Niseko per Natale, Capodanno e il Capodanno cinese si prenota con molti mesi di anticipo, spesso con un minimo di notti. È la voce che finisce per prima." },
         { voce: 'Bus dall\'aeroporto', valore: "Bigruns New Chitose-Rusutsu: dal 28 novembre 2026 al 30 marzo 2027, circa 120 minuti, 5.000 yen a tratta online (prenotazione entro le 24 di sette giorni prima) o 5.500 altrimenti; bambini da 4 anni pagano il posto. Per Niseko c'è l'Hokkaido Resort Liner: prezzi 2026-27 dall'aeroporto non ancora pubblicati a dicembre 2026.", fonti: ['rusutsu-bus'] },

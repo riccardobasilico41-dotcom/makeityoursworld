@@ -46,7 +46,7 @@ export const esperienzeIslanda: Esperienza[] = [
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['islanda-2024'],
-    imageAlt: 'The Litli-Hrútur eruptive vent on the Reykjanes peninsula, with orange lava and smoke over the black lava field',
+    imageAlt: 'An eruptive vent on the Reykjanes peninsula, with orange lava and smoke over the black lava field',
     immagine: '/images/islanda/eruzione-litli-hrutur-riccardo.jpg',
   },
   {

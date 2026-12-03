@@ -61,7 +61,7 @@ export const islanda2024Meta: TripMeta = {
       costiNoti: 'Bus 55: 4 € a persona a tratta',
       destinazioneSlug: 'keflavik',
       immagine: '/images/islanda/eruzione-litli-hrutur-piana-riccardo.jpg',
-      imageAlt: "L'eruzione del Litli-Hrútur dal drone: la lava rossa e il pennacchio di fumo in mezzo alla piana di Reykjanes",
+      imageAlt: "L'eruzione sulla penisola di Reykjanes dal drone: la lava rossa e il pennacchio di fumo in mezzo alla piana di Reykjanes",
     },
     {
       titoloGiorno: 'Giorno 2 — Golden Circle: Geysir e Gullfoss',
@@ -69,7 +69,7 @@ export const islanda2024Meta: TripMeta = {
       pernottamento: 'Campeggio di Skógafoss, ai piedi della cascata',
       statoPernottamento: 'provato',
       intensita: 'intenso',
-      costiNoti: 'Campeggio 1.950 ISK + doccia 300 ISK · parcheggio Seljalandsfoss 700 ISK',
+      costiNoti: 'Campeggio di Skógafoss: tariffa da verificare in loco (quello di Vík, più avanti, circa 1.950 ISK + doccia 300 ISK) · parcheggio Seljalandsfoss 700 ISK',
       destinazioneSlug: 'vik',
       immagine: '/images/viaggi/islanda-2024/giorno-2-geysir.jpg',
       imageAlt: "Il geyser Strokkur nell'atto di eruttare un getto d'acqua bollente contro il cielo del Golden Circle",

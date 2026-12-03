@@ -3,8 +3,10 @@ import type { Guida } from './types'
 /**
  * Guida PDF «Malesia e Singapore». Il racconto viene da src/content/viaggi/19-malesia-singapore.md
  * (14 giorni, 13 notti, con amici, in autonomia). Il diario è ancora una bozza: l'unico ricordo
- * confermato da Rick è Taman Negara (10/11/2026), quindi la prima persona resta solo lì e nel
- * giudizio sul durian; il resto è scritto in forma impersonale.
+ * confermato da Rick è Taman Negara (10/11/2026); a dicembre 2026 Rick ha confermato anche le
+ * Cameron Highlands. La prima persona resta quindi a Taman Negara, alle Cameron Highlands (solo per
+ * ciò che raccontano il md e la scheda esperienza/destinazione) e nel giudizio sul durian; il resto
+ * è scritto in forma impersonale.
  *
  * Ingresso, emergenze, ambasciate, salute e regole: Viaggiare Sicuri, schede Malaysia
  * (agg. 23/10/2026) e Singapore (agg. 30/11/2026). Prezzi, orari e contatti verificati sul web
@@ -221,7 +223,7 @@ export const guidaMalesiaSingapore: Guida = {
       titolo: 'Verso le Cameron Highlands',
       paginaSito: '/destinazioni/malesia/cameron-highlands',
       racconto:
-        "Da Kuala Tahan partono minivan turistici diretti per le Cameron Highlands, da prenotare in paese il giorno prima: il viaggio occupa buona parte della giornata, con l'ultimo tratto a tornanti. Chi soffre il mal d'auto prende la pastiglia prima e chiede il posto davanti. A Tanah Rata, 1.500 metri, la sera si scende intorno ai 15 gradi: l'unico posto del viaggio dove serve una felpa. Cena con lo steamboat, la pentola di brodo al centro del tavolo, e scelta del tour del giorno dopo.",
+        "Da Kuala Tahan partono minivan turistici diretti per le Cameron Highlands, da prenotare in paese il giorno prima: il viaggio occupa buona parte della giornata, con l'ultimo tratto a tornanti. Chi soffre il mal d'auto prende la pastiglia prima e chiede il posto davanti. A Tanah Rata, 1.500 metri, la sera si scende intorno ai 15 gradi: l'unico posto del viaggio dove serve una felpa. Ci siamo arrivati dopo giorni di caldo umido e la sera abbiamo dormito sotto una coperta, che a quel punto sembrava un lusso. Cena con lo steamboat, la pentola di brodo al centro del tavolo, e scelta del tour del giorno dopo.",
       tratte: [{ da: 'Kuala Tahan', a: 'Tanah Rata', km: 220, minuti: 241, mezzo: 'minivan turistico', nelMioViaggio: 'buona parte della giornata, con un paio di soste' }],
       luoghi: [
         {
@@ -249,7 +251,7 @@ export const guidaMalesiaSingapore: Guida = {
       titolo: 'Piantagioni di tè e mossy forest',
       paginaSito: '/esperienze/malesia/piantagioni-te-cameron',
       racconto:
-        "Mattinata tra le piantagioni, con le terrazze che scendono a onde e la sala da tè sulla valle: la più visitata è Sungei Palas, della BOH, da raggiungere presto, prima dei pullman. Tè e scones, poi a piedi tra i filari. Dopo, la mossy forest sul Gunung Brinchang, bosco nano a duemila metri coperto di muschio: va chiesto prima se il tour porta alla foresta vera o alla passerella accanto al parcheggio della torre, perché i tour più economici fanno la seconda. Dal primo pomeriggio arrivano spesso nuvole e pioggia.",
+        "Mattinata tra le piantagioni, con le terrazze che scendono a onde e la sala da tè sulla valle: la più visitata è Sungei Palas, della BOH, da raggiungere presto, prima dei pullman. Tè e scones, poi a piedi tra i filari. Bere tè caldo con quindici gradi fuori, dopo giorni di equatore, è una sensazione strana e piacevole. Dopo, la mossy forest sul Gunung Brinchang, bosco nano a duemila metri coperto di muschio, la parte che ci ha sorpreso di più: va chiesto prima se il tour porta alla foresta vera o alla passerella accanto al parcheggio della torre, perché i tour più economici fanno la seconda. Dal primo pomeriggio arrivano spesso nuvole e pioggia.",
       tratte: [{ da: 'Tanah Rata', a: 'BOH Sungei Palas', km: 12, minuti: 16, mezzo: 'tour in jeep o taxi; strada di montagna stretta' }],
       luoghi: [
         {
@@ -648,7 +650,7 @@ export const guidaMalesiaSingapore: Guida = {
       righe: [
         { voce: 'Passaporto', valore: 'Almeno 6 mesi di validità dalla data d\'ingresso, sia in Malesia sia a Singapore. La Malesia respinge anche i passaporti rovinati (pagine o copertina non integre).', fonti: ['vs-my', 'vs-sg'] },
         { voce: 'Visto', valore: 'Non serve per turismo fino a 90 giorni in Malesia e sotto i 90 giorni a Singapore.', fonti: ['vs-my', 'vs-sg'] },
-        { voce: 'MDAC (Malesia)', valore: 'Malaysia Digital Arrival Card obbligatoria dal 1° dicembre 2023, gratuita, da compilare online a partire da tre giorni prima dell\'arrivo su imigresen-online.imi.gov.my/mdac. La conferma arriva per email. Serve per ogni ingresso, anche via terra.', fonti: ['vs-my', 'mdac'] },
+        { voce: 'MDAC (Malesia)', valore: 'Malaysia Digital Arrival Card introdotta il 1° dicembre 2023 e obbligatoria dal 1° gennaio 2024, gratuita, da compilare online a partire da tre giorni prima dell\'arrivo su imigresen-online.imi.gov.my/mdac. La conferma arriva per email. Serve per ogni ingresso, anche via terra.', fonti: ['vs-my', 'mdac'] },
         { voce: 'Autogate in Malesia', valore: 'Gli italiani possono usare i varchi automatici di KLIA, in arrivo e in partenza, dopo aver inviato la MDAC.', fonti: ['amb-my-autogate'] },
         { voce: 'SG Arrival Card', valore: 'Obbligatoria per tutti, gratuita, con dichiarazione sanitaria, entro i tre giorni prima dell\'arrivo compreso il giorno stesso, su eservices.ica.gov.sg/sgarrivalcard o con l\'app MyICA. Serve anche entrando in autobus dalla Malesia.', fonti: ['vs-sg', 'ica-sgac'] },
         { voce: 'Tasse sugli alloggi in Malesia', valore: 'Tassa turistica di 10 RM a camera a notte per gli stranieri. In più i contributi degli stati: Pahang (Taman Negara, Cameron Highlands) 3 RM; Penang 2 RM, 3 RM dai quattro stelle; Malacca 3 RM negli economici, 5 RM nei cinque stelle. Si pagano al check-in anche con la prenotazione già saldata.', fonti: ['tassa-turistica'] },

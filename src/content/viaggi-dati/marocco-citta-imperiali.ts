@@ -117,7 +117,7 @@ export const maroccoCittaImperialiMeta: TripMeta = {
     },
     {
       titoloGiorno: 'Giorno 7 — Volubilis e Moulay Idriss, notte a Meknès',
-      tratta: 'Fès → Volubilis (circa 70 km) → Moulay Idriss (circa 4 km) → Meknès (circa 30 km), in auto',
+      tratta: 'Fès → Volubilis (circa 90 km) → Moulay Idriss (circa 4 km) → Meknès (circa 30 km), in auto',
       pernottamento: 'Meknès, medina',
       statoPernottamento: 'consigliato',
       intensita: 'intenso',

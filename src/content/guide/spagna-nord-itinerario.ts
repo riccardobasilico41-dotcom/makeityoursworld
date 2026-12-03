@@ -26,7 +26,7 @@ export const guidaSpagnaNordItinerario: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    "Una Spagna verde, fresca e piovosa: i Paesi Baschi, la Cantabria, le Asturie e la Galizia, dove finiscono i Cammini di Santiago. Il viaggio l'abbiamo fatto in auto, con amici, da Bilbao a Santiago, seguendo più o meno il Camino del Norte, la variante costiera del Cammino.",
+    "Una Spagna verde, fresca e piovosa: i Paesi Baschi, la Cantabria, le Asturie e la Galizia, dove finiscono i Cammini di Santiago. Il viaggio l'abbiamo fatto in auto, con amici, da Bilbao a Santiago, circa 750 km di costa, seguendo più o meno il Camino del Norte, la variante costiera del Cammino.",
     "Il filo è la costa e il cibo: i pintxos di San Sebastián e Bilbao, la sidra delle Asturie, il pulpo á feira in Galizia. Qui ci sono le tratte con chilometri e tempi, gli indirizzi, gli orari e i biglietti dei posti, le regole per l'auto e i numeri da tenere in tasca.",
     "Le informazioni sono state ricontrollate a dicembre 2026. Si atterra a Bilbao e si riparte da Santiago: il noleggio di sola andata va preventivato con il supplemento.",
   ],
@@ -103,7 +103,7 @@ export const guidaSpagnaNordItinerario: Guida = {
         "La mattina il Guggenheim di Frank Gehry sul Nervión: prima il giro esterno con Puppy, il cane di fiori di Jeff Koons, e Maman, il ragno di Louise Bourgeois; dentro le sculture d'acciaio di Richard Serra e le mostre, due o tre ore. Il pomeriggio l'Ensanche, la Bilbao dell'Ottocento con la Gran Vía e Plaza Moyúa, e l'Azkuna Zentroa, l'ex magazzino del vino con le colonne tutte diverse. In metro si arriva a Portugalete per il Puente de Vizcaya, il ponte trasbordatore del 1893, patrimonio UNESCO.",
       tratte: [{ da: 'Bilbao, centro', a: 'Puente de Vizcaya (Portugalete)', km: 14, minuti: 22, mezzo: 'metro linea 2 o auto', nelMioViaggio: 'circa 20 minuti di metro' }],
       luoghi: [
-        { nome: 'Museo Guggenheim Bilbao', indirizzo: 'Abandoibarra Etorbidea 2, Bilbao', orari: 'Mar-dom 10-19. Chiuso il lunedì tranne alcune date (lunedì dal 15 giugno al 7 settembre, 7 e 28 dicembre); chiuso il 25 dicembre e il 1° gennaio', biglietto: '15 € adulti, gratis sotto i 18 anni', web: 'guggenheim-bilbao.eus', gps: [43.26883, -2.934], nota: 'L\'esterno e la passeggiata sulla ría sono liberi.', fonti: ['guggenheim', 'osm'] },
+        { nome: 'Museo Guggenheim Bilbao', indirizzo: 'Abandoibarra Etorbidea 2, Bilbao', orari: 'Mar-dom 10-19. Chiuso il lunedì tranne alcune date (lunedì dal 15 giugno al 7 settembre, 7 e 28 dicembre); chiuso il 25 dicembre e il 1° gennaio', biglietto: '15 € adulti, 7,50 € studenti 18-26 anni e over 65, gratis sotto i 18 anni. Combinato con il Museo de Bellas Artes 20 €', web: 'guggenheim-bilbao.eus', gps: [43.26883, -2.934], nota: 'L\'esterno e la passeggiata sulla ría sono liberi.', fonti: ['guggenheim', 'osm'] },
         { nome: 'Azkuna Zentroa (Alhóndiga)', indirizzo: 'Plaza Arriquíbar 4, Bilbao', biglietto: 'Atrio libero', gps: [43.25969, -2.93712], fonti: ['osm'] },
         { nome: 'Puente de Vizcaya', indirizzo: 'Portugalete e Getxo, sulle due rive', orari: 'Navicella con corse continue; passerella 10-20 da Pasqua a ottobre, 10-14 e 16-19 da novembre a Pasqua', biglietto: 'Navicella 0,60 €; passerella 11 € andata e ritorno', web: 'puente-colgante.com', gps: [43.32306, -3.0169], nota: 'A fine 2026 l\'ascensore della passerella funzionava con orario ridotto per un guasto: controllare sul sito.', fonti: ['puente', 'osm'] },
       ],
@@ -133,9 +133,9 @@ export const guidaSpagnaNordItinerario: Guida = {
     },
     {
       numero: 6,
-      titolo: 'La Costa Verde: Comillas, Llanes e Gijón',
+      titolo: 'Dalla Cantabria alla Costa Verde: Comillas, Llanes e Gijón',
       racconto:
-        "Abbiamo proseguito lungo la costa verso le Asturie, sull'autostrada del Cantabrico con le uscite verso il mare: Comillas con il Capricho di Gaudí e San Vicente de la Barquera sono soste brevi. A Llanes il Paseo de San Pedro, il sentiero erboso sulla scogliera, e al porto i Cubos de la Memoria, i blocchi del frangiflutti dipinti da Agustín Ibarrola. Poi Gijón: il quartiere di pescatori di Cimadevilla sul promontorio, l'Elogio del Horizonte di Chillida in cima e la spiaggia di San Lorenzo. La sera la sidra, versata dall'alto dal cameriere, si beve subito.",
+        "Abbiamo proseguito lungo la costa della Cantabria verso le Asturie, sull'autostrada del Cantabrico con le uscite verso il mare: Comillas con il Capricho di Gaudí e San Vicente de la Barquera, ancora in Cantabria, sono soste brevi. Passato il confine, la Costa Verde asturiana comincia a Llanes: il Paseo de San Pedro, il sentiero erboso sulla scogliera, e al porto i Cubos de la Memoria, i blocchi del frangiflutti dipinti da Agustín Ibarrola. Poi Gijón: il quartiere di pescatori di Cimadevilla sul promontorio, l'Elogio del Horizonte di Chillida in cima e la spiaggia di San Lorenzo. La sera la sidra, versata dall'alto dal cameriere, si beve subito.",
       tratte: [
         { da: 'Santander', a: 'Comillas', km: 54, minuti: 43 },
         { da: 'Comillas', a: 'San Vicente de la Barquera', km: 11, minuti: 13 },
@@ -174,7 +174,7 @@ export const guidaSpagnaNordItinerario: Guida = {
       paginaSito: '/destinazioni/spagna/santiago-compostela-camino-del-norte',
       racconto:
         "Presto sulla Praza do Obradoiro, quando la piazza è vuota e arrivano i primi pellegrini con lo zaino. La navata della Cattedrale si visita gratis; il Pórtico da Gloria e i tetti hanno biglietti a orario. Poi il Mercado de Abastos, dove alcuni banchi cucinano il pesce appena comprato, e il parco dell'Alameda per la vista sulla Cattedrale. Il volo di rientro parte dall'aeroporto Rosalía de Castro.",
-      tratte: [{ da: 'Santiago, centro', a: 'Aeroporto di Santiago (SCQ)', km: 18, minuti: 29, mezzo: 'auto (riconsegna) o bus', nelMioViaggio: 'una ventina di minuti' }],
+      tratte: [{ da: 'Santiago, centro', a: 'Aeroporto di Santiago (SCQ)', km: 18, minuti: 29, mezzo: 'auto (riconsegna) o bus', nelMioViaggio: 'una ventina di minuti in auto; il bus per Praza de Galicia circa 35 minuti' }],
       luoghi: [
         { nome: 'Cattedrale di Santiago', indirizzo: 'Praza do Obradoiro, Santiago de Compostela', orari: 'Basilica tutti i giorni 7-21 (in estate il sabato fino alle 20:30); ingresso dalla Porta di Praterías, senza zaini', biglietto: 'Basilica gratuita', web: 'catedraldesantiago.es', gps: [42.88056, -8.54444], nota: 'Il botafumeiro non vola a ogni messa: il calendario è sul sito della Cattedrale.', fonti: ['catedral', 'osm'] },
         { nome: 'Museo della Cattedrale, Pórtico da Gloria e coperture', indirizzo: 'Biglietteria in Praza do Obradoiro', orari: 'Tutti i giorni 10-20, biglietterie fino a mezz\'ora prima; chiuso 1 e 6 gennaio e 25 luglio; 24, 25 e 31 dicembre ultimo ingresso alle 14', biglietto: 'Museo 9 €, Pórtico con audioguida 15 €, coperture 15 €, visita completa 23 €', web: 'visitas.catedraldesantiago.es', gps: [42.88099, -8.54516], nota: 'Biglietti a orario: si prenotano online.', fonti: ['visitas', 'osm'] },
@@ -406,7 +406,6 @@ export const guidaSpagnaNordItinerario: Guida = {
     'Orari stagionali del museo di Altamira: le fonti consultate non coincidono del tutto',
     'Indirizzi e telefoni degli ospedali di San Sebastián, Bilbao, Santander, Gijón e Santiago',
     'Prezzi del noleggio di sola andata Bilbao-Santiago e dei pedaggi',
-    'Durata del bus urbano dall\'aeroporto di Santiago al centro (20 minuti nel viaggio, 35 nella scheda del sito)',
     'Nomi di alloggi e ristoranti: non annotati nel viaggio',
   ],
   consultate: 'Consultate il 2 dicembre 2026. Prezzi e orari cambiano: prima di pagare guarda sempre la fonte ufficiale.',

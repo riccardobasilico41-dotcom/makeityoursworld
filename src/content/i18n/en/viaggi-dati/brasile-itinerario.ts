@@ -70,13 +70,13 @@ export const brasileItinerarioMeta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Intercontinental flights', valore: undefined },
-    { etichetta: 'Daily budget, low', valore: 'R$350-500 per person (about €55-80)' },
+    { etichetta: 'Daily budget, low', valore: 'R$350-500 per person (about €58-82 at the December 2026 rate)' },
     { etichetta: 'Daily budget, mid-range', valore: 'R$700-1,100 per person (about €110-175)' },
     { etichetta: 'Daily budget, high', valore: 'over R$1,800 per person (from €280)' },
     { etichetta: 'Domestic flights', valore: 'R$400-1,200 per leg booked in advance' },
     { etichetta: 'Main entrance fees', valore: 'Christ the Redeemer about R$87; Sugarloaf about R$205; Brazilian Iguazú R$134, Argentine 60,000 ARS (about 40 USD); Lençóis Maranhenses free' },
     { etichetta: 'Excursions', valore: 'escuna in Paraty R$100-150; Chapada R$150-300 a day plus guide; jardineira in the Lençóis R$100-150 per circuit' },
     { etichetta: 'Pantanal extension', valore: 'jaguar boat around R$1,400-1,600 a day per boat (4-6 people); complete packages R$9,000-13,000 per person for 3-4 nights' },
-    { etichetta: 'Amazon extension', valore: 'lodge R$800-2,500 per person per night; speedboat Manaus-Tabatinga about R$1,000' },
+    { etichetta: 'Amazon extension', valore: 'lodge R$800-2,500 per person per night; speedboat Manaus-Tabatinga about R$1,000, but the UK Foreign Office advises against the river west of Codajás: better to fly' },
   ],
 }

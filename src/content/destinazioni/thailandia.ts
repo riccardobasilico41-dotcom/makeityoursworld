@@ -2817,6 +2817,7 @@ export const destinazioniThailandia: Destinazione[] = [
     erroriDaEvitare: [
       'Noleggiare lo scooter per la prima volta sulla strada per Pai',
       'Partire per il loop senza patente internazionale: l\'assicurazione può non coprire',
+      'Avvicinarsi al confine con il Myanmar: Viaggiare Sicuri (22/9/2026) suggerisce di evitare le zone più vicine al confine birmano nelle province di Mae Hong Son e Tak',
     ],
     luoghi: [
       {

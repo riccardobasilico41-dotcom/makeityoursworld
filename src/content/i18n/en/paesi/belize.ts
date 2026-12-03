@@ -41,7 +41,7 @@ export const belize: Paese = {
       "Single number 911. Many countries have no resident embassy in Belize: consular assistance often falls to an office in a neighboring country, so check the contacts in your government's travel advice (e.g. GOV.UK, travel.state.gov) before leaving.",
     primaDiPartire: {
       documento: 'EU citizens: passport valid at least 6 months on arrival. UK: over 3 months, though some airlines ask for 6.',
-      visto: 'No visa for tourist stays up to 30 days, with a return ticket and enough money for your stay. Leaving by land or sea costs BZ$40 (US$20) in departure tax.',
+      visto: 'No visa for tourist stays up to 30 days, with a return ticket and enough money for your stay. Leaving by land or sea costs BZ$40 (US$20) in departure tax. Before arrival and departure, fill in the digital immigration and customs form on the official portal belizetravel.immigration.gov.bz.',
       vaccini: 'Yellow fever certificate only if arriving from a risk country. Hepatitis A and B recommended; typhoid for rural areas or longer stays.',
       pagamenti: 'US dollars are accepted almost everywhere at a fixed 1 USD = 2 BZD, so there\'s no need to change money.',
       lingua: 'English (official) and Spanish.',

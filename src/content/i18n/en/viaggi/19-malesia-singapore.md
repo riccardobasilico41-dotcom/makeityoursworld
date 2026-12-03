@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (itinerary and practical information complete and verified)
 **Periodo del viaggio:**
 **Durata:** 14 days, 13 nights
-**Compagni di viaggio:** with friends, independent, using intercity buses, one domestic flight and the border bus to Singapore
+**Compagni di viaggio:** with friends, independent, using intercity buses, the ETS train and the border bus to Singapore
 **Categoria:** Asia · Malesia · Singapore · gastronomia · città coloniali · giungla
 
 ---
@@ -13,7 +13,7 @@ Malaysia is the most underrated country in Southeast Asia and probably the easie
 
 ## Scheda pratica
 - **When to go:** this itinerary follows the **west coast**, so the window is **December to March**. The rule that confuses everyone is that Malaysia's two coasts have opposite monsoons: the east coast and the Perhentian Islands run from May to September and **almost completely shut down from November to February**. Choosing the coast comes before choosing the dates.
-- **Documents, Malaysia:** passport with 6 months of remaining validity, no visa for Italian citizens for up to 90 days (check the rules for your nationality), but the **MDAC (Malaysia Digital Arrival Card)** has been mandatory since 2024: a free online declaration to fill in within the three days before arrival, for any point of entry. You do it on the official Immigration portal: the sites that charge for it are middlemen.
+- **Documents, Malaysia:** passport with 6 months of remaining validity, no visa for Italian citizens for up to 90 days (check the rules for your nationality), but the **MDAC (Malaysia Digital Arrival Card)** has been mandatory since 1 January 2024 (it was introduced on 1 December 2023): a free online declaration to fill in within the three days before arrival, for any point of entry. You do it on the official Immigration portal: the sites that charge for it are middlemen.
 - **Documents, Singapore:** same logic. No visa for up to 90 days, but the **SG Arrival Card** is mandatory and must be submitted within the three days before arrival on the ICA portal or through the MyICA app. **You need it even when entering by land from Malaysia**, and that's exactly what people arriving by bus from Malacca forget.
 - **Money:** ringgit in Malaysia, Singapore dollars in Singapore. In Malaysia cards work in hotels and restaurants but **cash is essential at food courts and street stalls**, which means the best part of the trip. In Singapore it's the opposite: you pay by contactless card even at the subway turnstiles, with no need to buy a local one.
 - **Getting around:** Malaysian intercity buses are comfortable, punctual and cheap: they're the normal way to travel. The ETS train covers the west spine well. Domestic flights cost next to nothing. In the cities, **Grab** solves everything and works with a foreign card.
@@ -90,7 +90,7 @@ It was the day without monuments, which here is the most sensible one. We ate fi
 
 The mechanism to understand is this: every stall makes one thing only, has done so for thirty years, keeps its own hours and closes when it runs out. Showing up at two at a famous stall and finding it closed is the norm. Alternatively, half a day at **Penang National Park**, the smallest national park in the world, out to Monkey Beach. You take the public bus to Teluk Bahang, register at the entrance and follow the coastal trail through the forest, about an hour and a half; for the way back, fishermen offer boat rides. *Start early, with water and repellent, and no food in sight because of the monkeys.*
 
-**In practice:** many stalls close when they run out: arrive early · dishes from a few ringgit up to about ten · Penang National Park free entry with registration, bus 101 from George Town to Teluk Bahang about an hour · agree on the price of the return boat from Monkey Beach first.
+**In practice:** many stalls close when they run out: arrive early · dishes from a few ringgit up to about ten · Penang National Park with registration at the gate and a conservation fee for foreigners (about 50 ringgit per adult, cash only: check at the entrance), bus 101 from George Town to Teluk Bahang about an hour · agree on the price of the return boat from Monkey Beach first.
 
 ### Day 10 — To Malacca
 Then we headed south to **Malacca**, the port that for centuries controlled the most strategic strait in Asia: conquered by the Portuguese in 1511, then Dutch, then British. Three European dominations layered on top of each other within a few blocks. The transfer from Penang takes most of the day: by bus you travel down the whole west coast, direct or changing in Kuala Lumpur, while the ETS train only goes as far as the capital and from there you continue by bus for a couple of hours. Buses arrive at **Melaka Sentral**, a few minutes by Grab from the historic center.
@@ -105,7 +105,7 @@ The museum visit is guided, in small groups, and it's worth showing up early. In
 
 The hot afternoon suits a break in your room or a boat ride on the river. In the evening, once the day-trippers' tour buses have left, the city changes completely: that's the reason to sleep here rather than pass through. For dinner there's satay celup, skewers you cook yourself in the pot of peanut sauce in the middle of the table, best eaten in company. *If you're there from Friday to Sunday, there's the Jonker Street night market, the best moment and also the most crowded.*
 
-**In practice:** Baba & Nyonya Heritage Museum with guided tours, closed on Tuesdays, open about 10am-4.15pm on weekdays and 10am-4.45pm at weekends, ticket about 20-25 ringgit · Jonker Street night market Friday, Saturday and Sunday from the evening · satay celup and Nyonya restaurants without booking, but expect lines on weekends.
+**In practice:** Baba & Nyonya Heritage Museum with guided tours, closed on Tuesdays, open about 10am-4.15pm on weekdays and 10am-4.45pm at weekends, adult ticket 25 ringgit · Jonker Street night market Friday, Saturday and Sunday from the evening · satay celup and Nyonya restaurants without booking, but expect lines on weekends.
 
 ### Day 12 — To Singapore
 **We took the direct Malacca-Singapore bus, 4-5 hours including the border.** You get off twice, when leaving Malaysia and when entering Singapore, and the **SG Arrival Card must already be filled in**: it's the most common mistake for people arriving overland. Buses leave from Melaka Sentral or from stops in town, depending on the company, and arrive at different stops in Singapore: choose one that drops you near your accommodation. The time depends almost entirely on the line at the Woodlands border. *Friday evenings, long weekends and the eves of public holidays are the times to avoid.*

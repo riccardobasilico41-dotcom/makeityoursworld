@@ -33,7 +33,7 @@ Per l'Egitto ottobre è il mese più equilibrato: a Luxor si sta sui 36 °C di g
 ## Foliage e natura
 
 ### Transilvania
-Ottobre è il mese del foliage sui Carpazi, con massime sui 16 °C a Brașov e poca pioggia. La Transfăgărășan di norma resta aperta fino a ottobre, e a fine mese il [Castello di Bran](/destinazioni/transilvania/peles-bran) festeggia Halloween. La [Transilvania Express in cinque giorni](/viaggi/transilvania-express) è uno dei viaggi più economici d'Europa, circa 110 € al giorno.
+Ottobre è il mese del foliage sui Carpazi, con massime sui 16 °C a Brașov e poca pioggia. La Transfăgărășan resta aperta finché non arriva la prima neve, spesso fino a fine ottobre o oltre (controlla prima di partire), e a fine mese il [Castello di Bran](/destinazioni/transilvania/peles-bran) festeggia Halloween. La [Transilvania Express in cinque giorni](/viaggi/transilvania-express) è uno dei viaggi più economici d'Europa, circa 110 € al giorno.
 
 ### Corea del Sud
 In Corea il foliage è un evento nazionale che dura fino ai primi di novembre, con massime intorno ai 20 °C a Seoul e poca pioggia. Il parco del [Seoraksan](/destinazioni/corea-del-sud/sokcho-seoraksan) è tra i posti più famosi per i colori. Il [viaggio di due settimane](/viaggi/corea-del-sud-itinerario) costa circa 120 € al giorno; attenzione al Chuseok, che a volte cade tra fine settembre e inizio ottobre e riempie treni e alloggi.
@@ -100,7 +100,7 @@ For Egypt October is the most balanced month: Luxor sits around 36 °C by day, w
 ## Autumn colours and nature
 
 ### Transylvania
-October is foliage month in the Carpathians, with highs around 16 °C in Brașov and little rain. The Transfăgărășan road normally stays open until October, and at the end of the month [Bran Castle](/destinazioni/transilvania/peles-bran) celebrates Halloween. The [five-day Transylvania Express](/viaggi/transilvania-express) is one of the cheapest trips in Europe, around €110 a day.
+October is foliage month in the Carpathians, with highs around 16 °C in Brașov and little rain. The Transfăgărășan road stays open until the first snow, often until late October or later (check before you go), and at the end of the month [Bran Castle](/destinazioni/transilvania/peles-bran) celebrates Halloween. The [five-day Transylvania Express](/viaggi/transilvania-express) is one of the cheapest trips in Europe, around €110 a day.
 
 ### South Korea
 In Korea the autumn foliage is a national event that lasts until early November, with highs around 20 °C in Seoul and little rain. [Seoraksan](/destinazioni/corea-del-sud/sokcho-seoraksan) national park is one of the most famous places for the colours. The [two-week trip](/viaggi/corea-del-sud-itinerario) costs around €120 a day; watch out for Chuseok, which sometimes falls between late September and early October and fills trains and hotels.
@@ -167,7 +167,7 @@ Para Egipto octubre es el mes más equilibrado: en Luxor se está en unos 36 °C
 ## Otoño y naturaleza
 
 ### Transilvania
-Octubre es el mes del follaje en los Cárpatos, con máximas de unos 16 °C en Brașov y poca lluvia. La Transfăgărășan suele seguir abierta hasta octubre, y a final de mes el [Castillo de Bran](/destinazioni/transilvania/peles-bran) celebra Halloween. La [Transilvania Express en cinco días](/viaggi/transilvania-express) es uno de los viajes más baratos de Europa, unos 110 € al día.
+Octubre es el mes del follaje en los Cárpatos, con máximas de unos 16 °C en Brașov y poca lluvia. La Transfăgărășan sigue abierta hasta la primera nieve, a menudo hasta finales de octubre o más (compruébalo antes de salir), y a final de mes el [Castillo de Bran](/destinazioni/transilvania/peles-bran) celebra Halloween. La [Transilvania Express en cinco días](/viaggi/transilvania-express) es uno de los viajes más baratos de Europa, unos 110 € al día.
 
 ### Corea del Sur
 En Corea el otoño es un acontecimiento nacional que dura hasta principios de noviembre, con máximas de unos 20 °C en Seúl y poca lluvia. El parque de [Seoraksan](/destinazioni/corea-del-sud/sokcho-seoraksan) es de los lugares más famosos por sus colores. El [viaje de dos semanas](/viaggi/corea-del-sud-itinerario) cuesta unos 120 € al día; ojo con el Chuseok, que a veces cae entre finales de septiembre y principios de octubre y llena trenes y alojamientos.

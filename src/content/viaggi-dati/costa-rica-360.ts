@@ -1,7 +1,7 @@
 import type { TripMeta } from '@/lib/types'
 
 // Overlay di metadati strutturati per il viaggio "Costa Rica in 13 giorni". Il testo
-// narrativo resta nel markdown (src/content/viaggi/12-costa-rica-360.md).
+// narrativo resta nel markdown (src/content/viaggi/12-costa-rica-itinerario.md).
 // `titoloGiorno` deve combaciare esattamente con le intestazioni "### Giorno N — ..."
 // del file markdown, altrimenti il merge in DayTimeline non trova la corrispondenza.
 
@@ -162,7 +162,7 @@ export const costaRica360Meta: TripMeta = {
     },
     {
       titoloGiorno: 'Giorno 12 — Parco Nazionale Manuel Antonio e rientro a San José',
-      tratta: 'Uvita → Manuel Antonio → San José (1h30 + 3h30-4h)',
+      tratta: 'Uvita → Manuel Antonio → San José (1h30 + 3h30-4h); in alternativa, verso Panama dal confine di Paso Canoas',
       pernottamento: 'Casa Boutique Las Orquídeas',
       statoPernottamento: 'provato',
       intensita: 'intenso',

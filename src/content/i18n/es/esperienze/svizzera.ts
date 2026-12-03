@@ -13,7 +13,7 @@ export const esperienzeSvizzera: Esperienza[] = [
       "Es una obra de ingeniería construida entre 1896 y 1912 que en Europa sigue siendo única, y el glaciar del Aletsch visto desde allá arriba no tiene equivalentes en el resto de la guía. El precio, sin embargo, es el del billete más caro del viaje.",
     durata: "jornada completa contando los traslados desde Interlaken",
     periodo: "todo el año, con horarios y frecuencias distintos entre temporada alta y baja; normalmente las mañanas son más despejadas",
-    costo: "unos 224-261 CHF i/v desde Interlaken Ost según la temporada (precio indicativo, se actualiza a menudo)",
+    costo: "unos 271 CHF i/v desde Interlaken Ost de mayo a octubre (261,20 CHF más 10 CHF de reserva de asiento obligatoria), unos 224 CHF desde noviembre (precios 2026, se actualizan a menudo)",
     comePrenotare: "online en el sitio oficial de Jungfrau Railways; en los fines de semana de temporada alta conviene hacerlo",
     cosaPortare: "cortavientos y capas incluso en pleno verano: en altura hace frío sea cual sea la estación en el valle",
     perChiEAdatta: "cualquiera, sin necesidad de entrenamiento: todo el desnivel lo hace el tren",

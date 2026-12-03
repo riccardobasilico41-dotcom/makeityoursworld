@@ -1321,7 +1321,7 @@ export const destinazioniScozia: Destinazione[] = [
         "nome": "Talisker distillery",
         "testo": "Founded in 1830, it is, by its own account, the oldest working distillery on the island. It stands in Carbost, on the shore of Loch Harport.",
         "come": "By booking on malts.com, recommended especially in summer. Children under 8 are not admitted.",
-        "quando": "March to October 10-17, November to February 10-16:30 (2026). Annual maintenance from October 11 to November 1, 2026, with some experiences suspended.",
+        "quando": "March to October 10-17, November to February 10-16:30 (2026). Closed on 25 and 26 December and 1 and 2 January; in winter it can close at short notice because of the weather.",
         "tempo": "1 hour",
         "costo": "Tour with tasting from £22 (2026)",
         "url": "https://www.malts.com/en-gb/distilleries/talisker",
@@ -2289,7 +2289,7 @@ export const destinazioniScozia: Destinazione[] = [
       'Setting off with a half-empty tank on the most remote stretches',
       'Sleeping in a motorhome outside permitted areas',
     ],
-    miaEsperienza: 'I drove it in July, and it\'s breathtaking. And the weather, as everywhere in Scotland, is unpredictable. Autumn, with the foliage, is beautiful too.',
+    miaEsperienza: 'I drove it in July, and it\'s beautiful. And the weather, as everywhere in Scotland, is unpredictable. Autumn, with the foliage, is beautiful too.',
     // GUIDA-START
     luoghi: [
       {

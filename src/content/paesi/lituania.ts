@@ -53,7 +53,7 @@ export const lituania: Paese = {
       'Continentale umido. Gli inverni sono freddi, spesso sotto zero da dicembre a febbraio, e può nevicare; le estati, da giugno ad agosto, sono miti e piacevoli, con giornate lunghissime intorno al solstizio. Le stagioni di mezzo (maggio, settembre) sono il miglior compromesso tra clima e affollamento.',
     festivita:
       'Il 1° aprile Užupis festeggia il suo "giorno dell\'indipendenza" con eventi in tutto il quartiere. Il solstizio d\'estate (fine giugno, festa di Rasos/Joninės) è tra le ricorrenze più sentite del paese, con fuochi e canti fino all\'alba. A dicembre ci sono i mercatini di Natale intorno a Piazza della Cattedrale, nella Città Vecchia.',
-    emergenze: 'Numero unico europeo 112. L\'Ambasciata d\'Italia è a Vilnius.',
+    emergenze: 'Numero unico europeo 112. L\'Ambasciata d\'Italia è a Vilnius, Žvejų g. 14A (tel. +370 5 212 0620, ambasciata.vilnius@esteri.it).',
     primaDiPartire: {
       documento: 'Passaporto o carta d\'identità elettronica (CIE) valida per tutto il soggiorno. UK e USA: passaporto emesso da meno di 10 anni e valido 3 mesi oltre l\'uscita da Schengen.',
       visto: 'Nessun visto: paese UE e Schengen. UK e USA: senza visto fino a 90 giorni ogni 180, con registrazione EES (impronte e foto) al primo ingresso. ETIAS non ancora attivo.',

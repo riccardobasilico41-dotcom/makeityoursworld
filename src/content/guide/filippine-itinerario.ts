@@ -2,8 +2,8 @@ import type { Guida } from './types'
 
 /**
  * Guida PDF «Filippine». Il percorso viene da src/content/viaggi/74-filippine-itinerario.md
- * (18 giorni: Manila, El Nido, Coron, Moalboal, Bohol, Siargao). La «Nota su questa bozza» dice
- * che il testo non contiene esperienze dirette: la guida è scritta in forma impersonale.
+ * (18 giorni: Manila, El Nido, Coron, Moalboal, Bohol, Siargao). Viaggio fatto da Rick (conferma
+ * dell'autore): la guida resta in voce di guida e non aggiunge ricordi che il markdown non racconta.
  *
  * Regole d'ingresso, ambasciata e salute: Viaggiare Sicuri (scheda agg. 24/3/2026), letta il 3/12/2026.
  * Prezzi di tour, traghetti e van: indicativi, dalle schede del sito (ottobre 2026), salvo dove

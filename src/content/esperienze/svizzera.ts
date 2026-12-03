@@ -18,7 +18,7 @@ export const esperienzeSvizzera: Esperienza[] = [
       'È un\'opera di ingegneria costruita fra il 1896 e il 1912 che in Europa resta unica, e il ghiacciaio dell\'Aletsch visto da lassù non ha equivalenti nel resto della guida. Il prezzo però è quello del biglietto più caro del viaggio.',
     durata: 'giornata intera contando i trasferimenti da Interlaken',
     periodo: 'tutto l\'anno, con orari e frequenze diversi fra alta e bassa stagione; di solito le mattine sono più serene',
-    costo: 'circa 224-261 CHF A/R da Interlaken Ost secondo la stagione (prezzo indicativo, viene aggiornato spesso)',
+    costo: 'circa 271 CHF A/R da Interlaken Ost da maggio a ottobre (261,20 CHF più 10 CHF di posto riservato obbligatorio), circa 224 CHF da novembre (prezzi 2026, aggiornati spesso)',
     comePrenotare: 'online sul sito ufficiale delle Jungfrau Railways; nei weekend di alta stagione conviene farlo',
     cosaPortare: 'giacca a vento e strati anche in piena estate: in quota fa freddo qualunque sia la stagione a valle',
     perChiEAdatta: 'chiunque, senza bisogno di allenamento: tutto il dislivello lo fa il treno',

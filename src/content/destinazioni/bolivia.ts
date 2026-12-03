@@ -131,7 +131,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Bus o taxi verso la zona sud di La Paz.",
         "quando": "Mattina, con luce migliore.",
         "tempo": "1-2 ore",
-        "costo": "Circa 15 bolivianos (circa 2 €)",
+        "costo": "Circa 15 bolivianos (circa 1 €)",
         "lat": -16.56762,
         "lng": -68.09379,
         "consiglio": "A questa quota anche una passeggiata breve stanca: vai piano."
@@ -332,7 +332,7 @@ export const destinazioniBolivia: Destinazione[] = [
     comeSpostarsi: 'Solo in 4x4 con autista, nell\'ambito del tour organizzato: non è una zona da girare in autonomia.',
     periodoMigliore:
       'Due stagioni, due esperienze diverse. Da maggio a ottobre il salar è asciutto e percorribile per intero, con cieli limpidi e notti gelide. Da gennaio a marzo un velo d\'acqua lo trasforma nello specchio gigante delle fotografie più famose, ma alcune zone, Isla Incahuasi compresa, possono diventare inaccessibili.',
-    costi: "Tour condiviso di 3 giorni circa 200-350 dollari a persona secondo agenzia e categoria, con alloggi e pasti. A parte, in contanti: riserva Eduardo Avaroa circa 150 bolivianos (circa 20 €), Isla Incahuasi circa 30 bolivianos (circa 4 €), terme di Polques pochi bolivianos, bagni a pagamento lungo la strada. A Uyuni un giorno costa poco: budget basso circa 20-30 € (ostello e pasti semplici), medio 50-80 € (hotel di sale o in paese).",
+    costi: "Tour condiviso di 3 giorni circa 200-350 dollari a persona secondo agenzia e categoria, con alloggi e pasti. A parte, in contanti: riserva Eduardo Avaroa circa 150 bolivianos (circa 12 €), Isla Incahuasi circa 30 bolivianos (circa 2 €), terme di Polques pochi bolivianos, bagni a pagamento lungo la strada. A Uyuni un giorno costa poco: budget basso circa 20-30 € (ostello e pasti semplici), medio 50-80 € (hotel di sale o in paese).",
     erroriDaEvitare: [
       'Scegliere l\'operatore solo sul prezzo: i mezzi e la manutenzione fanno una differenza reale su piste isolate a 4.500 metri, dove un guasto è un problema serio',
       'Andare a gennaio-marzo aspettandosi di vedere tutto: con l\'acqua l\'effetto specchio è spettacolare ma diverse tappe saltano',
@@ -359,7 +359,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Tappa del tour in 4x4 dal salar, con breve sentiero di salita.",
         "quando": "Stagione secca; nella stagione delle piogge può diventare difficile da raggiungere.",
         "tempo": "1-2 ore",
-        "costo": "Circa 30 bolivianos (circa 4 €), in contanti",
+        "costo": "Circa 30 bolivianos (circa 2 €), in contanti",
         "lat": -20.24278,
         "lng": -67.62528,
         "consiglio": "Il sentiero dà la vista migliore sul salar da una quota rialzata."
@@ -594,7 +594,7 @@ export const destinazioniBolivia: Destinazione[] = [
     comeArrivare: "Bus da Puno (Perù) con passaggio alla frontiera di Kasani, circa 3-4 ore in totale: il valico chiude di sera e l'ufficio doganale fa pausa a pranzo, e per entrare in Bolivia oggi serve una pre-registrazione online. Da La Paz circa 3,5-4 ore di bus turistico o minibus, con la traversata dello stretto di Tiquina: il mezzo passa su una chiatta di legno e i passeggeri attraversano a parte su una barchetta, pagando pochi boliviani. A Copacabana i bancomat sono pochi: meglio arrivare con i contanti.",
     comeSpostarsi: 'Barche collettive da Copacabana per l\'Isla del Sol; sull\'isola non ci sono veicoli: si cammina, sempre in salita.',
     periodoMigliore: 'maggio-ottobre per il sole; a 3.800 metri le notti sono fredde tutto l\'anno',
-    costi: "Budget basso circa 15-25 € al giorno (ostello o stanza semplice, trucha sul lungolago, barche collettive); medio circa 35-60 € (hotel con vista lago a Copacabana, pasti al ristorante, una guida a Tiwanaku); alto da 90 € (hotel migliore, barca privata per l'Isla del Sol e l'Isla de la Luna, auto con autista da La Paz). In contanti: biglietto unico di Tiwanaku circa 100 boliviani (circa 13 €) per gli stranieri, con siti e musei; barchetta di Tiquina pochi boliviani; piccoli pedaggi delle comunità sull'Isla del Sol.",
+    costi: "Budget basso circa 15-25 € al giorno (ostello o stanza semplice, trucha sul lungolago, barche collettive); medio circa 35-60 € (hotel con vista lago a Copacabana, pasti al ristorante, una guida a Tiwanaku); alto da 90 € (hotel migliore, barca privata per l'Isla del Sol e l'Isla de la Luna, auto con autista da La Paz). In contanti: biglietto unico di Tiwanaku circa 100 boliviani (circa 8 €) per gli stranieri, con siti e musei; barchetta di Tiquina pochi boliviani; piccoli pedaggi delle comunità sull'Isla del Sol.",
     erroriDaEvitare: [
       'Programmare l\'Isla del Sol in giornata da Copacabana: gli orari delle barche lasciano poche ore utili e si perde la parte migliore',
       'Dare per scontato l\'accesso a tutta l\'isola: tensioni tra le comunità hanno a tratti limitato il passaggio verso la parte nord, quindi conviene chiedere sul posto',
@@ -710,7 +710,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Con tour o taxi dalla strada per La Paz. Si gira a piedi; guida consigliata.",
         "quando": "Mattina.",
         "tempo": "2-3 ore",
-        "costo": "Biglietto unico circa 100 boliviani (circa 13 €) per gli stranieri, con Kalasasaya, Puma Punku e i musei",
+        "costo": "Biglietto unico circa 100 boliviani (circa 8 €) per gli stranieri, con Kalasasaya, Puma Punku e i musei",
         "url": "https://tiwanaku.gob.bo/",
         "lat": -16.5547893,
         "lng": -68.6734268,
@@ -926,7 +926,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Circa 25 minuti dal centro in bus turistico o taxi.",
         "quando": "Mattina.",
         "tempo": "2 ore",
-        "costo": "Circa 30 bolivianos (circa 4 €) con la guida",
+        "costo": "Circa 30 bolivianos (circa 2 €) con la guida",
         "lat": -19.00046,
         "lng": -65.23743,
         "consiglio": "Porta scarpe comode e un cappello: si visita all'aperto."
@@ -1007,7 +1007,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "A piedi dal centro di Potosí.",
         "quando": "Mattina.",
         "tempo": "1-2 ore",
-        "costo": "Circa 40 bolivianos (circa 5 €), solo con guida",
+        "costo": "Circa 40 bolivianos (circa 3 €), solo con guida",
         "orari": "Visite a turni guidati; dal 2026 l'edificio è interessato da lavori di restauro: verifica i turni prima",
         "lat": -19.58824,
         "lng": -65.75415,
@@ -1221,10 +1221,10 @@ export const destinazioniBolivia: Destinazione[] = [
     ],
     doveDormire: 'Rurrenabaque come base; durante i tour si dorme in lodge lungo il fiume, essenziali ma con zanzariere.',
     doveMangiare: 'Pasti inclusi nei tour.',
-    comeArrivare: "Volo da La Paz a Rurrenabaque, circa 45 minuti su aerei piccoli: oggi sulla rotta vola soprattutto EcoJet, con pochi voli a settimana, e le cancellazioni per meteo sono frequenti anche fuori dalla stagione delle piogge, perché bastano nuvole basse a impedire l'atterraggio. L'aeroporto è a pochi minuti dal paese in taxi o motocarro. L'alternativa è un bus di 18-20 ore lungo una strada di montagna impegnativa. Per le pampas si prosegue con circa 3 ore di sterrato fino a Santa Rosa del Yacuma, poi in barca.",
+    comeArrivare: "Volo da La Paz a Rurrenabaque, circa 45 minuti su aerei piccoli: nel 2026 sulla rotta vola solo EcoJet, con pochi voli a settimana, e le cancellazioni per meteo sono frequenti anche fuori dalla stagione delle piogge, perché bastano nuvole basse a impedire l'atterraggio. L'aeroporto è a pochi minuti dal paese in taxi o motocarro. L'alternativa è un bus di 18-20 ore lungo una strada di montagna impegnativa. Per le pampas si prosegue con circa 3 ore di sterrato fino a Santa Rosa del Yacuma, poi in barca.",
     comeSpostarsi: 'Solo in barca e a piedi, nell\'ambito dei tour organizzati.',
     periodoMigliore: 'maggio-ottobre, stagione secca: meno zanzare, strade e piste praticabili e fauna concentrata lungo i fiumi',
-    costi: "Budget basso circa 30-45 € al giorno (ostello a Rurrenabaque e tour delle pampas di fascia economica, indicativamente 100-200 $ per 3 giorni tutto incluso); medio circa 50-90 € (operatore con buone recensioni sul trattamento degli animali, tour nel Madidi di 3-4 giorni a 150-300 $); alto da 120 € al giorno (lodge comunitari nel cuore del Madidi, voli da La Paz). A parte, in contanti: ingresso all'area protetta delle pampas circa 150 boliviani (circa 20 €), spesso escluso dal prezzo del tour.",
+    costi: "Budget basso circa 30-45 € al giorno (ostello a Rurrenabaque e tour delle pampas di fascia economica, indicativamente 100-200 $ per 3 giorni tutto incluso); medio circa 50-90 € (operatore con buone recensioni sul trattamento degli animali, tour nel Madidi di 3-4 giorni a 150-300 $); alto da 120 € al giorno (lodge comunitari nel cuore del Madidi, voli da La Paz). A parte, in contanti: ingresso all'area protetta delle pampas circa 150 boliviani (circa 12 €), spesso escluso dal prezzo del tour.",
     erroriDaEvitare: [
       'Contare sul volo di rientro senza margine: i voli per Rurrenabaque saltano spesso per il meteo, e l\'alternativa è un bus di quasi venti ore',
       'Scegliere l\'operatore più economico senza informarsi: nelle pampas alcune pratiche con caimani e anaconda sono dannose per gli animali',
@@ -1239,7 +1239,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Tour organizzato di 3 giorni da Rurrenabaque: circa 3 ore di sterrato fino a Santa Rosa del Yacuma, poi barca lungo il fiume e notti in lodge.",
         "quando": "Nella stagione secca. Le uscite migliori sono al mattino presto e nel tardo pomeriggio.",
         "tempo": "3 giorni, 2 notti",
-        "costo": "Tour tutto incluso: il prezzo cambia tra agenzie, confrontane più di una a Rurrenabaque. L'ingresso all'area protetta, circa 150 boliviani (circa 20 €) in contanti, spesso è a parte",
+        "costo": "Tour tutto incluso: il prezzo cambia tra agenzie, confrontane più di una a Rurrenabaque. L'ingresso all'area protetta, circa 150 boliviani (circa 12 €) in contanti, spesso è a parte",
         "consiglio": "Rick ci ha visto più animali con meno sforzo che altrove. Se la guida tira fuori i caimani o cerca le anaconda per farle toccare, dì di no."
       },
       {
@@ -1267,7 +1267,7 @@ export const destinazioniBolivia: Destinazione[] = [
         "come": "Circa 3 ore di sterrato da Rurrenabaque, con il trasporto del tour.",
         "quando": "Il primo e l'ultimo giorno del tour delle pampas.",
         "tempo": "Una breve sosta",
-        "costo": "Ingresso alle pampas circa 150 boliviani (circa 20 €), in contanti",
+        "costo": "Ingresso alle pampas circa 150 boliviani (circa 12 €), in contanti",
         "lat": -14.079683,
         "lng": -66.7924102,
         "consiglio": "Tieni pronti i contanti in boliviani: spesso l'ingresso non è compreso nel prezzo del tour."

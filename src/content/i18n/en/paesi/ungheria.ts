@@ -12,7 +12,7 @@ export const ungheria: Paese = {
   durataConsigliata:
     "3-4 days for Budapest, the Buda side and the Pest side, with one day devoted to the thermal baths; it is not meant to be extended to the rest of Hungary.",
   budgetIndicativo:
-    "among the cheapest European capitals, though no longer as \"low cost\" as it once was: meals and public transport cost a fraction of Western Europe. The fixed items are bath admission (varying by facility and day, roughly €20-30) and, if chosen, renting a towel and slippers if not brought from home.",
+    "among the cheapest European capitals, though no longer as \"low cost\" as it once was: meals and public transport cost a fraction of Western Europe. The fixed items are bath admission (varying by facility and day: about €36-43 at Széchenyi in 2026) and, if chosen, renting a towel and slippers if not brought from home.",
   stileViaggio: ['city', 'thermal baths', 'nightlife', 'gastronomy'],
   scheda: {
     documenti:

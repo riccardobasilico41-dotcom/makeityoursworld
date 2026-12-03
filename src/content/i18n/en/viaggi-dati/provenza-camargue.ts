@@ -18,7 +18,7 @@ export const provenzaCamargueMeta: TripMeta = {
   puntiForti: [
     'The Pont du Gard, with a swim in the river under the Roman arches',
     'The flamingos and white horses of the Camargue',
-    'The Gorges du Verdon, the deepest canyon in Europe',
+    'The Gorges du Verdon, one of the deepest canyons in Europe',
   ],
   criticita: [
     'Lavender has a short bloom window that differs from plateau to plateau',

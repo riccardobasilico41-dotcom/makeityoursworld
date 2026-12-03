@@ -31,7 +31,7 @@ export const destinazioniRepubblicaCeca: Destinazione[] = [
       'Vyšehrad, la fortezza collinare a sud del centro, meno battuta del Castello ma con oltre mille anni di storia (secondo la leggenda fondativa di Praga, qui la principessa Libuše ne profetizzò la nascita) e alcuni dei panorami più ampi sulla città e sulla Moldava',
     ],
     cosaFare: [
-      'Fermarsi in Piazza della Città Vecchia allo scoccare dell\'ora, tra le 8 e le 23, per la processione degli Apostoli meccanici dell\'Orloj e lo scheletro della Morte che tira la corda',
+      'Fermarsi in Piazza della Città Vecchia allo scoccare dell\'ora, tra le 9 e le 23, per la processione degli Apostoli meccanici dell\'Orloj e lo scheletro della Morte che tira la corda',
       'Attraversare il Ponte Carlo presto, prima delle 8, per evitare il grosso della folla che lo riempie di giorno',
       'Salire sulla Torre della Città Piccola (Malostranská mostecká věž), all\'estremità del Ponte Carlo lato Malá Strana, per una vista dall\'alto meno affollata di quella dalla torre della Città Vecchia',
       'Camminare lungo le mura di Vyšehrad al tramonto, per un panorama sulla città molto più tranquillo di quello dal Castello',
@@ -106,7 +106,7 @@ export const destinazioniRepubblicaCeca: Destinazione[] = [
       },
       {
         nome: "Josefov e Museo Ebraico",
-        testo: "L'ex quartiere ebraico nel cuore di Staré Město, con cinque sinagoghe e l'Antico Cimitero Ebraico gestiti dal Museo Ebraico, tra cui la sinagoga Spagnola e la Pinkas. Un solo biglietto copre tutti i siti del museo; la sinagoga Vecchia-Nuova, ancora in uso per il culto, si visita con un biglietto a parte o combinato.",
+        testo: "L'ex quartiere ebraico nel cuore di Staré Město, con cinque sinagoghe e l'Antico Cimitero Ebraico gestiti dal Museo Ebraico, tra cui la sinagoga Spagnola e la Pinkas. Un solo biglietto copre tutti i siti del museo e, dal 2024, anche la sinagoga Vecchia-Nuova, ancora in uso per il culto.",
         come: "A piedi dalla Piazza della Città Vecchia.",
         quando: "Aperto tutti i giorni tranne il sabato e le feste ebraiche; mattina presto, prima dei gruppi.",
         tempo: "2-3 ore",
@@ -115,7 +115,7 @@ export const destinazioniRepubblicaCeca: Destinazione[] = [
         lat: 50.08972,
         lng: 14.41861,
         url: "https://www.jewishmuseum.cz",
-        consiglio: "La sinagoga Vecchia-Nuova ha un biglietto separato.",
+        consiglio: "La sinagoga Vecchia-Nuova è compresa nel biglietto unico: non si vende più un ingresso separato.",
       },
       {
         nome: "Vyšehrad",

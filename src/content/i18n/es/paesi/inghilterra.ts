@@ -33,7 +33,7 @@ export const inghilterra: Paese = {
     fusoOrario: 'Una hora menos que en la España peninsular, todo el año (el Reino Unido también tiene horario de verano).',
     clima:
       'Templado y variable: puede llover en cualquier mes, y en el mismo día se pasa del sol a las nubes. En verano suele hacer calor, pero rara vez demasiado. Conviene vestirse por capas y llevar una chaqueta impermeable.',
-    emergenze: 'Número de emergencias 999. La mayoría de las embajadas están en Londres: localiza antes de salir la de tu país.',
+    emergenze: 'Funcionan tanto el 999 como el 112. La mayoría de las embajadas están en Londres: localiza antes de salir la de tu país. Para los ciudadanos italianos, la Embajada de Italia está en Italy House, 4-5 Buckingham Gate, Londres SW1E 6JP (+44 20 7312 2200, amblondra.esteri.it), y el Consulado de Italia en Mánchester, reabierto en 2022, en The Chancery, 58 Spring Gardens, Manchester M2 1EW (consmanchester.esteri.it).',
     primaDiPartire: {
       documento: 'Hace falta pasaporte válido durante toda la estancia: el DNI no basta, salvo casos concretos (por ejemplo, residentes con estatus EUSS).',
       visto: 'Sin visado para turismo hasta 6 meses, pero hace falta la ETA: se pide online o con la app UK ETA, cuesta 20 £ y va unida al pasaporte. También la necesitan los estadounidenses.',

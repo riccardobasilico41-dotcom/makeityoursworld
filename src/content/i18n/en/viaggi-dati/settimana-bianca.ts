@@ -54,7 +54,7 @@ export const settimanaBiancaMeta: TripMeta = {
       pernottamento: 'Lodging on the slopes',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: "Dolomiti Superski day pass around €86 in high season",
+      costiNoti: "Dolomiti Superski 2026/27 day pass: €89 in high season",
       destinazioneSlug: 'sciare-in-italia',
       immagine: '/images/viaggi/settimana-bianca/giorno-02-piste.jpg',
       imageAlt: "Skiers on the Valon run in Alta Badia, above a sea of clouds",
@@ -108,7 +108,7 @@ export const settimanaBiancaMeta: TripMeta = {
     },
   ],
   budget: [
-    { etichetta: 'Dolomiti Superski ski pass', valore: "day pass around €86 in high season, about €77 in low; season pass around €970" },
+    { etichetta: 'Dolomiti Superski ski pass', valore: "2026/27: adult day pass €89 in high season, €80 in regular season; 6 days €453 or €407; season pass €990 on pre-sale until 24/12/2026, then €1,060" },
     { etichetta: 'Gear rental', valore: "€25-45 a day for a full set, less on weekly packages" },
     { etichetta: 'Ski pass + lodging package', valore: "saves real money compared with booking separately" },
     { etichetta: 'Lunches at altitude', valore: "higher than in the valley, but not at French and Swiss levels" },

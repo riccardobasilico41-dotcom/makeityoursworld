@@ -82,13 +82,13 @@ export const brasileItinerarioMeta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Voli intercontinentali', valore: undefined },
-    { etichetta: 'Budget giornaliero economico', valore: '350-500 R$ a persona (circa 55-80 €)' },
+    { etichetta: 'Budget giornaliero economico', valore: '350-500 R$ a persona (circa 58-82 € al cambio di dicembre 2026)' },
     { etichetta: 'Budget giornaliero medio', valore: '700-1.100 R$ a persona (circa 110-175 €)' },
     { etichetta: 'Budget giornaliero alto', valore: 'oltre 1.800 R$ a persona (da 280 €)' },
     { etichetta: 'Voli interni', valore: '400-1.200 R$ a tratta prenotati in anticipo' },
     { etichetta: 'Ingressi principali', valore: 'Cristo Redentor circa 87 R$; Pão de Açúcar circa 205 R$; Iguazú brasiliano 134 R$, argentino 60.000 ARS (circa 40 USD); Lençóis Maranhenses gratuito' },
     { etichetta: 'Escursioni', valore: 'escuna a Paraty 100-150 R$; Chapada 150-300 R$ al giorno più guida; jardineira nei Lençóis 100-150 R$ a circuito' },
     { etichetta: 'Estensione Pantanal', valore: 'barca per i giaguari intorno a 1.400-1.600 R$ al giorno a barca (4-6 persone); pacchetti completi 9.000-13.000 R$ a persona per 3-4 notti' },
-    { etichetta: 'Estensione Amazzonia', valore: 'lodge 800-2.500 R$ a persona a notte; barca veloce Manaus-Tabatinga circa 1.000 R$' },
+    { etichetta: 'Estensione Amazzonia', valore: 'lodge 800-2.500 R$ a persona a notte; barca veloce Manaus-Tabatinga circa 1.000 R$, ma il Foreign Office britannico sconsiglia il fiume a ovest di Codajás: meglio il volo' },
   ],
 }

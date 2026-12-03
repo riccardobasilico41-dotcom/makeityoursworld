@@ -49,7 +49,7 @@ export const esperienzeIslanda: Esperienza[] = [
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['islanda-2024'],
-    imageAlt: 'La bocca eruttiva del Litli-Hrútur, sulla penisola di Reykjanes, con la lava arancione e il fumo sul campo di lava nera',
+    imageAlt: 'Una bocca eruttiva sulla penisola di Reykjanes, con la lava arancione e il fumo sul campo di lava nera',
     immagine: '/images/islanda/eruzione-litli-hrutur-riccardo.jpg',
   },
   {

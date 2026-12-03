@@ -837,7 +837,7 @@ export const esperienzeFrancia: Esperienza[] = [
     nome: 'The Verdon Gorge',
     localita: 'Gorges du Verdon, Alpes-de-Haute-Provence and Var',
     cosE:
-      "The deepest canyon in Europe, carved by the Verdon river, with limestone walls that in some stretches exceed seven hundred meters and an emerald-green water from the limestone particles in suspension.",
+      "One of the deepest canyons in Europe, carved by the Verdon river, with limestone walls that in some stretches reach about seven hundred meters and an emerald-green water from the limestone particles in suspension.",
     percheFarla:
       "It's one of the most spectacular landscapes in France, and you can experience it in three ways: on foot along the bottom, by kayak from Lake Sainte-Croix, or from above along the scenic road.",
     durata: 'a day for the scenic road; a full day or more for the bottom of the canyon',
@@ -1086,7 +1086,7 @@ export const esperienzeFrancia: Esperienza[] = [
       "It's one of the most spectacular cable car rides in Europe, it works for non-skiers too, and it takes you straight into the high mountains, with Mont Blanc a stone's throw away.",
     durata: 'two to three hours including ride up, terrace and ride down',
     periodo:
-      'year-round, but **in strong wind the outdoor terrace may close**: check on the same day.',
+      'year-round except the maintenance closure from early November to mid-December (in 2026 until 18 December); **in strong wind the outdoor terrace may close**: check on the same day.',
     costo: 'expensive cable car ticket, among the most expensive in Europe for a tourist lift',
     comePrenotare: 'In high season it is almost essential to book the time slot online: without it, the lines exceed two hours.',
     cosaPortare:
@@ -1143,13 +1143,13 @@ export const esperienzeFrancia: Esperienza[] = [
     costo:
       'half board in a hut every night, with rates at the high end for the Alps; also count packed lunches and any cable cars',
     comePrenotare:
-      '**Summer huts are booked from January-February**: it is the constraint around which the whole itinerary is built, because the stages fit together and moving one often means redoing all the bookings.',
+      '**Huts are booked the autumn before** (for summer 2027 the official platform opened on 15 October 2026): it is the constraint around which the whole itinerary is built, because the stages fit together and moving one often means redoing all the bookings.',
     cosaPortare:
       'A 30-40 liter backpack, sleeping bag liner (mandatory in all huts), broken-in boots, layers for the night at altitude, when it drops near freezing, rain shell, headlamp and **cash** for huts where cards don\'t work because there is no signal.',
     perChiEAdatta:
       "Training and the habit of walking several days in a row with a pack are needed, not mountaineering technique: there are no mandatory equipped sections, but the stages are long (often 800-900 meters of elevation gain) and should be taken seriously.",
     miaEsperienza:
-      "The Tour du Mont Blanc is understood by crossing the three sides one after the other. The French one is vertical and icy, with the massif looming close; the Italian one opens onto very wide meadows, with the wall seen whole from a distance; the Swiss one is orderly, green, kept almost like a garden. Three completely different ways of being under the same summit. What surprised me most was how international it is: in the huts you sleep with people of ten nationalities doing the same loop in the opposite direction, and you may meet them again on a pass three days later. The rule that decides everything, though, is bureaucratic: the huts fill up as early as January-February, and anyone thinking about it in June, even for September, often can't find a place on the main stages.",
+      "The Tour du Mont Blanc is understood by crossing the three sides one after the other. The French one is vertical and icy, with the massif looming close; the Italian one opens onto very wide meadows, with the wall seen whole from a distance; the Swiss one is orderly, green, kept almost like a garden. Three completely different ways of being under the same summit. What surprised me most was how international it is: in the huts you sleep with people of ten nationalities doing the same loop in the opposite direction, and you may meet them again on a pass three days later. The rule that decides everything, though, is bureaucratic: bookings open in mid-October of the year before and the huts fill up early, and anyone thinking about it in June, even for September, often can't find a place on the main stages.",
     giudizio: 'imperdibile',
     alternative: [
       'A shorter version of 3-5 stages only on the French side or the Italian side',

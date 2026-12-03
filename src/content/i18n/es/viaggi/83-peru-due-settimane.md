@@ -47,7 +47,7 @@ Vuelo de la mañana a **Arequipa**, alrededor de una hora y media. La ciudad est
 
 Por la noche la **Plaza de Armas** con la catedral iluminada y los portales en los otros lados de la plaza, y para cenar la cocina **arequipeña**, distinta del resto del Perú: rocoto relleno y chupe de camarones en las picanterías. *Las picanterías más tradicionales a menudo abren solo al mediodía: si por la noche están cerradas, se recupera a la vuelta del Colca.* Para dormir conviene el centro histórico alrededor de la plaza, desde donde se va a todas partes a pie. También es la noche para reservar el tour de dos días al Colca, comparando precios y reseñas de varias agencias.
 
-**En la práctica:** vuelo Lima-Arequipa alrededor de 1 hora y 30 · Santa Catalina unos 40 soles, guía opcional aparte, abierto todos los días salvo pocos festivos · dormir en el centro histórico · tour del Colca para reservar aquí.
+**En la práctica:** vuelo Lima-Arequipa alrededor de 1 hora y 30 · Santa Catalina 50 soles para extranjeros adultos (2026), guía opcional aparte, abierto todos los días salvo pocos festivos · dormir en el centro histórico · tour del Colca para reservar aquí.
 
 ### Día 4 — Hacia el Cañón del Colca
 Se sale hacia el **Cañón del Colca**, uno de los más profundos del mundo, con un tour de dos días o con el bus de línea hasta **Chivay**, unas 3-4 horas de carretera. Es el primer gran salto de altura del viaje: la carretera cruza la reserva de **Salinas y Aguada Blanca**, donde pastan vicuñas y alpacas, y en el mirador de **Patapampa**, el Mirador de los Andes, supera los 4.800 metros. Conviene subir despacio y beber mucho; un mate de coca en las paradas ayuda. *En el paso a algunos les duele la cabeza: es normal, y suele pasar al bajar hacia Chivay.*
@@ -75,7 +75,7 @@ En barca desde el puerto de Puno hacia las islas flotantes de los **Uros**, hech
 
 Por la tarde se llega a **Amantaní**, donde dormimos en casa de una familia. Cenamos con ellos y subimos al templo de **Pachatata** para el atardecer. La subida es corta pero lleva por encima de los 4.000 metros, y para bajar de noche hace falta una linterna. Las familias de la isla acogen por turnos a los viajeros de los tours; un pequeño regalo útil para la casa, como fruta, arroz o cuadernos para los niños, siempre se agradece. *A 3.800 metros y sin calefacción, de noche se congela: hace falta ropa de abrigo.*
 
-**En la práctica:** tour de 2 días con barca, comidas y noche en casa de familia unos 65-75 dólares · entradas a las islas y balsa de totora en efectivo, preguntar si están incluidas · linterna, gorro, protector solar y capas de abrigo.
+**En la práctica:** tour de 2 días con barca, comidas y noche en casa de familia unos 65-120 dólares según el operador · entradas a las islas y balsa de totora en efectivo, preguntar si están incluidas · linterna, gorro, protector solar y capas de abrigo.
 
 ### Día 8 — Amantaní al amanecer y regreso a Puno
 La mañana con la familia, y luego otra vez en barca hacia Puno, adonde se llega a mediodía. Amantaní no es cómoda: baño compartido, agua caliente no garantizada. Pero es el único punto del recorrido en que se sale del circuito turístico, y es el momento del lago que más se me quedó grabado. La travesía dura unas horas. *En el lago, a esta altura, el sol quema aunque haga frío: protector solar y gorro, siempre en la mochila pequeña.*
@@ -117,7 +117,7 @@ En la cola del primer **bus lanzadera** (25 minutos, unos 24 $ ida y vuelta), o 
 
 La ciudadela se visita por el circuito asignado con la entrada, en un solo sentido, así que conviene parar para las fotos en los puntos altos al principio, porque no se puede volver atrás. Yo hice también el **Huayna Picchu** y es precioso, pero hay que reservarlo con meses de antelación, y quien sufre de vértigo debe pensarlo bien. Dentro no se entra con trípodes, drones ni bolsos grandes. Por la tarde tren hacia Ollantaytambo y desde allí traslado a Cusco para la noche, alrededor de una hora y media o dos de carretera.
 
-**En la práctica:** entrada unos 152 soles para extranjeros adultos, solo en tuboleto.cultura.pe · Huayna Picchu y Montaña con entrada combinada, reservar con meses de antelación · tren de vuelta para reservar junto con el de ida · dormir en Cusco.
+**En la práctica:** entrada unos 163 soles para extranjeros adultos, solo en tuboleto.cultura.pe · Huayna Picchu y Montaña con entrada combinada, reservar con meses de antelación · tren de vuelta para reservar junto con el de ida · dormir en Cusco.
 
 ### Día 14 — Vuelo a Lima y regreso
 Vuelo Cusco-Lima, alrededor de una hora y veinte, y conexión con el vuelo intercontinental. Mejor dejar unas horas de margen entre los dos vuelos: en Cusco los retrasos por el clima no son raros, y un vuelo nacional de la mañana deja más tiempo para reaccionar. Quien tenga unas horas libres antes de salir da una última vuelta por el centro o por el mercado de San Pedro.

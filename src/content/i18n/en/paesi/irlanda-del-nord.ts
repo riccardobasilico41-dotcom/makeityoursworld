@@ -34,7 +34,7 @@ export const irlandaDelNord: Paese = {
     clima:
       'Oceanic like the rest of the island: cool summers, mild winters, frequent rain and wind on the Antrim coast. From spring to autumn the days are long.',
     festivita: 'July 12 is a public holiday in Northern Ireland: many shops close and there are the Orange Order parades.',
-    emergenze: '999 and 112 both work.',
+    emergenze: '999 and 112 both work. Italian citizens are served by the Italian Consulate General in Edinburgh, which covers Scotland and Northern Ireland: Italy House, 20-22 East London Street, Edinburgh EH7 4BQ (consolato.edimburgo@esteri.it, consedimburgo.esteri.it). Travellers of other nationalities should look up their own country\'s consulate before leaving.',
     primaDiPartire: {
       documento: 'EU citizens need a passport: ID cards aren\'t accepted, even arriving from the Republic. British citizens need no passport within the Common Travel Area.',
       visto: 'No visa, but EU and US citizens need an ETA (£20, linked to the passport), even driving in from the Republic. British, Irish and legal residents of Ireland are exempt.',

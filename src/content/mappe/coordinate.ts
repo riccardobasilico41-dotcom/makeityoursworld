@@ -289,7 +289,7 @@ export const coordinateDestinazioni: Record<string, [number, number]> = {
   'norvegia/a': [67.87962, 12.98404],
   'norvegia/bodo': [67.28443, 14.38175],
   'norvegia/henningsvaer': [68.15289, 14.20072],
-  'norvegia/nesland-flakstad': [68.12047, 13.04964],
+  'norvegia/nesland-flakstad': [68.00418, 13.2872],
   'norvegia/oslo': [59.91333, 10.73897],
   'norvegia/reine': [67.93247, 13.08877],
   'norvegia/svolvaer': [68.23217, 14.5646],

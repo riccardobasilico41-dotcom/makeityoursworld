@@ -14,9 +14,9 @@ Guatemala y Belice son dos países vecinos: un único recorrido por tierra, con 
 ## Scheda pratica
 - **Cuándo ir:** diciembre-abril es la estación seca común a todas las paradas menos una. Bocas del Toro sigue un microclima caribeño propio, a menudo más soleado justo en septiembre-octubre y en febrero-marzo: planificarla según el calendario del resto del país es uno de los errores más comunes de quien viaja a Panamá.
 - **Documentos:**
-  - **Guatemala:** pasaporte con al menos 6 meses de validez restante. Sin visado para ciudadanos de la UE hasta 90 días. Atención a una norma poco conocida: no se pueden introducir en el país más de 10.000 USD (o equivalente) en efectivo.
-  - **Belice:** pasaporte en vigor, entrada sin visado hasta 30 días. Tasa de salida, normalmente incluida en los vuelos pero que se paga aparte al salir por tierra; no afecta a este itinerario, que sale en vuelo desde Belize City.
-  - **Panamá:** pasaporte en vigor (se aconsejan al menos 6 meses restantes), sin visado hasta 90 días. A la entrada pueden pedir billete de salida y prueba de fondos.
+  - **Guatemala:** pasaporte con al menos 6 meses de validez restante. Sin visado para ciudadanos de la UE hasta 90 días. Antes de entrar y antes de salir se rellena online la Declaración Jurada Regional de Viajero Electrónica, en la web del Instituto Guatemalteco de Migración o de la SAT. Atención a una norma poco conocida: no se pueden introducir en el país más de 10.000 USD (o equivalente) en efectivo.
+  - **Belice:** pasaporte en vigor (mejor con 6 meses restantes), entrada sin visado hasta 30 días. Antes de llegar y antes de salir se rellena el formulario digital de inmigración y aduanas en el portal oficial del gobierno (belizetravel.immigration.gov.bz), gratuito: evitar las webs que lo cobran. Tasa de salida, normalmente incluida en los vuelos pero que se paga aparte al salir por tierra; no afecta a este itinerario, que sale en vuelo desde Belize City.
+  - **Panamá:** pasaporte con al menos 3 meses de validez a la llegada (mejor 6), sin visado hasta 90 días. Antes de llegar se rellena online la declaración jurada del viajero para la aduana, que genera un código QR para mostrar a la llegada. A la entrada pueden pedir billete de salida y prueba de fondos.
 - **Moneda:**
   - **Guatemala:** quetzal (GTQ), aproximadamente 1 € = 8-9 GTQ.
   - **Belice:** dólar beliceño (BZD), fijado 2:1 al dólar USA: se puede viajar en USD sin cambiar nada, recibiendo el cambio en BZD.

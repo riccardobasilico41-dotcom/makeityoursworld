@@ -20,10 +20,10 @@ On the third day you head east along the coast to the **Seven Sisters**, the whi
 ## Scheda pratica
 - **When to go:** May to September, with long days. For the Seven Sisters the weather matters more than the month: pick a day with no rain and little wind.
 - **Documents:** the United Kingdom is not in the European Union. EU and US citizens need an **ETA**, which you apply for on gov.uk or with the official UK ETA app and which costs £20 (2026), and a **passport**.
-- **Currency and payments:** pound sterling. Cards and contactless almost everywhere, buses included. The Royal Pavilion and Preston Manor only take cards.
+- **Currency and payments:** pound sterling. Cards and contactless almost everywhere, buses included.
 - **Trains to Kingston and Richmond:** South Western Railway from Waterloo; Richmond is also the end of the District line and the London Overground. Kingston is in zone 6 and Richmond in zone 4: you pay with a contactless card, as in the rest of London. The 65 and 371 buses run between the two towns.
 - **Trains to Brighton:** Southern from Victoria and Thameslink from London Bridge, Blackfriars and St Pancras, in about an hour. Seats aren't reserved. Off-Peak tickets save up to a third; with a dated train ticket the Royal Pavilion has a two-for-one offer.
-- **Buses to the Seven Sisters:** from Brighton, Brighton & Hove's 12 and 12X buses stop outside the Seven Sisters Country Park visitor centre at Exceat; the 12X runs up to every 12 minutes. On Sundays and bank holidays the 13X calls at Birling Gap and Beachy Head every 15 minutes.
+- **Buses to the Seven Sisters:** from Brighton, Brighton & Hove's 12, 12A and 12X buses stop outside the Seven Sisters Country Park visitor centre at Exceat; the 12X runs up to every 12 minutes. On Sundays and bank holidays the 13X calls at Birling Gap and Beachy Head (times and frequency on buses.co.uk).
 - **Driving:** you don't need a car. If you do use one, there are paid car parks at Seven Sisters Country Park and Birling Gap. You drive on the left.
 - **Health:** the EHIC covers necessary treatment in the public NHS service; travel insurance is still recommended.
 - **Sockets:** type G, with three rectangular pins. You need an adapter.
@@ -44,7 +44,7 @@ The train from Victoria or London Bridge reaches Brighton in about an hour. From
 
 The **Royal Pavilion** is King George IV's palace, with domes and minarets outside and Chinese-style interiors. You visit with a ticket, and the gardens around it are free. Then the **Lanes**, the narrow alleys of the old town, with their jewellers and pubs, and the seafront as far as the **Brighton Palace Pier**, with its rides and amusement arcades. To the west are the remains of the burnt-out **West Pier** and the **Brighton i360** tower, with its pod that rises to 138 metres. *On Friday and Saturday nights the centre fills up with stag and hen parties: if you want a quiet evening, have dinner towards Kemp Town or Hove.*
 
-**In practice:** Royal Pavilion £21.50, 5% less online, open 10 am-5:15 pm from October to March and 9:30 am-5:45 pm from April to September · Palace Pier free, except £1 at peak times from March to October · Brighton i360 from about £18.50 online, a flight of about 25 minutes.
+**In practice:** Royal Pavilion £21.50, 5% less online, open 10 am-5:15 pm from October to March and 9:30 am-5:45 pm from April to September, café closed until further notice · Palace Pier free, except £1 at peak times from March to October · Brighton i360 from about £18.50 online, a flight of about 25 minutes.
 
 ### Day 3 — The Seven Sisters: from Cuckmere Haven to Birling Gap
 In the morning you take the 12 or 12X bus to **Seven Sisters Country Park**, at Exceat, where the visitor centre has a café and toilets. From here a flat path follows the meanders of the River Cuckmere down to the sea at **Cuckmere Haven**, the shingle beach from which you can see the cliffs. The most famous view, with the coastguard cottages in front of the Seven Sisters, is on the other side of the river, on the **Seaford Head** headland.

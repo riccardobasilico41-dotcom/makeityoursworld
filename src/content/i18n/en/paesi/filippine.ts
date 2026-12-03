@@ -15,7 +15,7 @@ export const filippine: Paese = {
     documenti:
       "Passport with at least 6 months of remaining validity. EU, UK and US citizens enter visa-free for tourism for up to 30 days, extendable at the Bureau of Immigration offices; you need an onward ticket out of the country within the permitted period, which airlines check at boarding. Registration on the official eTravel portal (etravel.gov.ph) is mandatory and free, must be done within 72 hours before arrival and gives you a QR code to show at the airport: watch out for sites that charge for it.",
     valuta:
-      "Philippine peso (PHP), roughly 63-67 pesos to the euro (late 2026).",
+      "Philippine peso (PHP), about 69 pesos to the euro at the December 2026 rate.",
     pagamenti:
       "Cards are accepted in hotels, city restaurants and resorts; GCash and Maya are hugely popular among Filipinos. On the islands cash is essential, for boat excursions, tricycles and environmental fees: in El Nido, Coron and Siargao ATMs are few, sometimes empty, and charge fees of 250-500 PHP per withdrawal. It's best to arrive in Palawan and Siargao already carrying cash.",
     connettivita:
@@ -25,7 +25,7 @@ export const filippine: Paese = {
     sicurezza:
       "The tourist destinations of Palawan, the Visayas and Siargao can be visited with normal caution. Government travel advice (GOV.UK, travel.state.gov and others) warns against the western and central areas of Mindanao and the Sulu archipelago because of terrorism and kidnappings; in Manila watch out for pickpockets and scams. The most concrete risk is natural: typhoons from June to November, earthquakes and active volcanoes. With rough seas boats stop, and during alerts the coast guard suspends departures.",
     trasportiInterni:
-      "Domestic flights with Cebu Pacific, Philippine Airlines and AirSwift (El Nido) between Manila, Cebu, Puerto Princesa, Busuanga (Coron), Tagbilaran (Bohol) and Siargao; baggage is often paid separately. OceanJet fast ferries between Cebu and Bohol, fast craft between El Nido and Coron. Vans between Puerto Princesa and El Nido, Ceres buses in Cebu, tricycles and scooters on the islands. In Manila, Grab for cars and taxis.",
+      "Domestic flights with Cebu Pacific, Philippine Airlines and Cebgo (formerly AirSwift, which since 29 March 2026 flies to El Nido from Clark, no longer from Manila) between Manila, Clark, Cebu, Puerto Princesa, Busuanga (Coron), Tagbilaran (Bohol) and Siargao; baggage is often paid separately. OceanJet fast ferries between Cebu and Bohol, fast craft between El Nido and Coron. Vans between Puerto Princesa and El Nido, Ceres buses in Cebu, tricycles and scooters on the islands. In Manila, Grab for cars and taxis.",
     costoVita:
       "Low for local food and land transport (a meal in a carinderia costs €2-4), medium for lodging and tourist restaurants, which in El Nido and Siargao have gone up a lot. Boat excursions cost €20-40 per person, plus environmental fees.",
     lingua: "Filipino (Tagalog) and English, both official: English is spoken almost everywhere. In the Visayas they speak Cebuano.",

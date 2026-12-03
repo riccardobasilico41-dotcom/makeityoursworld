@@ -276,7 +276,7 @@ export const destinazioniMessico: Destinazione[] = [
       },
       {
         domanda: "What is the Visitax?",
-        risposta: "It is the tourist tax of Quintana Roo, the state Cancún is in: 20.99 dollars per person, paid online only (Italian foreign ministry advice, May 2026).",
+        risposta: "It is the tourist tax of Quintana Roo, the state Cancún is in: about 285-295 pesos per person (2.5 UMA in 2026), paid online only (source: visitax.gob.mx; sites asking for 30-40 dollars are not official).",
       },
     ],
     esperienzeSlugs: [],
@@ -1140,7 +1140,7 @@ export const destinazioniMessico: Destinazione[] = [
     comeArrivare: "From Campeche it is the longest transfer of the itinerary: over 500 km, 6-7 hours of driving without stops, crossing the peninsula on Federal Highway 186 and then towards the coast; entering Quintana Roo the clock moves forward one hour. From Bacalar it takes about an hour and a half, from Cancún 4-5 hours on the 307. ADO buses reach the village from Chetumal and the Riviera Maya a few times a day. The nearest airport is Chetumal (CTM); the one with most international flights is Cancún.",
     comeSpostarsi: "I have no notes on getting around in Mahahual.",
     periodoMigliore: "I didn't note it for Mahahual; the dry season recommended for the area applies, from November to April.",
-    costi: "I didn't note down my spending in Mahahual. As a guide: low budget about 50-70 € a day per person (simple hotel on the seafront, fish tacos, snorkelling from the shore); mid 100-150 € (mid-range hotel, a boat trip to the reef, dinners on the malecón); high from 220 € (boutique hotel on the beach, Banco Chinchorro or dives). Chacchoben 155 MXN and Balamkú 145 MXN for foreigners (2026). The Quintana Roo Visitax is 20.99 dollars per person.",
+    costi: "I didn't note down my spending in Mahahual. As a guide: low budget about 50-70 € a day per person (simple hotel on the seafront, fish tacos, snorkelling from the shore); mid 100-150 € (mid-range hotel, a boat trip to the reef, dinners on the malecón); high from 220 € (boutique hotel on the beach, Banco Chinchorro or dives). Chacchoben 155 MXN and Balamkú 145 MXN for foreigners (2026). The Quintana Roo Visitax is about 285-295 pesos per person (2.5 UMA in 2026).",
     erroriDaEvitare: [
       "The arrival day has a tight schedule: if you slip on the timing of the previous stops (especially Balam Ku) the rest of the day falls apart",
     ],
@@ -2083,7 +2083,7 @@ export const destinazioniMessico: Destinazione[] = [
       },
       {
         "domanda": "What is the Visitax?",
-        "risposta": "It is the tourist tax of Quintana Roo: 20.99 dollars per person, payable only online (Viaggiare Sicuri, May 2026)."
+        "risposta": "It is the tourist tax of Quintana Roo: about 285-295 pesos per person (2.5 UMA in 2026), payable only online (source: visitax.gob.mx; sites asking for 30-40 dollars are not official)."
       }
     ],
     esperienzeSlugs: [],
@@ -2105,7 +2105,7 @@ export const destinazioniMessico: Destinazione[] = [
     cosaVedere: ['Punta Mosquito', 'The center of the island, without cars'],
     cosaFare: [
       'Whale shark excursion (see the dedicated experience page)',
-      "Bioluminescence at Punta Mosquito: on your own with a \"carrito\" (local taxi/golf cart) to the spot; on foot (not recommended: about an hour's walk each way, mostly in the dark); by guided kayak (500 MXN per person for groups over 8 people, 400 MXN under 8) or with an organized boat tour. It's best seen from April to November and depends on moon phases and weather: it's worth asking on site the same day.",
+      "Bioluminescence at Punta Mosquito: on your own with a \"carrito\" (local taxi/golf cart) to the spot; on foot (not recommended: about an hour's walk each way, mostly in the dark); by guided kayak (500 MXN per person for groups over 8 people, 400 MXN under 8) or with an organized boat tour. It's best seen from May to September, peaking from June to August and depends on moon phases and weather: it's worth asking on site the same day.",
       "3 Islas tour (Isla Pájaros, Yalahau cenote, Isla Pasión or Punta Mosquito): a shared boat trip of about 3 hours, 750-900 MXN per person depending on the operator (some include the hotel transfer for about 1,100 MXN); the entry to the Yalahau cenote is paid separately, about 200 MXN. You see flamingos, dolphins and several bird species.",
       "Cabo Catoche (we didn't do it on my trip, but it's among the most offered excursions on the island): the northernmost point of the Yucatán, where the Gulf of Mexico and the Caribbean Sea meet. A shared boat tour from morning to late afternoon, with snorkeling on a shallow coral reef (about 2 meters: turtles, octopuses, lobsters and sometimes harmless nurse sharks), fishing and fresh ceviche prepared on the spot. Roughly $80-100 per person; it's worth comparing several operators before booking.",
       'Horseback ride on the beach: 850 MXN per person for an hour and a half',
@@ -2118,7 +2118,7 @@ export const destinazioniMessico: Destinazione[] = [
     usciteSerali:
       "At sunset Café del Mar is the right place for a drink with a view. In the evening: Hot Corner for pachangueo and live music, La Combi between live music and DJ sets, Bikini Bottom for a DJ set on the beach, Tribe Hostel for live music, Chobys if you want to catch the sunset later still.",
     comeSpostarsi: 'A car-free island: on foot or with "carritos" (local taxis/golf carts).',
-    periodoMigliore: 'Bioluminescence is best seen from April to November, and depends on moon phases and weather.',
+    periodoMigliore: 'Bioluminescence is best seen from May to September, peaking from June to August, and depends on moon phases and weather.',
     erroriDaEvitare: [
       'Heading out for the evening bioluminescence without lots of repellent: at Punta Mosquito the mosquitoes give no respite',
       "Walking to see the bioluminescence: it's almost an hour's walk in the dark each way, better a carrito, a kayak or a boat tour",
@@ -2165,7 +2165,7 @@ export const destinazioniMessico: Destinazione[] = [
         "nome": "Bioluminescence at Punta Mosquito",
         "testo": "Luminescent plankton lights up the water at night. You can go on your own by «carrito» to the spot, by kayak with a guide or on a boat tour.",
         "come": "Ask locally on the day: it depends on the moon phase and the weather.",
-        "quando": "Evening, best on moonless nights; it is best seen from April to November.",
+        "quando": "Evening, best on moonless nights; it is best seen from May to September, peaking from June to August.",
         "tempo": "2 hours",
         "costo": "Guided kayak 500 MXN per person for groups over 8, 400 MXN under 8.",
         "lat": 21.54307,
@@ -2321,7 +2321,7 @@ export const destinazioniMessico: Destinazione[] = [
       },
       {
         "domanda": "When can you see the bioluminescence?",
-        "risposta": "It is best seen from April to November, on moonless nights; it depends on the moon phase and the weather, so ask locally on the day."
+        "risposta": "It is best seen from May to September, peaking from June to August, on moonless nights; it depends on the moon phase and the weather, so ask locally on the day."
       }
     ],
     esperienzeSlugs: ['squalo-balena-holbox', 'bioluminescenza-holbox', 'tour-3-islas-holbox', 'cabo-catoche'],
@@ -2692,8 +2692,8 @@ export const destinazioniMessico: Destinazione[] = [
         "nome": "Misol-Ha and Agua Azul",
         "testo": "Two famous waterfalls south of Palenque, on the road to Ocosingo, Federal Highway 199: Misol-Ha is a single drop into a large pool, Agua Azul a series of blue pools, which lose their colour in the rainy season, about 60 km away plus a detour.",
         "come": "Only on an organised tour from town, and only if official advice allows it at the time.",
-        "lat": 17.2557,
-        "lng": -92.11595,
+        "lat": 17.39095,
+        "lng": -91.99869,
         "consiglio": "The British Foreign Office advises against all but essential travel on Highway 199 between Rancho Nuevo and the Chancalá junction, just outside Palenque, because of illegal roadblocks, protests and the risk of kidnapping. Entry fees are run by the communities: not verified."
       },
       {

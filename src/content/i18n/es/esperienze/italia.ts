@@ -111,7 +111,7 @@ export const esperienzeItalia: Esperienza[] = [
     durata: "una jornada entera, 5-6 horas efectivas sin contar las paradas",
     periodo:
       "de diciembre a abril, con la temporada completa. **Hay que hacerlo saliendo temprano, antes de las nueve**: los últimos remontes cierran a primera hora de la tarde, y quien sale tarde corre el riesgo de quedarse en el lado equivocado del macizo.",
-    costo: "incluido en el forfait Dolomiti Superski, con el diario en torno a 86 € en temporada alta",
+    costo: "incluido en el forfait Dolomiti Superski, con el forfait de un día adulto 2026/27 a 89 € en temporada alta y 80 € en temporada normal",
     comePrenotare:
       "No se reserva. Hace falta, sin embargo, el forfait Dolomiti Superski (o al menos el válido para todas las áreas atravesadas) y hay que comprobar el tiempo: con viento fuerte los remontes de los puertos cierran y la vuelta se interrumpe, dejando abajo en el lado opuesto al coche.",
     cosaPortare:
@@ -424,7 +424,7 @@ export const esperienzeItalia: Esperienza[] = [
     perChiEAdatta:
       "Hace falta entrenamiento. El acceso desde arriba supone un descenso de unos seiscientos metros de desnivel y el mismo ascenso al final, cuando uno ya está cansado: es la parte que muchos subestiman. El acceso desde el puente es casi llano pero más largo.",
     miaEsperienza:
-      "Gorropu da la vuelta a la idea de Cerdeña. Se llega después de conducir por estrechas carreteras de montaña en el Supramonte, se baja durante dos horas por un barranco seco, y en un momento dado las paredes se estrechan: desde ahí se camina por el fondo de una garganta donde el cielo es una franja, la temperatura baja varios grados respecto al exterior y los bloques bajo los pies son grandes como coches. En el punto más profundo las paredes superan los quinientos metros y están a pocas decenas de metros una de otra. No hay nadie más: está en una región conocida por el mar, y va una fracción mínima de las personas que llenan las calas a cuarenta kilómetros de distancia. La parte que hay que tener en cuenta es la subida: si se baja desde Genna 'e Silana se pierden seiscientos metros de desnivel a la ida, y toda esa altura hay que recuperarla al final de la jornada, con el sol y sin agua en el recorrido. Es el motivo por el que cada año el rescate interviene en ese sendero.",
+      "Gorropu da la vuelta a la idea de Cerdeña. Se llega después de conducir por estrechas carreteras de montaña en el Supramonte, se baja durante dos horas por un barranco seco, y en un momento dado las paredes se estrechan: desde ahí se camina por el fondo de una garganta donde el cielo es una franja, la temperatura baja varios grados respecto al exterior y los bloques bajo los pies son grandes como coches. En el punto más profundo las paredes llegan a unos quinientos metros y están a pocas decenas de metros una de otra. No hay nadie más: está en una región conocida por el mar, y va una fracción mínima de las personas que llenan las calas a cuarenta kilómetros de distancia. La parte que hay que tener en cuenta es la subida: si se baja desde Genna 'e Silana se pierden seiscientos metros de desnivel a la ida, y toda esa altura hay que recuperarla al final de la jornada, con el sol y sin agua en el recorrido. Es el motivo por el que cada año el rescate interviene en ese sendero.",
     giudizio: 'imperdibile',
     alternative: [
       "El Valle de la Luna y el Supramonte de Orgosolo, para el interior sardo con menos esfuerzo",

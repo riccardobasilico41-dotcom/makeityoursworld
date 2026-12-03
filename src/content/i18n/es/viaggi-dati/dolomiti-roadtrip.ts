@@ -144,7 +144,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
     { etichetta: 'Acceso Lago di Braies', valore: '5-10 € de aparcamiento, reserva obligatoria en temporada alta' },
     { etichetta: 'Media pensión en refugio', valore: '60-80 € por noche, descuentos para los socios del CAI' },
     { etichetta: 'Carné del CAI', valore: 'se amortiza en unas tres noches en refugio e incluye la cobertura para el rescate en montaña' },
-    { etichetta: 'Forfait de invierno (diario)', valore: '60-75 € para el dominio Dolomiti Superski' },
+    { etichetta: 'Forfait de invierno (diario)', valore: 'Dolomiti Superski 2026/27, adulto: 89 € en temporada alta, 80 € en temporada normal' },
     { etichetta: 'Alquiler de kit de ferrata', valore: '15-25 € al día; guía de montaña aparte' },
   ],
 }

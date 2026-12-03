@@ -20,10 +20,10 @@ Il terzo giorno si va a est, lungo la costa, fino alle **Seven Sisters**, le sco
 ## Scheda pratica
 - **Quando andare:** da maggio a settembre, con le giornate lunghe. Per le Seven Sisters conta il meteo più del mese: va scelta una giornata senza pioggia e con poco vento.
 - **Documenti:** il Regno Unito non è nell'Unione Europea. I cittadini italiani hanno bisogno dell'**ETA**, che si chiede su gov.uk o con l'app ufficiale UK ETA e costa 20 sterline (2026), e del **passaporto**.
-- **Valuta e pagamenti:** sterlina britannica. Carte e contactless quasi ovunque, anche sui bus. Il Royal Pavilion e Preston Manor accettano solo carte.
+- **Valuta e pagamenti:** sterlina britannica. Carte e contactless quasi ovunque, anche sui bus.
 - **Treni per Kingston e Richmond:** South Western Railway da Waterloo; Richmond è anche il capolinea della District line e della London Overground. Kingston è in zona 6 e Richmond in zona 4: si paga con la carta contactless, come nel resto di Londra. Tra le due cittadine passano i bus 65 e 371.
 - **Treni per Brighton:** Southern da Victoria e Thameslink da London Bridge, Blackfriars e St Pancras, in circa un'ora. Non si prenota il posto. Con i biglietti Off-Peak si risparmia fino a un terzo; con un biglietto del treno datato il Royal Pavilion ha l'offerta due per uno.
-- **Bus per le Seven Sisters:** da Brighton i bus 12 e 12X di Brighton & Hove fermano davanti al centro visitatori di Seven Sisters Country Park, a Exceat; il 12X passa fino a ogni 12 minuti. La domenica e nei festivi il 13X passa da Birling Gap e Beachy Head ogni 15 minuti.
+- **Bus per le Seven Sisters:** da Brighton i bus 12, 12A e 12X di Brighton & Hove fermano davanti al centro visitatori di Seven Sisters Country Park, a Exceat; il 12X passa fino a ogni 12 minuti. La domenica e nei festivi il 13X passa da Birling Gap e Beachy Head (orari e frequenze su buses.co.uk).
 - **Guida:** l'auto non serve. Chi la usa trova i parcheggi a pagamento di Seven Sisters Country Park e di Birling Gap. Si guida a sinistra.
 - **Salute:** la TEAM copre le cure necessarie nel servizio pubblico NHS; un'assicurazione di viaggio resta consigliata.
 - **Prese:** tipo G, a tre poli rettangolari. Serve un adattatore.
@@ -44,7 +44,7 @@ Il treno da Victoria o da London Bridge arriva a Brighton in un'ora circa. Dalla
 
 Il **Royal Pavilion** è il palazzo del re Giorgio IV, con le cupole e i minareti all'esterno e gli interni in stile cinese. Si visita con il biglietto, e i giardini intorno sono liberi. Poi le **Lanes**, i vicoli stretti del centro storico, con le gioiellerie e i pub, e il lungomare fino al **Brighton Palace Pier**, il molo con le giostre e le sale giochi. A ovest ci sono i resti del **West Pier**, bruciato, e la torre del **Brighton i360**, con la cabina che sale a 138 metri. *Il venerdì e il sabato sera il centro si riempie di addii al celibato e al nubilato: chi vuole una serata tranquilla cena verso Kemp Town o Hove.*
 
-**In pratica:** Royal Pavilion 21,50 sterline, 5% in meno online, aperto 10-17:15 da ottobre a marzo e 9:30-17:45 da aprile a settembre · Palace Pier gratuito, salvo 1 sterlina nei momenti di punta da marzo a ottobre · Brighton i360 da circa 18,50 sterline online, volo di circa 25 minuti.
+**In pratica:** Royal Pavilion 21,50 sterline, 5% in meno online, aperto 10-17:15 da ottobre a marzo e 9:30-17:45 da aprile a settembre, caffè interno chiuso fino a nuovo avviso · Palace Pier gratuito, salvo 1 sterlina nei momenti di punta da marzo a ottobre · Brighton i360 da circa 18,50 sterline online, volo di circa 25 minuti.
 
 ### Giorno 3 — Le Seven Sisters: da Cuckmere Haven a Birling Gap
 La mattina si prende il bus 12 o 12X per **Seven Sisters Country Park**, a Exceat, dove c'è il centro visitatori con il bar e i bagni. Da qui un sentiero piano segue i meandri del fiume Cuckmere fino al mare, a **Cuckmere Haven**, la spiaggia di ciottoli da cui si vedono le scogliere. La vista più famosa, con le casette dei guardacoste davanti alle Seven Sisters, è dall'altra parte del fiume, sul promontorio di **Seaford Head**.

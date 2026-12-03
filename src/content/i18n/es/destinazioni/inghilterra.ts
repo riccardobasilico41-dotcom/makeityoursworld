@@ -2401,14 +2401,14 @@ export const destinazioniInghilterra: Destinazione[] = [
     erroriDaEvitare: [
       'Buscar una noche tranquila en el centro el sábado: mejor Kemp Town o Hove',
       'Pasar por Londres al llegar a Gatwick: Brighton está más cerca',
-      'Pagar en efectivo en el Royal Pavilion: solo acepta tarjetas',
+      'Contar con la cafetería del Royal Pavilion para una pausa: está cerrada hasta nuevo aviso',
     ],
     // GUIDA-START
     luoghi: [
       {
         "nome": "Royal Pavilion",
         "testo": "El palacio de recreo del rey Jorge IV, con las cúpulas y los minaretes de estilo indio por fuera y los interiores de estilo chino, con dragones, lámparas enormes y la gran cocina. Es el símbolo de Brighton.",
-        "come": "A pie desde la estación en diez minutos. Entrada online con un 5% de descuento, solo tarjetas; visita guiada oficial el sábado a las 14.",
+        "come": "A pie desde la estación en diez minutos. Entrada online con un 5% de descuento; visita guiada oficial el sábado a las 14. La cafetería interior está cerrada hasta nuevo aviso.",
         "quando": "Por la mañana, a la apertura.",
         "tempo": "1 hora y media",
         "costo": "21,50 £ (unos 25 €, 2026); dos por uno con un billete de tren fechado",
@@ -2589,7 +2589,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       {
         "nome": "Seven Sisters",
         "distanza": "1 hora aproximadamente en autobús",
-        "come": "Autobús 12 o 12X hasta Seven Sisters Country Park, en Exceat.",
+        "come": "Autobús 12, 12A o 12X hasta Seven Sisters Country Park, en Exceat.",
         "testo": "Los acantilados de creta blanca sobre el canal de la Mancha, para recorrer a pie hasta Birling Gap."
       },
       {
@@ -2634,7 +2634,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       },
       {
         "domanda": "¿Cómo se va de Brighton a las Seven Sisters?",
-        "risposta": "Con el autobús 12 o 12X hasta Seven Sisters Country Park, en Exceat, en una hora aproximadamente. Los domingos y festivos el 13X pasa también por Birling Gap."
+        "risposta": "Con el autobús 12, 12A o 12X hasta Seven Sisters Country Park, en Exceat, en una hora aproximadamente. Los domingos y festivos el 13X pasa también por Birling Gap."
       },
       {
         "domanda": "¿Cómo se llega a Brighton desde Gatwick?",
@@ -2674,9 +2674,9 @@ export const destinazioniInghilterra: Destinazione[] = [
       'Una comida en el pub en Alfriston o en East Dean',
     ],
     comeArrivare:
-      'Desde Brighton los autobuses 12 y 12X de Brighton & Hove paran delante del centro de visitantes de Seven Sisters Country Park, en Exceat; el 12X pasa hasta cada 12 minutos. En tren desde Londres se llega a Seaford, desde donde se camina hasta el parque en una hora aproximadamente, o a Eastbourne, al otro lado. En coche están los aparcamientos de pago de Exceat y de Birling Gap.',
+      'Desde Brighton los autobuses 12, 12A y 12X de Brighton & Hove paran delante del centro de visitantes de Seven Sisters Country Park, en Exceat; el 12X pasa hasta cada 12 minutos. En tren desde Londres se llega a Seaford, desde donde se camina hasta el parque en una hora aproximadamente, o a Eastbourne, al otro lado. En coche están los aparcamientos de pago de Exceat y de Birling Gap.',
     comeSpostarsi:
-      'A pie por la costa. Los domingos y festivos el autobús 13X pasa por Birling Gap y Beachy Head cada 15 minutos; los demás días el autobús se coge en East Dean, a un par de kilómetros de Birling Gap.',
+      'A pie por la costa. Los domingos y festivos el autobús 13X pasa por Birling Gap y Beachy Head (horarios y frecuencias en buses.co.uk); los demás días el autobús se coge en East Dean, a un par de kilómetros de Birling Gap.',
     periodoMigliore: 'de mayo a septiembre, un día sin lluvia y con poco viento',
     costi:
       'El sendero es gratuito; solo se pagan los aparcamientos y el autobús. Quien duerme en Brighton tiene el mismo presupuesto que en la ciudad.',
@@ -3128,7 +3128,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       },
       {
         "domanda": "¿Richmond Park abre por la noche?",
-        "risposta": "Las puertas peatonales suelen quedarse abiertas día y noche, pero en noviembre y en febrero, con los sacrificios selectivos de ciervos, cierran de 20 a 7:30. Los coches entran desde las 7:30 hasta el atardecer."
+        "risposta": "Las puertas peatonales suelen quedarse abiertas día y noche, pero en noviembre y en febrero, con los sacrificios selectivos de ciervos, cierran de 20 a 7:30, salvo las noches del viernes y del sábado. Los coches entran desde las 7:30 (las 7 en horario de verano) hasta el atardecer."
       },
       {
         "domanda": "¿Cuánto se tarda de Waterloo a Kingston?",

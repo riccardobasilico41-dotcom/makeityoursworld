@@ -20,10 +20,10 @@ El tercer día se va hacia el este, por la costa, hasta las **Seven Sisters**, l
 ## Scheda pratica
 - **Cuándo ir:** de mayo a septiembre, con los días largos. Para las Seven Sisters cuenta más el tiempo que el mes: hay que elegir un día sin lluvia y con poco viento.
 - **Documentos:** el Reino Unido no forma parte de la Unión Europea. Los ciudadanos de la UE necesitan la **ETA**, que se pide en gov.uk o con la app oficial UK ETA y cuesta 20 libras (2026), y el **pasaporte**.
-- **Moneda y pagos:** libra esterlina. Tarjetas y contactless casi en todas partes, también en los autobuses. El Royal Pavilion y Preston Manor solo aceptan tarjetas.
+- **Moneda y pagos:** libra esterlina. Tarjetas y contactless casi en todas partes, también en los autobuses.
 - **Trenes a Kingston y Richmond:** South Western Railway desde Waterloo; Richmond es también la terminal de la District line y del London Overground. Kingston está en la zona 6 y Richmond en la zona 4: se paga con la tarjeta contactless, como en el resto de Londres. Entre los dos pueblos pasan los autobuses 65 y 371.
 - **Trenes a Brighton:** Southern desde Victoria y Thameslink desde London Bridge, Blackfriars y St Pancras, en una hora aproximadamente. No se reserva asiento. Con los billetes Off-Peak se ahorra hasta un tercio; con un billete de tren fechado, el Royal Pavilion tiene la oferta de dos por uno.
-- **Autobús a las Seven Sisters:** desde Brighton los autobuses 12 y 12X de Brighton & Hove paran delante del centro de visitantes de Seven Sisters Country Park, en Exceat; el 12X pasa hasta cada 12 minutos. Los domingos y festivos el 13X pasa por Birling Gap y Beachy Head cada 15 minutos.
+- **Autobús a las Seven Sisters:** desde Brighton los autobuses 12, 12A y 12X de Brighton & Hove paran delante del centro de visitantes de Seven Sisters Country Park, en Exceat; el 12X pasa hasta cada 12 minutos. Los domingos y festivos el 13X pasa por Birling Gap y Beachy Head (horarios y frecuencias en buses.co.uk).
 - **Conducción:** el coche no hace falta. Quien lo use encuentra los aparcamientos de pago de Seven Sisters Country Park y de Birling Gap. Se conduce por la izquierda.
 - **Salud:** la TSE cubre la atención necesaria en el servicio público NHS; sigue siendo recomendable un seguro de viaje.
 - **Enchufes:** tipo G, con tres clavijas rectangulares. Hace falta un adaptador.
@@ -44,7 +44,7 @@ El tren desde Victoria o desde London Bridge llega a Brighton en una hora aproxi
 
 El **Royal Pavilion** es el palacio del rey Jorge IV, con cúpulas y minaretes por fuera e interiores de estilo chino. Se visita con entrada, y los jardines de alrededor son de acceso libre. Luego las **Lanes**, los callejones estrechos del casco antiguo, con joyerías y pubs, y el paseo marítimo hasta el **Brighton Palace Pier**, el muelle con las atracciones y los salones recreativos. Al oeste están los restos del **West Pier**, quemado, y la torre del **Brighton i360**, con la cabina que sube hasta 138 metros. *El viernes y el sábado por la noche el centro se llena de despedidas de soltero y de soltera: quien quiera una noche tranquila cena hacia Kemp Town o Hove.*
 
-**En la práctica:** Royal Pavilion 21,50 libras, un 5% menos online, abierto de 10 a 17:15 de octubre a marzo y de 9:30 a 17:45 de abril a septiembre · Palace Pier gratuito, salvo 1 libra en los momentos punta de marzo a octubre · Brighton i360 desde unas 18,50 libras online, vuelo de unos 25 minutos.
+**En la práctica:** Royal Pavilion 21,50 libras, un 5% menos online, abierto de 10 a 17:15 de octubre a marzo y de 9:30 a 17:45 de abril a septiembre, cafetería cerrada hasta nuevo aviso · Palace Pier gratuito, salvo 1 libra en los momentos punta de marzo a octubre · Brighton i360 desde unas 18,50 libras online, vuelo de unos 25 minutos.
 
 ### Día 3 — Las Seven Sisters: de Cuckmere Haven a Birling Gap
 Por la mañana se coge el autobús 12 o 12X a **Seven Sisters Country Park**, en Exceat, donde está el centro de visitantes con el bar y los aseos. Desde aquí un sendero llano sigue los meandros del río Cuckmere hasta el mar, en **Cuckmere Haven**, la playa de guijarros desde la que se ven los acantilados. La vista más famosa, con las casitas de los guardacostas delante de las Seven Sisters, está al otro lado del río, en el promontorio de **Seaford Head**.

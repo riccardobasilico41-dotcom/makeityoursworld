@@ -30,13 +30,13 @@ export const messico: Paese = {
     fusoOrario:
       'Attenzione a una trappola classica: il Quintana Roo (Cancún, Tulum, Holbox) è su UTC-5, mentre Yucatán e Campeche sono su UTC-6. Sul tragitto Holbox-Chichén Itzá-Tulum si cambia fuso più volte.',
     clima:
-      'Clima tropicale caldo e umido tutto l\'anno, con stagione secca indicativamente da novembre ad aprile. La stagione degli uragani va da giugno a novembre. La bioluminescenza a Punta Mosquito (Holbox) si vede meglio da aprile a novembre, in base alle fasi lunari; la schiusa delle tartarughe lungo la costa va da aprile a ottobre.',
+      'Clima tropicale caldo e umido tutto l\'anno, con stagione secca indicativamente da novembre ad aprile. La stagione degli uragani va da giugno a novembre. La bioluminescenza a Punta Mosquito (Holbox) si vede meglio da maggio a settembre, soprattutto tra giugno e agosto, in base alle fasi lunari; la schiusa delle tartarughe lungo la costa va da aprile a ottobre.',
     festivita:
       'Fra fine ottobre e inizio novembre si celebra lo Hanal Pixán, la versione maya del Día de los Muertos, con altari e cene tradizionali in diverse comunità dello Yucatán. È molto meno turistico delle celebrazioni della capitale.',
     emergenze: 'Numero unico 911. L\'Ambasciata d\'Italia si trova a Città del Messico, con consolati onorari in diverse città tra cui Cancún.',
     primaDiPartire: {
       documento: 'Passaporto con almeno 6 mesi di validità all\'arrivo. Tieni a portata di mano le prenotazioni di alloggio e volo di uscita. UK: basta valido per il soggiorno.',
-      visto: 'Niente visto per turismo fino a 180 giorni, ma la durata la decide l\'agente di frontiera. Per il Quintana Roo (Cancún, Tulum) si paga online la Visitax, 20,99 USD a persona.',
+      visto: 'Niente visto per turismo fino a 180 giorni, ma la durata la decide l\'agente di frontiera. Per il Quintana Roo (Cancún, Tulum) si paga online la Visitax, circa 285-295 pesos a persona (2,5 UMA nel 2026).',
       vaccini: 'Nessuna obbligatoria. Consigliate: epatite A e B, tifo e vaccinazioni di routine, morbillo compreso.',
       prese: '110 V, 60 Hz, prese a lamelle piatte come negli Stati Uniti: serve un adattatore, da portare da casa.',
       pagamenti: 'Conviene girare con i contanti del giorno più una carta di credito e prelevare al bancomat quando serve; chiedi sempre la ricevuta.',

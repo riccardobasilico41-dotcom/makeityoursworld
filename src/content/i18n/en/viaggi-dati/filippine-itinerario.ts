@@ -6,7 +6,7 @@ export const filippineItinerarioMeta: TripMeta = {
   ritmo:
     "Medium: almost every day a boat or a snorkel, with five transfer days between islands (flights, ferries, vans) and one demanding canyoning day; the days in Siargao are the slowest.",
   trasporti:
-    "On our own: four domestic flights (Manila-Puerto Princesa, Busuanga-Cebu, Bohol or Cebu-Siargao, Siargao-Manila or Cebu), Puerto Princesa-El Nido van, El Nido-Coron fast ferry, OceanJet Cebu-Bohol, bangka for island hopping, tricycles and scooters on the islands.",
+    "On our own: four domestic flights (Manila-Puerto Princesa, Busuanga-Cebu, Bohol or Cebu-Siargao, Siargao-Cebu or Clark), Puerto Princesa-El Nido van, El Nido-Coron fast ferry, OceanJet Cebu-Bohol, bangka for island hopping, tricycles and scooters on the islands.",
   stile: ['mare', 'island hopping', 'snorkeling', 'immersioni', 'surf'],
   adattoA: [
     'people who love being in the water every day',
@@ -59,7 +59,7 @@ export const filippineItinerarioMeta: TripMeta = {
     { titoloGiorno: 'Day 15 — Siargao: Naked, Daku and Guyam', pernottamento: 'Siargao, General Luna', statoPernottamento: 'consigliato', intensita: 'leggero', costiNoti: 'island hopping 1,500-2,000 PHP', destinazioneSlug: 'siargao', immagine: '/images/filippine/siargao-isola-guyam.jpg', imageAlt: 'Guyam Island off Siargao, a tuft of coconut palms on a ring of white sand, seen from the bow of a bangka' },
     { titoloGiorno: 'Day 16 — Siargao: Sugba Lagoon and Magpupungko', pernottamento: 'Siargao, General Luna', statoPernottamento: 'consigliato', intensita: 'medio', costiNoti: 'boat to Sugba 1,600-2,500 PHP per boat', destinazioneSlug: 'siargao', immagine: '/images/viaggi/filippine-itinerario/giorno-16-siargao.jpg', imageAlt: 'Magpupungko beach in Siargao with the rock platform uncovered by low tide' },
     { titoloGiorno: 'Day 17 — Siargao: surf and the last day by the sea', pernottamento: 'Siargao, General Luna', statoPernottamento: 'consigliato', intensita: 'leggero', costiNoti: 'surf lesson 500-1,000 PHP an hour', destinazioneSlug: 'siargao', immagine: '/images/viaggi/filippine-itinerario/giorno-17-siargao.jpg', imageAlt: "The boardwalk and wooden tower on the Cloud 9 reef, Siargao's surf spot" },
-    { titoloGiorno: 'Day 18 — Return from Siargao', tratta: 'Siargao → Manila or Cebu → home', intensita: 'leggero', destinazioneSlug: 'siargao', immagine: '/images/viaggi/filippine-itinerario/giorno-17-siargao.jpg', imageAlt: "The boardwalk and wooden tower on the Cloud 9 reef, Siargao's surf spot" },
+    { titoloGiorno: 'Day 18 — Return from Siargao', tratta: 'Siargao → Cebu or Clark → home (no direct flight to Manila)', intensita: 'leggero', destinazioneSlug: 'siargao', immagine: '/images/viaggi/filippine-itinerario/giorno-17-siargao.jpg', imageAlt: "The boardwalk and wooden tower on the Cloud 9 reef, Siargao's surf spot" },
   ],
   budget: [
     { etichetta: 'Intercontinental flights', valore: undefined },

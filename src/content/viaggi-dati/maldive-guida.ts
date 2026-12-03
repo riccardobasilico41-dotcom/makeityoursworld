@@ -7,8 +7,9 @@ import type { TripMeta } from '@/lib/types'
 // contiene un itinerario d'esempio di 10 giorni: `giorni[]` segue quelle
 // intestazioni "### Giorno N — ...", che devono combaciare esattamente.
 //
-// Viaggio di Rick (conferma 6/11/2026) scritto in forma di guida: pernottamenti 'consigliato', nessuna
-// esperienza personale. `immagine` omesso: le foto si recuperano dopo.
+// Viaggio di Rick (conferma 6/11/2026; prima persona confermata dall'autore il 3/12/2026):
+// il racconto in prima persona del markdown resta, le parti pratiche sono in forma di guida;
+// pernottamenti 'consigliato'. `immagine` omesso: le foto si recuperano dopo.
 
 export const maldiveGuidaMeta: TripMeta = {
   tripSlug: 'maldive-guida',

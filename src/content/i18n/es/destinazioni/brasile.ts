@@ -30,7 +30,7 @@ export const destinazioniBrasile: Destinazione[] = [
     comeArrivare: "Desde el aeropuerto internacional del Galeão (GIG), a unos 20 km de la Zona Sul, Copacabana e Ipanema están a 40-60 minutos, más en hora punta. El taxi de las cooperativas oficiales se paga en el mostrador de llegadas con tarifa fija municipal, unos 122-126 R$ hasta Copacabana, Ipanema y Leblon (145-150 R$ por la noche y en festivos); Uber y 99 cuestan unos 60-100 R$ desde la zona de recogida que indica la app. Nunca aceptar viajes de quien se acerca en llegadas. Los vuelos internos llegan también al Santos Dumont, en el centro.",
     comeSpostarsi: "Metro entre la zona sur y el centro, taxis oficiales y aplicaciones; a pie solo de día y en las zonas concurridas.",
     periodoMigliore: "mayo-octubre, invierno suave y seco; diciembre-marzo caluroso y lluvioso.",
-    costi: "Presupuesto bajo unos 50-70 € al día por persona (pousada o albergue, locales por peso, metro); medio 120-180 € (hotel en Ipanema o Copacabana, restaurantes, Cristo y Pan de Azúcar, app para moverse); alto desde 300 € (hotel frente al mar, churrascarias y restaurantes de nivel, guía privado). Cristo Redentor 87 R$ con la van desde el centro de visitantes Paineiras (132 R$ desde Copacabana o Largo do Machado), 139 R$ con el tren de cremallera desde Cosme Velho; Pan de Azúcar 205 R$ la entrada completa; Jardín Botánico 80 R$ para extranjeros (2026).",
+    costi: "Presupuesto bajo unos 50-70 € al día por persona (pousada o albergue, locales por peso, metro); medio 120-180 € (hotel en Ipanema o Copacabana, restaurantes, Cristo y Pan de Azúcar, app para moverse); alto desde 300 € (hotel frente al mar, churrascarias y restaurantes de nivel, guía privado). Cristo Redentor 87 R$ con la van desde el centro de visitantes Paineiras (132 R$ desde Copacabana o Largo do Machado), 134 R$ con el tren de cremallera desde Cosme Velho; Pan de Azúcar 205 R$ la entrada completa; Jardín Botánico 80 R$ para extranjeros (2026).",
     erroriDaEvitare: [
       "Llevar el teléfono en la mano por la calle o dejarlo sobre la toalla en la playa",
       "Caminar de noche por zonas desiertas en lugar de usar una app",
@@ -45,7 +45,7 @@ export const destinazioniBrasile: Destinazione[] = [
         "come": "Con el tren de cremallera desde Cosme Velho o con las vans oficiales desde Paineiras. La entrada se compra en línea eligiendo día y hora.",
         "quando": "Primer viaje de la mañana, antes de las nubes y la multitud. A mediodía la estatua suele estar entre nubes.",
         "tempo": "3-4 horas entre subida, visita y bajada",
-        "costo": "Tren desde Cosme Velho 139 R$, unos 24 €, para adultos de cualquier nacionalidad, 112 R$ para niños de 7-11 años; vans oficiales desde Paineiras unos 87 R$, unos 15 € (2026)",
+        "costo": "Tren desde Cosme Velho 134 R$, unos 22 €, para adultos de cualquier nacionalidad, 107 R$ para niños de 7-11 años; vans oficiales desde Paineiras unos 87 R$, unos 15 € (2026)",
         "lat": -22.95194,
         "lng": -43.21056,
         "url": "https://www.tremdocorcovado.rio/",
@@ -302,7 +302,7 @@ export const destinazioniBrasile: Destinazione[] = [
       },
       {
         "domanda": "Cristo Redentor: ¿tren o van?",
-        "risposta": "El tren de cremallera desde Cosme Velho (139 R$) atraviesa el bosque de la Tijuca; las vans oficiales desde Paineiras cuestan menos (unos 87 R$). Los dos se reservan online con día y hora."
+        "risposta": "El tren de cremallera desde Cosme Velho (134 R$) atraviesa el bosque de la Tijuca; las vans oficiales desde Paineiras cuestan menos (unos 87 R$). Los dos se reservan online con día y hora."
       },
       {
         "domanda": "¿A qué hora subir al Pan de Azúcar?",
@@ -601,7 +601,7 @@ export const destinazioniBrasile: Destinazione[] = [
     comeArrivare: "El aeropuerto de Foz do Iguaçu (IGU) recibe vuelos desde São Paulo, Río y las demás grandes ciudades, casi siempre con escala si se llega desde Río. Está en la carretera al parque: a la ciudad hay 20-30 minutos en taxi o aplicación, a la entrada de las cataratas unos 10 minutos; el bus urbano 120 une centro, aeropuerto y parque. En el lado argentino está el aeropuerto de Puerto Iguazú (IGR), con vuelos desde Buenos Aires. La frontera entre las dos ciudades se cruza en taxi, bus o traslado, con el pasaporte.",
     comeSpostarsi: "Autobuses urbanos y taxis hacia el parque brasileño; taxi o traslado para pasar la frontera.",
     periodoMigliore: "todo el año; más agua entre diciembre y marzo, menos calor entre abril y septiembre.",
-    costi: "Presupuesto bajo unos 40-60 € al día (albergue o pousada, bus 120, locales por peso); medio 90-140 € (hotel en Foz, cataratas por los dos lados, Parque das Aves); alto desde 250 € (hotel dentro del parque, Macuco Safari, vuelos en helicóptero). Parque brasileño 134 R$ para extranjeros (desde el 19 de diciembre de 2025); parque argentino 60.000 pesos para extranjeros no residentes (unos 40 dólares, desde el 1 de junio de 2026); Parque das Aves 110 R$; Itaipu Panorâmica 63 R$; lancha neumática 450-550 R$.",
+    costi: "Presupuesto bajo unos 40-60 € al día (albergue o pousada, bus 120, locales por peso); medio 90-140 € (hotel en Foz, cataratas por los dos lados, Parque das Aves); alto desde 250 € (hotel dentro del parque, Macuco Safari, vuelos en helicóptero). Parque brasileño 134 R$ para extranjeros (desde el 19 de diciembre de 2025); parque argentino 60.000 pesos para extranjeros no residentes (unos 40 dólares, desde el 1 de junio de 2026); Parque das Aves 120 R$; Itaipu Panorâmica 63 R$; lancha neumática 450-550 R$.",
     erroriDaEvitare: [
       "Ver un solo lado",
       "Olvidar el pasaporte para la frontera argentina",
@@ -652,7 +652,7 @@ export const destinazioniBrasile: Destinazione[] = [
         "come": "Justo frente a la entrada del lado brasileño.",
         "quando": "Después de las cataratas, por la tarde.",
         "tempo": "1-2 horas",
-        "costo": "110 R$ la entrada entera (unos 18 €), igual para brasileños y extranjeros, tarifa válida hasta el 30 de noviembre de 2026",
+        "costo": "120 R$ la entrada entera (unos 20 €), igual para brasileños y extranjeros, tarifa válida hasta el 30 de junio de 2027",
         "orari": "Todos los días 8.30-16.30",
         "url": "https://www.parquedasaves.com.br/",
         "lat": -25.61509,
@@ -1852,7 +1852,7 @@ export const destinazioniBrasile: Destinazione[] = [
     comeArrivare: "A Manaos solo se llega en avión o en barco. Los vuelos directos llegan de São Paulo, Brasilia y otras ciudades brasileñas, y hay un vuelo desde Cuiabá para quien viene del Pantanal. El aeropuerto Eduardo Gomes está al noroeste del centro, al que se llega en taxi o en app. Los lodges envían el traslado en barco, o en coche y barco, desde el puerto de la ciudad.",
     comeSpostarsi: "Traslados de los lodges en barca; a Tabatinga vuelo (unas 1h30), lancha rápida (30-36 horas) o barco lento (6-7 días).",
     periodoMigliore: "todo el año: aguas altas abril-julio, aguas bajas septiembre-diciembre.",
-    costi: "Teatro Amazonas 20 R$ (unos 3,50 €), Palacete Provincial gratuito. Lodges con pensión completa, guía y actividades desde unos 800-1.500 R$ por persona y noche (unos 140-260 €), más de 2.500 R$ (unos 430 €) en la gama alta. Barco rápido a Tabatinga alrededor de 1.000 R$ (unos 170 €). En la ciudad el presupuesto depende del hotel; en el lodge casi todo está incluido.",
+    costi: "Teatro Amazonas 20 R$ (unos 3,50 €), Palacete Provincial gratuito. Lodges con pensión completa, guía y actividades desde unos 800-1.500 R$ por persona y noche (unos 140-260 €), más de 2.500 R$ (unos 430 €) en la gama alta. Barco rápido a Tabatinga alrededor de 1.000 R$ (unos 165 €), pero el Foreign Office británico desaconseja los viajes no esenciales por el río al oeste de Codajás. En la ciudad el presupuesto depende del hotel; en el lodge casi todo está incluido.",
     erroriDaEvitare: [
       "Olvidar los sellos de salida en la Polícia Federal de Tabatinga",
       "Salir sin la vacuna de la fiebre amarilla",
@@ -1903,11 +1903,11 @@ export const destinazioniBrasile: Destinazione[] = [
       },
       {
         "nome": "Hacia Tabatinga y la triple frontera",
-        "testo": "Desde Manaus se puede remontar el río Amazonas hasta Tabatinga, en la frontera con Colombia y Perú, y continuar a Leticia o Iquitos.",
+        "testo": "Desde Manaus se puede remontar el río Amazonas hasta Tabatinga, en la frontera con Colombia y Perú, y continuar a Leticia o Iquitos. El Foreign Office británico desaconseja los viajes no esenciales por el río al oeste de Codajás, que el barco atraviesa: conviene el avión.",
         "come": "En avión, o en barco rápido o lento: el barco lento tarda varios días.",
         "quando": "Todo el año; los horarios de las barcas cambian a menudo.",
         "tempo": "De un día a varios días, según el medio",
-        "costo": "Barco rápido Manaos-Tabatinga alrededor de 1.000 R$ (unos 170 €), con una salida al día en abril de 2026; de Santa Rosa a Iquitos barco rápido aproximadamente 150-200 soles.",
+        "costo": "Barco rápido Manaos-Tabatinga alrededor de 1.000 R$ (unos 165 €), con una salida al día en abril de 2026; de Santa Rosa a Iquitos barco rápido aproximadamente 150-200 soles.",
         "lat": -4.2247,
         "lng": -69.9362,
         "consiglio": "Antes de pasar a Colombia o Perú, infórmate sobre los trámites de salida de Brasil."
@@ -2111,7 +2111,7 @@ export const destinazioniBrasile: Destinazione[] = [
       },
       {
         "domanda": "¿Cómo se va de Manaos a Tabatinga?",
-        "risposta": "En avión en cerca de una hora y media, en barco rápido en 30-36 horas (alrededor de 1.000 R$) o en barco lento, con la hamaca en cubierta, en 6-7 días. En Tabatinga se sella la salida en la Polícia Federal."
+        "risposta": "En avión en cerca de una hora y media, en barco rápido en 30-36 horas (alrededor de 1.000 R$) o en barco lento, con la hamaca en cubierta, en 6-7 días. El Foreign Office británico desaconseja el río al oeste de Codajás por la delincuencia, así que el avión es la opción más prudente. En Tabatinga se sella la salida en la Polícia Federal."
       },
       {
         "domanda": "¿Hace falta la vacuna de la fiebre amarilla?",

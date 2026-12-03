@@ -2096,7 +2096,7 @@ export const destinazioniMarocco: Destinazione[] = [
         nome: 'Volubilis',
         testo:
           'Already inhabited in the 3rd century BC, possibly the capital of the kingdom of Mauretania, it became Roman when Rome annexed Mauretania in 44 AD. By the late 2nd century it had about 20,000 inhabitants and lived on olive oil. Around 285 it fell to local tribes and Rome never retook it. What remains: the Decumanus Maximus, the basilica, the Capitol, the Arch of Caracalla from 217 and the mosaics in the houses, like the Labours of Hercules and Orpheus.',
-        come: 'About 30 km north of Meknes (half an hour by road) and about 70 km from Fez (an hour and a half), by car with driver or taxi. You visit on foot along the site route.',
+        come: 'About 30 km north of Meknes (half an hour by road) and about 90 km from Fez (an hour and a half), by car with driver or taxi. You visit on foot along the site route.',
         quando: 'Early morning: the site is open and has almost no shade.',
         tempo: '2 hours',
         consiglio: 'Hat, water and closed shoes. A guide helps you read the ruins.',

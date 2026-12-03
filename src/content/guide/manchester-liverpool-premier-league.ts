@@ -17,7 +17,7 @@ import {
  * resta solo per i suoi ricordi (Manchester più autentica di Londra, Liverpool
  * operaia e di mattoni rossi, la guida a sinistra).
  *
- * Il viaggio dichiara «4 giorni, più 3 di estensione»: la guida segue il testo e
+ * Il viaggio dichiara «4 giorni e 3 notti, più 3 giorni di estensione»: la guida segue il testo e
  * copre tutti e 7 i giorni, con l'estensione segnata come facoltativa.
  *
  * Sezioni di Paese (ingresso, salute, soldi, frasario) dalla guida Londra e
@@ -41,7 +41,7 @@ export const guidaManchesterLiverpoolPremierLeague: Guida = {
   tripSlug: 'manchester-liverpool-premier-league',
   paese: 'Inghilterra',
   titolo: 'Manchester e Liverpool',
-  sottotitolo: "Quattro giorni tra i mattoni rossi, i docks e gli stadi di Premier League, più tre facoltativi nel Peak District e nel Lake District. Treni, tram, biglietti delle partite e numeri utili.",
+  sottotitolo: "Quattro giorni e tre notti tra i mattoni rossi, i docks e gli stadi di Premier League, più un'estensione facoltativa di tre giorni nel Peak District e nel Lake District. Treni, tram, biglietti delle partite e numeri utili.",
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
@@ -337,7 +337,7 @@ export const guidaManchesterLiverpoolPremierLeague: Guida = {
       { voce: 'Peak Cavern', costo: '22,25 £ online' },
       { voce: 'Battello Bowness-Ambleside', costo: '19,20 £ andata e ritorno' },
       { voce: 'Dove Cottage', costo: '16 £' },
-      { voce: 'Hotel, 6 notti', nota: 'nei weekend di partita i prezzi salgono' },
+      { voce: 'Hotel, 3 notti (6 con l\'estensione)', nota: 'nei weekend di partita i prezzi salgono' },
       { voce: 'Pasti e pub' },
     ],
     nota: 'Prezzi di fine 2026 per adulto. Dove manca la cifra non c\'è un dato verificato: dipende da date e anticipo.',

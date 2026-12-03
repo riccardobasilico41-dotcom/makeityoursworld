@@ -23,7 +23,7 @@ export const islanda: Paese = {
     sicurezza:
       "As for crime, it's among the safest countries in the world. The real risks are environmental: wind strong enough to rip car doors off (always open and close them while holding them), river fords, beaches with unpredictable waves like Reynisfjara, weather that changes quickly. Before hikes it's worth registering and checking the SafeTravel app.",
     trasportiInterni:
-      "A rental car is essential: €50-80 a day for a standard car, €150-200 for a highland 4x4. F-roads are reserved for 4x4s and open only in summer. A new item to budget for: since January 1, 2026 there is a per-kilometer road tax on rental vehicles, starting from about 6.95 ISK per km (about €0.05/km).",
+      "A rental car is essential: €50-80 a day for a standard car, €150-200 for a highland 4x4. F-roads are reserved for 4x4s and open only in summer. A new item to budget for: since January 1, 2026 there is a per-kilometer road tax on rental vehicles, of 6.95 ISK per km for cars up to 3.5 tonnes (about €0.05/km). Many rental companies charge the flat daily rate the law allows instead: 1,390 ISK for each rental day started (about €10 at the December 2026 exchange rate), sometimes plus a small admin fee. Check your contract.",
     costoVita:
       "One of the most expensive countries in Europe, especially for meals out, alcohol and coffee. If you travel by tent or camper and shop at the supermarket, the bill drops considerably.",
     lingua: "Icelandic, but almost everyone speaks English, at every age.",

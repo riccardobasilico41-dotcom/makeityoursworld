@@ -111,7 +111,7 @@ export const esperienzeItalia: Esperienza[] = [
     durata: 'a full day, 5-6 actual hours not counting stops',
     periodo:
       "from December to April, with the full season. **It has to be done starting early, by nine**: the last lifts close in early afternoon, and whoever starts late risks ending up on the wrong side of the massif.",
-    costo: 'included in the Dolomiti Superski pass, with the daily around €86 in high season',
+    costo: 'included in the Dolomiti Superski pass, with the 2026/27 adult day pass at €89 in high season and €80 in regular season',
     comePrenotare:
       "You don't book. You do need the Dolomiti Superski pass (or at least one valid for all the areas crossed) and you need to check the weather: in strong wind the pass lifts close and the loop is interrupted, leaving you in the valley on the opposite side from the car.",
     cosaPortare:
@@ -424,7 +424,7 @@ export const esperienzeItalia: Esperienza[] = [
     perChiEAdatta:
       "Fitness is needed. Access from above involves a descent of about six hundred meters of elevation and the same climb back at the end, when you're already tired: it's the part many underestimate. Access from the bridge is almost flat but longer.",
     miaEsperienza:
-      "Gorropu overturns the idea of Sardinia. You arrive after driving narrow mountain roads in the Supramonte, descend for two hours in a dry valley, and at a certain point the walls narrow: from there on you walk on the floor of a gorge where the sky is a strip, the temperature drops several degrees compared to outside and the boulders under your feet are as big as cars. At the deepest point the walls exceed five hundred meters and are a few dozen meters apart. There's nobody else: it's in a region known for the sea, and a tiny fraction of the people who fill the coves forty kilometers away come here. The part to factor in is the climb back: if you descend from Genna 'e Silana you lose six hundred meters of elevation on the way down, and all that altitude has to be regained at the end of the day, with the sun and no water along the route. It's the reason rescue intervenes on that trail every year.",
+      "Gorropu overturns the idea of Sardinia. You arrive after driving narrow mountain roads in the Supramonte, descend for two hours in a dry valley, and at a certain point the walls narrow: from there on you walk on the floor of a gorge where the sky is a strip, the temperature drops several degrees compared to outside and the boulders under your feet are as big as cars. At the deepest point the walls reach about five hundred meters and are a few dozen meters apart. There's nobody else: it's in a region known for the sea, and a tiny fraction of the people who fill the coves forty kilometers away come here. The part to factor in is the climb back: if you descend from Genna 'e Silana you lose six hundred meters of elevation on the way down, and all that altitude has to be regained at the end of the day, with the sun and no water along the route. It's the reason rescue intervenes on that trail every year.",
     giudizio: 'imperdibile',
     alternative: [
       'The Valle della Luna and the Supramonte of Orgosolo, for inland Sardinia with less effort',

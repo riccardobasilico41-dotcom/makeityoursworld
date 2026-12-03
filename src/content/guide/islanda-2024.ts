@@ -337,7 +337,7 @@ export const guidaIslanda2024: Guida = {
     {
       titolo: 'Auto e strade',
       righe: [
-        { voce: 'Tassa chilometrica', valore: 'Dal 1° gennaio 2026 si paga una tassa per chilometro su tutti i veicoli. I noleggiatori possono versare al suo posto una quota fissa di 1.390 ISK per giorno di noleggio iniziato, e quasi tutti la girano al cliente con una piccola commissione (Blue Car Rental: 1.550 ISK al giorno fino al 31/12/2026, aumento annunciato per il 2027). Leggila nel contratto.', fonti: ['km-fee', 'bluecar'] },
+        { voce: 'Tassa chilometrica', valore: 'Dal 1° gennaio 2026 si paga una tassa chilometrica: 6,95 ISK al km per le auto fino a 3,5 tonnellate. Per le auto a noleggio la legge prevede in alternativa la quota giornaliera di 1.390 ISK per giorno di noleggio iniziato: quasi tutti i noleggiatori usano questa e la girano al cliente con una piccola commissione (Blue Car Rental: 1.550 ISK al giorno fino al 31/12/2026, aumento annunciato per il 2027). Leggila nel contratto.', fonti: ['km-fee', 'bluecar'] },
         { voce: 'Regole', valore: 'Anabbaglianti sempre accesi, cinture anche dietro, triangolo obbligatorio. Alcol alla guida punito con multe forti e ritiro della patente.', fonti: ['vs'] },
         { voce: 'Strade', valore: 'Sterrati anche lungo la Ring Road, pochi guardrail, ponti a una corsia. Strade F solo con 4x4 e solo d\'estate. Condizioni su vegagerdin.is; meteo su vedur.is.', fonti: ['vs', 'vegagerdin'] },
         { voce: 'Vento', valore: 'Apri le portiere tenendole con due mani: le raffiche le strappano, e il danno non lo copre l\'assicurazione base.' },
@@ -528,7 +528,7 @@ export const guidaIslanda2024: Guida = {
     { titolo: 'Il relitto del DC-3', path: '/esperienze/islanda/relitto-aereo-solheimasandur' },
   ],
   nonVerificato: [
-    'Eruzione «vista da vicino» nel viaggio: a fine luglio 2024 a Reykjanes non c\'era un\'eruzione in corso (una era finita il 22 giugno, la successiva è iniziata il 22 agosto 2024). La foto del sito si chiama «Litli-Hrútur», eruzione del 10 luglio-5 agosto 2023: forse il viaggio è del 2023. Nella guida l\'area è descritta senza esperienza personale',
+    'Eruzione «vista da vicino» nel viaggio: a fine luglio 2024 a Reykjanes non c\'era un\'eruzione in corso (una era finita il 22 giugno, la successiva è iniziata il 22 agosto 2024). Il viaggio è del 2024 (confermato dall\'autore): il mese esatto del giro sul vulcano resta da confermare. Nella guida l\'area è descritta senza esperienza personale',
     'Fine dell\'ultima eruzione di Sundhnúkur il 5 agosto 2025: dato da una fonte turistica, non da un bollettino ufficiale',
     'Prezzi e durata del trekking con Troll Expeditions e del kayak a Jökulsárlón; operatore del kayak e del whale watching non annotati',
     'Parcheggio di Seljalandsfoss: 700 ISK nel viaggio, 900-1.000 ISK nel 2025; tariffa 2026 non confermata. Parcheggio del Kirkjufell: tariffa 2025',

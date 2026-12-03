@@ -35,7 +35,7 @@ From the airport you reach the center by Underground or train. From Heathrow the
 
 The afternoon is for **Westminster**: the Palace of Westminster with the **Big Ben** tower, **Westminster Abbey** and Whitehall. The Abbey is the church of coronations and royal burials, and is visited with a timed ticket. It closes early in the afternoon. You cross **St James's Park** to **Buckingham Palace**, past the lake and the squirrels. *The Changing of the Guard takes place in the morning and only on certain days: anyone who wants to see it should check the calendar and come back another day.* In the evening you go back to Westminster Bridge, the most famous view of Parliament, and have dinner on the South Bank.
 
-**In practice:** Elizabeth line from Heathrow from about £14, Piccadilly line about £6 · Westminster Abbey about £31 online, closed to visitors on Sundays · to sleep, Paddington, the South Bank or Bloomsbury are convenient for the whole itinerary.
+**In practice:** Elizabeth line from Heathrow from about £14, Piccadilly line about £6 · Westminster Abbey about £32, closed to visitors on Sundays · to sleep, Paddington, the South Bank or Bloomsbury are convenient for the whole itinerary.
 
 ### Day 2 — British Museum, Covent Garden and the West End
 The morning goes to the **British Museum**, with free entry. Arrive at opening, at ten, with a time slot booked online, also free. The museum is huge and can't be seen in a day. It's best to pick a few rooms: the Rosetta Stone, the Parthenon marbles, Egypt. The **Great Court**, the courtyard under the glass roof, is seen on the way in. Two or three hours are enough, then tiredness wins.
@@ -49,7 +49,7 @@ At opening time you go into the **Tower of London**, with the Crown Jewels. Tick
 
 Then you walk across **Tower Bridge** and head back west along the South Bank: **Borough Market** for lunch, **Tate Modern** in the old power station, the **Millennium Bridge** with St Paul's ahead. The market is crowded at lunchtime, and the hot-food stalls have long queues. Tate Modern is free for the permanent collection, and from the tenth floor of the Blavatnik Building there is a viewing terrace over the city. You reach the London Eye for sunset. *A ride on the wheel lasts about half an hour: a pre-booked timed ticket avoids the longest queue.*
 
-**In practice:** Tower of London about £37-38, opens at 9 (at 10 on Sundays and Mondays) · Borough Market open every day, with fewer stalls on Mondays · London Eye from about £29 online, more at the ticket office.
+**In practice:** Tower of London about £38, opens at 9 (at 10 on Sundays and Mondays) · Borough Market open every day, with fewer stalls on Mondays · London Eye from about £29 online, more at the ticket office.
 
 ### Day 4 — Notting Hill, Hyde Park and the South Kensington museums
 If it's a Saturday, the morning goes to the **Portobello Road** market, among the pastel houses of **Notting Hill**. Saturday is antiques day; on other days there are fruit, vegetables and a few shops. Arrive early, before ten, when the stalls open and the crowds have not yet arrived. The most photographed façades are in the side streets around the market.

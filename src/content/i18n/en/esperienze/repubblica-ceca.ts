@@ -31,12 +31,12 @@ export const esperienzeRepubblicaCeca: Esperienza[] = [
     nome: 'Jewish Town Ticket: The Jewish Quarter of Josefov',
     localita: 'Josefov, Staré Město, Prague',
     cosE:
-      "The single ticket of the Jewish Museum in Prague that gives access to six historic sites in Josefov: the Old-New Synagogue (Staronová synagoga, the oldest active synagogue in Europe, with a separate ticket), the Old Jewish Cemetery with its thousands of overlapping tombstones, and the Pinkas, Maisel, Klausen and Spanish synagogues, each now home to a different exhibition on the history of the Czech Jewish community.",
+      "The single ticket of the Jewish Museum in Prague that gives access to six historic sites in Josefov: the Old-New Synagogue (Staronová synagoga, the oldest active synagogue in Europe, included in the ticket since 2024), the Old Jewish Cemetery with its thousands of overlapping tombstones, and the Pinkas, Maisel, Klausen and Spanish synagogues, each now home to a different exhibition on the history of the Czech Jewish community.",
     percheFarla:
       "Josefov, in the heart of Staré Město, preserves one of the best-preserved collections of historic synagogues in Europe. Paradoxically it was saved because the Nazis wanted to keep it as a \"museum of an extinct race,\" and that is what gives the quarter a historical weight that a walk along its elegant streets today doesn't convey.",
     durata: 'about 2-3 hours to visit all the sites included in the ticket at an easy pace',
     periodo: 'all year; some sites close for Jewish holidays and on Saturdays (Shabbat), so it\'s worth checking beforehand',
-    costo: 'Jewish Town Ticket around 600 CZK per adult; the Old-New Synagogue requires a separate ticket',
+    costo: 'Jewish Town Ticket 600 CZK per adult (about €25 at the December 2026 exchange rate), 400 CZK students under 26, 200 CZK children 7-15; it also covers the Old-New Synagogue',
     comePrenotare: "You buy it online on the Jewish Museum in Prague website or at the ticket offices of the Spanish, Klausen or Pinkas synagogues; outside high-season weekends there's no need to book far in advance.",
     cosaPortare: "No special equipment; respectful clothing for entering places of worship.",
     perChiEAdatta: "Those who want to understand the history of Prague's Jewish community beyond the surface of the quarter; less so for those who have only half a day and want to see the rest of Staré Město too.",

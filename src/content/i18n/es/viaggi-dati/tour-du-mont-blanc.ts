@@ -21,9 +21,10 @@ export const tourDuMontBlancMeta: TripMeta = {
     'La travesía de tres países en una sola semana de caminata',
   ],
   criticita: [
-    'Los refugios se reservan en enero-febrero para el verano: es la limitación que estructura todo el itinerario',
+    'Los refugios se reservan el otoño anterior (para el verano de 2027, desde el 15 de octubre de 2026): es la limitación que estructura todo el itinerario',
     'Las etapas tienen desniveles habituales de 800-900 metros',
     'Las tormentas de tarde del verano son habituales y violentas: se sale temprano',
+    'El Refuge de la Croix du Bonhomme (día 2) está cerrado por obras hasta 2029: la pausa se hace en el Refuge de la Balme',
     'Muchos refugios aceptan solo efectivo',
   ],
   budgetTotale: undefined,
@@ -54,8 +55,8 @@ export const tourDuMontBlancMeta: TripMeta = {
     },
     {
       titoloGiorno: 'Día 2 — Hacia el Col du Bonhomme',
-      tratta: 'Subida al Col du Bonhomme',
-      pernottamento: 'refugio en altura',
+      tratta: 'Subida al Col du Bonhomme y bajada a Les Chapieux',
+      pernottamento: 'Les Chapieux',
       statoPernottamento: 'da-confermare',
       intensita: 'intenso',
       destinazioneSlug: 'montagne-francesi',

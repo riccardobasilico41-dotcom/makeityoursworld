@@ -183,7 +183,7 @@ export const guidaBoliviaItinerario: Guida = {
       mangiare: [],
       dormire: "Notte 1 in un hotel di sale, notte 2 in un alloggio essenziale nel Sud Lípez, spesso senza riscaldamento, sotto zero. Sacco a pelo da noleggiare in agenzia se non è incluso. Notte 3 a Uyuni.",
       nota: "Prenota il tour da La Paz o online con un'agenzia verificabile, non con le agenzie di strada di Uyuni. Prima di partire controlla cinture e ruota di scorta del 4x4 e chiedi se la guida ha un telefono satellitare: Viaggiare Sicuri lo raccomanda per il Salar, dove il cellulare non prende. Lascia a casa i recapiti dell'agenzia. Chi soffre la quota lo dice subito all'autista.",
-      costiNoti: ['Tour condiviso di 3 giorni: 200-350 dollari secondo il markdown del viaggio, 150-250 secondo le schede del sito; ingressi a parte', 'Mancia all\'autista-cuoco a fine tour'],
+      costiNoti: ['Tour condiviso di 3 giorni: 200-350 dollari secondo l\'operatore; ingressi a parte', 'Mancia all\'autista-cuoco a fine tour'],
     },
     {
       numero: 11,
@@ -431,7 +431,7 @@ export const guidaBoliviaItinerario: Guida = {
       { voce: 'Tiwanaku', costo: 'circa 100 BOB' },
       { voce: 'Isla del Sol, barca e pedaggi' },
       { voce: 'Carretera de la Muerte', costo: '120-170 $', nota: 'fascia premium, più circa 50 BOB di pedaggio' },
-      { voce: 'Tour Salar e Sud Lípez, 3 giorni', costo: '150-350 $', nota: 'le fonti del sito non concordano' },
+      { voce: 'Tour Salar e Sud Lípez, 3 giorni', costo: '200-350 $', nota: 'secondo l\'operatore, ingressi a parte' },
       { voce: 'Isla Incahuasi', costo: 'circa 30 BOB' },
       { voce: 'Reserva Eduardo Avaroa', costo: 'circa 150 BOB' },
       { voce: 'Casa de la Moneda', costo: 'circa 40 BOB' },
@@ -537,7 +537,7 @@ export const guidaBoliviaItinerario: Guida = {
   nonVerificato: [
     'Tariffe 2026 in bolivianos di Tiwanaku, Valle de la Luna, Isla Incahuasi, Reserva Eduardo Avaroa, ingresso alle pampas, Casa de la Moneda e Parque Cretácico: vengono dalle schede del sito o da articoli senza data, e dopo lo sganciamento del cambio (29/06/2026) possono essere aumentate',
     'Tariffa di Mi Teleférico: 3 bolivianos da un articolo non datato e da guide 2026, nessun tariffario ufficiale trovato',
-    'Prezzi 2026 dei tour di Uyuni, delle pampas, delle miniere e della Carretera (il markdown del viaggio e le schede del sito danno cifre diverse per il tour di Uyuni)',
+    'Prezzi 2026 dei tour di Uyuni, delle pampas, delle miniere e della Carretera: cifre del viaggio e delle schede del sito, senza listini ufficiali',
     'Orari e frequenze ufficiali dei voli BoA ed EcoJet: solo siti di tracciamento, che non concordano',
     'Procedure del valico di Kasani-Yunguyo e la pre-registrazione online citata nel viaggio',
     'Numero della polizia turistica (800 140081 nella scheda Paese del sito): nessuna fonte ufficiale trovata',

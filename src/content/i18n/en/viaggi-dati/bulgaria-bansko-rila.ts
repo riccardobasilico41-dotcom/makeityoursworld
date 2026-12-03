@@ -32,7 +32,7 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
   giorni: [
     {
       titoloGiorno: 'Day 1 — Arrival in Sofia and transfer to Bansko',
-      tratta: 'Sofia → Bansko (160 km, 2-2.5 hours of driving)',
+      tratta: 'Sofia → Bansko (about 170 km, 2-2.5 hours of driving)',
       pernottamento: 'hotel a few minutes from the gondola station',
       statoPernottamento: 'da-confermare',
       intensita: 'leggero',
@@ -46,7 +46,7 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
       pernottamento: 'hotel a few minutes from the gondola station',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'Day ski pass €35-40',
+      costiNoti: 'Adult day pass €45 (2026/27); on the trip it was around €35-40',
       destinazioneSlug: 'bansko',
       immagine: '/images/viaggi/bulgaria-bansko-rila/giorno-2-4-bansko-sci.jpg',
       imageAlt: 'A chairlift in the Bansko Ski Zone climbs toward the snowy ridge near Todorka Peak',
@@ -54,10 +54,10 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
     {
       titoloGiorno: 'Day 5 — Excursion to Rila Monastery',
       tratta: 'Bansko → Rila Monastery → toward Sofia',
-      pernottamento: 'no overnight stay (stop on the way back)',
-      statoPernottamento: 'provato',
+      pernottamento: 'night near Sofia before the flight (place not noted)',
+      statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'Museum of Ecclesiastical History about €4',
+      costiNoti: 'Museum of Ecclesiastical History €5 (2026)',
       destinazioneSlug: 'monastero-rila',
       immagine: '/images/viaggi/bulgaria-bansko-rila/giorno-5-rila-monastero.jpg',
       imageAlt: 'The Church of the Nativity of the Virgin at Rila Monastery, with its domes and the fully frescoed portico',

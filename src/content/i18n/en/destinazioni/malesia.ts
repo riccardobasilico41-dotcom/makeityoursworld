@@ -684,7 +684,7 @@ export const destinazioniMalesia: Destinazione[] = [
       {
         nome: "Penang National Park and Monkey Beach",
         distanza: "about 1 hour by bus",
-        come: "Bus 101 from George Town to Teluk Bahang; you register at the park entrance, then take the forest trail or a paid boat, price agreed beforehand.",
+        come: "Bus 101 from George Town to Teluk Bahang; you register at the park entrance and foreigners pay a conservation fee (about RM50 per adult, cash only: check at the gate), then take the forest trail or a paid boat, price agreed beforehand.",
         testo: "Malaysia's smallest national park, created in 2003, with forest, beaches and a meromictic lake. Monkey Beach is about an hour and a half on the trail; Pantai Kerachut is a turtle nesting site.",
       },
       {
@@ -758,7 +758,7 @@ export const destinazioniMalesia: Destinazione[] = [
     comeArrivare: "Malacca has no useful scheduled flights: you arrive by bus. Buses leave Kuala Lumpur's TBS terminal constantly and reach Melaka Sentral in about 2 hours; from KLIA airport there are direct buses, taking about 2-2.5 hours. Melaka Sentral is outside town: from there to the old town it's a few minutes by Grab or a local bus. For Singapore there are direct buses taking about 4-5 hours including the border, best booked at least the day before.",
     comeSpostarsi: 'The historic center is explored on foot. For the bus station, which is outside the city, you need a local bus or Grab.',
     periodoMigliore: 'all year, with the driest months early in the year. The Jonker Street night market is only on weekends, which affects the choice of days.',
-    costi: "State museums (Stadthuys, Maritime Museum, Sultanate Palace) RM20 each for foreigners, Baba & Nyonya about RM20-25, Menara Taming Sari from RM20 (2026); St. Paul's, the Porta de Santiago and the temples are free. Budget: about €30-40 a day with a guesthouse in Chinatown, street food and buses. Mid-range: €60-90 with a hotel in a historic house and some Nyonya dinners. High: over €140 with the luxury hotels on the river.",
+    costi: "State museums (Stadthuys, Maritime Museum, Sultanate Palace) RM20 each for foreigners, Baba & Nyonya RM25, Menara Taming Sari from RM20 (2026); St. Paul's, the Porta de Santiago and the temples are free. Budget: about €30-40 a day with a guesthouse in Chinatown, street food and buses. Mid-range: €60-90 with a hotel in a historic house and some Nyonya dinners. High: over €140 with the luxury hotels on the river.",
     erroriDaEvitare: [
       'Going on a weekend expecting quiet: from Friday to Sunday Malacca is a very popular domestic destination',
       "Doing it as a day trip from Kuala Lumpur: you only see it in the worst hours and miss the evening, which is when the city works",
@@ -1368,7 +1368,7 @@ export const destinazioniMalesia: Destinazione[] = [
         quando: "At opening: later you go with a queue behind you.",
         tempo: "2-3 hours",
         consiglio: "Go at opening to have the walkway almost empty.",
-        orari: "Saturday to Thursday 9:30-15:00, last ticket at 14:00; closed on Fridays for maintenance and in bad weather. Reopened on 22 June 2026 after the 2024 closure; children under 7 are not admitted.",
+        orari: "Saturday to Thursday 9:30-15:00, last ticket at 14:00; closed on Fridays for maintenance and in bad weather. Closed since September 2024; local operators report that the new Seberang Ara walkway opened on 22 June 2026, but there is no official announcement yet: ask at the headquarters. Children under 7 are not admitted.",
         lat: 4.3928,
         lng: 102.4106,
       },
@@ -1536,7 +1536,7 @@ export const destinazioniMalesia: Destinazione[] = [
     faq: [
       {
         domanda: "Is the canopy walkway open?",
-        risposta: "It reopened on 22 June 2026 after the 2024 closure. It runs Saturday to Thursday from 9:30 to 15:00, is closed on Fridays and is suspended in bad weather.",
+        risposta: "It has been closed since September 2024. Local operators report that the new walkway opened on 22 June 2026, but the park hasn't confirmed it officially: ask at the headquarters before planning the day. When open, it runs Saturday to Thursday from 9:30 to 15:00, is closed on Fridays and is suspended in bad weather.",
       },
       {
         domanda: "How do I get to Taman Negara from Kuala Lumpur?",

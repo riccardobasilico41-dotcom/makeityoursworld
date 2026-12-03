@@ -61,7 +61,7 @@ export const settimanaBiancaMeta: TripMeta = {
       pernottamento: 'Struttura sulle piste',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'skipass giornaliero Dolomiti Superski attorno agli 86 € in alta stagione',
+      costiNoti: 'skipass giornaliero Dolomiti Superski 2026/27: 89 € in alta stagione',
       destinazioneSlug: 'sciare-in-italia',
       immagine: '/images/viaggi/settimana-bianca/giorno-02-piste.jpg',
       imageAlt: 'Sciatori su una pista della pista Valon in Alta Badia, sopra un mare di nuvole',
@@ -115,7 +115,7 @@ export const settimanaBiancaMeta: TripMeta = {
     },
   ],
   budget: [
-    { etichetta: 'Skipass Dolomiti Superski', valore: 'giornaliero attorno agli 86 € in alta stagione, circa 77 € in bassa; stagionale attorno ai 970 €' },
+    { etichetta: 'Skipass Dolomiti Superski', valore: '2026/27: giornaliero adulto 89 € in alta stagione, 80 € in stagione ordinaria; 6 giorni 453 € o 407 €; stagionale 990 € in prevendita fino al 24/12/2026, poi 1.060 €' },
     { etichetta: 'Noleggio attrezzatura', valore: '25-45 € al giorno per un set completo, meno sui pacchetti settimanali' },
     { etichetta: 'Pacchetto skipass + alloggio', valore: 'fa risparmiare in modo reale rispetto a prenotare separatamente' },
     { etichetta: 'Pranzi in quota', valore: 'più alti che a valle, ma non ai livelli di Francia e Svizzera' },

@@ -8,19 +8,21 @@ import type { TripMeta } from '@/lib/types'
 // markdown. `titoloGiorno` deve combaciare esattamente con le intestazioni
 // "### ..." del file markdown, altrimenti il merge in DayTimeline non trova
 // la corrispondenza.
-// Nessun campo miaEsperienza sui singoli GiornoMeta: questa guida non è
-// basata su un viaggio vissuto realmente (vedi la nota in fondo al
-// markdown). Ogni zona ha però `immagine`/`imageAlt` sourced da Wikimedia
-// Commons (licenza libera, credito in viaggi-giorno-foto-crediti.ts).
+// Viaggio fatto da Rick (confermato dall'autore, come nel markdown e in
+// paesi/svizzera.ts): provenienza 'journey'. Nessun campo miaEsperienza sui
+// singoli GiornoMeta finché i ricordi non arrivano dal diario. Ogni zona ha
+// `immagine`/`imageAlt` sourced da Wikimedia Commons (licenza libera, credito
+// in viaggi-giorno-foto-crediti.ts).
 
 export const svizzeraAlpiVanMeta: TripMeta = {
   tripSlug: 'svizzera-alpi-van',
   paeseSlug: 'svizzera',
+  provenienza: 'journey',
   mesiConsigliati: [6, 7, 8, 9],
   ritmo:
     'Modulare: si combinano le zone in base ai giorni disponibili, da un weekend lungo di 3-4 giorni sulla sola Jungfrau Region a una settimana che arriva fino a Zermatt. Due proposte pronte nella scheda pratica.',
   trasporti:
-    "Van o camper, con vignetta autostradale annuale obbligatoria (circa 40 CHF) e rete stradale eccellente. Zermatt è chiusa al traffico privato: il van si lascia nel parcheggio di Täsch e si sale in treno. Grimselpass e Furkapass sono aperti solo in stagione, indicativamente da giugno a ottobre.",
+    "Van o camper, con vignetta autostradale annuale obbligatoria (circa 40 CHF) e rete stradale eccellente. Zermatt è chiusa al traffico privato: il van si lascia nel parcheggio di Täsch e si sale in treno. Grimselpass e Furkapass sono aperti solo in stagione, indicativamente da giugno a ottobre; tutto l'anno dal Berner Oberland al Vallese si passa con il treno navetta del Lötschberg (Kandersteg-Goppenstein).",
   stile: ['vanlife', 'roadtrip', 'montagna', 'trekking'],
   adattoA: [
     'chi ha già fatto un roadtrip alpino in Italia o Francia e vuole misurarsi con un paese dove il livello di prezzi e di regole è sensibilmente più alto',
@@ -38,7 +40,7 @@ export const svizzeraAlpiVanMeta: TripMeta = {
     'Il campeggio libero in van è vietato o fortemente ristretto quasi ovunque, con multe reali — fino a 200 CHF a Lauterbrunnen, fino a 2.000 CHF nel Canton Berna nei casi più seri',
     'La domenica quasi tutti i negozi sono chiusi per legge, con la sola eccezione dei punti vendita nelle grandi stazioni ferroviarie',
     'Grimselpass e Furkapass chiudono in inverno e le date esatte di apertura variano ogni anno con l\'innevamento residuo',
-    'Il Jungfraujoch è probabilmente il singolo biglietto turistico più caro delle Alpi (indicativamente 224-261 CHF A/R): va budgetizzato come giornata a sé',
+    'Il Jungfraujoch è probabilmente il singolo biglietto turistico più caro delle Alpi (circa 271 CHF A/R da maggio a ottobre, posto riservato compreso): va budgetizzato come giornata a sé',
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
@@ -60,7 +62,7 @@ export const svizzeraAlpiVanMeta: TripMeta = {
       titoloGiorno: 'Interlaken e i laghi di Thun e Brienz',
       tratta: 'Snodo logistico centrale, base consigliata per tutto il giro',
       intensita: 'leggero',
-      costiNoti: 'campeggi 35-50 CHF/notte; giro in battello sui laghi da circa 20-30 CHF a tratta',
+      costiNoti: 'campeggi circa 45-65 CHF/notte per van e due persone; giro in battello sui laghi da circa 20-30 CHF a tratta',
       destinazioneSlug: 'interlaken',
       immagine: '/images/viaggi/svizzera-alpi-van/interlaken-thun-brienz.jpg',
       imageAlt: 'Il Lago di Thun, Interlaken e il Lago di Brienz visti dall\'alto del Niesen, Alpi Bernesi',
@@ -88,7 +90,7 @@ export const svizzeraAlpiVanMeta: TripMeta = {
       titoloGiorno: 'Jungfraujoch, il Top of Europe',
       tratta: 'Da Interlaken Ost, circa 2h20 di treno con cambi',
       intensita: 'medio',
-      costiNoti: 'biglietto 224-261 CHF A/R secondo stagione; Good Morning Ticket scontato partendo entro le 8',
+      costiNoti: 'biglietto circa 271 CHF A/R da maggio a ottobre (261,20 CHF + 10 CHF di posto riservato obbligatorio), circa 224 CHF da novembre; Good Morning Ticket scontato sui primi treni del mattino',
       destinazioneSlug: 'jungfraujoch',
       immagine: '/images/viaggi/svizzera-alpi-van/jungfraujoch.jpg',
       imageAlt: 'La stazione dello Sphinx Observatory al Jungfraujoch, incastonata nella roccia sopra il ghiacciaio dell\'Aletsch',
@@ -97,16 +99,16 @@ export const svizzeraAlpiVanMeta: TripMeta = {
       titoloGiorno: 'Mürren e lo Schilthorn',
       tratta: 'Da Lauterbrunnen, funivia fino a Stechelberg o cremagliera da Lauterbrunnen',
       intensita: 'medio',
-      costiNoti: 'funivia Schilthorn circa 115 CHF A/R da Stechelberg; via ferrata Mürren-Gimmelwald aperta giugno-ottobre',
+      costiNoti: 'funivia Schilthorn circa 115 CHF A/R da Stechelberg; via ferrata Mürren-Gimmelwald aperta giugno-ottobre; funivia diretta Stechelberg-Mürren ferma per revisione dal 30/11 all\'11/12/2026 (si passa da Gimmelwald)',
       destinazioneSlug: 'muerren-schilthorn',
       immagine: '/images/viaggi/svizzera-alpi-van/muerren-schilthorn.jpg',
       imageAlt: 'Veduta aerea di Mürren appollaiata sulla falesia sopra la valle di Lauterbrunnen, Alpi Bernesi',
     },
     {
       titoloGiorno: 'Grimselpass e Furkapass',
-      tratta: 'Trasferimento verso il Vallese, circa 2-3 ore di guida con soste panoramiche',
+      tratta: 'Da Interlaken al Grimsel e giù a Gletsch, deviazione andata e ritorno alla Furka, poi la valle di Goms verso Visp e Täsch: circa 3-4 ore di guida con le soste',
       intensita: 'leggero',
-      costiNoti: 'nessun pedaggio sulla strada; passi aperti indicativamente giugno-ottobre, verificare ogni stagione',
+      costiNoti: 'nessun pedaggio sulla strada; passi aperti indicativamente giugno-ottobre, verificare ogni stagione; a passi chiusi treno navetta del Lötschberg 28-31 CHF a tratta',
       destinazioneSlug: 'grimsel-furka',
       immagine: '/images/viaggi/svizzera-alpi-van/grimsel-furka.jpg',
       imageAlt: 'La strada a tornanti del Furkapass con vista sul Grimselpass, Canton Vallese',
@@ -124,8 +126,8 @@ export const svizzeraAlpiVanMeta: TripMeta = {
   budget: [
     { etichetta: 'Vignetta autostradale annuale', valore: 'circa 40 CHF, obbligatoria una tantum per l\'intero soggiorno' },
     { etichetta: 'Carburante', valore: 'benzina 2,00-2,15 CHF/litro, diesel 2,25-2,45 CHF/litro' },
-    { etichetta: 'Campeggio per van, 2 persone', valore: '35-50 CHF a notte, offerte Stop & Go da circa 25 CHF' },
-    { etichetta: 'Jungfraujoch A/R da Interlaken', valore: '224-261 CHF a seconda della stagione' },
+    { etichetta: 'Campeggio per van, 2 persone', valore: 'circa 45-65 CHF a notte, offerte Stop & Go in bassa stagione da circa 25 CHF' },
+    { etichetta: 'Jungfraujoch A/R da Interlaken', valore: 'circa 271 CHF da maggio a ottobre (posto riservato compreso), circa 224 CHF da novembre' },
     { etichetta: 'Funivia Schilthorn A/R da Stechelberg', valore: 'circa 115 CHF' },
     { etichetta: 'Funivia First A/R', valore: '72-76 CHF' },
     { etichetta: 'Trümmelbachfälle, ingresso', valore: '18 CHF adulti' },

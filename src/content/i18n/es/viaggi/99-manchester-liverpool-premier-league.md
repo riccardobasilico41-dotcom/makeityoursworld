@@ -2,7 +2,7 @@
 
 **Stato bozza:** 🟡 en elaboración (zonas que Rick ha visitado muchas veces, reunidas en una ruta práctica; información práctica verificada en noviembre de 2026, a comprobar antes de salir; recuerdos en primera persona solo los que da Rick, ninguno inventado)
 **Periodo del viaggio:**
-**Durata:** 4 días, 3 noches, más 3 días de ampliación opcional en el Peak District y en el Lake District
+**Durata:** 4 días, 3 noches; con los 3 días de ampliación opcional en el Peak District y en el Lake District, 7 días y 6 noches en total
 **Compagni di viaggio:** itinerario pensado para una pareja o un grupo de amigos, todo en tren, tranvía y autobús; el coche solo hace falta para quien quiera recorrer los parques nacionales con libertad
 **Categoria:** Europa · Inghilterra · Manchester · Liverpool · calcio · Premier League · Lake District · Peak District · natura · treno
 
@@ -118,7 +118,7 @@ Ver un partido en Inglaterra es una experiencia en sí misma: el pub antes, la c
 - **Manchester:** en el centro, entre Piccadilly, el Northern Quarter y Deansgate, para tenerlo todo a pie y el tren al aeropuerto y a Liverpool cerca. Salford Quays es cómoda para Old Trafford pero queda lejos de la vida nocturna.
 - **Liverpool:** alrededor de Liverpool ONE y del frente marítimo, a pie del Royal Albert Dock y de la estación de Lime Street. Los fines de semana con partido en casa los precios suben: conviene reservar en cuanto se sabe la fecha.
 - **Peak District:** se vuelve a dormir a Manchester; quien se quede encuentra pubs con habitaciones en Castleton y en la Hope Valley.
-- **Lake District:** Ambleside o Grasmere la primera noche, Keswick la segunda. En los meses de verano y los fines de semana los B&B se llenan pronto.
+- **Lake District:** Ambleside o Grasmere para la noche del Día 6; Keswick para quien añade una noche antes de volver. En los meses de verano y los fines de semana los B&B se llenan pronto.
 
 ## Dónde comer
 - **En Manchester** el Northern Quarter y Ancoats son las zonas para comer y beber. Mackie Mayor, el antiguo mercado de la carne convertido en food hall, está a un paso del Northern Quarter.

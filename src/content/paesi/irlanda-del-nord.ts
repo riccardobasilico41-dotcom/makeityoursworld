@@ -38,7 +38,7 @@ export const irlandaDelNord: Paese = {
     clima:
       'Oceanico come nel resto dell\'isola: estati fresche, inverni miti, pioggia frequente e vento sulla costa di Antrim. Dalla primavera all\'autunno le giornate sono lunghe.',
     festivita: 'Il 12 luglio è festivo nell\'Irlanda del Nord: molti negozi chiudono e ci sono le parate dell\'Ordine d\'Orange.',
-    emergenze: 'Il 999 e il 112 funzionano entrambi.',
+    emergenze: 'Il 999 e il 112 funzionano entrambi. Per l\'assistenza consolare ai cittadini italiani è competente il Consolato Generale d\'Italia a Edimburgo, per Scozia e Irlanda del Nord: Italy House, 20-22 East London Street, Edinburgh EH7 4BQ (consolato.edimburgo@esteri.it, consedimburgo.esteri.it).',
     primaDiPartire: {
       documento: 'Serve il passaporto: la carta d\'identità non è accettata, nemmeno arrivando dalla Repubblica d\'Irlanda.',
       visto: 'Niente visto, ma serve l\'ETA (20 £, legata al passaporto) anche arrivando in auto dalla Repubblica d\'Irlanda; esenti i residenti legali in Irlanda. Serve anche agli statunitensi.',

@@ -4,7 +4,8 @@ import type { TripMeta } from '@/lib/types'
 // Il testo narrativo resta nel markdown (src/content/viaggi/96-londra-cotswolds.md).
 // `titoloGiorno` deve combaciare esattamente con le intestazioni "### Giorno N — ..." del markdown.
 //
-// Proposta costruita sulla ricerca, non un viaggio raccontato da Rick.
+// Rick ha vissuto nel Regno Unito e ha girato Londra e dintorni (confermato a dicembre 2026):
+// voce di guida per le parti pratiche, prima persona solo per i ricordi che dà lui.
 // Foto dei giorni da Wikimedia Commons: autori e licenze in docs/uk-registri.md.
 
 const IMG = '/images/viaggi/londra-cotswolds'

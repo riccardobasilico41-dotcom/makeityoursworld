@@ -36,7 +36,7 @@ export const destinazioniBrasile: Destinazione[] = [
     comeArrivare: "Dall'aeroporto internazionale del Galeão (GIG), a circa 20 km dalla Zona Sul, Copacabana e Ipanema sono a 40-60 minuti, di più nelle ore di punta. Il taxi delle cooperative ufficiali si paga al banco degli arrivi a tariffa fissa comunale, circa 122-126 R$ per Copacabana, Ipanema e Leblon (145-150 R$ la sera, di notte e nei festivi); Uber e 99 costano circa 60-100 R$ dalla zona di prelievo indicata nell'app. Mai accettare corse da chi si avvicina negli arrivi. I voli interni arrivano anche al Santos Dumont, in centro.",
     comeSpostarsi: 'Metro tra zona sud e centro, taxi ufficiali e app; a piedi solo di giorno nelle zone frequentate.',
     periodoMigliore: 'maggio-ottobre, inverno mite e secco; dicembre-marzo caldo e piovoso.',
-    costi: "Budget basso circa 50-70 € al giorno a persona (pousada o ostello, locali a peso, metro); medio 120-180 € (hotel a Ipanema o Copacabana, ristoranti, Cristo e Pão de Açúcar, app per gli spostamenti); alto da 300 € in su (hotel sul lungomare, churrascarias e ristoranti di livello, guida privata). Cristo Redentor 87 R$ con la van dal centro visitatori Paineiras (132 R$ da Copacabana o Largo do Machado), 139 R$ con il trenino da Cosme Velho; Pão de Açúcar 205 R$ il biglietto intero; Jardim Botânico 80 R$ per gli stranieri (2026).",
+    costi: "Budget basso circa 50-70 € al giorno a persona (pousada o ostello, locali a peso, metro); medio 120-180 € (hotel a Ipanema o Copacabana, ristoranti, Cristo e Pão de Açúcar, app per gli spostamenti); alto da 300 € in su (hotel sul lungomare, churrascarias e ristoranti di livello, guida privata). Cristo Redentor 87 R$ con la van dal centro visitatori Paineiras (132 R$ da Copacabana o Largo do Machado), 134 R$ con il trenino da Cosme Velho; Pão de Açúcar 205 R$ il biglietto intero; Jardim Botânico 80 R$ per gli stranieri (2026).",
     erroriDaEvitare: [
       'Tenere il telefono in mano per strada o appoggiato sul telo in spiaggia',
       'Camminare la sera in zone deserte invece di usare un\'app',
@@ -51,7 +51,7 @@ export const destinazioniBrasile: Destinazione[] = [
         "come": "Con il trenino a cremagliera da Cosme Velho o con le van ufficiali da Paineiras. Il biglietto si compra online scegliendo giorno e orario.",
         "quando": "Prima corsa del mattino, prima delle nuvole e della folla. A mezzogiorno spesso la statua è tra le nuvole.",
         "tempo": "3-4 ore tra salita, visita e discesa",
-        "costo": "Trenino dal Cosme Velho 139 R$, circa 24 €, per adulti di qualsiasi nazionalità, 112 R$ per i bambini 7-11 anni; van ufficiali da Paineiras circa 87 R$, circa 15 € (2026)",
+        "costo": "Trenino dal Cosme Velho 134 R$, circa 22 €, per adulti di qualsiasi nazionalità, 107 R$ per i bambini 7-11 anni; van ufficiali da Paineiras circa 87 R$, circa 15 € (2026)",
         "lat": -22.95194,
         "lng": -43.21056,
         "url": "https://www.tremdocorcovado.rio/",
@@ -308,7 +308,7 @@ export const destinazioniBrasile: Destinazione[] = [
       },
       {
         "domanda": "Cristo Redentor: trenino o van?",
-        "risposta": "Il trenino a cremagliera da Cosme Velho (139 R$) attraversa la foresta della Tijuca; le van ufficiali da Paineiras costano meno (circa 87 R$). Entrambi si prenotano online con giorno e orario."
+        "risposta": "Il trenino a cremagliera da Cosme Velho (134 R$) attraversa la foresta della Tijuca; le van ufficiali da Paineiras costano meno (circa 87 R$). Entrambi si prenotano online con giorno e orario."
       },
       {
         "domanda": "A che ora salire al Pão de Açúcar?",
@@ -607,7 +607,7 @@ export const destinazioniBrasile: Destinazione[] = [
     comeArrivare: "L'aeroporto di Foz do Iguaçu (IGU) riceve voli da São Paulo, Rio e dalle altre grandi città, quasi sempre con uno scalo arrivando da Rio. Sta sulla strada per il parco: alla città ci sono 20-30 minuti di taxi o app, all'ingresso delle cascate circa 10 minuti; il bus urbano 120 collega centro, aeroporto e parco. Dal lato argentino c'è l'aeroporto di Puerto Iguazú (IGR), con voli da Buenos Aires. Il confine tra le due città si passa in taxi, bus o transfer con il passaporto.",
     comeSpostarsi: 'Bus urbani e taxi verso il parco brasiliano; taxi o transfer per passare la frontiera.',
     periodoMigliore: 'tutto l\'anno; più acqua tra dicembre e marzo, meno caldo tra aprile e settembre.',
-    costi: "Budget basso circa 40-60 € al giorno (ostello o pousada, bus 120, locali a peso); medio 90-140 € (hotel a Foz, cascate da entrambi i lati, Parque das Aves); alto da 250 € (hotel dentro il parco, Macuco Safari, voli in elicottero). Parco brasiliano 134 R$ per gli stranieri (dal 19 dicembre 2025); parco argentino 60.000 pesos per gli stranieri non residenti (circa 40 dollari, dal 1° giugno 2026); Parque das Aves 110 R$; Itaipu Panorâmica 63 R$; gommone 450-550 R$.",
+    costi: "Budget basso circa 40-60 € al giorno (ostello o pousada, bus 120, locali a peso); medio 90-140 € (hotel a Foz, cascate da entrambi i lati, Parque das Aves); alto da 250 € (hotel dentro il parco, Macuco Safari, voli in elicottero). Parco brasiliano 134 R$ per gli stranieri (dal 19 dicembre 2025); parco argentino 60.000 pesos per gli stranieri non residenti (circa 40 dollari, dal 1° giugno 2026); Parque das Aves 120 R$; Itaipu Panorâmica 63 R$; gommone 450-550 R$.",
     erroriDaEvitare: [
       'Vedere un solo lato',
       'Dimenticare il passaporto per la frontiera argentina',
@@ -658,7 +658,7 @@ export const destinazioniBrasile: Destinazione[] = [
         "come": "Proprio di fronte all'ingresso del lato brasiliano.",
         "quando": "Dopo le cascate, nel pomeriggio.",
         "tempo": "1-2 ore",
-        "costo": "110 R$ il biglietto intero (circa 18 €), uguale per brasiliani e stranieri, tariffa valida fino al 30 novembre 2026",
+        "costo": "120 R$ il biglietto intero (circa 20 €), uguale per brasiliani e stranieri, tariffa valida fino al 30 giugno 2027",
         "orari": "Tutti i giorni 8.30-16.30",
         "url": "https://www.parquedasaves.com.br/",
         "lat": -25.61509,
@@ -1858,7 +1858,7 @@ export const destinazioniBrasile: Destinazione[] = [
     comeArrivare: "Manaus si raggiunge solo in aereo o in barca. I voli diretti arrivano da São Paulo, Brasília e altre città brasiliane, e c'è un volo da Cuiabá per chi viene dal Pantanal. L'aeroporto Eduardo Gomes è a nord-ovest del centro, raggiungibile in taxi o in app. I lodge mandano il transfer in barca o in auto più barca dal porto della città.",
     comeSpostarsi: 'Transfer dei lodge in barca; per Tabatinga volo (circa 1h30), barca veloce (30-36 ore) o lenta (6-7 giorni).',
     periodoMigliore: 'tutto l\'anno: acque alte aprile-luglio, acque basse settembre-dicembre.',
-    costi: "Teatro Amazonas 20 R$ (circa 3,50 €), Palacete Provincial gratuito. Lodge con pensione completa, guida e attività da circa 800-1.500 R$ a persona a notte (circa 140-260 €), oltre 2.500 R$ (circa 430 €) nella fascia alta. Barca veloce per Tabatinga intorno ai 1.000 R$ (circa 170 €). In città il budget dipende dall'albergo; nel lodge quasi tutto è compreso.",
+    costi: "Teatro Amazonas 20 R$ (circa 3,50 €), Palacete Provincial gratuito. Lodge con pensione completa, guida e attività da circa 800-1.500 R$ a persona a notte (circa 140-260 €), oltre 2.500 R$ (circa 430 €) nella fascia alta. Barca veloce per Tabatinga intorno ai 1.000 R$ (circa 165 €), ma il Foreign Office britannico sconsiglia i viaggi non essenziali sul fiume a ovest di Codajás. In città il budget dipende dall'albergo; nel lodge quasi tutto è compreso.",
     erroriDaEvitare: [
       'Dimenticare i timbri di uscita alla Polícia Federal di Tabatinga',
       'Partire senza vaccino della febbre gialla',
@@ -1909,11 +1909,11 @@ export const destinazioniBrasile: Destinazione[] = [
       },
       {
         "nome": "Verso Tabatinga e la triplice frontiera",
-        "testo": "Da Manaus si può risalire il Rio delle Amazzoni fino a Tabatinga, al confine con Colombia e Perù, e proseguire per Leticia o Iquitos.",
+        "testo": "Da Manaus si può risalire il Rio delle Amazzoni fino a Tabatinga, al confine con Colombia e Perù, e proseguire per Leticia o Iquitos. Il Foreign Office britannico sconsiglia i viaggi non essenziali sul fiume a ovest di Codajás, che la barca attraversa: conviene il volo.",
         "come": "In volo, oppure in barca veloce o lenta: la barca lenta richiede diversi giorni.",
         "quando": "Tutto l'anno; gli orari delle barche cambiano spesso.",
         "tempo": "Da un giorno a diversi giorni, secondo il mezzo",
-        "costo": "Barca veloce Manaus-Tabatinga intorno ai 1.000 R$ (circa 170 €), con una partenza al giorno nell'aprile 2026; da Santa Rosa a Iquitos barca veloce indicativamente 150-200 soles.",
+        "costo": "Barca veloce Manaus-Tabatinga intorno ai 1.000 R$ (circa 165 €), con una partenza al giorno nell'aprile 2026; da Santa Rosa a Iquitos barca veloce indicativamente 150-200 soles.",
         "lat": -4.2247,
         "lng": -69.9362,
         "consiglio": "Prima di passare in Colombia o in Perù informati sulle formalità di uscita dal Brasile."
@@ -2117,7 +2117,7 @@ export const destinazioniBrasile: Destinazione[] = [
       },
       {
         "domanda": "Come si va da Manaus a Tabatinga?",
-        "risposta": "In volo in circa un'ora e mezza, in barca veloce in 30-36 ore (intorno ai 1.000 R$) o in barca lenta, con l'amaca sul ponte, in 6-7 giorni. A Tabatinga si fa il timbro di uscita alla Polícia Federal."
+        "risposta": "In volo in circa un'ora e mezza, in barca veloce in 30-36 ore (intorno ai 1.000 R$) o in barca lenta, con l'amaca sul ponte, in 6-7 giorni. Il Foreign Office britannico sconsiglia il fiume a ovest di Codajás per la criminalità, quindi il volo è la scelta più prudente. A Tabatinga si fa il timbro di uscita alla Polícia Federal."
       },
       {
         "domanda": "Serve il vaccino della febbre gialla?",

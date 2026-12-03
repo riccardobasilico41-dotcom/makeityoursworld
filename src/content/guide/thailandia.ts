@@ -415,7 +415,7 @@ export const guidaThailandia: Guida = {
     {
       titolo: 'Soldi',
       righe: [
-        { voce: 'Valuta', valore: 'Baht thailandese (THB). A fine ottobre 2026 un euro valeva circa 37,8 THB: 1.000 THB sono circa 26 €.', fonti: ['cambio'] },
+        { voce: 'Valuta', valore: 'Baht thailandese (THB). Il 2 dicembre 2026 un euro valeva 36,97 THB: 1.000 THB sono circa 27 €.', fonti: ['cambio'] },
         { voce: 'Carte', valore: 'Viaggiare Sicuri segnala molti casi di clonazione, anche nei centri commerciali. Tieni le ricevute degli acquisti.', fonti: ['vs'] },
         { voce: 'Contanti', valore: 'Indispensabili fuori da Bangkok: parchi nazionali, long-tail, mercati e il lago Cheow Lan si pagano in contanti.' },
       ],
@@ -529,7 +529,7 @@ export const guidaThailandia: Guida = {
       { voce: 'Mance e souvenir' },
     ],
     nota: 'Le cifre sono quelle che ho annotato nel viaggio o le tariffe di novembre 2026, spesso da fonti non ufficiali. Le righe vuote le riempi tu: il costo dell\'operatore e dei voli nei miei appunti non c\'è.',
-    cambio: 'A fine ottobre 2026: 1 € = circa 37,8 THB. Per 1.000 THB conta circa 26 €.',
+    cambio: 'Cambio BCE del 2 dicembre 2026: 1 € = 36,97 THB. Per 1.000 THB conta circa 27 €.',
     cambioFonti: ['cambio'],
   },
   valigia: [
@@ -644,7 +644,7 @@ export const guidaThailandia: Guida = {
     { id: 'bumrungrad', titolo: 'Bumrungrad International Hospital, FAQ', url: 'https://bumrungrad.com/en/hospital-faq' },
     { id: 'bh-huahin', titolo: 'Bangkok Hospital Hua Hin', url: 'https://www.bangkokhospital.com/en/huahin/content/dole-thailand-bhn' },
     { id: 'krabi-hosp', titolo: 'AIA Financial, elenco ospedali convenzionati in Thailandia (2026)', url: 'https://www.aia-financial.co.id/content/dam/id-wise/id/pdf/rekanan-hs-phs/2026/Panel%20Thailand%20Feb%202026.pdf.coredownload.inline.pdf' },
-    { id: 'cambio', titolo: 'Exchange-rate.guru, EUR/THB (ottobre 2026)', url: 'https://exchangerate.guru/eur/thb/1/' },
+    { id: 'cambio', titolo: 'Banca centrale europea, tassi di cambio di riferimento (2/12/2026)', url: 'https://data.ecb.europa.eu/data/datasets/EXR' },
     { id: 'prese', titolo: 'WorldStandards, prese elettriche in Thailandia', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/thailand/' },
     { id: 'wikivoyage', titolo: 'Wikivoyage, Thai phrasebook', url: 'https://en.wikivoyage.org/wiki/Thai_phrasebook' },
     { id: 'osm', titolo: 'OpenStreetMap / Nominatim e Photon (coordinate)', url: 'https://nominatim.openstreetmap.org' },

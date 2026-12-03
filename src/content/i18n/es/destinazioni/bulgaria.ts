@@ -21,10 +21,10 @@ export const destinazioniBulgaria: Destinazione[] = [
     doveDormire:
       'Elegí un hotel a pocos minutos a pie de la estación de la góndola: por la mañana llegaba rápido a las pistas y por la noche estaba a dos pasos del centro histórico. No era un establecimiento de marca ni especialmente refinado, solo una base práctica para la semana en la nieve.\n\nAlternativas cerca de la góndola. Económicas: Hotel Dumanov (cerca de la estación inferior), La Vien Guest House (5 minutos a pie, gestión familiar). Gama media: Hotel Ida (piscina interior y jacuzzi), MPM Hotel Sport (acceso casi directo a las pistas). Lujo: Kempinski Hotel Grand Arena Bansko (junto a la góndola), Premier Luxury Mountain Resort.',
     doveMangiare: 'Comimos en las mehane del centro histórico: kapama, banitsa y shopska salata, siempre con rakia.',
-    comeArrivare: "Se vuela a Sofía, el aeropuerto internacional más cómodo, a unos 160 km de Bansko: en coche son 2-2,5 horas por la autopista Struma y luego por el valle hasta Razlog. Quien va solo a esquiar suele usar traslados compartidos (unos 15-30 € por persona) o privados (unos 80-90 € por coche), que hay que reservar con antelación. El autobús público cuesta unos 20-22 €, pero obliga a pasar por la estación central de Sofía; el tren hasta Blagoevgrad y luego un minibús es la opción más lenta.",
+    comeArrivare: "Se vuela a Sofía, el aeropuerto internacional más cómodo, a unos 170 km de Bansko: en coche son 2-2,5 horas por la autopista Struma y luego por el valle hasta Razlog. Quien va solo a esquiar suele usar traslados compartidos (unos 15-30 € por persona) o privados (unos 80-90 € por coche), que hay que reservar con antelación. El autobús público cuesta unos 20-22 €, pero obliga a pasar por la estación central de Sofía; el tren hasta Blagoevgrad y luego un minibús es la opción más lenta.",
     comeSpostarsi: 'Una góndola lleva del centro a las pistas; de una pista a otra uno se mueve con los esquís.',
     periodoMigliore: 'de diciembre a la primavera, con nieve artificial; fechas de la temporada en la web oficial',
-    costi: "Presupuesto diario por persona, orientativo: bajo 50-70 € (pensión, mehanas, forfait), medio 90-130 € (hotel cerca de la góndola, alquiler de material, cenas fuera), alto desde 200 €. El forfait de un día para adultos costaba unos 33 € en la temporada 2025/26; una cerveza local unos 1,50-2 €, una cena en mehana 15-20 € por persona. En los refugios de altura los precios son mucho más altos. Desde 2026 se paga en euros.",
+    costi: "Presupuesto diario por persona, orientativo: bajo 50-70 € (pensión, mehanas, forfait), medio 90-130 € (hotel cerca de la góndola, alquiler de material, cenas fuera), alto desde 200 €. El forfait de un día para adultos cuesta 45 € en la temporada 2026/27; una cerveza local unos 1,50-2 €, una cena en mehana 15-20 € por persona. En los refugios de altura los precios son mucho más altos. Desde 2026 se paga en euros.",
     erroriDaEvitare: ['Comprar el forfait en taquilla: en línea, con unos días de antelación, cuesta menos', 'Esperar pistas de Alpes: a Bansko se va por la experiencia y por el precio, no por el nivel del dominio'],
     miaEsperienza:
       'No esperaba grandes cosas del esquí en Bulgaria, y es lo que encontré: pistas bonitas y bien cuidadas, nada exagerado comparado con los Alpes. Lo bueno está justo ahí. Se va por la experiencia exótica de esquiar en un rincón de Europa fuera de los circuitos habituales, más que por el esquí en sí.',
@@ -35,8 +35,8 @@ export const destinazioniBulgaria: Destinazione[] = [
         come: "Estación de la góndola a pocos minutos a pie del centro; forfait en taquilla u online.",
         quando: "Invierno; a primera hora de la mañana hay colas en la góndola.",
         tempo: "jornada completa",
-        costo: "forfait de un día para adultos unos 33 € en la temporada 2025/26; tarifas 2026/27 en la web oficial",
-        orari: "Temporada del 1 de diciembre de 2026 al 11 de abril de 2027; góndola 8:30-17, telesillas 8:45-16:15.",
+        costo: "forfait de un día para adultos 45 €, de temporada 870 € (2026/27); 10 % de descuento en el forfait alquilando el equipo completo en Ulen",
+        orari: "Temporada del 1 de diciembre de 2026 al 11 de abril de 2027, con apertura de los remontes anunciada para el 3 de diciembre; góndola 8:30-17, telesillas 8:45-16:15.",
         lat: 41.82709,
         lng: 23.4775,
         url: "https://banskoski.com",
@@ -150,22 +150,22 @@ export const destinazioniBulgaria: Destinazione[] = [
     ],
     attenzioni: [
       "Bulgaria usa el euro desde el 1 de enero de 2026: comparar con los precios en lev de datos antiguos.",
-      "Desde Sofía hay unos 160 km: usar traslados reservados, no taxis de la calle.",
+      "Desde Sofía hay unos 170 km: usar traslados reservados, no taxis de la calle.",
       "La zona de esquí tiene colas en temporada alta: llegar pronto a la góndola.",
       "En coche en invierno hace falta equipo de invierno (neumáticos de nieve, cadenas si se exigen)."
     ],
     faq: [
       {
         domanda: "¿Cuándo se esquía en Bansko?",
-        risposta: "La temporada 2026/27 va del 1 de diciembre de 2026 al 11 de abril de 2027, con nieve artificial en gran parte de las pistas. Las fechas pueden cambiar según el tiempo."
+        risposta: "La temporada 2026/27 va del 1 de diciembre de 2026 al 11 de abril de 2027, con apertura de los remontes anunciada para el 3 de diciembre, con nieve artificial en gran parte de las pistas. Las fechas pueden cambiar según el tiempo."
       },
       {
         domanda: "¿Cuánto cuesta el forfait?",
-        risposta: "El de un día para adultos costaba unos 33 € en la temporada 2025/26. Comprándolo en línea con unos días de antelación se ahorra hasta un 25% respecto a la taquilla."
+        risposta: "El de un día para adultos cuesta 45 € en la temporada 2026/27, el de temporada 870 €. Quien alquila el equipo completo en Ulen tiene un 10 % de descuento en el forfait."
       },
       {
         domanda: "¿Cómo se llega desde Sofía?",
-        risposta: "En coche en 2-2,5 horas (unos 160 km), con traslado compartido o privado, o en autobús público desde la estación central de Sofía, más lento y barato."
+        risposta: "En coche en 2-2,5 horas (unos 170 km), con traslado compartido o privado, o en autobús público desde la estación central de Sofía, más lento y barato."
       },
       {
         domanda: "¿En Bulgaria se paga en euros?",

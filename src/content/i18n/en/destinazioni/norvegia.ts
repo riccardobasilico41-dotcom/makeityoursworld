@@ -20,7 +20,7 @@ export const destinazioniNorvegia: Destinazione[] = [
       'Astrup Fearnley Museum (building by Renzo Piano)',
       'Oslo Opera House, climbing onto the roof for the view over the city and the sea',
       "Vigeland Park (Frognerparken), the largest sculpture park in the world made by a single artist: over 200 bronze, granite and iron statues by Gustav Vigeland, free admission and always open. It's the most visited attraction in all of Norway",
-      "The Bygdøy peninsula, with the Fram Museum (dedicated to the polar ship used by Nansen and Amundsen) and the Kon-Tiki Museum (Thor Heyerdahl's raft): the Viking Ship Museum on the same peninsula, on the other hand, is closed for a renovation that should last until 2027, with the Viking ships being moved to the new Museum of the Viking Age: it's worth checking the reopening date before planning the visit",
+      "The Bygdøy peninsula, with the Fram Museum (dedicated to the polar ship used by Nansen and Amundsen) and the Kon-Tiki Museum (Thor Heyerdahl's raft): the Viking Ship Museum on the same peninsula, on the other hand, is closed, with the Viking ships being moved to the new Museum of the Viking Age, whose opening has been postponed to 2028",
     ],
     cosaFare: [
       "Walk from the Royal Palace to Aker Brygge and on to the Opera House",
@@ -41,7 +41,7 @@ export const destinazioniNorvegia: Destinazione[] = [
       "Flytoget about NOK 276 one way, regional train about NOK 125. Vigeland Park and the Opera roof free; Fram NOK 180 (about €17), Munch and Nasjonalmuseet NOK 220 each (about €20). Oslofjord cruise of 1.5-2 hours: roughly €45-70 per person. Daily budget per person, excluding accommodation: low €60-80 (supermarket, transport, free sights), mid €110-150 (lunch out, average dinner, one museum), high over €200.",
     erroriDaEvitare: [
       "If you go to Café Sara on the weekend, book: in the evening it's a very busy place",
-      "Planning a visit to the Viking Ship Museum on Bygdøy without checking first: it's closed for renovation, with reopening expected no earlier than 2027",
+      "Planning a visit to the Viking Ship Museum on Bygdøy without checking first: it's closed, and the new Museum of the Viking Age will only open in 2028",
     ],
     miaEsperienza:
       "For me Oslo was a short but pleasant stop on both sides of the trip: an afternoon of easy walking on the first day, and a relaxed last dinner at Café Sara on the way back, after a week of trekking.",
@@ -87,11 +87,11 @@ export const destinazioniNorvegia: Destinazione[] = [
       },
       {
         nome: "Bygdøy peninsula: Fram and Kon-Tiki",
-        testo: "The Fram Museum keeps the polar ship of Nansen and Amundsen, intact and open to board. Next door the Kon-Tiki Museum shows the raft on which Thor Heyerdahl crossed the Pacific in 1947. The Viking Ship Museum is closed for renovation until 2027: check the reopening.",
+        testo: "The Fram Museum keeps the polar ship of Nansen and Amundsen, intact and open to board. Next door the Kon-Tiki Museum shows the raft on which Thor Heyerdahl crossed the Pacific in 1947. The Viking Ship Museum is closed: the new Museum of the Viking Age will open in 2028.",
         come: "By public transport from the centre (routes and tickets on the Ruter app). The museums are a few minutes apart.",
         quando: "Morning, to have the rooms with fewer groups.",
         tempo: "3-4 hours",
-        costo: "Fram NOK 180, Kon-Tiki about NOK 180, combined ticket about NOK 325 (2026), about €30",
+        costo: "Fram and Kon-Tiki NOK 180 each; combined ticket for both NOK 325, about €30 (2026)",
         orari: "Fram open every day of the year 10am-5pm (2026)",
         lat: 59.90333,
         lng: 10.69944,
@@ -290,7 +290,7 @@ export const destinazioniNorvegia: Destinazione[] = [
       },
       {
         domanda: "Is the Viking Ship Museum open?",
-        risposta: "No: the Bygdøy site is closed for works and the new Museum of the Viking Age will not open before 2027. Bygdøy is still worth it for the Fram, Kon-Tiki and Norsk Folkemuseum."
+        risposta: "No: the Bygdøy site is closed for works and the new Museum of the Viking Age will open in 2028 (delay announced in November 2026). Bygdøy is still worth it for the Fram, Kon-Tiki and Norsk Folkemuseum."
       },
       {
         domanda: "Is the Oslo Pass worth it?",
@@ -1581,7 +1581,7 @@ export const destinazioniNorvegia: Destinazione[] = [
     comeArrivare: "Direct flight or with a connection to Tromsø. Tromsø-Langnes airport is about 5 km from the centre. The Flybussen costs about 125 NOK (200 return), ticket in the app or on board by card, and reaches Storgata and the main hotels in 15-20 minutes, with departures timed to arrivals. City buses 40 and 42 cost about 48 NOK but are slower and run rarely in the evening; a taxi costs about 250-350 NOK, around ten minutes.",
     comeSpostarsi: 'On foot in the center; organized minibuses/coaches for excursions outside the city.',
     periodoMigliore: "from late September to late March for the aurora, with polar night (little daylight) between December and January",
-    costi: "Fjellheisen: 645 NOK (about €55) round trip for adults, 310 NOK (about €27) for children aged 3-15 (2026). Polaria: about 400-450 NOK (€35-39). Polar Museum: 130 NOK (about €11). Aurora chase by minibus: €100-160 per person. Husky sledding: €170-320 per person. Sami experience with reindeer: from €145 per person. Whale watching: €130-260 per person. Double in a central hotel in high season: €140-170/night. Roughly, per person per day: €70-110 with a hostel and supermarket food; €180-260 with a central hotel shared by two and one dinner out; €350-500 adding one organised excursion a day.",
+    costi: "Fjellheisen: 645 NOK (about €60) round trip for adults, 310 NOK (about €29) for children aged 3-15 (2026). Polaria: about 400-450 NOK (€37-42). Polar Museum: 130 NOK (about €12). Aurora chase by minibus: about 1,200-2,200 NOK, €110-210 per person. Husky sledding: €170-320 per person. Sami experience with reindeer: from about 1,900 NOK, about €180, per person. Whale watching: €130-260 per person. Double in a central hotel in high season: €140-170/night. Roughly, per person per day: €70-110 with a hostel and supermarket food; €180-260 with a central hotel shared by two and one dinner out; €350-500 adding one organised excursion a day.",
     erroriDaEvitare: [
       "Book the evening excursions with some lead time, especially in the peak months (November-March)",
       "Underestimating the wind on the waterfront: you feel it more than expected",
@@ -1622,7 +1622,7 @@ export const destinazioniNorvegia: Destinazione[] = [
         come: "On foot from the centre, next to the harbour.",
         quando: "Daytime, especially if it rains.",
         tempo: "1.5 hours",
-        costo: "400-450 NOK, about €35-39",
+        costo: "400-450 NOK, about €37-42",
         orari: "10am-5pm (November 2026); seal feeding and training at 10:30am and 12:30pm",
         lat: 69.6437,
         lng: 18.9501,
@@ -1635,7 +1635,7 @@ export const destinazioniNorvegia: Destinazione[] = [
         come: "On foot from the centre.",
         quando: "Daytime.",
         tempo: "1 hour",
-        costo: "130 NOK adults, about €11; free under 18",
+        costo: "130 NOK adults, about €12; free under 18",
         orari: "daily 10am-6pm (2026); closed 1 and 17 May",
         lat: 69.65221,
         lng: 18.96343,
@@ -1658,7 +1658,7 @@ export const destinazioniNorvegia: Destinazione[] = [
         come: "Booked with an operator, minibus departure from the centre.",
         quando: "Late September to late March, a night with few clouds.",
         tempo: "an evening",
-        costo: "€100-160 per person",
+        costo: "about 1,200-2,200 NOK, €110-210 per person (December 2026 exchange rate)",
         consiglio: "It was the first time I saw the aurora move across the sky."
       },
       {
@@ -1667,7 +1667,7 @@ export const destinazioniNorvegia: Destinazione[] = [
         come: "Booking with an operator; minibus transfer.",
         quando: "Winter, with snow.",
         tempo: "half a day",
-        costo: "huskies €170-320 per person; reindeer with a Sami guide from €145",
+        costo: "huskies €170-320 per person; reindeer with a Sami guide from about 1,900 NOK, about €180",
         consiglio: "Dress in layers: you stop often."
       },
       {

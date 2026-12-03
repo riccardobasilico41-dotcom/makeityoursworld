@@ -3,8 +3,9 @@ import type { ContattoGuida, FonteGuida, FraseGuida, Guida, RigaTabella, Sezione
 /**
  * Guida PDF «Delhi, Agra e l'India del Sud». Il racconto viene da
  * src/content/viaggi/78-india-sud-taj-mahal.md e da src/content/viaggi-dati/india-sud-taj-mahal.ts.
- * Il markdown non ha ricordi in prima persona (e i metadati lo indicano come proposta costruita
- * sulla ricerca): qui tutte le giornate sono in forma impersonale, senza esperienze di Rick.
+ * Viaggio fatto da Rick (confermato a dicembre 2026), ma il markdown non ha ancora ricordi in
+ * prima persona: qui le giornate restano in forma impersonale. Aggiungere la prima persona solo
+ * quando i ricordi entrano nel markdown.
  *
  * Le sezioni di Paese (ingresso, soldi, salute, sicurezza, emergenze, frasario) sono esportate
  * qui sotto: la guida «India: Varanasi, Ranthambore e il Rajasthan» non esisteva ancora quando

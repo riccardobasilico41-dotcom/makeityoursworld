@@ -144,7 +144,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
     { etichetta: 'Access to Lago di Braies', valore: '€5-10 parking, booking mandatory in high season' },
     { etichetta: 'Half board in a hut', valore: '€60-80 per night, discounts for CAI members' },
     { etichetta: 'CAI membership', valore: 'pays for itself in about three nights in huts and includes mountain rescue coverage' },
-    { etichetta: 'Winter ski pass (daily)', valore: '€60-75 for the Dolomiti Superski area' },
+    { etichetta: 'Winter ski pass (daily)', valore: 'Dolomiti Superski 2026/27, adult: €89 in high season, €80 in regular season' },
     { etichetta: 'Via ferrata kit rental', valore: '€15-25 per day; mountain guide extra' },
   ],
 }

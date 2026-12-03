@@ -88,7 +88,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "A 5 day Transylvania trip by car from Bucharest over Halloween: Peleș, Bran, Saxon villages, Turda salt mine, Transfăgărășan. Bears, 5 mistakes.",
     socialTitle: "Bears on the Transfăgărășan: Transylvania in 5 days and 5 mistakes to avoid",
     editorialHook:
-      "The Transfăgărășan is usually open only from June 20 to October 31: check the official site before you leave.",
+      "The Transfăgărășan has no fixed dates: it usually opens between late June and July and closes with the first snow. Check its status before you leave.",
     editorialHookType: 'before-you-go',
   },
   'bulgaria-bansko-rila': {
@@ -839,7 +839,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'itinerary',
   },
   'scozia-highlands-distillerie': {
-    seoTitle: "Scotland road trip in two weeks: Highlands, Skye, distilleries",
+    seoTitle: "Scotland road trip in 12 days: Highlands, Skye, distilleries",
     seoDescription:
       "Edinburgh to Oban, Glencoe, Skye, Loch Ness and Speyside, with the distilleries and a North Coast 500 extension. Driving on the left, lower drink limit.",
     socialTitle: "Scotland by car: Highlands, Skye, distilleries and the road north",

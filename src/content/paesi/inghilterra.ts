@@ -36,7 +36,7 @@ export const inghilterra: Paese = {
     fusoOrario: 'Un\'ora indietro rispetto all\'Italia, tutto l\'anno (anche il Regno Unito ha l\'ora legale).',
     clima:
       'Temperato e variabile: può piovere in qualunque mese, e nella stessa giornata si passa dal sole alle nuvole. D\'estate di solito fa caldo ma raramente troppo. Conviene vestirsi a strati e tenere una giacca impermeabile.',
-    emergenze: 'Numero di emergenza 999. L\'Ambasciata d\'Italia si trova a Londra.',
+    emergenze: 'Numero di emergenza 999, funziona anche il 112. L\'Ambasciata d\'Italia è a Londra, a Casa Italia, 4-5 Buckingham Gate, SW1E 6JP (tel. +44 20 7312 2200, amblondra.esteri.it). Al nord c\'è il Consolato d\'Italia a Manchester, riaperto nel 2022: The Chancery, 58 Spring Gardens, Manchester M2 1EW (consmanchester.esteri.it).',
     primaDiPartire: {
       documento: 'Serve il passaporto, valido per tutta la durata del soggiorno: la carta d\'identità non basta, salvo rari casi (per esempio chi ha lo status di residente).',
       visto: 'Niente visto per turismo fino a 6 mesi, ma serve l\'ETA: si chiede online o con l\'app UK ETA, costa 20 £ e va collegata al passaporto. Anche gli statunitensi devono richiederla.',

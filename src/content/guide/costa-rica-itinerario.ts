@@ -9,10 +9,10 @@ import { numeriSpagnolo } from './messico-beach-life'
  * impersonale. I numeri di telefono di guide e fornitori presenti nel diario
  * non sono riportati.
  *
- * Incoerenza nel viaggio: la chiusura del markdown dice che alla fine si è
- * andati al confine con Panamá invece di tornare a San José, ma i giorni 12-13
- * rientrano a San José. Qui si seguono i giorni; il passaggio a Panamá sta in
- * «Varianti».
+ * Finale a bivio (decisione dell'autore, 3/12/2026): opzione A, si prosegue a
+ * Panamá (Paso Canoas dal Pacifico, oppure Sixaola-Bocas del Toro dal Caribe,
+ * il passaggio fatto da Rick); opzione B, si rientra a San José come nei giorni
+ * 12-13. Qui i giorni seguono l'opzione B; l'opzione A sta in «Varianti».
  *
  * Fonte principale per ingresso, salute, sicurezza e ambasciata: Viaggiare
  * Sicuri, scheda Costa Rica (revisione generale 22/9/2026, in vigore il
@@ -160,7 +160,7 @@ export const guidaCostaRicaItinerario: Guida = {
     'Una scheda per tappa con chilometri, tempi di guida e barca, coordinate e QR',
     'Le regole di Manuel Antonio e degli altri parchi SINAC, con prenotazione online',
     'Gli avvisi 2026 di Viaggiare Sicuri, tappa per tappa',
-    'Tassa di uscita via terra e passaggio a Panamá da Sixaola',
+    'Tassa di uscita via terra e passaggio a Panamá da Paso Canoas o da Sixaola',
     'Ambasciata d\'Italia e ospedali di San José e lungo il percorso',
     'Gli hotel del viaggio e le alternative per ogni tappa',
     'Budget con i prezzi annotati, valigia, frasario di spagnolo',
@@ -396,7 +396,7 @@ export const guidaCostaRicaItinerario: Guida = {
         { nome: 'Costa Rica Beer Factory, San José', cosa: 'Cena d\'arrivederci', stato: 'usato', fonti: [] },
       ],
       dormire: 'Casa Boutique Las Orquídeas, San José.',
-      nota: 'Quepos, il paese di Manuel Antonio, è tra le zone segnalate da Viaggiare Sicuri per i furti nelle auto.',
+      nota: 'Quepos, il paese di Manuel Antonio, è tra le zone segnalate da Viaggiare Sicuri per i furti nelle auto. Qui c\'è il bivio: chi prosegue a Panamá va verso il confine invece di rientrare a San José (vedi «Varianti»).',
     },
     {
       numero: 13,
@@ -476,7 +476,9 @@ export const guidaCostaRicaItinerario: Guida = {
     {
       titolo: 'Varianti',
       righe: [
-        { voce: 'Proseguire a Panamá', valore: 'Al posto del rientro a San José, dalla costa di Cahuita si va in bus a Sixaola (un\'ora, un\'ora e mezza), si paga la tassa d\'uscita via terra di 8 $ (online sul sito del Banco de Costa Rica o ai chioschi BCR della frontiera) e si attraversa a piedi il ponte binazionale del 2021. A Guabito l\'ingresso a Panamá, poi bus o taxi collettivo fino ad Almirante e water taxi per Bocas Town (circa mezz\'ora). Partire presto: gli uffici chiudono nel pomeriggio.', fonti: ['bcr-uscita', 'tico-uscita'] },
+        { voce: 'Il bivio finale', valore: 'Opzione A: dopo Manuel Antonio, invece di rientrare a San José, si prosegue a Panamá. Dal Pacifico il valico più vicino è Paso Canoas; quello del Caribe, Sixaola-Guabito, è il passaggio che ho fatto io, e conviene a chi chiude il giro sulla costa caraibica, perché da Uvita a Puerto Viejo è una lunga giornata di strada passando da San José. Opzione B: rientro a San José per il volo, come nei giorni 12-13.' },
+        { voce: 'Panamá da Paso Canoas', valore: 'Da Uvita circa due ore d\'auto lungo la Costanera e la Panamericana; le auto a noleggio costaricane di solito non passano il confine. Tassa d\'uscita via terra 8 $ anche qui, poi circa un\'ora di bus fino a David, da cui si va a Boquete o si vola su Ciudad de Panamá. Nel 2026 i blocchi dei camionisti hanno chiuso il valico per giorni: controllare le notizie prima di partire.' },
+        { voce: 'Panamá da Sixaola', valore: 'Dalla costa di Cahuita si va in bus a Sixaola (un\'ora, un\'ora e mezza), si paga la tassa d\'uscita via terra di 8 $ (online sul sito del Banco de Costa Rica o ai chioschi BCR della frontiera) e si attraversa a piedi il ponte binazionale del 2021. A Guabito l\'ingresso a Panamá, poi bus o taxi collettivo fino ad Almirante e water taxi per Bocas Town (circa mezz\'ora). Partire presto: gli uffici chiudono nel pomeriggio.', fonti: ['bcr-uscita', 'tico-uscita'] },
         { voce: 'Panamá, cosa serve', valore: 'Passaporto con almeno 90 giorni di validità, biglietto di uscita dal Paese; Panamá è un\'ora avanti (UTC-5). Possono chiedere prova di fondi. Il 16/11/2026 il Ministero della Salute panamense ha dichiarato un\'allerta malaria nazionale: repellente e maniche lunghe.', fonti: ['vs-pan'] },
         { voce: 'Corcovado', valore: 'L\'ho fatto ed è super, ma non rientra nei 13 giorni. Si entra solo con guida autorizzata e prenotazione con mesi di anticipo; ci si arriva in barca da Bahía Drake, Sierpe o Puerto Jiménez, o a piedi dal settore La Leona.', fonti: ['sinac'] },
         { voce: 'Pacuaré', valore: 'Rafting di un giorno su uno dei fiumi più noti del Paese, circa 112 $, da organizzare una settimana prima; lungo se si è alle prime armi.' },

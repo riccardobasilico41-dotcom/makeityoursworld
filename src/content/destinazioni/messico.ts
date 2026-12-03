@@ -285,7 +285,7 @@ export const destinazioniMessico: Destinazione[] = [
       },
       {
         domanda: "Che cos'è il Visitax?",
-        risposta: "È la tassa per i turisti del Quintana Roo, lo stato di Cancún: 20,99 dollari a persona, da pagare solo online (Viaggiare Sicuri, maggio 2026).",
+        risposta: "È la tassa per i turisti del Quintana Roo, lo stato di Cancún: circa 285-295 pesos a persona (2,5 UMA nel 2026), da pagare solo online (fonte: visitax.gob.mx; i siti che chiedono 30-40 dollari non sono ufficiali).",
       },
     ],
     esperienzeSlugs: [],
@@ -1151,7 +1151,7 @@ export const destinazioniMessico: Destinazione[] = [
     comeArrivare: "Da Campeche è il transfer più lungo dell'itinerario: oltre 500 km, 6-7 ore di strada senza le soste, attraversando la penisola sulla Federale 186 e poi verso la costa; entrando in Quintana Roo l'orologio va avanti di un'ora. Da Bacalar si arriva in circa un'ora e mezza, da Cancún in 4-5 ore sulla 307. Gli autobus ADO arrivano in paese da Chetumal e dalla Riviera Maya con poche corse al giorno. L'aeroporto più vicino è Chetumal (CTM); quello con più voli internazionali è Cancún.",
     comeSpostarsi: 'Per gli spostamenti a Mahahual non ho appunti.',
     periodoMigliore: 'non l\'ho annotato per Mahahual; vale la stagione secca consigliata per la zona, da novembre ad aprile.',
-    costi: "Le spese di Mahahual non me le sono segnate. Indicativamente: budget basso circa 50-70 € al giorno a persona (hotel semplice sul lungomare, tacos di pesce, snorkeling dalla riva); medio 100-150 € (hotel di fascia media, uscita in barca sulla barriera, cene sul malecón); alto da 220 € in su (hotel di charme sulla spiaggia, Banco Chinchorro o immersioni). Chacchoben 155 MXN e Balamkú 145 MXN per gli stranieri (2026). Il Visitax del Quintana Roo costa 20,99 dollari a persona.",
+    costi: "Le spese di Mahahual non me le sono segnate. Indicativamente: budget basso circa 50-70 € al giorno a persona (hotel semplice sul lungomare, tacos di pesce, snorkeling dalla riva); medio 100-150 € (hotel di fascia media, uscita in barca sulla barriera, cene sul malecón); alto da 220 € in su (hotel di charme sulla spiaggia, Banco Chinchorro o immersioni). Chacchoben 155 MXN e Balamkú 145 MXN per gli stranieri (2026). Il Visitax del Quintana Roo costa circa 285-295 pesos a persona (2,5 UMA nel 2026).",
     erroriDaEvitare: [
       'Il giorno dell\'arrivo ha ritmi serrati: se si sgarra sugli orari delle tappe precedenti (in particolare Balam Ku) salta il resto della giornata',
     ],
@@ -2094,7 +2094,7 @@ export const destinazioniMessico: Destinazione[] = [
       },
       {
         "domanda": "Che cos'è il Visitax?",
-        "risposta": "È la tassa per i turisti del Quintana Roo: 20,99 dollari a persona, da pagare solo online (Viaggiare Sicuri, maggio 2026)."
+        "risposta": "È la tassa per i turisti del Quintana Roo: circa 285-295 pesos a persona (2,5 UMA nel 2026), da pagare solo online (fonte: visitax.gob.mx; i siti che chiedono 30-40 dollari non sono ufficiali)."
       }
     ],
     esperienzeSlugs: [],
@@ -2116,7 +2116,7 @@ export const destinazioniMessico: Destinazione[] = [
     cosaVedere: ['Punta Mosquito', 'Il centro dell\'isola, senza auto'],
     cosaFare: [
       'Escursione con lo squalo balena (vedi la scheda esperienza dedicata)',
-      'Bioluminescenza a Punta Mosquito: in autonomia con un «carrito» (taxi locale/golf cart) fino al punto; a piedi (sconsigliato: circa un\'ora di cammino per direzione, quasi tutta al buio); in kayak con guida (500 MXN a persona per gruppi sopra le 8 persone, 400 MXN sotto le 8) o con un tour organizzato in barca. Si vede meglio da aprile a novembre e dipende da fasi lunari e meteo: conviene chiedere sul posto il giorno stesso.',
+      'Bioluminescenza a Punta Mosquito: in autonomia con un «carrito» (taxi locale/golf cart) fino al punto; a piedi (sconsigliato: circa un\'ora di cammino per direzione, quasi tutta al buio); in kayak con guida (500 MXN a persona per gruppi sopra le 8 persone, 400 MXN sotto le 8) o con un tour organizzato in barca. Si vede meglio da maggio a settembre, soprattutto tra giugno e agosto e dipende da fasi lunari e meteo: conviene chiedere sul posto il giorno stesso.',
       'Tour delle 3 Islas (Isla Pájaros, cenote di Yalahau, Isla Pasión o Punta Mosquito): giro condiviso in barca di circa 3 ore, 750-900 MXN a persona secondo l\'operatore (alcuni includono il transfer dall\'hotel per circa 1.100 MXN); l\'ingresso al cenote Yalahau si paga a parte, circa 200 MXN. Si vedono fenicotteri, delfini e diverse specie di uccelli.',
       'Cabo Catoche (nel mio viaggio non l\'abbiamo fatta, ma è fra le escursioni più proposte sull\'isola): la punta più a nord dello Yucatán, dove si incontrano Golfo del Messico e Mar dei Caraibi. Tour condiviso in barca dalla mattina al tardo pomeriggio, con snorkeling su una barriera corallina bassa (circa 2 metri: tartarughe, polpi, aragoste e a volte squali nutrice, innocui), pesca e ceviche fresco preparato sul momento. Indicativamente 80-100$ a persona; conviene confrontare più operatori prima di prenotare.',
       'Passeggiata a cavallo sulla spiaggia: 850 MXN a persona per un\'ora e mezza',
@@ -2129,7 +2129,7 @@ export const destinazioniMessico: Destinazione[] = [
     usciteSerali:
       'Al tramonto il Café del Mar è il posto giusto per un drink con vista. La sera: Hot Corner per pachangueo e musica dal vivo, La Combi fra musica live e DJ set, Bikini Bottom per un DJ set in spiaggia, Tribe Hostel per musica live, Chobys se si vuole vedere ancora il tramonto più tardi.',
     comeSpostarsi: 'Isola senza auto: a piedi o con i "carritos" (taxi locali/golf cart).',
-    periodoMigliore: 'La bioluminescenza si vede meglio da aprile a novembre, e dipende da fasi lunari e meteo.',
+    periodoMigliore: 'La bioluminescenza si vede meglio da maggio a settembre, soprattutto tra giugno e agosto, e dipende da fasi lunari e meteo.',
     erroriDaEvitare: [
       'Partire per la bioluminescenza serale senza molto repellente: a Punta Mosquito le zanzare non danno tregua',
       'Andare a piedi a vedere la bioluminescenza: è quasi un\'ora di cammino al buio per direzione, meglio un carrito, un kayak o un tour in barca',
@@ -2176,7 +2176,7 @@ export const destinazioniMessico: Destinazione[] = [
         "nome": "Bioluminescenza a Punta Mosquito",
         "testo": "Il plancton luminescente illumina l'acqua di notte. Ci si va in autonomia con un «carrito» fino al punto, in kayak con guida o con un tour in barca.",
         "come": "Chiedere sul posto il giorno stesso: dipende da fasi lunari e meteo.",
-        "quando": "Sera, meglio nelle notti senza luna; si vede meglio da aprile a novembre.",
+        "quando": "Sera, meglio nelle notti senza luna; si vede meglio da maggio a settembre, soprattutto tra giugno e agosto.",
         "tempo": "2 ore",
         "costo": "Kayak con guida 500 MXN a persona per gruppi sopra le 8 persone, 400 MXN sotto le 8.",
         "lat": 21.54307,
@@ -2332,7 +2332,7 @@ export const destinazioniMessico: Destinazione[] = [
       },
       {
         "domanda": "Quando si vede la bioluminescenza?",
-        "risposta": "Si vede meglio da aprile a novembre, nelle notti senza luna; dipende da fasi lunari e meteo, quindi conviene chiedere sul posto il giorno stesso."
+        "risposta": "Si vede meglio da maggio a settembre, soprattutto tra giugno e agosto, nelle notti senza luna; dipende da fasi lunari e meteo, quindi conviene chiedere sul posto il giorno stesso."
       }
     ],
     esperienzeSlugs: ['squalo-balena-holbox', 'bioluminescenza-holbox', 'tour-3-islas-holbox', 'cabo-catoche'],
@@ -2703,8 +2703,8 @@ export const destinazioniMessico: Destinazione[] = [
         "nome": "Misol-Ha e Agua Azul",
         "testo": "Due cascate famose a sud di Palenque, sulla strada per Ocosingo, la Federale 199: Misol-Ha è un salto unico in una grande pozza, Agua Azul una serie di vasche d'acqua azzurra, che nella stagione delle piogge perde il colore, a circa 60 km più una deviazione.",
         "come": "Solo con un tour organizzato dal paese, e solo se gli avvisi ufficiali lo permettono al momento.",
-        "lat": 17.2557,
-        "lng": -92.11595,
+        "lat": 17.39095,
+        "lng": -91.99869,
         "consiglio": "Il Foreign Office britannico sconsiglia i viaggi non essenziali sulla 199 tra Rancho Nuevo e il bivio di Chancalá, appena fuori Palenque, per blocchi illegali, proteste e rischio di sequestro. Le quote d'ingresso sono gestite dalle comunità: non verificate."
       },
       {

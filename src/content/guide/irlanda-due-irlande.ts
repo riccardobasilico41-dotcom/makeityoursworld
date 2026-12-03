@@ -70,7 +70,7 @@ export const guidaIrlandaDueIrlande: Guida = {
         { da: 'Trinity College', a: 'Kilmainham Gaol', km: 5, minuti: 11, mezzo: 'bus, tram o taxi', nelMioViaggio: 'mezz’ora a piedi' },
       ],
       luoghi: [
-        { nome: 'Trinity College e Book of Kells', indirizzo: 'College Green, Dublin 2', orari: 'Lun-gio 8:30-18:30, ven-sab 8:30-19, dom 9-18:30. Chiuso dal 2 al 5 dicembre 2026', biglietto: 'Book of Kells Experience da circa 25 €, a fascia oraria; il prezzo cambia con il giorno', web: 'visittrinity.ie', gps: [53.34371, -6.25443], nota: "Biglietti solo su visittrinity.ie: il sito stesso segnala un sito falso che lo imita. La Long Room è in restauro e quasi tutti i libri sono stati tolti. Nella sala del manoscritto niente foto.", fonti: ['trinity', 'osm'] },
+        { nome: 'Trinity College e Book of Kells', indirizzo: 'College Green, Dublin 2', orari: 'Lun-gio 8:30-18:30, ven-sab 8:30-19, dom 9-18:30. Chiuso dal 2 al 5 dicembre 2026', biglietto: 'Da 19 € il percorso Book of Kells e Old Library, da 21,50 € la Book of Kells Experience; a fascia oraria, il prezzo cambia con il giorno e l\'orario', web: 'visittrinity.ie', gps: [53.34371, -6.25443], nota: "Biglietti solo su visittrinity.ie: il sito stesso segnala un sito falso che lo imita. La Long Room è in restauro e quasi tutti i libri sono stati tolti. Nella sala del manoscritto niente foto.", fonti: ['trinity', 'osm'] },
         { nome: 'Kilmainham Gaol', indirizzo: 'Inchicore Road, Kilmainham, Dublin 8', orari: 'Aprile-settembre 10:30-17:45, ottobre-marzo 10:30-17:15; chiuso dal 24 al 27 dicembre', biglietto: '8 €, solo con visita guidata prenotata', web: 'kilmainhamgaolmuseum.ie', gps: [53.34169, -6.30957], nota: "I biglietti si comprano solo sul sito ufficiale e d'estate finiscono giorni prima: è la visita da fissare per prima. Sito OPW: vale la Heritage Card.", fonti: ['kilmainham', 'osm'] },
         { nome: "National Museum of Ireland, Archeologia", indirizzo: 'Kildare Street, Dublin 2', orari: 'Mar-sab 10-17, dom e lun 13-17', biglietto: 'Gratuito', web: 'museum.ie', gps: [53.34024, -6.25496], nota: "L'oro dell'età del bronzo e i corpi delle torbiere, a cinque minuti dal Trinity.", fonti: ['museum', 'osm'] },
         { nome: "Ha'penny Bridge", indirizzo: 'Sul Liffey, tra Temple Bar e Liffey Street', biglietto: 'Gratuito', gps: [53.34633, -6.26313], fonti: ['osm'] },
@@ -442,7 +442,7 @@ export const guidaIrlandaDueIrlande: Guida = {
       { voce: 'Pullman aeroporto-centro', costo: 'circa 8-10 € a tratta' },
       { voce: 'Auto a noleggio, 10 giorni, con copertura per il nord', nota: 'più carburante, circa 1.500 km' },
       { voce: 'Traghetto Tarbert-Killimer', nota: 'tariffa auto sul sito' },
-      { voce: 'Book of Kells', costo: 'da circa 25 €' },
+      { voce: 'Book of Kells', costo: 'da 19 €', nota: 'con la Old Library; la Experience da 21,50 €' },
       { voce: 'Kilmainham Gaol', costo: '8 €' },
       { voce: 'Glendalough, Kilkenny Castle, Cashel, Charles Fort', costo: '5 + 8 + 8 + 5 €', nota: 'oppure Heritage Card 40 €' },
       { voce: 'Muckross House', costo: '9 €' },
@@ -509,7 +509,6 @@ export const guidaIrlandaDueIrlande: Guida = {
     { titolo: 'Belfast', path: '/destinazioni/irlanda-del-nord/belfast' },
   ],
   nonVerificato: [
-    'Prezzo esatto del Book of Kells: le pagine ufficiali danno «da 25 €», la scheda del sito «da 19 €» per il biglietto base',
     'Prezzo di Kylemore Abbey (il sito ufficiale non risponde ai controlli automatici)',
     'Tariffa auto e orari del traghetto Tarbert-Killimer (pubblicati mese per mese)',
     'Prezzi del noleggio auto e del supplemento per il Regno Unito',

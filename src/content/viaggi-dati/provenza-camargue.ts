@@ -25,7 +25,7 @@ export const provenzaCamargueMeta: TripMeta = {
   puntiForti: [
     'Il Pont du Gard, con il bagno nel fiume sotto le arcate romane',
     'I fenicotteri e i cavalli bianchi della Camargue',
-    'Le Gole del Verdon, il canyon più profondo d\'Europa',
+    'Le Gole del Verdon, uno dei canyon più profondi d\'Europa',
   ],
   criticita: [
     'La lavanda ha una finestra di fioritura breve e diversa per altopiano',

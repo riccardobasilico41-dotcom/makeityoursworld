@@ -419,7 +419,7 @@ export const guidaGiavaBaliGili: Guida = {
       { voce: 'Alloggi', nota: 'economici a Giava e attorno ai vulcani, nella media a Bali e alle Gili' },
       { voce: 'Pasti', nota: 'pochi euro a piatto nei warung, di più nei locali turistici di Bali' },
     ],
-    nota: 'I prezzi «indicativi» sono quelli annotati nel viaggio: controllali prima di pagare. Il viaggio indica un cambio di 17.000-18.000 IDR per euro; a dicembre 2026 è più alto.',
+    nota: 'I prezzi «indicativi» sono quelli annotati nel viaggio: controllali prima di pagare.',
     cambio: id.budget.cambio,
     cambioFonti: id.budget.cambioFonti,
   },

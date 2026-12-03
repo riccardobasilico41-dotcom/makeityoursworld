@@ -30,7 +30,7 @@ export const destinazioniBrasile: Destinazione[] = [
     comeArrivare: "From Galeão international airport (GIG), about 20 km from the Zona Sul, Copacabana and Ipanema are 40-60 minutes away, longer at rush hour. Taxis from the official cooperatives are paid at the arrivals desk at a fixed municipal fare, about R$122-126 to Copacabana, Ipanema and Leblon (R$145-150 in the evening, at night and on holidays); Uber and 99 cost about R$60-100 from the pick-up area shown in the app. Never accept rides from people who approach you in arrivals. Domestic flights also land at Santos Dumont, downtown.",
     comeSpostarsi: 'Metro between the south zone and downtown, official taxis and apps; on foot only by day in busy areas.',
     periodoMigliore: 'May-October, mild dry winter; December-March hot and rainy.',
-    costi: "Low budget about €50-70 a day per person (pousada or hostel, pay-by-weight restaurants, metro); mid-range €120-180 (hotel in Ipanema or Copacabana, restaurants, Christ and Sugarloaf, app rides); high from €300 (seafront hotel, churrascarias and fine restaurants, private guide). Christ the Redeemer R$87 with the van from the Paineiras visitor centre (R$132 from Copacabana or Largo do Machado), R$139 with the cog train from Cosme Velho; Sugarloaf R$205 full ticket; Botanical Garden R$80 for foreigners (2026).",
+    costi: "Low budget about €50-70 a day per person (pousada or hostel, pay-by-weight restaurants, metro); mid-range €120-180 (hotel in Ipanema or Copacabana, restaurants, Christ and Sugarloaf, app rides); high from €300 (seafront hotel, churrascarias and fine restaurants, private guide). Christ the Redeemer R$87 with the van from the Paineiras visitor centre (R$132 from Copacabana or Largo do Machado), R$134 with the cog train from Cosme Velho; Sugarloaf R$205 full ticket; Botanical Garden R$80 for foreigners (2026).",
     erroriDaEvitare: [
       'Holding your phone in your hand on the street or leaving it on your beach towel',
       'Walking in deserted areas in the evening instead of using an app',
@@ -45,7 +45,7 @@ export const destinazioniBrasile: Destinazione[] = [
         "come": "By the rack railway from Cosme Velho or by the official vans from Paineiras. The ticket is bought online choosing day and time.",
         "quando": "First run of the morning, before clouds and crowds. At midday the statue is often in cloud.",
         "tempo": "3-4 hours including the ride up, the visit and the way down",
-        "costo": "Cog train from Cosme Velho R$139, about €24, for adults of any nationality, R$112 for children aged 7-11; official vans from Paineiras about R$87, about €15 (2026)",
+        "costo": "Cog train from Cosme Velho R$134, about €22, for adults of any nationality, R$107 for children aged 7-11; official vans from Paineiras about R$87, about €15 (2026)",
         "lat": -22.95194,
         "lng": -43.21056,
         "url": "https://www.tremdocorcovado.rio/",
@@ -302,7 +302,7 @@ export const destinazioniBrasile: Destinazione[] = [
       },
       {
         "domanda": "Christ the Redeemer: cog train or van?",
-        "risposta": "The cog train from Cosme Velho (R$139) runs through the Tijuca forest; the official vans from Paineiras cost less (about R$87). Both are booked online with a date and time."
+        "risposta": "The cog train from Cosme Velho (R$134) runs through the Tijuca forest; the official vans from Paineiras cost less (about R$87). Both are booked online with a date and time."
       },
       {
         "domanda": "What time should you go up Sugarloaf?",
@@ -601,7 +601,7 @@ export const destinazioniBrasile: Destinazione[] = [
     comeArrivare: "Foz do Iguaçu airport (IGU) has flights from São Paulo, Rio and the other big cities, almost always with a connection if you are coming from Rio. It is on the road to the park: the city is 20-30 minutes away by taxi or app, the entrance to the falls about 10 minutes; city bus 120 links the centre, the airport and the park. On the Argentine side there is Puerto Iguazú airport (IGR), with flights from Buenos Aires. You cross the border between the two cities by taxi, bus or transfer, with your passport.",
     comeSpostarsi: 'City buses and taxis to the Brazilian park; taxi or transfer to cross the border.',
     periodoMigliore: 'all year; more water between December and March, less heat between April and September.',
-    costi: "Low budget about €40-60 a day (hostel or pousada, bus 120, pay-by-weight restaurants); mid-range €90-140 (hotel in Foz, the falls from both sides, Parque das Aves); high from €250 (hotel inside the park, Macuco Safari, helicopter flights). Brazilian park 134 R$ for foreigners (from 19 December 2025); Argentine park 60,000 pesos for non-resident foreigners (about 40 dollars, from 1 June 2026); Parque das Aves 110 R$; Itaipu Panorâmica 63 R$; inflatable boat 450-550 R$.",
+    costi: "Low budget about €40-60 a day (hostel or pousada, bus 120, pay-by-weight restaurants); mid-range €90-140 (hotel in Foz, the falls from both sides, Parque das Aves); high from €250 (hotel inside the park, Macuco Safari, helicopter flights). Brazilian park 134 R$ for foreigners (from 19 December 2025); Argentine park 60,000 pesos for non-resident foreigners (about 40 dollars, from 1 June 2026); Parque das Aves 120 R$; Itaipu Panorâmica 63 R$; inflatable boat 450-550 R$.",
     erroriDaEvitare: [
       'Seeing only one side',
       'Forgetting your passport for the Argentine border',
@@ -652,7 +652,7 @@ export const destinazioniBrasile: Destinazione[] = [
         "come": "Right opposite the entrance of the Brazilian side.",
         "quando": "After the falls, in the afternoon.",
         "tempo": "1-2 hours",
-        "costo": "110 R$ full-price ticket (about €18), the same for Brazilians and foreigners, price valid until 30 November 2026",
+        "costo": "120 R$ full-price ticket (about €20), the same for Brazilians and foreigners, price valid until 30 June 2027",
         "orari": "Daily 8.30am-4.30pm",
         "url": "https://www.parquedasaves.com.br/",
         "lat": -25.61509,
@@ -1852,7 +1852,7 @@ export const destinazioniBrasile: Destinazione[] = [
     comeArrivare: "Manaus can only be reached by plane or boat. Direct flights come from São Paulo, Brasília and other Brazilian cities, and there is a flight from Cuiabá for those coming from the Pantanal. Eduardo Gomes airport is north-west of the centre, reachable by taxi or app. Lodges send a boat transfer, or car plus boat, from the city port.",
     comeSpostarsi: 'Lodge transfers by boat; to Tabatinga flight (about 1h30), fast boat (30-36 hours) or slow boat (6-7 days).',
     periodoMigliore: 'all year: high water April-July, low water September-December.',
-    costi: "Teatro Amazonas 20 R$ (about 3.50 €), Palacete Provincial free. Lodges with full board, guide and activities from about 800-1,500 R$ per person per night (about 140-260 €), over 2,500 R$ (about 430 €) at the top end. Fast boat to Tabatinga around 1,000 R$ (about 170 €). In the city the budget depends on the hotel; at the lodge almost everything is included.",
+    costi: "Teatro Amazonas 20 R$ (about 3.50 €), Palacete Provincial free. Lodges with full board, guide and activities from about 800-1,500 R$ per person per night (about 140-260 €), over 2,500 R$ (about 430 €) at the top end. Fast boat to Tabatinga around 1,000 R$ (about 165 €), but the UK Foreign Office advises against all but essential travel on the river west of Codajás. In the city the budget depends on the hotel; at the lodge almost everything is included.",
     erroriDaEvitare: [
       'Forgetting the exit stamps at the Polícia Federal in Tabatinga',
       'Leaving without the yellow fever vaccine',
@@ -1903,11 +1903,11 @@ export const destinazioniBrasile: Destinazione[] = [
       },
       {
         "nome": "To Tabatinga and the triple border",
-        "testo": "From Manaus you can go up the Amazon River to Tabatinga, on the border with Colombia and Peru, and continue to Leticia or Iquitos.",
+        "testo": "From Manaus you can go up the Amazon River to Tabatinga, on the border with Colombia and Peru, and continue to Leticia or Iquitos. The UK Foreign Office advises against all but essential travel on the river west of Codajás, which the boats go through: flying is the better choice.",
         "come": "By air, or by fast or slow boat: the slow boat takes several days.",
         "quando": "All year; boat schedules change often.",
         "tempo": "From one day to several days, depending on the means",
-        "costo": "Fast boat Manaus-Tabatinga around 1,000 R$ (about 170 €), with one departure a day in April 2026; from Santa Rosa to Iquitos fast boat roughly 150-200 soles.",
+        "costo": "Fast boat Manaus-Tabatinga around 1,000 R$ (about 165 €), with one departure a day in April 2026; from Santa Rosa to Iquitos fast boat roughly 150-200 soles.",
         "lat": -4.2247,
         "lng": -69.9362,
         "consiglio": "Before crossing into Colombia or Peru, check the formalities for leaving Brazil."
@@ -2111,7 +2111,7 @@ export const destinazioniBrasile: Destinazione[] = [
       },
       {
         "domanda": "How do you get from Manaus to Tabatinga?",
-        "risposta": "By plane in about an hour and a half, by fast boat in 30-36 hours (around 1,000 R$) or by slow boat, with a hammock on deck, in 6-7 days. In Tabatinga you get the exit stamp at the Polícia Federal."
+        "risposta": "By plane in about an hour and a half, by fast boat in 30-36 hours (around 1,000 R$) or by slow boat, with a hammock on deck, in 6-7 days. The UK Foreign Office advises against the river west of Codajás because of crime, so flying is the safer choice. In Tabatinga you get the exit stamp at the Polícia Federal."
       },
       {
         "domanda": "Do you need the yellow fever vaccine?",

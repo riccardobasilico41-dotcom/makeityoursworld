@@ -79,7 +79,7 @@ export const budapestWeekendMeta: TripMeta = {
       pernottamento: 'Budapest',
       statoPernottamento: 'da-confermare',
       intensita: 'leggero',
-      costiNoti: 'ingresso alle terme indicativamente 20-30 €, telo e ciabatte a noleggio se non portati da casa',
+      costiNoti: 'ingresso a Széchenyi 13.200-15.800 HUF (circa 36-43 €, 2026), telo e ciabatte a noleggio se non portati da casa',
       destinazioneSlug: 'budapest',
       immagine: '/images/viaggi/budapest-weekend/giorno-03-szechenyi.jpg',
       imageAlt: 'La facciata gialla e la cupola delle Terme di Széchenyi viste dalla vasca esterna, al tramonto',
@@ -95,7 +95,7 @@ export const budapestWeekendMeta: TripMeta = {
     },
   ],
   budget: [
-    { etichetta: 'Terme', valore: 'circa 20-30 € a persona a ingresso, telo e ciabatte spesso a noleggio' },
+    { etichetta: 'Terme', valore: 'Széchenyi circa 36-43 € a persona (13.200-15.800 HUF, 2026), terme minori meno, telo e ciabatte spesso a noleggio' },
     { etichetta: 'Parlamento', valore: 'tour guidato a pagamento, da prenotare online con anticipo' },
     { etichetta: 'Crociera sul Danubio', valore: 'circa 15-25 € a persona per il giro panoramico base' },
     { etichetta: 'Alloggio', valore: 'fascia medio-bassa tra le capitali europee, in crescita negli ultimi anni' },

@@ -72,6 +72,8 @@ import { consiglioMessicoOCostaRica } from './messico-o-costa-rica'
 import { consiglioPeruOBolivia } from './peru-o-bolivia'
 import { consiglioPortogalloOSpagnaNord } from './portogallo-o-spagna-del-nord'
 import { consiglioSriLankaOMaldive } from './sri-lanka-o-maldive'
+import { consiglioBerninaExpress } from './bernina-express-tirano-st-moritz'
+import { consiglioDomodossolaBerna } from './domodossola-berna-in-treno'
 
 /** Registro degli articoli «Consigli» (generato da tools/indice-consigli.mjs). */
 export const CONSIGLI: Consiglio[] = [
@@ -148,4 +150,6 @@ export const CONSIGLI: Consiglio[] = [
   consiglioPeruOBolivia,
   consiglioPortogalloOSpagnaNord,
   consiglioSriLankaOMaldive,
+  consiglioBerninaExpress,
+  consiglioDomodossolaBerna,
 ]

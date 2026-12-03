@@ -458,7 +458,7 @@ export const guidaSardegnaDueAnime: Guida = {
       righe: [
         { voce: 'Il principio', valore: 'Molte spiagge famose hanno accesso contingentato, con prenotazione online, tetto giornaliero e spesso un ticket. In alta stagione i posti finiscono giorni prima. Elenco e importi cambiano ogni anno.', fonti: ['greenme-spiagge', 'blualghero-spiagge'] },
         { voce: 'Cala Goloritzé', valore: 'Prenotazione su Heart of Sardinia, contributo intorno ai 7 € con parcheggio (2025). Tetto riportato: 250 persone in contemporanea.', fonti: ['greenme-spiagge', 'blualghero-spiagge'] },
-        { voce: 'La Pelosa (Stintino, fuori percorso)', valore: 'Nel 2026 prenotazione obbligatoria dal 15 maggio al 15 ottobre, 1.500 posti al giorno, 3,50 € a persona, gratis sotto i 12 anni, su spiaggialapelosa.it.', fonti: ['pelosa'] },
+        { voce: 'La Pelosa (Stintino, fuori percorso)', valore: 'Nel 2026 prenotazione obbligatoria dal 15 maggio al 15 ottobre, 1.500 posti al giorno, 3,50 € a persona, gratis sotto i 12 anni, su spiaggialapelosa.it. Sotto l\'asciugamano è obbligatorio il tappetino.', fonti: ['pelosa'] },
         { voce: 'Cala Coticcio', valore: 'Via terra solo con guide autorizzate dal Parco della Maddalena, a numero limitato.', fonti: ['greenme-spiagge'] },
         { voce: 'Cala Brandinchi, Lu Impostu, Tuerredda', valore: 'Contingentate in alta stagione, con prenotazione e parcheggio a pagamento: controlla sul sito del Comune l\'anno in cui vai.', fonti: ['greenme-spiagge'] },
         { voce: 'Sabbia, sassi, conchiglie', valore: 'Prenderli è vietato dalla legge regionale sul turismo (16/2017): multa da 500 a 3.000 euro, con controlli in porti e aeroporti. La fa il Corpo forestale.', fonti: ['sabbia'] },
@@ -577,7 +577,7 @@ export const guidaSardegnaDueAnime: Guida = {
     },
     {
       gruppo: 'Mare',
-      voci: ['Scarpette da scoglio', 'Maschera', 'Ombrellone leggero per la Costa Verde', 'Tappetino da mettere sotto l\'asciugamano (l\'articolo lo indica come obbligatorio alla Pelosa)', 'Crema solare', 'Una maglia per la Grotta del Bue Marino'],
+      voci: ['Scarpette da scoglio', 'Maschera', 'Ombrellone leggero per la Costa Verde', 'Tappetino da mettere sotto l\'asciugamano (obbligatorio alla Pelosa)', 'Crema solare', 'Una maglia per la Grotta del Bue Marino'],
     },
     {
       gruppo: 'Salute',

@@ -43,7 +43,7 @@ export const guidaSumatraMentawai: Guida = {
   intro: [
     "Alle Mentawai ci sono andato con Mentawai Tribe, un operatore di Padang che lavora con guide mentawai di Siberut. Abbiamo vissuto qualche giorno nella giungla con una famiglia, nella loro casa. Sono posti pazzeschi, ma non per tutti: fango ovunque, insetti, niente elettricità, si dorme su una stuoia.",
     "Questo itinerario mette la giungla in mezzo a due parti più tranquille: l'altopiano dei Minangkabau intorno a Bukittinggi all'inizio, il mare di Sipora alla fine. Le parti su Sumatra e su Sipora non vengono dal mio viaggio ma da una ricerca fatta a novembre 2026: sono scritte in forma impersonale, e i prezzi vanno presi come indicativi.",
-    "Il punto delicato è il traghetto. Ho ricontrollato il 2 dicembre 2026 l'orario ufficiale del Mentawai Fast, in vigore dall'11 aprile 2026: la corsa diretta per Siberut c'è solo il giovedì e quella da Tuapejat per Padang il mercoledì, il venerdì e la domenica. Con i giorni del viaggio così come sono scritti non tornano tutte e due: nella pagina sul traghetto trovi come spostarli.",
+    "Il punto delicato è il traghetto. Ho ricontrollato il 2 dicembre 2026 l'orario ufficiale del Mentawai Fast, in vigore dall'11 aprile 2026: la corsa diretta per Siberut c'è solo il giovedì e quella da Tuapejat per Padang il mercoledì, il venerdì e la domenica. Per questo il viaggio parte per Siberut di giovedì, il giorno 6, e torna da Tuapejat il mercoledì dopo, il giorno 12: si atterra a Padang di sabato e si riparte il venerdì della settimana seguente.",
   ],
   cosaInPiu: [
     'Una scheda per ogni giorno con distanze, tempi, coordinate GPS e un QR verso la pagina del sito',
@@ -58,10 +58,10 @@ export const guidaSumatraMentawai: Guida = {
     { nome: 'Bukittinggi', gps: [-0.3052, 100.36955], giorno: 'G1-G4', etichetta: 'sopra' },
     { nome: 'Valle di Harau', gps: [-0.1007, 100.67081], giorno: 'G2', etichetta: 'destra' },
     { nome: 'Lago Maninjau', gps: [-0.26303, 100.24265], giorno: 'G3', etichetta: 'sinistra' },
-    { nome: 'Padang', gps: [-0.96542, 100.35232], giorno: 'G5 · G13-G14', etichetta: 'destra' },
+    { nome: 'Padang', gps: [-0.96542, 100.35232], giorno: 'G5 · G12-G14', etichetta: 'destra' },
     { nome: 'Muara Siberut', gps: [-1.5968, 99.2138], giorno: 'G6 · G9', etichetta: 'destra' },
     { nome: 'Giungla di Siberut', gps: [-1.36667, 98.93333], giorno: 'G6-G9', etichetta: 'sinistra' },
-    { nome: 'Sipora · Tuapejat', gps: [-2.0308, 99.5867], giorno: 'G9-G13', etichetta: 'sinistra' },
+    { nome: 'Sipora · Tuapejat', gps: [-2.0308, 99.5867], giorno: 'G9-G12', etichetta: 'sinistra' },
     { nome: 'Katiet · HTs', gps: [-2.37567, 99.85954], giorno: 'G11', etichetta: 'sotto' },
   ],
   giorni: [
@@ -120,7 +120,7 @@ export const guidaSumatraMentawai: Guida = {
           indirizzo: 'Harau, Lima Puluh Kota, Sumatra Occidentale',
           gps: [-0.1007, 100.67081],
           biglietto: 'Circa 10.000-20.000 IDR a persona, cifre diverse da zona a zona (indicativo)',
-          nota: 'Nei fine settimana e nelle feste indonesiane la valle si riempie di gite locali: meglio un giorno feriale.',
+          nota: 'Nei fine settimana e nelle feste indonesiane la valle si riempie di gite locali. Con questo calendario il giorno 2 cade di domenica: conviene scambiarlo con il giorno 4, che è un martedì.',
           fonti: ['osm'],
         },
         {
@@ -343,25 +343,12 @@ export const guidaSumatraMentawai: Guida = {
     },
     {
       numero: 12,
-      titolo: 'Sipora, giorno lento o di riserva',
+      titolo: 'Sipora, ultima mattina e traghetto per Padang',
       paginaSito: '/destinazioni/indonesia/mentawai',
       racconto:
-        "Un giorno tenuto libero apposta. Se il mare è buono si surfa ancora o si cerca un'altra spiaggia; se il meteo ha fatto saltare una barca nei giorni prima, si recupera qui. È anche il giorno per preparare il rientro: si conferma il traghetto per Padang, si contano i contanti per pagare l'alloggio, si prepara la sacca stagna. Sulla spiaggia di Pantai Jati, a Sipora, è in vendita il progetto «The Sound of Love Mentawai» dello chef Max Mariola: ville in costruzione con un'area ristorante, cantiere annunciato da novembre 2026. Non è un posto dove mangiare oggi.",
-      tratte: [],
-      senzaStrada: 'Nessuno spostamento previsto.',
-      luoghi: [],
-      mangiare: [],
-      dormire: 'Sipora, ultima notte.',
-      nota: 'Se la corsa di domani risulta cancellata, il giorno di margine a Padang diventa il giorno del traghetto: per questo non va mai tolto.',
-    },
-    {
-      numero: 13,
-      titolo: 'Traghetto veloce da Tuapejat a Padang',
-      paginaSito: '/destinazioni/indonesia/mentawai',
-      racconto:
-        "La mattina resta libera per un ultimo bagno, ma al porto si arriva con anticipo: l'imbarco a volte è disordinato e le tavole pagano un supplemento a parte. Nelle feste indonesiane, come il Lebaran, le corse si riempiono e il biglietto va preso molto prima. A bordo fa freddo per l'aria condizionata. Arrivati a Padang si va dritti in hotel, meglio vicino alla città vecchia, comoda sia per il porto sia per la serata del giorno dopo.",
+        "Con questo calendario il giorno 12 è un mercoledì, uno dei tre giorni in cui il Mentawai Fast parte da Tuapejat per Padang. La mattina resta libera: se il mare è buono si surfa ancora o si fa un ultimo bagno. Sulla spiaggia di Pantai Jati, a Sipora, è in vendita il progetto «The Sound of Love Mentawai» dello chef Max Mariola: ville in costruzione con un'area ristorante, cantiere annunciato da novembre 2026. Non è un posto dove mangiare oggi. Prima di partire si paga l'alloggio in contanti. Al porto si arriva con anticipo: l'imbarco a volte è disordinato e le tavole pagano un supplemento a parte. Nelle feste indonesiane, come il Lebaran, le corse si riempiono e il biglietto va preso molto prima. A bordo fa freddo per l'aria condizionata. Arrivati a Padang si va dritti in hotel, meglio vicino alla città vecchia.",
       tratte: [
-        { da: 'Tuapejat', a: 'Padang, porto Batang Arau', km: 146, minuti: 210, mezzo: 'traghetto veloce Mentawai Fast (linea d\'aria)', nelMioViaggio: 'orario ufficiale 15:00-18:30, mercoledì, venerdì e domenica' },
+        { da: 'Tuapejat', a: 'Padang, porto Batang Arau', km: 146, minuti: 210, mezzo: 'traghetto veloce Mentawai Fast (linea d\'aria)', nelMioViaggio: 'orario ufficiale del mercoledì 15:00-18:30' },
       ],
       luoghi: [
         {
@@ -375,17 +362,17 @@ export const guidaSumatraMentawai: Guida = {
       ],
       mangiare: [],
       dormire: 'Padang, vicino alla città vecchia.',
+      nota: "L'orario della corsa va riconfermato la sera prima con l'alloggio o con la biglietteria.",
       costiNoti: ['Traghetto: circa 300.000-400.000 IDR, più il supplemento per le tavole (indicativo)'],
     },
     {
-      numero: 14,
-      titolo: 'Giorno di margine a Padang e partenza',
+      numero: 13,
+      titolo: 'Giorno di margine a Padang',
       paginaSito: '/destinazioni/indonesia/sumatra',
       racconto:
-        "Se il traghetto è partito in orario, è un giorno tranquillo a Padang prima del volo; se è stato cancellato, è il giorno che salva il viaggio. Padang si gira in mezza giornata. La città vecchia lungo il Batang Arau ha i vecchi magazzini dell'epoca olandese, e il ponte di Siti Nurbaya è il punto più bello al tramonto. A sud c'è la spiaggia di Air Manis, con la roccia che secondo la leggenda è Malin Kundang, il figlio ingrato trasformato in pietra. È anche l'ultima occasione per un nasi padang fatto bene e per comprare il rendang confezionato.",
+        "Se il traghetto è partito in orario, è un giorno tranquillo a Padang. Padang si gira in mezza giornata. La città vecchia lungo il Batang Arau ha i vecchi magazzini dell'epoca olandese, e il ponte di Siti Nurbaya è il punto più bello al tramonto. A sud c'è la spiaggia di Air Manis, con la roccia che secondo la leggenda è Malin Kundang, il figlio ingrato trasformato in pietra. È anche l'ultima occasione per un nasi padang fatto bene e per comprare il rendang confezionato.",
       tratte: [
         { da: 'Padang, città vecchia', a: 'Batu Malin Kundang (Air Manis)', km: 7, minuti: 13 },
-        { da: 'Padang, città vecchia', a: 'Aeroporto Minangkabau (PDG)', km: 31, minuti: 26, nelMioViaggio: 'tempo variabile con il traffico: partire con largo anticipo' },
       ],
       luoghi: [
         {
@@ -403,6 +390,20 @@ export const guidaSumatraMentawai: Guida = {
         },
       ],
       mangiare: [],
+      dormire: 'Padang.',
+      nota: 'Se la corsa del mercoledì salta, la successiva da Tuapejat è quella del venerdì, che arriva a Padang alle 18:30 del giorno 14: per questo conviene un volo di ritorno che si possa cambiare, e il giorno di margine non va mai tolto.',
+    },
+    {
+      numero: 14,
+      titolo: 'Partenza da Padang',
+      paginaSito: '/destinazioni/indonesia/sumatra',
+      racconto:
+        "Ultima mattina a Padang, poi l'aeroporto Minangkabau, a nord della città. Per l'aeroporto conviene partire con largo anticipo: il traffico in uscita dalla città è imprevedibile.",
+      tratte: [
+        { da: 'Padang, città vecchia', a: 'Aeroporto Minangkabau (PDG)', km: 31, minuti: 26, nelMioViaggio: 'tempo variabile con il traffico: partire con largo anticipo' },
+      ],
+      luoghi: [],
+      mangiare: [],
       dormire: 'Nessun pernottamento.',
     },
   ],
@@ -419,10 +420,10 @@ export const guidaSumatraMentawai: Guida = {
     titolo: 'Il traghetto decide il calendario',
     occhiello: 'La prima decisione',
     regola:
-      "Orario ufficiale in vigore dall'11 aprile 2026. Da Padang per Siberut: diretto il giovedì (07:00-11:00); martedì e sabato via Sikabaluan (07:00, a Siberut alle 13:45). Da Padang per Tuapejat: mercoledì e venerdì alle 07:00 (arrivo 10:30), domenica alle 10:00 (arrivo 13:30). Da Tuapejat per Padang: mercoledì, venerdì e domenica alle 15:00 (arrivo 18:30). Il lunedì non c'è nessuna corsa. Nel viaggio la partenza per Siberut è il giorno 6 e il ritorno da Tuapejat il giorno 13: sono sette giorni dopo, quindi lo stesso giorno della settimana, e con questo orario non c'è un giorno che vada bene per tutti e due.",
+      "Orario ufficiale in vigore dall'11 aprile 2026. Da Padang per Siberut: diretto il giovedì (07:00-11:00); martedì e sabato via Sikabaluan (07:00, a Siberut alle 13:45). Da Padang per Tuapejat: mercoledì e venerdì alle 07:00 (arrivo 10:30), domenica alle 10:00 (arrivo 13:30). Da Tuapejat per Padang: mercoledì, venerdì e domenica alle 15:00 (arrivo 18:30). Il lunedì non c'è nessuna corsa. Nel viaggio la partenza per Siberut è il giorno 6, un giovedì, con la corsa diretta, e il ritorno da Tuapejat il giorno 12, il mercoledì dopo. Il giorno 13 resta di margine a Padang e il volo è il giorno 14, di venerdì.",
     scenari: [
-      { situazione: 'Vuoi il traghetto diretto per Siberut e tenere il giorno di margine', scelta: 'Giorno 6 di giovedì e rientro da Tuapejat il mercoledì dopo (giorno 12): un giorno in meno a Sipora, due giorni a Padang prima del volo' },
-      { situazione: 'Vuoi tutti e quattro i giorni a Sipora', scelta: 'Giorno 6 di giovedì e rientro il venerdì dopo (giorno 14): il volo slitta al giorno 15, che diventa il giorno di margine' },
+      { situazione: 'Segui il viaggio così com\'è', scelta: 'Arrivo a Padang di sabato, giorno 6 di giovedì con la corsa diretta, rientro da Tuapejat il mercoledì dopo (giorno 12), giorno 13 di margine a Padang e volo il venerdì (giorno 14)' },
+      { situazione: 'Vuoi un giorno in più a Sipora', scelta: 'Rientro da Tuapejat il venerdì (diventa il giorno 14): il volo slitta al giorno 15, che diventa il giorno di margine' },
       { situazione: 'Parti per Siberut di martedì o di sabato', scelta: 'Corsa via Sikabaluan, a Siberut alle 13:45: alla uma si arriva tardi. Rientro da Tuapejat il mercoledì o la domenica della settimana dopo' },
       { situazione: 'Fai il pacchetto Siberut + Sipora di Mentawai Tribe', scelta: 'Le date le fissa l\'operatore sui traghetti: chiedile prima di comprare i voli' },
     ],

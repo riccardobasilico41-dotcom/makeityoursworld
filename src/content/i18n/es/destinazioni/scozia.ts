@@ -1321,7 +1321,7 @@ export const destinazioniScozia: Destinazione[] = [
         "nome": "Destilería Talisker",
         "testo": "Fundada en 1830, es según la propia destilería la más antigua en activo de la isla. Está en Carbost, a orillas del Loch Harport.",
         "come": "Con reserva en la web malts.com, recomendable sobre todo en verano. No se admiten niños menores de 8 años.",
-        "quando": "De marzo a octubre 10-17, de noviembre a febrero 10-16:30 (2026). Mantenimiento anual del 11 de octubre al 1 de noviembre de 2026, con algunas experiencias suspendidas.",
+        "quando": "De marzo a octubre 10-17, de noviembre a febrero 10-16:30 (2026). Cerrada el 25 y 26 de diciembre y el 1 y 2 de enero; en invierno puede cerrar sin aviso por el mal tiempo.",
         "tempo": "1 hora",
         "costo": "Visita con cata desde 22 libras (2026)",
         "url": "https://www.malts.com/en-gb/distilleries/talisker",
@@ -2289,7 +2289,7 @@ export const destinazioniScozia: Destinazione[] = [
       'Salir con el depósito a medias en los tramos más aislados',
       'Dormir en autocaravana fuera de las áreas permitidas',
     ],
-    miaEsperienza: 'La hice en julio, y es impresionante. Y el tiempo, como en toda Escocia, es imprevisible. El otoño, con el follaje, también es precioso.',
+    miaEsperienza: 'La hice en julio, y es preciosa. Y el tiempo, como en toda Escocia, es imprevisible. El otoño, con el follaje, también es precioso.',
     // GUIDA-START
     luoghi: [
       {

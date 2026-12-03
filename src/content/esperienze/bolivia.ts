@@ -89,7 +89,7 @@ export const esperienzeBolivia: Esperienza[] = [
     durata: '3 giorni, 2 notti (esiste anche la versione di un giorno sul solo salar)',
     periodo:
       'maggio-ottobre per il salar asciutto e percorribile per intero; gennaio-marzo per l\'effetto specchio, con però diverse tappe inaccessibili',
-    costo: 'indicativamente 150-250$ a persona secondo l\'operatore, più l\'ingresso alla riserva Eduardo Avaroa',
+    costo: 'indicativamente 200-350$ a persona secondo l\'operatore, più l\'ingresso alla riserva Eduardo Avaroa',
     comePrenotare:
       'Tramite le agenzie di Uyuni o di La Paz. L\'agenzia va scelta in base alla manutenzione dei mezzi, non al prezzo: si viaggia su piste isolate a oltre 4.500 metri, dove un guasto serio è un problema difficile da risolvere.',
     cosaPortare:

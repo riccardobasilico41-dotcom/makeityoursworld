@@ -26,8 +26,8 @@ export const esperienzeSvezia: Esperienza[] = [
     durata: 'in inverno la seggiovia resta aperta fino all\'1:00; una visita «mordi e fuggi» dura un\'ora o due, ma si può restare tutta la sera',
     periodo: 'stagione invernale, indicativamente da metà settembre a metà aprile',
     costo:
-      'Solo seggiovia: circa 350-450 SEK a persona (35-40 € circa), biglietto in loco o online. Pacchetto «notte in quota» con guida: pernottamento in camerata con sacco a pelo, colazione, cena, tuta termica, sauna e seggiovia inclusi, circa 2.990 SEK a persona (270-310 € circa), solo il venerdì e su prenotazione.',
-    comePrenotare: 'Il biglietto della seggiovia si compra direttamente allo STF Abisko Turiststation o online sul sito di Visit Abisko/STF; il pacchetto con cena e pernottamento va prenotato con anticipo, perché i posti sono limitati.',
+      'Solo seggiovia: da 260 SEK a persona (circa 23 €). Night Visit con guida, seggiovia e abbigliamento termico: da 1.295 SEK (circa 115 €). Cena in quota: da 2.395 SEK (circa 215 €). Listino STF della stagione 2026-27, al cambio di dicembre 2026; prenotazione online consigliata, i posti della Night Visit sono una quarantina a sera.',
+    comePrenotare: 'Il biglietto della seggiovia si compra direttamente allo STF Abisko Turiststation o online sul sito di Visit Abisko/STF; Night Visit e cena in quota vanno prenotate con anticipo, perché i posti sono limitati.',
     cosaPortare: 'Strati pesanti, anche se il tragitto è breve: in cima, aspettando l\'aurora, si sta fermi all\'aperto anche a lungo. Guanti pesanti e un termos con qualcosa di caldo aiutano.',
     perChiEAdatta: 'Chiunque alloggi ad Abisko, senza difficoltà fisiche: si sale in seggiovia, non a piedi.',
     miaEsperienza:
@@ -99,7 +99,7 @@ export const esperienzeSvezia: Esperienza[] = [
     durata: 'la sola visita richiede un\'ora o due; chi pernotta ha accesso gratuito e illimitato alla struttura di ghiaccio per tutto il soggiorno',
     periodo: 'la versione stagionale di ghiaccio è aperta indicativamente da dicembre ad aprile; la versione permanente ICEHOTEL 365 tutto l\'anno',
     costo:
-      'Ingresso giornaliero (solo visita): circa 349 SEK adulti (31 € circa), 249 SEK studenti/over 65 (22 € circa), 125 SEK bambini 7-15 anni (11 € circa), gratis sotto i 7. Pernottamento in una camera di ghiaccio «cold»: circa 3.995 SEK a notte per 2 persone (350 € circa); una suite d\'artista: circa 4.995 SEK a notte per 2 persone (440 € circa). Chi dorme in una camera fredda ha comunque diritto a un letto in una camera calda per il resto della notte, incluso nel prezzo.',
+      'Ingresso giornaliero (solo visita): 325 SEK adulti (circa 29 €), 225 SEK over 65 (circa 20 €), 39 SEK bambini 4-12 anni (prezzi validi fino a dicembre 2026). Pernottamento in una camera di ghiaccio «cold»: circa 3.995 SEK a notte per 2 persone (350 € circa); una suite d\'artista: circa 4.995 SEK a notte per 2 persone (440 € circa). Chi dorme in una camera fredda ha comunque diritto a un letto in una camera calda per il resto della notte, incluso nel prezzo.',
     comePrenotare: 'Il biglietto d\'ingresso si compra in loco, senza prenotare; il pernottamento invece va prenotato con largo anticipo sul sito ufficiale, soprattutto per Capodanno.',
     cosaPortare: 'Per chi pernotta: il sacco a pelo termico lo fornisce la struttura, ma conviene avere un cambio caldo per la mattina.',
     perChiEAdatta: 'A chi vuole un\'esperienza estrema anche solo per una notte, oppure a chi preferisce una visita guidata e dormire altrove (per esempio a Kiruna, come abbiamo fatto noi).',

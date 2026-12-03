@@ -46,7 +46,7 @@ Chi è in un comprensorio vicino può passare la giornata a **Chamonix**: la sal
 
 La **Vallée Blanche** parte da qui ed è una discesa fuoripista di una ventina di chilometri sui ghiacciai, adatta a sciatori sicuri sulle piste nere e da fare con una guida alpina, che porta corda e attrezzatura e conosce i crepacci. Si scende verso la Mer de Glace e si rientra con il trenino del Montenvers o sugli sci fino in paese, se la neve lo permette.
 
-**In pratica:** l'Aiguille du Midi costa circa 83 € andata e ritorno: meglio prenotare l'orario di salita online · la Vallée Blanche si prenota con una compagnia di guide di Chamonix, con giorni di riserva in caso di brutto tempo · chi non scia può scendere alla Mer de Glace con il trenino del Montenvers.
+**In pratica:** l'Aiguille du Midi costa circa 83 € andata e ritorno: meglio prenotare l'orario di salita online · ogni anno la funivia chiude per manutenzione da inizio novembre a metà dicembre (nel 2026 fino al 18 dicembre) · la Vallée Blanche si prenota con una compagnia di guide di Chamonix, con giorni di riserva in caso di brutto tempo · chi non scia può scendere alla Mer de Glace con il trenino del Montenvers.
 
 ### Giorno 5 — Sci libero
 Siamo tornati al comprensorio. Per chi vuole uscire dalla pista battuta, c'è mezza giornata di scialpinismo o di ciaspole in una valle laterale. La mattina si scia sulle piste, mentre il pomeriggio si dedica all'uscita: le scuole di sci e gli uffici delle guide organizzano mezze giornate di **scialpinismo** con attrezzatura a noleggio, e ciaspolate nei boschi e negli alpeggi vicini alle stazioni, adatte anche a chi non scia.

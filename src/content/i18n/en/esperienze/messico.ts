@@ -35,7 +35,7 @@ export const esperienzeMessico: Esperienza[] = [
       "An evening outing in the shallow waters of Punta Mosquito, where marine micro-organisms emit light at the slightest movement of the water: move your hands or feet and the sea lights up blue.",
     percheFarla: "It's one of the most beautiful natural spectacles of the trip, and elsewhere it's hard to see it this easily.",
     durata: 'an evening (a couple of hours, roughly)',
-    periodo: 'best from April to November; depends on moon phases and weather',
+    periodo: 'best from May to September, peaking from June to August; depends on moon phases and weather',
     costo: "I didn't note it; the prices for the guided kayak are on the Holbox page",
     comePrenotare: 'on your own with the local "carritos" to the spot, or with an organized tour',
     cosaPortare: 'lots of repellent: at Punta Mosquito the mosquitoes give no respite',

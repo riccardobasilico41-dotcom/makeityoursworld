@@ -70,7 +70,7 @@ export const pragaWeekendMeta: TripMeta = {
       pernottamento: 'Praga',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
-      costiNoti: 'Jewish Town Ticket en torno a 600 CZK; Sinagoga Vieja-Nueva con entrada aparte',
+      costiNoti: 'Jewish Town Ticket en torno a 600 CZK; Sinagoga Vieja-Nueva incluida',
       destinazioneSlug: 'praga',
       immagine: '/images/viaggi/praga-weekend/giorno-03-josefov.jpg',
       imageAlt: 'La Sinagoga Vieja-Nueva (Staronová synagoga), el corazón gótico del barrio judío de Josefov en Praga',

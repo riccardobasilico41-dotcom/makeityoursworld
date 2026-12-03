@@ -15,7 +15,7 @@ export const transilvania: Paese = {
   scheda: {
     documenti:
       "Romania is in the European Union and, since January 1, 2025, is a full member of the Schengen area at land borders too: EU citizens only need a national ID card or passport; UK and US citizens need a passport and can stay up to 90 days in any 180 without a visa. An EU driving licence is valid with no conversion or international permit.",
-    valuta: "Romanian leu (RON): unlike neighboring Bulgaria, Romania has not adopted the euro. Approximate exchange rate €1 = 5 RON.",
+    valuta: "Romanian leu (RON): unlike neighboring Bulgaria, Romania has not adopted the euro. At the December 2026 exchange rate €1 is about 5.34 RON.",
     pagamenti:
       "Cards work in tourist centers, but you need cash in lei for local guides, smaller traditional restaurants and entrances payable only on site. It is better to withdraw 500-700 lei from a single ATM at the start of the trip, rather than making many withdrawals with fees.",
     connettivita: "EU roaming is included in plans from EU operators, so you don't need a local SIM; from outside the EU, check your operator's rates. Coverage is good, even on the main mountain passes.",
@@ -23,7 +23,7 @@ export const transilvania: Paese = {
     sicurezza:
       "The main risk of this trip is the road, not crime: for years Romania has had the highest road mortality rate in the European Union (78 deaths per million inhabitants in 2024 according to Eurostat data, against an EU average of 44). With narrow mountain roads, blind hairpin bends and changeable weather, you need to leave with a margin and not drive in a hurry. You often see bears by the roadside: you photograph them from the car window, you don't get out and you don't feed them.",
     trasportiInterni:
-      "For a tour of the castles and the Transfăgărășan the natural choice is a rental car. In cities Uber and Bolt work well and are cheap. The Transfăgărășan is normally open only from June 20 to October 31; in the other months you can only get up to Lake Bâlea by cable car.",
+      "For a tour of the castles and the Transfăgărășan the natural choice is a rental car. In cities Uber and Bolt work well and are cheap. The high section of the Transfăgărășan has no fixed dates: it usually opens between late June and July and closes with the first snow, between late October and mid-November. When it is closed, you can only get up to Lake Bâlea by cable car.",
     costoVita: 'Cheap: for a five-day trip you need roughly €80-90 of budget for organized activities plus €120-150 of personal spending.',
     lingua: 'Romanian, a Romance language that is fairly intuitive if you speak Italian, Spanish or French. English is widespread among young people and in tourism.',
     elettricita: '230V, 50Hz, type C and F sockets, the standard European ones.',

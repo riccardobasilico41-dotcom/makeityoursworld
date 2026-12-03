@@ -2810,6 +2810,7 @@ export const destinazioniThailandia: Destinazione[] = [
     erroriDaEvitare: [
       'Alquilar scooter por primera vez en la carretera a Pai',
       'Salir al loop sin permiso internacional: el seguro puede no cubrir',
+      'Acercarse a la frontera con Myanmar: los avisos oficiales italianos (22/9/2026) aconsejan evitar las zonas más cercanas a la frontera en las provincias de Mae Hong Son y Tak',
     ],
     luoghi: [
       {

@@ -180,7 +180,7 @@ export const guidaRotteDeiViniFrancia: Guida = {
         {
           nome: 'Palais du Tau',
           indirizzo: '2 place du Cardinal Luçon, 51100 Reims',
-          nota: 'Chiuso per lavori nel 2026; la riapertura, come museo delle incoronazioni, è annunciata per il 2027. Controlla su palais-du-tau.fr prima di contarci.',
+          nota: 'Chiuso per lavori; la riapertura, come museo delle incoronazioni, è prevista per il 20 marzo 2027. Controlla su palais-du-tau.fr prima di contarci.',
           fonti: ['tau'],
         },
         {
@@ -436,7 +436,6 @@ export const guidaRotteDeiViniFrancia: Guida = {
     'Orari invernali della piattaforma della cattedrale di Strasburgo',
     'Orari esatti della cattedrale di Reims (solo fonti non ufficiali)',
     'Orari e prezzi 2026 del Faro di Verzenay',
-    'Data di riapertura del Palais du Tau',
     'Durata esatta dei treni TER e TGV e prezzo del bus 11 dall\'EuroAirport',
     'Prezzi dei noleggi di bici a Colmar',
     'Telefono dell\'ufficio del turismo di Strasburgo e sede del pronto soccorso adulti dei HUS',

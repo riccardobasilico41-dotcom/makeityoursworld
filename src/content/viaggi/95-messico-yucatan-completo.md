@@ -17,7 +17,7 @@ Abbiamo scelto un anello invece di un percorso lineare con volo di rientro da Vi
 
 ## Scheda pratica
 - **Quando andare:** da novembre ad aprile, la stagione secca. Da maggio il caldo umido diventa forte, soprattutto nei siti senza ombra. Da giugno a novembre è la stagione degli uragani nell'Atlantico. A fine ottobre e inizio novembre Mérida e i paesi dello Yucatán festeggiano l'Hanal Pixán.
-- **Documenti:** serve il passaporto, nessun visto per turismo fino a 180 giorni. All'arrivo possono chiedere il biglietto di ritorno o di uscita dal paese e la prenotazione dell'alloggio. In Quintana Roo (Cancún, Bacalar) si paga il **Visitax**, 20,99 dollari a persona, solo online (2026).
+- **Documenti:** serve il passaporto, nessun visto per turismo fino a 180 giorni. All'arrivo possono chiedere il biglietto di ritorno o di uscita dal paese e la prenotazione dell'alloggio. In Quintana Roo (Cancún, Bacalar) si paga il **Visitax**, circa 285-295 pesos a persona (2,5 UMA nel 2026), solo online.
 - **Moneta:** peso messicano (MXN). Contanti per i paesi piccoli, i cenote, le barche e le strade della riserva di Calakmul; a Chichén Itzá io ho pagato con carta.
 - **Fuso orario:** il Quintana Roo (Cancún, Bacalar) è un'ora avanti rispetto a Yucatán, Campeche e Chiapas. Conta quando si prenota un treno o un ingresso il giorno del cambio.
 - **Come ci si muove:** l'auto a noleggio è il modo più semplice per fare tutto l'anello, Calakmul compreso. In alternativa si combinano Tren Maya, bus ADO di prima classe e tour locali. Mai guidare di sera o di notte: lo chiede Viaggiare Sicuri, che consiglia anche le autostrade principali invece delle strade secondarie. Il Foreign Office aggiunge di evitare le strade isolate e di usare, quando si può, le autostrade a pedaggio (cuota).
@@ -198,8 +198,8 @@ Qui solo le zone consigliate. Dove ho dormito io, lo trovi nelle schede delle de
 
 ## Budget indicativo 2026
 L'entroterra dello Yucatán, del Campeche e del Chiapas costa molto meno della Riviera Maya.
-- **Ingressi dei siti, a persona, per gli stranieri:** circa 2.900 MXN più Chichén Itzá, cioè Ek Balam 691, Uxmal 566, Kabah 155, Labná 145, Sayil 145, Edzná 210, Fuerte de San Miguel 145, Palenque 210 più 215 di parco, Calakmul 210 più 215 di riserva.
-- **Visitax del Quintana Roo:** 20,99 dollari a persona.
+- **Ingressi dei siti, a persona, per gli stranieri:** circa 2.900 MXN per i siti qui sotto, circa 3.600 con Chichén Itzá (697) e circa 3.900 aggiungendo Balam Ku e Becán: Ek Balam 691, Uxmal 566, Kabah 155, Labná 145, Sayil 145, Edzná 210, Fuerte de San Miguel 145, Palenque 210 più 215 di parco, Calakmul 210 più 215 di riserva.
+- **Visitax del Quintana Roo:** circa 285-295 pesos a persona (2,5 UMA nel 2026).
 - **Tren Maya, auto a noleggio, alloggi:** i prezzi si vedono solo al momento della prenotazione.
 
 ## Chiusura personale

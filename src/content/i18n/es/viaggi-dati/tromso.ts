@@ -77,10 +77,10 @@ export const tromsoMeta: TripMeta = {
   budget: [
     { etichetta: 'Vuelos', valore: undefined },
     { etichetta: 'Alojamiento (doble céntrica, orientativo)', valore: '140-170 €/noche' },
-    { etichetta: 'Fjellheisen + Polaria + Polar Museum', valore: '90-95 € por persona' },
-    { etichetta: 'Aurora chase en minibús', valore: '100-160 € por persona' },
+    { etichetta: 'Fjellheisen + Polaria + Polar Museum', valore: '110-115 € por persona' },
+    { etichetta: 'Aurora chase en minibús', valore: '110-210 € por persona' },
     { etichetta: 'Husky sledding', valore: '170-320 € por persona' },
-    { etichetta: 'Experiencia sami con renos', valore: '145-260 € por persona' },
+    { etichetta: 'Experiencia sami con renos', valore: 'desde unos 180 € por persona' },
     { etichetta: 'Comida', valore: undefined },
     { etichetta: 'Total', valore: undefined },
   ],

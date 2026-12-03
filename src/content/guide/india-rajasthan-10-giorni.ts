@@ -187,7 +187,7 @@ export const guidaIndiaRajasthan10Giorni: Guida = {
       tratte: [],
       senzaStrada: 'A piedi tra il forte e la città vecchia; tuk-tuk per salire.',
       luoghi: [
-        { nome: 'Forte di Mehrangarh', gps: [26.29806, 73.01889], orari: 'Museo tutti i giorni 9-17', biglietto: 'Circa 600 rupie per gli stranieri con l\'audioguida (alcune fonti danno 800)', web: 'mehrangarh.org', pass: 'non incluso', fonti: ['mehrangarh', 'mehrangarh-museo'] },
+        { nome: 'Forte di Mehrangarh', gps: [26.29806, 73.01889], orari: 'Museo tutti i giorni 9-17', biglietto: '800 rupie per gli stranieri, audioguida compresa', web: 'mehrangarh.org', pass: 'non incluso', fonti: ['mehrangarh', 'mehrangarh-museo'] },
         { nome: 'Jaswant Thada', gps: [26.30389, 73.02528], orari: '9-17', biglietto: 'Biglietto a parte', fonti: ['mehrangarh'] },
         { nome: 'Toorji ka Jhalra', gps: [26.29715, 73.02301], biglietto: 'Gratuito', nota: 'Scalinate ovunque, niente trolley. Si fotografa con discrezione: sono case abitate.', fonti: [] },
       ],
@@ -378,7 +378,7 @@ export const guidaIndiaRajasthan10Giorni: Guida = {
     'Prezzi dei biglietti dei treni e delle tratte con autista: cifre indicative',
     'Tariffe ASI di Humayun e Qutub Minar: le fonti oscillano tra 550 e 600 rupie',
     'Biglietto composito del Rajasthan: pass statale da 5.500 rupie per 10 giorni secondo le fonti di gennaio 2026, altre citano ancora un composito di Jaipur da due giorni',
-    'Prezzo del Mehrangarh per gli stranieri (600 o 800 rupie) e del City Palace di Udaipur (400-700 rupie)',
+    'Prezzo del City Palace di Udaipur (400-700 rupie)',
     'Tariffa e orari della metro Airport Express e dei taxi prepagati di Delhi',
     '«Jaipur Heritage Palace»: nessun sito ufficiale trovato con questo nome; il più vicino alla descrizione è il Pearl Palace Heritage',
     'Telefono del pronto soccorso dell\'AIIMS di Jodhpur; nessun ospedale verificato ad Agra',

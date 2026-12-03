@@ -36,7 +36,7 @@ export const norvegia: Paese = {
       documento: 'EU citizens: ID card or passport valid for the whole stay. UK passports: under 10 years old, valid 3 months after you leave. Svalbard has border checks.',
       visto: 'EU citizens need no visa. UK and US citizens: visa-free up to 90 days in any 180 across Schengen, with EES fingerprints and photo on first entry. ETIAS isn\'t running yet.',
       vaccini: 'None required. Make sure routine jabs are up to date, including measles (MMR); hepatitis A and B can be considered, tick-borne encephalitis only for lots of time outdoors.',
-      prese: '220V, continental European sockets: UK and US visitors need an adaptor.',
+      prese: '230V, continental European sockets: UK and US visitors need an adaptor.',
       sim: 'EU roam-like-at-home rules cover Norway, but not UK or US plans, so check yours. A local prepaid SIM (kontantkort) is often the cheapest option.',
       pagamenti: 'Almost cashless: cards work even for small amounts, mainly Visa and Mastercard. Some post offices and shops don\'t take foreign credit cards but accept debit cards.',
       mance: 'Not common. In bars and restaurants, people tip 5-15% for good service, but it\'s optional.',

@@ -445,7 +445,7 @@ export const QUERY = {
   'giordania/mar-morto': ['Sweimeh', 'Dead Sea'],
   'italia/esperienza:museo-egizio': 'Museo Egizio',
   'messico/los-cabos': 'Cabo San Lucas',
-  'norvegia/nesland-flakstad': ['Flakstad', 'Ramberg'],
+  'norvegia/nesland-flakstad': ['Nesland, Flakstad', 'Auster Nesland'],
   'norvegia/a': ['Å i Lofoten', 'Å, Moskenes'],
   'norvegia/esperienza:viking-museum-borg': ['Lofotr Vikingmuseum', 'Borg, Vestvågøy'],
   'norvegia/esperienza:museo-dei-pescatori': ['Norsk Fiskeværsmuseum', 'Å i Lofoten'],

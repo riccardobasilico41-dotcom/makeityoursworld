@@ -74,7 +74,7 @@ export const destinazioniCostaRica: Destinazione[] = [
         "url": "https://www.teatronacional.go.cr/",
         "consiglio": "Prenotare in anticipo se si vuole assistere a uno spettacolo.",
         "orari": "Visite e biglietteria 9-16",
-        "costo": "Visita dell'edificio 3.500 colones per gli stranieri, circa 6 € (2026)",
+        "costo": "Visita dell'edificio 3.500 colones per gli stranieri, circa 7 € (2026)",
         "lat": 9.93316,
         "lng": -84.07697
       },
@@ -84,7 +84,7 @@ export const destinazioniCostaRica: Destinazione[] = [
         "come": "A piedi dal centro: Plaza de la Cultura, tra avenida 0 e 2, calle 5.",
         "quando": "Mattina o in un pomeriggio di pioggia.",
         "tempo": "1-1,5 ore",
-        "costo": "8.800 colones per gli stranieri, circa 15 €; 6.950 per gli studenti (2026)",
+        "costo": "8.800 colones per gli stranieri, circa 18 €; 6.950 per gli studenti (2026)",
         "url": "https://www.museosdelbancocentral.org/",
         "orari": "Tutti i giorni 9-16.30",
         "lat": 9.9335,
@@ -404,7 +404,7 @@ export const destinazioniCostaRica: Destinazione[] = [
         come: "Fra Cocles e Playa Chiquita, in bici o in tuk tuk dal paese.",
         quando: "Mattina, con la visita guidata.",
         tempo: "1,5-2 ore",
-        orari: "Visite guidate tutti i giorni alle 9.30 e alle 11.30; visita privata alle 14, con posti limitati",
+        orari: "Visite guidate dal lunedì al sabato alle 9.30 e alle 11.30; visita privata alle 14, con posti limitati. Chiuso la domenica",
         lat: 9.6428,
         lng: -82.72347,
         url: "https://www.jaguarrescue.foundation/en-us/",
@@ -466,7 +466,7 @@ export const destinazioniCostaRica: Destinazione[] = [
         "Pomeriggio: Playa Cocles e happy hour",
       ] },
       { titolo: "2 giorni", tappe: [
-        "Giorno 1: bici lungo la costa fino a Punta Uva, Jaguar Rescue Center la mattina",
+        "Giorno 1: bici lungo la costa fino a Punta Uva, Jaguar Rescue Center la mattina (chiuso la domenica)",
         "Giorno 2: tour completo di Cahuita con guida, comunità Bribrì e cioccolato",
       ] },
       { titolo: "3 giorni", tappe: [

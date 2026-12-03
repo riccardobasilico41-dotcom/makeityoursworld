@@ -14,7 +14,7 @@ export const maldive: Paese = {
     '€80-150 a day per person on the local islands, €200-400 combining a local island and a resort, from €400 up for resort only; intercontinental flights not included',
   scheda: {
     documenti:
-      'Passport valid for at least 6 months. Free 30-day tourist visa on arrival, with a return ticket, accommodation booking and sufficient funds. The online IMUGA declaration (Traveller Declaration) is mandatory within 96 hours before arrival and before departure. It is forbidden to import alcohol, pork, drugs, pornographic material and religious objects meant for display. Check your government\'s travel advice for the Maldives before leaving (e.g. GOV.UK, travel.state.gov).',
+      'Passport valid for at least 6 months. Free 30-day tourist visa on arrival, with a return ticket, accommodation booking and sufficient funds. The online IMUGA declaration (Traveller Declaration) is mandatory within 96 hours before arrival (since August 15, 2024 it is no longer needed for departure). It is forbidden to import alcohol, pork, drugs, pornographic material and religious objects meant for display. Check your government\'s travel advice for the Maldives before leaving (e.g. GOV.UK, travel.state.gov).',
     valuta:
       'Maldivian rufiyaa (MVR), about 15.4 to the dollar. The US dollar is accepted everywhere in tourism, but only bills in good condition and printed from 2013 onward.',
     pagamenti:
@@ -36,7 +36,7 @@ export const maldive: Paese = {
     clima:
       'Tropical, 27-31 °C all year, water at 27-29 °C. Northeast monsoon (Iruvai, December to April): dry, calm sea, excellent visibility. Southwest monsoon (Hulhangu, May to November): more wind, waves and heavy showers, alternating with sunny days, with the peak between June and July.',
     festivita:
-      'Friday is the day off: shops close in the middle of the day for prayer and there are no ferries on the long routes. During Ramadan (in 2027 roughly from February 8 to March 9) many places on the local islands close during the day. Independence Day is July 26.',
+      'Friday is the day off: shops close in the middle of the day for prayer and there are no ferries on the long routes. During Ramadan (in 2027 roughly from February 8 to March 8, with the end-of-fast feast on the 9th or 10th) many places on the local islands close during the day. Independence Day is July 26.',
     emergenze:
       "Police 119, ambulance 102, coast guard 191. Few countries have a resident embassy in the Maldives: many, Italy included, cover it from Colombo (Sri Lanka). Before leaving, register your trip with your government's traveller registration service if it has one.",
     primaDiPartire: {

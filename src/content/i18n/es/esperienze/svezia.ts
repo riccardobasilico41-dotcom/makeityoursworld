@@ -13,8 +13,8 @@ export const esperienzeSvezia: Esperienza[] = [
     durata: "en invierno el telesilla permanece abierto hasta la 1:00; una visita rápida dura una hora o dos, pero se puede pasar toda la tarde",
     periodo: "temporada invernal, aproximadamente de mediados de septiembre a mediados de abril",
     costo:
-      "Solo telesilla: unos 350-450 SEK por persona (35-40 € aprox.), billete en el lugar u online. Paquete «noche en altura» con guía: pernoctación en dormitorio compartido con saco de dormir, desayuno, cena, mono térmico, sauna y telesilla incluidos, unos 2.990 SEK por persona (270-310 € aprox.), solo los viernes y con reserva.",
-    comePrenotare: "El billete del telesilla se compra directamente en el STF Abisko Turiststation o online en el sitio de Visit Abisko/STF; el paquete con cena y pernoctación hay que reservarlo con antelación, porque las plazas son limitadas.",
+      "Solo telesilla: desde 260 SEK por persona (unos 23 €). Night Visit con guía, telesilla y ropa térmica: desde 1.295 SEK (unos 115 €). Cena en la cima: desde 2.395 SEK (unos 215 €). Tarifas STF de la temporada 2026-27, al cambio de diciembre de 2026; conviene reservar online, porque la Night Visit admite solo unas cuarenta personas por noche.",
+    comePrenotare: "El billete del telesilla se compra directamente en el STF Abisko Turiststation o online en el sitio de Visit Abisko/STF; la Night Visit y la cena en la cima hay que reservarlas con antelación, porque las plazas son limitadas.",
     cosaPortare: "Capas gruesas, aunque el trayecto sea corto: arriba, esperando la aurora, se está quieto al aire libre incluso mucho rato. Unos guantes gruesos y un termo con algo caliente ayudan.",
     perChiEAdatta: "Cualquiera que se aloje en Abisko, sin dificultades físicas: se sube en telesilla, no a pie.",
     miaEsperienza:
@@ -86,7 +86,7 @@ export const esperienzeSvezia: Esperienza[] = [
     durata: "la visita sola requiere una hora o dos; quien pernocta tiene acceso gratuito e ilimitado a la estructura de hielo durante toda la estancia",
     periodo: "la versión estacional de hielo está abierta aproximadamente de diciembre a abril; la versión permanente ICEHOTEL 365 todo el año",
     costo:
-      "Entrada diaria (solo visita): unos 349 SEK adultos (31 € aprox.), 249 SEK estudiantes/mayores de 65 (22 € aprox.), 125 SEK niños de 7 a 15 años (11 € aprox.), gratis por debajo de los 7. Pernoctación en una habitación de hielo «cold»: unos 3.995 SEK por noche para 2 personas (350 € aprox.); una suite de artista: unos 4.995 SEK por noche para 2 personas (440 € aprox.). Quien duerme en una habitación fría tiene en cualquier caso derecho a una cama en una habitación caliente el resto de la noche, incluida en el precio.",
+      "Entrada diaria (solo visita): 325 SEK adultos (unos 29 €), 225 SEK mayores de 65 (unos 20 €), 39 SEK niños de 4 a 12 años (precios válidos hasta diciembre de 2026). Pernoctación en una habitación de hielo «cold»: unos 3.995 SEK por noche para 2 personas (350 € aprox.); una suite de artista: unos 4.995 SEK por noche para 2 personas (440 € aprox.). Quien duerme en una habitación fría tiene en cualquier caso derecho a una cama en una habitación caliente el resto de la noche, incluida en el precio.",
     comePrenotare: "La entrada se compra en el lugar, sin reservar; la pernoctación, en cambio, hay que reservarla con mucha antelación en el sitio oficial, sobre todo para Nochevieja.",
     cosaPortare: "Para quien pernocta: el saco de dormir térmico lo facilita el establecimiento, pero conviene llevar una muda de ropa de abrigo para la mañana.",
     perChiEAdatta: "A quien quiere una experiencia extrema aunque sea por una sola noche, o a quien prefiere una visita guiada y dormir en otro sitio (por ejemplo en Kiruna, como hicimos nosotros).",

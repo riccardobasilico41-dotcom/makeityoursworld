@@ -37,7 +37,7 @@ export const esperienzeMessico: Esperienza[] = [
       'Un\'uscita serale nelle acque basse di Punta Mosquito, dove micro-organismi marini emettono luce al minimo movimento dell\'acqua: muovendo le mani o i piedi, il mare si illumina di blu.',
     percheFarla: 'È uno degli spettacoli naturali più belli del viaggio, e altrove è difficile vederlo così facilmente.',
     durata: 'una serata (un paio d\'ore, indicativamente)',
-    periodo: 'meglio da aprile a novembre; dipende da fasi lunari e meteo',
+    periodo: 'meglio da maggio a settembre, soprattutto tra giugno e agosto; dipende da fasi lunari e meteo',
     costo: 'non me lo sono segnato; i prezzi del kayak con guida sono nella scheda di Holbox',
     comePrenotare: 'in autonomia con i «carritos» locali fino al punto, oppure con un tour organizzato',
     cosaPortare: 'molto repellente: a Punta Mosquito le zanzare non danno tregua',

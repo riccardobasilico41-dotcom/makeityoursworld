@@ -34,7 +34,7 @@ export const scozia: Paese = {
     clima:
       'Imprevisible. En la misma hora se pasa del sol a la lluvia y al viento, sobre todo en la costa oeste y en las islas. En verano las máximas suelen estar entre 12 y 19 grados, en invierno entre 2 y 6. Chaqueta impermeable y capas incluso en agosto.',
     festivita: 'En agosto Edimburgo acoge los festivales, con el Fringe: hoteles llenos y precios altos, hay que reservar con mucha antelación.',
-    emergenze: 'Número de emergencias 999.',
+    emergenze: 'Funcionan tanto el 999 como el 112. Localiza antes de salir el consulado de tu país. Para los ciudadanos italianos, el Consulado General de Italia en Edimburgo se ha trasladado a Italy House, 20-22 East London Street, Edinburgh EH7 4BQ (+44 131 226 3631, consedimburgo.esteri.it).',
     primaDiPartire: {
       documento: 'Hace falta pasaporte válido durante toda la estancia: el DNI no basta, salvo casos concretos (por ejemplo, residentes con estatus EUSS).',
       visto: 'Sin visado para turismo hasta 6 meses, pero hace falta la ETA: se pide online o con la app UK ETA, cuesta 20 £ y va unida al pasaporte. También la necesitan los estadounidenses.',

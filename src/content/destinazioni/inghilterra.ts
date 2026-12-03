@@ -2406,14 +2406,14 @@ export const destinazioniInghilterra: Destinazione[] = [
     erroriDaEvitare: [
       'Cercare una serata tranquilla in centro il sabato: meglio Kemp Town o Hove',
       'Passare da Londra arrivando a Gatwick: Brighton è più vicina',
-      'Pagare in contanti al Royal Pavilion: accetta solo carte',
+      'Contare sul caffè del Royal Pavilion per una pausa: è chiuso fino a nuovo avviso',
     ],
     // GUIDA-START
     luoghi: [
       {
         "nome": "Royal Pavilion",
         "testo": "Il palazzo di piacere del re Giorgio IV, con le cupole e i minareti in stile indiano all'esterno e gli interni in stile cinese, con draghi, lampadari enormi e la grande cucina. È il simbolo di Brighton.",
-        "come": "A piedi dalla stazione in dieci minuti. Biglietto online con il 5% di sconto, solo carte; visita guidata ufficiale il sabato alle 14.",
+        "come": "A piedi dalla stazione in dieci minuti. Biglietto online con il 5% di sconto; visita guidata ufficiale il sabato alle 14. Il caffè interno è chiuso fino a nuovo avviso.",
         "quando": "La mattina, all'apertura.",
         "tempo": "1 ora e mezza",
         "costo": "21,50 £ (circa 25 €, 2026); due per uno con un biglietto del treno datato",
@@ -2594,7 +2594,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       {
         "nome": "Seven Sisters",
         "distanza": "circa 1 ora in bus",
-        "come": "Bus 12 o 12X fino a Seven Sisters Country Park, a Exceat.",
+        "come": "Bus 12, 12A o 12X fino a Seven Sisters Country Park, a Exceat.",
         "testo": "Le scogliere di gesso bianco sulla Manica, da percorrere a piedi fino a Birling Gap."
       },
       {
@@ -2639,7 +2639,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       },
       {
         "domanda": "Come si va da Brighton alle Seven Sisters?",
-        "risposta": "Con il bus 12 o 12X fino a Seven Sisters Country Park, a Exceat, in circa un'ora. La domenica e nei festivi il 13X passa anche da Birling Gap."
+        "risposta": "Con il bus 12, 12A o 12X fino a Seven Sisters Country Park, a Exceat, in circa un'ora. La domenica e nei festivi il 13X passa anche da Birling Gap."
       },
       {
         "domanda": "Come si arriva a Brighton da Gatwick?",
@@ -2679,9 +2679,9 @@ export const destinazioniInghilterra: Destinazione[] = [
       'Un pranzo al pub ad Alfriston o a East Dean',
     ],
     comeArrivare:
-      'Da Brighton i bus 12 e 12X di Brighton & Hove fermano davanti al centro visitatori di Seven Sisters Country Park, a Exceat; il 12X passa fino a ogni 12 minuti. In treno da Londra si arriva a Seaford, da dove si cammina fino al parco in un\'ora circa, o a Eastbourne, dall\'altra parte. In auto ci sono i parcheggi a pagamento di Exceat e di Birling Gap.',
+      'Da Brighton i bus 12, 12A e 12X di Brighton & Hove fermano davanti al centro visitatori di Seven Sisters Country Park, a Exceat; il 12X passa fino a ogni 12 minuti. In treno da Londra si arriva a Seaford, da dove si cammina fino al parco in un\'ora circa, o a Eastbourne, dall\'altra parte. In auto ci sono i parcheggi a pagamento di Exceat e di Birling Gap.',
     comeSpostarsi:
-      'A piedi lungo la costa. La domenica e nei festivi il bus 13X passa da Birling Gap e Beachy Head ogni 15 minuti; negli altri giorni il bus si prende a East Dean, a un paio di chilometri da Birling Gap.',
+      'A piedi lungo la costa. La domenica e nei festivi il bus 13X passa da Birling Gap e Beachy Head (orari e frequenze su buses.co.uk); negli altri giorni il bus si prende a East Dean, a un paio di chilometri da Birling Gap.',
     periodoMigliore: 'da maggio a settembre, in una giornata senza pioggia e con poco vento',
     costi:
       'Il sentiero è gratuito; si pagano solo i parcheggi e il bus. Chi dorme a Brighton ha lo stesso budget della città.',
@@ -3133,7 +3133,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       },
       {
         "domanda": "Richmond Park è aperto la sera?",
-        "risposta": "I cancelli pedonali di solito restano aperti giorno e notte, ma a novembre e a febbraio, con gli abbattimenti selettivi dei cervi, chiudono dalle 20 alle 7:30. Le auto entrano dalle 7:30 al tramonto."
+        "risposta": "I cancelli pedonali di solito restano aperti giorno e notte, ma a novembre e a febbraio, con gli abbattimenti selettivi dei cervi, chiudono dalle 20 alle 7:30, tranne il venerdì e il sabato notte. Le auto entrano dalle 7:30 (dalle 7 con l'ora legale) al tramonto."
       },
       {
         "domanda": "Quanto ci vuole da Waterloo a Kingston?",

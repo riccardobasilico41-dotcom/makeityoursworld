@@ -69,7 +69,7 @@ export const indonesiaIsolaPerIsolaMeta: TripMeta = {
     { etichetta: 'Tassa turistica di Bali', valore: '150.000 IDR a persona' },
     { etichetta: 'Ingresso al Parco di Komodo', valore: '250.000 IDR a persona per gli stranieri, trekking e snorkeling compresi' },
     { etichetta: 'Traghetto Sorong-Waisai', valore: 'biglietto al porto, economy o VIP' },
-    { etichetta: 'Permesso di Raja Ampat (PIN)', valore: 'obbligatorio, si paga a Sorong o a Waisai' },
+    { etichetta: 'Tassa del distretto e quota del parco di Raja Ampat', valore: 'tassa del distretto 1.000.000 IDR a persona per gli stranieri, online o a Waisai; quota del parco marino a parte' },
     { etichetta: 'Voli interni', valore: undefined },
   ],
 }

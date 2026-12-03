@@ -145,7 +145,7 @@ Chi ha il volo nel pomeriggio può passare la mattina al mercato del centro di I
 Okinawa è il Giappone che non ci si aspetta: mare tropicale, barriera corallina, mangrovie e la cultura di un regno che per secoli è stato a sé. È un viaggio da fare d'estate, quando il mare è al suo meglio.
 
 ## Nota su questa bozza
-Itinerario costruito con ricerca documentale, aggiornato a novembre 2026. Nessuna esperienza personale nel testo: apertura e chiusura sono in voce di guida. Prezzi di traghetti e ingressi cambiano spesso e vanno ricontrollati prima di partire.
+Viaggio fatto da Rick, raccontato in voce di guida; le informazioni pratiche vengono da fonti documentali aggiornate a novembre 2026. Prezzi di traghetti e ingressi cambiano spesso e vanno ricontrollati prima di partire.
 
 ## Materiale grezzo (appunti, non ancora editato)
 **Fonti verificate (novembre 2026):**

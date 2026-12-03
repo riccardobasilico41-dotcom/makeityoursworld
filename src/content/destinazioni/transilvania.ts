@@ -1254,11 +1254,11 @@ export const destinazioniTransilvania: Destinazione[] = [
       {
         nome: "Strada Transfăgărășan",
         testo: "La strada di montagna costruita tra il 1970 e il 1974 sotto Ceaușescu: tornanti che salgono fino al lago Bâlea, tra le strade più belle che abbia mai guidato. Chiusa in inverno.",
-        come: "In auto, da Sibiu o da Curtea de Argeș. Di solito aperta da fine giugno a fine ottobre, secondo la neve: lo stato è indicato ai cartelli di Curtea de Argeș e Cârțișoara.",
+        come: "In auto, da Sibiu o da Curtea de Argeș. Di solito aperta da fine giugno o luglio fino alla prima neve, senza date fisse: lo stato è indicato ai cartelli di Curtea de Argeș e Cârțișoara.",
         quando: "Estate e inizio autunno; il rientro a Bucarest nello stesso giorno è molto lungo.",
         tempo: "giornata intera",
         costo: "Strada senza pedaggio",
-        orari: "Tratto alto aperto di norma dal 20 giugno al 31 ottobre, secondo la neve.",
+        orari: "Tratto alto aperto di solito da fine giugno o luglio fino alla prima neve, tra fine ottobre e metà novembre: non c'è più una data fissa di chiusura (nel 2024 il 12 novembre, nel 2026 il 27 ottobre).",
         lat: 45.60248,
         lng: 24.61401,
         consiglio: "Partire presto: il lungo rientro a Bucarest nello stesso giorno si fa sentire."
@@ -1330,14 +1330,14 @@ export const destinazioniTransilvania: Destinazione[] = [
       }
     ],
     attenzioni: [
-      "La Transfăgărășan è di solito chiusa da fine ottobre a fine giugno per la neve: controllare lo stato prima di partire.",
+      "Il tratto alto della Transfăgărășan chiude con la prima neve, di solito tra fine ottobre e metà novembre, e riapre tra fine giugno e luglio: controllare lo stato prima di partire.",
       "Prenotare nei ristoranti piccoli del centro, che hanno pochi tavoli.",
       "Guidare con prudenza: tornanti stretti e traffico di camion e moto."
     ],
     faq: [
       {
         domanda: "Quando è aperta la Transfăgărășan?",
-        risposta: "Il tratto alto è aperto di norma dal 20 giugno al 31 ottobre, ma le date cambiano con la neve: vanno controllate prima di partire. Il resto dell'anno al Lago Bâlea si sale solo con la funivia da Bâlea Cascadă."
+        risposta: "Il tratto alto apre di solito tra fine giugno e luglio e chiude con la prima neve, tra fine ottobre e metà novembre: non ci sono date fisse e lo stato va controllato prima di partire. Il resto dell'anno al Lago Bâlea si sale solo con la funivia da Bâlea Cascadă."
       },
       {
         domanda: "Quanto tempo serve per percorrere la Transfăgărășan?",

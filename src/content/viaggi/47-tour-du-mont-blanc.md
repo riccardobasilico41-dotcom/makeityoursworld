@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-Il Tour du Mont Blanc gira per intero attorno al massiccio più alto delle Alpi in circa centosettanta chilometri, attraversando Francia, Italia e Svizzera. Non è tecnico, ma le tappe sono lunghe: il vincolo che struttura tutto è la prenotazione dei rifugi, da fare a gennaio-febbraio per l'estate.
+Il Tour du Mont Blanc gira per intero attorno al massiccio più alto delle Alpi in circa centosettanta chilometri, attraversando Francia, Italia e Svizzera. Non è tecnico, ma le tappe sono lunghe: il vincolo che struttura tutto è la prenotazione dei rifugi, da fare appena si apre, a metà ottobre dell'anno prima (per l'estate 2027 il 15 ottobre 2026).
 
 ## Scheda pratica
 - **Quando andare:** **da metà giugno a metà settembre, con settembre come mese migliore**
@@ -18,22 +18,22 @@ Il Tour du Mont Blanc gira per intero attorno al massiccio più alto delle Alpi 
 - **Sacco lenzuolo obbligatorio** in tutti i rifugi.
 - **Contanti** per i rifugi senza linea.
 - **Temporali pomeridiani regolari**: si parte presto per arrivare al rifugio prima del primo pomeriggio.
-- **Dall'aeroporto al centro:** si vola su **Ginevra (GVA)**, a 1h15-1h40 da Chamonix: bus diretti (FlixBus, AlpyBus, Swiss Tours e altri) circa 15-30 € a persona, da prenotare online, con poche corse la sera · navette condivise porta a porta circa 40-50 € a persona, transfer privati oltre 200 € a veicolo · da Chamonix a Les Houches bus locale o treno Mont-Blanc Express in 10-15 minuti, gratis con la carta d'ospite che danno alloggi e campeggi · in alternativa **Torino (TRN)** o **Milano Malpensa (MXP)** per chi parte da Courmayeur, a 2-3 ore · l'errore tipico è prenotare l'ultimo bus della sera: con un volo in ritardo si resta a terra.
+- **Dall'aeroporto al centro:** si vola su **Ginevra (GVA)**, a 1h15-1h40 da Chamonix: bus diretti (FlixBus, AlpyBus, Swiss Tours e altri) circa 15-30 € a persona, da prenotare online, con poche corse la sera · navette condivise porta a porta circa 40-50 € a persona, transfer privati oltre 200 € a veicolo · da Chamonix a Les Houches bus locale o treno Mont-Blanc Express in 10-15 minuti: con la carta d'ospite che danno alloggi e campeggi il treno è gratis, il bus solo scontato · in alternativa **Torino (TRN)** o **Milano Malpensa (MXP)** per chi parte da Courmayeur, a 2-3 ore · l'errore tipico è prenotare l'ultimo bus della sera: con un volo in ritardo si resta a terra.
 
 ## Itinerario giorno per giorno
 ### Giorno 1 — Les Houches, partenza
-Siamo partiti da **Les Houches**, vicino a Chamonix, verso Les Contamines-Montjoie. Il giro è lungo circa centosettanta chilometri e non è tecnico, ma le tappe sono lunghe e il ritmo lo dettano due cose: i rifugi prenotati a gennaio-febbraio e i temporali del pomeriggio. Ogni giorno siamo partiti presto, per essere al rifugio prima del primo pomeriggio.
+Siamo partiti da **Les Houches**, vicino a Chamonix, verso Les Contamines-Montjoie. Il giro è lungo circa centosettanta chilometri e non è tecnico, ma le tappe sono lunghe e il ritmo lo dettano due cose: i rifugi prenotati con mesi di anticipo e i temporali del pomeriggio. Ogni giorno siamo partiti presto, per essere al rifugio prima del primo pomeriggio.
 
 La prima tappa sale al **Col de Voza**, a circa 1.650 metri, e poi scende verso Bionnassay e il fondovalle di **Les Contamines**. Chi vuole risparmiare la prima salita può prendere la funivia di Bellevue da Les Houches; chi ha gambe e tempo può scegliere la variante del **Col de Tricot**, più dura, che passa sotto il ghiacciaio di Bionnassay con il ponte sospeso. In tutto sono sedici-venti chilometri a seconda della variante, con molta discesa: il primo giorno serve anche a capire se lo zaino è troppo pesante. *Meglio scoprirlo qui, dove c'è ancora un paese con negozi, che al quarto giorno.*
 
 **In pratica:** Les Houches si raggiunge da Chamonix in treno o in autobus in pochi minuti · tappa di sei-sette ore, più lunga con la variante del Tricot · a Les Contamines ci sono negozi e bancomat: conviene fare scorta di contanti prima dei rifugi più isolati.
 
 ### Giorno 2 — Verso il Col du Bonhomme
-Con la salita al **Col du Bonhomme** sono arrivati i primi grandi panorami sul massiccio. Qui le tappe da 800-900 metri di dislivello sono la norma. Da Les Contamines si parte presto lungo l'antica strada romana che sale oltre la chiesa di **Notre-Dame de la Gorge**, poi tra pascoli e piccoli laghetti fino al colle, a circa 2.330 metri. Poco sopra c'è il **Col de la Croix du Bonhomme** con il suo rifugio, il punto più alto della giornata; da lì si scende verso il villaggio di **Les Chapieux**, oppure si resta in quota e si passa per il Col des Fours, più esposto.
+Con la salita al **Col du Bonhomme** sono arrivati i primi grandi panorami sul massiccio. Qui le tappe da 800-900 metri di dislivello sono la norma. Da Les Contamines si parte presto lungo l'antica strada romana che sale oltre la chiesa di **Notre-Dame de la Gorge**, passa dal **Refuge de la Balme**, a circa 1.700 metri, e prosegue tra pascoli e piccoli laghetti fino al colle, a circa 2.330 metri. Poco sopra c'è il **Col de la Croix du Bonhomme**, il punto più alto della giornata: il rifugio sul colle è chiuso per lavori da agosto 2026 e dovrebbe riaprire nel 2029; da lì si scende verso il villaggio di **Les Chapieux**, oppure si resta in quota e si passa per il Col des Fours, più esposto.
 
-È una tappa lunga, sui diciotto-ventuno chilometri, e la parte alta è quella dove il tempo cambia più in fretta. Al Col de la Croix du Bonhomme conviene arrivare entro la tarda mattinata, fare la pausa al rifugio e scendere verso Les Chapieux prima che si formino le nuvole del pomeriggio. *A inizio estate sotto i colli restano spesso nevai ripidi: con la neve dura al mattino si procede con cautela, e chi ha i bastoncini li usa.*
+È una tappa lunga, sui diciotto-ventuno chilometri, e la parte alta è quella dove il tempo cambia più in fretta. La pausa si fa al Refuge de la Balme, dove si riempiono le borracce: sopra non c'è più nessun punto di appoggio fino a Les Chapieux. Al Col de la Croix du Bonhomme conviene arrivare entro la tarda mattinata e scendere prima che si formino le nuvole del pomeriggio. *A inizio estate sotto i colli restano spesso nevai ripidi: con la neve dura al mattino si procede con cautela, e chi ha i bastoncini li usa.*
 
-**In pratica:** oltre mille metri di salita, più della media del giro, e sette-otto ore di cammino · il Col des Fours è da evitare con nebbia o neve · Les Chapieux è un piccolo villaggio con pochi posti letto, che vanno prenotati con largo anticipo come i rifugi.
+**In pratica:** oltre mille metri di salita, più della media del giro, e sette-otto ore di cammino · il Col des Fours è da evitare con nebbia o neve · chi vuole spezzare la tappa dorme al Refuge de la Balme, aperto circa da metà giugno a metà settembre e prenotabile sul sito ufficiale del TMB · Les Chapieux è un piccolo villaggio con pochi posti letto, che vanno prenotati con largo anticipo come i rifugi.
 
 ### Giorno 3 — Ingresso in Italia, Val Veny
 Siamo passati in Italia, e il versante si è aperto su prati larghissimi, con la parete del Monte Bianco vista per intero da lontano. Da Les Chapieux si risale la valle verso la Ville des Glaciers e il rifugio des Mottets, poi un lungo traverso a tornanti porta al **Col de la Seigne**, a circa 2.520 metri, il confine con l'Italia.
@@ -95,13 +95,13 @@ Da lì si scende alla Flégère e si arriva a Chamonix a piedi o in funivia. Chi
 - **GR20 in Corsica:** per chi cerca un trekking più duro e tecnico, come viaggio a sé.
 
 ## Dove abbiamo dormito
-Ogni notte in rifugio, prenotato da gennaio-febbraio per l'estate.
+Ogni notte in rifugio, prenotato con mesi di anticipo.
 
 ## Dove abbiamo mangiato
 Zuppe e polenta in rifugio; in valle raclette, tartiflette e i formaggi savoiardi.
 
 ## Consigli pratici / errori da non ripetere
-- **Prenotare i rifugi a gennaio-febbraio**, non a maggio.
+- **Prenotare i rifugi appena si aprono le prenotazioni**, a metà ottobre dell'anno prima, non a maggio.
 - **Partire presto ogni giorno** per via dei temporali pomeridiani.
 - **Non sottovalutare il dislivello**: tappe da 800-900 metri sono la norma.
 

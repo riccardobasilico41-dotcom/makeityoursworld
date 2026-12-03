@@ -3,8 +3,9 @@ import type { Guida } from './types'
 /**
  * Guida PDF «Maldive: isole locali, resort, mante e squali balena». Il racconto
  * viene da src/content/viaggi/79-maldive-guida.md e da viaggi-dati/maldive-guida.ts.
- * Il viaggio di Rick è confermato (6/11/2026) ma scritto in forma di guida, senza
- * ricordi personali: qui la prima persona c'è solo per Dhigurah, dove la scheda
+ * Il viaggio di Rick è confermato (6/11/2026). La prima persona c'è solo dove il
+ * viaggio la usa (speedboat all'arrivo, squalo balena, sandbank, giro dell'isola,
+ * pesca in dhoni, house reef del resort) e per Dhigurah, dove la scheda
  * destinazione ari-sud riporta la sua esperienza (visitataPersonalmente).
  *
  * Dati ricontrollati il 2/12/2026: scheda Viaggiare Sicuri Maldive (revisione
@@ -50,7 +51,7 @@ export const guidaMaldive: Guida = {
       titolo: 'Arrivo a Malé e speedboat per Dhigurah',
       paginaSito: '/destinazioni/maldive/ari-sud',
       racconto:
-        'I voli dall\'Italia arrivano a Velana con uno scalo, spesso al mattino. Dopo i controlli si cerca al banco degli arrivi l\'operatore dello speedboat prenotato dalla guesthouse: per Dhigurah, nell\'atollo di Ari Sud, ci vogliono da un\'ora e mezza a due ore di mare aperto. Si arriva per pranzo, c\'è il tempo per un bagno sulla bikini beach, la lunga lingua di sabbia sulla punta dell\'isola, e per il tramonto sul lato ovest. Il pomeriggio è il momento per fissare con la guesthouse le escursioni dei giorni seguenti, a partire dallo squalo balena, alla prima giornata di mare buono. Dhigurah è lunga e stretta, senza auto: si gira a piedi o in bici.',
+        'I voli dall\'Italia arrivano a Velana con uno scalo, spesso al mattino. Dopo i controlli ho cercato al banco degli arrivi l\'operatore dello speedboat prenotato dalla guesthouse. Per Dhigurah, nell\'atollo di Ari Sud, ci vogliono da un\'ora e mezza a due ore di mare aperto. Si arriva per pranzo, c\'è il tempo per un bagno sulla bikini beach, la lunga lingua di sabbia sulla punta dell\'isola, e per il tramonto sul lato ovest. Il pomeriggio è il momento per fissare con la guesthouse le escursioni dei giorni seguenti, a partire dallo squalo balena, alla prima giornata di mare buono. Dhigurah è lunga e stretta, senza auto: si gira a piedi o in bici.',
       tratte: [
         { da: 'Aeroporto Velana', a: 'Dhigurah', km: 100, minuti: 105, mezzo: 'speedboat condiviso', nelMioViaggio: 'da 1 ora e mezza a 2 ore' },
       ],
@@ -79,7 +80,7 @@ export const guidaMaldive: Guida = {
       titolo: 'Lo squalo balena sulla barriera di Ari Sud',
       paginaSito: '/destinazioni/maldive/ari-sud',
       racconto:
-        'Lo squalo balena è il motivo per venire ad Ari Sud. Si esce in barca in mattinata lungo la barriera esterna tra Dhigurah e Maamigili, un\'area marina protetta (SAMPA) dove gli squali balena giovani salgono verso la superficie per il plancton, tutto l\'anno. Le guide li cercano dalla barca e il gruppo entra in acqua solo quando uno è vicino. Si entra in silenzio, senza tuffi, e si resta di lato, mai davanti alla bocca o sopra la coda. Le barche possono essere parecchie. Spesso l\'uscita include una sosta di snorkeling con le tartarughe. Il pomeriggio è per la spiaggia.',
+        'Lo squalo balena è il motivo per venire ad Ari Sud. Siamo usciti in barca in mattinata lungo la barriera esterna tra Dhigurah e Maamigili, un\'area marina protetta (SAMPA) dove gli squali balena giovani salgono verso la superficie per il plancton, tutto l\'anno. Le guide li cercano dalla barca e il gruppo entra in acqua solo quando uno è vicino. Si entra in silenzio, senza tuffi, e si resta di lato, mai davanti alla bocca o sopra la coda. Le barche possono essere parecchie. Spesso l\'uscita include una sosta di snorkeling con le tartarughe. Il pomeriggio ce lo siamo tenuti libero, tra la spiaggia e la barriera davanti all\'isola.',
       tratte: [],
       senzaStrada: 'Uscita in barca dalla guesthouse, mezza giornata.',
       luoghi: [
@@ -101,7 +102,7 @@ export const guidaMaldive: Guida = {
       titolo: 'Mante e sandbank',
       paginaSito: '/destinazioni/maldive/ari-sud',
       racconto:
-        'Nella stagione secca le mante frequentano le stazioni di pulizia dell\'atollo, come quelle intorno a Rangali, dove piccoli pesci puliscono pelle e branchie. Si guardano dalla superficie, senza scendere sopra la stazione e senza inseguirle: se ci si muove piano ripassano più volte. Le guide scelgono il sito la mattina stessa, secondo correnti e visibilità. Il resto della giornata su una sandbank, un banco di sabbia in mezzo alla laguna, con pranzo al sacco e snorkeling. Lì non c\'è ombra.',
+        'Nella stagione secca le mante frequentano le stazioni di pulizia dell\'atollo, come quelle intorno a Rangali, dove piccoli pesci puliscono pelle e branchie. Si guardano dalla superficie, senza scendere sopra la stazione e senza inseguirle: se ci si muove piano ripassano più volte. Le guide scelgono il sito la mattina stessa, secondo correnti e visibilità. Il resto della giornata l\'abbiamo passato su una sandbank, un banco di sabbia in mezzo alla laguna, con pranzo al sacco e snorkeling. Lì non c\'è ombra.',
       tratte: [],
       senzaStrada: 'Escursione combinata in barca, giornata intera o quasi.',
       luoghi: [
@@ -121,7 +122,7 @@ export const guidaMaldive: Guida = {
       titolo: 'La vita del villaggio e la pesca al tramonto',
       paginaSito: '/destinazioni/maldive/ari-sud',
       racconto:
-        'Giornata lenta. Al mattino si gira l\'isola a piedi: strade di sabbia, case basse con i giardini, la moschea, il porto dove si scarica il tonno, il caffè dove i pescatori prendono il tè con gli short eats, gli snack fritti ripieni di tonno e cocco. Snorkeling sulla barriera davanti alla spiaggia o un kayak. Al tramonto si esce su un dhoni, la barca tradizionale, per la pesca a lenza come la fanno i maldiviani, con il filo avvolto su un rocchetto e senza canna. Il pescato, la sera, lo cucina la guesthouse.',
+        'Giornata lenta. Al mattino abbiamo girato l\'isola a piedi: strade di sabbia, case basse con i giardini, la moschea, il porto dove si scarica il tonno, il caffè dove i pescatori prendono il tè con gli short eats, gli snack fritti ripieni di tonno e cocco. Snorkeling sulla barriera davanti alla spiaggia o un kayak. Al tramonto siamo usciti su un dhoni, la barca tradizionale, per la pesca a lenza come la fanno i maldiviani, con il filo avvolto su un rocchetto e senza canna. Il pescato ce l\'hanno cucinato la sera in guesthouse.',
       tratte: [],
       senzaStrada: 'A piedi sull\'isola; uscita in dhoni al tramonto.',
       luoghi: [],
@@ -155,7 +156,7 @@ export const guidaMaldive: Guida = {
       fino: 8,
       titolo: 'Il resort: house reef, escursione e riposo',
       racconto:
-        'Molti resort di Ari Sud mandano lo speedboat a prendere gli ospiti sulle isole vicine; per quelli lontani si torna a Velana e si prende l\'idrovolante, che vola solo di giorno e conferma spesso l\'orario il giorno prima. Al resort cambiano le regole: alcol, bikini ovunque, cene in spiaggia. Il primo pomeriggio si esplora la house reef, dopo aver chiesto i punti di entrata e uscita sicuri. Il giorno dopo house reef al mattino presto e nel tardo pomeriggio, quando le tartarughe salgono a respirare, e un\'uscita in barca con il centro diving nei canali vicini. L\'ultimo giorno senza programmi: kayak o SUP sulla laguna piatta del mattino, spa, una passeggiata con la bassa marea e, per chi vuole, lo snorkeling notturno guidato.',
+        'Molti resort di Ari Sud mandano lo speedboat a prendere gli ospiti sulle isole vicine; per quelli lontani si torna a Velana e si prende l\'idrovolante, che vola solo di giorno e conferma spesso l\'orario il giorno prima. Al resort cambiano le regole: alcol, bikini ovunque, cene in spiaggia. Il primo pomeriggio si esplora la house reef, dopo aver chiesto i punti di entrata e uscita sicuri. Il giorno dopo la house reef l\'ho girata al mattino presto e di nuovo nel tardo pomeriggio, quando le tartarughe salgono a respirare; in mezzo, un\'uscita in barca con il centro diving nei canali vicini. L\'ultimo giorno senza programmi: kayak o SUP sulla laguna piatta del mattino, spa, una passeggiata con la bassa marea e, per chi vuole, lo snorkeling notturno guidato.',
       tratte: [],
       senzaStrada: 'Da Dhigurah al resort con lo speedboat del resort: distanza e durata dipendono dal resort scelto. Per i resort lontani si torna a Velana e si prende l\'idrovolante.',
       luoghi: [
@@ -297,7 +298,7 @@ export const guidaMaldive: Guida = {
         { voce: 'Abbigliamento', valore: 'Bikini solo sulla bikini beach segnalata. Altrove spalle e ginocchia coperte; per il bagno maglietta e pantaloncini. Nudismo e topless vietati ovunque, resort compresi.', fonti: ['vs'] },
         { voce: 'Comportamento', valore: 'Niente effusioni in pubblico, silenzio vicino alle moschee durante la preghiera, scarpe tolte entrando nelle case, foto alle persone con permesso. Vietato fotografare uniformi, edifici pubblici e manifestazioni.', fonti: ['vs'] },
         { voce: 'Venerdì', valore: 'Giorno di festa: negozi e caffè chiusi dalla tarda mattinata al primo pomeriggio, traghetti fermi sulle tratte lunghe, escursioni ridotte.' },
-        { voce: 'Ramadan 2027', valore: 'Indicativamente dall\'8 febbraio all\'8-9 marzo, con la festa di fine digiuno subito dopo; la data dipende dall\'avvistamento della luna. Di giorno non mangiare, bere o fumare in pubblico fuori dai resort.', fonti: ['ramadan-mv', 'vs'] },
+        { voce: 'Ramadan 2027', valore: 'Indicativamente dall\'8 febbraio all\'8 marzo, con la festa di fine digiuno il 9 marzo; la data la fissa il comitato per l\'avvistamento della luna e può spostarsi di un giorno. Di giorno non mangiare, bere o fumare in pubblico fuori dai resort.', fonti: ['ramadan-mv', 'vs'] },
         { voce: 'Leggi', valore: 'Droga punita con l\'ergastolo anche per quantità minime. Atti omosessuali punibili. Vietati i commenti offensivi sull\'Islam, anche sui social.', fonti: ['vs'] },
       ],
     },

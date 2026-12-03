@@ -242,7 +242,7 @@ export const guidaTransilvaniaExpress: Guida = {
       titolo: "Clima e periodo",
       righe: [
         { voce: "Clima", valore: "Continentale: inverni molto freddi, con neve e ghiaccio fino a -20 °C, estati fino a 40 °C e oltre. Primavera e autunno miti, ma in montagna il tempo cambia in fretta.", fonti: ["vs"] },
-        { voce: "Transfăgărășan", valore: "Per percorrerla tutta serve andare tra luglio e metà ottobre. A fine ottobre e a novembre il tratto alto può essere già chiuso: resta la funivia da Bâlea Cascadă.", fonti: ["balea", "g4-chiusura", "financiarul"] },
+        { voce: "Transfăgărășan", valore: "Il tratto alto non ha date fisse: di solito apre tra fine giugno e luglio e chiude con la prima neve, tra fine ottobre e metà novembre. Quando è chiuso, al Lago Bâlea si sale con la funivia da Bâlea Cascadă.", fonti: ["balea", "g4-chiusura", "financiarul"] },
         { voce: "Ponte di Halloween", valore: "Il periodo del viaggio: foliage, freddo, pioggia o neve possibili. Peleș può essere chiuso per manutenzione in autunno: controlla prima.", fonti: ["peles"] },
         { voce: "Festività", valore: "1° dicembre festa nazionale; 25-26 dicembre e 1-2 gennaio molti siti chiusi." },
       ],

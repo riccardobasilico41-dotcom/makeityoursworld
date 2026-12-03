@@ -36,7 +36,7 @@ export const norvegia: Paese = {
       documento: 'Carta d\'identità valida per l\'espatrio o passaporto, validi per tutto il soggiorno. Le Svalbard sono fuori da Schengen: lì ci sono controlli di frontiera.',
       visto: 'Nessun visto per i cittadini UE. UK e USA: senza visto fino a 90 giorni su 180 in area Schengen, con impronte e foto EES al primo ingresso. ETIAS non ancora attivo.',
       vaccini: 'Nessuna obbligatoria. Basta essere in regola con le vaccinazioni di routine, morbillo compreso; si possono valutare epatite A e B, contro le zecche solo se si sta molto all\'aperto.',
-      prese: '220V, prese europee continentali: le spine italiane tipo C e F entrano, per quelle tipo L serve un adattatore.',
+      prese: '230V, prese europee continentali: le spine italiane tipo C e F entrano, per quelle tipo L serve un adattatore.',
       sim: 'La Norvegia è nello Spazio economico europeo: il roaming funziona come in Italia, nei limiti della propria offerta. In alternativa c\'è la SIM prepagata locale (kontantkort).',
       pagamenti: 'Quasi senza contanti: si paga con carta anche per piccole cifre. Alcuni uffici postali e negozi rifiutano le carte di credito estere ma accettano quelle di debito.',
       mance: 'Non è un\'abitudine diffusa. Nei bar e nei ristoranti, per un buon servizio, si lascia tra il 5 e il 15%, sempre facoltativo.',

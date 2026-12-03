@@ -21,7 +21,7 @@ export const paesiBassi: Paese = {
   durataConsigliata:
     '3-4 giorni per il centro storico, l\'anello dei canali e i musei principali; il resto dei Paesi Bassi resta fuori.',
   budgetIndicativo:
-    'Amsterdam è una delle capitali più care dell\'Europa occidentale, come Parigi o Londra. Le voci fisse che pesano di più sono i biglietti dei musei maggiori (Rijksmuseum e Van Gogh Museum, circa 20-25 € l\'uno) e la Casa di Anna Frank (circa 16 €, da prenotare con largo anticipo), più il noleggio bici (10-15 € al giorno) e una crociera sui canali (15-20 €).',
+    'Amsterdam è una delle capitali più care dell\'Europa occidentale, come Parigi o Londra. Le voci fisse che pesano di più sono i biglietti dei musei maggiori (Rijksmuseum e Van Gogh Museum, circa 25 € l\'uno) e la Casa di Anna Frank (16,50 €, da prenotare con largo anticipo), più il noleggio bici (circa 12-20 € al giorno) e una crociera sui canali (15-20 €).',
   stileViaggio: ['città', 'arte', 'storia', 'cicloturismo'],
   scheda: {
     documenti:
@@ -46,7 +46,7 @@ export const paesiBassi: Paese = {
       'Oceanico, mite ma instabile tutto l\'anno: piove spesso, anche d\'estate, e il vento (Amsterdam è vicina al mare) si sente soprattutto sui canali e in bicicletta. Le temperature di rado sono estreme, in un senso o nell\'altro, ma un k-way o un ombrello compatto servono in ogni stagione.',
     festivita:
       'Il 27 aprile, Koningsdag (Festa del Re), è l\'evento cittadino più grande dell\'anno: Amsterdam si veste d\'arancione, i canali si riempiono di barche e il centro diventa un unico grande mercatino e festa di strada. La città è bellissima ma affollatissima, e gli alloggi vanno prenotati con largo anticipo. A dicembre mercatini di Natale e luci lungo i canali (Amsterdam Light Festival, da fine novembre a gennaio).',
-    emergenze: 'Numero unico europeo 112. L\'Ambasciata d\'Italia è all\'Aia; ad Amsterdam c\'è un Consolato Generale d\'Italia.',
+    emergenze: 'Numero unico europeo 112. L\'Ambasciata d\'Italia è all\'Aia e ha anche la cancelleria consolare per tutto il Paese: ad Amsterdam non c\'è un consolato generale.',
     primaDiPartire: {
       documento: 'Passaporto o carta d\'identità elettronica (CIE) in corso di validità. UK e USA: passaporto emesso da meno di 10 anni e valido 3 mesi oltre l\'uscita da Schengen.',
       visto: 'Nessun visto: paese UE e Schengen. UK e USA: senza visto fino a 90 giorni ogni 180, con registrazione EES (impronte e foto) al primo ingresso. ETIAS non ancora attivo.',

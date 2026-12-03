@@ -26,7 +26,7 @@ export const baliSulawesiRajaAmpatMeta: TripMeta = {
     'Three islands in twelve days is a taste: each island would deserve at least a week',
     'Domestic flight routes and times change often: no tight connections',
     'From May to September the wind blows in Raja Ampat: longer transfers and outings that can be canceled',
-    'The Raja Ampat permit fee for foreigners changes often: you pay it locally, in Sorong or Waisai',
+    'Raja Ampat has two fees: the regency fee (1,000,000 IDR for foreigners since 2026) and the marine park fee, paid separately',
     'No ATMs on the Raja Ampat islands: withdraw in Sorong or Waisai',
     'Few hospitals in the Papua region: you need insurance that covers evacuation',
     'Strong currents in Raja Ampat: some spots are only done at the right times',
@@ -64,7 +64,7 @@ export const baliSulawesiRajaAmpatMeta: TripMeta = {
     { etichetta: 'Bali tourist levy', valore: '150,000 IDR per person' },
     { etichetta: 'North Sulawesi tours with Wale Adventure', valore: 'day trips to Tangkoko or Bunaken €62 per person, Tomohon €42, minimum 2 people (website price list)' },
     { etichetta: 'Sorong-Waisai ferry', valore: 'ticket at the port, economy or VIP' },
-    { etichetta: 'Raja Ampat permit (PIN)', valore: 'mandatory, paid in Sorong or Waisai; the fee for foreigners changed in 2026' },
+    { etichetta: 'Raja Ampat regency and marine park fees', valore: 'regency fee 1,000,000 IDR per person for foreigners (about €50), online or in Waisai; marine park fee extra on kkprajaampat.id' },
     { etichetta: 'Raja Ampat homestays', valore: undefined },
   ],
 }

@@ -79,7 +79,7 @@ export const esperienzeBolivia: Esperienza[] = [
     durata: '3 days, 2 nights (there is also a one-day version on the salar alone)',
     periodo:
       "May-October for the dry salar that can be crossed in full; January-March for the mirror effect, though with several stops inaccessible",
-    costo: 'roughly $150-250 per person depending on the operator, plus the entrance to the Eduardo Avaroa reserve',
+    costo: 'roughly $200-350 per person depending on the operator, plus the entrance to the Eduardo Avaroa reserve',
     comePrenotare:
       "Through the agencies in Uyuni or La Paz. Choose the agency on vehicle maintenance, not on price: you travel on isolated tracks above 4,500 meters, where a serious breakdown is a hard problem to solve.",
     cosaPortare:

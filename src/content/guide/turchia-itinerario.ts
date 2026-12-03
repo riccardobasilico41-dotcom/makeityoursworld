@@ -2,8 +2,9 @@ import type { Guida } from './types'
 
 /**
  * Guida PDF «Turchia in 16 giorni». Il racconto viene da
- * src/content/viaggi/73-turchia-itinerario.md, che «non contiene esperienze dirette»:
- * qui le giornate sono in forma impersonale, senza ricordi dell'autore.
+ * src/content/viaggi/73-turchia-itinerario.md. Il viaggio è di Rick (confermato, Cappadocia
+ * compresa), ma il testo è in voce di guida e i ricordi del diario non sono ancora annotati:
+ * qui le giornate restano in forma impersonale.
  *
  * Verifica del 2 dicembre 2026:
  * - Ingresso, sicurezza, sanità, guida, emergenze, ambasciata e consolati: Viaggiare Sicuri,

@@ -24,7 +24,7 @@ export const destinazioniAustria: Destinazione[] = [
       "The Prater, the large public park since 1766, with the Wiener Riesenrad, the Ferris wheel built in 1897 for Emperor Franz Joseph's jubilee and for decades the tallest in the world",
     ],
     cosaFare: [
-      "Sit down at least once in a historic café (Café Central, Café Sacher or Landtmann among the best known) to understand Kaffeehauskultur first-hand, the Viennese coffee culture recognized by UNESCO as intangible cultural heritage since 2011",
+      "Sit down at least once in a historic café (Café Sacher, Landtmann or Hawelka among the best known; Café Central has been closed for restoration since 16 March 2026, with reopening announced for autumn 2026: check cafecentral.wien) to understand Kaffeehauskultur first-hand, the Viennese coffee culture recognized by UNESCO as intangible cultural heritage since 2011",
       "Climb the south tower of St. Stephen's Cathedral for a view from above over the rooftops of the historic center",
       "Attend a performance at the State Opera with a standing ticket (Stehplatz), starting from about €13, one of the cheapest ways in the world to see a top-level opera",
       "A ride on the Wiener Riesenrad at the Prater, especially at sunset",
@@ -35,10 +35,10 @@ export const destinazioniAustria: Destinazione[] = [
     doveMangiare:
       "Wiener Schnitzel, the breaded veal cutlet, is the signature dish; Tafelspitz, the Viennese boiled beef, is just as traditional. Among desserts, Sachertorte (the famous chocolate cake with apricot jam, born right in Vienna) and Apfelstrudel. The Naschmarkt is the best place for an informal meal among different cuisines; the historic cafés, besides coffee, often serve pastries and small meals throughout the day.",
     comeArrivare:
-      "Vienna-Schwechat Airport (VIE), about 18 km from the centre. The City Airport Train (CAT) normally reaches Wien Mitte in 16 minutes (about €14.90 one way), but from late August 2026 to late October 2027 it doesn't enter the city because of works on the line and is replaced by buses. ÖBB trains cost less: the S7 to Wien Mitte and Railjets to the Hauptbahnhof in about 15 minutes, about €5 with the airport-to-city ticket. Vienna Airport Lines buses cost about €11; fixed-price taxis, Uber and Bolt about €40-50. A plain Wiener Linien city ticket doesn't cover the stretch to the airport. By train from Italy there are direct services from several northern cities; from Prague about 4 hours.",
+      "Vienna-Schwechat Airport (VIE), about 18 km from the centre. The City Airport Train (CAT) normally reaches Wien Mitte in 16 minutes (about €14.90 one way), but from 7 September 2026 to late October 2027 the line through the city is closed and CAT buses run between Wien Mitte and the airport instead. ÖBB trains cost less, about €5 with the airport-to-city ticket: Railjets to the Hauptbahnhof in about 15 minutes; during the same period the S7 terminates at St. Marx (then tram 18 or 71) and doesn't reach Wien Mitte. Vienna Airport Lines buses cost about €11; fixed-price taxis, Uber and Bolt about €40-50. A plain Wiener Linien city ticket doesn't cover the stretch to the airport. By train from Italy there are direct services from several northern cities; from Prague about 4 hours.",
     comeSpostarsi: "The historic center is largely on foot. For the rest of the city, U-Bahn, tram and bus of Wiener Linien, with single tickets or day/multi-day passes. You don't need a car.",
     periodoMigliore: 'April-May and September-October for the mild weather and smaller crowds; June-August is high season, crowded especially at Schönbrunn and Stephansplatz; November-March is cold but manageable, with the Christmas markets in December',
-    costi: "Daily budget per person, excluding flights: low €80-100 (hostel or room in Leopoldstadt, sausage stands and markets, a transport day pass); mid €150-220 (three-star hotel in a double, two restaurant meals, two major museums at €20-25); high €300 and up (hotel in the Innere Stadt, restaurants and historic cafés, stalls seats at the Opera). Standing tickets at the Opera start at about €13.",
+    costi: "Daily budget per person, excluding flights: low €80-100 (hostel or room in Leopoldstadt, sausage stands and markets, a transport day pass); mid €150-220 (three-star hotel in a double, two restaurant meals, two major museums at €20-30); high €300 and up (hotel in the Innere Stadt, restaurants and historic cafés, stalls seats at the Opera). Standing tickets at the Opera start at about €13.",
     erroriDaEvitare: [
       'Showing up at Schönbrunn or the Belvedere in high season without a ticket booked online: lines on site can exceed an hour',
       'Underestimating Kaffeehauskultur as a mere coffee break: in the historic cafés the table is "rented" for as long as you like: it is a precise cultural custom, to be taken slowly',
@@ -66,7 +66,7 @@ export const destinazioniAustria: Destinazione[] = [
         come: "In the centre, on foot; the nearest metro stop is Herrengasse (U3).",
         quando: "Opening times on the official website; the redesigned Sisi Museum reopens on 19 November 2026. Weekday mornings.",
         tempo: "2 hours",
-        costo: "Sisi Museum €15, with guided tour of the apartments €33 (2026)",
+        costo: "Sisi Museum with the Imperial Apartments and Silver Collection €27, with a guided tour €33 (2026)",
         lat: 48.2077,
         lng: 16.36561,
         url: "https://www.sisimuseum-hofburg.at",
@@ -332,15 +332,15 @@ export const destinazioniAustria: Destinazione[] = [
       },
       {
         domanda: "How do standing tickets at the State Opera work?",
-        risposta: "They cost from about €13 to €18 and are sold only on the day of the performance: a first batch online from 10am, a second at the box office from 80 minutes before curtain.",
+        risposta: "They cost from about €13 to €18 and are sold only on the day of the performance: partly online and partly at the standing-room box office before the show: times and rules on the Staatsoper website.",
       },
       {
         domanda: "Is the CAT airport train running?",
-        risposta: "From late August 2026 to late October 2027 the City Airport Train doesn't enter the city because of works on the line and is replaced by buses. ÖBB trains to Wien Mitte and the Hauptbahnhof remain the cheapest option, about €5.",
+        risposta: "From 7 September 2026 to late October 2027 the line through the city is closed and the City Airport Train is replaced by CAT buses between Wien Mitte and the airport. ÖBB trains remain the cheapest option, about €5: Railjets to the Hauptbahnhof, while the S7 terminates at St. Marx.",
       },
       {
         domanda: "Is a day pass for public transport worth it?",
-        risposta: "Yes, if you take more than two rides a day: a single costs €3.20 since 2026, and the 24-hour ticket pays for itself in about three rides. The old town is walkable anyway.",
+        risposta: "Yes, if you take more than two rides a day: a single costs €3.20 since 2026 and the 24-hour ticket €10.20 (€9.70 digital): it pays off from the fourth ride. The old town is walkable anyway.",
       },
       {
         domanda: "Where is the best area to stay in Vienna?",

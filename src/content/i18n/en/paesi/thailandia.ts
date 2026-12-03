@@ -13,7 +13,7 @@ export const thailandia: Paese = {
   scheda: {
     documenti:
       "Passport with at least 6 months of remaining validity. A recent change: from September 15, 2026 the visa exemption for Italian citizens, and for many other nationalities (check yours), is back to 30 days per entry, after the period in which it had been extended to 60. The Thailand Digital Arrival Card (TDAC) is also mandatory, to be filled in online within the 72 hours before arrival and shown at the border. Proof of funds may be requested: 20,000 THB per person, 40,000 per family.",
-    valuta: 'Thai baht (THB), roughly €1 = 35-40 THB.',
+    valuta: 'Thai baht (THB), about €1 = 37 THB at the December 2026 rate.',
     pagamenti:
       "ATMs are everywhere, but almost all Thai banks charge a flat fee of about 220 THB (roughly €6) on every withdrawal with a foreign card: it is best to withdraw rarely and in large amounts. 7-Elevens, open 24 hours and everywhere, serve for almost everything, but by law alcohol is sold from 11 a.m. to midnight (since 29 May 2026).",
     connettivita:

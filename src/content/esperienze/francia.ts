@@ -843,7 +843,7 @@ export const esperienzeFrancia: Esperienza[] = [
     nome: 'Le Gole del Verdon',
     localita: 'Gorges du Verdon, Alpes-de-Haute-Provence e Var',
     cosE:
-      'Il canyon più profondo d\'Europa, scavato dal fiume Verdon, con pareti di calcare che in alcuni tratti superano i settecento metri e un\'acqua verde smeraldo per le particelle di calcare in sospensione.',
+      'Uno dei canyon più profondi d\'Europa, scavato dal fiume Verdon, con pareti di calcare che in alcuni tratti arrivano a circa settecento metri e un\'acqua verde smeraldo per le particelle di calcare in sospensione.',
     percheFarla:
       'È uno dei paesaggi più spettacolari di Francia, e lo si può vivere in tre modi: a piedi sul fondo, in kayak dal lago di Sainte-Croix o dall\'alto lungo la strada panoramica.',
     durata: 'una giornata per la strada panoramica; una giornata intera o più per il fondo del canyon',
@@ -1092,7 +1092,7 @@ export const esperienzeFrancia: Esperienza[] = [
       'È una delle salite in funivia più spettacolari d\'Europa, va bene anche per chi non scia, e porta dritti in alta montagna, con il Monte Bianco a due passi.',
     durata: 'due-tre ore tra salita, terrazza e discesa',
     periodo:
-      'tutto l\'anno, ma **con vento forte la terrazza esterna può chiudere**: conviene controllare il giorno stesso.',
+      'tutto l\'anno tranne la chiusura per manutenzione tra inizio novembre e metà dicembre (nel 2026 fino al 18 dicembre); **con vento forte la terrazza esterna può chiudere**: conviene controllare il giorno stesso.',
     costo: 'biglietto della funivia caro, tra i più cari d\'Europa per un impianto turistico',
     comePrenotare: 'In alta stagione è quasi indispensabile prenotare online la fascia oraria: senza, le code superano le due ore.',
     cosaPortare:
@@ -1149,13 +1149,13 @@ export const esperienzeFrancia: Esperienza[] = [
     costo:
       'mezza pensione in rifugio ogni notte, con tariffe nella fascia alta delle Alpi; vanno messi in conto anche i pranzi al sacco ed eventuali funivie',
     comePrenotare:
-      '**I rifugi per l\'estate si prenotano da gennaio-febbraio**: è il vincolo su cui si costruisce tutto l\'itinerario, perché le tappe si incastrano tra loro e spostarne una spesso vuol dire rifare tutte le prenotazioni.',
+      '**I rifugi si prenotano dall\'autunno prima** (per l\'estate 2027 la piattaforma ufficiale ha aperto il 15 ottobre 2026): è il vincolo su cui si costruisce tutto l\'itinerario, perché le tappe si incastrano tra loro e spostarne una spesso vuol dire rifare tutte le prenotazioni.',
     cosaPortare:
       'Zaino da 30-40 litri, sacco lenzuolo (obbligatorio in tutti i rifugi), scarponi rodati, strati per la notte in quota, quando si scende vicino allo zero, guscio antipioggia, torcia frontale e **contanti** per i rifugi dove la carta non funziona perché non c\'è linea.',
     perChiEAdatta:
       'Servono allenamento e l\'abitudine a camminare più giorni di fila con lo zaino, non tecnica alpinistica: non ci sono tratti attrezzati obbligatori, ma le tappe sono lunghe (spesso 800-900 metri di dislivello) e vanno prese sul serio.',
     miaEsperienza:
-      'Il Tour du Mont Blanc si capisce attraversando i tre versanti uno dopo l\'altro. Quello francese è verticale e ghiacciato, con il massiccio che incombe da vicino; quello italiano si apre su prati larghissimi, con la parete che da lontano si vede intera; quello svizzero è ordinato, verde, curato quasi come un giardino. Tre modi del tutto diversi di stare sotto la stessa cima. Mi ha sorpreso soprattutto quanto sia internazionale: in rifugio si dorme con persone di dieci nazionalità che fanno lo stesso giro in senso opposto, e capita di ritrovarle su un colle tre giorni dopo. La regola che decide tutto, però, è burocratica: i rifugi finiscono già a gennaio-febbraio, e chi ci pensa a giugno, anche per settembre, spesso non trova più posto nelle tappe principali.',
+      'Il Tour du Mont Blanc si capisce attraversando i tre versanti uno dopo l\'altro. Quello francese è verticale e ghiacciato, con il massiccio che incombe da vicino; quello italiano si apre su prati larghissimi, con la parete che da lontano si vede intera; quello svizzero è ordinato, verde, curato quasi come un giardino. Tre modi del tutto diversi di stare sotto la stessa cima. Mi ha sorpreso soprattutto quanto sia internazionale: in rifugio si dorme con persone di dieci nazionalità che fanno lo stesso giro in senso opposto, e capita di ritrovarle su un colle tre giorni dopo. La regola che decide tutto, però, è burocratica: le prenotazioni aprono a metà ottobre dell\'anno prima e i rifugi si riempiono presto, e chi ci pensa a giugno, anche per settembre, spesso non trova più posto nelle tappe principali.',
     giudizio: 'imperdibile',
     alternative: [
       'Una versione ridotta di 3-5 tappe solo sul versante francese o su quello italiano',

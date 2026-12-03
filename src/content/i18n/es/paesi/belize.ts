@@ -41,7 +41,7 @@ export const belize: Paese = {
       "Número único 911. Muchos países no tienen embajada residente en Belice: la asistencia consular depende de la sede competente para la zona, que conviene consultar en las recomendaciones de viaje del Ministerio de Asuntos Exteriores de tu país antes de salir.",
     primaDiPartire: {
       documento: 'Pasaporte con al menos 6 meses de validez a la entrada.',
-      visto: 'Sin visado por turismo hasta 30 días, con billete de ida y vuelta y dinero suficiente para la estancia. Quien sale por tierra o mar paga 40 BZD (20 USD) de tasa.',
+      visto: 'Sin visado por turismo hasta 30 días, con billete de ida y vuelta y dinero suficiente para la estancia. Quien sale por tierra o mar paga 40 BZD (20 USD) de tasa. Antes de llegar y de salir se rellena el formulario digital de inmigración y aduanas en el portal oficial belizetravel.immigration.gov.bz.',
       vaccini: 'Fiebre amarilla obligatoria solo si llegas de países de riesgo. Recomendadas hepatitis A y B; fiebre tifoidea para zonas rurales o estancias largas.',
       pagamenti: 'El dólar estadounidense se acepta casi en todas partes, al cambio fijo de 1 USD = 2 BZD: no hace falta cambiar.',
       lingua: 'Inglés (oficial) y español.',

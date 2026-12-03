@@ -8,7 +8,7 @@ export const brightonSevenSistersMeta: TripMeta = {
   ritmo:
     'El primer día es un largo paseo junto al Támesis y por Richmond Park, con el tren desde Londres. El segundo es ligero, a pie por Brighton. El tercero es una caminata de unos 6 kilómetros por los acantilados, subiendo y bajando colinas, con autobús a la ida y a la vuelta.',
   trasporti:
-    'Tren de Londres Waterloo a Kingston y de Richmond a Waterloo el primer día. Luego tren de Londres Victoria o London Bridge a Brighton, o desde Gatwick. Autobuses 12 y 12X de Brighton a Seven Sisters Country Park, autobús desde East Dean o desde Birling Gap para la vuelta, tren a Londres.',
+    'Tren de Londres Waterloo a Kingston y de Richmond a Waterloo el primer día. Luego tren de Londres Victoria o London Bridge a Brighton, o desde Gatwick. Autobuses 12, 12A y 12X de Brighton a Seven Sisters Country Park, autobús desde East Dean o desde Birling Gap para la vuelta, tren a Londres.',
   stile: ['mare', 'città', 'natura', 'trekking', 'parchi'],
   adattoA: [
     'quien está en Londres y quiere un día o un fin de semana en la costa',

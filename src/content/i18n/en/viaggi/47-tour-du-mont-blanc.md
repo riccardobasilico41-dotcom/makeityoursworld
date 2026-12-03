@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-The Tour du Mont Blanc circles the highest massif in the Alps in full, about a hundred and seventy kilometers, crossing France, Italy and Switzerland. It isn't technical, but the stages are long: the constraint that structures everything is booking the huts, to be done in January-February for the summer.
+The Tour du Mont Blanc circles the highest massif in the Alps in full, about a hundred and seventy kilometers, crossing France, Italy and Switzerland. It isn't technical, but the stages are long: the constraint that structures everything is booking the huts, as soon as bookings open in mid-October of the year before (for summer 2027, on 15 October 2026).
 
 ## Scheda pratica
 - **When to go:** **mid-June to mid-September, with September the best month**
@@ -18,22 +18,22 @@ The Tour du Mont Blanc circles the highest massif in the Alps in full, about a h
 - **Sleeping bag liner required** in all the huts.
 - **Cash** for the huts with no card line.
 - **Regular afternoon thunderstorms**: start early to reach the hut before early afternoon.
-- **From the airport to the centre:** you fly into **Geneva (GVA)**, 1h15-1h40 from Chamonix: direct buses (FlixBus, AlpyBus, Swiss Tours and others) about €15-30 per person, to book online, with few evening runs · shared door-to-door shuttles about €40-50 per person, private transfers over €200 per vehicle · from Chamonix to Les Houches local bus or the Mont-Blanc Express train in 10-15 minutes, free with the guest card given by hotels and campsites · alternatively **Turin (TRN)** or **Milan Malpensa (MXP)** for those starting from Courmayeur, 2-3 hours away · the typical mistake is booking the last bus of the evening: with a delayed flight you are stranded.
+- **From the airport to the centre:** you fly into **Geneva (GVA)**, 1h15-1h40 from Chamonix: direct buses (FlixBus, AlpyBus, Swiss Tours and others) about €15-30 per person, to book online, with few evening runs · shared door-to-door shuttles about €40-50 per person, private transfers over €200 per vehicle · from Chamonix to Les Houches local bus or the Mont-Blanc Express train in 10-15 minutes: with the guest card given by hotels and campsites the train is free, the bus only discounted · alternatively **Turin (TRN)** or **Milan Malpensa (MXP)** for those starting from Courmayeur, 2-3 hours away · the typical mistake is booking the last bus of the evening: with a delayed flight you are stranded.
 
 ## Itinerario giorno per giorno
 ### Day 1 — Les Houches, start
-We set out from **Les Houches**, near Chamonix, toward Les Contamines-Montjoie. The loop is about a hundred and seventy kilometers long and not technical, but the stages are long and the pace is set by two things: the huts booked in January-February and the afternoon thunderstorms. Every day we started early, to be at the hut before early afternoon.
+We set out from **Les Houches**, near Chamonix, toward Les Contamines-Montjoie. The loop is about a hundred and seventy kilometers long and not technical, but the stages are long and the pace is set by two things: the huts booked months ahead and the afternoon thunderstorms. Every day we started early, to be at the hut before early afternoon.
 
 The first stage climbs to the **Col de Voza**, at about 1,650 meters, then drops toward Bionnassay and the valley floor of **Les Contamines**. Anyone who wants to skip the first climb can take the Bellevue cable car from Les Houches; those with the legs and the time can choose the **Col de Tricot** variant, harder, which passes below the Bionnassay glacier and over the suspension bridge. In all it is sixteen to twenty kilometers depending on the variant, with a lot of downhill: the first day is also when you find out whether your pack is too heavy. *Better to find out here, where there is still a village with shops, than on day four.*
 
 **In practice:** Les Houches is a few minutes from Chamonix by train or bus · six to seven hours of walking, longer with the Tricot variant · Les Contamines has shops and ATMs: stock up on cash before the more isolated huts.
 
 ### Day 2 — Toward the Col du Bonhomme
-With the climb to the **Col du Bonhomme** came the first big views of the massif. Here stages with 800-900 meters of elevation gain are the norm. From Les Contamines you leave early along the old Roman road that climbs past the church of **Notre-Dame de la Gorge**, then through pastures and small tarns up to the pass, at about 2,330 meters. Just above is the **Col de la Croix du Bonhomme** with its hut, the high point of the day; from there you descend to the village of **Les Chapieux**, or stay high and cross the more exposed Col des Fours.
+With the climb to the **Col du Bonhomme** came the first big views of the massif. Here stages with 800-900 meters of elevation gain are the norm. From Les Contamines you leave early along the old Roman road that climbs past the church of **Notre-Dame de la Gorge**, passes the **Refuge de la Balme**, at about 1,700 meters, and continues through pastures and small tarns up to the pass, at about 2,330 meters. Just above is the **Col de la Croix du Bonhomme**, the high point of the day: the hut on the pass has been closed for works since August 2026 and should reopen in 2029; from there you descend to the village of **Les Chapieux**, or stay high and cross the more exposed Col des Fours.
 
-It is a long stage, around eighteen to twenty-one kilometers, and the high section is where the weather changes fastest. Aim to reach the Col de la Croix du Bonhomme by late morning, take your break at the hut and drop toward Les Chapieux before the afternoon clouds build. *In early summer steep snowfields often linger below the passes: with hard snow in the morning, go carefully, and use poles if you have them.*
+It is a long stage, around eighteen to twenty-one kilometers, and the high section is where the weather changes fastest. Take your break at the Refuge de la Balme and fill your water bottles there: above it there is nowhere to stop until Les Chapieux. Aim to reach the Col de la Croix du Bonhomme by late morning and drop down before the afternoon clouds build. *In early summer steep snowfields often linger below the passes: with hard snow in the morning, go carefully, and use poles if you have them.*
 
-**In practice:** over a thousand meters of ascent, more than the average for the loop, and seven to eight hours of walking · avoid the Col des Fours in fog or snow · Les Chapieux is a tiny village with few beds, which need booking well ahead, like the huts.
+**In practice:** over a thousand meters of ascent, more than the average for the loop, and seven to eight hours of walking · avoid the Col des Fours in fog or snow · to split the stage, sleep at the Refuge de la Balme, open roughly mid-June to mid-September and bookable on the official TMB website · Les Chapieux is a tiny village with few beds, which need booking well ahead, like the huts.
 
 ### Day 3 — Entering Italy, Val Veny
 We crossed into Italy, and the slope opened onto huge meadows, with the wall of Mont Blanc seen in full from afar. From Les Chapieux you head up the valley past Ville des Glaciers and the Refuge des Mottets, then a long series of switchbacks leads to the **Col de la Seigne**, at about 2,520 meters, the border with Italy.
@@ -95,13 +95,13 @@ From there you descend to La Flégère and reach Chamonix on foot or by cable ca
 - **GR20 in Corsica:** for those looking for a harder, more technical trek, as a trip of its own.
 
 ## Dove abbiamo dormito
-Every night in a hut, booked from January-February for the summer.
+Every night in a hut, booked months ahead.
 
 ## Dove abbiamo mangiato
 Soups and polenta in the huts; in the valley raclette, tartiflette and the Savoyard cheeses.
 
 ## Practical tips / mistakes not to repeat
-- **Book the huts in January-February**, not in May.
+- **Book the huts as soon as bookings open**, in mid-October of the year before, not in May.
 - **Start early every day** because of the afternoon thunderstorms.
 - **Don't underestimate the elevation gain**: stages of 800-900 meters are the norm.
 

@@ -13,8 +13,8 @@ export const esperienzeSvezia: Esperienza[] = [
     durata: "in winter the chairlift stays open until 1:00 a.m.; a quick visit takes an hour or two, but you can stay all evening",
     periodo: 'winter season, roughly from mid-September to mid-April',
     costo:
-      "Chairlift only: about 350-450 SEK per person (roughly €35-40), ticket on site or online. \"Night up high\" package with a guide: overnight stay in a dormitory with sleeping bag, breakfast, dinner, thermal suit, sauna and chairlift included, about 2,990 SEK per person (roughly €270-310), Fridays only and by reservation.",
-    comePrenotare: "The chairlift ticket is bought directly at the STF Abisko Turiststation or online on the Visit Abisko/STF website; the package with dinner and overnight stay should be booked in advance, because places are limited.",
+      "Chairlift only: from 260 SEK per person (about €23). Night Visit with guide, chairlift and warm clothing: from 1,295 SEK (about €115). Mountaintop dinner: from 2,395 SEK (about €215). STF price list for the 2026-27 season, at the December 2026 exchange rate; book online, as the Night Visit takes only about forty people a night.",
+    comePrenotare: "The chairlift ticket is bought directly at the STF Abisko Turiststation or online on the Visit Abisko/STF website; the Night Visit and the mountaintop dinner should be booked in advance, because places are limited.",
     cosaPortare: "Heavy layers, even though the trip is short: at the top, waiting for the aurora, you stand still outdoors for a long time. Heavy gloves and a thermos with something hot help.",
     perChiEAdatta: "Anyone staying in Abisko, with no physical difficulty: you go up by chairlift, not on foot.",
     miaEsperienza:
@@ -86,7 +86,7 @@ export const esperienzeSvezia: Esperienza[] = [
     durata: 'the visit alone takes an hour or two; guests staying overnight have free, unlimited access to the ice structure for the whole stay',
     periodo: 'the seasonal ice version is open roughly from December to April; the permanent ICEHOTEL 365 all year',
     costo:
-      "Day admission (visit only): about 349 SEK adults (roughly €31), 249 SEK students/over 65 (roughly €22), 125 SEK children 7-15 (roughly €11), free under 7. Overnight in a \"cold\" ice room: about 3,995 SEK per night for 2 people (roughly €350); an artist suite: about 4,995 SEK per night for 2 people (roughly €440). Those who sleep in a cold room are still entitled to a bed in a warm room for the rest of the night, included in the price.",
+      "Day admission (visit only): 325 SEK adults (about €29), 225 SEK over 65 (about €20), 39 SEK children 4-12 (prices valid until December 2026). Overnight in a \"cold\" ice room: about 3,995 SEK per night for 2 people (roughly €350); an artist suite: about 4,995 SEK per night for 2 people (roughly €440). Those who sleep in a cold room are still entitled to a bed in a warm room for the rest of the night, included in the price.",
     comePrenotare: "The admission ticket is bought on site, without booking; the overnight stay, however, must be booked well in advance on the official website, especially for New Year.",
     cosaPortare: "For overnight guests: the thermal sleeping bag is provided by the property, but it is best to have a warm change of clothes for the morning.",
     perChiEAdatta: "Those who want an extreme experience, even for just one night, or those who prefer a guided visit and sleeping elsewhere (for example in Kiruna, as we did).",

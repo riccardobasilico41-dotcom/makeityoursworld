@@ -12,7 +12,7 @@ export const paesiBassi: Paese = {
   durataConsigliata:
     "3-4 days for the historic center, the canal ring and the main museums; the rest of the Netherlands is left out.",
   budgetIndicativo:
-    "Amsterdam is one of the most expensive capitals in Western Europe, like Paris or London. The fixed costs that weigh most are the tickets for the major museums (Rijksmuseum and Van Gogh Museum, about €20-25 each) and the Anne Frank House (about €16, to be booked well in advance), plus bike rental (€10-15 a day) and a canal cruise (€15-20).",
+    "Amsterdam is one of the most expensive capitals in Western Europe, like Paris or London. The fixed costs that weigh most are the tickets for the major museums (Rijksmuseum and Van Gogh Museum, about €25 each) and the Anne Frank House (€16.50, to be booked well in advance), plus bike rental (about €12-20 a day) and a canal cruise (€15-20).",
   stileViaggio: ['city', 'art', 'history', 'cycling'],
   scheda: {
     documenti:

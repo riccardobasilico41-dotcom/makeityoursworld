@@ -21,7 +21,7 @@ export const esperienzePolonia: Esperienza[] = [
     durata: 'circa 3,5 ore per il percorso guidato su entrambi i siti, più il trasporto andata e ritorno da Cracovia (circa 1h30 a tratta in bus, poco meno in tour organizzato)',
     periodo: 'tutto l\'anno; l\'estate porta caldo e più visitatori, l\'inverno un freddo intenso su un percorso in gran parte all\'aperto e privo di ombra a Birkenau',
     costo:
-      'l\'ingresso al Museo è gratuito. Il costo è quello del trasporto (bus di linea circa 34 PLN a tratta, treno fino a Oświęcim circa 16,50 PLN) oppure di un tour organizzato con transfer, guida e biglietto inclusi, di solito alcune decine di euro a persona.',
+      'la visita con guida-educatore per singoli costa 150 PLN in lingua straniera (circa 34 € al cambio di dicembre 2026; 140 PLN in polacco), con cuffie e navetta per Birkenau. L\'ingresso è gratuito solo senza guida, con pass a numero limitato e in orari ristretti. A parte il trasporto: bus di linea circa 34 PLN a tratta, treno fino a Oświęcim circa 16,50 PLN; in alternativa un tour organizzato con transfer e guida, di solito alcune decine di euro a persona.',
     comePrenotare:
       'Obbligatoria in anticipo, solo online sul sito ufficiale visit.auschwitz.org: le entry card (comprese quelle gratuite per il tour senza guida) si possono prenotare fino a tre mesi prima e non sono più acquistabili in loco. Gli slot, soprattutto quelli in fascia guidata e in alta stagione, si esauriscono con settimane di anticipo.',
     cosaPortare: 'Un documento d\'identità (il nome sulla entry card deve corrispondere), abbigliamento comodo e adatto alla stagione (a Birkenau non c\'è quasi ombra) e uno zaino piccolo: c\'è un limite di dimensione per i bagagli ammessi, con deposito a pagamento per quelli più grandi.',
@@ -44,8 +44,8 @@ export const esperienzePolonia: Esperienza[] = [
     percheFarla:
       'Nella zona non c\'è un\'altra visita simile: si scende centinaia di gradini in un mondo scavato a mano in sette secoli di lavoro, con una cattedrale sotterranea che è insieme luogo di culto attivo e capolavoro di scultura popolare.',
     durata: 'Percorso Turistico standard 2-3 ore; esiste anche il più impegnativo Percorso dei Minatori, di circa 3 ore, con attività pratiche (si scava e ci si muove in spazi più stretti)',
-    periodo: 'tutto l\'anno: la miniera ha una temperatura costante sui 14-16°C qualunque sia la stagione in superficie, quindi è anche una buona opzione nelle giornate più calde o più fredde',
-    costo: 'biglietto standard del Percorso Turistico attorno ai 120 PLN (circa 25-28 €), con riduzioni; i tour con trasporto da Cracovia incluso partono da 50-60 € circa a persona',
+    periodo: 'tutto l\'anno: la miniera ha una temperatura costante sui 17-18 °C qualunque sia la stagione in superficie, quindi è anche una buona opzione nelle giornate più calde o più fredde',
+    costo: 'Percorso Turistico: intero circa 143-159 PLN secondo la stagione (circa 32-36 € al cambio di dicembre 2026), ridotto da 121 PLN; i tour con trasporto da Cracovia incluso partono da 50-60 € circa a persona',
     comePrenotare: 'Consigliata la prenotazione online in anticipo, soprattutto nei weekend e in alta stagione, per scegliere una fascia oraria e ridurre l\'attesa in loco.',
     cosaPortare: 'Una felpa o giacca leggera anche d\'estate, per via della temperatura costante sottoterra; scarpe comode per gli oltre 800 scalini di discesa (si risale invece con un ascensore).',
     perChiEAdatta: 'Adatta a quasi tutti; meno indicata a chi soffre di claustrofobia grave, vista la lunga permanenza sottoterra in spazi a tratti stretti.',

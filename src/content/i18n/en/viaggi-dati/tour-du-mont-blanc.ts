@@ -21,9 +21,10 @@ export const tourDuMontBlancMeta: TripMeta = {
     'Crossing three countries in a single week of walking',
   ],
   criticita: [
-    'Huts are booked from January-February for the summer: it is the constraint that structures the whole itinerary',
+    'Huts are booked the autumn before (for summer 2027, from 15 October 2026): it is the constraint that structures the whole itinerary',
     'The stages regularly have 800-900 meters of elevation gain',
     'Summer afternoon thunderstorms are regular and violent: start early',
+    'The Refuge de la Croix du Bonhomme (day 2) is closed for works until 2029: take your break at the Refuge de la Balme instead',
     'Many huts accept only cash',
   ],
   budgetTotale: undefined,
@@ -54,8 +55,8 @@ export const tourDuMontBlancMeta: TripMeta = {
     },
     {
       titoloGiorno: 'Day 2 — Toward the Col du Bonhomme',
-      tratta: 'Climb to the Col du Bonhomme',
-      pernottamento: 'mountain hut',
+      tratta: 'Climb to the Col du Bonhomme and descent to Les Chapieux',
+      pernottamento: 'Les Chapieux',
       statoPernottamento: 'da-confermare',
       intensita: 'intenso',
       destinazioneSlug: 'montagne-francesi',

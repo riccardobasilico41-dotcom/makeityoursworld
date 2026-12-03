@@ -73,7 +73,7 @@ export const guidaBrightonSevenSisters: Guida = {
       luoghi: [
         { nome: 'Kingston Bridge e il lungofiume', gps: [51.4111, -0.3089], biglietto: 'Gratuito', nota: 'Pub sulla riva vicino al ponte.', fonti: ['osm'] },
         { nome: 'Coronation Stone', indirizzo: 'High Street, accanto alla Guildhall, Kingston upon Thames', gps: [51.4084, -0.3068], biglietto: 'Gratuito', fonti: ['osm'] },
-        { nome: 'Richmond Park', orari: 'Cancelli pedonali 7:30-20 secondo il sito ufficiale a dicembre 2026; a novembre e febbraio, con gli abbattimenti selettivi dei cervi, chiusi la notte. Cancelli per le auto 7:30-16 in inverno', biglietto: 'Gratuito', web: 'royalparks.org.uk', gps: [51.4433, -0.275], nota: 'Circa 600 cervi rossi e daini in libertà. Si sta ad almeno 50 metri e non si danno da mangiare: da settembre a novembre i maschi possono caricare.', fonti: ['richmondpark', 'osm'] },
+        { nome: 'Richmond Park', orari: 'Cancelli pedonali aperti giorno e notte, tranne durante gli abbattimenti selettivi dei cervi di novembre e febbraio, quando sono aperti 7:30-20 (di notte restano aperti il venerdì e il sabato). Cancelli per le auto dalle 7:30 (dalle 7 con l\'ora legale) al tramonto', biglietto: 'Gratuito', web: 'royalparks.org.uk', gps: [51.4433, -0.275], nota: 'Circa 630 cervi rossi e daini in libertà. Si sta ad almeno 50 metri e non si danno da mangiare: da settembre a novembre i maschi possono caricare.', fonti: ['richmondpark', 'osm'] },
         { nome: 'Isabella Plantation', gps: [51.4332, -0.2774], biglietto: 'Gratuito', nota: 'Azalee tra fine aprile e inizio maggio.', fonti: ['richmondpark', 'osm'] },
         { nome: 'Pembroke Lodge e King Henry\'s Mound', gps: [51.4449, -0.2948], biglietto: 'Gratuito', nota: 'Sale da tè nella villa georgiana. Dal Mound la vista su St Paul\'s a più di 15 km è protetta.', fonti: ['richmondpark', 'osm'] },
         { nome: 'Richmond Hill e Terrace Gardens', gps: [51.4541, -0.301], biglietto: 'Gratuito', nota: 'La vista sul Tamigi è protetta da una legge del Parlamento del 1902.', fonti: ['richmondview', 'osm'] },
@@ -110,9 +110,9 @@ export const guidaBrightonSevenSisters: Guida = {
       titolo: 'Le Seven Sisters, da Exceat a Birling Gap',
       paginaSito: '/destinazioni/inghilterra/seven-sisters',
       racconto:
-        'La mattina il bus 12 o 12X da Brighton fino al centro visitatori di Seven Sisters Country Park, a Exceat. Un sentiero piano segue i meandri del Cuckmere fino al mare, a Cuckmere Haven. Poi si sale sulle scogliere e si va verso est, su e giù per le sette «sorelle», sul prato in cima al gesso: circa 6 chilometri fino a Birling Gap, con il bar del National Trust e la scala per la spiaggia. Chi ha ancora gambe arriva al faro di Belle Tout. Il ritorno è in bus da East Dean o da Birling Gap, poi il treno da Eastbourne o da Brighton.',
+        'La mattina il bus 12, 12A o 12X da Brighton fino al centro visitatori di Seven Sisters Country Park, a Exceat. Un sentiero piano segue i meandri del Cuckmere fino al mare, a Cuckmere Haven. Poi si sale sulle scogliere e si va verso est, su e giù per le sette «sorelle», sul prato in cima al gesso: circa 6 chilometri fino a Birling Gap, con il bar del National Trust e la scala per la spiaggia. Chi ha ancora gambe arriva al faro di Belle Tout. Il ritorno è in bus da East Dean o da Birling Gap, poi il treno da Eastbourne o da Brighton.',
       tratte: [
-        { da: 'Brighton', a: 'Seven Sisters Country Park (Exceat)', km: 33, minuti: 60, mezzo: 'bus 12 o 12X', nelMioViaggio: 'circa un\'ora in bus; 34 minuti in auto' },
+        { da: 'Brighton', a: 'Seven Sisters Country Park (Exceat)', km: 33, minuti: 60, mezzo: 'bus 12, 12A o 12X', nelMioViaggio: 'circa un\'ora in bus; 34 minuti in auto' },
         { da: 'Exceat', a: 'Birling Gap', km: 6, minuti: 150, mezzo: 'a piedi sulle scogliere', nelMioViaggio: '2-3 ore con le salite' },
         { da: 'Birling Gap', a: 'East Dean', km: 2, minuti: 30, mezzo: 'a piedi' },
         { da: 'East Dean', a: 'Eastbourne, stazione', km: 6, minuti: 15, mezzo: 'bus 12' },
@@ -146,7 +146,7 @@ export const guidaBrightonSevenSisters: Guida = {
         { voce: 'Kingston e Richmond', valore: 'South Western Railway da Waterloo. Richmond è anche capolinea della District line e della London Overground. Si paga con la carta contactless, come in metropolitana.', fonti: ['nationalrail'] },
         { voce: 'Brighton', valore: 'Southern da Victoria, Thameslink da London Bridge, Blackfriars e St Pancras, in circa un\'ora, senza posto prenotato. Off-Peak dopo l\'ora di punta del mattino.', fonti: ['nationalrail'] },
         { voce: 'Da Gatwick', valore: 'Thameslink e Southern arrivano a Brighton in circa mezz\'ora, senza passare da Londra.', fonti: ['nationalrail'] },
-        { voce: 'Bus per le scogliere', valore: '12, 12A e 12X di Brighton & Hove tra Brighton, Seaford ed Eastbourne, con fermata al centro visitatori di Seven Sisters Country Park. Dal 2026 la domenica e nei festivi il 13X passa da Birling Gap e Beachy Head: orari sul sito di Brighton & Hove Buses.', fonti: ['sscp', 'bhbuses'] },
+        { voce: 'Bus per le scogliere', valore: '12, 12A e 12X di Brighton & Hove tra Brighton, Seaford ed Eastbourne, con fermata al centro visitatori di Seven Sisters Country Park. La domenica e nei festivi il 13X passa da Birling Gap e Beachy Head; a dicembre solo la domenica. Orari sul sito di Brighton & Hove Buses.', fonti: ['sscp', 'bhbuses'] },
       ],
     },
     {
@@ -177,7 +177,7 @@ export const guidaBrightonSevenSisters: Guida = {
       gruppo: 'Trasporti',
       voci: [
         { nome: 'National Rail', cosa: 'Orari e biglietti di South Western Railway, Southern e Thameslink', web: 'nationalrail.co.uk', stato: 'ufficiale', fonti: ['nationalrail'] },
-        { nome: 'Brighton & Hove Buses', cosa: 'Bus 12, 12X e 13X per le Seven Sisters, 77 per il Devil\'s Dyke', web: 'buses.co.uk', stato: 'non-provato', fonti: ['bhbuses'] },
+        { nome: 'Brighton & Hove Buses', cosa: 'Bus 12, 12A, 12X e 13X per le Seven Sisters, 77 per il Devil\'s Dyke', web: 'buses.co.uk', stato: 'non-provato', fonti: ['bhbuses'] },
         { nome: 'Transport for London', cosa: 'Zone, bus 65 e 371 tra Kingston e Richmond', web: 'tfl.gov.uk', stato: 'ufficiale', fonti: ['tfl-fare'] },
       ],
     },
@@ -228,11 +228,8 @@ export const guidaBrightonSevenSisters: Guida = {
   ],
   consultate: 'Consultate il 2 dicembre 2026. Orari invernali e di Natale cambiano spesso: prima di partire guarda sempre la fonte ufficiale.',
   nonVerificato: [
-    'Orari e frequenze 2026 dei bus 12, 12X e 13X (il sito di Brighton & Hove Buses non risponde ai controlli automatici); il 13X dal sito delle Seven Sisters non risulta',
     'Prezzo del Brighton i360 e durata del volo: dalla scheda del sito di novembre 2026',
     'Importo dell\'ingresso a pagamento del Palace Pier nei momenti di punta',
-    'Accetta solo carte il Royal Pavilion: la pagina ufficiale non indica i pagamenti',
-    'Orari dei cancelli pedonali di Richmond Park: il sito indica 7:30-20, la scheda del sito «di solito aperti giorno e notte»',
     'Prezzi dei treni da Londra, del biglietto giornaliero dei bus e degli alloggi',
     'Prezzi di Hampton Court, Ham House e Kew per le varianti',
     'Nomi di hotel e locali: non annotati nel viaggio',

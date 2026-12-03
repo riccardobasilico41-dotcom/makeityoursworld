@@ -12,7 +12,7 @@ export const polonia: Paese = {
   durataConsigliata:
     "3-4 days for Krakow, the historic center and the two most common day trips (Auschwitz-Birkenau and the Wieliczka Salt Mine); it is not meant to be extended to a tour of all of Poland.",
   budgetIndicativo:
-    "among the cheapest European capitals: meals, lodging and public transport cost a fraction of what they do in Western Europe. The fixed items are the Wieliczka Mine (about 120 PLN, a little over €25) and the transport to Auschwitz (bus or train, a few tens of PLN); entry to Auschwitz-Birkenau is free.",
+    "among the cheapest European capitals: meals, lodging and public transport cost a fraction of what they do in Western Europe. The fixed items are the Wieliczka Mine (full price about 143-159 PLN depending on the season, about €32-36; reduced from 121 PLN) and the transport to Auschwitz (bus or train, a few tens of PLN); entry to Auschwitz-Birkenau is free.",
   stileViaggio: ['city', 'history', 'remembrance', 'food'],
   scheda: {
     documenti:

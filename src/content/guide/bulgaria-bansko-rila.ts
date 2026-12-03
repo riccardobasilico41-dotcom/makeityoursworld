@@ -106,7 +106,7 @@ export const guidaBulgariaBanskoRila: Guida = {
       ],
       dormire: "Non annotato nel viaggio: la notte prima del volo si può passare a Sofia o vicino all'aeroporto.",
       nota: "Per il monastero si lascia l'autostrada Struma all'altezza di Kocherinovo. La strada nella valle di Rila d'inverno può essere ghiacciata: parti presto e arriva a Sofia con la luce.",
-      costiNoti: ["Nel viaggio il museo costava circa 4 €"],
+      costiNoti: ["Museo di Storia Ecclesiastica: 5 € (2026)"],
     },
     {
       numero: 6,

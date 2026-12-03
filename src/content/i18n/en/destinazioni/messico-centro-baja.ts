@@ -142,7 +142,7 @@ export const destinazioniMessicoCentroBaja: Destinazione[] = [
         "come": "Autobuses Teotihuacán bus from the Terminal del Norte, about an hour, or a tour; INAH ticket.",
         "quando": "At the 8 am opening, before the heat and the groups; Sundays are crowded.",
         "tempo": "Half a day",
-        "costo": "210 MXN for foreigners, about €10 (2026). According to news from August 2026 the Pyramid of the Moon is closed until further notice: ask at the ticket office.",
+        "costo": "210 MXN for foreigners, about €10 (2026). The pyramids can't be climbed: the Pyramid of the Sun has been closed to climbers for years, the Pyramid of the Moon since April 2026, until further notice. Ask at the ticket office.",
         "orari": "Daily 8-17, last entry at 16:30.",
         "lat": 19.693,
         "lng": -98.844,

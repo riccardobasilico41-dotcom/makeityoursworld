@@ -1678,7 +1678,7 @@ export const destinazioniSpagna: Destinazione[] = [
     comeSpostarsi: 'Metro (linea Euskotren/Metro Bilbao) efficiente per raggiungere il Guggenheim e le zone periferiche; il centro storico si gira a piedi.',
     periodoMigliore: 'giugno-settembre, come il resto del Nord: clima fresco e piovoso tutto l\'anno, con l\'estate come finestra più stabile.',
     costi:
-      "Guggenheim 12 € intero a novembre 2026 (la tariffa cambia con le mostre e d'estate è stata più alta), gratis sotto i 18 anni; Museo de Bellas Artes 12 €, gratis il martedì; biglietto combinato dei due musei 16 €. Puente de Vizcaya: traversata in navicella 0,60 €, passerella 11 €. Un giro di pintxos con bicchiere costa circa 20-30 € a persona. Budget indicativo al giorno a persona, con la doppia divisa in due: basso 70-90 €, medio 120-160 €, alto oltre 230 €.",
+      "Guggenheim 15 € intero, 7,50 € per studenti 18-26 anni e over 65, gratis sotto i 18 anni (2026); Museo de Bellas Artes 12 €, gratis il martedì; biglietto combinato dei due musei 20 €. Puente de Vizcaya: traversata in navicella 0,60 €, passerella 11 €. Un giro di pintxos con bicchiere costa circa 20-30 € a persona. Budget indicativo al giorno a persona, con la doppia divisa in due: basso 70-90 €, medio 120-160 €, alto oltre 230 €.",
     erroriDaEvitare: [
       'Visitare il Guggenheim di lunedì senza controllare prima: il museo chiude quasi tutti i lunedì, tranne un\'estensione stagionale estiva',
       'Trattare Bilbao come una tappa mordi e fuggi fra San Sebastián e la Cantabria: il Casco Viejo merita almeno una serata intera',
@@ -1691,7 +1691,7 @@ export const destinazioniSpagna: Destinazione[] = [
         "come": "Metro fino a Moyúa e poi a piedi, oppure tram fino alla fermata Guggenheim. Si può visitare anche solo l'esterno, che è libero, con la passeggiata sul fiume.",
         "quando": "Dal martedì alla domenica 10-19; fino alle 20 nella Settimana Santa e dal 15 giugno al 13 settembre. Chiuso il lunedì, tranne alcune aperture straordinarie, tra cui i lunedì d'estate. Chiuso il 25 dicembre e il 1 gennaio. Al mattino presto la luce sul titanio è migliore.",
         "tempo": "2-3 ore dentro, 30 minuti per l'esterno",
-        "costo": "12 € intero, gratis sotto i 18 anni (tariffa sul sito ufficiale a novembre 2026: cambia con la stagione e le mostre)",
+        "costo": "15 € intero, 7,50 € per studenti 18-26 anni e over 65, gratis sotto i 18 anni (dicembre 2026); l'ultimo giorno di ogni mostra, dalle 16 alle 19, sconto del 50%",
         "url": "https://www.guggenheim-bilbao.eus/",
         "consiglio": "Comprare il biglietto online e visitare prima le sale con Serra; poi l'esterno al tramonto.",
         "orari": "Martedì-domenica 10-19; fino alle 20 nella Settimana Santa e dal 15 giugno al 13 settembre. Lunedì chiuso, tranne i lunedì d'estate e alcune date (2026). Chiuso il 25 dicembre e il 1 gennaio; il 24 e il 31 dicembre chiude alle 17.",
@@ -1715,7 +1715,7 @@ export const destinazioniSpagna: Destinazione[] = [
         "come": "Metro fino a Plaza Elíptica o tram fino ad Abandoibarra o Guggenheim. Il museo è nel parco di Doña Casilda, in Plaza Eduardo Chillida.",
         "quando": "Il martedì l'ingresso è gratuito ma sono aperte solo alcune sale: per la collezione completa conviene un altro giorno.",
         "tempo": "1 ora e mezza-2 ore",
-        "costo": "12 € intero, 6 € ridotto, gratis sotto i 18 anni; combinato con il Guggenheim 16 € (2026)",
+        "costo": "12 € intero, 6 € ridotto, gratis sotto i 18 anni; combinato con il Guggenheim 20 € (2026)",
         "orari": "Lunedì, mercoledì-sabato 10-19 (le collezioni chiudono alle 18); martedì 10-18 con spazi ridotti; domenica 10-15. Chiuso il 25 dicembre, il 1 e il 6 gennaio.",
         "lat": 43.26597,
         "lng": -2.93785,
@@ -1953,7 +1953,7 @@ export const destinazioniSpagna: Destinazione[] = [
       },
       {
         "domanda": "Quanto costa il Guggenheim Bilbao?",
-        "risposta": "A novembre 2026 l'intero costa 12 €, ridotto 6 €, gratis sotto i 18 anni; il prezzo cambia con le mostre. Con il Museo de Bellas Artes c'è un biglietto combinato da 16 €."
+        "risposta": "A dicembre 2026 l'intero costa 15 €, il ridotto per studenti 18-26 anni e over 65 7,50 €, gratis sotto i 18 anni. Con il Museo de Bellas Artes c'è un biglietto combinato da 20 €."
       },
       {
         "domanda": "Serve la prenotazione per San Juan de Gaztelugatxe?",

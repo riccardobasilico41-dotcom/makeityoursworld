@@ -35,7 +35,7 @@ Dall'aeroporto si arriva in centro in metropolitana o in treno. Da Heathrow la E
 
 Il pomeriggio è per **Westminster**: il Palazzo del Parlamento con la torre del **Big Ben**, l'**Abbazia di Westminster** e Whitehall. L'Abbazia è la chiesa delle incoronazioni e delle sepolture reali, e si visita con un biglietto a orario. Chiude presto il pomeriggio. Si attraversa **St James's Park** fino a **Buckingham Palace**, tra il lago e gli scoiattoli. *Il cambio della guardia si fa la mattina e solo in certi giorni: chi vuole vederlo deve controllare il calendario e tornarci un altro giorno.* La sera si torna sul ponte di Westminster, la vista più famosa sul Parlamento, e si cena sulla riva sud.
 
-**In pratica:** Elizabeth line da Heathrow a partire da circa 14 sterline, Piccadilly line circa 6 · Abbazia di Westminster circa 31 sterline online, chiusa alle visite la domenica · per dormire, le zone di Paddington, South Bank o Bloomsbury sono comode per tutto l'itinerario.
+**In pratica:** Elizabeth line da Heathrow a partire da circa 14 sterline, Piccadilly line circa 6 · Abbazia di Westminster circa 32 sterline, chiusa alle visite la domenica · per dormire, le zone di Paddington, South Bank o Bloomsbury sono comode per tutto l'itinerario.
 
 ### Giorno 2 — British Museum, Covent Garden e il West End
 La mattina va al **British Museum**, con l'ingresso gratuito. Conviene arrivare all'apertura, alle dieci, con una fascia oraria prenotata online, anch'essa gratuita. Il museo è enorme e in un giorno non si vede. Conviene scegliere poche sale: la Stele di Rosetta, i marmi del Partenone, l'Egitto. La **Great Court**, il cortile coperto dalla volta di vetro, si vede entrando. Due o tre ore bastano, poi la stanchezza vince.
@@ -49,7 +49,7 @@ All'apertura si entra nella **Torre di Londra**, con i gioielli della Corona. I 
 
 Poi si attraversa **Tower Bridge** a piedi e si torna verso ovest lungo la riva sud: il **Borough Market** per pranzo, la **Tate Modern** nella vecchia centrale elettrica, il **Millennium Bridge** con St Paul's davanti. Il mercato è affollato all'ora di pranzo, e i banchi di cibo caldo hanno code lunghe. La Tate Modern è gratuita per la collezione permanente, e dal decimo piano della Blavatnik Building c'è una terrazza panoramica sulla città. Si arriva al London Eye per il tramonto. *Il giro della ruota dura una mezz'ora: con il biglietto a orario prenotato si evita la coda più lunga.*
 
-**In pratica:** Torre di Londra circa 37-38 sterline, apertura alle 9 (alle 10 la domenica e il lunedì) · Borough Market aperto tutti i giorni, con meno banchi il lunedì · London Eye da circa 29 sterline online, più caro alla cassa.
+**In pratica:** Torre di Londra circa 38 sterline, apertura alle 9 (alle 10 la domenica e il lunedì) · Borough Market aperto tutti i giorni, con meno banchi il lunedì · London Eye da circa 29 sterline online, più caro alla cassa.
 
 ### Giorno 4 — Notting Hill, Hyde Park e i musei di South Kensington
 Se è sabato, la mattina va al mercato di **Portobello Road**, tra le case color pastello di **Notting Hill**. Il sabato è il giorno degli antiquari; negli altri giorni restano frutta, verdura e qualche negozio. Si arriva presto, prima delle dieci, quando i banchi aprono e la folla non è ancora arrivata. Le facciate più fotografate sono nelle strade laterali intorno al mercato.

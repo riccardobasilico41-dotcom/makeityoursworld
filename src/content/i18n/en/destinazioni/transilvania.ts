@@ -1252,11 +1252,11 @@ export const destinazioniTransilvania: Destinazione[] = [
       {
         nome: "Transfăgărășan road",
         testo: "The mountain road built between 1970 and 1974 under Ceaușescu: hairpin bends that climb to Lake Bâlea, among the best roads I have ever driven. Closed in winter.",
-        come: "By car, from Sibiu or Curtea de Argeș. Usually open from late June to late October, depending on snow: status shown on signs at Curtea de Argeș and Cârțișoara.",
+        come: "By car, from Sibiu or Curtea de Argeș. Usually open from late June or July until the first snow, with no fixed dates: status shown on signs at Curtea de Argeș and Cârțișoara.",
         quando: "Summer and early autumn; returning to Bucharest on the same day is very long.",
         tempo: "full day",
         costo: "No toll on the road",
-        orari: "High section usually open from 20 June to 31 October, depending on snow.",
+        orari: "High section usually open from late June or July until the first snow, between late October and mid-November: there is no longer a fixed closing date (12 November in 2024, 27 October in 2026).",
         lat: 45.60248,
         lng: 24.61401,
         consiglio: "Leave early: the long return to Bucharest the same day takes its toll."
@@ -1328,14 +1328,14 @@ export const destinazioniTransilvania: Destinazione[] = [
       }
     ],
     attenzioni: [
-      "The Transfăgărășan is usually closed from late October to late June because of snow: check the status before leaving.",
+      "The high section of the Transfăgărășan closes with the first snow, usually between late October and mid-November, and reopens between late June and July: check the status before leaving.",
       "Book at the small restaurants in the centre, which have few tables.",
       "Drive carefully: tight bends and truck and motorbike traffic."
     ],
     faq: [
       {
         domanda: "When is the Transfăgărășan open?",
-        risposta: "The high section is usually open from 20 June to 31 October, but dates shift with the snow: check before setting off. The rest of the year Lake Bâlea can only be reached by cable car from Bâlea Cascadă."
+        risposta: "The high section usually opens between late June and July and closes with the first snow, between late October and mid-November: there are no fixed dates, so check the status before setting off. The rest of the year Lake Bâlea can only be reached by cable car from Bâlea Cascadă."
       },
       {
         domanda: "How long does it take to drive the Transfăgărășan?",

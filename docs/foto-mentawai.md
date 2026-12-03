@@ -31,8 +31,8 @@ WebP sotto i 200 KB, in `public/images/viaggi/sumatra-mentawai/`. I giorni sono 
 | Giorno 9, verso il mare | giorno-09-costa-siberut.webp | [Pemandangan Udara Permukiman Pesisir di Pulau Siberut](https://commons.wikimedia.org/wiki/File:Pemandangan_Udara_Permukiman_Pesisir_di_Pulau_Siberut.jpg) | Naila Fathinah | CC BY-SA 4.0 |
 | Giorno 10, spiagge di Sipora | giorno-10-spiaggia-sipora.webp | [Teluk Pasir Putih Pantai Tropis Mentawai](https://commons.wikimedia.org/wiki/File:Teluk_Pasir_Putih_Pantai_Tropis_Mentawai.jpg) | Naila Fathinah | CC BY-SA 4.0 |
 | Giorno 11, break del sud | giorno-11-lances-right.webp | [Lance's Right](https://commons.wikimedia.org/wiki/File:Lance%27s_Right.jpg) | Pathofkarma | CC BY-SA 4.0 |
-| Giorno 12, Sipora | giorno-12-pantai-jati-tuapejat.webp | [Pantai Jati 1](https://commons.wikimedia.org/wiki/File:Pantai_Jati_1.jpg) | S Kartika | CC BY-SA 4.0 |
-| Giorno 13, Tuapejat → Padang | giorno-13-porto-tuapejat.webp | [Dermaga Penyeberangan Kapal Feri Cepat](https://commons.wikimedia.org/wiki/File:Dermaga_Penyeberangan_Kapal_Feri_Cepat.jpg) | Naila Fathinah | CC BY-SA 4.0 |
+| Non più usata (dal 3/12/2026 il giorno 12 è il giorno del traghetto) | giorno-12-pantai-jati-tuapejat.webp | [Pantai Jati 1](https://commons.wikimedia.org/wiki/File:Pantai_Jati_1.jpg) | S Kartika | CC BY-SA 4.0 |
+| Giorno 12, Tuapejat → Padang | giorno-13-porto-tuapejat.webp | [Dermaga Penyeberangan Kapal Feri Cepat](https://commons.wikimedia.org/wiki/File:Dermaga_Penyeberangan_Kapal_Feri_Cepat.jpg) | Naila Fathinah | CC BY-SA 4.0 |
 | Scheda destinazione `mentawai` (`destinazioni/indonesia.ts` + en/es) | /images/indonesia/mentawai-costa-foresta.webp | [Ekosistem Pesisir Hutan Hujan Tropis Mentawai](https://commons.wikimedia.org/wiki/File:Ekosistem_Pesisir_Hutan_Hujan_Tropis_Mentawai.jpg) | Naila Fathinah | CC BY 4.0 |
 
 Il Giorno 14 resta senza foto, come gli ultimi giorni di partenza degli altri viaggi. La scheda `sumatra` aveva già la sua immagine (`/images/indonesia/sumatra.jpg`, lago Toba) e non l'ho toccata.
