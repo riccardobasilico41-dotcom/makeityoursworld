@@ -16,6 +16,21 @@
   --color-stone: oklch(33% 0.012 70);         /* #3B3833, più scuro per leggere sopra le filigrane */
   --color-ink: oklch(19% 0.006 60);           /* #161412 */
 
+  /* Colori di servizio, fuori dalla palette principale ma fissi: niente più esadecimali sparsi. */
+  --color-carta: #fbf8f2;        /* fondo dell'apertura con le filigrane */
+  --color-pergamena: #efe7d6;    /* fondo della mappa disegnata delle meraviglie */
+  --color-mappa: #e2e7e6;        /* fondo delle mappe (mondo, Paese) */
+  --color-mappa-riga: #c2cccc;   /* riga che ripete il contorno del Paese */
+  --color-mappa-griglia: #cbd4d4;/* meridiani e paralleli */
+  /* scala dei mesi (calendario del Paese e delle meraviglie): 5 = ideale … 1 = sconsigliato */
+  --color-mese-5: #2f6b3f;
+  --color-mese-4: #7fa37a;
+  --color-mese-4-bordo: #5f8a5a;
+  --color-mese-3: #e9d9a6;
+  --color-mese-3-bordo: #b9a15a;
+  --color-mese-2: #f6efdc;
+  --color-mese-2-bordo: #d8c99c;
+
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
@@ -33,6 +48,18 @@
   --color-rosso-dark: var(--color-rosso-dark);
   --color-stone: var(--color-stone);
   --color-ink: var(--color-ink);
+  --color-carta: var(--color-carta);
+  --color-pergamena: var(--color-pergamena);
+  --color-mappa: var(--color-mappa);
+  --color-mappa-riga: var(--color-mappa-riga);
+  --color-mappa-griglia: var(--color-mappa-griglia);
+  --color-mese-5: var(--color-mese-5);
+  --color-mese-4: var(--color-mese-4);
+  --color-mese-4-bordo: var(--color-mese-4-bordo);
+  --color-mese-3: var(--color-mese-3);
+  --color-mese-3-bordo: var(--color-mese-3-bordo);
+  --color-mese-2: var(--color-mese-2);
+  --color-mese-2-bordo: var(--color-mese-2-bordo);
   --font-display: var(--font-bricolage);
   --font-sans: var(--font-schibsted);
   --font-typewriter: "American Typewriter", var(--font-courier-prime), "Courier New", monospace;
@@ -101,12 +128,6 @@ html[data-marchio='visto'] .marchio-lettera {
 @media (prefers-reduced-motion: reduce) {
   .marchio-lettera { opacity: 1; animation: none; }
   .marchio-punto { animation: none; }
-}
-
-/* barra della pagina di caricamento (src/app/loading.tsx) */
-@keyframes scorri {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(300%); }
 }
 
 /* «Dove ho dormito» e «Dove ho mangiato» (pagina viaggio): ogni hotel o locale, cioè un
@@ -190,7 +211,8 @@ html[data-marchio='visto'] .marchio-lettera {
 
 /* Bottoni del sito (classi `btn btn-primario` o `btn btn-secondario`; il fondo del secondario
  * lo decide il contesto con bg-white o bg-cream): primario rosso pieno, secondario bordo nero 2 px. Altezza minima 48 px
- * (bersaglio tattile ≥ 44), angoli vivi. Pressione: un pixel verso il basso, niente altro. */
+ * (bersaglio tattile ≥ 44), angoli vivi. Pressione: un pixel verso il basso, niente altro.
+ * `btn-icona`: il bottone quadrato con la sola icona (frecce dei binari, salva, torna su), 44 px. */
 @utility btn {
   display: inline-flex;
   min-height: 3rem;
@@ -223,6 +245,42 @@ html[data-marchio='visto'] .marchio-lettera {
     background: var(--color-ink);
     color: var(--color-cream);
   }
+}
+
+@utility btn-icona {
+  display: inline-flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-ink);
+  border-radius: 0;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  transition: background-color var(--dur-micro) linear, color var(--dur-micro) linear, transform var(--dur-micro) var(--ease-out),
+    opacity var(--dur-short) linear, visibility var(--dur-short) linear, translate var(--dur-short) var(--ease-out);
+  &:hover {
+    background: var(--color-ink);
+    color: var(--color-cream);
+  }
+  &:active {
+    transform: translateY(1px);
+  }
+  &:disabled {
+    pointer-events: none;
+    opacity: 0.3;
+  }
+}
+
+/* Occhiello: la riga rossa in maiuscoletto sopra un titolo di sezione. */
+@utility occhiello {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-rosso);
 }
 
 /* Chip cliccabile (salti per area, Paesi di un'area, filtri rapidi): filo leggero, 44 px
@@ -271,11 +329,14 @@ html[data-marchio='visto'] .marchio-lettera {
   }
 }
 
-/* Le due sole schede del sito.
+/* Le schede del sito (vedi design.md § Schede).
  * - «feature» (`scheda` + `scheda-link`, sopra): bordo nero 2 px e ombra rossa, per gli elementi
- *   messi in evidenza (viaggi top della Home, aree, inviti all'azione, il ricordo).
+ *   messi in evidenza (viaggi top della Home, aree, inviti all'azione, il ricordo, il primo risultato del quiz).
  * - «lista» (`scheda-lista`): filo leggero su fondo bianco, per tutte le griglie e gli elenchi
- *   (archivio viaggi, destinazioni, esperienze, meraviglie, guide). Al passaggio il filo diventa nero. */
+ *   (archivio viaggi, destinazioni, esperienze, meraviglie, guide, liste). Al passaggio il filo diventa nero.
+ * - «riquadro» (`scheda-riquadro`): bordo nero 2 px senza ombra e senza stato di passaggio, per i
+ *   blocchi di contenuto non cliccabili (contatti consigliati, agenzie, proposte di collaborazione).
+ * Il focus da tastiera è uno solo: il filo rosso globale (`:focus-visible`), niente anelli propri. */
 @utility scheda-lista {
   border: 1px solid color-mix(in oklch, var(--color-alpine) 15%, transparent);
   background: white;
@@ -285,6 +346,34 @@ html[data-marchio='visto'] .marchio-lettera {
   &:has(a:hover, a:focus-visible) {
     border-color: var(--color-ink);
   }
+}
+@utility scheda-riquadro {
+  border: 2px solid var(--color-ink);
+}
+
+/* Foto in testa alle schede: contenitore con proporzione fissa (la decide la scheda: 4/3 per gli
+ * elenchi, 16/10 per i Paesi), fondo scuro mentre la foto arriva. Al passaggio sulla scheda (`group`)
+ * la foto si avvicina appena (3 %), sempre con la stessa durata; mai con «riduci movimento». */
+@utility scheda-foto {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-alpine-dark);
+  & img {
+    transition: transform 500ms var(--ease-out);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .group:hover .scheda-foto img {
+    transform: scale(1.03);
+  }
+}
+
+/* Velo sulla foto, dal basso: tiene leggibile l'etichetta. Uno solo in tutto il sito. */
+@utility velo-foto {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(to top, rgb(0 0 0 / 0.6), rgb(0 0 0 / 0.05) 55%, transparent);
 }
 
 /* Titoli. Due misure in tutto il sito:

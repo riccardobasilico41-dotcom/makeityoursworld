@@ -1,7 +1,6 @@
 import { ArrowUpRight, MessageCircle } from 'lucide-react'
 import { CONSIGLIATI } from '@/content/consigliati'
-import { TitoloSezione } from '@/components/scheda/Blocchi'
-import { HeartHandshake } from 'lucide-react'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import type { Lingua } from '@/lib/i18n/config'
 
 const T = {
@@ -23,20 +22,20 @@ export function Consigliati({ chiave, lingua }: { chiave: string; lingua: Lingua
   const t = T[lingua]
   return (
     <div>
-      <TitoloSezione>{t.titolo}</TitoloSezione>
+      <SectionHeading title={t.titolo} />
       <p className="mt-3 max-w-[70ch] text-sm leading-relaxed text-stone">{t.nota}</p>
-      <ul className="mt-6 grid gap-4 md:grid-cols-2">
+      <ul className="mt-6 grid gap-5 md:grid-cols-2">
         {voci.map((v) => {
           const nome = typeof v.nome === 'string' ? v.nome : v.nome[lingua]
           return (
-          <li key={nome} className="flex flex-col border-2 border-ink bg-cream p-5 sm:p-6">
+          <li key={nome} className="scheda-riquadro flex flex-col gap-3 bg-cream p-5 sm:p-6">
             <p className={`text-[11px] font-semibold uppercase tracking-[0.18em] ${v.fatto ? 'text-rosso' : 'text-stone/85'}`}>
               {v.cosa[lingua]} · {v.fatto ? t.fatto : t.nonFatto}
             </p>
-            <h3 className="mt-1 font-display text-xl text-alpine">{nome}</h3>
-            <p className="mt-2 flex-1 leading-relaxed text-stone">{v.testo[lingua]}</p>
+            <h3 className="titolo-scheda text-alpine">{nome}</h3>
+            <p className="flex-1 leading-relaxed text-stone">{v.testo[lingua]}</p>
             {(v.url || v.whatsapp) && (
-              <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+              <p className="mt-1 flex flex-wrap gap-x-5 gap-y-2">
                 {v.url && (
                   <a href={v.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-semibold text-rosso hover:underline">
                     {t.sito} <ArrowUpRight size={15} aria-hidden />

@@ -77,8 +77,6 @@ export function BinarioCard({ children, etichetta, mescola = false }: { children
     el.scrollBy({ left: verso * passo, behavior: ridotto ? 'auto' : 'smooth' })
   }
 
-  const freccia =
-    'inline-flex size-11 items-center justify-center border-2 border-ink bg-cream text-ink transition-[background-color,color,transform] duration-150 hover:bg-ink hover:text-cream active:translate-y-px disabled:pointer-events-none disabled:opacity-30'
 
   return (
     <div>
@@ -106,10 +104,10 @@ export function BinarioCard({ children, etichetta, mescola = false }: { children
           />
         </div>
         <div className="flex gap-2">
-          <button type="button" onClick={() => sposta(-1)} disabled={estremi.primo} aria-label={t.prima} className={freccia}>
+          <button type="button" onClick={() => sposta(-1)} disabled={estremi.primo} aria-label={t.prima} className="btn-icona">
             <ArrowLeft size={18} aria-hidden />
           </button>
-          <button type="button" onClick={() => sposta(1)} disabled={estremi.ultimo} aria-label={t.dopo} className={freccia}>
+          <button type="button" onClick={() => sposta(1)} disabled={estremi.ultimo} aria-label={t.dopo} className="btn-icona">
             <ArrowRight size={18} aria-hidden />
           </button>
         </div>

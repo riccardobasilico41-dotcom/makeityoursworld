@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { TripFilters } from '@/components/TripFilters'
-import { riduciPerScheda } from '@/components/TripCard'
+import { riduciPerScheda } from '@/lib/viaggio-scheda'
 import { getAllViaggi } from '@/lib/viaggi'
 import { siteConfig } from '@/lib/site-config'
 import { pageMetadata } from '@/lib/seo'
@@ -10,7 +10,6 @@ import { JsonLd } from '@/components/JsonLd'
 import { breadcrumbJsonLd, raccoltaJsonLd } from '@/lib/structured-data'
 import { linguaCorrente } from '@/lib/i18n/server'
 import type { Lingua } from '@/lib/i18n/config'
-import { copertine } from '@/lib/i18n/contenuti'
 import { datiFiltroViaggio, opzioniPaesi } from '@/lib/viaggi-filtri'
 import Link from '@/components/ui/Link'
 
@@ -65,7 +64,6 @@ export default async function ViaggiIndexPage() {
   const lingua = await linguaCorrente()
   const t = T[lingua]
   const viaggi = getAllViaggi(lingua)
-  const copertineViaggi = copertine(lingua)
 
   return (
     <>
@@ -103,9 +101,8 @@ export default async function ViaggiIndexPage() {
         <Container>
           <TripFilters
             viaggi={viaggi.map((v) => ({
-              ...riduciPerScheda(v),
+              ...riduciPerScheda(v, lingua),
               ...datiFiltroViaggio(v, lingua),
-              copertina: copertineViaggi[v.slug],
             }))}
             paesi={opzioniPaesi(lingua)}
           />

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { HOME } from '@/lib/i18n/briciole'
 import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { pageMetadata } from '@/lib/seo'
@@ -113,8 +114,8 @@ export default async function CreditiFotograficiPage() {
 
   return (
     <>
-      <PageHeader crumbs={[{ label: 'Home', href: '/' }, { label: t.titolo }]} title={t.titolo} lead={<p>{t.lead}</p>} />
-      <section className="py-16">
+      <PageHeader crumbs={[{ label: HOME[lingua], href: '/' }, { label: t.titolo }]} title={t.titolo} lead={<p>{t.lead}</p>} />
+      <section className="sezione">
         <Container>
           <p className="text-sm text-stone">{t.totale(visti.size)}</p>
           {(Object.keys(gruppi) as Gruppo[])

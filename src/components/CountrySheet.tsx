@@ -76,7 +76,7 @@ export async function CountrySheet({ scheda }: { scheda: SchedaPaese }) {
 
         return (
           <Reveal key={blocco.titolo}>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">{blocco.titolo}</h3>
+            <h3 className="occhiello">{blocco.titolo}</h3>
             <div className="mt-3 [&>details+details]:border-t-0">
               {voci.map((voce) => (
                 <Tendina key={voce.label} titolo={voce.label} compatta>

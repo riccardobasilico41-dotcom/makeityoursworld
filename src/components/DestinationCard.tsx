@@ -1,18 +1,14 @@
 import Link from '@/components/ui/Link'
 import Image from 'next/image'
-import { Waves, Trees, Landmark, Music, Tent, Compass } from 'lucide-react'
+import { Waves, Trees, Landmark, Music, Tent, Compass, Clock } from 'lucide-react'
 import type { Destinazione } from '@/lib/types'
 import { coloreTipo } from '@/lib/colori-etichette'
 import { plain } from '@/components/ui/Rich'
 import { linguaCorrente } from '@/lib/i18n/server'
 import { etichette } from '@/lib/i18n/etichette'
-import type { Lingua } from '@/lib/i18n/config'
-
-const T = {
-  it: { scopri: 'Scopri la destinazione' },
-  en: { scopri: 'Discover the destination' },
-  es: { scopri: 'Descubre el destino' },
-} satisfies Record<Lingua, Record<string, string>>
+import { EtichettaFoto } from '@/components/ui/EtichettaFoto'
+import { CTA, CtaScheda } from '@/components/ui/CtaScheda'
+import { SIZES } from '@/lib/schede'
 
 const TIPOLOGIA_ICON: Record<string, typeof Waves> = {
   mare: Waves,
@@ -30,51 +26,44 @@ const TIPOLOGIA_GRADIENT: Record<string, string> = {
   campeggio: 'from-[#5c4a2e] to-[#2b2013]',
 }
 
-export async function DestinationCard({ destinazione, paeseSlug }: { destinazione: Destinazione; paeseSlug: string }) {
+/**
+ * Scheda di una destinazione. L'etichetta sulla foto dice il tipo (mare, natura, cultura…), non il
+ * Paese: le destinazioni compaiono sempre dentro la pagina del loro Paese o sotto il suo nome, quindi
+ * il Paese sarebbe una ripetizione; il colore resta quello del tipo (`coloreTipo`).
+ */
+export async function DestinationCard({
+  destinazione,
+  paeseSlug,
+  sizes = SIZES.griglia3,
+}: {
+  destinazione: Destinazione
+  paeseSlug: string
+  sizes?: string
+}) {
   const lingua = await linguaCorrente()
-  const t = T[lingua]
   const tipoPrincipale = destinazione.tipologia[0] ?? 'mare'
   const Icon = TIPOLOGIA_ICON[tipoPrincipale] ?? Compass
   const gradient = TIPOLOGIA_GRADIENT[tipoPrincipale] ?? 'from-alpine to-alpine-dark'
 
   return (
-    <Link
-      href={`/destinazioni/${paeseSlug}/${destinazione.slug}`}
-      className="scheda-lista group flex flex-col overflow-hidden"
-    >
-      <div
-        role={destinazione.immagine ? undefined : 'img'}
-        aria-label={destinazione.immagine ? undefined : destinazione.imageAlt}
-        className={`relative flex min-h-[13rem] items-end overflow-hidden bg-gradient-to-br p-5 text-cream ${gradient}`}
-      >
+    <Link href={`/destinazioni/${paeseSlug}/${destinazione.slug}`} className="scheda-lista group flex h-full w-full flex-col overflow-hidden">
+      <div className={`scheda-foto flex aspect-[4/3] shrink-0 items-end p-5 sm:p-6 ${destinazione.immagine ? '' : `bg-gradient-to-br ${gradient}`}`}>
         {destinazione.immagine ? (
-          <Image
-            src={destinazione.immagine}
-            alt={destinazione.imageAlt}
-            fill
-            sizes="(min-width: 640px) 22rem, 82vw"
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
-          />
+          <>
+            <Image src={destinazione.immagine} alt={destinazione.imageAlt} fill sizes={sizes} className="object-cover" />
+            <div className="velo-foto" />
+          </>
         ) : (
-          <Icon
-            size={104}
-            strokeWidth={1}
-            className="pointer-events-none absolute -right-3 -top-3 text-cream/10 transition-transform duration-700 group-hover:scale-110"
-          />
+          <Icon size={104} strokeWidth={1} aria-hidden className="pointer-events-none absolute -right-3 -top-3 text-cream/10" />
         )}
-        {destinazione.immagine && (
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-black/5 to-transparent" />
-        )}
-        <p className="relative z-10 px-2 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-cream" style={{ backgroundColor: coloreTipo(tipoPrincipale) }}>
-          {etichette(destinazione.tipologia, lingua).join(' · ')}
-        </p>
+        <EtichettaFoto colore={coloreTipo(tipoPrincipale)}>{etichette(destinazione.tipologia, lingua).join(' · ')}</EtichettaFoto>
       </div>
-      <div className="flex flex-1 flex-col gap-2.5 p-5">
+      <div className="flex flex-1 flex-col gap-3 p-5 sm:p-6">
         <h3 className="titolo-scheda text-alpine">{destinazione.nome}</h3>
-        <p className="line-clamp-4 text-sm leading-relaxed text-stone">{plain(destinazione.introduzione)}</p>
+        <p className="line-clamp-3 text-sm leading-relaxed text-stone">{plain(destinazione.introduzione)}</p>
         {destinazione.luoghi && destinazione.luoghi.length > 0 && (
           // i primi luoghi della mini guida, come assaggio di cosa c'è dentro
-          <ul className="flex flex-wrap gap-1.5 pt-1">
+          <ul className="flex flex-wrap gap-1.5">
             {destinazione.luoghi.slice(0, 3).map((l) => (
               <li key={l.nome} className="bg-alpine/5 px-2 py-0.5 text-[11px] font-medium text-alpine">
                 {l.nome}
@@ -82,10 +71,13 @@ export async function DestinationCard({ destinazione, paeseSlug }: { destinazion
             ))}
           </ul>
         )}
-        <div className="mt-auto flex items-center justify-between pt-2">
-          <span className="text-xs text-stone/85">{destinazione.giorniConsigliati}</span>
-          <span className="text-sm font-medium text-rosso">{t.scopri}</span>
-        </div>
+        {destinazione.giorniConsigliati && (
+          <p className="mt-auto flex items-center gap-1.5 border-t border-ink/10 pt-3 text-xs text-stone">
+            <Clock size={14} aria-hidden className="text-rosso" />
+            {destinazione.giorniConsigliati}
+          </p>
+        )}
+        <CtaScheda className={destinazione.giorniConsigliati ? '' : 'mt-auto'}>{CTA.scopri[lingua]}</CtaScheda>
       </div>
     </Link>
   )

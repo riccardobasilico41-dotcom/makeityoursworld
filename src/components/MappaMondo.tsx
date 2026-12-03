@@ -236,11 +236,11 @@ export function MappaMondo({
   }
 
   const bottone =
-    'inline-flex size-11 items-center justify-center border-2 border-ink bg-cream text-ink transition-colors hover:bg-ink hover:text-cream'
+    'btn-icona'
 
   return (
     <div className="relative mt-8">
-      <div className="relative overflow-hidden border-2 border-ink" style={{ backgroundColor: '#e2e7e6', touchAction: zoomato ? 'none' : 'pan-y' }}>
+      <div className="relative overflow-hidden border-2 border-ink" style={{ backgroundColor: 'var(--color-mappa)', touchAction: zoomato ? 'none' : 'pan-y' }}>
         <svg
           ref={svgRef}
           viewBox={`0 0 ${w} ${h}`}
@@ -253,7 +253,7 @@ export function MappaMondo({
           onPointerCancel={su}
           onKeyDown={(e) => e.key === 'Escape' && setSelId(null)}
         >
-          <path d={graticola} fill="none" stroke="#cbd4d4" strokeWidth={1} strokeDasharray="2 5" vectorEffect="non-scaling-stroke" />
+          <path d={graticola} fill="none" style={{ stroke: 'var(--color-mappa-griglia)' }} strokeWidth={1} strokeDasharray="2 5" vectorEffect="non-scaling-stroke" />
           <g strokeLinejoin="round">
             {terre.map((t, i) => (
               <path
@@ -370,7 +370,7 @@ function SchedaPin({ pin, onChiudi, className = '' }: { pin: PinMondo; onChiudi:
   const t = T[useLingua()]
   return (
     <div className={`z-10 border-2 border-ink bg-cream ${className}`} role="dialog" aria-label={pin.nome}>
-      <Link href={pin.href} className="group relative block aspect-[16/10] overflow-hidden bg-cream-dark">
+      <Link href={pin.href} className="scheda-foto group block aspect-[16/10]">
         {pin.immagine && (
           <Image
             src={pin.immagine}
@@ -378,14 +378,14 @@ function SchedaPin({ pin, onChiudi, className = '' }: { pin: PinMondo; onChiudi:
             fill
             sizes="(min-width: 640px) 320px, 100vw"
             loading="eager"
-            className="object-cover transition-transform duration-500 group-hover:scale-105"
+            className="object-cover"
           />
         )}
       </Link>
       <button
         type="button"
         onClick={onChiudi}
-        className="absolute right-1 top-1 inline-flex size-11 items-center justify-center bg-cream/90 text-ink hover:text-rosso"
+        className="btn-icona absolute right-1 top-1"
         aria-label={t.chiudi}
       >
         <X size={16} aria-hidden="true" />
@@ -397,14 +397,14 @@ function SchedaPin({ pin, onChiudi, className = '' }: { pin: PinMondo; onChiudi:
         </Link>
         <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-stone">{pin.testo}</p>
         <div className="mt-4 flex flex-col gap-2 text-sm font-medium">
-          <Link href={pin.href} className="inline-flex min-h-11 items-center justify-between gap-2 bg-alpine px-4 text-cream hover:bg-alpine-dark">
+          <Link href={pin.href} className="btn btn-primario justify-between">
             {t.apri} <ArrowRight size={15} aria-hidden />
           </Link>
-          <Link href={pin.paeseHref} className="inline-flex min-h-11 items-center justify-between gap-2 border-2 border-ink px-4 text-ink hover:bg-ink hover:text-cream">
+          <Link href={pin.paeseHref} className="btn btn-secondario justify-between">
             {t.tuttoSu(pin.paese)} <ArrowRight size={15} aria-hidden />
           </Link>
           {pin.viaggio && (
-            <Link href={pin.viaggio.href} className="inline-flex min-h-11 items-center justify-between gap-2 border-2 border-ink px-4 text-ink hover:bg-ink hover:text-cream">
+            <Link href={pin.viaggio.href} className="btn btn-secondario justify-between">
               <span className="line-clamp-1">{t.viaggio(pin.viaggio.titolo)}</span> <ArrowRight size={15} className="shrink-0" aria-hidden />
             </Link>
           )}

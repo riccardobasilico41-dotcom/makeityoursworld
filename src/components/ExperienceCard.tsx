@@ -1,53 +1,51 @@
 import Link from '@/components/ui/Link'
 import Image from 'next/image'
-import { MapPin, Clock3 } from 'lucide-react'
+import { MapPin, Clock, Sparkles } from 'lucide-react'
 import type { Esperienza } from '@/lib/types'
 import { PersonalVerdict } from './ui/PersonalVerdict'
 import { plain } from '@/components/ui/Rich'
 import { linguaCorrente } from '@/lib/i18n/server'
-import type { Lingua } from '@/lib/i18n/config'
+import { CTA, CtaScheda } from '@/components/ui/CtaScheda'
+import { SIZES } from '@/lib/schede'
 
-const T = {
-  it: { scopri: "Scopri l'esperienza" },
-  en: { scopri: 'See the experience' },
-  es: { scopri: 'Descubre la experiencia' },
-} satisfies Record<Lingua, Record<string, string>>
-
-export async function ExperienceCard({ esperienza, paeseSlug }: { esperienza: Esperienza; paeseSlug: string }) {
-  const t = T[await linguaCorrente()]
+/**
+ * Scheda di un'esperienza. Senza foto c'è un segnaposto della stessa proporzione, così in griglia
+ * tutte le schede partono dalla stessa altezza.
+ */
+export async function ExperienceCard({
+  esperienza,
+  paeseSlug,
+  sizes = SIZES.griglia3,
+}: {
+  esperienza: Esperienza
+  paeseSlug: string
+  sizes?: string
+}) {
+  const lingua = await linguaCorrente()
   return (
-    <Link
-      href={`/esperienze/${paeseSlug}/${esperienza.slug}`}
-      className="group flex flex-col overflow-hidden scheda-lista focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-alpine focus-visible:ring-offset-2 active:scale-[0.99] motion-reduce:active:scale-100"
-    >
-      {esperienza.immagine && (
-        <div className="relative h-36 overflow-hidden">
-          <Image
-            src={esperienza.immagine}
-            alt={esperienza.imageAlt}
-            fill
-            sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, calc(100vw - 3rem)"
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
-          />
-        </div>
-      )}
-      <div className="flex flex-1 flex-col gap-3 p-5">
+    <Link href={`/esperienze/${paeseSlug}/${esperienza.slug}`} className="scheda-lista group flex h-full w-full flex-col overflow-hidden">
+      <div className={`scheda-foto aspect-[4/3] shrink-0 ${esperienza.immagine ? '' : 'bg-gradient-to-br from-alpine to-alpine-dark'}`}>
+        {esperienza.immagine ? (
+          <Image src={esperienza.immagine} alt={esperienza.imageAlt} fill sizes={sizes} className="object-cover" />
+        ) : (
+          <Sparkles size={104} strokeWidth={1} aria-hidden className="pointer-events-none absolute -right-3 -top-3 text-cream/10" />
+        )}
+      </div>
+      <div className="flex flex-1 flex-col gap-3 p-5 sm:p-6">
         <div className="flex items-start justify-between gap-3">
           <h3 className="titolo-scheda text-alpine">{esperienza.nome}</h3>
           <PersonalVerdict giudizio={esperienza.giudizio} className="shrink-0" />
         </div>
-        <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-stone/85">
+        <p className="flex flex-wrap gap-x-4 gap-y-1.5 text-xs text-stone">
           <span className="inline-flex items-center gap-1.5">
-            <MapPin size={13} /> {plain(esperienza.localita)}
+            <MapPin size={14} aria-hidden className="text-rosso" /> {plain(esperienza.localita)}
           </span>
           <span className="inline-flex items-center gap-1.5">
-            <Clock3 size={13} /> {plain(esperienza.durata)}
+            <Clock size={14} aria-hidden className="text-rosso" /> {plain(esperienza.durata)}
           </span>
-        </div>
-        <p className="text-sm leading-relaxed text-stone">{plain(esperienza.percheFarla)}</p>
-        <span className="mt-auto inline-flex items-center pt-1 text-sm font-medium text-rosso">
-          {t.scopri}
-        </span>
+        </p>
+        <p className="line-clamp-3 text-sm leading-relaxed text-stone">{plain(esperienza.percheFarla)}</p>
+        <CtaScheda className="mt-auto">{CTA.scopri[lingua]}</CtaScheda>
       </div>
     </Link>
   )

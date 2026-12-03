@@ -10,8 +10,9 @@ import { Container } from '@/components/ui/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Reveal, RevealGroup, RevealItem } from '@/components/Reveal'
 import { CountryHero, InBrevePaese } from '@/components/CountryHero'
-import { riduciPerScheda } from '@/components/TripCard'
-import { ProssimaScheda } from '@/components/ProssimaScheda'
+import { TripCard } from '@/components/TripCard'
+import { riduciPerScheda } from '@/lib/viaggio-scheda'
+import { SIZES } from '@/lib/schede'
 import { RouteTimeline } from '@/components/RouteTimeline'
 import { DestinationCard } from '@/components/DestinationCard'
 import { BinarioCard } from '@/components/BinarioCard'
@@ -25,9 +26,8 @@ import { JsonLd } from '@/components/JsonLd'
 import { breadcrumbJsonLd } from '@/lib/structured-data'
 import { getAllPaesi, getPaese, getDestinazioniByPaese, getEsperienzeByPaese, getTripMeta } from '@/lib/geo'
 import { getAllViaggi, getViaggioBySlug } from '@/lib/viaggi'
-import { areaDelPaese, conPaesiDelleDestinazioni, datiFiltroViaggio, paesiDelViaggio } from '@/lib/viaggi-filtri'
+import { areaDelPaese, conPaesiDelleDestinazioni, paesiDelViaggio } from '@/lib/viaggi-filtri'
 import { getArea } from '@/lib/aree'
-import { copertine } from '@/lib/i18n/contenuti'
 import { pageMetadata } from '@/lib/seo'
 import { seoPaese } from '@/lib/i18n/contenuti'
 import { linguaCorrente } from '@/lib/i18n/server'
@@ -198,13 +198,12 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
   // tutti i viaggi che toccano il Paese (stesso criterio del filtro ?paese=), il principale a parte
   const viaggiPaese = getAllViaggi(lingua).filter((v) => paesiDelViaggio(v.slug).includes(paeseSlug))
   const nViaggiPaese = viaggiPaese.length
-  const copertineViaggi = copertine(lingua)
   const nonPrincipali = viaggiPaese.filter((v) => v.slug !== tripPrincipale?.slug)
   // oltre le tre card, gli altri viaggi del Paese in un elenco di link: ognuno raggiungibile senza JavaScript
   const restoViaggi = nonPrincipali.slice(3).map((v) => ({ slug: v.slug, titolo: v.titolo }))
   const altriViaggi = nonPrincipali
     .slice(0, 3)
-    .map((v) => ({ ...riduciPerScheda(v), copertina: copertineViaggi[v.slug], luogo: datiFiltroViaggio(v, lingua).luogo }))
+    .map((v) => riduciPerScheda(v, lingua))
   const areaSlug = areaDelPaese(paeseSlug)
   const areaDati = areaSlug ? getArea(areaSlug) : undefined
   const area = areaDati ? { slug: areaDati.slug, nome: areaDati.nome[lingua] } : undefined
@@ -295,14 +294,14 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
                   <div className="mt-8 flex flex-wrap gap-3">
                     <Link
                       href={`/viaggi/${tripPrincipale.slug}`}
-                      className="inline-flex min-h-11 items-center gap-2 rounded-none bg-alpine px-6 py-3 text-sm font-medium text-cream transition-colors hover:bg-alpine-dark"
+                      className="btn btn-primario"
                     >
                       {t.copiaItinerario}
-                      <ArrowRight size={15} />
+                      <ArrowRight size={15} aria-hidden />
                     </Link>
                     <Link
                       href={`/viaggi/${tripPrincipale.slug}#itinerario-giorno-per-giorno`}
-                      className="inline-flex min-h-11 items-center gap-2 rounded-none border border-alpine/30 px-6 py-3 text-sm font-medium text-alpine transition-colors hover:bg-alpine/5"
+                      className="btn btn-secondario bg-white"
                     >
                       {t.leggiViaggio}
                     </Link>
@@ -326,7 +325,7 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
                 <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                   {altriViaggi.map((v) => (
                     <li key={v.slug} className="flex">
-                      <ProssimaScheda viaggio={v} />
+                      <TripCard viaggio={v} sizes={SIZES.griglia3} />
                     </li>
                   ))}
                 </ul>
@@ -349,7 +348,7 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
             {nViaggiPaese >= 2 && (
               <Link
                 href={`/viaggi?paese=${paeseSlug}`}
-                className="mt-6 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-rosso underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-2"
+                className="mt-6 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-rosso underline-offset-4 hover:underline"
               >
                 {t.tuttiIViaggi(paese.nome)} ({nViaggiPaese})
                 <ArrowRight size={15} aria-hidden="true" />
@@ -372,7 +371,7 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
           <Reveal className="mt-10">
             <BinarioCard etichetta={t.destinazioni}>
               {destinazioni.map((d) => (
-                <DestinationCard key={d.slug} destinazione={d} paeseSlug={paeseSlug} />
+                <DestinationCard key={d.slug} destinazione={d} paeseSlug={paeseSlug} sizes={SIZES.binario} />
               ))}
             </BinarioCard>
           </Reveal>
@@ -388,10 +387,10 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
             title={t.esperienze}
             description={t.esperienzeDesc}
           />
-          <RevealGroup className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" stagger={0.04}>
+          <RevealGroup className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {esperienze.slice(0, 6).map((e) => (
-              <RevealItem key={e.slug}>
-                <ExperienceCard esperienza={e} paeseSlug={paeseSlug} />
+              <RevealItem key={e.slug} className="flex">
+                <ExperienceCard esperienza={e} paeseSlug={paeseSlug} sizes={SIZES.griglia3} />
               </RevealItem>
             ))}
           </RevealGroup>

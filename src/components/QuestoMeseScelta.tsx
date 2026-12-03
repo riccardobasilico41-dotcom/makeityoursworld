@@ -5,6 +5,9 @@ import Link from '@/components/ui/Link'
 import { ArrowRight } from 'lucide-react'
 import { TripCard, type ViaggioScheda } from '@/components/TripCard'
 import { BinarioCard } from '@/components/BinarioCard'
+import { Container } from '@/components/ui/Container'
+import { SectionHeading } from '@/components/ui/SectionHeading'
+import { SIZES } from '@/lib/schede'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
 import { NOMI_MESI } from '@/lib/viaggi-filtri-stato'
 
@@ -49,7 +52,6 @@ const T = {
   },
 } as const
 
-const FOCUS = 'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-2'
 const nienteDaAscoltare = () => () => {}
 
 export function QuestoMeseScelta({ voci }: { voci: VoceMese[] }) {
@@ -94,7 +96,7 @@ export function QuestoMeseScelta({ voci }: { voci: VoceMese[] }) {
       <div className="mt-8">
         <BinarioCard etichetta={titoloScheda}>
           {liste[attiva].map((v) => (
-            <TripCard key={v.slug} viaggio={v} confronto={attiva === 'andare'} />
+            <TripCard key={v.slug} viaggio={v} variante={attiva === 'andare' ? 'confronto' : 'elenco'} sizes={SIZES.binario} />
           ))}
         </BinarioCard>
       </div>
@@ -110,42 +112,41 @@ export function QuestoMeseScelta({ voci }: { voci: VoceMese[] }) {
 
   return (
     <section aria-labelledby={`${id}-titolo`} className="border-t border-alpine/10 sezione">
-      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">{t.eyebrow}</p>
-      <h2 id={`${id}-titolo`} className="mt-3 titolo-sezione text-ink">
-        {conSchede ? t.titolo(nome) : titoloScheda}
-      </h2>
-      {conSchede ? (
-        <>
-          <div role="tablist" aria-label={t.schede} className="mt-5 flex flex-wrap gap-2">
-            {disponibili.map((s) => (
-              <button
-                key={s}
-                ref={(el) => {
-                  tabs.current[s] = el
-                }}
-                type="button"
-                role="tab"
-                id={`${id}-tab-${s}`}
-                aria-selected={attiva === s}
-                aria-controls={`${id}-pannello`}
-                tabIndex={attiva === s ? 0 : -1}
-                onClick={() => setScelta(s)}
-                onKeyDown={tastiera}
-                className={`inline-flex min-h-11 items-center border-2 border-ink px-3.5 text-sm font-semibold transition-colors duration-150 ${
-                  attiva === s ? 'bg-ink text-cream' : 'bg-white text-ink hover:bg-ink hover:text-cream'
-                } ${FOCUS}`}
-              >
-                {s === 'andare' ? t.andare(nome) : t.ero(nome)}
-              </button>
-            ))}
-          </div>
-          <div role="tabpanel" id={`${id}-pannello`} aria-labelledby={`${id}-tab-${attiva}`}>
-            {pannello}
-          </div>
-        </>
-      ) : (
-        pannello
-      )}
+      <Container>
+        <SectionHeading id={`${id}-titolo`} eyebrow={t.eyebrow} title={conSchede ? t.titolo(nome) : titoloScheda} />
+        {conSchede ? (
+          <>
+            <div role="tablist" aria-label={t.schede} className="mt-5 flex flex-wrap gap-2">
+              {disponibili.map((s) => (
+                <button
+                  key={s}
+                  ref={(el) => {
+                    tabs.current[s] = el
+                  }}
+                  type="button"
+                  role="tab"
+                  id={`${id}-tab-${s}`}
+                  aria-selected={attiva === s}
+                  aria-controls={`${id}-pannello`}
+                  tabIndex={attiva === s ? 0 : -1}
+                  onClick={() => setScelta(s)}
+                  onKeyDown={tastiera}
+                  className={`inline-flex min-h-11 items-center border-2 border-ink px-3.5 text-sm font-semibold transition-colors duration-150 ${
+                    attiva === s ? 'bg-ink text-cream' : 'bg-white text-ink hover:bg-ink hover:text-cream'
+                  }`}
+                >
+                  {s === 'andare' ? t.andare(nome) : t.ero(nome)}
+                </button>
+              ))}
+            </div>
+            <div role="tabpanel" id={`${id}-pannello`} aria-labelledby={`${id}-tab-${attiva}`}>
+              {pannello}
+            </div>
+          </>
+        ) : (
+          pannello
+        )}
+      </Container>
     </section>
   )
 }

@@ -17,7 +17,8 @@ import { FirmaAutore } from '@/components/FirmaAutore'
 import { notFound } from 'next/navigation'
 import { BedDouble, CalendarDays, Clock, MapPin } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
-import { InfoPratiche, RiquadroAvviso, TitoloSezione } from '@/components/scheda/Blocchi'
+import { InfoPratiche, RiquadroAvviso } from '@/components/scheda/Blocchi'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import { FaqGuida, GiteGuida, LuoghiGuida, ProgrammiGuida, ZoneSaporiAttenzioni } from '@/components/scheda/MiniGuida'
 import { MappaLuoghi, MesiMeraviglia, TabellaBiglietti } from '@/components/scheda/GuidaMeraviglia'
 import { Galleria } from '@/components/scheda/Galleria'
@@ -351,7 +352,7 @@ export default async function MeravigliaPage({ params }: { params: Promise<{ slu
           )}
 
           <div id="perche" className="scroll-mt-24">
-            <TitoloSezione>{t.perche}</TitoloSezione>
+            <SectionHeading title={t.perche} />
             <p className={testo}>{m.storiaBreve}</p>
           </div>
 
@@ -363,7 +364,7 @@ export default async function MeravigliaPage({ params }: { params: Promise<{ slu
               </>
             ) : (
               <div className="max-w-3xl">
-                <TitoloSezione>{t.cosaVedere}</TitoloSezione>
+                <SectionHeading title={t.cosaVedere} />
                 <div className="mt-4 space-y-4">
                   {m.sezioniDaVedere.map((sezione) => (
                     <div key={sezione.nome} className="scheda-lista p-5">
@@ -383,7 +384,7 @@ export default async function MeravigliaPage({ params }: { params: Promise<{ slu
           ) : null}
 
           <div className="max-w-3xl">
-            <TitoloSezione>{t.tour}</TitoloSezione>
+            <SectionHeading title={t.tour} />
             <p className={testo}>{m.tourOAutonomo}</p>
           </div>
 
@@ -406,12 +407,12 @@ export default async function MeravigliaPage({ params }: { params: Promise<{ slu
           )}
 
           <div className="max-w-3xl">
-            <TitoloSezione>{t.giorni}</TitoloSezione>
+            <SectionHeading title={t.giorni} />
             <p className={testo}>{m.giorniSpeciali}</p>
           </div>
 
           <div id="come-arrivare" className="max-w-3xl scroll-mt-24">
-            <TitoloSezione>{t.comeArrivare}</TitoloSezione>
+            <SectionHeading title={t.comeArrivare} />
             <div className="mt-3 space-y-3 text-base leading-relaxed text-stone">
               <p><span className="font-medium text-ink">{t.inAereo}</span>{m.comeArrivareInternazionale}</p>
               <p><span className="font-medium text-ink">{t.dallAeroporto}</span>{m.comeArrivareLocale}</p>
@@ -425,7 +426,7 @@ export default async function MeravigliaPage({ params }: { params: Promise<{ slu
             </div>
           ) : m.doveDormire ? (
             <div id="dove-dormire" className="max-w-3xl scroll-mt-24">
-              <TitoloSezione>{t.dormire}</TitoloSezione>
+              <SectionHeading title={t.dormire} />
               <p className={testo}>{m.doveDormire}</p>
             </div>
           ) : null}
@@ -451,7 +452,7 @@ export default async function MeravigliaPage({ params }: { params: Promise<{ slu
 
           {conGalleria && (
             <div id="foto" className="scroll-mt-24">
-              <TitoloSezione>{t.foto}</TitoloSezione>
+              <SectionHeading title={t.foto} />
               <Galleria foto={m.galleria!.slice(0, 6)} />
             </div>
           )}

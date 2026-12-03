@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { HOME } from '@/lib/i18n/briciole'
 import Link from '@/components/ui/Link'
 import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
@@ -108,8 +109,8 @@ export default async function RisorseViaggioPage() {
 
   return (
     <>
-      <PageHeader crumbs={[{ label: 'Home', href: '/' }, { label: t.titolo }]} title={t.titolo} lead={<p>{t.lead}</p>} />
-      <section className="py-12 sm:py-16">
+      <PageHeader crumbs={[{ label: HOME[lingua], href: '/' }, { label: t.titolo }]} title={t.titolo} lead={<p>{t.lead}</p>} />
+      <section className="sezione">
         <Container>
           <nav aria-label={t.indice} className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
             {gruppi.map((g) => (

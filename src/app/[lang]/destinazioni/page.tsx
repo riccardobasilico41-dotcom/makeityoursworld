@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import Link from '@/components/ui/Link'
-import { ArrowUpRight } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
+import { PaeseCard } from '@/components/PaeseCard'
+import { SIZES } from '@/lib/schede'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { RevealGroup, RevealItem } from '@/components/Reveal'
 import { contaPaesi, getAllPaesi } from '@/lib/geo'
@@ -123,36 +123,10 @@ export default async function DestinazioniIndexPage() {
                 </span>
               </div>
 
-              <RevealGroup className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" stagger={0.05}>
+              <RevealGroup className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {items.map((paese) => (
-                  <RevealItem key={paese.slug}>
-                    <Link
-                      href={`/destinazioni/${paese.slug}`}
-                      className="group flex h-full flex-col overflow-hidden scheda-lista active:scale-[0.99] motion-reduce:active:scale-100"
-                    >
-                      {paese.heroImage && (
-                        <div className="relative aspect-[16/10] overflow-hidden bg-cream-dark">
-                          <Image
-                            src={paese.heroImage}
-                            alt={paese.heroImageAlt ?? ''}
-                            fill
-                            sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw"
-                            className="object-cover transition-transform duration-500 group-hover:scale-105"
-                          />
-                        </div>
-                      )}
-                      <div className="flex flex-1 flex-col gap-3 p-6">
-                      <h3 className="titolo-scheda text-alpine">{paese.nome}</h3>
-                      <p className="text-sm leading-relaxed text-stone">{paese.descrizione}</p>
-                      <span className="mt-auto inline-flex items-center gap-1.5 pt-2 text-sm font-medium text-rosso">
-                        {t.esplora}
-                        <ArrowUpRight
-                          size={14}
-                          className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                        />
-                      </span>
-                      </div>
-                    </Link>
+                  <RevealItem key={paese.slug} className="flex">
+                    <PaeseCard paese={paese} lingua={lingua} sizes={SIZES.griglia3} />
                   </RevealItem>
                 ))}
               </RevealGroup>

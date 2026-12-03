@@ -54,7 +54,7 @@ export function TornaSu() {
       title={t.titolo}
       tabIndex={visibile ? 0 : -1}
       aria-hidden={!visibile}
-      className={`fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-40 inline-flex size-12 items-center justify-center border-2 border-ink bg-cream text-ink shadow-[3px_3px_0_var(--color-ink)] transition-[opacity,visibility,transform,background-color,color] duration-200 hover:bg-rosso hover:text-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-2 motion-reduce:transition-none sm:right-6 sm:bottom-[max(1.5rem,env(safe-area-inset-bottom))] ${
+      className={`btn-icona fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-40 shadow-[3px_3px_0_var(--color-ink)] sm:right-6 sm:bottom-[max(1.5rem,env(safe-area-inset-bottom))] ${
         visibile ? 'translate-y-0 opacity-100' : 'pointer-events-none invisible translate-y-2 opacity-0 motion-reduce:translate-y-0'
       }`}
     >

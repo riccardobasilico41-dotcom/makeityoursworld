@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { HOME } from '@/lib/i18n/briciole'
 import type { ReactNode } from 'react'
 import Link from '@/components/ui/Link'
 import { Container } from '@/components/ui/Container'
@@ -274,11 +275,11 @@ export default async function CookiePage() {
   return (
     <>
       <PageHeader
-        crumbs={[{ label: 'Home', href: '/' }, { label: t.crumb }]}
+        crumbs={[{ label: HOME[lingua], href: '/' }, { label: t.crumb }]}
         title={t.titolo}
         lead={<p>{t.lead}</p>}
       />
-      <section className="py-16">
+      <section className="sezione">
         <Container>
           <div className={PROSA}>
             <p>

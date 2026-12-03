@@ -1,6 +1,6 @@
 import { getTripMeta } from './geo'
 import { getAllViaggi, getViaggioBySlug } from './viaggi'
-import { datiFiltroViaggio } from './viaggi-filtri'
+import { areaDelPaese, datiFiltroViaggio } from './viaggi-filtri'
 import { copertine } from './i18n/contenuti'
 import type { Lingua } from './i18n/config'
 import { compagniaDa, costoDelPaese, interessiDa, type Budget, type ViaggioQuiz } from './dove-vado'
@@ -29,6 +29,7 @@ export function viaggiPerQuiz(lingua: Lingua): ViaggioQuiz[] {
       slug: v.slug,
       titolo: v.titolo,
       ...(f.luogo ? { luogo: f.luogo } : {}),
+      ...(f.paesi[0] ? { area: areaDelPaese(f.paesi[0]) } : {}),
       ...(foto[v.slug] ? { copertina: { immagine: foto[v.slug].immagine, imageAlt: foto[v.slug].imageAlt } } : {}),
       giorni: f.giorni,
       durataBreve: v.durataBreve,

@@ -32,7 +32,6 @@ export function RevealGroup({
 }: {
   children: ReactNode
   className?: string
-  stagger?: number
 }) {
   return <div className={className}>{children}</div>
 }

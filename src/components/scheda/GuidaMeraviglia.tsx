@@ -1,5 +1,6 @@
 import { Users } from 'lucide-react'
-import { TitoloSezione } from '@/components/scheda/Blocchi'
+import { COLORE_MESE } from '@/lib/colori-mesi'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import type { LuogoGuida, Meraviglia } from '@/lib/types'
 import type { Lingua } from '@/lib/i18n/config'
 import { NOMI_MESI } from '@/lib/viaggi-filtri-stato'
@@ -149,8 +150,8 @@ export function MappaLuoghi({ luoghi, nome, lingua }: { luoghi?: LuogoGuida[]; n
 
   return (
     <div>
-      <TitoloSezione>{t.mappa}</TitoloSezione>
-      <div className="mt-6 overflow-hidden border-2 border-ink bg-[#efe7d6]">
+      <SectionHeading title={t.mappa} />
+      <div className="mt-6 overflow-hidden border-2 border-ink bg-pergamena">
         <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={t.mappaAria(nome)} className="block h-auto max-h-[70vh] w-full">
           <path d={griglia} fill="none" stroke="rgba(31,27,22,0.12)" strokeWidth={1} strokeDasharray="2 5" vectorEffect="non-scaling-stroke" />
           {punti.map(({ l, n }) => {
@@ -170,7 +171,7 @@ export function MappaLuoghi({ luoghi, nome, lingua }: { luoghi?: LuogoGuida[]; n
                   y={e.y + 5}
                   textAnchor={e.ancora}
                   className="pointer-events-none fill-ink font-sans text-[14px] font-semibold group-hover:fill-[var(--color-rosso)] max-sm:hidden"
-                  style={{ paintOrder: 'stroke', stroke: '#efe7d6', strokeWidth: 5, strokeLinejoin: 'round' }}
+                  style={{ paintOrder: 'stroke', stroke: 'var(--color-pergamena)', strokeWidth: 5, strokeLinejoin: 'round' }}
                 >
                   {l.nome}
                 </text>
@@ -207,7 +208,7 @@ export function TabellaBiglietti({ biglietti, lingua }: { biglietti?: Meraviglia
   const conDove = biglietti.some((b) => b.dove)
   return (
     <div>
-      <TitoloSezione>{t.biglietti}</TitoloSezione>
+      <SectionHeading title={t.biglietti} />
       {/* desktop e tablet: tabella vera */}
       <div className="mt-6 hidden overflow-x-auto border-2 border-ink sm:block">
         <table className="w-full border-collapse text-left text-[0.95rem]">
@@ -261,13 +262,7 @@ export function TabellaBiglietti({ biglietti, lingua }: { biglietti?: Meraviglia
 /* ------------------------------------------------------------------ mesi */
 
 // stessa scala di colori del calendario del Paese (MesiPaese), su cinque gradini
-const COLORE: Record<1 | 2 | 3 | 4 | 5, string> = {
-  5: 'bg-[#2f6b3f] text-cream border-[#2f6b3f]',
-  4: 'bg-[#7fa37a] text-ink border-[#5f8a5a]',
-  3: 'bg-[#e9d9a6] text-ink border-[#b9a15a]',
-  2: 'bg-[#f6efdc] text-stone border-[#d8c99c]',
-  1: 'bg-white text-stone border-ink/20',
-}
+const COLORE = COLORE_MESE
 const OMINI = { bassa: 1, media: 2, alta: 3 } as const
 
 /** Calendario dei 12 mesi della meraviglia: voto (colore) e folla, senza temperature. */
@@ -278,7 +273,7 @@ export function MesiMeraviglia({ mesi, lingua }: { mesi?: Meraviglia['mesi']; li
   const note = mesi.map((m, i) => (m.nota ? { mese: nomi[i], testo: m.nota } : null)).filter((n) => n !== null)
   return (
     <div>
-      <TitoloSezione>{t.mesi}</TitoloSezione>
+      <SectionHeading title={t.mesi} />
       <p className="mt-3 max-w-3xl text-base leading-relaxed text-stone">{t.mesiLead}</p>
       <ol className="mt-6 grid grid-cols-3 gap-2 sm:grid-cols-4 lg:grid-cols-6 xl:grid-cols-12">
         {mesi.map((m, i) => (

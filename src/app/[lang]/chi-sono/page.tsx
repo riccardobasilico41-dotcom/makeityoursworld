@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { HOME } from '@/lib/i18n/briciole'
 import Image from 'next/image'
 import Link from '@/components/ui/Link'
 import { ArrowRight } from 'lucide-react'
@@ -121,7 +122,7 @@ export default async function ChiSonoPage() {
           mainEntity: autore(lingua),
         }}
       />
-      <PageHeader crumbs={[{ label: 'Home', href: '/' }, { label: t.briciola }]} eyebrow={t.eyebrow} title={t.titolo} lead={t.lead} />
+      <PageHeader crumbs={[{ label: HOME[lingua], href: '/' }, { label: t.briciola }]} eyebrow={t.eyebrow} title={t.titolo} lead={t.lead} />
 
       <section className="sezione">
         <Container>

@@ -126,7 +126,7 @@ export function IntroFiligrane({ immagini, variante = 'colore' }: { immagini: st
         aria-hidden="true"
         suppressHydrationWarning
         onClick={() => setStato('esce')}
-        className="intro-filigrane fixed inset-0 z-[100] cursor-pointer overflow-hidden bg-[#fbf8f2] transition-opacity ease-out"
+        className="intro-filigrane fixed inset-0 z-[100] cursor-pointer overflow-hidden bg-carta transition-opacity ease-out"
         style={{ opacity: stato === 'esce' ? 0 : 1, transitionDuration: `${SFUMATURA}ms`, pointerEvents: stato === 'esce' ? 'none' : undefined }}
       >
         <style>{stile(immagini)}</style>
@@ -139,7 +139,7 @@ export function IntroFiligrane({ immagini, variante = 'colore' }: { immagini: st
           ))}
         </div>
         <div className="pointer-events-none absolute inset-0 flex items-center justify-center p-6">
-          <div className="border-2 border-ink bg-[#fbf8f2] px-8 py-6 text-center shadow-[8px_8px_0_var(--color-ink)] sm:px-14 sm:py-9">
+          <div className="border-2 border-ink bg-carta px-8 py-6 text-center shadow-[8px_8px_0_var(--color-ink)] sm:px-14 sm:py-9">
             <p className="text-[clamp(1.9rem,6vw,4.5rem)] leading-none text-ink">
               <Marchio />
             </p>

@@ -1,4 +1,3 @@
-import type { ReactNode } from 'react'
 import { AlertTriangle, ArrowUpRight, type LucideIcon } from 'lucide-react'
 import { richNodes } from '@/components/ui/Rich'
 import { CardRicordo } from '@/components/scheda/CardRicordo'
@@ -80,7 +79,7 @@ export async function InfoPratiche({
   ]
   const blocco = (
     <>
-      <h2 id={id} className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">
+      <h2 id={id} className="occhiello">
         {titolo}
       </h2>
       <dl className={`mt-5 grid grid-cols-2 gap-px overflow-hidden border-2 border-ink bg-ink ${LG_COLS[cols]}`}>
@@ -108,15 +107,6 @@ export async function InfoPratiche({
     <section aria-labelledby={id} className="border-b border-alpine/10 bg-cream-dark/50 py-10 sm:py-12">
       <Container>{blocco}</Container>
     </section>
-  )
-}
-
-/** Titolo di sezione, uguale in tutto il sito (token `titolo-sezione`). */
-export function TitoloSezione({ children, id }: { children: ReactNode; id?: string }) {
-  return (
-    <h2 id={id} className="titolo-sezione text-alpine">
-      {children}
-    </h2>
   )
 }
 

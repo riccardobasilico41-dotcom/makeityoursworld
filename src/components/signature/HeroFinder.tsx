@@ -135,7 +135,7 @@ export function HeroFinder() {
           />
           <button
             type="submit"
-            className={`inline-flex h-12 shrink-0 items-center gap-2 border-2 border-ink bg-rosso px-5 text-[0.95rem] font-semibold text-cream transition-colors duration-150 hover:bg-rosso-dark ${FOCUS}`}
+            className={`btn btn-primario shrink-0 ${FOCUS}`}
           >
             <Search size={16} aria-hidden="true" />
             <span className="max-[359px]:sr-only">{t.cerca}</span>

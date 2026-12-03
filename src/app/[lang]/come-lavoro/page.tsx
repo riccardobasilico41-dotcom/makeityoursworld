@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { HOME } from '@/lib/i18n/briciole'
 import Link from '@/components/ui/Link'
 import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
@@ -99,7 +100,7 @@ export default async function ComeLavoroPage() {
           author: autore(lingua),
         }}
       />
-      <PageHeader crumbs={[{ label: 'Home', href: '/' }, { label: t.briciola }]} eyebrow={t.eyebrow} title={t.titolo} lead={t.lead} />
+      <PageHeader crumbs={[{ label: HOME[lingua], href: '/' }, { label: t.briciola }]} eyebrow={t.eyebrow} title={t.titolo} lead={t.lead} />
       <section className="sezione">
         <Container>
           <ol className="grid gap-x-12 gap-y-10 md:grid-cols-2">

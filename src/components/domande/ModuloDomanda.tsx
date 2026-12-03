@@ -136,7 +136,7 @@ export function ModuloDomanda({ viaggio }: { viaggio: string }) {
               setMostraGrazie(false)
               setGiro((g) => g + 1)
             }}
-            className="mt-5 inline-flex min-h-11 items-center border-2 border-ink bg-cream px-4 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-2"
+            className="btn btn-secondario mt-5 bg-cream"
           >
             {t.altra}
           </button>
@@ -322,7 +322,7 @@ function Modulo({ viaggio, lingua, onInviata }: { viaggio: string; lingua: Lingu
             type="submit"
             disabled={inCorso}
             aria-disabled={inCorso}
-            className="inline-flex min-h-12 items-center border-2 border-ink bg-rosso px-6 text-sm font-semibold uppercase tracking-[0.12em] text-cream transition-colors hover:bg-rosso-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 disabled:cursor-wait disabled:opacity-70"
+            className="btn btn-primario disabled:cursor-wait disabled:opacity-70"
           >
             {inCorso ? t.invio : t.invia}
           </button>

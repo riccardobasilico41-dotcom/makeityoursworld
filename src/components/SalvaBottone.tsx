@@ -60,7 +60,7 @@ export function SalvaBottone({
         aria-pressed={salvato}
         aria-label={`${etichetta}: ${elemento.titolo}`}
         title={etichetta}
-        className={`inline-flex size-11 shrink-0 items-center justify-center rounded-none border-2 border-ink bg-cream text-ink transition-colors duration-150 hover:bg-ink hover:text-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-2 ${className}`}
+        className={`btn-icona ${className}`}
       >
         {cuore}
       </button>
@@ -72,7 +72,7 @@ export function SalvaBottone({
       type="button"
       onClick={clic}
       aria-pressed={salvato}
-      className={`inline-flex min-h-11 items-center gap-2 rounded-none border-2 border-ink bg-cream px-4 text-[0.95rem] font-semibold text-ink transition-colors duration-150 hover:bg-ink hover:text-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-2 ${className}`}
+      className={`btn btn-secondario bg-cream ${className}`}
     >
       {cuore}
       {etichetta}

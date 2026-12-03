@@ -3,6 +3,7 @@
 import { Suspense, useCallback, useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { Search, SlidersHorizontal, X } from 'lucide-react'
+import { SIZES } from '@/lib/schede'
 import { TripCard } from './TripCard'
 import { AREE } from '@/lib/aree'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
@@ -142,8 +143,9 @@ type Aggiorna = (modifiche: Partial<Record<ChiaveFiltro | 'ordine', string>>, mo
 type ChiavePannello = Exclude<ChiaveFiltro, 'q'>
 type Filtri = Record<ChiaveFiltro, string>
 
-const FOCUS = 'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-2'
-const SELECT = `min-h-11 w-full rounded-none border-2 border-ink bg-white px-3 text-sm text-ink ${FOCUS}`
+// campi del modulo: anello rosso proprio (il filo globale resterebbe sotto il bordo nero)
+const FOCUS_CAMPO = 'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-2'
+const SELECT = `min-h-11 w-full rounded-none border-2 border-ink bg-white px-3 text-sm text-ink ${FOCUS_CAMPO}`
 const ETICHETTA = 'mb-1.5 block text-xs font-semibold uppercase tracking-wider text-stone'
 
 const maiuscola = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
@@ -327,12 +329,12 @@ function Catalogo({
         <div id={`griglia-${id}`}>
           {/* niente animazione d'ingresso: le card restavano invisibili (opacity 0) finché non
               arrivava il JavaScript di motion, e la prima foto (l'LCP del telefono) compariva dopo 4-5 s */}
-          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {/* tutte le card sono nell'HTML (link che i motori seguono), quelle oltre il passo restano
                 nascoste finché non si preme «Mostra altri»: con display:none le foto lazy non si scaricano */}
             {items.map((viaggio, i) => (
-              <div key={viaggio.slug} className={i < quanti ? 'contents' : 'hidden'}>
-                <TripCard viaggio={viaggio} subito={primo && i === 0} confronto />
+              <div key={viaggio.slug} className={i < quanti ? 'flex' : 'hidden'}>
+                <TripCard viaggio={viaggio} subito={primo && i === 0} variante="confronto" sizes={SIZES.griglia3} />
               </div>
             ))}
           </div>
@@ -347,7 +349,7 @@ function Catalogo({
                 setVisibili((v) => ({ ...v, n: { ...v.n, [id]: quanti + passo } }))
                 fuoco.current = { id, indice: quanti }
               }}
-              className={`btn btn-secondario bg-white ${FOCUS}`}
+              className="btn btn-secondario bg-white"
             >
               {t.mostraAltri(prossimi, resto)}
             </button>
@@ -391,7 +393,7 @@ function Catalogo({
             onClick={() => setAltri((v) => !v)}
             className={`inline-flex min-h-11 items-center gap-2 border-2 border-ink px-3 text-sm font-semibold transition-colors duration-150 ${
               altri ? 'bg-ink text-cream' : 'bg-white text-ink hover:bg-ink hover:text-cream'
-            } ${FOCUS}`}
+            }`}
           >
             <SlidersHorizontal size={16} aria-hidden="true" />
             {t.altri}
@@ -417,7 +419,7 @@ function Catalogo({
                     type="button"
                     onClick={() => togli(k)}
                     aria-label={t.rimuovi(nomeChiave[k], valore)}
-                    className={`inline-flex min-h-11 items-center gap-2 border-2 border-ink bg-white px-3 text-sm font-medium text-ink transition-colors duration-150 hover:bg-ink hover:text-cream ${FOCUS}`}
+                    className={`inline-flex min-h-11 items-center gap-2 border-2 border-ink bg-white px-3 text-sm font-medium text-ink transition-colors duration-150 hover:bg-ink hover:text-cream`}
                   >
                     <span className="opacity-80">{nomeChiave[k]}:</span> {valore}
                     <X size={14} aria-hidden="true" />
@@ -429,7 +431,7 @@ function Catalogo({
           <button
             type="button"
             onClick={azzera}
-            className={`inline-flex min-h-11 items-center px-2 text-sm font-semibold text-rosso underline-offset-4 hover:underline ${FOCUS}`}
+            className={`inline-flex min-h-11 items-center px-2 text-sm font-semibold text-rosso underline-offset-4 hover:underline`}
           >
             {t.azzera}
           </button>
@@ -443,7 +445,7 @@ function Catalogo({
           type="button"
           aria-haspopup="dialog"
           onClick={() => dialogo.current?.showModal()}
-          className={`inline-flex min-h-11 shrink-0 items-center gap-2 border-2 border-ink bg-white px-3 text-sm font-semibold text-ink md:hidden ${FOCUS}`}
+          className="btn btn-secondario shrink-0 bg-white md:hidden"
         >
           <SlidersHorizontal size={16} aria-hidden="true" />
           {t.filtri}
@@ -460,7 +462,7 @@ function Catalogo({
               <a
                 key={g.id}
                 href={`#area-${g.id}`}
-                className={`chip ${FOCUS}`}
+                className="chip"
               >
                 {g.nome} <span className="ml-1.5 text-xs opacity-80">{g.items.length}</span>
               </a>
@@ -486,14 +488,14 @@ function Catalogo({
               type="button"
               onClick={() => dialogo.current?.close()}
               aria-label={t.chiudi}
-              className={`inline-flex size-11 items-center justify-center border-2 border-ink bg-white text-ink hover:bg-ink hover:text-cream ${FOCUS}`}
+              className="btn-icona"
             >
               <X size={18} aria-hidden="true" />
             </button>
           </div>
           <div className="grid gap-5 px-6 py-6">
             {controlli(PRINCIPALI)}
-            <h3 className="border-t-2 border-ink pt-5 text-xs font-semibold uppercase tracking-[0.2em] text-rosso">{t.altri}</h3>
+            <h3 className="border-t-2 border-ink pt-5 occhiello">{t.altri}</h3>
             {controlli(CHIAVI_AVANZATE)}
           </div>
           <div className="sticky bottom-0 mt-auto flex flex-wrap items-center gap-3 border-t-2 border-ink bg-cream px-6 py-4">
@@ -501,7 +503,7 @@ function Catalogo({
               <button
                 type="button"
                 onClick={() => aggiorna(PANNELLO_VUOTO)}
-                className={`inline-flex min-h-11 items-center px-2 text-sm font-semibold text-rosso underline-offset-4 hover:underline ${FOCUS}`}
+                className={`inline-flex min-h-11 items-center px-2 text-sm font-semibold text-rosso underline-offset-4 hover:underline`}
               >
                 {t.azzera}
               </button>
@@ -509,7 +511,7 @@ function Catalogo({
             <button
               type="button"
               onClick={() => dialogo.current?.close()}
-              className={`btn btn-primario ml-auto ${FOCUS}`}
+              className={`btn btn-primario ml-auto`}
             >
               {t.mostra(filtrati.length)}
             </button>
@@ -688,7 +690,7 @@ function OrdinaSelect({ t, valore, aggiorna }: { t: Testi; valore: Ordine; aggio
         id={id}
         value={valore}
         onChange={(e) => aggiorna({ ordine: e.target.value })}
-        className={`min-h-11 rounded-none border-2 border-ink bg-white px-2 text-sm text-ink ${FOCUS}`}
+        className={`min-h-11 rounded-none border-2 border-ink bg-white px-2 text-sm text-ink`}
       >
         {(Object.keys(t.ordini) as Ordine[]).map((o) => (
           <option key={o} value={o}>
@@ -721,7 +723,7 @@ function StatoVuoto({
             key={s.k}
             type="button"
             onClick={() => togli(s.k)}
-            className={`inline-flex min-h-11 items-center border-2 border-ink bg-cream px-4 text-sm font-medium text-ink transition-colors duration-150 hover:bg-ink hover:text-cream ${FOCUS}`}
+            className={`inline-flex min-h-11 items-center border-2 border-ink bg-cream px-4 text-sm font-medium text-ink transition-colors duration-150 hover:bg-ink hover:text-cream`}
           >
             {s.testo}
           </button>
@@ -729,7 +731,7 @@ function StatoVuoto({
         <button
           type="button"
           onClick={azzera}
-          className={`btn btn-primario ${FOCUS}`}
+          className={`btn btn-primario`}
         >
           {t.azzera}
         </button>

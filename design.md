@@ -1,250 +1,151 @@
-# Design — Viaggi 360°
+# Design — Make It Yours World
 
-> **Aggiornamento ottobre 2026 · Stile A "Ghat".** Il sistema è passato da
-> Fraunces + Inter / alpino-crema-rosso a uno stile più editoriale e grafico:
-> **Bricolage Grotesque** (titoli, 750-800, interlinea stretta, tracking -0.03em,
-> sempre in tondo) + **Schibsted Grotesk** (testo); **bianco calce, nero caldo, un
-> solo rosso sindoor**; **angoli vivi ovunque** (niente pillole, niente card
-> arrotondate; restano tondi solo i pallini indicatori); bottone primario **rosso
-> pieno squadrato**, secondario = link sottolineato in rosso. I nomi dei token
-> (`alpine`, `cream`, `rosso`…) restano per compatibilità con i componenti: sono
-> cambiati solo i valori (vedi sotto). La Home apre con un **hero diviso**: titolo
-> grande a sinistra con le ultime parole in rosso, una foto vera a destra con il
-> credito sotto. Testata (nav) a una riga: marchio a sinistra, voci a destra.
-> Dove il testo qui sotto contraddice questo paragrafo, vale questo paragrafo.
+Il sistema che il sito usa davvero (dicembre 2026). Le regole stanno in `src/app/globals.css`
+(token e utility) e in pochi componenti condivisi; questo file li descrive. Se un componente
+nuovo ha bisogno di qualcosa che qui non c'è, si aggiunge qui e in `globals.css`, non a mano
+nel componente.
 
-### Token Stile A (valori attuali)
-```css
-:root {
-  --color-alpine:      oklch(21.5% 0.006 60);  /* #1E1B18 nero caldo */
-  --color-alpine-dark: oklch(16.5% 0.005 60);  /* #121110 */
-  --color-cream:       oklch(96.9% 0.005 95);  /* #F6F5F1 bianco calce */
-  --color-cream-dark:  oklch(93.5% 0.008 95);  /* #ECEAE3 */
-  --color-rosso:       oklch(50.5% 0.18 27);   /* #B3261E sindoor */
-  --color-rosso-dark:  oklch(42% 0.15 27);     /* #8E1D17 */
-  --color-stone:       oklch(39.5% 0.012 70);  /* #4A4640 */
-  --color-ink:         oklch(19% 0.006 60);    /* #161412 */
-  --font-display: "Bricolage Grotesque", sans-serif;
-  --font-body:    "Schibsted Grotesk", sans-serif;
-}
-```
+Stile «Ghat», editoriale e grafico: **angoli vivi ovunque** (niente pillole, niente schede
+arrotondate; tondi solo i pallini indicatori), **bordi neri**, **ombre rosse sfalsate e piene**
+(nessuna sfumatura), un solo accento rosso.
+
+## Colori
+
+Token in `:root` di `globals.css`, esposti a Tailwind con `@theme inline` (`bg-cream`,
+`text-rosso`…). I nomi storici restano, i valori sono questi:
+
+| token | valore | uso |
+|---|---|---|
+| `cream` | `#F4EEE3` | fondo della pagina (panna) |
+| `cream-dark` | `#E9E0CF` | fasce alternate (spesso a `/30`–`/50`) |
+| `alpine` | `#1E1B18` | titoli, fondi scuri |
+| `alpine-dark` | `#121110` | fondo delle foto mentre arrivano |
+| `ink` | `#161412` | testo, bordi |
+| `stone` | `#3B3833` | testo secondario |
+| `rosso` / `rosso-dark` | `#B3261E` / `#8E1D17` | unico accento: occhielli, CTA, ombre, icone della riga meta |
+
+Colori di servizio, anche loro token (niente esadecimali nei componenti):
+`carta` (apertura con le filigrane), `pergamena` (mappa disegnata delle meraviglie), `mappa`,
+`mappa-riga`, `mappa-griglia` (mappe del mondo e del Paese), `mese-5` … `mese-2` con i loro
+`-bordo` (calendari dei mesi; la scala completa è `COLORE_MESE` in `src/lib/colori-mesi.ts`).
+Negli attributi SVG si passano come `style={{ stroke: 'var(--color-…)' }}`.
+
+Etichette sulle foto: colori scuri per area in `src/lib/colori-etichette.ts` (contrasto ≥ 4,5:1
+col testo crema). `coloreArea` per Paesi e viaggi, `coloreTipo` solo per il tipo di una
+destinazione. `colorePaese` è il colore della prima parte dei titoli dei viaggi.
+
+## Caratteri
+
+Self-hosted in `src/app/fonts` con `next/font/local`.
+
+- **Bricolage Grotesque** (500-800) per i titoli: `font-display`, peso 750, interlinea 0.98,
+  tracking -0.03em, sempre in tondo (anche `italic` resta dritto).
+- **Schibsted Grotesk** (400-700) per il testo: `font-sans`.
+- **Courier Prime** (`font-typewriter`) solo per i dettagli «da diario».
+
+Due misure di titolo in tutto il sito:
+
+- `titolo-sezione`: H2 di sezione, 28 → 40 px, peso 750. Si usa attraverso `SectionHeading`
+  (`src/components/ui/SectionHeading.tsx`), con `eyebrow` facoltativo, `description` e `laterale`
+  (testo o link a destra del titolo).
+- `titolo-scheda`: titolo di ogni scheda o riquadro, 20 → 22 px, peso 650. **Sempre questo**,
+  mai `font-display text-xl` scritto a mano.
+
+`occhiello`: la riga rossa in maiuscoletto (12 px, semibold, tracking 0.2em) sopra un titolo o
+dentro una scheda.
+
+## Spaziatura e impaginazione
+
+- `Container` (`src/components/ui/Container.tsx`): `max-w-6xl px-6 sm:px-8` (`largo` = 84rem).
+  Mai riscritto a mano.
+- `sezione`: spaziatura verticale delle sezioni (56 → 80 px). Niente `py-16` sparsi.
+- Griglie di schede: `gap-5`, 1 → 2 (sm) → 3 (lg) colonne. Gli `li` sono `flex`, le schede
+  `h-full`, così in una riga hanno tutte la stessa altezza.
+
+## Bottoni
+
+- `btn btn-primario`: rosso pieno, 48 px d'altezza, una sola azione principale per vista.
+- `btn btn-secondario`: bordo nero 2 px, fondo dal contesto (`bg-white` o `bg-cream`),
+  al passaggio si riempie di nero.
+- `btn-icona`: quadrato 44 px con la sola icona (frecce dei binari, salva, chiudi, torna su, zoom
+  della mappa); si spegne da solo quando è `disabled`.
+- `chip`: filtri e salti rapidi, filo leggero, 44 px.
+- Link testuali: rossi, semibold, freccia `ArrowRight` 15.
+
+Pressione di tutti i bottoni: 1 px verso il basso, niente altro.
+
+## Schede
+
+Tre famiglie, tutte in `globals.css`:
+
+- **`scheda` + `scheda-link`** («feature»): bordo nero 2 px e ombra rossa 6 px; al passaggio
+  l'ombra si allunga a 9 px e la scheda sale di 2 px (solo se il movimento è consentito), alla
+  pressione torna giù. Per ciò che è messo in evidenza: viaggi top della Home, aree, inviti
+  all'azione, il primo risultato del quiz.
+- **`scheda-lista`**: filo leggero su bianco, al passaggio diventa nero. Per tutti gli elenchi e
+  le griglie (archivio viaggi, Paesi, destinazioni, esperienze, meraviglie, consigli, liste
+  dell'attrezzatura, salvati).
+- **`scheda-riquadro`**: bordo nero 2 px senza ombra e senza stato di passaggio. Solo per blocchi
+  di contenuto **non cliccabili** (contatti consigliati, agenzie, proposte di collaborazione).
+
+Anatomia comune di una scheda con foto:
+
+1. **Foto** in un contenitore `scheda-foto` con proporzione fissa: `aspect-[4/3]` per le schede
+   di elenco, `aspect-[16/10]` per i Paesi. Unica eccezione voluta: la variante `top` di
+   `TripCard` (fila della Home) con altezze che cambiano un poco da scheda a scheda.
+2. **Velo** `velo-foto` (uno solo, dal basso) e **etichetta** `EtichettaFoto`
+   (`src/components/ui/EtichettaFoto.tsx`): Paese nel colore della sua area; per le destinazioni
+   il tipo nel colore del tipo.
+3. **Corpo** `p-5 sm:p-6`, `gap-3`: `titolo-scheda`, descrizione `line-clamp-3`, riga meta con
+   icone rosse 14 px (`Clock` durata, `CalendarDays` periodo, `MapPin` luogo) sopra un filo.
+4. **CTA** `CtaScheda` (`src/components/ui/CtaScheda.tsx`): testo rosso semibold e `ArrowRight` 15
+   che scivola di 2 px. Le parole sono in `CTA` nello stesso file, uguali in tutte le schede:
+   «Leggi l'itinerario» (viaggi), «Scopri» (destinazioni, esperienze), «Esplora il Paese»,
+   «Leggi la guida» (meraviglie, consigli), «Apri la lista».
+
+Senza foto, il riquadro tiene la stessa proporzione con un fondo scuro e un'icona decorativa
+(`aria-hidden`): le schede in griglia restano allineate.
+
+Componenti:
+
+- `TripCard` (client): l'unica scheda di un viaggio, varianti `elenco`, `confronto` (archivio,
+  «Questo mese») e `top` (Home, con tappe e link al Paese); `evidenza` per la scheda «feature»;
+  `testo` per sostituire la descrizione (quiz). I dati li prepara `riduciPerScheda`
+  (`src/lib/viaggio-scheda.ts`) sul server, Paese e area compresi.
+- `PaeseCard`, `DestinationCard`, `MeravigliaCard`, `ExperienceCard`.
+- `BinarioCard`: l'unica fila che scorre in orizzontale (frecce `btn-icona`, barra di avanzamento,
+  scroll-snap).
+- `sizes` delle foto: lo passa il contenitore, dai valori di `SIZES` in `src/lib/schede.ts`
+  (`binario`, `griglia3`, `griglia2`, `singola`).
+
+## Passaggio, focus, movimento
+
+- **Hover sulle foto**: solo `scheda-foto`, zoom del 3 % in 500 ms, mai con «riduci movimento».
+  Niente `hover:scale-105` né `active:scale-…` scritti a mano: la pressione delle schede la dà
+  `scheda-link`.
+- **Focus**: uno solo, il filo rosso globale `:focus-visible` (2 px, staccato 2 px; crema sui
+  fondi scuri). Le schede non hanno anelli propri; `scheda-lista` e `scheda-link` reagiscono anche
+  al focus di un link interno (`:has(a:focus-visible)`). Fanno eccezione i campi dei moduli, che
+  tengono un anello perché il filo resterebbe sotto il bordo nero.
+- Durate: micro 120 ms, short 220 ms, long 420 ms; easing `--ease-out` `cubic-bezier(0.16, 1, 0.3, 1)`.
+- Comparsa allo scorrimento solo in CSS (`Reveal`, `RevealItem`, `.rivela`): il contenuto è
+  visibile anche senza JavaScript.
+
+## Briciole
+
+La prima briciola è `HOME[lingua]` (`src/lib/i18n/briciole.ts`: Home / Home / Inicio), sia
+nell'intestazione sia nel JSON-LD `BreadcrumbList`.
+
+## Pagine
+
+- Apertura delle pagine interne: `PageHeader` (`src/components/ui/PageHeader.tsx`). La Home apre
+  con `CinematicHero`.
+- **Ben**, la mascotte: `src/components/ben/` e `docs/BEN.md`.
 
 ---
 
-## Storico (sistema precedente, per riferimento)
+### Storico
 
-A locked design system for this app, produced by `hallmark redesign` (multi-page flow).
-Every page redesign in this project reads this file before emitting code. Extend or
-amend this file when the system needs to grow — don't regenerate per page.
-
-## Genre
-editorial
-
-## Pre-flight — what was preserved vs. introduced
-Preserved (already good, already brand-established on a live production site):
-font stack (Fraunces display + Inter body), the alpine/cream/rosso/stone/ink palette,
-Tailwind v4 + `@theme inline` token wiring, `motion` (framer-motion) as the
-microinteraction library.
-
-Introduced: OKLCH token values (converted 1:1 from the existing hex, no colour
-changes — see below), a named macrostructure per page family, a nav/footer archetype
-away from the two most-recognised AI fingerprints (N1a, Ft3), a quieter motion
-discipline, and the 58-gate slop-test as an ongoing check.
-
-**One flagged conflict, resolved in favour of preservation:** Hallmark's typography
-rules list Inter among the banned default sans-serifs when used as *both* display and
-body with no pairing (the "Inter-everywhere" tell). Here Inter is only the **body**
-face, paired with Fraunces as a distinctive **display** face — that's a legitimate
-pairing, not the banned pattern, and swapping a working body font on a live site for a
-skill's stylistic preference would violate the non-destructive rule. Kept as-is.
-
-## Macrostructure families
-Three named families, one per page type. Pages within a family share the family's
-shape; they vary only in component archetypes/content.
-
-- **Home** (`/`) — **08 · Photographic**. A single real photograph fills the fold;
-  text is caption-scale, not headline-scale. Replaces the previous dark
-  radial-gradient hero (an "aurora-blob" anti-pattern) with real travel photography
-  already on disk (`public/images/**/*.jpg`).
-- **Index / hub pages** (`/viaggi`, `/destinazioni`, `/destinazioni/[paese]`) —
-  **20 · Ecosystem Index**. Multiple discovery surfaces (featured trip, all trips,
-  destinations grid, experiences grid) presented as separate rails, not one generic
-  card grid. Matches what these pages already try to do structurally.
-- **Content pages** (`/viaggi/[slug]`, `/destinazioni/[paese]/[slug]`,
-  `/esperienze/[paese]/[slug]`) — **02 · Long Document**. Continuous narrative prose
-  with inline section heads, single measure column, sparse dividers. This is the
-  closest fit to what's already there (markdown diary text, `DayTimeline`,
-  `StickyTableOfContents`) — lightest-touch family, refine rhythm rather than
-  restructure.
-
-## Nav
-**N6 · Newspaper masthead.** Full-width, centred wordmark, thin "Diario di viaggio"
-line in small caps above/below it, double rule beneath. Replaces N1a (wordmark +
-inline links — the most-recognised AI nav fingerprint). The masthead vocabulary was
-already half-present (the "Diario di viaggio" eyebrow existed under the logo); N6
-formalises it.
-
-## Footer
-**Ft1 · Mast-headed.** Wordmark + tagline anchor a single quiet band, a few links
-beside, colophon line below. Replaces Ft3 (3 columns of links + copyright — the other
-most-recognised AI fingerprint). Also fixes a real bug found during pre-flight: the
-old footer's "Destinazioni / Esperienze / Continenti" links were all hardcoded to
-`/destinazioni/messico` regardless of which continent was listed.
-
-## Theme — custom (locked, ported from existing hex 1:1)
-
-```css
-:root {
-  --color-alpine:       oklch(39.1% 0.079 239.9);  /* was #124a6b */
-  --color-alpine-dark:  oklch(28.0% 0.053 239.0);  /* was #0a2c40 */
-  --color-cream:        oklch(99.1% 0.003  84.6);  /* was #fdfcfa */
-  --color-cream-dark:   oklch(95.1% 0.006 197.0);  /* was #eaf0f0 */
-  --color-rosso:        oklch(58.5% 0.181  32.4);  /* was #d1452c */
-  --color-rosso-dark:   oklch(49.9% 0.153  33.6);  /* was #a8371f */
-  --color-stone:        oklch(43.6% 0.024 246.0);  /* was #47535e */
-  --color-ink:          oklch(23.9% 0.018 245.0);  /* was #182027 */
-}
-```
-
-Roles: `cream` = paper, `ink` = primary text, `alpine`/`alpine-dark` = deep-navy
-anchor (dark sections, nav rule, links), `rosso`/`rosso-dark` = the one accent
-(badges, eyebrows, active states — kept under 5% of any viewport), `stone` = muted
-secondary text. Paper band: **light** (cream L 99%). Display style: **classical
-serif** (Fraunces). Accent hue: **warm** (rosso ~32°).
-
-Diversification axes for this run's `.hallmark/log.json` entry: `light / serif /
-warm`.
-
-## Typography
-
-- Display: **Fraunces**, weights 400/500/600/700/900, roman only (no italic
-  headers — italic survives as body-copy emphasis only).
-- Body: **Inter** (preserved — see conflict note above).
-- Outlier: none. Two families is the right ceiling for this site; a third
-  (e.g. a mono for captions) isn't earning its place here.
-- Scale: keep the existing Tailwind type scale (`text-sm` … `text-7xl`); no new
-  scale introduced. Hero headline on Home stays caption-scale per the Photographic
-  macrostructure, not display-scale.
-
-## Spacing
-Tailwind v4's default spacing scale (0.25rem/4px base) already satisfies Hallmark's
-4pt-scale requirement — no new scale introduced. Use `gap` for sibling spacing over
-stacked margins.
-
-## Motion
-- Library: `motion` (framer-motion), already installed — kept.
-- Easings: standardise on `[0.16, 1, 0.3, 1]` (Hallmark's `--ease-out`) for entrances;
-  existing code already uses `[0.22, 1, 0.36, 1]` in most places, which is close
-  enough perceptually — no forced rewrite of every transition, but new/touched
-  components use `[0.16, 1, 0.3, 1]`.
-- Durations: micro 120ms · short 220ms · long 420ms.
-- **Discipline change from before:** cut the per-word `TextEffect` fade-in-blur on
-  the homepage h1 and the dual radial-gradient hero background — both read as
-  decorative motion without a communicative purpose. One quiet reveal per page load,
-  not a cascade of independent ones. `prefers-reduced-motion` already respected by
-  the existing `Reveal` component — kept.
-
-## Microinteractions stance
-- Silent success, no celebratory toasts (site has none — stays that way).
-- Hover: 1px lift or colour shift, never both. No `hover:scale-105` on cards.
-- Focus rings: instant, ≥3:1 contrast, never transitioned.
-
-## CTA voice
-- Primary: filled `rosso` pill (existing `Button` `primary` variant) — reserved for
-  the single most important action per page (e.g. "Scopri il mio itinerario").
-- Secondary: typographic underline link with arrow icon, no border/fill — the site's
-  existing "Esplora tutti i viaggi" pattern. Preferred over a second button
-  side-by-side with the primary.
-- Never two filled buttons in the same view.
-
-## Per-page allowances
-- Home MAY use photographic enrichment (Tier: real photography already on disk —
-  no generated stock).
-- Index/hub pages MAY use photography in cards (already do via `DestinationCard`,
-  `TripCard`) but the page shell itself stays typographic (Ecosystem Index rails).
-- Content pages: typography-first, inline images sized to the text measure, no
-  full-bleed photography inside the article body (the markdown content isn't
-  structured for it yet).
-
-## What pages MUST share
-- Fraunces + Inter, alpine/cream/rosso/stone/ink tokens.
-- The N6 masthead nav and Ft1 footer.
-- The `rosso` accent used the same way everywhere (badges, active nav state,
-  primary CTA) — never as a large fill.
-- Section-heading rhythm: no eyebrow tags unless the section is genuinely ordinal
-  (day numbers in `DayTimeline` qualify; a generic "ITINERARI" kicker above a
-  section title does not, and should be dropped in favour of the heading alone).
-
-## What pages MAY differ on
-- Macrostructure within/across the three families above.
-- Whether a given hub page uses 2 or 3 discovery rails (Ecosystem Index scales to
-  the content available — a Paese hub with few destinations doesn't force a third
-  empty rail).
-
-## Exports
-
-### tokens.css
-```css
-:root {
-  --color-alpine:       oklch(39.1% 0.079 239.9);
-  --color-alpine-dark:  oklch(28.0% 0.053 239.0);
-  --color-cream:        oklch(99.1% 0.003  84.6);
-  --color-cream-dark:   oklch(95.1% 0.006 197.0);
-  --color-rosso:        oklch(58.5% 0.181  32.4);
-  --color-rosso-dark:   oklch(49.9% 0.153  33.6);
-  --color-stone:        oklch(43.6% 0.024 246.0);
-  --color-ink:          oklch(23.9% 0.018 245.0);
-
-  --font-display: "Fraunces", ui-serif, Georgia, serif;
-  --font-body:    "Inter", ui-sans-serif, system-ui, sans-serif;
-
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-in:  cubic-bezier(0.7, 0, 0.84, 0);
-  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
-  --dur-micro: 120ms;
-  --dur-short: 220ms;
-  --dur-long:  420ms;
-}
-```
-
-### Tailwind v4 `@theme` (already the project's format, see `src/app/globals.css`)
-```css
-@theme inline {
-  --color-alpine: var(--color-alpine);
-  --color-alpine-dark: var(--color-alpine-dark);
-  --color-cream: var(--color-cream);
-  --color-cream-dark: var(--color-cream-dark);
-  --color-rosso: var(--color-rosso);
-  --color-rosso-dark: var(--color-rosso-dark);
-  --color-stone: var(--color-stone);
-  --color-ink: var(--color-ink);
-  --font-display: var(--font-fraunces);
-  --font-sans: var(--font-inter);
-}
-```
-
-### DTCG `tokens.json`
-```json
-{
-  "color": {
-    "alpine":      { "$value": "oklch(39.1% 0.079 239.9)", "$type": "color" },
-    "alpine-dark": { "$value": "oklch(28.0% 0.053 239.0)", "$type": "color" },
-    "cream":       { "$value": "oklch(99.1% 0.003 84.6)",  "$type": "color" },
-    "cream-dark":  { "$value": "oklch(95.1% 0.006 197.0)", "$type": "color" },
-    "rosso":       { "$value": "oklch(58.5% 0.181 32.4)",  "$type": "color" },
-    "rosso-dark":  { "$value": "oklch(49.9% 0.153 33.6)",  "$type": "color" },
-    "stone":       { "$value": "oklch(43.6% 0.024 246.0)", "$type": "color" },
-    "ink":         { "$value": "oklch(23.9% 0.018 245.0)", "$type": "color" }
-  },
-  "font": {
-    "display": { "$value": "Fraunces", "$type": "fontFamily" },
-    "body":    { "$value": "Inter", "$type": "fontFamily" }
-  }
-}
-```
-
-### Aggiornamento 21 ottobre 2026 · pagine omogenee e Ben
-- **Apertura unica** per tutte le pagine interne: `src/components/ui/PageHeader.tsx` (briciole, etichetta rossa, h1 `clamp(2.5rem,5.2vw,5rem)`, sottotitolo, dati, azioni; foto o video vero a destra 7/5 con credito CC; senza media testata tipografica allineata al Container). La Home resta con `CinematicHero`.
-- Una sola scala per i titoli di sezione (`clamp(2rem,3.4vw,3rem)`); niente ombre (hover = bordo ink); markdown in linea dei contenuti reso da `ui/Rich.tsx`.
-- Font self-hosted in `src/app/fonts` con `next/font/local`.
-- **Ben**, la mascotte: `src/components/ben/` e `docs/BEN.md`.
+Il sistema nasce da `hallmark redesign` (Fraunces + Inter, blu alpino, bottoni a pillola) e passa
+allo stile «Ghat» nell'ottobre 2026. La versione precedente di questo file, con le scelte di
+allora (macrostrutture, nav N6, footer Ft1), è nella storia git.

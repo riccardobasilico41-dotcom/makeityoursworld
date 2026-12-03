@@ -1,13 +1,13 @@
 import Link from '@/components/ui/Link'
-import { ArrowRight, BookOpen } from 'lucide-react'
-import { riduciPerScheda } from '@/components/TripCard'
-import { ProssimaScheda } from '@/components/ProssimaScheda'
-import { TitoloSezione } from '@/components/scheda/Blocchi'
+import { ArrowRight } from 'lucide-react'
+import { TripCard } from '@/components/TripCard'
+import { riduciPerScheda } from '@/lib/viaggio-scheda'
+import { SIZES } from '@/lib/schede'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import { scegliProssima } from '@/components/ProssimaDestinazione'
 import { getPaese } from '@/lib/geo'
 import { getAllViaggi } from '@/lib/viaggi'
 import { paesiDelViaggio } from '@/lib/viaggi-filtri'
-import { copertina } from '@/lib/i18n/contenuti'
 import type { Lingua } from '@/lib/i18n/config'
 
 const T = {
@@ -60,23 +60,17 @@ export function AltreGuidePaese({ slug, lingua }: { slug: string; lingua: Lingua
   return (
     <section aria-labelledby="altre-guide" className="border-t border-alpine/10 pt-10">
       <div id="altre-guide">
-        <TitoloSezione>{t.titolo(elencoNomi)}</TitoloSezione>
+        <SectionHeading title={t.titolo(elencoNomi)} />
       </div>
       {altri.length > 0 && (
         <>
           <p className="mt-3 text-stone">{t.lead}</p>
-          <ul className="mt-6 grid gap-6 sm:grid-cols-2">
-            {altri.slice(0, MAX).map(({ v, paesi: p }) => {
-              const luogo = p
-                .map((x) => getPaese(x, lingua)?.nome)
-                .filter(Boolean)
-                .join(' · ')
-              return (
-                <li key={v.slug} className="min-w-0">
-                  <ProssimaScheda viaggio={{ ...riduciPerScheda(v), copertina: copertina(v.slug, lingua), luogo: luogo || undefined }} />
-                </li>
-              )
-            })}
+          <ul className="mt-6 grid gap-5 sm:grid-cols-2">
+            {altri.slice(0, MAX).map(({ v }) => (
+              <li key={v.slug} className="flex min-w-0">
+                <TripCard viaggio={riduciPerScheda(v, lingua)} sizes={SIZES.griglia2} />
+              </li>
+            ))}
           </ul>
         </>
       )}
@@ -87,7 +81,7 @@ export function AltreGuidePaese({ slug, lingua }: { slug: string; lingua: Lingua
             <li key={p.slug} className="contents">
               <Link
                 href={`/destinazioni/${p.slug}`}
-                className="inline-flex min-h-11 items-center gap-1.5 border-2 border-ink bg-cream px-3 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-cream motion-reduce:transition-none"
+                className="btn btn-secondario bg-cream"
               >
                 {t.guidaPaese(p.nome)}
                 <ArrowRight size={14} aria-hidden />
@@ -95,7 +89,7 @@ export function AltreGuidePaese({ slug, lingua }: { slug: string; lingua: Lingua
               {n > 1 && (
                 <Link
                   href={`/viaggi?paese=${p.slug}`}
-                  className="inline-flex min-h-11 items-center gap-1.5 border-2 border-ink/25 bg-white px-3 text-sm font-medium text-ink transition-colors hover:border-ink motion-reduce:transition-none"
+                  className="chip bg-white"
                 >
                   {t.tutti(n, p.nome)}
                   <ArrowRight size={14} aria-hidden />

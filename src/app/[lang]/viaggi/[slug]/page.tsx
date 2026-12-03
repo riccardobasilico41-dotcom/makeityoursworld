@@ -636,7 +636,7 @@ function SignatureViaggioContent({
                           href={mapsUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex min-h-11 w-fit items-center gap-2 border-2 border-ink bg-ink px-4 font-semibold text-cream transition-colors hover:bg-rosso hover:border-rosso"
+                          className="btn btn-primario w-fit"
                         >
                           <MapPinned size={16} aria-hidden />
                           {t.apriMaps}

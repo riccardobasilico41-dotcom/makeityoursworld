@@ -3,6 +3,7 @@ import Link from '@/components/ui/Link'
 import { Compass, FileDown, Users, Handshake, Mail, CalendarDays } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
+import { HOME } from '@/lib/i18n/briciole'
 import { pageMetadata } from '@/lib/seo'
 import { bookingPubblico, emailPubblica } from '@/lib/site-config'
 import { linguaCorrente } from '@/lib/i18n/server'
@@ -175,22 +176,22 @@ export default async function LavoriamoInsiemePage() {
   return (
     <>
       <PageHeader
-        crumbs={[{ label: 'Home', href: '/' }, { label: t.crumb }]}
+        crumbs={[{ label: HOME[lingua], href: '/' }, { label: t.crumb }]}
         eyebrow="Make It Yours World"
         title={t.h1}
         lead={<p>{t.lead}</p>}
       />
-      <section className="py-16">
+      <section className="sezione">
         <Container>
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="grid gap-5 md:grid-cols-2">
             {t.proposte.map((p, i) => {
               const href = p.oggetto ? mailto(p.oggetto) : null
               const Icona = ICONE[i]
               return (
-                <article key={p.titolo} className="flex flex-col border-2 border-ink bg-white p-6">
+                <article key={p.titolo} className="scheda-riquadro flex flex-col gap-3 bg-white p-5 sm:p-6">
                   <Icona size={26} aria-hidden="true" className="text-rosso" />
-                  <h2 className="mt-4 font-display text-2xl text-ink">{p.titolo}</h2>
-                  <p className="mt-3 flex-1 text-base leading-relaxed text-stone">{p.testo}</p>
+                  <h2 className="titolo-scheda text-alpine">{p.titolo}</h2>
+                  <p className="flex-1 text-base leading-relaxed text-stone">{p.testo}</p>
                   {p.link && (
                     <Link href={p.link.href} className="btn btn-secondario mt-6 self-start">
                       {p.link.testo}

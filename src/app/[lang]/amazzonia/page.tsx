@@ -5,7 +5,10 @@ import { AlertTriangle, ArrowRight, ArrowUpRight, CalendarDays, Clock, Compass, 
 import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { JsonLd } from '@/components/JsonLd'
-import { InfoPratiche, Ricordo, TitoloSezione } from '@/components/scheda/Blocchi'
+import { InfoPratiche, Ricordo } from '@/components/scheda/Blocchi'
+import { SIZES } from '@/lib/schede'
+import { HOME } from '@/lib/i18n/briciole'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Tendina } from '@/components/Tendina'
 import { AMAZZONIA } from '@/content/amazzonia'
 import { pageMetadata } from '@/lib/seo'
@@ -54,13 +57,13 @@ export default async function AmazzoniaPage() {
     <>
       <JsonLd
         data={[
-          breadcrumbJsonLd([{ nome: 'Home', percorso: '/' }, { nome: t.titolo, percorso: '/amazzonia' }], lingua),
+          breadcrumbJsonLd([{ nome: HOME[lingua], percorso: '/' }, { nome: t.titolo, percorso: '/amazzonia' }], lingua),
           ...(faq ? [faq] : []),
         ]}
       />
       <PageHeader
         pieno
-        crumbs={[{ label: 'Home', href: '/' }, { label: t.titolo.split(':')[0] }]}
+        crumbs={[{ label: HOME[lingua], href: '/' }, { label: t.titolo.split(':')[0] }]}
         eyebrow={t.eyebrow}
         title={t.titolo}
         lead={t.lead}
@@ -74,7 +77,7 @@ export default async function AmazzoniaPage() {
           <Ricordo testo={t.ricordo} />
 
           <div className="max-w-3xl">
-            <TitoloSezione>{t.citta.titolo}</TitoloSezione>
+            <SectionHeading title={t.citta.titolo} />
             {t.citta.paragrafi.map((p) => (
               <p key={p} className="mt-4 text-lg leading-relaxed text-stone">
                 {p}
@@ -83,18 +86,18 @@ export default async function AmazzoniaPage() {
           </div>
 
           <div>
-            <TitoloSezione>{t.sicurezza.titolo}</TitoloSezione>
+            <SectionHeading title={t.sicurezza.titolo} />
             <p className="mt-4 max-w-[70ch] text-lg leading-relaxed text-stone">{t.sicurezza.testo}</p>
-            <ul className="mt-6 grid gap-4 md:grid-cols-2">
+            <ul className="mt-6 grid gap-5 md:grid-cols-2">
               {t.sicurezza.agenzie.map((a) => (
-                <li key={a.nome} className="flex flex-col border-2 border-ink bg-cream p-5 sm:p-6">
+                <li key={a.nome} className="scheda-riquadro flex flex-col gap-3 bg-cream p-5 sm:p-6">
                   <p className={`text-[11px] font-semibold uppercase tracking-[0.18em] ${a.fatta ? 'text-rosso' : 'text-stone/85'}`}>
                     {a.fatta ? e.fatta : e.nonFatta}
                   </p>
-                  <h3 className="mt-1 font-display text-xl text-alpine">{a.nome}</h3>
-                  <p className="mt-2 flex-1 leading-relaxed text-stone">{a.testo}</p>
+                  <h3 className="titolo-scheda text-alpine">{a.nome}</h3>
+                  <p className="flex-1 leading-relaxed text-stone">{a.testo}</p>
                   {a.url && (
-                    <a href={a.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-1.5 font-semibold text-rosso hover:underline">
+                    <a href={a.url} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex items-center gap-1.5 font-semibold text-rosso hover:underline">
                       {e.sitoUfficiale} <ArrowUpRight size={15} aria-hidden />
                     </a>
                   )}
@@ -111,21 +114,21 @@ export default async function AmazzoniaPage() {
             {t.porte.titolo}
           </h2>
           <p className="mt-3 max-w-[65ch] text-lg leading-relaxed text-stone">{t.porte.intro}</p>
-          <ul className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {t.porte.voci.map((p) => (
-              <li key={p.id} id={p.id} className="flex scroll-mt-24 flex-col overflow-hidden border-2 border-ink bg-cream">
+              <li key={p.id} id={p.id} className="scheda-riquadro flex scroll-mt-24 flex-col overflow-hidden bg-cream">
                 {p.immagine ? (
-                  <div className="relative aspect-[16/10] bg-cream-dark">
-                    <Image src={p.immagine} alt={p.imageAlt ?? p.nome} fill sizes="(min-width: 1024px) 380px, (min-width: 768px) 50vw, 100vw" className="object-cover" />
+                  <div className="scheda-foto aspect-[16/10] shrink-0">
+                    <Image src={p.immagine} alt={p.imageAlt ?? p.nome} fill sizes={SIZES.griglia3} className="object-cover" />
                   </div>
                 ) : (
-                  <div aria-hidden className="flex aspect-[16/10] items-end bg-alpine p-5">
+                  <div aria-hidden className="flex aspect-[16/10] shrink-0 items-end bg-alpine p-5 sm:p-6">
                     <span className="font-display text-3xl text-cream/90">{p.paese}</span>
                   </div>
                 )}
-                <div className="flex flex-1 flex-col p-5">
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-rosso">{p.paese}</p>
-                  <h3 className="mt-1 font-display text-xl leading-tight text-alpine">{p.nome}</h3>
+                <div className="flex flex-1 flex-col p-5 sm:p-6">
+                  <p className="occhiello">{p.paese}</p>
+                  <h3 className="mt-3 titolo-scheda text-alpine">{p.nome}</h3>
                   <dl className="mt-4 space-y-2.5 text-[0.93rem] leading-relaxed">
                     {[
                       [e.perChi, p.perChi],

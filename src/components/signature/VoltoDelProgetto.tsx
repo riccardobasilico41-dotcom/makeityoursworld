@@ -108,7 +108,7 @@ export async function VoltoDelProgetto() {
           </Reveal>
 
           <Reveal delay={0.1}>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">{t.eyebrow}</p>
+            <p className="occhiello">{t.eyebrow}</p>
             <h2 id="volto-titolo" className="mt-3 font-display text-[clamp(2.25rem,4.5vw,4rem)] leading-[1.05] text-ink">
               {t.titolo}
             </h2>

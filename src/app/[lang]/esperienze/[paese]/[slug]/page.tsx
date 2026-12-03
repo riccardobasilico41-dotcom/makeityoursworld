@@ -10,7 +10,8 @@ import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { Rich } from '@/components/ui/Rich'
 import { PersonalVerdict } from '@/components/ui/PersonalVerdict'
-import { ElencoNumerato, InfoPratiche, Ricordo, TitoloSezione } from '@/components/scheda/Blocchi'
+import { ElencoNumerato, InfoPratiche, Ricordo } from '@/components/scheda/Blocchi'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import { RelatedContent } from '@/components/RelatedContent'
 import { ComparisonBlock } from '@/components/ComparisonBlock'
 import { JsonLd } from '@/components/JsonLd'
@@ -230,7 +231,7 @@ export default async function EsperienzaPage({
       <section className="sezione">
         <Container className="space-y-14">
           <div className="max-w-3xl">
-            <TitoloSezione>{t.percheFarla}</TitoloSezione>
+            <SectionHeading title={t.percheFarla} />
             <p className="mt-4 text-lg leading-relaxed text-stone">{richNodes(esperienza.percheFarla)}</p>
           </div>
 
@@ -248,7 +249,7 @@ export default async function EsperienzaPage({
 
           {esperienza.alternative.length > 0 && (
             <div>
-              <TitoloSezione>{t.alternative}</TitoloSezione>
+              <SectionHeading title={t.alternative} />
               <ElencoNumerato voci={esperienza.alternative} />
             </div>
           )}
