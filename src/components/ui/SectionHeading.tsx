@@ -1,24 +1,43 @@
+import type { ReactNode } from 'react'
+
+/**
+ * Titolo di sezione, l'unico del sito: occhiello rosso facoltativo (`occhiello`), H2 `titolo-sezione`,
+ * descrizione facoltativa. `laterale` mette un testo o un link a destra del titolo da sm in su.
+ */
 export function SectionHeading({
   eyebrow,
   title,
   description,
   align = 'left',
+  id,
+  laterale,
+  className = '',
 }: {
-  eyebrow?: string
-  title: string
-  description?: string
+  eyebrow?: ReactNode
+  title: ReactNode
+  description?: ReactNode
   align?: 'left' | 'center'
+  id?: string
+  laterale?: ReactNode
+  className?: string
 }) {
-  const alignClass = align === 'center' ? 'text-center mx-auto' : ''
+  const h2 = (
+    <h2 id={id} className="titolo-sezione text-balance text-alpine">
+      {title}
+    </h2>
+  )
   return (
-    <div className={`max-w-2xl ${alignClass}`}>
-      {eyebrow && (
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">{eyebrow}</p>
+    <div className={`${align === 'center' ? 'mx-auto max-w-2xl text-center' : ''} ${className}`}>
+      {eyebrow && <p className="occhiello mb-3">{eyebrow}</p>}
+      {laterale ? (
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          {h2}
+          {laterale}
+        </div>
+      ) : (
+        h2
       )}
-      <h2 className="mt-3 titolo-sezione text-balance text-alpine">
-        {title}
-      </h2>
-      {description && <p className="mt-4 text-base leading-relaxed text-stone">{description}</p>}
+      {description && <div className={`mt-4 max-w-2xl text-base leading-relaxed text-stone ${align === 'center' ? 'mx-auto' : ''}`}>{description}</div>}
     </div>
   )
 }

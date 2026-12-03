@@ -83,7 +83,7 @@ export async function PrimaDiPartire({ dati }: { dati?: Dati }) {
           className={`flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 bg-cream px-4 py-3 sm:px-5 [&::-webkit-details-marker]:hidden lg:supports-[selector(::details-content)]:pointer-events-none lg:supports-[selector(::details-content)]:cursor-default`}
         >
           <span>
-            <h3 id="prima-di-partire" className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">
+            <h3 id="prima-di-partire" className="occhiello">
               {t.titolo}
             </h3>
             <span className="mt-1 block text-sm text-stone">{t.sottotitolo}</span>

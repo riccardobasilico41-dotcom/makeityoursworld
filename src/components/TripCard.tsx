@@ -1,28 +1,35 @@
+'use client'
+
 import Link from '@/components/ui/Link'
 import Image from 'next/image'
-import { ArrowUpRight, Compass, Mountain, TreePalm, Landmark, Sun, Waves, type LucideProps } from 'lucide-react'
+import type { ReactNode } from 'react'
+import { CalendarDays, Clock, Compass, Landmark, MapPin, Mountain, Sun, TreePalm, Waves, type LucideProps } from 'lucide-react'
 import type { Viaggio } from '@/lib/viaggi'
 import { getContinente } from '@/lib/utils'
-import { coloreContinente } from '@/lib/colori-etichette'
-import { FeaturedBorderTrail } from './FeaturedBorderTrail'
+import { EtichettaFoto } from '@/components/ui/EtichettaFoto'
+import { CTA, CtaScheda } from '@/components/ui/CtaScheda'
+import { SIZES } from '@/lib/schede'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
 import { etichetta } from '@/lib/i18n/etichette'
 import type { Lingua } from '@/lib/i18n/config'
 import { stagioneBreve } from '@/lib/viaggi-filtri-stato'
 
 const T = {
-  it: { leggi: "Leggi l'itinerario", durata: 'Durata', quando: 'Quando andare', budget: 'Budget', tipo: 'Tipo', combinato: 'Più viaggi in uno' },
-  en: { leggi: 'Read the itinerary', durata: 'Length', quando: 'Best time', budget: 'Budget', tipo: 'Type', combinato: 'Several trips in one' },
-  es: { leggi: 'Lee el itinerario', durata: 'Duración', quando: 'Cuándo ir', budget: 'Presupuesto', tipo: 'Tipo', combinato: 'Varios viajes en uno' },
+  it: { durata: 'Durata', quando: 'Quando andare', budget: 'Budget', tipo: 'Tipo', combinato: 'Più viaggi in uno', paese: 'Il Paese' },
+  en: { durata: 'Length', quando: 'Best time', budget: 'Budget', tipo: 'Type', combinato: 'Several trips in one', paese: 'The country' },
+  es: { durata: 'Duración', quando: 'Cuándo ir', budget: 'Presupuesto', tipo: 'Tipo', combinato: 'Varios viajes en uno', paese: 'El país' },
 } satisfies Record<Lingua, Record<string, string>>
 
+/** Fondo del riquadro quando il viaggio non ha una copertina, per continente. */
 const GRADIENTS: Record<string, string> = {
   Europa: 'from-[#2c4a6b] to-[#0f2439]',
   Africa: 'from-[#b5652b] to-[#5e2f11]',
   'Nord America': 'from-[#1f5c56] to-[#0b2624]',
   'America Centrale': 'from-[#2f6b3f] to-[#123018]',
+  'Sud America': 'from-[#7a2e4e] to-[#2e0f1c]',
   'Medio Oriente': 'from-[#a8672f] to-[#4a2a10]',
   Asia: 'from-[#7a2e4e] to-[#33111e]',
+  Oceania: 'from-[#16506b] to-[#08222e]',
 }
 
 const ICONS: Record<string, typeof Compass> = {
@@ -30,12 +37,10 @@ const ICONS: Record<string, typeof Compass> = {
   Africa: Sun,
   'Nord America': Mountain,
   'America Centrale': TreePalm,
+  'Sud America': Mountain,
   'Medio Oriente': Waves,
   Asia: Mountain,
-}
-
-function gradientFor(continente: string) {
-  return GRADIENTS[continente] ?? 'from-alpine to-alpine-dark'
+  Oceania: Waves,
 }
 
 /** Icona del riquadro senza foto: un componente lucide per continente. */
@@ -44,15 +49,23 @@ function IconaContinente({ continente, ...props }: { continente: string } & Luci
   return <Icona {...props} />
 }
 
-/** Solo i campi che servono alla scheda: l'elenco /viaggi passa questi al client, non il testo intero dei viaggi. */
+// variante «top» (fila della Home): l'altezza della foto cambia un poco da scheda a scheda
+const ALTEZZE = ['h-64', 'h-56', 'h-72', 'h-60']
+
+/** Solo i campi che servono alla scheda: li prepara `riduciPerScheda` (src/lib/viaggio-scheda.ts) sul server. */
 export type ViaggioScheda = Pick<
   Viaggio,
   'slug' | 'titolo' | 'descrizione' | 'categorie' | 'tags' | 'durata' | 'durataBreve' | 'periodoBreve'
 > & {
   /** Copertina nella lingua della pagina (foto + testo alternativo), se il viaggio ne ha una. */
   copertina?: { immagine: string; imageAlt: string }
-  /** Paesi del viaggio già tradotti («Guatemala · Belize · Panama»): se c'è, sostituisce il continente nell'occhiello. */
+  /** Paesi del viaggio già tradotti («Guatemala · Belize · Panama»): l'etichetta sulla foto. */
   luogo?: string
+  /** Paese principale (slug) e la sua area, per il colore dell'etichetta e il link al Paese. */
+  paeseSlug?: string
+  area?: string | null
+  /** Tappe principali (variante «top»). */
+  tappe?: string[]
   /** Campi della card «da confronto» dell'archivio: tutti facoltativi, se mancano la riga non c'è. */
   mesiConsigliati?: number[]
   budget?: string
@@ -60,39 +73,42 @@ export type ViaggioScheda = Pick<
   provenienza?: 'journey' | 'combined'
 }
 
-export function riduciPerScheda(v: Viaggio): ViaggioScheda {
-  return {
-    slug: v.slug,
-    titolo: v.titolo,
-    descrizione: v.descrizione,
-    categorie: v.categorie,
-    tags: v.tags,
-    durata: v.durata,
-    durataBreve: v.durataBreve,
-    periodoBreve: v.periodoBreve,
-  }
-}
-
 /**
- * `subito`: la prima scheda dell'elenco (elemento LCP sul telefono) si carica senza lazy-loading e con priorità alta.
- * `confronto`: la card dell'archivio /viaggi, con le stesse righe in ogni card (durata, quando andare, budget se
- * c'è, tipo) al posto del periodo in cui sono partito; ogni riga compare solo se il dato esiste.
+ * L'unica scheda di un viaggio, in tre varianti:
+ * - `elenco` (predefinita): foto 4/3, Paese, titolo, descrizione, durata e periodo;
+ * - `confronto`: la card dell'archivio /viaggi e di «Questo mese», con le stesse righe in ogni card
+ *   (durata, quando andare, budget se c'è, tipo); ogni riga compare solo se il dato esiste;
+ * - `top`: la fila «Da qui si parte» della Home, in evidenza, con foto alte, tappe e link al Paese.
+ * `evidenza` usa la scheda «feature» (bordo nero e ombra) anche fuori dalla Home (primo risultato del quiz).
+ * `testo` sostituisce la descrizione (il «perché» del quiz). `subito`: prima scheda della pagina
+ * (elemento LCP sul telefono), senza lazy-loading. `sizes` lo decide il contenitore (src/lib/schede.ts).
+ *
+ * Tutta la scheda porta all'itinerario (il link del titolo si allarga con `after:`); il link al
+ * Paese della variante `top` resta cliccabile sopra.
  */
 export function TripCard({
   viaggio,
-  featured = false,
+  variante = 'elenco',
+  evidenza = variante === 'top',
   subito = false,
-  confronto = false,
+  sizes = SIZES.griglia3,
+  testo,
+  indice = 0,
 }: {
   viaggio: ViaggioScheda
-  featured?: boolean
+  variante?: 'elenco' | 'confronto' | 'top'
+  evidenza?: boolean
   subito?: boolean
-  confronto?: boolean
+  sizes?: string
+  testo?: ReactNode
+  indice?: number
 }) {
   const lingua = useLingua()
   const t = T[lingua]
   const continente = getContinente(viaggio.categorie)
   const copertina = viaggio.copertina
+  const confronto = variante === 'confronto'
+  const top = variante === 'top'
   const stagione = stagioneBreve(viaggio.mesiConsigliati, lingua)
   const tipo = (viaggio.stili ?? []).slice(0, 2).map((s) => etichetta(s, lingua)).join(' · ')
   const righe = confronto
@@ -103,17 +119,17 @@ export function TripCard({
         { k: t.tipo, v: tipo && tipo.charAt(0).toUpperCase() + tipo.slice(1) },
       ].filter((r): r is { k: string; v: string } => Boolean(r.v))
     : []
+  const haMeta = confronto ? righe.length > 0 : Boolean(viaggio.durataBreve || viaggio.periodoBreve)
+  const filo = evidenza ? 'border-t-2 border-ink pt-4' : 'border-t border-ink/10 pt-3'
 
   return (
-    <Link
-      href={`/viaggi/${viaggio.slug}`}
-      className="group relative flex flex-col overflow-hidden scheda-lista focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-alpine focus-visible:ring-offset-2 active:scale-[0.99] motion-reduce:active:scale-100"
+    <article
+      className={`group relative flex h-full w-full flex-col overflow-hidden ${evidenza ? 'scheda scheda-link bg-white' : 'scheda-lista'}`}
     >
-      {featured && <FeaturedBorderTrail />}
       <div
-        className={`relative flex items-end overflow-hidden p-6 text-cream ${copertina ? '' : `bg-gradient-to-br ${gradientFor(continente)}`} ${
-          featured ? 'min-h-[14rem]' : 'min-h-[9rem]'
-        }`}
+        className={`scheda-foto flex shrink-0 items-end p-5 sm:p-6 ${top ? ALTEZZE[indice % ALTEZZE.length] : 'aspect-[4/3]'} ${
+          evidenza ? 'border-b-2 border-ink' : ''
+        } ${copertina ? '' : `bg-gradient-to-br ${GRADIENTS[continente] ?? 'from-alpine to-alpine-dark'}`}`}
       >
         {copertina ? (
           <>
@@ -121,59 +137,86 @@ export function TripCard({
               src={copertina.immagine}
               alt={copertina.imageAlt}
               fill
-              sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, calc(100vw - 3rem)"
+              sizes={sizes}
               loading={subito ? 'eager' : undefined}
               fetchPriority={subito ? 'high' : undefined}
-              className="object-cover transition-transform duration-700 group-hover:scale-105"
+              className="object-cover"
             />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-black/5 to-transparent" />
+            <div className="velo-foto" />
           </>
         ) : (
           <IconaContinente
             continente={continente}
-            size={featured ? 140 : 96}
+            size={120}
             strokeWidth={1}
-            className="pointer-events-none absolute -right-4 -top-4 text-cream/10 transition-transform duration-700 group-hover:scale-110"
+            aria-hidden
+            className="pointer-events-none absolute -right-4 -top-4 text-cream/10"
           />
         )}
-        <p className="relative z-10 px-2 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-cream" style={{ backgroundColor: coloreContinente(continente) }}>
-          {viaggio.luogo ?? etichetta(continente, lingua)}
-        </p>
+        <EtichettaFoto area={viaggio.area}>{viaggio.luogo ?? etichetta(continente, lingua)}</EtichettaFoto>
         {viaggio.provenienza === 'combined' && (
           <p className="absolute right-3 top-3 z-10 border border-cream/70 bg-ink/70 px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-cream">
             {t.combinato}
           </p>
         )}
       </div>
-      <div className="flex flex-1 flex-col gap-3 p-6">
-        <h3
-          className={`titolo-scheda text-alpine ${featured ? 'sm:text-2xl' : ''}`}
-        >
-          {viaggio.titolo}
+      <div className="flex flex-1 flex-col gap-3 p-5 sm:p-6">
+        <h3 className="titolo-scheda text-alpine">
+          <Link href={`/viaggi/${viaggio.slug}`} className="after:absolute after:inset-0 after:z-10">
+            {viaggio.titolo}
+          </Link>
         </h3>
-        <p className={`text-sm leading-relaxed text-stone ${confronto ? 'line-clamp-3' : ''}`}>{viaggio.descrizione}</p>
-        {confronto ? (
-          righe.length > 0 && (
-            <dl className="mt-auto grid grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-1 border-t border-ink/10 pt-3 text-xs">
-              {righe.map((r) => (
-                <div key={r.k} className="contents">
-                  <dt className="font-semibold uppercase tracking-wider text-stone/85">{r.k}</dt>
-                  <dd className="text-ink">{r.v}</dd>
-                </div>
-              ))}
-            </dl>
-          )
-        ) : (
-          <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-1 pt-2 text-xs text-stone/85">
-            {viaggio.periodoBreve && <span>{viaggio.periodoBreve}</span>}
-            {viaggio.durataBreve && <span>· {viaggio.durataBreve}</span>}
-          </div>
+        {testo ?? (viaggio.descrizione && <p className="line-clamp-3 text-sm leading-relaxed text-stone">{viaggio.descrizione}</p>)}
+        {top && viaggio.tappe && viaggio.tappe.length > 0 && (
+          <ul className="flex flex-wrap gap-1.5">
+            {viaggio.tappe.map((n) => (
+              <li key={n} className="bg-alpine/5 px-2 py-0.5 text-[11px] font-medium text-alpine">
+                {n}
+              </li>
+            ))}
+          </ul>
         )}
-        <span className="inline-flex items-center gap-1.5 text-sm font-medium text-rosso">
-          {t.leggi}
-          <ArrowUpRight size={14} aria-hidden="true" className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-        </span>
+        {confronto
+          ? righe.length > 0 && (
+              <dl className={`mt-auto grid grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-1 text-xs ${filo}`}>
+                {righe.map((r) => (
+                  <div key={r.k} className="contents">
+                    <dt className="font-semibold uppercase tracking-wider text-stone/85">{r.k}</dt>
+                    <dd className="text-ink">{r.v}</dd>
+                  </div>
+                ))}
+              </dl>
+            )
+          : (viaggio.durataBreve || viaggio.periodoBreve) && (
+              <p className={`mt-auto flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-stone ${filo}`}>
+                {viaggio.durataBreve && (
+                  <span className="inline-flex items-center gap-1.5">
+                    <Clock size={14} aria-hidden className="text-rosso" />
+                    {viaggio.durataBreve}
+                  </span>
+                )}
+                {viaggio.periodoBreve && (
+                  <span className="inline-flex items-center gap-1.5">
+                    <CalendarDays size={14} aria-hidden className="text-rosso" />
+                    {viaggio.periodoBreve}
+                  </span>
+                )}
+              </p>
+            )}
+        <div className={`flex flex-wrap items-center gap-x-5 gap-y-2 ${haMeta ? '' : 'mt-auto'}`}>
+          <CtaScheda>{CTA.leggi[lingua]}</CtaScheda>
+          {top && viaggio.paeseSlug && viaggio.luogo && (
+            <Link
+              href={`/destinazioni/${viaggio.paeseSlug}`}
+              aria-label={`${t.paese}: ${viaggio.luogo}`}
+              className="relative z-20 -my-3 inline-flex min-h-11 items-center gap-1 text-sm text-stone underline-offset-4 hover:text-ink hover:underline"
+            >
+              <MapPin size={13} aria-hidden className="text-rosso" />
+              {t.paese}
+            </Link>
+          )}
+        </div>
       </div>
-    </Link>
+    </article>
   )
 }

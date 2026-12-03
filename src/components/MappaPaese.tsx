@@ -107,9 +107,10 @@ const DX_ETICHETTA = 17 // distanza dell'etichetta dal centro del pin, in pixel 
 
 // il Paese ritagliato su un fondo grigio-azzurro (mare o Paesi vicini: i contorni non li distinguono),
 // con una riga sottile che ripete il contorno a qualche pixel di distanza
-const FONDO = '#e2e7e6'
-const RIGA = '#c2cccc'
-const GRIGLIA = '#cbd4d4'
+// colori in globals.css (--color-mappa…), passati come stile: gli attributi SVG non leggono var()
+const FONDO = 'var(--color-mappa)'
+const RIGA = 'var(--color-mappa-riga)'
+const GRIGLIA = 'var(--color-mappa-griglia)'
 const DISTANZA_RIGA = 14 // larghezza del tratto: la riga cade a metà, ~7 px dal contorno
 
 /**
@@ -330,7 +331,7 @@ export function MappaPaese({
               onKeyDown={(e) => e.key === 'Escape' && azzera()}
             >
               {mappa.graticola && (
-                <path d={mappa.graticola} fill="none" stroke={GRIGLIA} strokeWidth={1} strokeDasharray="2 5" vectorEffect="non-scaling-stroke" />
+                <path d={mappa.graticola} fill="none" style={{ stroke: GRIGLIA }} strokeWidth={1} strokeDasharray="2 5" vectorEffect="non-scaling-stroke" />
               )}
               <defs>
                 {/* il vector-effect sta qui: non si eredita da <use>, tratto e riempimento sì */}
@@ -338,8 +339,8 @@ export function MappaPaese({
               </defs>
               {/* riga di contorno: tratto largo coperto da uno un po' più stretto color fondo */}
               <g fill="none" strokeLinejoin="round">
-                <use href={`#${contorno}`} stroke={RIGA} strokeWidth={DISTANZA_RIGA} />
-                <use href={`#${contorno}`} stroke={FONDO} strokeWidth={DISTANZA_RIGA - 2.5} />
+                <use href={`#${contorno}`} style={{ stroke: RIGA }} strokeWidth={DISTANZA_RIGA} />
+                <use href={`#${contorno}`} style={{ stroke: FONDO }} strokeWidth={DISTANZA_RIGA - 2.5} />
               </g>
               {/* due passate: tratto spesso sotto, riempimento sopra → si vede solo la costa, non i confini interni */}
               <use href={`#${contorno}`} fill="none" stroke="var(--color-ink)" strokeWidth={2.4} strokeLinejoin="round" />

@@ -1,6 +1,7 @@
 'use client'
 
 import Link from '@/components/ui/Link'
+import { Container } from '@/components/ui/Container'
 import { useEffect } from 'react'
 import { ArrowRight, RotateCcw } from 'lucide-react'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
@@ -39,8 +40,8 @@ export default function ErrorePagina({ error, reset }: { error: Error & { digest
 
   return (
     <section className="border-b-2 border-ink">
-      <div className="mx-auto w-full max-w-6xl px-6 pb-16 pt-14 sm:px-8">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">{t.eyebrow}</p>
+      <Container className="pb-16 pt-14">
+        <p className="occhiello">{t.eyebrow}</p>
         <h1 className="mt-3 max-w-[18ch] font-display text-[clamp(2.5rem,5.2vw,5rem)] text-balance text-ink">
           {t.titolo}
         </h1>
@@ -62,7 +63,7 @@ export default function ErrorePagina({ error, reset }: { error: Error & { digest
             {t.viaggi} <ArrowRight size={15} aria-hidden />
           </Link>
         </div>
-      </div>
+      </Container>
     </section>
   )
 }

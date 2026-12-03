@@ -89,9 +89,9 @@ export default async function MeraviglieIndexPage() {
       <section className="sezione">
         <Container>
           <h2 className="sr-only">{t.schede}</h2>
-          <RevealGroup className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" stagger={0.05}>
+          <RevealGroup className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {meraviglie.map((meraviglia, i) => (
-              <RevealItem key={meraviglia.slug}>
+              <RevealItem key={meraviglia.slug} className="flex">
                 <MeravigliaCard meraviglia={meraviglia} subito={i === 0} />
               </RevealItem>
             ))}

@@ -1,5 +1,6 @@
 import { ArrowUpRight, CalendarDays, Clock, Footprints, Lightbulb, MapPin, Ticket, Wallet } from 'lucide-react'
-import { RiquadroAvviso, TitoloSezione } from '@/components/scheda/Blocchi'
+import { RiquadroAvviso } from '@/components/scheda/Blocchi'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import { ElencoFaq } from '@/components/scheda/Faq'
 import Link from '@/components/ui/Link'
 import { richNodes } from '@/components/ui/Rich'
@@ -37,7 +38,7 @@ export function LuoghiGuida({ d, lingua, id }: { d: Pick<Destinazione, 'luoghi'>
   const t = T[lingua]
   return (
     <div>
-      <TitoloSezione id={id}>{t.luoghi}</TitoloSezione>
+      <SectionHeading id={id} title={t.luoghi} />
       <ol className="mt-6 space-y-5">
         {d.luoghi.map((l, i) => (
           <li key={l.nome} id={`luogo-${i + 1}`} className="scheda-lista scroll-mt-24 p-5 sm:p-7">
@@ -90,7 +91,7 @@ export function ProgrammiGuida({ d, lingua, id }: { d: Pick<Destinazione, 'progr
   const t = T[lingua]
   return (
     <div>
-      <TitoloSezione id={id}>{t.programmi}</TitoloSezione>
+      <SectionHeading id={id} title={t.programmi} />
       <div className="mt-6 grid gap-4 md:grid-cols-[repeat(auto-fit,minmax(18rem,1fr))]">
         {d.programmi.map((p) => (
           <div key={p.titolo} className="scheda-lista p-5">
@@ -116,7 +117,7 @@ export function ZoneSaporiAttenzioni({ d, lingua, id }: { d: Partial<Pick<Destin
     <>
       {d.zone?.length ? (
         <div>
-          <TitoloSezione id={id}>{t.zone}</TitoloSezione>
+          <SectionHeading id={id} title={t.zone} />
           <ul className="mt-6 grid gap-4 md:grid-cols-2">
             {d.zone.map((z) => (
               <li key={z.nome} className="scheda-lista p-5">
@@ -138,7 +139,7 @@ export function ZoneSaporiAttenzioni({ d, lingua, id }: { d: Partial<Pick<Destin
       ) : null}
       {d.sapori?.length ? (
         <div>
-          <TitoloSezione>{t.sapori}</TitoloSezione>
+          <SectionHeading title={t.sapori} />
           <ul className="mt-6 grid gap-x-8 gap-y-4 sm:grid-cols-2">
             {d.sapori.map((x) => (
               <li key={x.nome}>
@@ -160,7 +161,7 @@ export function GiteGuida({ d, lingua, id }: { d: { gite?: (NonNullable<Destinaz
   const t = T[lingua]
   return (
     <div>
-      <TitoloSezione id={id}>{t.gite}</TitoloSezione>
+      <SectionHeading id={id} title={t.gite} />
       <ul className="mt-6 grid gap-4 md:grid-cols-2">
         {d.gite.map((g) => (
           <li key={g.nome} className="scheda-lista p-5">
@@ -189,7 +190,7 @@ export function FaqGuida({ d, lingua, id }: { d: Pick<Destinazione, 'faq'>; ling
   const t = T[lingua]
   return (
     <div className="max-w-4xl">
-      <TitoloSezione id={id}>{t.faq}</TitoloSezione>
+      <SectionHeading id={id} title={t.faq} />
       <ElencoFaq voci={d.faq.map((f) => ({ domanda: f.domanda, risposta: <p>{f.risposta}</p> }))} />
     </div>
   )

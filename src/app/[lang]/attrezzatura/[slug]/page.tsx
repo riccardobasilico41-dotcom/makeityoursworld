@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { HOME } from '@/lib/i18n/briciole'
 import Link from '@/components/ui/Link'
 import { notFound } from 'next/navigation'
 import { Container } from '@/components/ui/Container'
@@ -142,14 +143,14 @@ export default async function ListaAttrezzaturaPage({ params }: { params: Promis
     <>
       <JsonLd
         data={breadcrumbJsonLd([
-          { nome: 'Home', percorso: '/' },
+          { nome: HOME[lingua], percorso: '/' },
           { nome: t.cosa, percorso: '/attrezzatura' },
           { nome: lista.titolo, percorso: `/attrezzatura/${lista.slug}` },
         ], lingua)}
       />
       <PageHeader
         crumbs={[
-          { label: 'Home', href: '/' },
+          { label: HOME[lingua], href: '/' },
           { label: t.cosa, href: '/attrezzatura' },
           { label: lista.titolo },
         ]}
@@ -179,7 +180,7 @@ export default async function ListaAttrezzaturaPage({ params }: { params: Promis
             {viaggi.length > 0 && (
               <aside data-no-stampa className="lg:sticky lg:top-24 lg:self-start">
                 <div className="border-2 border-ink bg-cream-dark p-6">
-                  <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">
+                  <h2 className="occhiello">
                     {viaggi.length === 1 ? t.unViaggio : t.piuViaggi}
                   </h2>
                   <ul className="mt-4 space-y-3">

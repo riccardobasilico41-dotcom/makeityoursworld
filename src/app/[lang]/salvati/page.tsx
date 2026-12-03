@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { HOME } from '@/lib/i18n/briciole'
 import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { SalvatiElenco } from '@/components/SalvatiElenco'
@@ -45,12 +46,12 @@ export default async function SalvatiPage() {
   return (
     <>
       <PageHeader
-        crumbs={[{ label: 'Home', href: '/' }, { label: t.titolo }]}
+        crumbs={[{ label: HOME[lingua], href: '/' }, { label: t.titolo }]}
         eyebrow={t.eyebrow}
         title={t.titolo}
         lead={<p>{t.lead}</p>}
       />
-      <Container className="py-12 sm:py-16">
+      <Container className="sezione">
         <SalvatiElenco />
       </Container>
     </>

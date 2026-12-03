@@ -54,7 +54,7 @@ export function Galleria({ foto }: { foto: FotoGalleria[] }) {
             <button
               type="button"
               onClick={() => setAperta(i)}
-              className="group relative block aspect-[4/3] h-full w-full overflow-hidden bg-cream-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rosso"
+              className="scheda-foto group block aspect-[4/3] h-full w-full"
               aria-label={t.apri(f.alt)}
             >
               <Image
@@ -62,7 +62,7 @@ export function Galleria({ foto }: { foto: FotoGalleria[] }) {
                 alt={f.alt}
                 fill
                 sizes={i === 0 && foto.length > 4 ? '(min-width: 1024px) 560px, 100vw' : '(min-width: 1024px) 280px, 50vw'}
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
+                className="object-cover"
               />
             </button>
           </li>

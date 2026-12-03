@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import { Container } from '@/components/ui/Container'
 import { MeravigliaCard } from '@/components/MeravigliaCard'
-import { Scorrimento } from '@/components/MeraviglieScorrimento'
+import { BinarioCard } from '@/components/BinarioCard'
+import { SectionHeading } from '@/components/ui/SectionHeading'
+import { SIZES } from '@/lib/schede'
 import { Reveal } from '@/components/Reveal'
 import { CinematicHero } from '@/components/signature/CinematicHero'
 import { VoltoDelProgetto } from '@/components/signature/VoltoDelProgetto'
@@ -164,31 +166,25 @@ export default async function HomePage() {
 
       <section className="border-t border-alpine/10 bg-cream-dark/40 sezione">
         <Container>
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h2 className="titolo-sezione text-balance text-alpine">
-                {t.meraviglieTitolo}
-              </h2>
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-stone">
-                {t.meraviglieTesto}
-              </p>
-            </div>
-            <Link
-              href="/meraviglie"
-              className="group inline-flex min-h-11 items-center gap-2 text-sm font-medium text-rosso hover:underline"
-            >
-              {t.vediMeraviglie}
-              <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
-            </Link>
-          </div>
+          <SectionHeading
+            title={t.meraviglieTitolo}
+            description={t.meraviglieTesto}
+            laterale={
+              <Link
+                href="/meraviglie"
+                className="group inline-flex min-h-11 shrink-0 items-center gap-2 text-sm font-semibold text-rosso hover:underline"
+              >
+                {t.vediMeraviglie}
+                <ArrowRight size={15} aria-hidden className="transition-transform group-hover:translate-x-0.5" />
+              </Link>
+            }
+          />
           <div className="mt-10">
-            <Scorrimento etichetta={t.scorrimento}>
+            <BinarioCard etichetta={t.scorrimento}>
               {meraviglie.map((m) => (
-                <li key={m.slug} className="flex w-[82%] shrink-0 snap-start sm:w-[46%] lg:w-[31.5%]">
-                  <MeravigliaCard meraviglia={m} />
-                </li>
+                <MeravigliaCard key={m.slug} meraviglia={m} sizes={SIZES.binario} />
               ))}
-            </Scorrimento>
+            </BinarioCard>
           </div>
         </Container>
       </section>

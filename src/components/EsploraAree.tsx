@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from '@/components/ui/Link'
 import { ArrowUpRight } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Reveal } from '@/components/Reveal'
 import { AREE } from '@/lib/aree'
 import { contaPaesi, getAllPaesi } from '@/lib/geo'
@@ -47,30 +48,27 @@ export function EsploraAree({ lingua }: { lingua: Lingua }) {
     <section aria-labelledby="aree-titolo" className="border-t border-alpine/10 sezione">
       <Container>
         <Reveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">{t.eyebrow}</p>
-          <h2 id="aree-titolo" className="mt-3 titolo-sezione text-balance text-ink">
-            {t.titolo}
-          </h2>
+          <SectionHeading id="aree-titolo" eyebrow={t.eyebrow} title={t.titolo} />
         </Reveal>
-        <ul className="mt-8 grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-5">
+        <ul className="mt-8 grid grid-cols-2 gap-5 lg:grid-cols-5">
           {aree.map(({ area, nPaesi, nViaggi }, i) => (
             // con cinque riquadri su due colonne l'ultimo prende la riga intera
-            <li key={area.slug} className={i === aree.length - 1 ? 'col-span-2 lg:col-span-1' : ''}>
+            <li key={area.slug} className={`flex ${i === aree.length - 1 ? 'col-span-2 lg:col-span-1' : ''}`}>
               <Link
                 href={`/aree/${area.slug}`}
-                className="group flex h-full min-h-11 flex-col overflow-hidden scheda scheda-link bg-white"
+                className="scheda scheda-link group flex h-full min-h-11 w-full flex-col overflow-hidden bg-white"
               >
-                <div className="relative aspect-[16/9] w-full overflow-hidden border-b-2 border-ink bg-alpine-dark lg:aspect-[4/3]">
+                <div className="scheda-foto aspect-[16/9] w-full shrink-0 border-b-2 border-ink lg:aspect-[4/3]">
                   <Image
                     src={area.immagine}
                     alt={area.imageAlt[lingua]}
                     fill
                     sizes="(min-width: 1024px) 14rem, (min-width: 640px) 45vw, 45vw"
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="object-cover"
                   />
                 </div>
                 <div className="flex flex-1 flex-col gap-1 p-3.5 sm:p-4">
-                  <h3 className="flex items-start justify-between gap-2 font-display text-base leading-tight text-alpine sm:text-lg">
+                  <h3 className="titolo-scheda flex items-start justify-between gap-2 text-alpine lg:text-lg">
                     {area.nome[lingua]}
                     <ArrowUpRight size={16} aria-hidden className="mt-0.5 shrink-0 text-rosso transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                   </h3>

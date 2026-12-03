@@ -342,7 +342,7 @@ export function Ricerca() {
                     <p
                       id={idTitolo}
                       role="presentation"
-                      className="px-5 pb-1 text-xs font-semibold uppercase tracking-[0.2em] text-rosso"
+                      className="px-5 pb-1 occhiello"
                     >
                       {g.etichetta}
                     </p>

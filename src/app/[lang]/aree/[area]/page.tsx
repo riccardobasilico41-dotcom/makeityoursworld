@@ -1,11 +1,12 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import Link from '@/components/ui/Link'
 import { ArrowUpRight } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { DestinationCard } from '@/components/DestinationCard'
+import { PaeseCard } from '@/components/PaeseCard'
+import { SIZES } from '@/lib/schede'
 import { JsonLd } from '@/components/JsonLd'
 import { AREE, getArea } from '@/lib/aree'
 import { contaPaesi, getAllPaesi, getDestinazioniByPaese } from '@/lib/geo'
@@ -156,32 +157,8 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
           </h2>
           <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {d.conDest.map(({ paese, destinazioni }) => (
-              <li key={paese.slug}>
-                <Link
-                  href={`/destinazioni/${paese.slug}`}
-                  className="group flex h-full flex-col overflow-hidden scheda-lista"
-                >
-                  {paese.heroImage && (
-                    <div className="relative aspect-[16/10] overflow-hidden bg-cream-dark">
-                      <Image
-                        src={paese.heroImage}
-                        alt={paese.heroImageAlt ?? ''}
-                        fill
-                        sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw"
-                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
-                    </div>
-                  )}
-                  <div className="flex flex-1 flex-col gap-2 p-6">
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-rosso">{t.nDest(destinazioni.length)}</p>
-                    <h3 className="titolo-scheda text-alpine">{paese.nome}</h3>
-                    <p className="line-clamp-3 text-sm leading-relaxed text-stone">{paese.descrizione}</p>
-                    <span className="mt-auto inline-flex items-center gap-1.5 pt-2 text-sm font-medium text-rosso">
-                      {t.esplora}
-                      <ArrowUpRight size={14} aria-hidden className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                    </span>
-                  </div>
-                </Link>
+              <li key={paese.slug} className="flex">
+                <PaeseCard paese={paese} lingua={lingua} occhiello={t.nDest(destinazioni.length)} sizes={SIZES.griglia3} />
               </li>
             ))}
           </ul>
@@ -233,8 +210,8 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
                   {/* tre card per Paese, le altre come link: con tutte le card la pagina Europa superava i 3.500 elementi */}
                   <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                     {destinazioni.slice(0, CARD_PER_PAESE).map((dest) => (
-                      <li key={dest.slug}>
-                        <DestinationCard destinazione={dest} paeseSlug={paese.slug} />
+                      <li key={dest.slug} className="flex">
+                        <DestinationCard destinazione={dest} paeseSlug={paese.slug} sizes={SIZES.griglia3} />
                       </li>
                     ))}
                   </ul>

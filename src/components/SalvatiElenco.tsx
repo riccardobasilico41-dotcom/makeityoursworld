@@ -2,6 +2,7 @@
 
 import Image from 'next/image'
 import Link from '@/components/ui/Link'
+import { SIZES } from '@/lib/schede'
 import { Heart, X } from 'lucide-react'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
 import type { Lingua } from '@/lib/i18n/config'
@@ -93,39 +94,39 @@ export function SalvatiElenco() {
             <h2 id={`salvati-${tipo}`} className="border-b-2 border-ink pb-3 font-display text-3xl text-ink">
               {t.gruppi[tipo]} <span className="font-sans text-lg font-normal text-stone">({voci.length})</span>
             </h2>
-            <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {voci.map((v) => (
-                <li key={`${v.tipo}-${v.id}`} className="group relative flex flex-col border-2 border-ink bg-white">
-                  <div className="relative aspect-[4/3] overflow-hidden bg-cream-dark">
+                <li key={`${v.tipo}-${v.id}`} className="scheda-lista group relative flex flex-col overflow-hidden">
+                  <div className="scheda-foto aspect-[4/3] shrink-0">
                     {v.immagine ? (
                       <Image
                         src={v.immagine}
                         alt=""
                         fill
-                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                        sizes={SIZES.griglia3}
+                        className="object-cover"
                       />
                     ) : (
-                      <div className="flex h-full items-center justify-center text-stone">
+                      <div className="flex h-full items-center justify-center text-cream/40">
                         <Heart size={32} aria-hidden="true" />
                       </div>
                     )}
                   </div>
-                  <div className="flex flex-1 flex-col p-5 pr-16">
-                    <h3 className="font-display text-xl text-ink">
+                  <div className="flex flex-1 flex-col gap-3 p-5 pr-16 sm:p-6 sm:pr-16">
+                    <h3 className="titolo-scheda text-alpine">
                       {/* Link esteso a tutta la card; il pulsante «Togli» resta sopra. */}
-                      <Link href={v.href} className="after:absolute after:inset-0 hover:text-rosso focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-rosso">
+                      <Link href={v.href} className="after:absolute after:inset-0 hover:text-rosso">
                         {v.titolo}
                       </Link>
                     </h3>
-                    {v.sottotitolo && <p className="mt-1 text-sm text-stone">{v.sottotitolo}</p>}
+                    {v.sottotitolo && <p className="line-clamp-3 text-sm text-stone">{v.sottotitolo}</p>}
                   </div>
                   <button
                     type="button"
                     onClick={() => togliSalvato(v)}
                     aria-label={t.togli(v.titolo)}
                     title={t.togliTitle}
-                    className="absolute bottom-4 right-4 z-10 inline-flex size-11 items-center justify-center border-2 border-ink bg-cream text-ink transition-colors duration-150 hover:bg-rosso hover:text-cream hover:border-rosso focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-2"
+                    className="btn-icona absolute bottom-4 right-4 z-10"
                   >
                     <X size={18} aria-hidden="true" />
                   </button>

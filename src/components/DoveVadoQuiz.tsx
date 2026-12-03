@@ -2,9 +2,10 @@
 
 import { Suspense, useEffect, useId, useMemo, useRef, useState } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
-import Image from 'next/image'
-import { ArrowLeft, ArrowRight, ArrowUpRight, Check, RotateCcw } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Check, RotateCcw } from 'lucide-react'
 import Link from '@/components/ui/Link'
+import { TripCard, type ViaggioScheda } from '@/components/TripCard'
+import { SIZES } from '@/lib/schede'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
 import type { Lingua } from '@/lib/i18n/config'
 import { NOMI_MESI } from '@/lib/viaggi-filtri-stato'
@@ -63,7 +64,6 @@ const T = {
     leTueRisposte: 'Le tue risposte',
     modifica: (d: string) => `Modifica: ${d}`,
     perche: 'Perché',
-    leggi: "Leggi l'itinerario",
     rifai: 'Rifai il quiz',
     archivio: 'Vedi tutti i viaggi filtrati',
     nessunMotivo: 'Il più vicino alle tue risposte',
@@ -100,7 +100,6 @@ const T = {
     leTueRisposte: 'Your answers',
     modifica: (d: string) => `Change: ${d}`,
     perche: 'Why',
-    leggi: 'Read the itinerary',
     rifai: 'Start over',
     archivio: 'See all matching trips',
     nessunMotivo: 'The closest match to your answers',
@@ -137,7 +136,6 @@ const T = {
     leTueRisposte: 'Tus respuestas',
     modifica: (d: string) => `Cambiar: ${d}`,
     perche: 'Por qué',
-    leggi: 'Lee el itinerario',
     rifai: 'Repetir el test',
     archivio: 'Ver todos los viajes filtrados',
     nessunMotivo: 'El más cercano a tus respuestas',
@@ -153,6 +151,23 @@ const SCELTA =
   'flex min-h-16 w-full items-center justify-between gap-3 border-2 border-ink bg-white px-4 py-3 text-left text-base font-semibold text-ink transition-[background-color,color,box-shadow] duration-[var(--dur-micro)] hover:bg-cream-dark aria-pressed:bg-ink aria-pressed:text-cream aria-pressed:shadow-[4px_4px_0_var(--color-rosso)] sm:min-h-20 sm:text-lg'
 
 /** Il quiz legge le risposte dall'URL: senza Suspense la pagina statica non si potrebbe prerenderizzare. */
+/** La scheda del viaggio (TripCard) dai soli campi del quiz: la descrizione la sostituisce il «perché». */
+function schedaDelQuiz(v: ViaggioQuiz): ViaggioScheda {
+  return {
+    slug: v.slug,
+    titolo: v.titolo,
+    descrizione: '',
+    categorie: [],
+    tags: [],
+    durata: '',
+    durataBreve: v.durataBreve,
+    periodoBreve: '',
+    ...(v.copertina ? { copertina: v.copertina } : {}),
+    ...(v.luogo ? { luogo: v.luogo } : {}),
+    area: v.area,
+  }
+}
+
 export function DoveVadoQuiz({ viaggi }: { viaggi: ViaggioQuiz[] }) {
   return (
     <Suspense fallback={<Quiz viaggi={viaggi} iniziali={RISPOSTE_VUOTE} />}>
@@ -392,42 +407,20 @@ function Risultati({
         ))}
       </ul>
 
-      <ol className="mt-8 grid gap-6 sm:grid-cols-2">
+      <ol className="mt-8 grid gap-5 sm:grid-cols-2">
         {scelti.map(({ viaggio, motivi }, i) => (
           <li key={viaggio.slug} className="flex">
-            <Link
-              href={`/viaggi/${viaggio.slug}`}
-              className={`group flex w-full flex-col overflow-hidden ${i === 0 ? 'scheda scheda-link bg-white' : 'scheda-lista'} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-alpine focus-visible:ring-offset-2`}
-            >
-              <div className="relative flex min-h-[9rem] items-end bg-alpine p-5 text-cream">
-                {viaggio.copertina && (
-                  <>
-                    <Image
-                      src={viaggio.copertina.immagine}
-                      alt={viaggio.copertina.imageAlt}
-                      fill
-                      sizes="(min-width: 640px) 24rem, calc(100vw - 2rem)"
-                      className="object-cover transition-transform duration-700 group-hover:scale-105 motion-reduce:transition-none"
-                    />
-                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-black/5 to-transparent" />
-                  </>
-                )}
-                {viaggio.luogo && (
-                  <p className="relative z-10 bg-ink/80 px-2 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-cream">{viaggio.luogo}</p>
-                )}
-              </div>
-              <div className="flex flex-1 flex-col gap-3 p-5">
-                <h3 className="titolo-scheda text-alpine">{viaggio.titolo}</h3>
-                <p className="text-sm leading-relaxed text-ink">
+            <TripCard
+              viaggio={schedaDelQuiz(viaggio)}
+              evidenza={i === 0}
+              sizes={SIZES.griglia2}
+              testo={
+                <p className="line-clamp-3 text-sm leading-relaxed text-ink">
                   <span className="font-semibold text-rosso">{t.perche}: </span>
                   {perche(motivi, lingua) || t.nessunMotivo}
                 </p>
-                <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-rosso">
-                  {t.leggi}
-                  <ArrowUpRight size={14} aria-hidden="true" />
-                </span>
-              </div>
-            </Link>
+              }
+            />
           </li>
         ))}
       </ol>

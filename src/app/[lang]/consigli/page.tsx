@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from '@/components/ui/Link'
+import { CTA, CtaScheda } from '@/components/ui/CtaScheda'
+import { SIZES } from '@/lib/schede'
 import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { JsonLd } from '@/components/JsonLd'
@@ -17,7 +19,6 @@ const T = {
     eyebrow: 'Le domande che mi fate',
     lead: 'Quando andare, quanto costa, come muoversi: le risposte alle domande che arrivano più spesso, da quello che ho visto nei viaggi.',
     descrizione: 'Consigli di viaggio pratici: quando andare, quanto costa, come muoversi. Le risposte alle domande più frequenti, dai viaggi fatti davvero.',
-    leggi: 'Leggi',
   },
   en: {
     home: 'Home',
@@ -25,7 +26,6 @@ const T = {
     eyebrow: 'The questions you ask me',
     lead: 'When to go, how much it costs, how to get around: answers to the questions I get most often, from what I saw on my trips.',
     descrizione: 'Practical travel tips: when to go, how much it costs, how to get around. Answers to the most common questions, from trips I actually took.',
-    leggi: 'Read',
   },
   es: {
     home: 'Inicio',
@@ -33,7 +33,6 @@ const T = {
     eyebrow: 'Las preguntas que me hacéis',
     lead: 'Cuándo ir, cuánto cuesta, cómo moverse: las respuestas a las preguntas que más me llegan, a partir de lo que vi en mis viajes.',
     descrizione: 'Consejos de viaje prácticos: cuándo ir, cuánto cuesta, cómo moverse. Respuestas a las preguntas más frecuentes, de viajes hechos de verdad.',
-    leggi: 'Leer',
   },
 } satisfies Record<Lingua, Record<string, string>>
 
@@ -66,27 +65,17 @@ export default async function ConsigliPage() {
       <PageHeader crumbs={[{ label: t.home, href: '/' }, { label: t.titolo }]} eyebrow={t.eyebrow} title={t.titolo} lead={<p>{t.lead}</p>} />
       <section className="sezione">
         <Container>
-          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {consigli.map((c, i) => (
-              <li key={c.slug}>
-                <Link
-                  href={`/consigli/${c.slug}`}
-                  className="scheda-lista group flex h-full flex-col overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-2"
-                >
-                  <div className="relative aspect-[4/3] overflow-hidden bg-cream-dark">
-                    <Image
-                      src={c.immagine}
-                      alt={c.imageAlt[lingua]}
-                      fill
-                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
-                      priority={i === 0}
-                    />
+              <li key={c.slug} className="flex">
+                <Link href={`/consigli/${c.slug}`} className="scheda-lista group flex h-full w-full flex-col overflow-hidden">
+                  <div className="scheda-foto aspect-[4/3] shrink-0">
+                    <Image src={c.immagine} alt={c.imageAlt[lingua]} fill sizes={SIZES.griglia3} className="object-cover" priority={i === 0} />
                   </div>
-                  <div className="flex flex-1 flex-col p-5">
+                  <div className="flex flex-1 flex-col gap-3 p-5 sm:p-6">
                     <h2 className="titolo-scheda text-alpine">{c.testi[lingua].titolo}</h2>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-stone">{c.testi[lingua].descrizione}</p>
-                    <span className="mt-4 text-sm font-semibold text-rosso group-hover:underline">{t.leggi} →</span>
+                    <p className="line-clamp-3 text-sm leading-relaxed text-stone">{c.testi[lingua].descrizione}</p>
+                    <CtaScheda className="mt-auto">{CTA.guida[lingua]}</CtaScheda>
                   </div>
                 </Link>
               </li>

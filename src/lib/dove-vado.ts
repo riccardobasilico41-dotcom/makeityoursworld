@@ -26,6 +26,8 @@ export type ViaggioQuiz = {
   slug: string
   titolo: string
   luogo?: string
+  /** Area del Paese principale (src/lib/aree.ts), per il colore dell'etichetta sulla foto. */
+  area?: string | null
   copertina?: { immagine: string; imageAlt: string }
   giorni: number | null
   durataBreve: string

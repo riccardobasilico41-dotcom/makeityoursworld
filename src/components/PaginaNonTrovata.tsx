@@ -1,6 +1,7 @@
 import Link from '@/components/ui/Link'
 import { ArrowRight, Compass, Landmark, Map } from 'lucide-react'
 import { HeaderAction, PageHeader } from '@/components/ui/PageHeader'
+import { Container } from '@/components/ui/Container'
 import type { Lingua } from '@/lib/i18n/config'
 import { SegnaNonTrovata } from '@/lib/i18n/NonTrovata'
 
@@ -89,15 +90,15 @@ export function PaginaNonTrovata({ lingua }: { lingua: Lingua }) {
         pieno
       />
       <section className="sezione">
-        <div className="mx-auto grid w-full max-w-6xl gap-4 px-6 sm:grid-cols-3 sm:px-8">
+        <Container className="grid gap-5 sm:grid-cols-3">
           {STRADE.map(({ href, icona: Icona, titolo, testo }) => (
-            <Link key={href} href={href} className="group flex flex-col gap-2 border-2 border-ink bg-cream p-6 transition-colors hover:bg-ink hover:text-cream">
+            <Link key={href} href={href} className="scheda-lista group flex flex-col gap-3 p-5 sm:p-6">
               <Icona size={22} aria-hidden className="text-rosso" />
-              <span className="font-display text-xl">{titolo}</span>
-              <span className="text-sm leading-relaxed text-stone group-hover:text-cream/80">{testo}</span>
+              <span className="titolo-scheda text-alpine">{titolo}</span>
+              <span className="line-clamp-3 text-sm leading-relaxed text-stone">{testo}</span>
             </Link>
           ))}
-        </div>
+        </Container>
       </section>
     </>
   )

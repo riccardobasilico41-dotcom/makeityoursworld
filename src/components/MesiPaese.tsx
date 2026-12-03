@@ -4,6 +4,7 @@ import { SectionHeading } from '@/components/ui/SectionHeading'
 import { linguaCorrente } from '@/lib/i18n/server'
 import type { Lingua } from '@/lib/i18n/config'
 import { NOMI_MESI } from '@/lib/viaggi-filtri-stato'
+import { COLORE_MESE } from '@/lib/colori-mesi'
 import type { DatiMesiPaese, VotoMese } from '@/content/paesi-mesi/tipi'
 
 const T = {
@@ -34,9 +35,9 @@ const T = {
 } satisfies Record<Lingua, unknown>
 
 const COLORE: Record<VotoMese, string> = {
-  ideale: 'bg-[#2f6b3f] text-cream border-[#2f6b3f]',
-  buono: 'bg-[#e9d9a6] text-ink border-[#b9a15a]',
-  sconsigliato: 'bg-white text-stone border-ink/20',
+  ideale: COLORE_MESE[5],
+  buono: COLORE_MESE[3],
+  sconsigliato: COLORE_MESE[1],
 }
 const GOCCE = { poca: 1, media: 2, molta: 3 } as const
 

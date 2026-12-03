@@ -156,7 +156,7 @@ export function NavPrincipale({ menu }: { menu: Menu }) {
               </ul>
               {area && (
                 <div className="flex flex-col p-5">
-                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">{area.nome}</p>
+                  <p className="occhiello">{area.nome}</p>
                   <ul className={`mt-3 gap-x-8 ${colonne(area.voci.length)}`}>
                     {area.voci.map((v) => (
                       <li key={v.href} className="break-inside-avoid">
@@ -243,7 +243,7 @@ export function NavPrincipale({ menu }: { menu: Menu }) {
               </li>
             ))}
           </ul>
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">{t.aree as string}</p>
+          <p className="occhiello">{t.aree as string}</p>
           <ul className="mt-1">
             {[...destinazioni.aree, meraviglie].map((g) => (
               <li key={g.nome} className="border-b border-ink/15">

@@ -26,7 +26,7 @@ export async function FirmaAutore({ className = '' }: { className?: string }) {
         className="size-16 shrink-0 rounded-full border-2 border-ink object-cover"
       />
       <div>
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">{t.scrittoDa}</p>
+        <p className="occhiello">{t.scrittoDa}</p>
         <p className="mt-0.5 font-display text-xl text-ink">
           <Link href="/#chi-sono" rel="author" className="hover:text-rosso">
             Rick

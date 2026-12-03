@@ -63,7 +63,7 @@ export function FeaturedJourney({
             )}
 
             <div className="min-w-0">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rosso">{t.inEvidenza}</p>
+              <p className="occhiello">{t.inEvidenza}</p>
               <h2 id="evidenza-titolo" className="mt-3 titolo-sezione text-balance text-alpine">
                 {titolo}
               </h2>

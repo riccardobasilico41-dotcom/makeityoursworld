@@ -1,8 +1,6 @@
-import { Container } from '@/components/ui/Container'
 import { getAllViaggi } from '@/lib/viaggi'
 import { datiFiltroViaggio, mesiConsigliatiDelViaggio, mesiDelViaggio } from '@/lib/viaggi-filtri'
-import { riduciPerScheda } from '@/components/TripCard'
-import { copertina } from '@/lib/i18n/contenuti'
+import { riduciPerScheda } from '@/lib/viaggio-scheda'
 import type { Lingua } from '@/lib/i18n/config'
 import { QuestoMeseScelta, type VoceMese } from './QuestoMeseScelta'
 
@@ -47,9 +45,7 @@ export function QuestoMese({ lingua }: { lingua: Lingua }) {
         mesi,
         andare,
         viaggio: {
-          ...riduciPerScheda(v),
-          copertina: copertina(v.slug, lingua),
-          luogo: dati.luogo,
+          ...riduciPerScheda(v, lingua),
           mesiConsigliati: dati.mesiConsigliati,
           budget: dati.budget,
           stili: dati.stili,
@@ -59,9 +55,5 @@ export function QuestoMese({ lingua }: { lingua: Lingua }) {
     ]
   })
   if (!voci.length) return null
-  return (
-    <Container>
-      <QuestoMeseScelta voci={voci} />
-    </Container>
-  )
+  return <QuestoMeseScelta voci={voci} />
 }

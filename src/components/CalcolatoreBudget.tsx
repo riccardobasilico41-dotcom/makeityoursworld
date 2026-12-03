@@ -2,6 +2,8 @@
 
 import { useId, useState } from 'react'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
+import { Container } from '@/components/ui/Container'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import type { DatiMesiPaese, VociSpesa } from '@/content/paesi-mesi/tipi'
 
 type Stile = 'economico' | 'medio' | 'comfort'
@@ -71,9 +73,8 @@ export function CalcolatoreBudget({ costi, nomePaese }: { costi: DatiMesiPaese['
 
   return (
     <section id="quanto-costa" className="scroll-mt-24 border-t border-alpine/10 sezione">
-      <div className="mx-auto w-full max-w-6xl px-6 sm:px-8">
-        <h2 className="titolo-sezione text-ink">{t.titolo(nomePaese)}</h2>
-        <p className="mt-3 max-w-2xl text-stone">{t.lead}</p>
+      <Container>
+        <SectionHeading title={t.titolo(nomePaese)} description={t.lead} />
         <div className="mt-8 grid gap-8 border-2 border-ink bg-white p-6 sm:p-8 lg:grid-cols-[1fr_1fr]">
           <div className="space-y-6">
             <label className="block" htmlFor={`${id}-g`}>
@@ -128,7 +129,7 @@ export function CalcolatoreBudget({ costi, nomePaese }: { costi: DatiMesiPaese['
             {costi.nota && <p className="mt-4 text-xs leading-relaxed text-stone">{costi.nota[lingua]}</p>}
           </div>
         </div>
-      </div>
+      </Container>
     </section>
   )
 }

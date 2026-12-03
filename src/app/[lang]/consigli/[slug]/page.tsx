@@ -4,15 +4,15 @@ import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { Prose } from '@/components/Prose'
 import { FirmaBreve } from '@/components/FirmaAutore'
-import { ProssimaScheda } from '@/components/ProssimaScheda'
-import { riduciPerScheda } from '@/components/TripCard'
+import { TripCard } from '@/components/TripCard'
+import { riduciPerScheda } from '@/lib/viaggio-scheda'
+import { SIZES } from '@/lib/schede'
 import { JsonLd } from '@/components/JsonLd'
 import { autore, breadcrumbJsonLd, faqDaMarkdown, faqJsonLd } from '@/lib/structured-data'
 import { dateContenuto } from '@/lib/date-contenuti'
 import { pageMetadata, titoloSeoViaggio } from '@/lib/seo'
 import { linguaCorrente } from '@/lib/i18n/server'
 import { LOCALE, type Lingua } from '@/lib/i18n/config'
-import { copertina } from '@/lib/i18n/contenuti'
 import { getViaggioBySlug } from '@/lib/viaggi'
 import { getAllConsigli, getConsiglio } from '@/lib/consigli'
 import { localizza } from '@/lib/i18n/percorsi'
@@ -57,7 +57,7 @@ export default async function ConsiglioPage({ params }: { params: Promise<{ lang
   const viaggi = c.viaggi
     .map((s) => getViaggioBySlug(s, lingua))
     .filter((v): v is NonNullable<typeof v> => Boolean(v))
-    .map((v) => ({ ...riduciPerScheda(v), copertina: copertina(v.slug, lingua) }))
+    .map((v) => riduciPerScheda(v, lingua))
 
   return (
     <>
@@ -107,11 +107,13 @@ export default async function ConsiglioPage({ params }: { params: Promise<{ lang
           {viaggi.length > 0 && (
             <div className="mt-16">
               <h2 className="titolo-sezione text-ink">{t.viaggi}</h2>
-              <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {viaggi.map((v) => (
-                  <ProssimaScheda key={v.slug} viaggio={v} />
+                  <li key={v.slug} className="flex">
+                    <TripCard viaggio={v} sizes={SIZES.griglia3} />
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
           )}
         </Container>

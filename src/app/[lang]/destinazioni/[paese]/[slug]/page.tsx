@@ -16,7 +16,9 @@ import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { Rich } from '@/components/ui/Rich'
 import { Galleria, type FotoGalleria } from '@/components/scheda/Galleria'
-import { ElencoNumerato, ErroriDaEvitare, InfoPratiche, Ricordo, SchedaTesto, TitoloSezione } from '@/components/scheda/Blocchi'
+import { ElencoNumerato, ErroriDaEvitare, InfoPratiche, Ricordo, SchedaTesto } from '@/components/scheda/Blocchi'
+import { SIZES } from '@/lib/schede'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import { ExperienceCard } from '@/components/ExperienceCard'
 import { ComparisonBlock } from '@/components/ComparisonBlock'
 import { JsonLd } from '@/components/JsonLd'
@@ -338,7 +340,7 @@ export default async function DestinazionePage({
             </Link>
           )}
           <div className="max-w-3xl">
-            <TitoloSezione>{t.perche}</TitoloSezione>
+            <SectionHeading title={t.perche} />
             <p className="mt-4 text-lg leading-relaxed text-stone">{richNodes(destinazione.percheAndarci)}</p>
           </div>
 
@@ -354,7 +356,7 @@ export default async function DestinazionePage({
 
           {foto.length >= 2 && (
             <div>
-              <TitoloSezione>{t.foto}</TitoloSezione>
+              <SectionHeading title={t.foto} />
               <Galleria foto={foto.slice(0, 9)} />
             </div>
           )}
@@ -377,7 +379,7 @@ export default async function DestinazionePage({
           ) : (
             destinazione.cosaVedere.length > 0 && (
               <div>
-                <TitoloSezione>{t.cosaVedere}</TitoloSezione>
+                <SectionHeading title={t.cosaVedere} />
                 <ElencoNumerato voci={destinazione.cosaVedere} />
               </div>
             )
@@ -389,19 +391,21 @@ export default async function DestinazionePage({
 
           {destinazione.cosaFare.length > 0 && (
             <div>
-              <TitoloSezione>{t.cosaFare}</TitoloSezione>
+              <SectionHeading title={t.cosaFare} />
               <ElencoNumerato voci={destinazione.cosaFare} />
             </div>
           )}
 
           {esperienze.length > 0 && (
             <div>
-              <TitoloSezione>{t.esperienzeQui}</TitoloSezione>
-              <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <SectionHeading title={t.esperienzeQui} />
+              <ul className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {esperienze.map((e) => (
-                  <ExperienceCard key={e.slug} esperienza={e} paeseSlug={paeseSlug} />
+                  <li key={e.slug} className="flex">
+                    <ExperienceCard esperienza={e} paeseSlug={paeseSlug} sizes={SIZES.griglia3} />
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
           )}
 
@@ -414,7 +418,7 @@ export default async function DestinazionePage({
           {/* con la mini guida, zone e sapori sostituiscono le due schede brevi */}
           {((destinazione.doveMangiare && !destinazione.sapori?.length) || (destinazione.doveDormire && !destinazione.zone?.length) || destinazione.usciteSerali) && (
             <div>
-              <TitoloSezione>{t.mangiare}</TitoloSezione>
+              <SectionHeading title={t.mangiare} />
               <div className="mt-5 grid gap-4 lg:grid-cols-2">
                 {destinazione.doveDormire && !destinazione.zone?.length && <SchedaTesto icona={BedDouble} titolo={t.dormire} testo={destinazione.doveDormire} />}
                 {destinazione.doveMangiare && !destinazione.sapori?.length && <SchedaTesto icona={Utensils} titolo={t.mangiareDove} testo={destinazione.doveMangiare} />}

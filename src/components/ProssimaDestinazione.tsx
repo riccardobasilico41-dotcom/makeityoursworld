@@ -1,12 +1,11 @@
-import { riduciPerScheda } from '@/components/TripCard'
-import { ProssimaScheda } from '@/components/ProssimaScheda'
-import { TitoloSezione } from '@/components/scheda/Blocchi'
-import { Compass } from 'lucide-react'
+import { TripCard } from '@/components/TripCard'
+import { riduciPerScheda } from '@/lib/viaggio-scheda'
+import { SIZES } from '@/lib/schede'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import { getAllPaesi, getPaese, getTripMeta } from '@/lib/geo'
 import { getAllViaggi } from '@/lib/viaggi'
 import { coordinateDestinazioni } from '@/content/mappe/coordinate'
 import type { Lingua } from '@/lib/i18n/config'
-import { copertina } from '@/lib/i18n/contenuti'
 
 /*
  * «Leggi la prossima destinazione» in fondo a ogni viaggio: un solo viaggio consigliato.
@@ -108,10 +107,10 @@ export function ProssimaDestinazione({ slug, lingua }: { slug: string; lingua: L
   const a = getPaese(getTripMeta(viaggio.slug, lingua)?.paeseSlug ?? '', lingua)?.nome
   return (
     <section className="border-t border-alpine/10 pt-10">
-      <TitoloSezione>{t.titolo}</TitoloSezione>
+      <SectionHeading title={t.titolo} />
       {da && a && da !== a && <p className="mt-3 text-stone">{t.perche(da, a)}</p>}
       <div className="mt-6 max-w-md">
-        <ProssimaScheda viaggio={{ ...riduciPerScheda(viaggio), copertina: copertina(viaggio.slug, lingua) }} />
+        <TripCard viaggio={riduciPerScheda(viaggio, lingua)} sizes={SIZES.singola} />
       </div>
     </section>
   )

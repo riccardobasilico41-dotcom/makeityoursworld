@@ -1,5 +1,5 @@
 import Link from '@/components/ui/Link'
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 
 export type RelatedItem = {
   href: string
@@ -27,17 +27,14 @@ export function RelatedContent({
           <Link
             key={item.href}
             href={item.href}
-            className="group flex items-start justify-between gap-3 scheda-lista p-4"
+            className="scheda-lista group flex items-start justify-between gap-3 p-5"
           >
-            <div>
-              <p className="text-[0.65rem] font-semibold uppercase tracking-wider text-rosso">{item.eyebrow}</p>
-              <p className="mt-1 font-display text-base font-medium text-ink">{item.titolo}</p>
-              {item.sottotitolo && <p className="mt-1 text-sm text-stone">{item.sottotitolo}</p>}
+            <div className="flex flex-col gap-1.5">
+              <p className="occhiello">{item.eyebrow}</p>
+              <p className="titolo-scheda text-alpine">{item.titolo}</p>
+              {item.sottotitolo && <p className="line-clamp-3 text-sm text-stone">{item.sottotitolo}</p>}
             </div>
-            <ArrowUpRight
-              size={16}
-              className="mt-0.5 shrink-0 text-stone/50 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-alpine"
-            />
+            <ArrowRight size={15} aria-hidden className="mt-1 shrink-0 text-rosso transition-transform group-hover:translate-x-0.5" />
           </Link>
         ))}
       </div>
