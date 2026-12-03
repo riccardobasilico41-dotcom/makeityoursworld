@@ -15,7 +15,10 @@ import { SectionHeading } from '@/components/ui/SectionHeading'
 import { RelatedContent } from '@/components/RelatedContent'
 import { ComparisonBlock } from '@/components/ComparisonBlock'
 import { JsonLd } from '@/components/JsonLd'
-import { breadcrumbJsonLd, faqJsonLd } from '@/lib/structured-data'
+import { breadcrumbJsonLd, faqJsonLd, paginaLuogoJsonLd } from '@/lib/structured-data'
+import { dateContenuto, dataLeggibile, ETICHETTA_AGGIORNATO } from '@/lib/date-contenuti'
+import { areaDelPaese } from '@/lib/viaggi-filtri'
+import { getArea } from '@/lib/aree'
 import {
   getAllEsperienze,
   getEsperienza,
@@ -27,8 +30,6 @@ import { pageMetadata, primoTitoloCheSta } from '@/lib/seo'
 import { richNodes } from '@/components/ui/Rich'
 import { linguaCorrente } from '@/lib/i18n/server'
 import { LOCALE, type Lingua } from '@/lib/i18n/config'
-import { localizza } from '@/lib/i18n/percorsi'
-import { siteConfig } from '@/lib/site-config'
 
 const T = {
   it: {
@@ -165,14 +166,28 @@ export default async function EsperienzaPage({
   const destinazioni = getDestinazioniByEsperienzaSlug(esperienza, lingua)
   const viaggi = getViaggiByEsperienza(esperienza, lingua)
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'TouristAttraction',
-    name: esperienza.nome,
-    description: esperienza.cosE,
-    url: `${siteConfig.url}${localizza(`/esperienze/${paeseSlug}/${esperienza.slug}`, lingua)}`,
-    inLanguage: LOCALE[lingua].html,
-  }
+  // Home › Destinazioni › Area › Paese › Esperienza, come nelle schede delle destinazioni
+  const areaSlug = areaDelPaese(paeseSlug)
+  const area = areaSlug ? getArea(areaSlug) : undefined
+
+  // la pagina con autore e date (le esperienze di un Paese stanno in un file solo: stessa data),
+  // l'attrazione in `about`
+  const date = dateContenuto('esperienze', paeseSlug)
+  const jsonLd = paginaLuogoJsonLd(
+    {
+      nome: esperienza.nome,
+      percorso: `/esperienze/${paeseSlug}/${esperienza.slug}`,
+      pubblicato: date?.pubblicato,
+      aggiornato: date?.aggiornato,
+      luogo: {
+        '@type': 'TouristAttraction',
+        name: esperienza.nome,
+        description: esperienza.cosE,
+        inLanguage: LOCALE[lingua].html,
+      },
+    },
+    lingua,
+  )
 
   return (
     <>
@@ -183,6 +198,7 @@ export default async function EsperienzaPage({
           breadcrumbJsonLd([
             { nome: t.home, percorso: '/' },
             { nome: t.destinazioni, percorso: '/destinazioni' },
+            ...(area ? [{ nome: area.nome[lingua], percorso: `/aree/${area.slug}` }] : []),
             { nome: paese.nome, percorso: `/destinazioni/${paeseSlug}` },
             { nome: esperienza.nome, percorso: `/esperienze/${paeseSlug}/${esperienza.slug}` },
           ], lingua),
@@ -200,6 +216,7 @@ export default async function EsperienzaPage({
         crumbs={[
           { label: t.home, href: '/' },
           { label: t.destinazioni, href: '/destinazioni' },
+          ...(area ? [{ label: area.nome[lingua], href: `/aree/${area.slug}` }] : []),
           { label: paese.nome, href: `/destinazioni/${paeseSlug}` },
           { label: esperienza.nome },
         ]}
@@ -208,6 +225,13 @@ export default async function EsperienzaPage({
         title={esperienza.nome}
         lead={<Rich text={esperienza.cosE} as="p" />}
         media={esperienza.immagine ? { tipo: 'foto', src: esperienza.immagine, alt: esperienza.imageAlt } : undefined}
+        meta={
+          date ? (
+            <p className="text-sm">
+              {ETICHETTA_AGGIORNATO[lingua]} <time dateTime={date.aggiornato}>{dataLeggibile(date.aggiornato, lingua)}</time>
+            </p>
+          ) : undefined
+        }
         pieno
         actions={
           <SalvaBottone

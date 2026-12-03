@@ -11,8 +11,8 @@ const T = {
 
 /**
  * Firma in fondo agli articoli, come in una rivista: tondo con la faccia di
- * Rick, nome e due parole su chi è, con il link alla sezione «The face behind
- * the project» in Home.
+ * Rick, nome e due parole su chi è, con il link (rel="author") alla pagina Chi sono,
+ * la stessa `url` della Person nei dati strutturati.
  */
 export async function FirmaAutore({ className = '' }: { className?: string }) {
   const t = T[await linguaCorrente()]
@@ -28,7 +28,7 @@ export async function FirmaAutore({ className = '' }: { className?: string }) {
       <div>
         <p className="occhiello">{t.scrittoDa}</p>
         <p className="mt-0.5 font-display text-xl text-ink">
-          <Link href="/#chi-sono" rel="author" className="hover:text-rosso">
+          <Link href="/chi-sono" rel="author" className="hover:text-rosso">
             Rick
           </Link>
         </p>
@@ -52,7 +52,7 @@ export async function FirmaBreve() {
       />
       <span>
         {t.di}{' '}
-        <Link href="/#chi-sono" rel="author" className="font-semibold text-ink hover:text-rosso">
+        <Link href="/chi-sono" rel="author" className="font-semibold text-ink hover:text-rosso">
           Rick
         </Link>
       </span>

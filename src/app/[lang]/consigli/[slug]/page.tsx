@@ -73,7 +73,10 @@ export default async function ConsiglioPage({ params }: { params: Promise<{ lang
             dateModified: c.aggiornato,
             image: `${siteConfig.url}${c.immagine}`,
             mainEntityOfPage: `${siteConfig.url}${localizza(`/consigli/${c.slug}`, lingua)}`,
+            url: `${siteConfig.url}${localizza(`/consigli/${c.slug}`, lingua)}`,
+            isPartOf: { '@id': `${siteConfig.url}${localizza('/', lingua)}#blog` },
             author: autore(lingua),
+            publisher: autore(lingua),
           },
           faqJsonLd(faqDaMarkdown(testo.corpo), lingua),
           breadcrumbJsonLd(

@@ -7,7 +7,7 @@ import "../globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { TornaSu } from "@/components/TornaSu";
-import { autore } from "@/lib/structured-data";
+import { sitoJsonLd } from "@/lib/structured-data";
 import { localizza } from "@/lib/i18n/percorsi";
 import { siteConfig } from "@/lib/site-config";
 import { lang } from "next/root-params";
@@ -29,7 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       title: siteConfig.brandName,
       description,
-      url: siteConfig.url,
+      url: localizza("/", lingua),
       siteName: siteConfig.shortName,
       locale: LOCALE[lingua].og,
       type: "website",
@@ -52,16 +52,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
   // layout falliva e Next mandava una pagina vuota (`__next_error__`). Il proxy fa passare solo lingue
   // valide, quindi senza lingua si usa l'inglese, la lingua principale.
   const lingua = isLingua(l) ? l : "en";
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Blog",
-    name: siteConfig.brandName,
-    description: SITO[lingua].description,
-    // home e autore nella lingua della pagina (prima: sempre la radice inglese e la scheda italiana)
-    url: `${siteConfig.url}${localizza("/", lingua)}`,
-    inLanguage: LOCALE[lingua].html,
-    author: autore(lingua),
-  };
+  const jsonLd = sitoJsonLd(lingua);
 
   return (
     <html
