@@ -388,8 +388,8 @@ export const destinazioniEmiratiArabiUniti: Destinazione[] = [
       {
         "nome": "Sharjah",
         "distanza": "30-60 minutos en taxi según el tráfico",
-        "come": "Taxi o Careem desde Deira; en hora punta el tráfico entre las dos ciudades es denso.",
-        "testo": "El emirato vecino, más conservador y menos turístico, con el centro antiguo restaurado, el Sharjah Art Museum y los museos de la civilización islámica. Sin alcohol y con ropa que cubra."
+        "come": "Taxi o Careem desde Deira, o el autobús interurbano E303 desde la estación de metro Union hasta la terminal Al Jubail; en hora punta el tráfico entre las dos ciudades es denso.",
+        "testo": "El emirato vecino, más conservador y menos turístico, con el centro antiguo restaurado, el Sharjah Art Museum y los museos de la civilización islámica. Sin alcohol y con ropa que cubra. Nosotros fuimos desde Dubái, en media jornada."
       },
       {
         "nome": "Liwa y Al Ain",

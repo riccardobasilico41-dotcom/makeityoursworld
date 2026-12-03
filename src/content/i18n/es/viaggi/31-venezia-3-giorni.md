@@ -1,7 +1,7 @@
 # Venecia en 3 días, fuera del eje Rialto-San Marcos
 
 **Stato bozza:** 🟡 en preparación
-**Periodo del viaggio:**
+**Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas
 **Durata:** 3 días, 2 noches
 **Compagni di viaggio:** con amigos, por libre, todo a pie y en vaporetto
 **Categoria:** Europa · Italia · Venezia · arte · laguna · gastronomia
@@ -20,7 +20,7 @@ Tres días son la medida justa para hacer las cosas grandes sin renunciar al res
 ## Scheda pratica
 - **Contribución de acceso:** en determinadas fechas Venecia aplica **una contribución a quien entra en la ciudad en el día**, con **reserva y código que mostrar**. **Quien pernocta en la ciudad está exento, pero debe registrarse igualmente** (normalmente lo hace el alojamiento, que aplica aparte la tasa turística). **Fechas, importes y modalidades han cambiado varias veces desde su introducción**: hay que comprobarlos en la web del Ayuntamiento antes de salir, porque la sanción para quien no está en regla es elevada.
 - **Cuándo ir:** **de noviembre a marzo, fuera del Carnaval**, Venecia es ella misma: niebla, poca gente, luz baja, precios civilizados. **De junio a agosto es el peor momento**: calor, humedad, saturación, y en verano los canales menores huelen de una manera que ninguna guía menciona. **Abril-mayo y octubre** son el compromiso. **Carnaval, Redentore (julio) y Regata Storica (septiembre)** son espectaculares e ingobernables a la vez: se va a propósito o se evitan.
-- **Acqua alta:** afecta sobre todo a **otoño e invierno**. El sistema de barreras móviles **MOSE** ha entrado en funcionamiento y ha reducido muchísimo las inundaciones, **pero no las ha eliminado**: se activa por encima de umbrales decididos en cada ocasión, y las mareas menores pasan. El Centro de mareas del Ayuntamiento publica las previsiones y la ciudad hace sonar las sirenas. El consejo: comprobar las previsiones la noche anterior, y **botas de goma ligeras en la mochila** si se va en temporada. Las pasarelas cubren los recorridos principales, no todos.
+- **Acqua alta:** afecta sobre todo a **otoño e invierno**. El sistema de barreras móviles **MOSE** ha entrado en funcionamiento y ha reducido muchísimo las inundaciones, **pero no las ha eliminado**: se activa por encima de umbrales decididos en cada ocasión, y las mareas menores pasan. El Centro de mareas del Ayuntamiento publica las previsiones y la ciudad hace sonar las sirenas. El consejo: comprobar las previsiones la noche anterior, y **botas de goma ligeras en la mochila** si se va en temporada. Las pasarelas cubren los recorridos principales, no todos. *Mi recuerdo: nosotros el acqua alta no la encontramos.*
 - **Reservas útiles:**
   - **Basílica de San Marcos:** la entrada en sí cuesta unos 10 €, pero **la reserva online con horario te salta una cola que en temporada alta es de una hora o más**, y vale cada céntimo. **Pala d'Oro** y **Museo de San Marcos con la Loggia dei Cavalli** son entradas adicionales: **la Loggia hay que hacerla**, porque se sale al balcón sobre la plaza. **Código de vestimenta: hombros y rodillas cubiertos**, y **las mochilas grandes no entran**. Hay una consigna gratuita en una calle cercana, y quien no lo sabe pierde media hora.
   - **Palacio Ducal:** entrada combinada con los museos de la plaza de San Marcos. Los **Itinerari Segreti**, que llevan a las estancias administrativas, a la sala de tortura y a los Plomos de los que se fugó Casanova, **son con reserva, en grupos pequeños, y se acaban pronto**.
@@ -62,7 +62,7 @@ Al atardecer fuimos a las **Zattere**, la larga ribera asomada a la Giudecca, do
 
 La noche, de **cicchetti** entre los bacari de Dorsoduro y San Polo, de pie, pasando de una barra a otra. Es la forma correcta de cenar en Venecia, y cuesta una fracción de un restaurante.
 
-**En la práctica:** Accademia y Peggy Guggenheim con entradas propias, la Guggenheim cierra los martes · Frari con entrada, o con el Chorus Pass · Scuola Grande di San Rocco con entrada, espejos a disposición · todo a pie entre Dorsoduro y San Polo · cicchetti en la barra, pocos euros cada uno con la ombra.
+**En la práctica:** Accademia y Peggy Guggenheim con entradas propias, la Guggenheim cierra los martes · Frari con entrada, o con el Chorus Pass · Scuola Grande di San Rocco con entrada, espejos a disposición · todo a pie entre Dorsoduro y San Polo · cicchetti en la barra, pocos euros cada uno con la ombra · cuatro bacari históricos de San Polo, detrás de Rialto: **Cantina Do Mori** (cerrada los domingos), **All'Arco** (solo mañana y mediodía), **Cantina Do Spade** y **Al Mercà**, en campo Bella Vienna.
 
 ### Día 3 — Cannaregio, el Gueto y las islas
 La mañana en **Cannaregio**, el sestiere más habitado y el menos visitado de los seis. **El Gueto de Venecia es el primer gueto del mundo**: en 1516 la República obligó a los judíos a residir en esta zona cerrada con puertas vigiladas, y la palabra misma viene de aquí, de la fundición («geto») que había antes. Como no se podía construir a lo ancho, **se construyó a lo alto**: los edificios del Campo di Ghetto Nuovo tienen **plantas bajísimas y más niveles que cualquier otro edificio veneciano**, y se ve a simple vista. Hay cinco sinagogas históricas, visitables con acompañamiento a través del **Museo Judío**. **Los horarios y la disponibilidad cambian** y dependen de las festividades: conviene comprobarlos antes.
@@ -98,6 +98,7 @@ La tarde es para la **laguna norte**, en vaporetto:
 
 ## Dove abbiamo dormito
 - **En la ciudad, no en Mestre.** Es la elección de la que depende el viaje: dormir en Mestre significa ver Venecia solo en las horas en que está llena.
+- **Giudecca**, donde dormimos nosotros: la isla frente a las Zattere, al otro lado del canal, conectada por vaporetto.
 - **Cannaregio** y **Castello** para estar en el centro a precios humanos y en barrios habitados.
 - **Dorsoduro** por el mejor equilibrio entre belleza, tranquilidad y ubicación.
 - **San Marcos** cuesta mucho y por la noche se vacía de venecianos.
@@ -106,6 +107,7 @@ La tarde es para la **laguna norte**, en vaporetto:
 ## Dove abbiamo mangiato
 - **Cicchetti en la barra** de los bacari, con la ombra, cambiando de local cada dos o tres bocados.
 - **Sarde in saor**, **baccalà mantecato**, **folpetti**, **fegato alla veneziana**.
+- **Cuatro bacari históricos para empezar** (sugerencias, no sitios del viaje), todos en San Polo, en las calles detrás del mercado de Rialto: **Cantina Do Mori**, en calle dei Do Mori, el más antiguo, con francobolli y cicchetti en la barra, cerrado los domingos · **All'Arco**, en calle dell'Arco, con cicchetti hechos al momento, abierto solo por la mañana y a mediodía · **Cantina Do Spade**, en calle de le Do Spade, bacaro y osteria, con flores de calabacín rellenas de bacalao · **Al Mercà**, en campo Bella Vienna, una barra sin sillas donde se bebe de pie en el campo.
 - **Las moeche**, si se coincide en la breve temporada de la muda.
 - **El risotto di gò**, hecho con un pez de laguna que no se encuentra en otro sitio.
 - **Para beber:** el **spritz veneciano**, más amargo; los blancos friulanos y vénetos; el Prosecco de la zona verdadera, la de las colinas entre Conegliano y Valdobbiadene.

@@ -1,7 +1,7 @@
 # Milán en 2 días, la versión de 1, y los lagos en el día
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:**
+**Periodo del viaggio:** vivo en Milán; los lagos varias veces a lo largo de los años, sin fechas precisas
 **Durata:** 2 días, 1 noche, con una versión de 1 día y las excursiones a los lagos
 **Compagni di viaggio:** con amigos, por libre, metro y trenes regionales
 **Categoria:** Europa · Italia · Milano · Lago di Como · design · arte
@@ -15,7 +15,7 @@ Dos días bastan y sobran para el centro. El caso es que Milán, más que un des
 
 Lo que hay que hacer **ya**, antes incluso de comprar los vuelos, es intentar reservar la **Última Cena**.
 
-*Mi recuerdo: Milán es mi casa, así que para mí todo tiene otro sabor.*
+*Mi recuerdo: vivo en Milán. Es mi casa, así que para mí todo tiene otro sabor.*
 
 ## Scheda pratica
 - **La Última Cena (el Cenacolo de Leonardo):** es **la reserva más difícil de Italia**. Se entra **solo con reserva**, en **grupos limitados**, para una **visita de pocos minutos** (del orden de quince), porque hay que proteger el microclima de la sala. **Las entradas se ponen a la venta por tandas con meses de antelación y se agotan en poquísimo tiempo.** Presentarse sin más no sirve. Hay que apuntar en la agenda la fecha y la hora de apertura de la venta e intentarlo ese mismo día. Quien no lo consigue no ha estropeado el viaje: hay que asumirlo antes, no delante de la puerta cerrada.
@@ -48,13 +48,13 @@ Aperitivo y noche en **Brera** o en los **Navigli**, con la **Darsena** restaura
 **En la práctica:** terrazas del Duomo con entrada por franjas, a pie cuesta menos que en ascensor, a reservar en la web oficial · Pinacoteca de Brera y museos del Castello cerrados los lunes, el patio del Castello es gratuito · toda la ruta se hace a pie; para los Navigli metro M2, parada Porta Genova
 
 ### Día 2 — Última Cena, Sant'Ambrogio y la Milán contemporánea
-La mañana es para la **Última Cena**, si se ha conseguido reservar: se entra por grupos, a través de dos puertas estancas, y se tienen pocos minutos en el refectorio. Conviene saber qué se está mirando. Leonardo **no la pintó al fresco**, sino al temple sobre muro seco, para poder trabajar despacio y volver sobre los detalles, y es justo por eso por lo que empezó a deteriorarse **cuando aún estaba vivo**. Lo que se ve es el resultado de siglos de restauraciones y de una intervención que duró veintidós años. En la pared opuesta, que nadie mira, hay una Crucifixión de Montorfano perfectamente conservada: es el término de comparación que lo explica todo.
+La mañana es para la **Última Cena**, si se ha conseguido reservar. *Mi recuerdo: la Última Cena la vi, con la entrada reservada online con mucha antelación.* Se entra por grupos, a través de dos puertas estancas, y se tienen pocos minutos en el refectorio. Conviene saber qué se está mirando. Leonardo **no la pintó al fresco**, sino al temple sobre muro seco, para poder trabajar despacio y volver sobre los detalles, y es justo por eso por lo que empezó a deteriorarse **cuando aún estaba vivo**. Lo que se ve es el resultado de siglos de restauraciones y de una intervención que duró veintidós años. En la pared opuesta, que nadie mira, hay una Crucifixión de Montorfano perfectamente conservada: es el término de comparación que lo explica todo.
 
 Si no hay Última Cena, **la mañana se llena sin problemas**. Está **Sant'Ambrogio**, basílica románica del año mil con el cuádruple pórtico, el altar de oro carolingio y la cripta con los cuerpos de los santos. Y sobre todo está **San Maurizio al Monastero Maggiore**, a dos pasos, **enteramente pintada al fresco por Bernardino Luini y su taller**, a la que llaman la Capilla Sixtina de Milán. Un muro la divide en dos: delante la parte para los fieles, detrás la de las monjas de clausura, que seguían los oficios a través de una reja. **Es gratuita, siempre está medio vacía, y es lo más sorprendente del centro de Milán.**
 
 La tarde es para la Milán del otro siglo, según los gustos:
 - **Pirelli HangarBicocca:** una enorme antigua fábrica industrial convertida en espacio expositivo, con la instalación permanente **«Los Siete Palacios Celestiales» de Anselm Kiefer**: siete torres de hormigón de hasta veinte metros de altura, en penumbra, dentro de una nave. **La entrada es gratuita** (mejor comprobarlo antes de ir) y es una de las cosas más fuertes que se pueden ver en Italia sobre lo contemporáneo.
-- **Fondazione Prada**, con la Torre, el bar diseñado por Wes Anderson y el volumen revestido en **pan de oro**.
+- **Fondazione Prada**, con la Torre, el bar diseñado por Wes Anderson y el volumen revestido en **pan de oro**. *Mi recuerdo: entre HangarBicocca y Fondazione Prada, prefiero la Fondazione Prada.*
 - **Museo del Novecento**, en la Piazza del Duomo, que termina con una sala asomada a la catedral: es la mejor manera de ver el Duomo desde dentro de un museo.
 - **Cimitero Monumentale**, gratuito, un museo de escultura funeraria al aire libre: edículos, templos, monumentos de familias industriales y el Famedio a la entrada.
 
@@ -112,6 +112,7 @@ Tren a **Stresa**, una hora y media aproximadamente, y barco a las islas: **Isol
 - **Dolomitas (+5-7 días):** Milán es un punto de partida cómodo hacia el este para el itinerario alpino.
 
 ## Dove abbiamo dormito
+- *Mi recuerdo: vivo en Milán. A un amigo le diría que durmiera en **Brera**, por la zona de **Wagner** o en **Repubblica**: lo mejor por cercanía y tranquilidad.*
 - **Dentro de la cerchia dei Navigli** (el centro histórico ampliado) para estar a pie de todo.
 - **Brera** por la mejor ubicación y los precios más altos; **Porta Venezia** e **Isola** por el mejor compromiso entre precio, vida de barrio y metro.
 - **Zona Centrale** para quien llega y se va en tren o hace las excursiones a los lagos: cómoda y poco agradable.

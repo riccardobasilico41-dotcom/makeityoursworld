@@ -1082,7 +1082,7 @@ export const destinazioniMalesia: Destinazione[] = [
       "Expecting unspoiled landscapes: the plateau is heavily farmed and in some areas plastic greenhouses have eaten the view",
     ],
     miaEsperienza:
-      "The Cameron Highlands work mostly by contrast: we arrived after days of humid heat and in the evening we slept under a blanket, which by then felt like a luxury. The tea plantations are beautiful, with green terraces rolling down in waves, and the tea room overlooking the hills is one of those colonial things that don't feel out of place here. The mossy forest is the part that surprises most (a dwarf forest at 2,000 meters completely covered in moss, with fog among the branches) and also the one where it pays to be practical: there are two mossy forests, the real one and the tourist boardwalk next to the tower's parking lot, and the cheapest tours only go to the second. There's also the other side of the coin: the plateau is agricultural and in some stretches plastic greenhouses cover entire slopes. It's a farmed area with some beautiful pieces in it, not a national park.",
+      "The Cameron Highlands work mostly by contrast: we arrived after days of humid heat and in the evening we slept under a blanket, which by then felt like a luxury. The tea plantations are beautiful, with green terraces rolling down in waves, and the tea room overlooking the hills is one of those colonial things that don't feel out of place here. The mossy forest is the part that surprises most (a dwarf forest at 2,000 meters completely covered in moss, with fog among the branches) and also the one where it pays to be practical: there are two mossy forests, the real one and the tourist boardwalk next to the tower's parking lot, and the cheapest tours only go to the second. There's also the other side of the coin: the plateau is agricultural and in some stretches plastic greenhouses cover entire slopes. It's a farmed area with some beautiful pieces in it, not a national park. To be honest, the Cameron Highlands didn't really thrill us, but we were also tired.",
     luoghi: [
       {
         nome: "Tea plantations",
@@ -1922,7 +1922,7 @@ export const destinazioniMalesia: Destinazione[] = [
       "Underestimating Terengganu's social code: it's a conservative state, and away from the beaches covered clothing is the expected norm",
     ],
     miaEsperienza:
-      "The Perhentians are worth reorganizing a Malaysia itinerary for: it's the only coast where the sea is the one in the photographs, turquoise and transparent, and you just need to enter the water from the beach to run into a turtle grazing on the bottom without a care. It's also a place deliberately left behind: wooden chalets, a fan instead of air conditioning, scheduled electricity, no working ATM and dinners that repeat after three days. Anyone who knows it in advance enjoys it, anyone expecting a resort doesn't. The thing to put on the agenda before anything else is the calendar: from November to February the northeast monsoon closes the islands, the ferries stop and the places shut. More than low season, it's closed: it's the mistake that blows up more Malaysian itineraries than any other.",
+      "The Perhentians are worth reorganizing a Malaysia itinerary for: it's the only coast where the sea is the one in the photographs, turquoise and transparent, and you just need to enter the water from the beach to run into a turtle grazing on the bottom without a care. It's also a place deliberately left behind: wooden chalets, a fan instead of air conditioning, scheduled electricity, no working ATM and dinners that repeat after three days. Anyone who knows it in advance enjoys it, anyone expecting a resort doesn't. The thing to put on the agenda before anything else is the calendar: from November to February the northeast monsoon closes the islands, the ferries stop and the places shut. More than low season, it's closed: it's the mistake that blows up more Malaysian itineraries than any other. We were there in August 2025 and stayed on the big island, Perhentian Besar. My advice: book your accommodation well in advance, because the nice places go fast. Abdul's Chalet, on the west coast of Besar, needs booking months and months ahead: we tried in March for August and it was already full.",
     luoghi: [
       {
         nome: "Perhentian Besar",
@@ -1930,8 +1930,8 @@ export const destinazioniMalesia: Destinazione[] = [
         come: "By speedboat from the Kuala Besut jetty.",
         quando: "Outside the monsoon months. During the northeast monsoon almost all resorts and ferries stop.",
         tempo: "at least 2 nights",
-        costo: "Marine park conservation fee: RM30 for foreigners (2022), paid at the office on the Kuala Besut jetty.",
-        consiglio: "Book chalets and boat in advance in high season.",
+        costo: "Marine park conservation fee: RM30 for foreign adults, RM15 for children aged 6-12 and over-60s (Department of Fisheries rates, checked December 2026), paid at the Kuala Besut jetty.",
+        consiglio: "Book your accommodation months ahead: the nice places go fast. Abdul's Chalet, on the west coast, is already full in March for August in high season.",
         lat: 5.9029,
         lng: 102.7557,
       },
@@ -2129,7 +2129,7 @@ export const destinazioniMalesia: Destinazione[] = [
     faq: [
       {
         domanda: "When can I go to the Perhentians?",
-        risposta: "From May to September, the months outside the monsoon. From November to February the north-east monsoon closes almost all lodgings and stops the boats.",
+        risposta: "From March to October, with the best sea from May to September. From late October-November until February-March the north-east monsoon closes almost all lodgings and stops the boats.",
       },
       {
         domanda: "Kecil or Besar?",
@@ -2137,7 +2137,7 @@ export const destinazioniMalesia: Destinazione[] = [
       },
       {
         domanda: "How do I get there?",
-        risposta: "Fly or bus to Kuala Besut, then about half an hour by speedboat. The 30 RM marine park fee is paid at the jetty.",
+        risposta: "Fly to Kota Bharu and take a taxi for about an hour, or bus or minivan to Kuala Besut; then 30-45 minutes by speedboat, about RM35-40 each way. The RM30 marine park fee (RM15 for children and over-60s) is paid at the jetty.",
       },
       {
         domanda: "Will I see turtles?",

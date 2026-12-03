@@ -1,7 +1,7 @@
 # Las grandes ciudades en dos semanas: Roma, Florencia, Venecia, Nápoles
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:**
+**Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas
 **Durata:** 12 días, 11 noches
 **Compagni di viaggio:** con amigos, por libre, moviéndonos solo en alta velocidad
 **Categoria:** Europa · Italia · città d'arte · archeologia · gastronomia
@@ -29,7 +29,7 @@ Las cuatro grandes ciudades de arte italianas se visitan casi siempre de la mane
 ## Itinerario giorno per giorno
 
 ### Día 1 — Llegada a Roma
-Para dormir conviene **Monti o Trastevere**, para estar en un barrio todavía vivo. Por la noche es mejor evitar la zona justo alrededor de Termini.
+Para dormir conviene **Monti o Trastevere**, para estar en un barrio todavía vivo. Por la noche es mejor evitar la zona justo alrededor de Termini. *Mi recuerdo: en Roma la zona depende de lo que busques. El Trastevere es un caos, pero hay comida y vida.*
 
 La primera tarde-noche la pasamos orientándonos a pie: en el centro de Roma las distancias son menores de lo que parece y casi todo está en un radio de dos kilómetros.
 
@@ -37,12 +37,12 @@ Cenamos en una trattoria de **Testaccio**, no en el centro. Las cuatro pastas ro
 
 Desde Fiumicino el **Leonardo Express** lleva a Termini sin paradas en algo más de media hora; desde allí a Monti se llega a pie, a Trastevere con el tranvía 8 desde piazza Venezia. Tras dejar las maletas, la primera vuelta conviene darla a última hora de la tarde, cuando la luz se vuelve cálida: desde Monti se baja a los **Foros Imperiales**, se sube al **Campidoglio** para la terraza detrás del palacio Senatorio, que mira el Foro desde arriba, y se termina en piazza Venezia. *En Roma los nasoni, las fuentes de hierro fundido, dan agua potable y fresca todo el día: basta una cantimplora.* A Testaccio se llega en metro, línea B hasta Piramide, o en taxi.
 
-**En la práctica:** Leonardo Express Fiumicino-Termini unos 14 €, 32 minutos · billete del transporte urbano válido 100 minutos, se paga también con tarjeta contactless en los torniquetes · en las trattorias de Testaccio conviene reservar, sobre todo el fin de semana
+**En la práctica:** Leonardo Express Fiumicino-Termini unos 14 €, 32 minutos · billete del transporte urbano válido 100 minutos, se paga también con tarjeta contactless en los torniquetes · en las trattorias de Testaccio conviene reservar, sobre todo el fin de semana · tres trattorias conocidas del barrio: **Felice a Testaccio** (via Mastro Giorgio 29, cacio e pepe mantecada en la mesa, reserva solo online), **Flavio al Velavevodetto** (via di Monte Testaccio 97, excavada en el Monte dei Cocci) y **Da Bucatino** (via Luca della Robbia 84, cerrada los lunes)
 
 ### Día 2 — La Roma antigua
 Entramos en el **Coliseo, el Foro Romano y el Palatino** con la entrada única nominativa, reservada semanas antes, y con el **documento de identidad original en el bolsillo**.
 
-Para la tarde está el **Foro de Trajano** con los Mercados, o la **Domus Aurea** para quien haya conseguido reservarla: se visita con casco dentro de una obra de restauración permanente, y es justo eso lo que la hace impresionante.
+Por la tarde entramos en la **Domus Aurea**, reservada antes: se visita con casco dentro de una obra de restauración permanente, y es justo eso lo que la hace impresionante. Quien no consiga plaza tiene el **Foro de Trajano** con los Mercados.
 
 La entrada tiene una hora fija para el Coliseo, mientras que el Foro y el Palatino se visitan con más libertad: conviene coger el Coliseo en la primera franja, subir luego al **Palatino** antes del calor, por los jardines Farnesianos y la vista sobre el Circo Máximo, y bajar al **Foro Romano** hacia mediodía. Hacen falta al menos cuatro horas para verlo todo sin correr. *En verano casi no hay sombra: gorra, agua y zapato cerrado, porque el empedrado es irregular.* Después de comer, en Monti o detrás de piazza Venezia, los **Mercados de Trajano** son un museo en sí mismos, con las tiendas de varios pisos todavía en pie y el paseo por la via Biberatica.
 
@@ -69,7 +69,7 @@ San Clemente abre temprano por la mañana y lleva una hora; desde allí, en auto
 ### Día 5 — Alta velocidad a Florencia
 **Roma-Florencia en 1 h 30**, con Santa Maria Novella a quince minutos a pie del Duomo.
 
-Nos instalamos en el **Oltrarno**, para estar en un barrio todavía vivo a cinco minutos del centro.
+Nos instalamos en el **Oltrarno**, en San Frediano si no recuerdo mal: justo al otro lado del río, a diez minutos a pie del centro, en un barrio todavía vivo.
 
 La tarde la pasamos entre los talleres artesanos del Oltrarno (restauración, dorado, marroquinería), la parte de la ciudad que está desapareciendo más deprisa.
 
@@ -95,22 +95,22 @@ Por la mañana estuvimos en el **Museo dell'Opera del Duomo**, que casi todos se
 
 Para la tarde están la **Capilla Brancacci** o las **Capillas Médicis**, menos concurridas e igual de importantes.
 
-De cena, una trattoria del Oltrarno o de Sant'Ambrogio, con la bistecca: es un corte preciso, de tres dedos de alto, poco hecho, servido al kilo, y no se pide bien hecha. *Mi recuerdo: la bistecca es increíble; el lampredotto, en cambio, no me vuelve loco.*
+De cena, una trattoria del Oltrarno o de Sant'Ambrogio, con la bistecca: es un corte preciso, de tres dedos de alto, poco hecho, servido al kilo, y no se pide bien hecha. *Mi recuerdo: la bistecca es increíble. La comí en la Trattoria Mario y en Perseus, en el centro, y en la Trattoria Omero de Arcetri, en las colinas. El lampredotto, en cambio, no me vuelve loco.*
 
 El Museo dell'Opera está incluido en la entrada de la cúpula, así que no cuesta nada más: conviene ir por la mañana, a la apertura, y quedarse un par de horas. La **Capilla Brancacci**, en el Oltrarno, conserva los frescos de Masaccio con la Expulsión del Paraíso y se visita en grupos pequeños, con reserva. Las **Capillas Mediceas**, detrás de San Lorenzo, tienen la sacristía nueva con las tumbas de Miguel Ángel. Por la tarde se puede pasar por el **mercado de Sant'Ambrogio**, frecuentado sobre todo por florentinos. *La bistecca se paga al peso y un corte entero pesa al menos un kilo: conviene pedirla para dos o tres.*
 
-**En la práctica:** Capilla Brancacci (unos 15 €, con reserva, cerrada los martes) y Capillas Mediceas (unos 11 €, cerradas los lunes) con entradas separadas · mercado de Sant'Ambrogio cerrado el domingo · en la bistecca el precio es por kilo, preguntar el peso antes de que la corten
+**En la práctica:** Capilla Brancacci (unos 15 €, con reserva, cerrada los martes) y Capillas Mediceas (unos 11 €, cerradas los lunes) con entradas separadas · mercado de Sant'Ambrogio cerrado el domingo · en la bistecca el precio es por kilo, preguntar el peso antes de que la corten · la Trattoria Mario (via Rosina 2r) abre solo a mediodía, de lunes a sábado, sin reserva; Perseus (viale Don Minzoni 10r) y Omero (via del Pian de' Giullari 47) también por la noche, mejor reservar
 
 ### Día 8 — Alta velocidad a Venecia
 **Florencia-Venecia en 2 h**, con la estación de Santa Lucia **dentro** de la ciudad.
 
-Para dormir conviene **Cannaregio o Castello**, zonas todavía habitadas. **Dormir en el centro exime de la tasa de acceso** y sobre todo da acceso a las dos ventanas en las que Venecia es lo que uno esperaba: antes de las nueve y después de las siete.
+Para dormir conviene **Cannaregio o Castello**, zonas todavía habitadas. *Mi recuerdo: en Venecia dormí en la Giudecca.* **Dormir en el centro exime de la tasa de acceso** y sobre todo da acceso a las dos ventanas en las que Venecia es lo que uno esperaba: antes de las nueve y después de las siete.
 
 La primera noche hicimos la ruta de los **bacari**: los cicheti comidos de pie en la barra con la sombra de vino, pasando de una osteria a otra. Cuesta poco y se come muy bien, siempre que se salga de los ejes principales. *Mi recuerdo: Venecia es bonita entera, caray.*
 
 Desde Santa Lucia se sale directamente al Gran Canal, y lo más sencillo es coger el vaporetto hasta la parada más cercana al alojamiento. Las maletas grandes son un problema: puentes con escalones por todas partes, sin coches, y mozos de pago. A Cannaregio se llega a pie desde la estación en un cuarto de hora. La tarde es para perderse sin rumbo, lejos del eje Rialto-San Marco, por la **Fondamenta della Misericordia** o hacia el **Gueto**, el más antiguo de Europa. *La ruta de los bacari empieza pronto, hacia las seis: muchos cierran la cocina antes de las nueve.*
 
-**En la práctica:** Frecciarossa e Italo Florencia-Venecia unas 2 horas · contribución de acceso en los días del calendario, en primavera y verano, unos 5-10 €; quien duerme en la ciudad se registra para la exención · cicchetti normalmente entre 2 y 4 € cada uno, la ombra de vino pocos euros
+**En la práctica:** Frecciarossa e Italo Florencia-Venecia unas 2 horas · contribución de acceso en los días del calendario, en primavera y verano, unos 5-10 €; quien duerme en la ciudad se registra para la exención · cicchetti normalmente entre 2 y 4 € cada uno, la ombra de vino pocos euros · bacari históricos detrás de Rialto, todos en San Polo: **Cantina Do Mori** (la más antigua, cerrada los domingos), **All'Arco** (cicheti hechos al momento, solo mañana y mediodía), **Cantina Do Spade** y **Al Mercà**, en campo Bella Vienna, donde se bebe de pie
 
 ### Día 9 — Venecia al alba y la Scuola di San Rocco
 **Despertador al alba**: es el consejo que más cambia el juicio sobre esta ciudad. A las siete las calles están vacías, se oye el agua golpear contra los muros, pasan las barcas de reparto, y el **mercado del pescado de Rialto** trabaja ya desde las cinco (cerrado domingo y lunes).
@@ -135,7 +135,7 @@ Para Torcello se coge la línea 12 en las **Fondamente Nove**, que pasa por Mura
 **En la práctica:** vaporetto billete sencillo unos 9,50 €, pases de 1, 2, 3 o 7 días desde unos 25 € · línea 12 Fondamente Nove-Burano unos 40 minutos, luego la 9 a Torcello · basílica de Torcello incluida en la entrada de San Marco si se usa en seis meses, campanario con entrada aparte, pocos euros
 
 ### Día 11 — Alta velocidad a Nápoles
-Nos trasladamos a **Nápoles**; para dormir, centro histórico o Chiaia.
+Nos trasladamos a **Nápoles**. *Mi recuerdo: en Nápoles he dormido tanto en el centro histórico, por el caos y para estar enseguida dentro de la ciudad, como en Posillipo, por la vista y más calma.*
 
 La tarde la pasamos en el **Museo Arqueológico Nacional**, que hay que ver **antes** de Pompeya y no después: en el siglo XIX casi todos los mosaicos, frescos y bronces mejores de los yacimientos del Vesubio se llevaron allí, y sin ese paso Pompeya parece un campo de muros.
 
@@ -174,15 +174,15 @@ A Pompeya se llega con la **Circumvesuviana** desde Nápoles, parada Pompei Scav
 - **Las rutas del vino (+4-6 días):** Langhe, Valpolicella o Chianti encajan bien con este itinerario. En el sitio hay un itinerario dedicado.
 
 ## Dove abbiamo dormito
-- **Roma:** Monti o Trastevere por el barrio vivo, Prati por los precios y el metro hacia el Vaticano, Testaccio para comer bien.
-- **Florencia:** Oltrarno o Sant'Ambrogio. El cuadrilátero entre el Duomo y la Signoria es comodísimo, caro, y por la noche vacío de residentes.
-- **Venecia:** Cannaregio o Castello. **Dormir en el centro es la opción que vale**: exime de la tasa de acceso y da las dos ventanas en las que la ciudad es lo que uno esperaba.
-- **Nápoles:** centro histórico para estar dentro de la ciudad, Chiaia para una zona más tranquila, Vomero por la vista.
+- **Roma:** la zona depende de lo que busques. Monti o Trastevere por el barrio vivo (el Trastevere es un caos, pero hay comida y vida), Prati por los precios y el metro hacia el Vaticano, Testaccio para comer bien.
+- **Florencia:** el Oltrarno, en San Frediano si no recuerdo mal, a diez minutos a pie del centro justo al otro lado del río. Si no, Sant'Ambrogio. El cuadrilátero entre el Duomo y la Signoria es comodísimo, caro, y por la noche vacío de residentes.
+- **Venecia:** en la Giudecca. Si no, Cannaregio o Castello. **Dormir en el centro es la opción que vale**: exime de la tasa de acceso y da las dos ventanas en las que la ciudad es lo que uno esperaba.
+- **Nápoles:** tanto el centro histórico, por el caos y para estar enseguida dentro de la ciudad, como Posillipo, por la vista y más calma. Chiaia es otra zona tranquila, el Vomero tiene la vista.
 
 ## Dove abbiamo mangiato
-- **Roma:** las cuatro pastas y el quinto quarto (coda alla vaccinara, tripa, coratella) en trattoria en Testaccio o en el Pigneto. Alcachofa a la judía en el Gueto en temporada, supplì de merienda.
-- **Florencia:** los bocadillos de **lampredotto** en los puestos, lo más florentino que hay. Ribollita, pappa al pomodoro, crostini de higaditos y la bistecca. Mercado de Sant'Ambrogio, no el de San Lorenzo.
-- **Venecia:** la **ruta de bacari** con los cicheti en la barra. Sardinas en saor, bacalao mantecado, moeche en temporada. Lejos de los ejes San Marcos-Rialto, donde la relación calidad-precio es la peor de Italia.
+- **Roma:** las cuatro pastas y el quinto quarto (coda alla vaccinara, tripa, coratella) en trattoria en Testaccio o en el Pigneto. En Testaccio las más conocidas son Felice a Testaccio, Flavio al Velavevodetto y Da Bucatino. Alcachofa a la judía en el Gueto en temporada, supplì de merienda.
+- **Florencia:** los bocadillos de **lampredotto** en los puestos, lo más florentino que hay. Ribollita, pappa al pomodoro, crostini de higaditos y la bistecca, que comí en la Trattoria Mario (solo a mediodía), en Perseus y en la Trattoria Omero de Arcetri. Mercado de Sant'Ambrogio, no el de San Lorenzo.
+- **Venecia:** la **ruta de bacari** con los cicheti en la barra. Sardinas en saor, bacalao mantecado, moeche en temporada. Lejos de los ejes San Marcos-Rialto, donde la relación calidad-precio es la peor de Italia. Los bacari históricos están en las calles detrás del mercado de Rialto: Cantina Do Mori, All'Arco, Cantina Do Spade, Al Mercà.
 - **Nápoles:** pizza, ragù que cuece durante horas, genovese, sfogliatella riccia caliente de la mañana y el café de pie. Y la pizza a portafoglio de la calle, dos euros. Para una experiencia «touristy-kitsch» pero divertida, Nennella.
 
 ## Consejos prácticos / errores que no hay que repetir

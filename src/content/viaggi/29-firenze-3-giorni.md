@@ -1,7 +1,7 @@
 # Firenze in 3 giorni (e la versione da 2 che regge)
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare)
-**Periodo del viaggio:**
+**Periodo del viaggio:** più volte negli anni, senza date precise
 **Durata:** 3 giorni, 2 notti, con una versione compressa da 2 giorni
 **Compagni di viaggio:** con amici, in autonomia, tutto a piedi
 **Categoria:** Europa · Italia · Firenze · arte · Rinascimento · gastronomia
@@ -59,7 +59,7 @@ Poi **Santo Spirito**, con la facciata nuda e l'interno di Brunelleschi, e la pi
 
 In alternativa, o in aggiunta, ci sono **Palazzo Pitti** e il **Giardino di Boboli**, enormi, che da soli valgono un pomeriggio intero: se si scelgono, salta il resto.
 
-Al tramonto si sale a **San Miniato al Monte**, non a Piazzale Michelangelo. Sono cinque minuti più in alto, la chiesa romanica è la più bella di Firenze, la vista è la stessa e c'è un decimo della gente. **I monaci cantano i vespri in gregoriano nel tardo pomeriggio** (gli orari cambiano con la stagione, conviene controllarli), e assistervi in quella chiesa, con la luce che cala, è una delle cose migliori che si possano fare in città senza pagare niente.
+Al tramonto si sale a **San Miniato al Monte**, non a Piazzale Michelangelo. Sono cinque minuti più in alto, la chiesa romanica è la più bella di Firenze, la vista è la stessa e c'è un decimo della gente. **I monaci cantano i vespri in gregoriano nel tardo pomeriggio** (gli orari cambiano con la stagione, conviene controllarli), e assistervi in quella chiesa, con la luce che cala, è una delle cose migliori che si possano fare in città senza pagare niente. *Il mio ricordo: i vespri io non li ho fatti.*
 
 **In pratica:** Uffizi chiusi il lunedì, intero intorno ai 25-30 € a seconda di cassa, online e stagione, con fascia pomeridiana ridotta · per entrare all'ora prenotata conviene presentarsi un quarto d'ora prima · Cappella Brancacci solo su prenotazione (dal luglio 2026 sul sito Firenzecard), i lavori sono finiti nel 2024 · da Ponte Vecchio a San Miniato sono circa 30 minuti a piedi in salita, oppure bus 12 o 13 · San Miniato ingresso libero.
 
@@ -105,13 +105,14 @@ Due giorni a Firenze reggono bene, a una condizione: **un solo grande museo, non
 
 ## Dove abbiamo dormito
 - **Dentro il centro storico** su un soggiorno breve, anche pagando di più: Firenze è piccola, e stare fuori vuol dire perdere tempo in una città dove tutto è a dieci minuti.
-- **Oltrarno** (Santo Spirito, San Frediano) è la scelta migliore per chi vuole stare in centro ma fuori dal flusso turistico: si attraversa un ponte e il ritmo cambia.
+- **Oltrarno**, dove abbiamo dormito noi. *Il mio ricordo: a dieci minuti a piedi dal centro, a San Frediano mi sembra, subito dopo il fiume.* Santo Spirito e San Frediano sono la scelta migliore per chi vuole stare in centro ma fuori dal flusso turistico: si attraversa un ponte e il ritmo cambia.
 - **Zona Santa Croce o Sant'Ambrogio** per stare vicino ai mercati e alla Firenze che ci vive.
 - **Santa Maria Novella** è comoda per i treni, e più anonima.
 
 ## Dove abbiamo mangiato
 - **La bistecca alla fiorentina**, al sangue e a peso, divisa in due. Ben cotta non è più quel piatto. *Il mio ricordo: il lampredotto non mi fa impazzire, ma la bistecca è incredibile. Ed è difficile mangiare male.*
-- **Dove mangiare la bistecca in centro, quattro suggerimenti** (indirizzi noti, non posti in cui siamo stati): **Buca Lapi**, in via del Trebbio 1r, nelle cantine di Palazzo Antinori, aperta dal 1880, la sera · **Trattoria Mario**, in via Rosina 2r vicino al Mercato Centrale, solo a pranzo dal lunedì al sabato · **Trattoria Sostanza**, in via del Porcellana 25r, piccolissima, da prenotare con largo anticipo · **Il Latini**, in via dei Palchetti 6r, segnalato dalla Guida Michelin, chiuso il lunedì.
+- **Dove ho mangiato la bistecca:** in centro da **Trattoria Mario**, in via Rosina 2r dietro il Mercato Centrale, che apre solo a pranzo dal lunedì al sabato, senza prenotazione e con i tavoli in comune, e da **Perseus**, in viale Don Giovanni Minzoni 10r verso piazza della Libertà, con il banco della macelleria. Sui colli alla **Trattoria Omero**, in via del Pian de' Giullari 47 ad Arcetri, aperta a pranzo e a cena, da prenotare. *Il mio ricordo: quella sui colli merita parecchio.*
+- **Altri indirizzi noti per la bistecca in centro** (non posti in cui siamo stati): **Buca Lapi**, in via del Trebbio 1r, nelle cantine di Palazzo Antinori, aperta dal 1880 · **Trattoria Sostanza**, in via del Porcellana 25r, piccolissima, da prenotare con largo anticipo · **Il Latini**, in via dei Palchetti 6r, segnalato dalla Guida Michelin, chiuso il lunedì.
 - **Il lampredotto al chiosco**, il modo più fiorentino di pranzare.
 - **Ribollita e pappa al pomodoro**, cucina di recupero del pane raffermo, migliori di quanto la descrizione lasci pensare.
 - **La schiacciata** con i salumi, e il **pane senza sale**, che all'inizio sembra sbagliato.
@@ -131,12 +132,12 @@ Due giorni a Firenze reggono bene, a una condizione: **un solo grande museo, non
 - **Non riempire tre giorni consecutivi di musei:** i buchi nel programma sono la parte che fa funzionare Firenze.
 
 ## Chiusura personale
-A Firenze è difficile mangiare male. Il lampredotto non mi fa impazzire, ma la bistecca è incredibile. E la regola che mi porto via è quella dell'inizio: un grande museo al giorno, non due, e qualche buco nel programma.
+A Firenze è difficile mangiare male. Il lampredotto non mi fa impazzire, ma la bistecca è incredibile: da Mario e da Perseus in centro, e all'Omero, sui colli, che merita parecchio. E la regola che mi porto via è quella dell'inizio: un grande museo al giorno, non due, e qualche buco nel programma.
 
 ## Nota su questa bozza
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. **Le formule e i nomi dei biglietti cumulativi del complesso del Duomo cambiano nel tempo**, così come le modalità di accesso alla Cappella Brancacci e al Corridoio Vasariano, e gli orari dei vespri a San Miniato variano con la stagione. Vanno riverificati.
 
-**Cosa manca ancora:** anno e date, alloggi e prezzi, se si è assistito ai vespri di San Miniato, dove si è mangiata la bistecca, aneddoti veri al posto delle bozze.
+**Cosa manca ancora:** nome dell'alloggio e prezzi, aneddoti veri al posto delle bozze.
 
 ## Foto/media
 - [ ] foto della cupola dal Campanile di Giotto

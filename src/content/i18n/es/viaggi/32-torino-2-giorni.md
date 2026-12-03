@@ -1,7 +1,7 @@
 # Turín en 2 días: Egipto, la Mole y los soportales
 
 **Stato bozza:** 🟡 en preparación
-**Periodo del viaggio:**
+**Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas
 **Durata:** 2 días, 1 noche (ampliable a 3 con la Venaria o las Langhe)
 **Compagni di viaggio:** con amigos, por libre, a pie y en metro
 **Categoria:** Europa · Italia · Torino · musei · architettura · gastronomia
@@ -54,7 +54,7 @@ Luego **el ascensor panorámico**: una **cabina de cristal que sube en el vacío
 
 Por la tarde, dos posibilidades.
 
-**Opción A: el río y la colina.** Se baja al **Po**, se cruza a la **Piazza Vittorio Veneto** (una de las plazas porticadas más grandes de Europa) y se sube al **Monte dei Cappuccini**, diez minutos a pie, desde donde se tiene **la vista clásica de Turín con la Mole y los Alpes detrás**. Luego el **Parque del Valentino** a lo largo del río, con el **Borgo Medievale**, una reconstrucción del siglo XIX hecha con el rigor de un estudio filológico: una falsificación declarada y agradabilísima. Quien aún tiene tiempo toma el **tren de cremallera** a **Superga**: la basílica de Juvarra en la colina, con las **tumbas reales saboyanas** en la cripta y, en la parte trasera, el **memorial del Grande Torino**, en el punto exacto en que el avión que traía de vuelta al equipo se estrelló contra el terraplén en 1949. Sigue siendo hoy un lugar de peregrinación.
+**Opción A: el río y la colina.** Se baja al **Po**, se cruza a la **Piazza Vittorio Veneto** (una de las plazas porticadas más grandes de Europa) y se sube al **Monte dei Cappuccini**, diez minutos a pie, desde donde se tiene **la vista clásica de Turín con la Mole y los Alpes detrás**. Luego el **Parque del Valentino** a lo largo del río, con el **Borgo Medievale**, una reconstrucción del siglo XIX hecha con el rigor de un estudio filológico: una falsificación declarada y agradabilísima. Quien aún tiene tiempo toma el **tren de cremallera** a **Superga**: la basílica de Juvarra en la colina, con las **tumbas reales saboyanas** en la cripta y, en la parte trasera, el **memorial del Grande Torino**, en el punto exacto en que el avión que traía de vuelta al equipo se estrelló contra el terraplén en 1949. Sigue siendo hoy un lugar de peregrinación. *Mi recuerdo: subí tanto a la Mole como a Superga.*
 
 **Opción B: el siglo XX industrial.** El **Museo Nacional del Automóvil** cuenta el coche como historia social y no como galería de modelos, y es de los mejores del mundo en su género. Luego el **Lingotto**: la antigua fábrica con **la pista de pruebas en el tejado**, donde los coches recién ensamblados salían de la cadena y subían a rodar en altura, y la **Pinacoteca Agnelli** en la estructura suspendida sobre el tejado: una colección pequeña y de calidad altísima, con la pista que le da la vuelta y se recorre a pie.
 
@@ -113,7 +113,7 @@ La última noche la cerramos con un aperitivo turinés hecho como se debe y una 
 - **Comprobar las fechas de las exposiciones y de los cierres** de los Museos Reales, que tienen calendarios propios.
 
 ## Chiusura personale
-Dos días en Turín: el primero en el Museo Egipcio, con el bicerin en un café histórico y el Quadrilatero Romano al final de la tarde; el segundo en la Mole, y luego el río y la colina.
+Dos días en Turín: el primero en el Museo Egipcio, con el bicerin en un café histórico y el Quadrilatero Romano al final de la tarde; el segundo en lo alto de la Mole, y luego el río y la colina hasta Superga.
 
 ## Tag
 `#torino` `#italia` `#museoegizio` `#mole` `#piemonte` `#barocco` `#langhe` `#cittadarte`

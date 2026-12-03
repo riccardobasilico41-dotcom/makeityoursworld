@@ -34,7 +34,7 @@ export const settimanaBiancaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in autonomia, con skipass e alloggio prenotati in pacchetto',
+    conChiSonoPartito: 'in autonomia, tante volte negli anni, con skipass e alloggio prenotati in pacchetto',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'Il Sellaronda partendo alle nove, la prima pista battuta del mattino, la salita con le pelli in silenzio',
     cosaCambierei: undefined,

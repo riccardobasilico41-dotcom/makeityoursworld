@@ -1,7 +1,7 @@
 # Italy's Great Cities in Two Weeks: Rome, Florence, Venice, Naples
 
 **Stato bozza:** 🟡 in progress (itinerary, entry quotas and practical information verified and up to date; the first-person passages are written as a draft to be reread and personalized)
-**Periodo del viaggio:**
+**Periodo del viaggio:** several times over the years, no precise dates
 **Durata:** 12 days, 11 nights
 **Compagni di viaggio:** with friends, independent, getting around only by high-speed train
 **Categoria:** Europa · Italia · città d'arte · archeologia · gastronomia
@@ -29,7 +29,7 @@ Italy's four great art cities are almost always visited the wrong way, and not o
 ## Itinerario giorno per giorno
 
 ### Day 1 — Arrival in Rome
-To sleep, **Monti or Trastevere** is best, to be in a neighborhood that's still alive. In the evening it's better to avoid the area right around Termini.
+To sleep, **Monti or Trastevere** is best, to be in a neighborhood that's still alive. In the evening it's better to avoid the area right around Termini. *My memory: in Rome the area depends on what you're after. Trastevere is chaos, but there's food and life.*
 
 We spent the first evening getting our bearings on foot: in central Rome the distances are shorter than they seem and almost everything is within a two-kilometer radius.
 
@@ -37,12 +37,12 @@ We had dinner at a trattoria in **Testaccio**, not in the center. The four Roman
 
 From Fiumicino the **Leonardo Express** takes you nonstop to Termini in just over half an hour; from there Monti is a walk, Trastevere is reached by tram 8 from Piazza Venezia. After dropping your bags, the first walk is best in the late afternoon, when the light turns warm: from Monti go down to the **Imperial Fora**, climb up to the **Campidoglio** for the terrace behind the Palazzo Senatorio, which looks down on the Forum, and finish at Piazza Venezia. *In Rome the nasoni, the cast-iron fountains, give cool drinking water all day: a water bottle is all you need.* Testaccio is reached by metro, line B to Piramide, or by taxi.
 
-**In practice:** Leonardo Express Fiumicino-Termini about €14, 32 minutes · city public transport ticket valid 100 minutes, you can also pay with a contactless card at the gates · in the Testaccio trattorias it's worth booking, especially at weekends
+**In practice:** Leonardo Express Fiumicino-Termini about €14, 32 minutes · city public transport ticket valid 100 minutes, you can also pay with a contactless card at the gates · in the Testaccio trattorias it's worth booking, especially at weekends · three well-known trattorias in the neighborhood: **Felice a Testaccio** (Via Mastro Giorgio 29, cacio e pepe tossed at the table, online booking only), **Flavio al Velavevodetto** (Via di Monte Testaccio 97, dug into Monte dei Cocci) and **Da Bucatino** (Via Luca della Robbia 84, closed Mondays)
 
 ### Day 2 — Ancient Rome
 We went into the **Colosseum, Roman Forum and Palatine** with the single named ticket, booked weeks earlier, and with the **original ID in our pocket**.
 
-For the afternoon there's **Trajan's Forum** with the Markets, or the **Domus Aurea** for those who managed to book it: you visit with a hard hat inside a permanent restoration site, and that's exactly what makes it impressive.
+In the afternoon we went into the **Domus Aurea**, booked ahead: you visit with a hard hat inside a permanent restoration site, and that's exactly what makes it impressive. If you can't get a slot, there's **Trajan's Forum** with the Markets.
 
 The ticket has a set entry time for the Colosseum, while the Forum and Palatine are more flexible: it's best to take the Colosseum in the first slot, then climb the **Palatine** before the heat, for the Farnese gardens and the view over the Circus Maximus, and go down to the **Roman Forum** around midday. You need at least four hours to do it all without rushing. *In summer there's almost no shade: hat, water and closed shoes, because the paving stones are uneven.* After lunch, in Monti or behind Piazza Venezia, **Trajan's Markets** are a museum in themselves, with multi-story shops still standing and the walk along the Via Biberatica.
 
@@ -69,7 +69,7 @@ San Clemente opens early in the morning and takes about an hour; from there, by 
 ### Day 5 — High-speed train to Florence
 **Rome-Florence in 1h30**, with Santa Maria Novella station a fifteen-minute walk from the Duomo.
 
-We settled in the **Oltrarno**, to be in a neighborhood that's still alive, five minutes from the center.
+We settled in the **Oltrarno**, in San Frediano if I remember right: just across the river, a ten-minute walk from the center, in a neighborhood that's still alive.
 
 We spent the afternoon among the Oltrarno's artisan workshops (restoration, gilding, leatherwork), the part of the city that's disappearing fastest.
 
@@ -95,22 +95,22 @@ In the morning we went to the **Museo dell'Opera del Duomo**, which almost every
 
 For the afternoon there are the **Brancacci Chapel** or the **Medici Chapels**, less crowded and just as important.
 
-For dinner, a trattoria in the Oltrarno or Sant'Ambrogio, with the bistecca: it's a specific cut, three fingers thick, rare, served by the kilo, and you don't order it well done. *My memory: the bistecca is incredible; lampredotto, on the other hand, doesn't do much for me.*
+For dinner, a trattoria in the Oltrarno or Sant'Ambrogio, with the bistecca: it's a specific cut, three fingers thick, rare, served by the kilo, and you don't order it well done. *My memory: the bistecca is incredible. I had it at Trattoria Mario and at Perseus in the center, and at Trattoria Omero in Arcetri, up in the hills. Lampredotto, on the other hand, doesn't do much for me.*
 
 The Museo dell'Opera is included in the dome ticket, so it costs nothing extra: go in the morning, at opening, and stay a couple of hours. The **Brancacci Chapel**, in the Oltrarno, holds Masaccio's frescoes with the Expulsion from Paradise and is visited in small groups, by reservation. The **Medici Chapels**, behind San Lorenzo, have the New Sacristy with Michelangelo's tombs. In the afternoon you can stop by the **Sant'Ambrogio market**, used mainly by Florentines. *The bistecca is paid by weight and a whole cut weighs at least a kilo: order it for two or three.*
 
-**In practice:** Brancacci Chapel (about €15, booking required, closed on Tuesdays) and Medici Chapels (about €11, closed on Mondays) with separate tickets · Sant'Ambrogio market closed on Sundays · for the bistecca the price is per kilo, ask the weight before they cut it
+**In practice:** Brancacci Chapel (about €15, booking required, closed on Tuesdays) and Medici Chapels (about €11, closed on Mondays) with separate tickets · Sant'Ambrogio market closed on Sundays · for the bistecca the price is per kilo, ask the weight before they cut it · Trattoria Mario (Via Rosina 2r) is open for lunch only, Monday to Saturday, no bookings; Perseus (Viale Don Minzoni 10r) and Omero (Via del Pian de' Giullari 47) also in the evening, best booked
 
 ### Day 8 — High-speed train to Venice
 **Florence-Venice in 2h**, with Santa Lucia station **inside** the city.
 
-To sleep, **Cannaregio or Castello** is best, areas that are still lived in. **Sleeping in the center exempts you from the access fee** and above all gives you access to the two windows in which Venice is what you expected: before nine and after seven.
+To sleep, **Cannaregio or Castello** is best, areas that are still lived in. *My memory: in Venice I stayed on the Giudecca.* **Sleeping in the center exempts you from the access fee** and above all gives you access to the two windows in which Venice is what you expected: before nine and after seven.
 
 The first evening we did the round of the **bacari**: cicheti eaten standing at the counter with a little glass of wine, moving from one osteria to another. It costs little and you eat very well, as long as you get off the main routes. *My memory: Venice is beautiful, all of it. Seriously.*
 
 From Santa Lucia you walk straight out onto the Grand Canal, and the simplest thing is to take the vaporetto to the stop nearest your lodging. Big suitcases are a problem: bridges with steps everywhere, no cars, and paid porters. Cannaregio is a quarter of an hour's walk from the station. The afternoon is for getting lost aimlessly, away from the Rialto-San Marco axis, along the **Fondamenta della Misericordia** or toward the **Ghetto**, the oldest in Europe. *The bacaro crawl starts early, around six: many close their kitchens before nine.*
 
-**In practice:** Frecciarossa and Italo Florence-Venice about 2 hours · access fee on calendar days, in spring and summer, around €5-10; if you sleep in the city you register for the exemption · cicchetti usually €2 to €4 each, an ombra of wine a few euros
+**In practice:** Frecciarossa and Italo Florence-Venice about 2 hours · access fee on calendar days, in spring and summer, around €5-10; if you sleep in the city you register for the exemption · cicchetti usually €2 to €4 each, an ombra of wine a few euros · historic bacari behind Rialto, all in San Polo: **Cantina Do Mori** (the oldest, closed Sundays), **All'Arco** (cicheti made to order, mornings and lunch only), **Cantina Do Spade** and **Al Mercà**, on Campo Bella Vienna, where you drink standing up
 
 ### Day 9 — Venice at dawn and the Scuola di San Rocco
 **Get up at dawn**: it's the advice that changes your opinion of this city the most. At seven the calli are empty, you hear the water slapping against the walls, the delivery boats pass, and the **Rialto fish market** has been working since five (closed Sunday and Monday).
@@ -135,7 +135,7 @@ For Torcello take line 12 from the **Fondamente Nove**, which stops at Murano an
 **In practice:** vaporetto single ticket about €9.50, 1, 2, 3 or 7-day passes from about €25 · line 12 Fondamente Nove-Burano about 40 minutes, then line 9 to Torcello · Torcello basilica included in the San Marco ticket if used within six months, bell tower with a separate ticket, a few euros
 
 ### Day 11 — High-speed train to Naples
-We moved to **Naples**; to sleep, the historic center or Chiaia.
+We moved to **Naples**. *My memory: in Naples I've stayed both in the historic center, for the chaos and to be right inside the city, and in Posillipo, for the view and more calm.*
 
 In the afternoon we went to the **National Archaeological Museum**, which should be seen **before** Pompeii and not after: in the nineteenth century almost all the best mosaics, frescoes and bronzes from the Vesuvian sites were brought there, and without that stop Pompeii looks like a field of walls.
 
@@ -174,15 +174,15 @@ Pompeii is reached on the **Circumvesuviana** from Naples, Pompei Scavi stop, in
 - **Wine routes (+4-6 days):** Langhe, Valpolicella or Chianti fit well with this itinerary. There's a dedicated itinerary on the site.
 
 ## Dove abbiamo dormito
-- **Rome:** Monti or Trastevere for the lively neighborhood, Prati for the prices and the metro to the Vatican, Testaccio for eating well.
-- **Florence:** Oltrarno or Sant'Ambrogio. The quadrilateral between the Duomo and the Signoria is very convenient, expensive, and empty of residents in the evening.
-- **Venice:** Cannaregio or Castello. **Sleeping in the center is the choice that counts**: it exempts you from the access fee and gives you the two windows in which the city is what you expected.
-- **Naples:** the historic center to be inside the city, Chiaia for a quieter area, Vomero for the view.
+- **Rome:** the area depends on what you're after. Monti or Trastevere for the lively neighborhood (Trastevere is chaos, but there's food and life), Prati for the prices and the metro to the Vatican, Testaccio for eating well.
+- **Florence:** the Oltrarno, in San Frediano if I remember right, a ten-minute walk from the center just across the river. Otherwise Sant'Ambrogio. The quadrilateral between the Duomo and the Signoria is very convenient, expensive, and empty of residents in the evening.
+- **Venice:** on the Giudecca. Otherwise Cannaregio or Castello. **Sleeping in the center is the choice that counts**: it exempts you from the access fee and gives you the two windows in which the city is what you expected.
+- **Naples:** both the historic center, for the chaos and to be right inside the city, and Posillipo, for the view and more calm. Chiaia is another quiet area, Vomero has the view.
 
 ## Dove abbiamo mangiato
-- **Rome:** the four pastas and the quinto quarto (coda alla vaccinara, tripe, coratella) in a trattoria in Testaccio or Pigneto. Carciofo alla giudia in the Ghetto in season, supplì as a snack.
-- **Florence:** **lampredotto** sandwiches at the stands, the most Florentine thing there is. Ribollita, pappa al pomodoro, chicken liver crostini and the bistecca. Sant'Ambrogio market, not the San Lorenzo one.
-- **Venice:** the **round of bacari** with cicheti at the counter. Sarde in saor, baccalà mantecato, moeche in season. Away from the San Marco-Rialto axes, where the value for money is the worst in Italy.
+- **Rome:** the four pastas and the quinto quarto (coda alla vaccinara, tripe, coratella) in a trattoria in Testaccio or Pigneto. In Testaccio the best known are Felice a Testaccio, Flavio al Velavevodetto and Da Bucatino. Carciofo alla giudia in the Ghetto in season, supplì as a snack.
+- **Florence:** **lampredotto** sandwiches at the stands, the most Florentine thing there is. Ribollita, pappa al pomodoro, chicken liver crostini and the bistecca, which I had at Trattoria Mario (lunch only), at Perseus and at Trattoria Omero in Arcetri. Sant'Ambrogio market, not the San Lorenzo one.
+- **Venice:** the **round of bacari** with cicheti at the counter. Sarde in saor, baccalà mantecato, moeche in season. Away from the San Marco-Rialto axes, where the value for money is the worst in Italy. The historic bacari are in the alleys behind the Rialto market: Cantina Do Mori, All'Arco, Cantina Do Spade, Al Mercà.
 - **Naples:** pizza, ragù that cooks for hours, genovese, hot sfogliatella riccia in the morning and coffee standing up. And the street pizza a portafoglio, two euros. For a touristy-kitsch but fun experience, Nennella.
 
 ## Practical tips / mistakes not to repeat

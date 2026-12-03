@@ -1,7 +1,7 @@
 # Florencia en 3 días (y la versión de 2 que funciona)
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:**
+**Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas
 **Durata:** 3 días, 2 noches, con una versión comprimida de 2 días
 **Compagni di viaggio:** con amigos, por libre, todo a pie
 **Categoria:** Europa · Italia · Firenze · arte · Rinascimento · gastronomia
@@ -59,7 +59,7 @@ Luego **Santo Spirito**, con la fachada desnuda y el interior de Brunelleschi, y
 
 Como alternativa, o además, están el **Palazzo Pitti** y el **Jardín de Bóboli**, enormes, que por sí solos valen una tarde entera: si se eligen, se sacrifica el resto.
 
-Al atardecer se sube a **San Miniato al Monte**, no a la Piazzale Michelangelo. Son cinco minutos más arriba, la iglesia románica es la más bella de Florencia, la vista es la misma y hay una décima parte de gente. **Los monjes cantan las vísperas en gregoriano a última hora de la tarde** (los horarios cambian con la estación, conviene comprobarlos), y asistir en esa iglesia, con la luz que va cayendo, es una de las mejores cosas que se pueden hacer en la ciudad sin pagar nada.
+Al atardecer se sube a **San Miniato al Monte**, no a la Piazzale Michelangelo. Son cinco minutos más arriba, la iglesia románica es la más bella de Florencia, la vista es la misma y hay una décima parte de gente. **Los monjes cantan las vísperas en gregoriano a última hora de la tarde** (los horarios cambian con la estación, conviene comprobarlos), y asistir en esa iglesia, con la luz que va cayendo, es una de las mejores cosas que se pueden hacer en la ciudad sin pagar nada. *Mi recuerdo: yo las vísperas no las hice.*
 
 **En la práctica:** los Uffizi cierran los lunes, entrada entera de unos 25-30 € según taquilla, online y temporada, con franja de tarde más barata · para entrar a la hora reservada conviene presentarse un cuarto de hora antes · Capilla Brancacci solo con reserva (desde julio de 2026 en la web de Firenzecard), las obras terminaron en 2024 · de Ponte Vecchio a San Miniato hay unos 30 minutos a pie cuesta arriba, o los autobuses 12 y 13 · San Miniato entrada libre.
 
@@ -105,13 +105,14 @@ Dos días en Florencia aguantan bien, con una condición: **un solo gran museo, 
 
 ## Dove abbiamo dormito
 - **Dentro del centro histórico** en una estancia corta, aunque se pague más: Florencia es pequeña, y alojarse fuera es perder tiempo en una ciudad donde todo está a diez minutos.
-- **Oltrarno** (Santo Spirito, San Frediano) es la mejor opción para quien quiere estar en el centro pero fuera del flujo turístico: se cruza un puente y el ritmo cambia.
+- **Oltrarno**, donde dormimos nosotros. *Mi recuerdo: a diez minutos a pie del centro, en San Frediano me parece, justo al otro lado del río.* Santo Spirito y San Frediano son la mejor opción para quien quiere estar en el centro pero fuera del flujo turístico: se cruza un puente y el ritmo cambia.
 - **Zona Santa Croce o Sant'Ambrogio** para estar cerca de los mercados y de la Florencia que vive aquí.
 - **Santa Maria Novella** es cómoda para los trenes, y más anónima.
 
 ## Dove abbiamo mangiato
 - **La bistecca alla fiorentina**, poco hecha y al peso, compartida entre dos. Bien hecha deja de ser ese plato. *Mi recuerdo: el lampredotto no me vuelve loco, pero la bistecca es increíble. Y es difícil comer mal.*
-- **Dónde comer la bistecca en el centro, cuatro sugerencias** (direcciones conocidas, no sitios donde estuvimos): **Buca Lapi**, en via del Trebbio 1r, en las bodegas del Palazzo Antinori, abierta desde 1880, por la noche · **Trattoria Mario**, en via Rosina 2r, cerca del Mercato Centrale, solo a mediodía de lunes a sábado · **Trattoria Sostanza**, en via del Porcellana 25r, diminuta, hay que reservar con mucha antelación · **Il Latini**, en via dei Palchetti 6r, recomendado por la Guía Michelin, cerrado los lunes.
+- **Dónde comí la bistecca:** en el centro en la **Trattoria Mario**, en via Rosina 2r, detrás del Mercato Centrale, que abre solo a mediodía de lunes a sábado, sin reserva y con mesas compartidas, y en **Perseus**, en viale Don Giovanni Minzoni 10r, hacia piazza della Libertà, con su mostrador de carnicería. En las colinas, en la **Trattoria Omero**, en via del Pian de' Giullari 47, en Arcetri, abierta a mediodía y por la noche, hay que reservar. *Mi recuerdo: la de las colinas merece mucho la pena.*
+- **Otras direcciones conocidas para la bistecca en el centro** (no sitios donde estuvimos): **Buca Lapi**, en via del Trebbio 1r, en las bodegas del Palazzo Antinori, abierta desde 1880 · **Trattoria Sostanza**, en via del Porcellana 25r, diminuta, hay que reservar con mucha antelación · **Il Latini**, en via dei Palchetti 6r, recomendado por la Guía Michelin, cerrado los lunes.
 - **El lampredotto en el puesto**, la forma más florentina de comer a mediodía.
 - **Ribollita y pappa al pomodoro**, cocina de aprovechamiento del pan duro, mejores de lo que la descripción hace pensar.
 - **La schiacciata** con embutidos, y el **pan sin sal**, que al principio parece que está mal.
@@ -131,7 +132,7 @@ Dos días en Florencia aguantan bien, con una condición: **un solo gran museo, 
 - **No llenar tres días seguidos de museos:** los huecos en el programa son la parte que hace funcionar Florencia.
 
 ## Chiusura personale
-En Florencia es difícil comer mal. El lampredotto no me vuelve loco, pero la bistecca es increíble. Y la regla que me llevo es la del principio: un gran museo al día, no dos, y algún hueco en el programa.
+En Florencia es difícil comer mal. El lampredotto no me vuelve loco, pero la bistecca es increíble: en Mario y en Perseus, en el centro, y en Omero, en las colinas, que merece mucho la pena. Y la regla que me llevo es la del principio: un gran museo al día, no dos, y algún hueco en el programa.
 
 ## Tag
 `#firenze` `#italia` `#rinascimento` `#brunelleschi` `#michelangelo` `#uffizi` `#oltrarno` `#cittadarte`

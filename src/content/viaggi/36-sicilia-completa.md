@@ -94,9 +94,9 @@ Le **saline tra Trapani e Marsala** sono vasche poco profonde separate da argini
 
 In mezzo alla laguna c'è **Mozia**, un'isola piccola e piatta su cui i **Fenici** fondarono una colonia nell'VIII secolo a.C. Ci siamo arrivati con un breve tragitto in barca, e l'isola si gira a piedi in un paio d'ore: ci sono le mura, il **cothon** (un bacino portuale artificiale), il **tofet** e, nel museo, il **Giovinetto di Mozia**, una statua greca in marmo di un giovane con una tunica plissettata aderente, di una qualità che in Sicilia occidentale non ci si aspetta. C'è anche, sotto pochi centimetri d'acqua, una **strada sommersa** che collegava l'isola alla terraferma e su cui in certe condizioni si può ancora camminare.
 
-Il pomeriggio siamo andati a **Marsala**, che dà il nome al vino. Fu un mercante inglese, alla fine del Settecento, a capire che il vino locale fortificato reggeva i viaggi per mare, e da lì è nata un'industria. **Le cantine storiche si visitano su appuntamento.** A Marsala sbarcarono anche **i Mille di Garibaldi**, nel 1860.
+Il pomeriggio siamo andati a **Marsala**, che dà il nome al vino. Fu un mercante inglese, alla fine del Settecento, a capire che il vino locale fortificato reggeva i viaggi per mare, e da lì è nata un'industria. **Le cantine storiche si visitano su appuntamento.** *Il mio ricordo: tra le cantine siciliane, Donnafugata mi è piaciuta tantissimo.* A Marsala ha le cantine storiche di famiglia, in via Sebastiano Lipari 18, aperte tutto l'anno dal lunedì al sabato e solo su prenotazione sul sito visit.donnafugata.it. A Marsala sbarcarono anche **i Mille di Garibaldi**, nel 1860.
 
-**In pratica:** saline al tramonto · barca per Mozia dall'imbarcadero sullo Stagnone, pochi minuti, con biglietto del museo a parte · un paio d'ore per l'isola · cantine di Marsala solo su appuntamento.
+**In pratica:** saline al tramonto · barca per Mozia dall'imbarcadero sullo Stagnone, pochi minuti, con biglietto del museo a parte · un paio d'ore per l'isola · cantine di Marsala solo su appuntamento · Donnafugata a Marsala: visite alle 11, alle 13 e alle 16:30, degustazione base 35 € a persona per un'ora.
 
 ### Giorno 7 — Lo Zingaro, Scopello e San Vito Lo Capo
 Giornata di costa e di cammino.
@@ -187,7 +187,7 @@ Ci siamo spostati verso il vulcano, per la giornata per cui si viene a est.
 
 **Strati veri:** si parte da Catania con venticinque gradi e a tremila metri ce ne possono essere cinque, con vento forte.
 
-Nel pomeriggio ci sono i **crateri Silvestri** a quota bassa, gratuiti e raggiungibili in auto, oppure una **cantina dell'Etna su appuntamento**. Le viti qui sono spesso **a piede franco**, perché sul suolo lavico la **fillossera** non è mai arrivata, e ci sono ceppi di oltre cento anni. In vent'anni l'Etna è diventato uno dei territori vinicoli più interessanti d'Europa, e in cantina si capisce il perché.
+Nel pomeriggio ci sono i **crateri Silvestri** a quota bassa, gratuiti e raggiungibili in auto, oppure una **cantina dell'Etna su appuntamento**. Le viti qui sono spesso **a piede franco**, perché sul suolo lavico la **fillossera** non è mai arrivata, e ci sono ceppi di oltre cento anni. In vent'anni l'Etna è diventato uno dei territori vinicoli più interessanti d'Europa, e in cantina si capisce il perché. Anche qui c'è una tenuta di Donnafugata, in **contrada Statella a Randazzo**, aperta tutto l'anno tranne il lunedì, su prenotazione.
 
 **In pratica:** bollettino INGV la sera prima · funivia dal Rifugio Sapienza, poi fuoristrada e guida, da prenotare · scarpe da trekking, giacca a vento, strati · crateri Silvestri gratuiti · cantine dell'Etna solo su appuntamento.
 
@@ -248,7 +248,7 @@ Ultima granita con la brioche, ultimi acquisti (**pistacchio di Bronte**, ciocco
 - **A sud:** il cioccolato di Modica, il pesce di Vendicari, la cucina iblea.
 - **A est:** pasta alla Norma a Catania, ricci a Siracusa, il pesce spada.
 - **Ovunque:** cannoli **riempiti al momento**, cassata, granita con la brioche col tuppo a colazione, e il pistacchio di Bronte.
-- **Da bere:** Etna Rosso e Bianco, Nero d'Avola, Cerasuolo di Vittoria, Grillo, Marsala, e il Passito come dolce.
+- **Da bere:** Etna Rosso e Bianco, Nero d'Avola, Cerasuolo di Vittoria, Grillo, Marsala, e il Passito come dolce. E i vini di **Donnafugata**, la cantina che mi è piaciuta tantissimo.
 - **Regola generale:** in Sicilia si mangia male soprattutto nei posti con la vista. Nei paesi dell'interno e nelle trattorie di quartiere il livello medio è molto alto e i prezzi sono bassi.
 
 ## Consigli pratici / errori da non ripetere
@@ -270,7 +270,7 @@ La Sicilia intera si fa, ma solo se le dai il tempo che chiede: un anello da Pal
 ## Nota su questa bozza
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. **L'accesso alla zona sommitale dell'Etna dipende dall'attività del vulcano e può essere interdetto senza preavviso**; **lo stato di accesso della Scala dei Turchi è cambiato più volte**; gli orari e il percorso della Cappella Palatina variano con le attività dell'Assemblea Regionale. Vanno riverificati.
 
-**Cosa manca ancora:** anno e date, alloggi e prezzi, se l'Etna è stato salito fino in cima e in quali condizioni, quali cantine sono state visitate, se si è arrivati a Mozia e alle Cave di Cusa, aneddoti veri al posto delle bozze.
+**Cosa manca ancora:** anno e date, alloggi e prezzi, se l'Etna è stato salito fino in cima e in quali condizioni, quale tenuta di Donnafugata è stata visitata, se si è arrivati a Mozia e alle Cave di Cusa, aneddoti veri al posto delle bozze.
 
 ## Foto/media
 - [ ] foto del soffitto a muqarnas della Cappella Palatina

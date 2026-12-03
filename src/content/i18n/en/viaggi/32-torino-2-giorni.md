@@ -1,7 +1,7 @@
 # Turin in 2 Days: Egypt, the Mole and the Arcades
 
 **Stato bozza:** 🟡 work in progress (itinerary and practical information verified; the first-person passages are written as a draft to reread and personalize)
-**Periodo del viaggio:**
+**Periodo del viaggio:** several times over the years, no precise dates
 **Durata:** 2 days, 1 night (extendable to 3 with the Venaria or the Langhe)
 **Compagni di viaggio:** with friends, independent, on foot and by metro
 **Categoria:** Europa · Italia · Torino · musei · architettura · gastronomia
@@ -54,7 +54,7 @@ Then **the panoramic elevator**: a **glass cabin that rises through the void of 
 
 Afternoon, two possibilities.
 
-**Option A: the river and the hill.** You go down to the **Po**, cross at **Piazza Vittorio Veneto** (one of the largest arcaded squares in Europe) and climb to **Monte dei Cappuccini**, ten minutes on foot, from which you get **the classic view of Turin with the Mole and the Alps behind**. Then the **Valentino Park** along the river, with the **Medieval Village**, a nineteenth-century reconstruction made with the rigor of a philological study: an openly declared and very pleasant fake. Anyone with time left takes the **rack funicular** to **Superga**: Juvarra's basilica on the hill, with the **Savoy royal tombs** in the crypt and, at the back, the **Grande Torino memorial**, at the exact spot where the plane carrying the team home crashed into the embankment in 1949. It's still a place of pilgrimage today.
+**Option A: the river and the hill.** You go down to the **Po**, cross at **Piazza Vittorio Veneto** (one of the largest arcaded squares in Europe) and climb to **Monte dei Cappuccini**, ten minutes on foot, from which you get **the classic view of Turin with the Mole and the Alps behind**. Then the **Valentino Park** along the river, with the **Medieval Village**, a nineteenth-century reconstruction made with the rigor of a philological study: an openly declared and very pleasant fake. Anyone with time left takes the **rack funicular** to **Superga**: Juvarra's basilica on the hill, with the **Savoy royal tombs** in the crypt and, at the back, the **Grande Torino memorial**, at the exact spot where the plane carrying the team home crashed into the embankment in 1949. It's still a place of pilgrimage today. *My memory: I went up both the Mole and Superga.*
 
 **Option B: industrial twentieth century.** The **National Automobile Museum** tells the story of the car as social history and not as a gallery of models, and is among the best in the world of its kind. Then the **Lingotto**: the former factory with **the test track on the roof**, where newly assembled cars came off the line and went up to circle at altitude, and the **Pinacoteca Agnelli** in the structure suspended on the roof: a small, very high-quality collection, with the track running around it that you can walk.
 
@@ -113,7 +113,7 @@ We closed the last evening with a proper Turin aperitivo and a Piedmontese dinne
 - **Check the dates of expositions and closures** of the Royal Museums, which have their own calendars.
 
 ## Chiusura personale
-Two days in Turin: the first at the Egyptian Museum, with a bicerin in a historic café and the Quadrilatero Romano in the late afternoon; the second at the Mole, then the river and the hill.
+Two days in Turin: the first at the Egyptian Museum, with a bicerin in a historic café and the Quadrilatero Romano in the late afternoon; the second at the top of the Mole, then the river and the hill up to Superga.
 
 ## Tag
 `#torino` `#italia` `#museoegizio` `#mole` `#piemonte` `#barocco` `#langhe` `#cittadarte`

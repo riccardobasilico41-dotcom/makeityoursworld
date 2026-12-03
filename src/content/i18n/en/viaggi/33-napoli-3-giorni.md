@@ -1,7 +1,7 @@
 # Naples in 3 Days, with Pompeii and Herculaneum
 
 **Stato bozza:** 🟡 in progress (itinerary and practical information verified; the first-person passages are written as a draft to be reread and personalized)
-**Periodo del viaggio:**
+**Periodo del viaggio:** several times over the years, no precise dates
 **Durata:** 3 days, 2 nights — with the archaeology day outside the city
 **Compagni di viaggio:** with friends, independent, all on foot, metro and local trains
 **Categoria:** Europa · Italia · Napoli · archeologia · arte · gastronomia
@@ -95,7 +95,9 @@ Then we returned to Naples for the last evening in the city.
 - **Paestum (+1 day):** three Doric temples from the fifth century BC among the best preserved in the world, with the museum and the **Tomb of the Diver**.
 
 ## Dove abbiamo dormito
+- *My memory: in Naples I've stayed both in the historic center, for the chaos and to be right inside the city, and in Posillipo, for the view and more calm.*
 - **Historic center (decumani)** to be inside the real city, with the noise that follows: in Naples night noise is the rule.
+- **Posillipo** for the view over the gulf and more calm, on the hill west of Mergellina.
 - **Chiaia** for the most elegant and quiet area, near the waterfront.
 - **Vomero** for the quiet, the air and the better prices, with funiculars that go down to the center in a few minutes.
 - **Central Station area**: it costs less and is convenient for the excavations, but it's the least pleasant part of the city, especially in the evening.

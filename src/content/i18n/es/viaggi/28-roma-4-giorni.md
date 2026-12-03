@@ -1,7 +1,7 @@
 # Roma en 4 días (y cómo hacerla en 2 sin estropearla)
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:**
+**Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas
 **Durata:** 4 días, 3 noches, con una versión comprimida de 2 días
 **Compagni di viaggio:** con amigos, por libre, todo a pie y en metro
 **Categoria:** Europa · Italia · Roma · archeologia · arte · gastronomia
@@ -60,7 +60,7 @@ Luego las **Estancias de Rafael**, con la Escuela de Atenas, y por último la **
 
 A la salida entramos en la **Basílica de San Pedro**. Dentro cuenta la escala: las letras del friso en la base de la cúpula miden casi dos metros y desde el suelo parecen normales, y todo está construido para conseguir ese efecto. La **Piedad** de Miguel Ángel está enseguida a la derecha, **detrás de un cristal** desde 1972.
 
-Si las piernas aguantan, está la **cúpula**: ascensor hasta la terraza y luego **la subida final a pie por una escalera que se estrecha y se inclina** siguiendo la curva de la cúpula. No es una forma de hablar: al final se camina torcido. Arriba está la mejor vista sobre Roma y sobre los Jardines Vaticanos, que de otro modo no se ven.
+Después subimos a la **cúpula**: ascensor hasta la terraza y luego **la subida final a pie por una escalera que se estrecha y se inclina** siguiendo la curva de la cúpula. No es una forma de hablar: al final se camina torcido. Arriba está la mejor vista sobre Roma y sobre los Jardines Vaticanos, que de otro modo no se ven.
 
 Para la noche, **Prati**, que está ahí al lado y es un barrio de verdad, o bien **Trastevere**, al otro lado del río.
 
@@ -86,9 +86,11 @@ Es la jornada que separa a quien ha visto Roma de quien ha visto sus monumentos,
 
 **Opción B: Ostia Antica.** Con media hora de tren se llega a **una ciudad romana entera**, con calles, termas, insulae de varios pisos, el cuartel de los bomberos y el teatro. Quien ha visto Pompeya encuentra Ostia menos dramática pero **mucho más transitable y casi vacía**. Es la mejor forma de entender cómo era una ciudad romana media.
 
-**Opción C: Testaccio, Aventino, Domus Aurea.** **Testaccio** con el mercado y la tradición del **quinto quarto**, el **Cementerio Acatólico** con las tumbas de Keats y Shelley y el **Monte Testaccio**, una colina artificial hecha de **cincuenta millones de ánforas de aceite rotas** acumuladas a lo largo de tres siglos: el vertedero de la Roma antigua, convertido en relieve. Luego el **Aventino** con el **Jardín de los Naranjos** y el famoso **ojo de la cerradura del Priorato de los Caballeros de Malta**, por el que se enmarca la cúpula de San Pedro al fondo de una avenida de setos. Si se ha conseguido reservar, la **Domus Aurea** cierra la jornada: es la villa de Nerón, se visita con casco en una obra de restauración permanente y tiene una reconstrucción en realidad virtual de la sala octogonal.
+**Opción C: Testaccio, Aventino, Domus Aurea.** **Testaccio** con el mercado y la tradición del **quinto quarto**, el **Cementerio Acatólico** con las tumbas de Keats y Shelley y el **Monte Testaccio**, una colina artificial hecha de **cincuenta millones de ánforas de aceite rotas** acumuladas a lo largo de tres siglos: el vertedero de la Roma antigua, convertido en relieve. Luego el **Aventino** con el **Jardín de los Naranjos** y el famoso **ojo de la cerradura del Priorato de los Caballeros de Malta**, por el que se enmarca la cúpula de San Pedro al fondo de una avenida de setos. Si se ha conseguido reservar, la **Domus Aurea** cierra la jornada. *Mi recuerdo: en la Domus Aurea entré.* Es la villa de Nerón, se visita con casco en una obra de restauración permanente y tiene una reconstrucción en realidad virtual de la sala octogonal.
 
 Noche en **Trastevere**, pero por las calles laterales, no por la central.
+
+Quien se quede en Testaccio a cenar tiene tres trattorias conocidas a pocos pasos del Monte Testaccio: **Felice a Testaccio**, en via Mastro Giorgio 29, con la cacio e pepe mantecada en la mesa y reserva solo online; **Flavio al Velavevodetto**, en via di Monte Testaccio 97, excavada en la colina de ánforas; **Da Bucatino**, en via Luca della Robbia 84, cerrada los lunes.
 
 **En la práctica:** a la Via Appia Antica se llega con el autobús 118, y las bicis se alquilan en los puntos de información del Parque · cada catacumba cierra un día distinto de la semana: elegirlas según el calendario · Ostia Antica con el tren Roma-Lido desde la estación de Porta San Paolo, junto al metro Piramide, con billete urbano · excavaciones de Ostia cerradas los lunes · Domus Aurea solo con reserva y en días limitados.
 
@@ -127,6 +129,7 @@ Dos días en Roma funcionan solo si se acepta una regla: **se renuncia al Vatica
 
 ## Dove abbiamo dormito
 - **Monti** es la mejor opción para quien quiere estar en el centro sin estar en el escaparate: está a pie de los Foros y sigue siendo un rione habitado.
+- **La zona depende de lo que busques.** *Mi recuerdo: el Trastevere es un caos, pero hay comida y vida.*
 - **Trastevere** es bellísimo y ruidoso, y por la noche las calles centrales son una verbena.
 - **Prati** es cómodo para el Vaticano, ordenado y más tranquilo, con precios algo más humanos.
 - **Zona Termini** cuesta menos y es comodísima para los trenes, pero es la parte menos agradable del centro.
@@ -140,6 +143,7 @@ Dos días en Roma funcionan solo si se acepta una regla: **se renuncia al Vatica
 - **El maritozzo con nata** en el desayuno, al menos una vez.
 - **Para beber:** los blancos de los Castelli y el Cesanese, el tinto laziale que casi nadie conoce.
 - **La Gattabuia**, en el Trastevere, en una antigua taberna que en su día fue una cárcel. *Mi recuerdo: a mí me gusta La Gattabuia, que es una antigua cárcel. Pero hay muchos sitios, en muchas zonas distintas, donde se come bien.*
+- **Otras osterie conocidas, en zonas distintas** (sugerencias, no sitios del viaje): **Armando al Pantheon**, en salita de' Crescenzi 31, trattoria familiar desde 1961, cerrada el sábado y el domingo por la noche, reserva solo online · **Da Enzo al 29**, en via dei Vascellari 29, en el Trastevere, pequeña y sin reservas, así que con cola · **Roscioli Salumeria con Cucina**, en via dei Giubbonari 21, cerca de Campo de' Fiori, por la carbonara y los embutidos, hay que reservar · **Da Cesare al Casaletto**, en via del Casaletto 45, en Monteverde, al final del tranvía 8, por los fritos y los gnocchi, cerrada los miércoles · en Testaccio **Felice**, **Flavio al Velavevodetto** y **Da Bucatino**.
 - **Regla general:** alejarse **tres manzanas** de los monumentos principales cambia la calidad y reduce a la mitad la cuenta. Los restaurantes con el menú en inglés, las fotos de los platos expuestas y el captador en la puerta no son por fuerza malos, pero seguro que son turísticos y con precios inflados. *Mi recuerdo: los que tienen menú en inglés o captador suelen ser «meh». La idea es moverse un poco fuera del centro para comer más auténtico.*
 
 ## Consejos prácticos / errores que no hay que repetir

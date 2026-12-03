@@ -20,7 +20,7 @@ export const guidaRoma4Giorni: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Roma l\'ho girata con amici, in autonomia, tutto a piedi e in metro. Quattro giorni, uno per quadrante: la città antica, il Vaticano, il centro barocco con la Galleria Borghese e un ultimo giorno a scelta tra Appia Antica, Ostia Antica e Testaccio.',
+    'A Roma sono tornato più volte, negli anni. Questo giro l\'ho fatto con amici, in autonomia, tutto a piedi e in metro. Quattro giorni, uno per quadrante: la città antica, il Vaticano, il centro barocco con la Galleria Borghese e un ultimo giorno a scelta tra Appia Antica, Ostia Antica e Testaccio.',
     'La cosa che decide il viaggio si fa a casa, un mese prima: Galleria Borghese e le aree speciali del Colosseo non si recuperano il giorno stesso. In questa guida ci sono i link ufficiali, quando aprono le vendite, i prezzi e i giorni di chiusura di ogni posto, così il programma si incastra prima di partire.',
     'Prezzi e orari li ho ricontrollati a novembre 2026 sui siti ufficiali, elencati in fondo. A Roma cambiano spesso, soprattutto al Colosseo e alla Fontana di Trevi: prima di pagare guarda sempre la pagina ufficiale.',
   ],
@@ -79,7 +79,7 @@ export const guidaRoma4Giorni: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Monti, il rione dietro i Fori: a piedi dal Colosseo e ancora abitato. Il nome della struttura non è annotato nei miei appunti.',
+      dormire: 'La zona cambia secondo cosa cerchi. Monti, il rione dietro i Fori, è a piedi dal Colosseo e ancora abitato; Trastevere è casino, ma ci sono cibo e vita; Prati è più tranquillo e vicino al Vaticano.',
       costiNoti: ['Colosseo, biglietto base: 18 €', 'Full Experience con arena e sotterranei: 24 €', 'Scavi di San Clemente: 10 €'],
       nota: 'Il biglietto Full Experience vale 2 giorni consecutivi: se la fascia dei sotterranei è tardi, il Foro e il Palatino si possono spostare al giorno dopo. Al Colosseo l\'audioguida ufficiale è l\'app gratuita MyColosseum.',
     },
@@ -88,7 +88,7 @@ export const guidaRoma4Giorni: Guida = {
       titolo: 'Vaticano: Musei, Sistina, San Pietro',
       paginaSito: '/destinazioni/italia/roma',
       racconto:
-        'Siamo entrati ai Musei Vaticani con la prenotazione, il più presto possibile. Il percorso è a senso unico e lungo: il Pio-Clementino con il Laocoonte, la Galleria delle Carte Geografiche (quella che molti ricordano più della Sistina), le Stanze di Raffaello e infine la Cappella Sistina. Lì conviene sedersi sulle panche laterali e guardare prima la volta, poi il Giudizio. All\'uscita, la Basilica di San Pietro con la Pietà dietro il vetro e, se le gambe reggono, la cupola. La sera a Prati o a Trastevere.',
+        'Siamo entrati ai Musei Vaticani con la prenotazione, il più presto possibile. Il percorso è a senso unico e lungo: il Pio-Clementino con il Laocoonte, la Galleria delle Carte Geografiche (quella che molti ricordano più della Sistina), le Stanze di Raffaello e infine la Cappella Sistina. Lì conviene sedersi sulle panche laterali e guardare prima la volta, poi il Giudizio. All\'uscita, la Basilica di San Pietro con la Pietà dietro il vetro, e poi su fino in cima alla cupola. La sera a Prati o a Trastevere.',
       tratte: [],
       senzaStrada: 'Metro A fino a Ottaviano o Cipro, poi a piedi. Tra l\'uscita dei Musei e San Pietro si cammina.',
       luoghi: [
@@ -183,7 +183,10 @@ export const guidaRoma4Giorni: Guida = {
           fonti: ['osm'],
         },
       ],
-      mangiare: [],
+      mangiare: [
+        { nome: 'Armando al Pantheon', cosa: 'Trattoria romana di famiglia dal 1961, a due passi dal Pantheon. Consiglio, non un posto del viaggio', indirizzo: 'Salita de\' Crescenzi 31', web: 'armandoalpantheon.it', stato: 'non-provato', avviso: 'Pranzo tutti i giorni; la sera solo dal lunedì al venerdì. Prenotazione solo online.', fonti: ['armando'] },
+        { nome: 'Roscioli Salumeria con Cucina', cosa: 'Carbonara, salumi, formaggi e una carta dei vini lunga, vicino a Campo de\' Fiori. Consiglio, non un posto del viaggio', indirizzo: 'Via dei Giubbonari 21', telefono: '+39 06 687 5287', web: 'salumeriaroscioli.com', stato: 'non-provato', avviso: 'Da prenotare.', fonti: ['roscioli'] },
+      ],
       dormire: 'Stesso alloggio. Nel Ghetto, la sera, i carciofi alla giudia sono di stagione più o meno da febbraio ad aprile.',
       costiNoti: ['Galleria Borghese: 16 € + 2 € di prenotazione', 'Pantheon: 7 €', 'Fontana di Trevi, area della vasca: 2 €'],
       nota: 'La Borghese chiude il lunedì: se il terzo giorno cade di lunedì, scambialo con il quarto.',
@@ -193,7 +196,7 @@ export const guidaRoma4Giorni: Guida = {
       titolo: 'La Roma che non finisce sulle cartoline',
       paginaSito: '/esperienze/italia/appia-antica',
       racconto:
-        'L\'ultimo giorno ha tre versioni, tutte piene. A: l\'Appia Antica in bici o a piedi sul basolato romano, con il Mausoleo di Cecilia Metella, il Circo di Massenzio e sotto le catacombe. B: Ostia Antica, mezz\'ora di treno per una città romana intera e quasi vuota. C: Testaccio con il mercato e il Monte dei Cocci, il Cimitero Acattolico, l\'Aventino con il Giardino degli Aranci e il buco della serratura dei Cavalieri di Malta, e la Domus Aurea se si è riusciti a prenotarla. La sera a Trastevere, nelle vie laterali.',
+        'L\'ultimo giorno ha tre versioni, tutte piene. A: l\'Appia Antica in bici o a piedi sul basolato romano, con il Mausoleo di Cecilia Metella, il Circo di Massenzio e sotto le catacombe. B: Ostia Antica, mezz\'ora di treno per una città romana intera e quasi vuota. C: Testaccio con il mercato e il Monte dei Cocci, il Cimitero Acattolico, l\'Aventino con il Giardino degli Aranci e il buco della serratura dei Cavalieri di Malta, e la Domus Aurea, dove io sono entrato, se si è riusciti a prenotarla. La sera a Trastevere, nelle vie laterali.',
       tratte: [
         { da: 'Colosseo', a: 'Mausoleo di Cecilia Metella (opzione A)', km: 6, minuti: 11 },
         { da: 'Colosseo', a: 'Scavi di Ostia Antica (opzione B)', km: 24, minuti: 30 },
@@ -255,7 +258,12 @@ export const guidaRoma4Giorni: Guida = {
           fonti: ['osm'],
         },
       ],
-      mangiare: [],
+      mangiare: [
+        { nome: 'Felice a Testaccio', cosa: 'Opzione C: trattoria dal 1936, cacio e pepe mantecata al tavolo. Consiglio, non un posto del viaggio', indirizzo: 'Via Mastro Giorgio 29, Testaccio', web: 'feliceatestaccio.com', stato: 'non-provato', avviso: 'Prenotazione solo online, tutti i giorni 12:30-15:30 e 19:00-23:30.', fonti: ['felice'] },
+        { nome: 'Flavio al Velavevodetto', cosa: 'Opzione C: trattoria scavata nel Monte dei Cocci. Consiglio, non un posto del viaggio', indirizzo: 'Via di Monte Testaccio 97, Testaccio', telefono: '+39 06 574 4194', stato: 'non-provato', fonti: ['flavio'] },
+        { nome: 'Da Bucatino', cosa: 'Opzione C: trattoria di quartiere, bucatini all\'amatriciana. Consiglio, non un posto del viaggio', indirizzo: 'Via Luca della Robbia 84, Testaccio', telefono: '+39 06 574 6886', stato: 'non-provato', avviso: 'Chiusa il lunedì.', fonti: ['bucatino'] },
+        { nome: 'Da Enzo al 29', cosa: 'La sera a Trastevere: trattoria piccola, carbonara e carciofi. Consiglio, non un posto del viaggio', indirizzo: 'Via dei Vascellari 29, Trastevere', web: 'daenzoal29.com', stato: 'non-provato', avviso: 'Niente prenotazioni: si fa la coda. Domenica chiusa.', fonti: ['enzo'] },
+      ],
       dormire: 'Ultima notte nello stesso alloggio, oppure rientro.',
       costiNoti: ['Cecilia Metella: 8 €', 'San Callisto: 10 €', 'Ostia Antica: 18 €', 'Domus Aurea con realtà virtuale: 26 €'],
       nota: 'Le tre opzioni hanno chiusure diverse: Ostia il lunedì, Cecilia Metella il lunedì, San Callisto il mercoledì, la Domus Aurea apre solo venerdì, sabato e domenica. Scegli l\'opzione in base al giorno della settimana.',
@@ -504,7 +512,7 @@ export const guidaRoma4Giorni: Guida = {
     'Importi del contributo di soggiorno di Roma',
     'Centralini del pronto soccorso di Santo Spirito e Policlinico Umberto I; esistenza di una guardia medica turistica a Roma',
     'Tempo del treno Roma-Lido fino a Ostia Antica e bus da Ciampino',
-    'Nomi degli alloggi e dei locali: l\'articolo non li riporta',
+    'Nomi degli alloggi: l\'articolo non li riporta. Le trattorie in elenco sono consigli, non posti del viaggio',
   ],
   fonti: [
     { id: 'colosseo-orari', titolo: 'Parco archeologico del Colosseo, orari e biglietti', url: 'https://colosseo.it/orari-e-biglietti/' },
@@ -538,6 +546,12 @@ export const guidaRoma4Giorni: Guida = {
     { id: 'umberto', titolo: 'Policlinico Umberto I (indirizzo; 112 per la Regione Lazio)', url: 'https://www.policlinicoumberto1.it/' },
     { id: 'sangiovanni', titolo: 'Azienda ospedaliera San Giovanni Addolorata', url: 'https://www.hsangiovanni.roma.it/' },
     { id: 'aslroma1', titolo: 'ASL Roma 1, ospedali', url: 'https://www.aslroma1.it/ospedali' },
+    { id: 'felice', titolo: 'Felice a Testaccio, sito ufficiale', url: 'https://www.feliceatestaccio.com/' },
+    { id: 'flavio', titolo: 'Gambero Rosso, Flavio al Velavevodetto', url: 'https://www.gamberorosso.it/luoghi/locali/trattoria/flavio-al-velavevodetto/' },
+    { id: 'bucatino', titolo: 'Restaurant Guru, Da Bucatino', url: 'https://restaurantguru.com/Da-Bucatino-Rome' },
+    { id: 'enzo', titolo: 'Da Enzo al 29, sito ufficiale', url: 'https://www.daenzoal29.com/' },
+    { id: 'armando', titolo: 'Armando al Pantheon, sito ufficiale', url: 'https://www.armandoalpantheon.it/' },
+    { id: 'roscioli', titolo: 'Roscioli Salumeria con Cucina, sito ufficiale', url: 'https://www.salumeriaroscioli.com/' },
     { id: 'osm', titolo: 'OpenStreetMap / Nominatim (coordinate)', url: 'https://nominatim.openstreetmap.org' },
     { id: 'osrm', titolo: 'OSRM su dati OpenStreetMap (distanze e tempi, traffico libero)', url: 'https://router.project-osrm.org' },
   ],

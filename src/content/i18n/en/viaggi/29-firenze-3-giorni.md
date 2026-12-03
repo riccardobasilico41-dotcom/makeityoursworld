@@ -1,7 +1,7 @@
 # Florence in 3 Days (and the 2-Day Version That Holds Up)
 
 **Stato bozza:** 🟡 in progress (itinerary and practical information verified; the first-person passages are written as a draft to be reread and personalized)
-**Periodo del viaggio:**
+**Periodo del viaggio:** several times over the years, no precise dates
 **Durata:** 3 days, 2 nights, with a compressed 2-day version
 **Compagni di viaggio:** with friends, independent, everything on foot
 **Categoria:** Europa · Italia · Firenze · arte · Rinascimento · gastronomia
@@ -59,7 +59,7 @@ Then **Santo Spirito**, with its bare facade and Brunelleschi's interior, and th
 
 Alternatively, or in addition, there are **Palazzo Pitti** and the **Boboli Gardens**, enormous, each worth a whole afternoon on its own: if you choose them, the rest goes.
 
-At sunset you climb to **San Miniato al Monte**, not to Piazzale Michelangelo. It's five minutes higher up, the Romanesque church is the most beautiful in Florence, the view is the same and there's a tenth of the crowd. **The monks sing vespers in Gregorian chant in the late afternoon** (times change with the season, so it's worth checking them), and attending in that church, with the light fading, is one of the best things you can do in the city without paying anything.
+At sunset you climb to **San Miniato al Monte**, not to Piazzale Michelangelo. It's five minutes higher up, the Romanesque church is the most beautiful in Florence, the view is the same and there's a tenth of the crowd. **The monks sing vespers in Gregorian chant in the late afternoon** (times change with the season, so it's worth checking them), and attending in that church, with the light fading, is one of the best things you can do in the city without paying anything. *My memory: I didn't go to the vespers myself.*
 
 **In practice:** the Uffizi is closed on Mondays, full ticket around €25-30 depending on desk, online and season, with a cheaper afternoon slot · to get in at your booked time, show up a quarter of an hour early · Brancacci Chapel by reservation only (since July 2026 on the Firenzecard website), the works ended in 2024 · from Ponte Vecchio to San Miniato it's about 30 minutes uphill on foot, or bus 12 or 13 · San Miniato free.
 
@@ -105,13 +105,14 @@ Two days in Florence hold up well, on one condition: **only one big museum, not 
 
 ## Dove abbiamo dormito
 - **Inside the historic center** for a short stay, even if you pay more: Florence is small, and staying outside means losing time in a city where everything is ten minutes away.
-- **Oltrarno** (Santo Spirito, San Frediano) is the best choice for those who want to be in the center but outside the tourist flow: you cross a bridge and the pace changes.
+- **Oltrarno**, where we stayed. *My memory: a ten-minute walk from the center, in San Frediano I think, just across the river.* Santo Spirito and San Frediano are the best choice for those who want to be in the center but outside the tourist flow: you cross a bridge and the pace changes.
 - **The Santa Croce or Sant'Ambrogio area** to be close to the markets and the Florence that lives there.
 - **Santa Maria Novella** is convenient for trains, and more anonymous.
 
 ## Dove abbiamo mangiato
 - **The bistecca alla fiorentina**, rare and by weight, split between two. Well done, it's no longer that dish. *My memory: lampredotto doesn't do much for me, but the bistecca is incredible. And it's hard to eat badly.*
-- **Where to eat bistecca in the center, four suggestions** (well-known addresses, not places we went): **Buca Lapi**, Via del Trebbio 1r, in the cellars of Palazzo Antinori, open since 1880, evenings · **Trattoria Mario**, Via Rosina 2r near the Mercato Centrale, lunch only, Monday to Saturday · **Trattoria Sostanza**, Via del Porcellana 25r, tiny, book well ahead · **Il Latini**, Via dei Palchetti 6r, listed in the Michelin Guide, closed Mondays.
+- **Where I ate bistecca:** in the center at **Trattoria Mario**, Via Rosina 2r behind the Mercato Centrale, open for lunch only Monday to Saturday, no bookings and shared tables, and at **Perseus**, Viale Don Giovanni Minzoni 10r toward Piazza della Libertà, with its butcher's counter. Up in the hills at **Trattoria Omero**, Via del Pian de' Giullari 47 in Arcetri, open for lunch and dinner, book ahead. *My memory: the one in the hills is really worth it.*
+- **Other well-known addresses for bistecca in the center** (not places we went): **Buca Lapi**, Via del Trebbio 1r, in the cellars of Palazzo Antinori, open since 1880 · **Trattoria Sostanza**, Via del Porcellana 25r, tiny, book well ahead · **Il Latini**, Via dei Palchetti 6r, listed in the Michelin Guide, closed Mondays.
 - **Lampredotto at the stand**, the most Florentine way to have lunch.
 - **Ribollita and pappa al pomodoro**, leftover-bread cooking, better than the description lets on.
 - **Schiacciata** with cured meats, and the **unsalted bread**, which at first seems wrong.
@@ -131,7 +132,7 @@ Two days in Florence hold up well, on one condition: **only one big museum, not 
 - **Don't fill three consecutive days with museums:** the gaps in the schedule are the part that makes Florence work.
 
 ## Chiusura personale
-In Florence it's hard to eat badly. Lampredotto doesn't drive me crazy, but the bistecca is incredible. And the rule I take away is the one from the start: one big museum a day, not two, and a few gaps in the schedule.
+In Florence it's hard to eat badly. Lampredotto doesn't drive me crazy, but the bistecca is incredible: at Mario and Perseus in the center, and at Omero, up in the hills, which is really worth it. And the rule I take away is the one from the start: one big museum a day, not two, and a few gaps in the schedule.
 
 ## Tag
 `#firenze` `#italia` `#rinascimento` `#brunelleschi` `#michelangelo` `#uffizi` `#oltrarno` `#cittadarte`

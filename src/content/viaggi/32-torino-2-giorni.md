@@ -1,7 +1,7 @@
 # Torino in 2 giorni: l'Egitto, la Mole e i portici
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare)
-**Periodo del viaggio:**
+**Periodo del viaggio:** più volte negli anni, senza date precise
 **Durata:** 2 giorni, 1 notte (estendibile a 3 con la Venaria o le Langhe)
 **Compagni di viaggio:** con amici, in autonomia, a piedi e in metro
 **Categoria:** Europa · Italia · Torino · musei · architettura · gastronomia
@@ -54,7 +54,7 @@ Poi **l'ascensore panoramico**: una **cabina di vetro che sale nel vuoto dell'au
 
 Pomeriggio, due possibilità.
 
-**Opzione A: il fiume e la collina.** Si scende al **Po**, si attraversa in **Piazza Vittorio Veneto** (una delle piazze porticate più grandi d'Europa) e si sale al **Monte dei Cappuccini**, dieci minuti a piedi, da cui si ha **la vista classica su Torino con la Mole e le Alpi dietro**. Poi il **Parco del Valentino** lungo il fiume, con il **Borgo Medievale**, una ricostruzione dell'Ottocento fatta con il rigore di uno studio filologico: un falso dichiarato e piacevolissimo. Chi ha ancora tempo prende la **funicolare a cremagliera** per **Superga**: la basilica di Juvarra sulla collina, con le **tombe reali sabaude** nella cripta e, sul retro, il **memoriale del Grande Torino**, nel punto esatto in cui l'aereo che riportava la squadra si schiantò contro il terrapieno nel 1949. È ancora oggi un luogo di pellegrinaggio.
+**Opzione A: il fiume e la collina.** Si scende al **Po**, si attraversa in **Piazza Vittorio Veneto** (una delle piazze porticate più grandi d'Europa) e si sale al **Monte dei Cappuccini**, dieci minuti a piedi, da cui si ha **la vista classica su Torino con la Mole e le Alpi dietro**. Poi il **Parco del Valentino** lungo il fiume, con il **Borgo Medievale**, una ricostruzione dell'Ottocento fatta con il rigore di uno studio filologico: un falso dichiarato e piacevolissimo. Chi ha ancora tempo prende la **funicolare a cremagliera** per **Superga**: la basilica di Juvarra sulla collina, con le **tombe reali sabaude** nella cripta e, sul retro, il **memoriale del Grande Torino**, nel punto esatto in cui l'aereo che riportava la squadra si schiantò contro il terrapieno nel 1949. È ancora oggi un luogo di pellegrinaggio. *Il mio ricordo: sono salito sia sulla Mole sia a Superga.*
 
 **Opzione B: il Novecento industriale.** Il **Museo Nazionale dell'Automobile** racconta l'auto come storia sociale e non come galleria di modelli, ed è tra i migliori al mondo nel suo genere. Poi il **Lingotto**: l'ex stabilimento con **la pista di prova sul tetto**, dove le auto appena assemblate uscivano dalla catena e salivano a girare in quota, e la **Pinacoteca Agnelli** nella struttura sospesa sul tetto: una collezione piccola e di qualità altissima, con la pista che le gira intorno e si percorre a piedi.
 
@@ -113,12 +113,12 @@ L'ultima sera l'abbiamo chiusa con un aperitivo torinese fatto come si deve e un
 - **Controllare le date delle ostensioni e delle chiusure** dei Musei Reali, che hanno calendari propri.
 
 ## Chiusura personale
-Due giorni a Torino: il primo al Museo Egizio, con il bicerin in un caffè storico e il Quadrilatero Romano a fine pomeriggio; il secondo alla Mole, poi il fiume e la collina.
+Due giorni a Torino: il primo al Museo Egizio, con il bicerin in un caffè storico e il Quadrilatero Romano a fine pomeriggio; il secondo in cima alla Mole, poi il fiume e la collina fino a Superga.
 
 ## Nota su questa bozza
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. **Gli allestimenti del Museo Egizio sono stati rinnovati più volte negli ultimi anni**, le formule della Torino+Piemonte Card cambiano, e gli orari di Superga, della funicolare e della Reggia di Venaria variano con la stagione. Vanno riverificati.
 
-**Cosa manca ancora:** anno e date, alloggi e prezzi, se si è saliti sulla Mole, quale opzione del secondo pomeriggio è stata scelta, i caffè storici visitati davvero, aneddoti veri al posto delle bozze.
+**Cosa manca ancora:** alloggi e prezzi, i caffè storici visitati davvero, aneddoti veri al posto delle bozze.
 
 ## Foto/media
 - [ ] foto della Galleria dei Re al Museo Egizio

@@ -47,8 +47,8 @@ export const roma4GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Day 1 — Ancient Rome: Colosseum, Forum, Palatine',
       tratta: 'Colosseum, Roman Forum, Palatine and San Clemente',
-      pernottamento: 'Rome, Monti area or historic center',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Rome, area depending on what you\'re after: Monti, Trastevere or Prati',
+      statoPernottamento: 'consigliato',
       intensita: 'intenso',
       costiNoti: 'Colosseum ticket named with a time slot; arena and underground chambers are separate and extremely limited tickets',
       destinazioneSlug: 'roma',
@@ -58,8 +58,8 @@ export const roma4GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Day 2 — Vatican: Museums, Sistine, St. Peter\'s',
       tratta: "Vatican Museums, Sistine Chapel and St. Peter's",
-      pernottamento: 'Rome',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Rome, area depending on what you\'re after',
+      statoPernottamento: 'consigliato',
       intensita: 'intenso',
       costiNoti: 'Vatican Museums reservation effectively mandatory; basilica free, dome paid',
       destinazioneSlug: 'roma',
@@ -69,8 +69,8 @@ export const roma4GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Day 3 — The baroque center and the Borghese Gallery',
       tratta: 'Baroque center on foot and the Borghese Gallery',
-      pernottamento: 'Rome',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Rome, area depending on what you\'re after',
+      statoPernottamento: 'consigliato',
       intensita: 'medio',
       costiNoti: 'Borghese Gallery only by reservation with capped slots; Pantheon paid since 2023',
       destinazioneSlug: 'roma',

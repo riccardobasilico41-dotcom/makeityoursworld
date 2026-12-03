@@ -27,7 +27,7 @@ export const guidaCorea: Guida = {
   cosaInPiu: [
     'Una scheda per ogni giorno con distanze, tempi, coordinate GPS e un QR verso la pagina del sito',
     'K-ETA sospesa fino a fine 2026, Arrival Card online, patente internazionale per Jeju',
-    'Le prenotazioni che non si fanno sul posto: Giardino Segreto, DMZ e JSA, templestay, Hallasan',
+    'Le prenotazioni che non si fanno sul posto: Giardino Segreto, DMZ, templestay, Hallasan',
     'Ambasciata a Seoul, consolato onorario a Busan, ospedali internazionali di Seoul, numeri di emergenza',
     'Frasario coreano con l\'hangul',
   ],
@@ -92,15 +92,15 @@ export const guidaCorea: Guida = {
       titolo: 'La DMZ',
       paginaSito: '/esperienze/corea-del-sud/tour-dmz-terzo-tunnel',
       racconto:
-        'Tour autorizzato al mattino presto, con il passaporto originale: al checkpoint le copie non valgono. Imjingak con il Ponte della Libertà, il Terzo Tunnel d\'Infiltrazione (1.635 metri, a piedi e curvi), l\'Osservatorio di Dora con la vista su Kaesong e la stazione di Dorasan, che aspetta dal 2002 un treno per Pyongyang. La JSA di Panmunjom dal 2023 è stata chiusa più volte che aperta: tienila come bonus.',
+        'Tour autorizzato al mattino presto, con il passaporto originale: al checkpoint le copie non valgono. Imjingak con il Ponte della Libertà, il Terzo Tunnel d\'Infiltrazione (1.635 metri, a piedi e curvi), l\'Osservatorio di Dora con la vista su Kaesong e la stazione di Dorasan, che aspetta dal 2002 un treno per Pyongyang. Noi siamo entrati anche nella JSA di Panmunjom, ma oggi non si può rifare: è chiusa ai turisti dal luglio 2023 e dal maggio 2025 il Comando ONU apre solo visite speciali per delegazioni ufficiali (situazione verificata a dicembre 2026).',
       tratte: [{ da: 'Seoul', a: 'DMZ, Terzo Tunnel', km: 65, minuti: 79 }],
       luoghi: [
         {
           nome: 'Terzo Tunnel d\'Infiltrazione e Osservatorio di Dora',
           indirizzo: 'Paju, Gyeonggi-do',
           gps: [37.91756, 126.69053],
-          nota: 'Solo con tour autorizzato. Prezzo del tour e regole per la JSA da controllare con l\'operatore al momento della prenotazione.',
-          fonti: ['osm'],
+          nota: 'Solo con tour autorizzato. Prezzo del tour da controllare con l\'operatore al momento della prenotazione. JSA chiusa ai turisti dal luglio 2023: diffidare dei tour che la promettono.',
+          fonti: ['osm', 'jsa'],
         },
       ],
       mangiare: [],
@@ -314,7 +314,7 @@ export const guidaCorea: Guida = {
       'In Corea non c\'è un biglietto unico. Contano le prenotazioni a numero chiuso, che sul posto non si recuperano, e i trasporti: KTX e autobus express si prenotano in anticipo, e a Jeju serve la patente internazionale per noleggiare l\'auto.',
     scenari: [
       { situazione: 'Giardino Segreto di Changdeokgung', scelta: 'Visita guidata a numero chiuso: prenota qualche giorno prima' },
-      { situazione: 'DMZ', scelta: 'Tour autorizzato con il passaporto originale. La JSA è un bonus, spesso chiusa' },
+      { situazione: 'DMZ', scelta: 'Tour autorizzato con il passaporto originale. La JSA è chiusa ai turisti dal luglio 2023' },
       { situazione: 'Templestay', scelta: 'Prenota su eng.templestay.com un tempio con programma in inglese' },
       { situazione: 'Hallasan', scelta: 'Prenota il sentiero per la vetta su visithalla.jeju.go.kr' },
       { situazione: 'Treni KTX', scelta: 'Prenota su letskorail.com' },
@@ -505,7 +505,7 @@ export const guidaCorea: Guida = {
   consultate: 'Consultate il 2 novembre 2026. Prezzi e orari cambiano: prima di pagare, guarda sempre la fonte ufficiale.',
   nonVerificato: [
     'Biglietti e orari di palazzi, Seoraksan, Hahoe, Bulguksa e Seokguram, Seongsan Ilchulbong, museo delle haenyeo',
-    'Prezzi dei tour della DMZ e stato attuale della JSA di Panmunjom',
+    'Prezzi dei tour della DMZ',
     'Orari e prezzi di KTX, autobus express e voli interni',
     'Nomi e contatti di hotel, hanok, ristoranti e del noleggio auto a Jeju',
     'Ospedali fuori Seoul (Busan, Gyeongju, Jeju)',
@@ -513,6 +513,7 @@ export const guidaCorea: Guida = {
   fonti: [
     { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina), scheda Corea del Sud (rev. 07/10/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/KOR.json' },
     { id: 'prese', titolo: 'WorldStandards, prese elettriche in Corea del Sud', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/south-korea/' },
+    { id: 'jsa', titolo: 'Kyunghyang Shinmun, visite a Panmunjom e alla JSA (22/10/2026)', url: 'https://www.khan.co.kr/en/article/202610220808007' },
     { id: 'osm', titolo: 'OpenStreetMap (coordinate)', url: 'https://www.openstreetmap.org' },
     { id: 'osrm', titolo: 'OSRM su dati OpenStreetMap (distanze e tempi, traffico libero)', url: 'https://router.project-osrm.org' },
   ],

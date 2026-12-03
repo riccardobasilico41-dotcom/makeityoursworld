@@ -50,7 +50,9 @@ La mattina c'è **Alserkal Avenue**, il quartiere delle gallerie d'arte ricavato
 
 Il pomeriggio e la sera li abbiamo passati nel **deserto**: safari serale con dune bashing, cena in campo tendato e rientro. Va preso per quello che è (organizzato, su dune modeste a mezz'ora dalla città, con altri dieci fuoristrada sulla stessa duna), ma resta una serata piacevole. I safari partono quasi tutti nel primo pomeriggio, con prelievo in hotel, e rientrano in città a sera inoltrata. Prima di pagare conviene chiedere che cosa è compreso (cena, bevande, spettacolo, giro in cammello) e scegliere un operatore con recensioni recenti. Chi soffre il mal d'auto può saltare il dune bashing o sedersi davanti. *Il deserto vero è un'altra cosa e sta a Liwa: vedi le estensioni.*
 
-**In pratica:** Museo del Futuro con biglietto online a data e ora, circa 169 AED · Alserkal a ingresso libero, ma non tutte le gallerie aprono ogni giorno: controllare gli orari sul sito · safari serale con prelievo in hotel, prezzo molto variabile secondo l'operatore, da prenotare un giorno o due prima · per dormire, Deira o Bur Dubai vicino alla metropolitana.
+Noi da Dubai siamo andati anche a **Sharjah**, l'emirato confinante, che si attacca a Dubai senza soluzione di continuità. Mezza giornata basta: il **Museo della Civiltà Islamica**, ricavato in un vecchio souq sulla Corniche, e l'**Heart of Sharjah**, il centro storico restaurato con il souq Al Arsah e le case di pietra corallina. È l'emirato più conservatore: l'alcol è vietato del tutto, anche negli hotel, e in pubblico l'abbigliamento va tenuto più coperto che a Dubai. *Tra le due città il traffico delle ore di punta è pesante: meglio partire a metà mattina e rientrare prima del tardo pomeriggio.*
+
+**In pratica:** Museo del Futuro con biglietto online a data e ora, circa 169 AED · Alserkal a ingresso libero, ma non tutte le gallerie aprono ogni giorno: controllare gli orari sul sito · safari serale con prelievo in hotel, prezzo molto variabile secondo l'operatore, da prenotare un giorno o due prima · per dormire, Deira o Bur Dubai vicino alla metropolitana · Sharjah a una ventina di chilometri dal centro di Dubai, in taxi o con l'autobus intercity E303 dalla stazione Union della metro al terminal Al Jubail; Museo della Civiltà Islamica circa 10 AED, il venerdì aperto solo il pomeriggio.
 
 ### Giorno 3 — Abu Dhabi, lo stopover Etihad
 Il blocco gratuito: una o due notti di hotel offerte da Etihad su un biglietto andata e ritorno con sosta dichiarata di almeno 24 ore.
@@ -115,6 +117,7 @@ La sera siamo andati sulla **Corniche**, che il giovedì è il momento sociale d
 ## Estensioni possibili
 - **Liwa e il Rub' al-Khali (+2 giorni da Abu Dhabi):** il deserto vero, con dune oltre i duecento metri, invece del safari serale su dune a mezz'ora dalla città. Con notte in campo.
 - **Al Ain (+1 giorno da Abu Dhabi):** l'oasi patrimonio UNESCO con i canali falaj in funzione da duemila anni, per capire com'era questo paese prima del petrolio.
+- **Sharjah (mezza giornata da Dubai):** il Museo della Civiltà Islamica e il centro storico restaurato, nell'emirato dove l'alcol è vietato del tutto. Noi ci siamo stati: è nel giorno 2.
 - **Il nord del Qatar (+1 giorno da Doha):** Al Zubarah, i villaggi abbandonati e le lastre di Serra nel deserto.
 - **AlUla (+2 giorni da Jeddah):** Hegra, la seconda città nabatea dopo Petra, raggiungibile con un volo interno e compresa nei 4 giorni del visto stopover.
 - **Arabia Saudita completa (+12 giorni):** sul sito c'è un itinerario dedicato.
@@ -148,6 +151,8 @@ Di questi scali mi è rimasta Dubai vista dall'abra sul Creek, a un dirham la tr
 
 ## Nota su questa bozza
 Le informazioni sui programmi stopover sono verificate e aggiornate a settembre 2026, ma **cambiano spesso e senza preavviso**: soglie orarie, prezzi, condizioni di ammissibilità e portali di prenotazione vanno riverificati sui siti ufficiali delle compagnie prima di prenotare. Lo stesso vale per le regole d'ingresso dei tre paesi.
+
+Le città visitate sono confermate da Rick (dicembre 2026): Dubai, Abu Dhabi, Sharjah, Doha e Jeddah. Anni e compagnie non li ha indicati.
 
 **Cosa manca ancora per chiudere la bozza:**
 - Date e anno di ciascuno stopover.

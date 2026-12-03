@@ -1,7 +1,7 @@
 # Sicilia oriental en 10 días: el Etna, los griegos y el barroco
 
 **Stato bozza:** 🟡 en preparación
-**Periodo del viaggio:**
+**Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas
 **Durata:** 10 días, 9 noches
 **Compagni di viaggio:** con amigos, por libre, con coche de alquiler
 **Categoria:** Europa · Italia · Sicilia · archeologia · vulcani · gastronomia
@@ -44,6 +44,8 @@ Subimos con teleférico y todoterreno hasta la zona de cumbre, con el guía obli
 
 Por la tarde, los **cráteres Silvestri** a cota baja (gratuitos, accesibles en coche) o una **bodega del Etna** con cita previa: aquí las vides suelen ser **de pie franco**, porque en este suelo de lava la filoxera nunca llegó, y hay cepas de más de cien años. Las bodegas están sobre todo en la vertiente norte, en torno a Castiglione di Sicilia y Randazzo. *Cuando aumenta la actividad del volcán, la zona de cumbre se cierra incluso con pocas horas de aviso: conviene tener siempre listo el plan B de los cráteres Silvestri y las bodegas.*
 
+*Mi recuerdo: de las bodegas, Donnafugata me gustó muchísimo.* En el Etna, Donnafugata tiene la finca de **contrada Statella, en Randazzo**, en la vertiente norte: se visita todo el año salvo los lunes, solo con reserva en visit.donnafugata.it, y la cata básica cuesta 35 € por persona durante una hora.
+
 **En la práctica:** paquete de teleférico, todoterreno y guía desde unos 80-95 € por persona, excursiones más altas a precio mayor · botas, cortavientos y gorro incluso en verano · del Rifugio Sapienza a las bodegas de la vertiente norte, una hora de carretera.
 
 ### Día 3 — Taormina y las Gargantas del Alcántara
@@ -78,7 +80,7 @@ Por la mañana estuvimos en **Ragusa Ibla**, la ciudad baja, la pieza más bella
 
 La tarde en la **reserva de Vendicari**, con las salinas, la almadraba abandonada y las playas: es una de las zonas mejor conservadas de la costa. En primavera y en otoño hay flamencos. Desde Ragusa se llega en una hora aproximadamente. La reserva tiene varios accesos: desde el principal se llega a los observatorios de aves y a la almadraba, mientras que la playa de **Calamosche**, una de las más bonitas de la zona, se alcanza desde un acceso al norte con un cuarto de hora a pie. En la reserva no hay bares ni sombra: agua y gorra hay que llevarlas.
 
-**En la práctica:** aparcamientos de pago en los accesos de Vendicari en verano · prismáticos útiles para los flamencos, que están en las lagunas lejos de los senderos · para la noche, el Val di Noto o la vuelta a Siracusa.
+**En la práctica:** aparcamientos de pago en los accesos de Vendicari en verano · prismáticos útiles para los flamencos, que están en las lagunas lejos de los senderos · para la noche, el Val di Noto o la vuelta a Siracusa · en la zona del Cerasuolo di Vittoria, a unos cuarenta kilómetros de Ragusa, está la otra **finca de Donnafugata, en Acate** (contrada Bidini): abierta de marzo a finales de diciembre, de miércoles a domingo, con reserva en visit.donnafugata.it.
 
 ### Día 7 — Hacia el interior: Piazza Armerina y Enna
 Es la jornada que casi todos se saltan, y la que cambia la percepción de la isla.
@@ -141,7 +143,7 @@ La vuelta al aeropuerto hay que organizarla con margen: la devolución del coche
 - **Siracusa:** erizos, pescado y el mercado de Ortigia por la mañana.
 - **Val di Noto:** el chocolate de Módica trabajado en frío, que sigue granuloso porque el azúcar no se disuelve.
 - **En todas partes:** cannoli **rellenados en el momento** (si ya están llenos en el escaparate, la oblea está blanda), cassata, arancini (masculino en Catania, femenino en Palermo: es una falla cultural de verdad) y la **granita con brioche col tuppo** de desayuno.
-- **Para beber:** Etna Rosso, Nero d'Avola, Carricante.
+- **Para beber:** Etna Rosso, Nero d'Avola, Carricante. Y los vinos de **Donnafugata**, la bodega que me gustó muchísimo.
 
 ## Consejos prácticos / errores que no hay que repetir
 - **No intentar hacer toda la isla.**
@@ -154,7 +156,7 @@ La vuelta al aeropuerto hay que organizarla con margen: la devolución del coche
 - **No ir en agosto**, el mes peor en todos los parámetros.
 
 ## Chiusura personale
-El consejo que daría es uno: no intentar hacer toda la isla. Mejor quedarse con una mitad, la oriental con el Etna, y hacerla con calma, sin saltarse el interior. Y no en agosto.
+El consejo que daría es uno: no intentar hacer toda la isla. Mejor quedarse con una mitad, la oriental con el Etna, y hacerla con calma, sin saltarse el interior. Y no en agosto. De las bodegas, Donnafugata me gustó muchísimo.
 
 ## Tag
 `#sicilia` `#italia` `#etna` `#siracusa` `#valdinoto` `#agrigento` `#barocco` `#archeologia` `#magnagrecia`

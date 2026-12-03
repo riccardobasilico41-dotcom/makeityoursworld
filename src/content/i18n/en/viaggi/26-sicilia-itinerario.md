@@ -1,7 +1,7 @@
 # Eastern Sicily in 10 Days: Etna, the Greeks and the Baroque
 
 **Stato bozza:** 🟡 work in progress (itinerary and practical information verified; the first-person passages are written as a draft to reread and personalize)
-**Periodo del viaggio:**
+**Periodo del viaggio:** several times over the years, no precise dates
 **Durata:** 10 days, 9 nights
 **Compagni di viaggio:** with friends, independent, with a rental car
 **Categoria:** Europa · Italia · Sicilia · archeologia · vulcani · gastronomia
@@ -44,6 +44,8 @@ We went up by cable car and off-road vehicle to the summit zone, with the guide 
 
 In the afternoon, the **Silvestri craters** at low altitude (free, reachable by car) or an **Etna winery** by appointment: here the vines are often **ungrafted**, because phylloxera never reached this volcanic soil, and there are vines over a hundred years old. The wineries are mostly on the north side, around Castiglione di Sicilia and Randazzo. *When the volcano's activity increases, the summit zone is closed even at a few hours' notice: always keep the plan B of the Silvestri craters and the wineries ready.*
 
+*My memory: of the wineries, I loved Donnafugata.* On Etna, Donnafugata has its estate in **Contrada Statella, Randazzo**, on the north slope: it can be visited all year except Mondays, by booking only on visit.donnafugata.it, and the basic tasting costs €35 per person for an hour.
+
 **In practice:** cable car, off-road vehicle and guide package from about €80-95 per person, higher excursions cost more · boots, windproof jacket and hat even in summer · Rifugio Sapienza to the north-side wineries about an hour's drive.
 
 ### Day 3 — Taormina and the Alcantara Gorges
@@ -78,7 +80,7 @@ In the morning we were at **Ragusa Ibla**, the lower town, the most beautiful pi
 
 The afternoon at the **Vendicari Reserve**, with the salt pans, the abandoned tonnara and the beaches: it's one of the best-preserved areas of the coast. In spring and autumn there are flamingos. From Ragusa it takes about an hour. The reserve has several entrances: from the main one you reach the birdwatching hides and the tonnara, while **Calamosche** beach, one of the finest in the area, is reached from a northern entrance with a fifteen-minute walk. There are no bars and no shade in the reserve: bring water and a hat.
 
-**In practice:** paid parking at the Vendicari entrances in summer · binoculars are useful for the flamingos, which stay in the marshes far from the paths · for the night, the Val di Noto or back to Syracuse.
+**In practice:** paid parking at the Vendicari entrances in summer · binoculars are useful for the flamingos, which stay in the marshes far from the paths · for the night, the Val di Noto or back to Syracuse · in the Cerasuolo di Vittoria area, about forty kilometers from Ragusa, is the other **Donnafugata estate, at Acate** (Contrada Bidini): open from March to the end of December, Wednesday to Sunday, by booking on visit.donnafugata.it.
 
 ### Day 7 — Toward the Interior: Piazza Armerina and Enna
 It's the day almost everyone skips, and the one that changes your perception of the island.
@@ -141,7 +143,7 @@ The return to the airport needs a margin: returning the car to the rental car pa
 - **Syracuse:** sea urchins, fish and the Ortigia market in the morning.
 - **Val di Noto:** Modica chocolate worked cold, which stays grainy because the sugar doesn't melt.
 - **Everywhere:** cannoli **filled to order** (if they're already full in the window, the shell is soggy), cassata, arancini (masculine in Catania, feminine in Palermo: it's a real cultural fault line) and **granita with a brioche col tuppo** for breakfast.
-- **To drink:** Etna Rosso, Nero d'Avola, Carricante.
+- **To drink:** Etna Rosso, Nero d'Avola, Carricante. And the wines of **Donnafugata**, the winery I loved.
 
 ## Practical tips / mistakes not to repeat
 - **Don't try to do the whole island.**
@@ -154,7 +156,7 @@ The return to the airport needs a margin: returning the car to the rental car pa
 - **Don't go in August**, the worst month on every parameter.
 
 ## Chiusura personale
-My one piece of advice: don't try to do the whole island. Better to take one half, the east with Etna, and do it calmly, without skipping the interior. And not in August.
+My one piece of advice: don't try to do the whole island. Better to take one half, the east with Etna, and do it calmly, without skipping the interior. And not in August. Of the wineries, I loved Donnafugata.
 
 ## Tag
 `#sicilia` `#italia` `#etna` `#siracusa` `#valdinoto` `#agrigento` `#barocco` `#archeologia` `#magnagrecia`

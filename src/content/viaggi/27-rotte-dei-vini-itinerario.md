@@ -1,7 +1,7 @@
 # Sulle rotte dei grandi vini: Langhe, Valpolicella e Toscana in 10 giorni
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare — i nomi delle cantine mancano di proposito, perché la scelta è troppo personale)
-**Periodo del viaggio:**
+**Periodo del viaggio:** più volte negli anni, senza date precise; non in vendemmia
 **Durata:** 10 giorni, 9 notti
 **Compagni di viaggio:** con amici, in autonomia, con auto a noleggio e cantine prenotate
 **Categoria:** Europa · Italia · vino · enogastronomia · paesaggi
@@ -11,7 +11,7 @@
 ## Apertura personale
 L'Italia è il maggior produttore mondiale di vino e ha oltre cinquecento varietà autoctone catalogate: più di qualunque altro paese, e non di poco. Tre paesaggi vitivinicoli sono patrimonio UNESCO. Come viaggio, però, il vino funziona soprattutto da pretesto: è il modo migliore per attraversare l'Italia agricola invece di quella monumentale, e per parlare con chi fa le cose invece che con chi le racconta. In una cantina italiana, a differenza di molte zone francesi, chi ti riceve è quasi sempre chi il vino lo fa, e questo cambia completamente il tipo di conversazione. A una condizione, che è anche l'unica regola vera di questo itinerario: **si prenota, non ci si presenta.**
 
-*Il mio ricordo: scegliere la cantina è impossibile, è una cosa troppo personale. Dipende dal gusto, dal budget e dall'esperienza che si cerca: una cosa più ricercata o una più autentica.*
+*Il mio ricordo: scegliere la cantina è impossibile, è una cosa troppo personale. Dipende dal gusto, dal budget e dall'esperienza che si cerca: una cosa più ricercata o una più autentica. Non era vendemmia, ma i vini erano tutti molto buoni.*
 
 ## Scheda pratica
 - **Quando andare:** **settembre e ottobre**, durante la vendemmia, quando le cantine lavorano e si vede il processo invece del racconto. Aprile-giugno è la seconda finestra. **In agosto molte cantine chiudono** o sono in preparazione; da novembre a marzo le visite si riducono.
@@ -136,12 +136,12 @@ Dalla Val d'Orcia a Firenze si sale in poco meno di due ore, per la Cassia fino 
 - **Portare qualcosa per proteggere le bottiglie**, perché si accumulano.
 
 ## Chiusura personale
-Il nostro giro è stato questo: le Langhe, la Valpolicella, le colline del Prosecco, il Chianti e Montalcino, fino alla Val d'Orcia. Nomi di cantine non ne faccio, di proposito: sceglierle è impossibile, è una cosa troppo personale. Dipende dal gusto, dal budget e dall'esperienza che cerchi, una più ricercata o una più autentica.
+Il nostro giro è stato questo: le Langhe, la Valpolicella, le colline del Prosecco, il Chianti e Montalcino, fino alla Val d'Orcia. Nomi di cantine non ne faccio, di proposito: sceglierle è impossibile, è una cosa troppo personale. Dipende dal gusto, dal budget e dall'esperienza che cerchi, una più ricercata o una più autentica. Non era vendemmia, ma i vini erano tutti molto buoni.
 
 ## Nota su questa bozza
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. Prezzi delle degustazioni e modalità di visita cambiano per azienda e per stagione.
 
-**Nessun nome di cantina è stato inserito, di proposito**: la scelta della cantina è troppo personale e dipende da gusto, budget ed esperienza cercata. **Cosa manca ancora:** anno e date, cosa è stato assaggiato e comprato, alloggi e prezzi, aneddoti veri al posto delle bozze.
+**Nessun nome di cantina è stato inserito, di proposito**: la scelta della cantina è troppo personale e dipende da gusto, budget ed esperienza cercata. **Cosa manca ancora:** cosa è stato assaggiato e comprato, alloggi e prezzi, aneddoti veri al posto delle bozze.
 
 ## Foto/media
 - [ ] foto delle colline delle Langhe in autunno

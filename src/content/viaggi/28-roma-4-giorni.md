@@ -1,7 +1,7 @@
 # Roma in 4 giorni (e come farla in 2 senza rovinarla)
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare)
-**Periodo del viaggio:**
+**Periodo del viaggio:** più volte negli anni, senza date precise
 **Durata:** 4 giorni, 3 notti, con una versione compressa da 2 giorni
 **Compagni di viaggio:** con amici, in autonomia, tutto a piedi e in metro
 **Categoria:** Europa · Italia · Roma · archeologia · arte · gastronomia
@@ -60,7 +60,7 @@ Poi le **Stanze di Raffaello**, con la Scuola di Atene, e infine la **Cappella S
 
 All'uscita siamo entrati nella **Basilica di San Pietro**. Dentro conta la scala: le lettere del fregio alla base della cupola sono alte quasi due metri e da terra sembrano normali, ed è tutto costruito per ottenere questo effetto. La **Pietà** di Michelangelo è subito a destra, **dietro un vetro** dal 1972.
 
-Se le gambe reggono, c'è la **cupola**: ascensore fino al terrazzo e poi **la salita finale a piedi in una scala che si stringe e si inclina** seguendo la curva della cupola. Non è un modo di dire: alla fine si cammina storti. In cima c'è la vista migliore su Roma e sui Giardini Vaticani, che altrimenti non si vedono.
+Poi siamo saliti sulla **cupola**: ascensore fino al terrazzo e poi **la salita finale a piedi in una scala che si stringe e si inclina** seguendo la curva della cupola. Non è un modo di dire: alla fine si cammina storti. In cima c'è la vista migliore su Roma e sui Giardini Vaticani, che altrimenti non si vedono.
 
 Per la sera, **Prati**, che è lì accanto ed è un quartiere vero, oppure **Trastevere**, oltre il fiume.
 
@@ -86,9 +86,11 @@ Sera nel **Ghetto**, con i **carciofi alla giudia** se si è nella stagione gius
 
 **Opzione B: Ostia Antica.** Con mezz'ora di treno si arriva a **una città romana intera**, con strade, terme, insulae di più piani, la caserma dei vigili e il teatro. Chi ha visto Pompei trova Ostia meno drammatica ma **molto più camminabile e quasi vuota**. È il modo migliore per capire com'era una città romana media.
 
-**Opzione C: Testaccio, Aventino, Domus Aurea.** **Testaccio** con il mercato e la tradizione del **quinto quarto**, il **Cimitero Acattolico** con le tombe di Keats e Shelley e il **Monte dei Cocci**, una collina artificiale fatta di **cinquanta milioni di anfore olearie rotte** accumulate in tre secoli: la discarica dell'antica Roma, diventata rilievo. Poi l'**Aventino** con il **Giardino degli Aranci** e il famoso **buco della serratura del Priorato dei Cavalieri di Malta**, da cui si inquadra la cupola di San Pietro in fondo a un viale di siepi. Se si è riusciti a prenotare, la **Domus Aurea** chiude la giornata: è la villa di Nerone, si visita con il caschetto in un cantiere di restauro permanente e ha una ricostruzione in realtà virtuale della sala ottagona.
+**Opzione C: Testaccio, Aventino, Domus Aurea.** **Testaccio** con il mercato e la tradizione del **quinto quarto**, il **Cimitero Acattolico** con le tombe di Keats e Shelley e il **Monte dei Cocci**, una collina artificiale fatta di **cinquanta milioni di anfore olearie rotte** accumulate in tre secoli: la discarica dell'antica Roma, diventata rilievo. Poi l'**Aventino** con il **Giardino degli Aranci** e il famoso **buco della serratura del Priorato dei Cavalieri di Malta**, da cui si inquadra la cupola di San Pietro in fondo a un viale di siepi. Se si è riusciti a prenotare, la **Domus Aurea** chiude la giornata. *Il mio ricordo: alla Domus Aurea sono entrato.* È la villa di Nerone, si visita con il caschetto in un cantiere di restauro permanente e ha una ricostruzione in realtà virtuale della sala ottagona.
 
 Sera a **Trastevere**, ma nelle vie laterali, non su quella centrale.
+
+Chi resta a Testaccio per cena ha tre trattorie note a pochi passi dal Monte dei Cocci: **Felice a Testaccio**, in via Mastro Giorgio 29, con la cacio e pepe mantecata al tavolo e la prenotazione solo online; **Flavio al Velavevodetto**, in via di Monte Testaccio 97, scavata nella collina di anfore; **Da Bucatino**, in via Luca della Robbia 84, chiusa il lunedì.
 
 **In pratica:** all'Appia Antica si arriva con il bus 118, e le bici si noleggiano ai punti informativi del Parco · ogni catacomba ha un giorno di chiusura settimanale diverso: sceglierle in base al calendario · Ostia Antica con il treno Roma-Lido dalla stazione di Porta San Paolo, accanto alla metro Piramide, con biglietto urbano · scavi di Ostia chiusi il lunedì · Domus Aurea solo su prenotazione e in giorni limitati.
 
@@ -127,6 +129,7 @@ Due giorni a Roma funzionano solo se si accetta una regola: **si rinuncia al Vat
 
 ## Dove abbiamo dormito
 - **Monti** è la scelta migliore per chi vuole stare in centro senza stare in vetrina: è a piedi dai Fori e resta un rione abitato.
+- **La zona cambia secondo cosa cerchi.** *Il mio ricordo: Trastevere è casino, ma ci sono cibo e vita.*
 - **Trastevere** è bellissimo e rumoroso, e la sera le vie centrali sono una sagra.
 - **Prati** è comodo per il Vaticano, ordinato e più tranquillo, con prezzi un po' più umani.
 - **Zona Termini** costa meno ed è comodissima per i treni, ma è la parte meno piacevole del centro.
@@ -140,6 +143,7 @@ Due giorni a Roma funzionano solo se si accetta una regola: **si rinuncia al Vat
 - **Il maritozzo con la panna** a colazione, almeno una volta.
 - **Da bere:** i bianchi dei Castelli e il Cesanese, il rosso laziale che quasi nessuno conosce.
 - **La Gattabuia**, a Trastevere, in una vecchia taverna che un tempo era un carcere. *Il mio ricordo: a me piace la Gattabuia, che è un'ex galera. Ma ci sono tanti posti, in tante zone diverse, dove si mangia bene.*
+- **Altre osterie note, in zone diverse** (consigli, non posti del viaggio): **Armando al Pantheon**, in salita de' Crescenzi 31, trattoria di famiglia dal 1961, la sera chiusa il sabato e la domenica, prenotazione solo online · **Da Enzo al 29**, in via dei Vascellari 29 a Trastevere, piccola e senza prenotazioni, quindi con la coda · **Roscioli Salumeria con Cucina**, in via dei Giubbonari 21 vicino a Campo de' Fiori, per la carbonara e i salumi, da prenotare · **Da Cesare al Casaletto**, in via del Casaletto 45 a Monteverde, al capolinea del tram 8, per i fritti e i gnocchi, chiusa il mercoledì · a Testaccio **Felice**, **Flavio al Velavevodetto** e **Da Bucatino**.
 - **Regola generale:** allontanarsi di **tre isolati** dai monumenti principali cambia la qualità e dimezza il conto. I ristoranti con il menù in inglese, le foto dei piatti esposte e il buttadentro sulla porta non sono per forza cattivi, ma di sicuro sono turistici e con prezzi gonfiati. *Il mio ricordo: quelli con il menù in inglese o il buttadentro di solito sono meh. L'idea è spostarsi un attimo fuori dal centro per mangiare più autentico.*
 
 ## Consigli pratici / errori da non ripetere
@@ -162,7 +166,7 @@ Per mangiare, a me piace la Gattabuia a Trastevere, che è un'ex galera. Ma in g
 ## Nota su questa bozza
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. **Le formule dei biglietti del Colosseo, la durata di validità e la disponibilità di arena e sotterranei cambiano di frequente**, così come lo stato di accesso e le eventuali regolamentazioni della Fontana di Trevi. Vanno riverificati sui canali ufficiali prima di prenotare.
 
-**Cosa manca ancora:** anno e date, alloggi e prezzi, se la cupola è stata salita, se si è entrati alla Domus Aurea, quali altre osterie sono state provate oltre alla Gattabuia, aneddoti veri al posto delle bozze.
+**Cosa manca ancora:** nomi degli alloggi e prezzi, aneddoti veri al posto delle bozze.
 
 ## Foto/media
 - [ ] foto dell'ipogeo del Colosseo dall'alto

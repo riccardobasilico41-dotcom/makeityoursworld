@@ -94,9 +94,9 @@ Las **salinas entre Trapani y Marsala** son balsas poco profundas separadas por 
 
 En medio de la laguna está **Mozia**, una isla pequeña y plana en la que los **fenicios** fundaron una colonia en el siglo VIII a. C. Llegamos con un breve trayecto en barca, y la isla se recorre a pie en un par de horas: están las murallas, el **cothon** (una dársena artificial), el **tofet** y, en el museo, el **Efebo de Mozia**, una estatua griega de mármol de un joven con una túnica plisada ceñida, de una calidad que en la Sicilia occidental no se espera. Hay también, bajo pocos centímetros de agua, una **calzada sumergida** que unía la isla con tierra firme y por la que en ciertas condiciones todavía se puede caminar.
 
-Por la tarde fuimos a **Marsala**, que da nombre al vino. Fue un comerciante inglés, a finales del siglo XVIII, quien comprendió que el vino local fortificado aguantaba los viajes por mar, y de ahí nació una industria. **Las bodegas históricas se visitan con cita previa.** En Marsala desembarcaron también **los Mil de Garibaldi**, en 1860.
+Por la tarde fuimos a **Marsala**, que da nombre al vino. Fue un comerciante inglés, a finales del siglo XVIII, quien comprendió que el vino local fortificado aguantaba los viajes por mar, y de ahí nació una industria. **Las bodegas históricas se visitan con cita previa.** *Mi recuerdo: de las bodegas sicilianas, Donnafugata me gustó muchísimo.* En Marsala tiene las bodegas históricas de la familia, en via Sebastiano Lipari 18, abiertas todo el año de lunes a sábado y solo con reserva en visit.donnafugata.it. En Marsala desembarcaron también **los Mil de Garibaldi**, en 1860.
 
-**En la práctica:** salinas al atardecer · barca a Mozia desde el embarcadero del Stagnone, pocos minutos, con la entrada al museo aparte · un par de horas para la isla · bodegas de Marsala solo con cita.
+**En la práctica:** salinas al atardecer · barca a Mozia desde el embarcadero del Stagnone, pocos minutos, con la entrada al museo aparte · un par de horas para la isla · bodegas de Marsala solo con cita · Donnafugata en Marsala: visitas a las 11, a las 13 y a las 16:30, cata básica 35 € por persona durante una hora.
 
 ### Día 7 — Zingaro, Scopello y San Vito Lo Capo
 Jornada de costa y de caminata.
@@ -187,7 +187,7 @@ Nos desplazamos hacia el volcán, para la jornada por la que se viene al este.
 
 **Capas de verdad:** se sale de Catania con veinticinco grados y a tres mil metros puede haber cinco, con viento fuerte.
 
-Por la tarde están los **cráteres Silvestri** a cota baja, gratuitos y accesibles en coche, o una **bodega del Etna con cita previa**. Las vides aquí suelen ser **de pie franco**, porque en el suelo de lava la **filoxera** nunca llegó, y hay cepas de más de cien años. En veinte años el Etna se ha convertido en uno de los territorios vinícolas más interesantes de Europa, y en una bodega se entiende el porqué.
+Por la tarde están los **cráteres Silvestri** a cota baja, gratuitos y accesibles en coche, o una **bodega del Etna con cita previa**. Las vides aquí suelen ser **de pie franco**, porque en el suelo de lava la **filoxera** nunca llegó, y hay cepas de más de cien años. En veinte años el Etna se ha convertido en uno de los territorios vinícolas más interesantes de Europa, y en una bodega se entiende el porqué. También aquí hay una finca de Donnafugata, en **contrada Statella, en Randazzo**, abierta todo el año salvo los lunes, con reserva.
 
 **En la práctica:** boletín del INGV la noche antes · teleférico desde el Rifugio Sapienza, luego todoterreno y guía, a reservar · botas de trekking, cortavientos, capas · cráteres Silvestri gratuitos · bodegas del Etna solo con cita.
 
@@ -248,7 +248,7 @@ Está el **mercado de la Pescheria**, en una plaza detrás de la Catedral, uno d
 - **En el sur:** el chocolate de Módica, el pescado de Vendicari, la cocina ibleana.
 - **En el este:** pasta alla Norma en Catania, erizos en Siracusa, el pez espada.
 - **En todas partes:** cannoli **rellenados en el momento**, cassata, granita con brioche col tuppo de desayuno, y el pistacho de Bronte.
-- **Para beber:** Etna Rosso y Bianco, Nero d'Avola, Cerasuolo di Vittoria, Grillo, Marsala, y el Passito como postre.
+- **Para beber:** Etna Rosso y Bianco, Nero d'Avola, Cerasuolo di Vittoria, Grillo, Marsala, y el Passito como postre. Y los vinos de **Donnafugata**, la bodega que me gustó muchísimo.
 - **Regla general:** en Sicilia se come mal sobre todo en los sitios con vistas. En los pueblos del interior y en las trattorias de barrio el nivel medio es muy alto y los precios son bajos.
 
 ## Consejos prácticos / errores que no hay que repetir

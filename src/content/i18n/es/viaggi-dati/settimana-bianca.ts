@@ -27,7 +27,7 @@ export const settimanaBiancaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: "por libre, con forfait y alojamiento reservados en paquete",
+    conChiSonoPartito: "por libre, muchas veces a lo largo de los años, con forfait y alojamiento reservados en paquete",
     cosaCercavo: undefined,
     treEsperienzePiuBelle: "El Sellaronda saliendo a las nueve, la primera pista pisada de la mañana, la subida con las pieles en silencio",
     cosaCambierei: undefined,

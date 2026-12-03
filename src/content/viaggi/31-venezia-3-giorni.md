@@ -1,7 +1,7 @@
 # Venezia in 3 giorni, fuori dall'asse Rialto-San Marco
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare)
-**Periodo del viaggio:**
+**Periodo del viaggio:** più volte negli anni, senza date precise
 **Durata:** 3 giorni, 2 notti
 **Compagni di viaggio:** con amici, in autonomia, tutto a piedi e in vaporetto
 **Categoria:** Europa · Italia · Venezia · arte · laguna · gastronomia
@@ -20,7 +20,7 @@ Tre giorni sono la misura giusta per fare le cose grandi senza rinunciare al res
 ## Scheda pratica
 - **Contributo di accesso:** in determinate date Venezia applica **un contributo per chi entra in città in giornata**, con **prenotazione e codice da esibire**. **Chi pernotta in città è esente, ma deve comunque registrarsi** (di norma lo fa la struttura, che applica a parte la tassa di soggiorno). **Date, importi e modalità sono cambiati più volte dall'introduzione**: vanno controllati sul sito del Comune prima di partire, perché la sanzione per chi non è in regola è salata.
 - **Quando andare:** **da novembre a marzo, fuori dal Carnevale**, Venezia è sé stessa: nebbia, poca gente, luce bassa, prezzi civili. **Da giugno ad agosto è il momento peggiore**: caldo, umido, saturo, e d'estate i canali minori hanno un odore che nessuna guida menziona. **Aprile-maggio e ottobre** sono il compromesso. **Carnevale, Redentore (luglio) e Regata Storica (settembre)** sono spettacolari e insieme ingestibili: ci si va apposta o si evitano.
-- **Acqua alta:** riguarda soprattutto **autunno e inverno**. Il sistema di barriere mobili **MOSE** è entrato in funzione e ha ridotto moltissimo gli allagamenti, **ma non li ha eliminati**: viene azionato sopra soglie decise di volta in volta, e le maree minori passano. Il Centro maree del Comune pubblica le previsioni e la città suona le sirene. Il consiglio: controllare le previsioni la sera prima, e **stivali di gomma leggeri nello zaino** se si va in stagione. Le passerelle coprono i percorsi principali, non tutti.
+- **Acqua alta:** riguarda soprattutto **autunno e inverno**. Il sistema di barriere mobili **MOSE** è entrato in funzione e ha ridotto moltissimo gli allagamenti, **ma non li ha eliminati**: viene azionato sopra soglie decise di volta in volta, e le maree minori passano. Il Centro maree del Comune pubblica le previsioni e la città suona le sirene. Il consiglio: controllare le previsioni la sera prima, e **stivali di gomma leggeri nello zaino** se si va in stagione. Le passerelle coprono i percorsi principali, non tutti. *Il mio ricordo: noi l'acqua alta non l'abbiamo trovata.*
 - **Prenotazioni utili:**
   - **Basilica di San Marco:** l'ingresso in sé costa circa 10 €, ma **la prenotazione online con orario salta una coda che in alta stagione è di un'ora e più**, e vale ogni centesimo. **Pala d'Oro** e **Museo di San Marco con la Loggia dei Cavalli** sono biglietti aggiuntivi: **la Loggia va fatta**, perché si esce sul balcone sopra la piazza. **Dress code: spalle e ginocchia coperte**, e **gli zaini grandi non entrano**. C'è un deposito gratuito in una calle vicina, e chi non lo sa perde mezz'ora.
   - **Palazzo Ducale:** biglietto cumulativo con i musei di Piazza San Marco. Gli **Itinerari Segreti**, che portano nelle stanze amministrative, nella sala della tortura e nei Piombi da cui evase Casanova, **sono su prenotazione, in piccoli gruppi, e finiscono presto**.
@@ -62,7 +62,7 @@ Al tramonto siamo andati sulle **Zattere**, la lunga riva affacciata sulla Giude
 
 La sera a **cicchetti** tra i bacari di Dorsoduro e San Polo, in piedi, spostandoci da un banco all'altro. È il modo giusto di cenare a Venezia, e costa una frazione di un ristorante.
 
-**In pratica:** Accademia e Peggy Guggenheim con biglietti propri, la Guggenheim chiude il martedì · Frari con biglietto d'ingresso, oppure con il Chorus Pass · Scuola Grande di San Rocco con biglietto, specchi a disposizione · tutto a piedi tra Dorsoduro e San Polo · cicchetti al banco, pochi euro l'uno con l'ombra.
+**In pratica:** Accademia e Peggy Guggenheim con biglietti propri, la Guggenheim chiude il martedì · Frari con biglietto d'ingresso, oppure con il Chorus Pass · Scuola Grande di San Rocco con biglietto, specchi a disposizione · tutto a piedi tra Dorsoduro e San Polo · cicchetti al banco, pochi euro l'uno con l'ombra · quattro bacari storici di San Polo, dietro Rialto: **Cantina Do Mori** (chiusa la domenica), **All'Arco** (solo mattina e pranzo), **Cantina Do Spade** e **Al Mercà**, in campo Bella Vienna.
 
 ### Giorno 3 — Cannaregio, il Ghetto e le isole
 La mattina in **Cannaregio**, il sestiere più abitato e il meno visitato dei sei. **Il Ghetto di Venezia è il primo ghetto del mondo**: nel 1516 la Repubblica obbligò gli ebrei a risiedere in quest'area chiusa da cancelli sorvegliati, e la parola stessa viene da qui, dalla fonderia ("geto") che c'era prima. Siccome non si poteva costruire in larghezza, **si è costruito in altezza**: i palazzi del Campo di Ghetto Nuovo hanno **piani bassissimi e più livelli di qualunque altro edificio veneziano**, e si vede a occhio nudo. Ci sono cinque sinagoghe storiche, visitabili con accompagnamento tramite il **Museo Ebraico**. **Orari e disponibilità cambiano** e dipendono dalle festività: conviene controllarli prima.
@@ -98,6 +98,7 @@ Il pomeriggio è per la **laguna nord**, in vaporetto:
 
 ## Dove abbiamo dormito
 - **In città, non a Mestre.** È la scelta da cui dipende il viaggio: dormire a Mestre significa vedere Venezia solo nelle ore in cui è piena.
+- **Giudecca**, dove abbiamo dormito noi: l'isola di fronte alle Zattere, oltre il canale, collegata dal vaporetto.
 - **Cannaregio** e **Castello** per stare in centro a prezzi umani e in quartieri abitati.
 - **Dorsoduro** per il miglior equilibrio tra bellezza, quiete e posizione.
 - **San Marco** costa molto e la sera si svuota di veneziani.
@@ -106,6 +107,7 @@ Il pomeriggio è per la **laguna nord**, in vaporetto:
 ## Dove abbiamo mangiato
 - **Cicchetti al bancone** nei bacari, con l'ombra, cambiando locale ogni due o tre assaggi.
 - **Sarde in saor**, **baccalà mantecato**, **folpetti**, **fegato alla veneziana**.
+- **Quattro bacari storici da cui cominciare** (consigli, non posti del viaggio), tutti a San Polo nelle calli dietro il mercato di Rialto: **Cantina Do Mori**, in calle dei Do Mori, il più antico, con i francobolli e i cicchetti al banco, chiuso la domenica · **All'Arco**, in calle dell'Arco, con i cicchetti fatti al momento, aperto solo la mattina e a pranzo · **Cantina Do Spade**, in calle de le Do Spade, bacaro e osteria, con i fiori di zucca ripieni di baccalà · **Al Mercà**, in campo Bella Vienna, un banco senza sedie dove si beve in piedi nel campo.
 - **Le moeche**, se si capita nella breve stagione della muta.
 - **Il risotto di gò**, fatto con un pesce di laguna che non si trova altrove.
 - **Da bere:** lo **spritz veneziano**, più amaro; i bianchi friulani e veneti; il Prosecco della zona vera, quella delle colline tra Conegliano e Valdobbiadene.
@@ -129,7 +131,7 @@ Venezia è bella tutta, cavolo. Se devo dare un consiglio: dormirci, in città e
 ## Nota su questa bozza
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. **Il contributo di accesso, le sue date e le sue modalità sono cambiati più volte** dall'introduzione; le tariffe ufficiali delle gondole, le linee di traghetto attive sul Canal Grande, gli orari del Museo Ebraico e le soglie di attivazione del MOSE vanno riverificati prima di partire.
 
-**Cosa manca ancora:** anno e date, alloggi e prezzi, se si è visto acqua alta, quali bacari sono stati provati davvero, se si è arrivati a Torcello, aneddoti veri al posto delle bozze.
+**Cosa manca ancora:** nome dell'alloggio e prezzi, se si è arrivati a Torcello, aneddoti veri al posto delle bozze.
 
 ## Foto/media
 - [ ] foto dei mosaici della basilica di San Marco

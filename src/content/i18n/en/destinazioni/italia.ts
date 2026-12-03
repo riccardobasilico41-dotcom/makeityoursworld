@@ -268,9 +268,11 @@ export const destinazioniItalia: Destinazione[] = [
       {
         "nome": "Pale di San Martino",
         "testo": "The Trentino group that looks like the moon: a high rock plateau, without trees or meadows, ringed by spires. For the quality of its scenery it is one of the least crowded places in the Dolomites.",
-        "come": "From San Martino di Castrozza the Colverde and Rosetta cable cars lead to the Rifugio Rosetta. From there you walk across the plateau.",
-        "quando": "Late June to late September. The weather changes fast: leave early in the morning.",
+        "come": "From San Martino di Castrozza the Colverde gondola and the Rosetta cable car lead to the Rifugio Rosetta, on the plateau. Above the village is Passo Rolle, with the view of the Cimon della Pala and the Baita Segantini: from 15 June to 15 September the road to the hut is closed to cars, so you walk up or take the shuttle. On the north side, from Paneveggio, you enter the Val Venegia. From the Val di Fassa, Passo Rolle is about 40 minutes by car.",
+        "quando": "Late June to late September: in summer 2026 Colverde and Rosetta are open from 20 June to 27 September. The weather changes fast: leave early in the morning.",
         "tempo": "a full day",
+        "costo": "Colverde plus Rosetta €34 round trip (summer 2026); Passo Rolle-Baita Segantini shuttle €5",
+        "url": "https://www.sanmartino.com",
         "lat": 46.26744,
         "lng": 11.83902,
         "consiglio": "There are no landmarks on the plateau and in fog it is easy to get lost: carry a map or a downloaded GPS track."
@@ -1030,7 +1032,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "Is the Sellaronda suitable for an intermediate skier?",
-        "risposta": "Yes, the runs are almost all blue and red. What tires you is the length: start at nine, anticlockwise (green signs) to find shorter queues, and check the wind and the times of the last lifts."
+        "risposta": "Yes, the runs are almost all blue and red. What tires you is the length: start at nine, in whichever direction you prefer (green signs anticlockwise, orange clockwise: I've done both), and check the wind and the times of the last lifts."
       },
       {
         "domanda": "Can I reach the slopes without a car?",
@@ -1793,7 +1795,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "Where to stay in Florence?",
-        "risposta": "Oltrarno or Sant'Ambrogio for a lived-in neighbourhood, Santa Maria Novella for train convenience. In the centre a double starts at about €150 and often tops €250 in high season."
+        "risposta": "The Oltrarno, for example San Frediano, just across the river and a ten-minute walk from the centre, or Sant'Ambrogio for a lived-in neighbourhood, Santa Maria Novella for train convenience. In the centre a double starts at about €150 and often tops €250 in high season."
       }
     ],
     esperienzeSlugs: ['cupola-brunelleschi'],
@@ -2134,7 +2136,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "Is it better to stay in Venice or Mestre?",
-        "risposta": "Mestre costs about half and is ten minutes by train, but you miss the city in the evening and early morning. For one or two nights it makes sense to pay more to stay in Cannaregio or Castello."
+        "risposta": "Mestre costs about half and is ten minutes by train, but you miss the city in the evening and early morning. For one or two nights it makes sense to pay more to stay in Cannaregio, Castello or on the Giudecca, the island across from the Zattere."
       },
       {
         "domanda": "What happens with acqua alta?",
@@ -2496,7 +2498,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "Where to stay in Naples?",
-        "risposta": "The historic centre to have everything on foot and spend little, Chiaia for the sea and nightlife, Vomero for quiet. A double runs from about €70 in the centre to €200 on the seafront."
+        "risposta": "The historic centre to have everything on foot and spend little, Chiaia for the sea and nightlife, Posillipo for the view over the gulf and more calm, Vomero for quiet. A double runs from about €70 in the centre to €200 on the seafront."
       }
     ],
     esperienzeSlugs: ['pompei-ercolano', 'napoli-sotterranea', 'pizza-napoletana'],
@@ -2843,7 +2845,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "Where is best to stay in Milan?",
-        "risposta": "Brera and the centre to walk everywhere, the Navigli for evenings, the Stazione Centrale area to spend less. With the metro, location matters less than in other cities."
+        "risposta": "Brera and the centre to walk everywhere, Wagner and Repubblica to be close to everything and in a quiet area, the Navigli for evenings, the Stazione Centrale area to spend less. With the metro, location matters less than in other cities."
       },
       {
         "domanda": "Can you drive into central Milan?",

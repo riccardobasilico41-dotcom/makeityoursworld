@@ -1,7 +1,7 @@
 # On the Routes of the Great Wines: Langhe, Valpolicella and Tuscany in 10 Days
 
 **Stato bozza:** 🟡 in progress (itinerary and practical information verified; the first-person passages are written as a draft to be reread and personalized — the names of the wineries are left out on purpose, because the choice is too personal)
-**Periodo del viaggio:**
+**Periodo del viaggio:** several times over the years, no precise dates; not during the harvest
 **Durata:** 10 days, 9 nights
 **Compagni di viaggio:** with friends, independent, with a rental car and wineries booked
 **Categoria:** Europa · Italia · vino · enogastronomia · paesaggi
@@ -11,7 +11,7 @@
 ## Apertura personale
 Italy is the world's largest wine producer and has over five hundred catalogued native varieties: more than any other country, and not by a little. Three wine landscapes are UNESCO heritage. As a trip, though, wine works mostly as a pretext: it is the best way to cross agricultural Italy instead of monumental Italy, and for talking with the people who make things instead of the ones who tell the story. In an Italian winery, unlike many French regions, the person who receives you is almost always the one who makes the wine, and that completely changes the kind of conversation. On one condition, which is also the only real rule of this itinerary: **you book, you don't just show up.**
 
-*My memory: choosing the winery is impossible, it's far too personal. It depends on your taste, your budget and the experience you're after: something more refined or something more authentic.*
+*My memory: choosing the winery is impossible, it's far too personal. It depends on your taste, your budget and the experience you're after: something more refined or something more authentic. It wasn't harvest time, but the wines were all very good.*
 
 ## Scheda pratica
 - **When to go:** **September and October**, during the harvest, when the wineries are at work and you see the process instead of the story. April-June is the second window. **In August many wineries close** or are preparing; from November to March visits are reduced.
@@ -136,7 +136,7 @@ From the Val d'Orcia to Florence it's a little under two hours, along the Via Ca
 - **Bring something to protect the bottles**, because they pile up.
 
 ## Chiusura personale
-This was our route: the Langhe, Valpolicella, the Prosecco hills, Chianti and Montalcino, all the way to the Val d'Orcia. I'm not naming any wineries, on purpose: choosing one is impossible, it's far too personal. It depends on your taste, your budget and the experience you're after, something more refined or something more authentic.
+This was our route: the Langhe, Valpolicella, the Prosecco hills, Chianti and Montalcino, all the way to the Val d'Orcia. I'm not naming any wineries, on purpose: choosing one is impossible, it's far too personal. It depends on your taste, your budget and the experience you're after, something more refined or something more authentic. It wasn't harvest time, but the wines were all very good.
 
 ## Tag
 `#vino` `#italia` `#langhe` `#barolo` `#valpolicella` `#amarone` `#prosecco` `#chianti` `#brunello` `#vendemmia` `#enogastronomia`

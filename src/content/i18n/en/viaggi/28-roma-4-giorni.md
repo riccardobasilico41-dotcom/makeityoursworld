@@ -1,7 +1,7 @@
 # Rome in 4 Days (and How to Do It in 2 Without Ruining It)
 
 **Stato bozza:** 🟡 in progress (itinerary and practical information verified; the first-person passages are written as a draft to be reread and personalized)
-**Periodo del viaggio:**
+**Periodo del viaggio:** several times over the years, no precise dates
 **Durata:** 4 days, 3 nights — with a compressed 2-day version
 **Compagni di viaggio:** with friends, independent, all on foot and by metro
 **Categoria:** Europa · Italia · Roma · archeologia · arte · gastronomia
@@ -60,7 +60,7 @@ Then the **Raphael Rooms**, with the School of Athens, and finally the **Sistine
 
 On the way out we entered **St. Peter's Basilica**. Inside, scale is what counts: the letters of the frieze at the base of the dome are almost two meters tall and from the ground look normal, and it's all built to achieve this effect. Michelangelo's **Pietà** is immediately on the right, **behind glass** since 1972.
 
-If your legs hold up, there's the **dome**: elevator to the terrace and then **the final climb on foot up a staircase that narrows and tilts** following the curve of the dome. It's not a figure of speech: at the end you walk crooked. At the top is the best view of Rome and the Vatican Gardens, which otherwise can't be seen.
+Then we climbed the **dome**: elevator to the terrace and then **the final climb on foot up a staircase that narrows and tilts** following the curve of the dome. It's not a figure of speech: at the end you walk crooked. At the top is the best view of Rome and the Vatican Gardens, which otherwise can't be seen.
 
 For the evening, **Prati**, which is right there and is a real neighborhood, or **Trastevere**, across the river.
 
@@ -86,9 +86,11 @@ This is the day that separates those who have seen Rome from those who have seen
 
 **Option B: Ostia Antica.** With half an hour by train you reach **an entire Roman city**, with streets, baths, multi-story insulae, the firefighters' barracks and the theater. Anyone who has seen Pompeii finds Ostia less dramatic but **far more walkable and almost empty**. It's the best way to understand what an average Roman city was like.
 
-**Option C: Testaccio, Aventine, Domus Aurea.** **Testaccio** with the market and the tradition of the **quinto quarto**, the **Non-Catholic Cemetery** with the tombs of Keats and Shelley and **Monte Testaccio**, an artificial hill made of **fifty million broken olive-oil amphorae** accumulated over three centuries: the dump of ancient Rome, turned into a landform. Then the **Aventine** with the **Orange Garden** and the famous **keyhole of the Priory of the Knights of Malta**, through which the dome of St. Peter's is framed at the end of an avenue of hedges. If you managed to book, the **Domus Aurea** closes the day: it's Nero's villa, visited with a hard hat in a permanent restoration site, and has a virtual-reality reconstruction of the octagonal hall.
+**Option C: Testaccio, Aventine, Domus Aurea.** **Testaccio** with the market and the tradition of the **quinto quarto**, the **Non-Catholic Cemetery** with the tombs of Keats and Shelley and **Monte Testaccio**, an artificial hill made of **fifty million broken olive-oil amphorae** accumulated over three centuries: the dump of ancient Rome, turned into a landform. Then the **Aventine** with the **Orange Garden** and the famous **keyhole of the Priory of the Knights of Malta**, through which the dome of St. Peter's is framed at the end of an avenue of hedges. If you managed to book, the **Domus Aurea** closes the day. *My memory: I went inside the Domus Aurea.* It's Nero's villa, visited with a hard hat in a permanent restoration site, and has a virtual-reality reconstruction of the octagonal hall.
 
 Evening in **Trastevere**, but on the side streets, not the central one.
+
+If you stay in Testaccio for dinner, there are three well-known trattorias a few steps from Monte Testaccio: **Felice a Testaccio**, Via Mastro Giorgio 29, with cacio e pepe tossed at the table and online booking only; **Flavio al Velavevodetto**, Via di Monte Testaccio 97, dug into the hill of amphorae; **Da Bucatino**, Via Luca della Robbia 84, closed Mondays.
 
 **In practice:** bus 118 goes to the Appia Antica, and bikes can be rented at the Park's information points · each catacomb has a different weekly closing day: pick them by the calendar · Ostia Antica by the Roma-Lido train from Porta San Paolo station, next to Piramide metro, on a normal city ticket · Ostia excavations closed on Mondays · Domus Aurea by reservation only and on limited days.
 
@@ -127,6 +129,7 @@ Two days in Rome work only if you accept one rule: **you give up the Vatican or 
 
 ## Dove abbiamo dormito
 - **Monti** is the best choice for those who want to be in the center without being in the shop window: it's within walking distance of the Forums and remains a lived-in neighborhood.
+- **The area depends on what you're after.** *My memory: Trastevere is chaos, but there's food and life.*
 - **Trastevere** is beautiful and noisy, and in the evening the central streets are a fair.
 - **Prati** is convenient for the Vatican, orderly and quieter, with somewhat more human prices.
 - **Termini area** costs less and is very convenient for trains, but it's the least pleasant part of the center.
@@ -140,6 +143,7 @@ Two days in Rome work only if you accept one rule: **you give up the Vatican or 
 - **The maritozzo with cream** for breakfast, at least once.
 - **To drink:** the whites of the Castelli and Cesanese, the Lazio red almost nobody knows.
 - **La Gattabuia**, in Trastevere, in an old tavern that was once a prison. *My memory: I like La Gattabuia, it's a former jail. But there are lots of places, in lots of different areas, where you eat well.*
+- **Other well-known osterie, in different areas** (suggestions, not places from the trip): **Armando al Pantheon**, Salita de' Crescenzi 31, a family trattoria since 1961, closed Saturday and Sunday evenings, online booking only · **Da Enzo al 29**, Via dei Vascellari 29 in Trastevere, small and no bookings, so expect a line · **Roscioli Salumeria con Cucina**, Via dei Giubbonari 21 near Campo de' Fiori, for the carbonara and cured meats, book ahead · **Da Cesare al Casaletto**, Via del Casaletto 45 in Monteverde, at the end of tram 8, for the fritti and gnocchi, closed Wednesdays · in Testaccio **Felice**, **Flavio al Velavevodetto** and **Da Bucatino**.
 - **General rule:** moving **three blocks** away from the main monuments changes the quality and halves the bill. Restaurants with an English menu, photos of the dishes on display and a tout at the door aren't necessarily bad, but they're definitely touristy and overpriced. *My memory: the ones with English menus or a tout are usually meh. The idea is to move a little out of the center to eat more authentically.*
 
 ## Practical tips / mistakes not to repeat

@@ -21,7 +21,7 @@ export const consiglioDoveDormireSingapore: Consiglio = {
         "Singapore è piccola e la metropolitana arriva ovunque in pochi minuti, ma dormire costa caro. Ecco le zone migliori, che cosa offre ognuna e qualche hotel per fascia di prezzo.",
       corpo: `Per un primo viaggio a Singapore le zone migliori sono **Chinatown e Tanjong Pagar** e **Bugis e Kampong Glam**: centrali, con gli hawker centre sotto casa, a pochi minuti di metro da Marina Bay e molto più economiche. **Marina Bay** è la scelta di chi vuole la vista e accetta di pagare il doppio. **Clarke Quay e Robertson Quay** vanno bene per le serate sul fiume, **Orchard** per lo shopping, **Sentosa** per una vacanza di mare con i bambini.
 
-Il conto è il punto debole della città: gli alloggi costano molto più che nel resto del sud-est asiatico, mentre trasporti e cibo restano economici. Io a Singapore ho seguito la regola di dormire a Chinatown o a Bugis: Marina Bay costa il doppio per essere a dieci minuti di metropolitana da dove si dorme comunque bene.
+Il conto è il punto debole della città: gli alloggi costano molto più che nel resto del sud-est asiatico, mentre trasporti e cibo restano economici. A Singapore sono stato tante volte; nel viaggio con la Malesia, ad agosto 2025, abbiamo dormito nella zona di Marina Bay. Chi vuole spendere meno sta a Chinatown o a Bugis: Marina Bay costa il doppio per essere a dieci minuti di metropolitana da dove si dorme comunque bene.
 
 ## Le zone, una per una
 
@@ -91,7 +91,7 @@ A Sentosa per il mare e le piscine, oppure a Orchard Road per la comodità dei t
         'Singapore is small and the MRT reaches everywhere in minutes, but sleeping is expensive. Here are the best areas, what each offers and a few hotels by price range.',
       corpo: `For a first trip to Singapore the best areas are **Chinatown and Tanjong Pagar** and **Bugis and Kampong Glam**: central, with hawker centres on the doorstep, a few MRT minutes from Marina Bay and much cheaper. **Marina Bay** is for those who want the view and accept paying double. **Clarke Quay and Robertson Quay** suit evenings by the river, **Orchard** is for shopping, **Sentosa** for a beach holiday with children.
 
-The bill is the city's weak point: accommodation costs far more than anywhere else in Southeast Asia, while transport and food stay cheap. In Singapore I followed the rule of sleeping in Chinatown or Bugis: Marina Bay costs twice as much to be ten MRT minutes from where you sleep perfectly well anyway.
+The bill is the city's weak point: accommodation costs far more than anywhere else in Southeast Asia, while transport and food stay cheap. I've been to Singapore many times; on the trip with Malaysia in August 2025 we stayed in the Marina Bay area. If you want to spend less, stay in Chinatown or Bugis: Marina Bay costs twice as much to be ten MRT minutes from where you sleep perfectly well anyway.
 
 ## The areas, one by one
 
@@ -161,7 +161,7 @@ On Sentosa for the beach and pools, or on Orchard Road for easy transport.`,
         'Singapur es pequeña y el metro llega a todas partes en pocos minutos, pero dormir es caro. Estas son las mejores zonas, lo que ofrece cada una y algunos hoteles por precio.',
       corpo: `Para un primer viaje a Singapur las mejores zonas son **Chinatown y Tanjong Pagar** y **Bugis y Kampong Glam**: céntricas, con hawker centres al lado de casa, a pocos minutos de metro de Marina Bay y mucho más baratas. **Marina Bay** es para quien quiere la vista y acepta pagar el doble. **Clarke Quay y Robertson Quay** van bien para las noches junto al río, **Orchard** para las compras y **Sentosa** para unas vacaciones de playa con niños.
 
-La cuenta es el punto débil de la ciudad: el alojamiento cuesta mucho más que en el resto del sudeste asiático, mientras que el transporte y la comida siguen siendo baratos. En Singapur seguí la regla de dormir en Chinatown o en Bugis: Marina Bay cuesta el doble por estar a diez minutos de metro de donde se duerme igual de bien.
+La cuenta es el punto débil de la ciudad: el alojamiento cuesta mucho más que en el resto del sudeste asiático, mientras que el transporte y la comida siguen siendo baratos. He estado en Singapur muchas veces; en el viaje con Malasia, en agosto de 2025, dormimos en la zona de Marina Bay. Quien quiere gastar menos se queda en Chinatown o en Bugis: Marina Bay cuesta el doble por estar a diez minutos de metro de donde se duerme igual de bien.
 
 ## Las zonas, una a una
 

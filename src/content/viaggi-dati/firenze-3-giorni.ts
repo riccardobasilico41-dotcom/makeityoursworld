@@ -25,7 +25,7 @@ export const firenze3GiorniMeta: TripMeta = {
   puntiForti: [
     'La cupola del Brunelleschi, salita passando tra i due gusci della calotta autoportante',
     'Il Museo dell\'Opera del Duomo, con le Porte del Paradiso originali e la Pietà Bandini, che quasi tutti saltano',
-    'San Miniato al Monte al tramonto, con i vespri in gregoriano e un decimo della gente di Piazzale Michelangelo',
+    'San Miniato al Monte al tramonto, con un decimo della gente di Piazzale Michelangelo',
   ],
   criticita: [
     'La cupola si sale solo con prenotazione a fascia oraria e gli slot finiscono in alta stagione',
@@ -39,7 +39,7 @@ export const firenze3GiorniMeta: TripMeta = {
     percheHoScelto: undefined,
     conChiSonoPartito: 'in autonomia, tutto a piedi',
     cosaCercavo: undefined,
-    treEsperienzePiuBelle: 'Il passaggio tra i due gusci della cupola, i Prigioni incompiuti di Michelangelo all\'Accademia, i vespri gregoriani a San Miniato al tramonto',
+    treEsperienzePiuBelle: 'Il passaggio tra i due gusci della cupola, i Prigioni incompiuti di Michelangelo all\'Accademia, la bistecca sui colli alla Trattoria Omero ad Arcetri',
     cosaCambierei: undefined,
     aChiLoConsiglio: undefined,
   },
@@ -54,8 +54,8 @@ export const firenze3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 1 — Il complesso del Duomo e il centro',
       tratta: 'Cupola, Battistero, Campanile e Museo dell\'Opera del Duomo',
-      pernottamento: 'Firenze, centro storico o Oltrarno',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Firenze, Oltrarno (San Frediano)',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'biglietto cumulativo del complesso del Duomo con validità a giorni; cupola solo su prenotazione oraria',
       destinazioneSlug: 'firenze',
@@ -65,8 +65,8 @@ export const firenze3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 2 — Uffizi e Oltrarno',
       tratta: 'Uffizi al mattino, Oltrarno nel pomeriggio, San Miniato al tramonto',
-      pernottamento: 'Firenze',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Firenze, Oltrarno',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'Uffizi con slot fortemente consigliato; Cappella Brancacci con accesso contingentato',
       destinazioneSlug: 'firenze',

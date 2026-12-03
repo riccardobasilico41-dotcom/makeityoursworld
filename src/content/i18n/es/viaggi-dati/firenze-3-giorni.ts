@@ -18,7 +18,7 @@ export const firenze3GiorniMeta: TripMeta = {
   puntiForti: [
     'La cúpula de Brunelleschi, subida pasando entre las dos cáscaras de la bóveda autoportante',
     'El Museo dell\'Opera del Duomo, con las Puertas del Paraíso originales y la Piedad Bandini, que casi todos se saltan',
-    'San Miniato al Monte al atardecer, con las vísperas en gregoriano y una décima parte de la gente de la Piazzale Michelangelo',
+    'San Miniato al Monte al atardecer, con una décima parte de la gente de la Piazzale Michelangelo',
   ],
   criticita: [
     'La cúpula solo se sube con reserva de franja horaria y las franjas se agotan en temporada alta',
@@ -32,7 +32,7 @@ export const firenze3GiorniMeta: TripMeta = {
     percheHoScelto: undefined,
     conChiSonoPartito: 'por libre, todo a pie',
     cosaCercavo: undefined,
-    treEsperienzePiuBelle: 'El paso entre las dos cáscaras de la cúpula, los Prisioneros inacabados de Miguel Ángel en la Academia, las vísperas gregorianas en San Miniato al atardecer',
+    treEsperienzePiuBelle: 'El paso entre las dos cáscaras de la cúpula, los Prisioneros inacabados de Miguel Ángel en la Academia, la bistecca en las colinas, en la Trattoria Omero de Arcetri',
     cosaCambierei: undefined,
     aChiLoConsiglio: undefined,
   },
@@ -47,8 +47,8 @@ export const firenze3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Día 1 — El complejo del Duomo y el centro',
       tratta: 'Cúpula, Baptisterio, Campanile y Museo dell\'Opera del Duomo',
-      pernottamento: 'Florencia, centro histórico u Oltrarno',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Florencia, Oltrarno (San Frediano)',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'entrada combinada del complejo del Duomo con validez por días; cúpula solo con reserva horaria',
       destinazioneSlug: 'firenze',
@@ -58,8 +58,8 @@ export const firenze3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Día 2 — Uffizi y Oltrarno',
       tratta: 'Uffizi por la mañana, Oltrarno por la tarde, San Miniato al atardecer',
-      pernottamento: 'Florencia',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Florencia, Oltrarno',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'Uffizi con franja muy recomendada; Capilla Brancacci con acceso limitado',
       destinazioneSlug: 'firenze',

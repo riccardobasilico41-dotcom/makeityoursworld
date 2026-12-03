@@ -21,7 +21,7 @@ export const guidaArabiaSaudita: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Ho fatto questo giro con amici, in dodici giorni e con tre voli interni: Jeddah e il suo centro storico, AlUla con Hegra, Riyadh con Diriyah e l\'Edge of the World, poi le montagne dell\'Asir.',
+    'Ho fatto questo giro con amici a marzo, con il visto turistico, in dodici giorni e con tre voli interni: Jeddah e il suo centro storico, AlUla con Hegra, Riyadh con Diriyah e l\'Edge of the World, poi le montagne dell\'Asir.',
     'Prima di tutto un avviso che nel mio viaggio non c\'era. Da luglio 2026 Viaggiare Sicuri raccomanda di non andare nelle province di Jazan, Najran e Aseer, colpite da attacchi Houthi. Abha, Rijal Almaa e Habala (giorni 9-11) sono nella provincia di Aseer: oggi quei tre giorni non li rifarei. Controlla la scheda prima di partire.',
     'Qui trovi le strade e i voli, i posti con coordinate, le regole del paese (visto, alcol, abbigliamento, foto), i numeri di emergenza, il Consolato a Jeddah e l\'Ambasciata a Riad. L\'Arabia Saudita cambia regole più in fretta di qualunque guida: per Hegra e Diriyah prezzi e orari vanno presi dal sito ufficiale.',
   ],
@@ -281,7 +281,7 @@ export const guidaArabiaSaudita: Guida = {
         { voce: 'Valuta', valore: 'Riyal saudita (SAR). Carte e contactless ovunque in città, taxi compresi; contanti per souq e villaggi.', fonti: ['vs'] },
         { voce: 'Telefono', valore: 'Copertura buona lungo le direttrici; le chiamate WhatsApp funzionano, a differenza di Emirati e Qatar.' },
         { voce: 'Fuso orario', valore: '2 ore avanti all\'Italia d\'inverno, 1 d\'estate.', fonti: ['vs'] },
-        { voce: 'Clima', valore: 'Da novembre a marzo; in estate a Riyadh si superano i 50 gradi e Jeddah è umidissima.', fonti: ['vs'] },
+        { voce: 'Clima', valore: 'Da novembre a marzo; in estate a Riyadh si superano i 50 gradi e Jeddah è umidissima. Noi ci siamo andati a marzo e di giorno faceva già caldo.', fonti: ['vs'] },
         { voce: 'Acqua', valore: 'Quella del rubinetto non si beve.' },
       ],
     },

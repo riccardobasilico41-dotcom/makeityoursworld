@@ -1,7 +1,7 @@
 # Malasia y Singapur en dos semanas: de Kuala Lumpur al estrecho, comiendo
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:**
+**Periodo del viaggio:** agosto de 2025
 **Durata:** 14 días, 13 noches
 **Compagni di viaggio:** con amigos, por nuestra cuenta, con autobuses interurbanos, el tren ETS y el autobús de frontera a Singapur
 **Categoria:** Asia · Malesia · Singapore · gastronomia · città coloniali · giungla
@@ -12,7 +12,7 @@
 Malasia es el país más infravalorado del sudeste asiático y probablemente el más fácil para viajar: buenas carreteras, autobuses puntuales, inglés hablado en todas partes, precios bajos y ninguna de las complicaciones que en otros sitios te hacen perder los primeros días. Es también, sin demasiada competencia, el lugar donde mejor se come de toda la región, porque tres comunidades, la malaya, la china y la india, conviven en las mismas ciudades desde hace generaciones sin que ninguna haya aguado su cocina. Este itinerario baja por la costa oeste, de la capital al estrecho, y termina en Singapur: catorce días en los que se pasa de una ciudad vertical a una selva de ciento treinta millones de años, de una meseta donde hace falta la sudadera a dos puertos coloniales Patrimonio de la Humanidad de la UNESCO, y se come cinco veces al día sin gastar nunca más de diez euros por comida.
 
 ## Scheda pratica
-- **Cuándo ir:** este itinerario sigue la **costa oeste**, así que la ventana es **de diciembre a marzo**. La regla que confunde a todo el mundo es que las dos costas malasias tienen monzones opuestos: la costa este y las Perhentian van de mayo a septiembre y **cierran casi del todo de noviembre a febrero**. Elegir la costa va antes que elegir las fechas.
+- **Cuándo ir:** este itinerario sigue la **costa oeste**, así que la ventana es **de diciembre a marzo**. La regla que confunde a todo el mundo es que las dos costas malasias tienen monzones opuestos: la costa este y las Perhentian van de mayo a septiembre y **cierran casi del todo de noviembre a febrero**. Elegir la costa va antes que elegir las fechas. Nosotros fuimos en agosto de 2025 y añadimos las Perhentian, que en ese mes están en plena temporada.
 - **Documentos, Malasia:** pasaporte con 6 meses de validez restante, sin visado para los ciudadanos de la UE hasta 90 días, pero la **MDAC (Malaysia Digital Arrival Card)** es obligatoria desde el 1 de enero de 2024 (se introdujo el 1 de diciembre de 2023): declaración online gratuita que hay que rellenar dentro de los tres días anteriores a la llegada, sea cual sea la vía de entrada. Se hace en el portal oficial de Inmigración: las webs que la cobran son intermediarios.
 - **Documentos, Singapur:** misma lógica. Sin visado hasta 90 días, pero la **SG Arrival Card** es obligatoria y hay que presentarla dentro de los tres días anteriores en el portal ICA o desde la app MyICA. **Hace falta también entrando por tierra desde Malasia**, y es justo lo que olvida quien llega en autobús desde Malaca.
 - **Moneda:** ringgit en Malasia, dólar de Singapur en Singapur. En Malasia las tarjetas funcionan en hoteles y restaurantes pero **el efectivo es indispensable en los food courts y en los puestos callejeros**, es decir, para la mejor parte del viaje. En Singapur es lo contrario: se paga con tarjeta contactless hasta en los tornos del metro, sin comprar una local.
@@ -69,6 +69,8 @@ Mañana entre las **plantaciones**, con las terrazas verdes que bajan en ondas p
 
 Luego la **mossy forest** en el Gunung Brinchang, un bosque enano a dos mil metros cubierto de musgo. *Hay que preguntar antes si la excursión lleva al bosque de verdad o a la pasarela junto al aparcamiento de la torre: las más baratas hacen la segunda.* Desde 2022 solo se entra con un guía autorizado, y desde el otoño de 2025 la pasarela principal está cerrada por un deslizamiento de tierra: antes de reservar conviene preguntar si se ha reabierto. El sendero tiene barro y resbala incluso cuando no llueve, así que hacen falta zapatos con buena suela. Se vuelve a Tanah Rata por la tarde, y quien aún tiene energía recorre uno de los senderos numerados que salen del pueblo.
 
+*Mi recuerdo: las Cameron Highlands no nos volvieron locos, pero también estábamos cansados.*
+
 **En la práctica:** BOH Sungei Palas abierta aproximadamente de 8.30 a 16.30, cerrada los lunes, entrada libre · excursión de medio día en jeep con guía desde Tanah Rata, unas decenas de ringgit · mossy forest solo con guía autorizado · lluvia frecuente por la tarde: chubasquero en la mochila.
 
 ### Día 7 — Hacia Penang
@@ -110,7 +112,7 @@ La tarde calurosa se presta a una pausa en la habitación o a un paseo en barco 
 ### Día 12 — Hacia Singapur
 **Tomamos el autobús directo Malaca-Singapur, 4-5 horas incluida la frontera.** Se baja del vehículo dos veces, a la salida de Malasia y a la entrada en Singapur, y la **SG Arrival Card tiene que estar ya rellenada**: es el error más común de quien llega por tierra. Los autobuses salen de Melaka Sentral o de puntos del centro, según la compañía, y llegan a paradas distintas de Singapur: conviene elegir uno que deje cerca del alojamiento. El tiempo depende casi todo de la cola en la frontera de Woodlands. *Los viernes por la tarde, los puentes y las vísperas de festivos son los momentos que hay que evitar.*
 
-Para dormir, Chinatown o Bugis, que son céntricos y mucho más baratos que Marina Bay. La primera noche fuimos a un **hawker centre**: se mira qué puesto tiene cola y se pone uno en la fila. Pollo de Hainan para empezar. En Chinatown el **Maxwell Food Centre** es el más cómodo, pero cada barrio tiene el suyo. Para moverse basta la tarjeta contactless en los tornos del metro. *Un paquete de pañuelos dejado sobre la mesa significa sitio ocupado, y se respeta.*
+He estado en Singapur muchas veces; en este viaje dormimos en la zona de **Marina Bay**. Quien quiere gastar menos se queda en Chinatown o Bugis, céntricos y mucho más baratos. La primera noche fuimos a un **hawker centre**: se mira qué puesto tiene cola y se pone uno en la fila. Pollo de Hainan para empezar. En Chinatown el **Maxwell Food Centre** es el más cómodo, pero cada barrio tiene el suyo. Para moverse basta la tarjeta contactless en los tornos del metro. *Un paquete de pañuelos dejado sobre la mesa significa sitio ocupado, y se respeta.*
 
 **En la práctica:** autobús Malaca-Singapur unas 4-5 horas con la frontera, reservar al menos el día antes · SG Arrival Card online en el portal ICA o en la app MyICA en los tres días anteriores · metro con tarjeta contactless · platos en los hawker centres entre 4 y 8 dólares de Singapur aproximadamente.
 
@@ -140,7 +142,7 @@ Salimos desde Changi, uno de los pocos aeropuertos del mundo a los que conviene 
 - **Pulau Ubin o MacRitchie**, para el Singapur que nadie espera.
 
 ## Extensiones posibles
-- **Islas de la costa este (Perhentian, +3-4 días):** el mar de verdad de Malasia, con tortugas que se encuentran haciendo snorkel desde la orilla. **Solo funciona de mayo a septiembre**: de noviembre a febrero el monzón cierra las islas y detiene los ferris. Si el viaje cae en esa ventana, hay que dar la vuelta al itinerario: costa este en lugar de costa oeste.
+- **Islas de la costa este (Perhentian, +3-4 días):** nosotros las hicimos, añadiéndolas al viaje de agosto, y dormimos en la isla grande, **Perhentian Besar**. Es el mar de verdad de Malasia, con tortugas que se encuentran haciendo snorkel desde la orilla. Encajan bien después de Taman Negara o de las Cameron Highlands: desde Tanah Rata salen minivans directas al muelle de **Kuala Besut** (6-8 horas); si no, se vuela de Kuala Lumpur a Kota Bharu y se sigue con una hora de taxi. Desde el muelle la lancha rápida llega a las islas en 30-45 minutos (unos 35-40 ringgit por trayecto) y deja en la playa o en el embarcadero del alojamiento. Al llegar se paga la **tasa de conservación del parque marino**: 30 ringgit los adultos extranjeros, 15 los niños de 6 a 12 años y los mayores de 60. **La temporada va de marzo a octubre, con el mejor mar de mayo a septiembre**: con el monzón del noreste, de noviembre hasta febrero-marzo, casi todos los alojamientos cierran y las lanchas se detienen. *Mi consejo: los alojamientos hay que reservarlos con mucha antelación, porque los bonitos se acaban enseguida. Abdul's Chalet, en la costa oeste de Perhentian Besar, hay que reservarlo con meses y meses de antelación: nosotros lo intentamos en marzo para agosto y ya estaba lleno.*
 - **Langkawi (+3 días):** la alternativa de la costa oeste, abierta en la misma estación que este itinerario. El mar es mediocre y turbio, pero el paseo entre los manglares de Kilim y el Sky Bridge merecen la parada, y al ser puerto franco el alcohol cuesta un tercio.
 - **Borneo (+10-12 días):** dos horas y media de vuelo desde Kuala Lumpur, y es un viaje aparte. En el sitio hay un itinerario dedicado.
 
@@ -150,7 +152,8 @@ Salimos desde Changi, uno de los pocos aeropuertos del mundo a los que conviene 
 - **Cameron Highlands:** Tanah Rata. Las habitaciones no tienen calefacción: de noche hace frío de verdad y las mantas cuentan más que las estrellas.
 - **Penang:** dentro del perímetro UNESCO de George Town, en una shophouse restaurada. Batu Ferringhi tiene las playas pero te deja fuera de la parte que cuenta.
 - **Malaca:** en el casco histórico, por el lado de Chinatown.
-- **Singapur:** Chinatown o Bugis. Marina Bay cuesta el doble por estar a diez minutos de metro de donde de todos modos se duerme bien.
+- **Perhentian:** en la isla grande, Perhentian Besar. Los alojamientos bonitos se acaban pronto: se reserva con meses de antelación.
+- **Singapur:** en la zona de Marina Bay. Para gastar menos, Chinatown o Bugis: cuestan más o menos la mitad y están a diez minutos de metro de la bahía.
 
 ## Dove abbiamo mangiato
 - **Kuala Lumpur:** nasi lemak de desayuno, roti canai con dahl, jianbing de los puestos, satay a la brasa, y Jalan Alor por la noche.

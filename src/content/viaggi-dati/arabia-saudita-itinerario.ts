@@ -34,7 +34,7 @@ export const arabiaSauditaItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in autonomia, con visto elettronico, voli interni e auto a noleggio',
+    conChiSonoPartito: 'in autonomia, a marzo, con il visto turistico elettronico, voli interni e auto a noleggio',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'Hegra senza nessuno davanti, l\'Edge of the World al tramonto, Al-Balad nell\'ultima ora di luce',
     cosaCambierei: undefined,

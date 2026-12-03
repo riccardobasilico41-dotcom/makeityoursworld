@@ -1,7 +1,7 @@
 # Milan in 2 Days, the 1-Day Version, and the Lakes as Day Trips
 
 **Stato bozza:** 🟡 in progress (itinerary and practical information verified; the first-person passages are written as a draft to be reread and personalized)
-**Periodo del viaggio:**
+**Periodo del viaggio:** I live in Milan; the lakes several times over the years, no precise dates
 **Durata:** 2 days, 1 night — with a 1-day version and lake excursions
 **Compagni di viaggio:** with friends, independent, metro and regional trains
 **Categoria:** Europa · Italia · Milano · Lago di Como · design · arte
@@ -15,7 +15,7 @@ Two days are more than enough for the center. The point is that Milan, more than
 
 The thing to do **right away**, even before buying flights, is to try to book the **Last Supper**.
 
-*My memory: Milan is home, so for me everything has a different flavor.*
+*My memory: I live in Milan. It's home, so for me everything has a different flavor.*
 
 ## Scheda pratica
 - **The Last Supper (Leonardo's Cenacolo):** it is **the hardest reservation in Italy**. You enter **only by reservation**, in **capped groups**, for a **visit of a few minutes** (on the order of fifteen), because the room's microclimate has to be protected. **Tickets are released in batches months ahead and sell out in no time.** Showing up on the spot is useless. You have to note the date and time sales open in your calendar and try on that very day. Anyone who doesn't succeed hasn't ruined the trip: it has to be accepted beforehand, not in front of the closed door.
@@ -48,13 +48,13 @@ Aperitivo and evening in **Brera** or at the **Navigli**, with the restored **Da
 **In practice:** Duomo rooftops with tickets by time slot, on foot is cheaper than by lift, book on the official website · Pinacoteca di Brera and the Castello museums closed on Mondays, the Castello courtyard is free · the whole route is on foot; for the Navigli metro M2, Porta Genova stop
 
 ### Day 2 — The Last Supper, Sant'Ambrogio and contemporary Milan
-The morning is for the **Last Supper**, if you managed to book: you enter in groups, through two airtight doors, and have a few minutes in the refectory. It helps to know what you're looking at. Leonardo **did not paint it as a fresco**, but in tempera on dry wall, so he could work slowly and go back over details, and that's exactly why it began to deteriorate **while he was still alive**. What you see is the result of centuries of restorations and a twenty-two-year intervention. On the opposite wall, which nobody looks at, there's a perfectly preserved Crucifixion by Montorfano: it's the point of comparison that explains everything.
+The morning is for the **Last Supper**, if you managed to book. *My memory: I've seen the Last Supper, with a ticket booked online a long time in advance.* You enter in groups, through two airtight doors, and have a few minutes in the refectory. It helps to know what you're looking at. Leonardo **did not paint it as a fresco**, but in tempera on dry wall, so he could work slowly and go back over details, and that's exactly why it began to deteriorate **while he was still alive**. What you see is the result of centuries of restorations and a twenty-two-year intervention. On the opposite wall, which nobody looks at, there's a perfectly preserved Crucifixion by Montorfano: it's the point of comparison that explains everything.
 
 If the Last Supper isn't available, **the morning fills up without problems**. There's **Sant'Ambrogio**, an eleventh-century Romanesque basilica with its quadriporticus, the Carolingian golden altar and the crypt with the bodies of the saints. And above all there's **San Maurizio al Monastero Maggiore**, a couple of steps away, **entirely frescoed by Bernardino Luini and workshop**, which they call the Sistine Chapel of Milan. A wall divides it in two: in front the part for the faithful, behind the part for the cloistered nuns, who followed the services through a grille. **It's free, it's always half empty, and it's the most surprising thing in central Milan.**
 
 The afternoon is for the Milan of the other century, according to taste:
 - **Pirelli HangarBicocca:** an enormous former industrial plant converted into an exhibition space, with Anselm Kiefer's permanent installation **"The Seven Heavenly Palaces"**: seven concrete towers up to twenty meters tall, in dim light, inside a shed. **Admission is free** (better to check before going) and it's one of the most powerful things you can see in Italy on the contemporary.
-- **Fondazione Prada**, with the Tower, the bar designed by Wes Anderson and the building clad in **gold leaf**.
+- **Fondazione Prada**, with the Tower, the bar designed by Wes Anderson and the building clad in **gold leaf**. *My memory: between HangarBicocca and Fondazione Prada, I prefer Fondazione Prada.*
 - **Museo del Novecento**, in Piazza Duomo, which ends with a room overlooking the cathedral: it's the best way to see the Duomo from inside a museum.
 - **Cimitero Monumentale**, free, an open-air museum of funerary sculpture: aedicules, temples, monuments of industrial families and the Famedio at the entrance.
 
@@ -112,6 +112,7 @@ Train to **Stresa**, about an hour and a half, and a boat to the islands: **Isol
 - **Dolomites (+5-7 days):** Milan is a convenient starting point heading east for the Alpine itinerary.
 
 ## Dove abbiamo dormito
+- *My memory: I live in Milan. I'd tell a friend to stay in **Brera**, around **Wagner** or at **Repubblica**: top for being close to everything and quiet.*
 - **Inside the Navigli ring** (the expanded historic center) to be within walking distance of everything.
 - **Brera** for the best location and the highest prices; **Porta Venezia** and **Isola** for the best compromise between price, neighborhood life and metro.
 - **The Centrale area** for those who arrive and leave by train or do lake excursions: convenient and not very pleasant.

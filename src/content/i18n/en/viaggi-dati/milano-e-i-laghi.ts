@@ -47,8 +47,8 @@ export const milanoEILaghiMeta: TripMeta = {
     {
       titoloGiorno: 'Day 1 — Duomo, center, Brera and Castello',
       tratta: 'Duomo terraces, Galleria, La Scala, Brera and Sforza Castle',
-      pernottamento: 'Milan, inside the Navigli ring',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Milan, Brera, Wagner or Repubblica',
+      statoPernottamento: 'consigliato',
       intensita: 'medio',
       costiNoti: "Duomo terraces on a separate or combined ticket; the Castle courtyard is free",
       destinazioneSlug: 'milano-nord',

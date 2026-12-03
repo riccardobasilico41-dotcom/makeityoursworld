@@ -249,15 +249,21 @@ Sono 95 viaggi e 440 domande, più 2 sulla Tanzania. Prima vengono i 13 viaggi t
 1. Mese e anno?
 2. Dove avete dormito a Seoul, Gyeongju, Busan e Jeju?
 3. DMZ: JSA di Panmunjom o tour classico?
+   ✅ *Risposta (3/12/2026):* sono entrati nella JSA di Panmunjom. Applicata (md G3, scheda pratica e consigli, viaggi-dati, guida, schede DMZ e JSA), con la situazione attuale in voce di guida: chiusa ai turisti dal luglio 2023, dal maggio 2025 solo visite speciali del Comando ONU per delegazioni ufficiali, nessuna data di riapertura a dicembre 2026 (fonti: Kyunghyang Shinmun 22/10/2026, mileasia.com).
 4. Il templestay: in quale monastero?
 5. Le haenyeo: solo la dimostrazione o anche nei villaggi?
 
 ## Malesia e Singapore
 1. Mese e anno?
+   ✅ *Risposta (3/12/2026):* agosto 2025. A Singapore Rick è stato tante volte. Applicata.
 2. Dove avete dormito a Kuala Lumpur, Cameron Highlands, Penang, Malacca e Singapore?
+   ✅ *Risposta (3/12/2026), in parte:* a Singapore nella zona di Marina Bay; alle Perhentian sull'isola grande, Perhentian Besar. Applicata. Kuala Lumpur, Cameron Highlands, Penang e Malacca: senza risposta.
 3. Il banco e l'hawker centre dove hai mangiato meglio?
+   ✅ *Risposta (3/12/2026):* l'hawker centre non lo ricorda: il punto resta generico. I banchi di Penang restano senza risposta.
 4. Cameron Highlands: cosa ti è rimasto delle piantagioni di tè e della mossy forest?
+   ✅ *Risposta (3/12/2026):* non li hanno fatti impazzire, ma erano anche stanchi. Applicata come ricordo onesto (md G6, guida, schede destinazione ed esperienza).
 5. Avete aggiunto un'isola? Per Malacca volo o bus/treno ETS?
+   ✅ *Risposta (3/12/2026), in parte:* sì, le Perhentian, dormendo a Perhentian Besar. Consiglio di Rick: prenotare con parecchio anticipo, perché gli alloggi belli finiscono subito; Abdul's Chalet va prenotato mesi prima (a marzo per agosto era già pieno). Abdul's Chalet è su Perhentian Besar, non sull'isola piccola (verificato online). Aggiunte come estensione, senza date, con barca da Kuala Besut, stagione (chiusura per il monsone da fine ottobre-novembre a febbraio-marzo) e tassa del parco marino (RM30 adulti, RM15 bambini e over 60, Department of Fisheries). Per Malacca volo o bus/treno: senza risposta.
 
 ## Borneo
 1. Mese e anno?
@@ -268,6 +274,7 @@ Sono 95 viaggi e 440 domande, più 2 sulla Tanzania. Prima vengono i 13 viaggi t
 
 ## Il Golfo in stopover
 1. Quali stopover hai fatto, con quale compagnia e in che anni?
+   ✅ *Risposta (3/12/2026), in parte:* città visitate: Dubai, Abu Dhabi, Jeddah, Sharjah e Doha. Sharjah aggiunta come tappa breve nel giorno 2 e tra le estensioni (md it/en/es, guida con tratta e museo, scheda Dubai), con fatti verificati. Anni e compagnie: senza risposta.
 2. Quali hotel: assegnati dal programma o scelti da voi?
 3. A Jeddah con visto stopover o turistico?
 4. Estensioni (Liwa, Al Ain, nord del Qatar, AlUla)?
@@ -275,75 +282,105 @@ Sono 95 viaggi e 440 domande, più 2 sulla Tanzania. Prima vengono i 13 viaggi t
 
 ## Arabia Saudita
 1. Mese e anno?
+   ✅ *Risposta (3/12/2026), in parte:* marzo, anno non indicato; di giorno faceva già caldo. Applicata (md, viaggi-dati, guida).
 2. Visto turistico annuale o stopover?
+   ✅ *Risposta (3/12/2026):* visto turistico. Applicata.
 3. AlUla: dove avete dormito?
 4. L'Asir (Abha, Rijal Almaa) l'avete fatto? In che stagione?
 5. Giorno 8, Edge of the World: tour o auto vostra?
 
 ## Dolomiti Roadtrippin'
 1. Le Pale di San Martino ti sono piaciute tantissimo ma non sono nella guida: le aggiungiamo? Dove hai dormito o camminato?
+   ✅ *Risposta (3/12/2026):* sì, vanno aggiunte; hanno dormito a Pozza di Fassa, che non è lontana; Rick le ama (nessuna escursione specifica citata). Applicata: undicesima zona «Le Pale di San Martino e il Passo Rolle» nel viaggio (it/en/es) e in viaggi-dati, scheda 11 nella guida PDF, scheda Pale nella destinazione Dolomiti. Passo Rolle, Baita Segantini (strada chiusa alle auto 15/6-15/9/2026, navetta 5 €), funivia Rosetta (Colverde + Rosetta 34 € A/R, listino ufficiale estate 2026), San Martino di Castrozza, Val Venegia; Pozza di Fassa-Passo Rolle 38 km, circa 40 minuti.
 2. Quale proposta (5, 7 o 10 giorni) somiglia a quello che hai fatto? Anno e stagione?
 3. Un rifugio da citare per nome?
 4. Tre Cime e Braies: con prenotazione obbligatoria o prima che servisse?
 
 ## Settimana bianca in Italia
 1. Quale comprensorio, quale struttura, che anno?
+   ✅ *Risposta (3/12/2026), in parte:* ci è andato tante volte negli anni, e ha fatto «tutto»: nessun anno specifico. Ricordo scritto in modo generale (md, viaggi-dati, guida). Struttura: senza risposta.
 2. Giorno 3: Sellaronda, in senso arancione o verde?
+   ✅ *Risposta (3/12/2026):* tutti e due, più volte: vanno bene entrambi. Ha fatto anche il Giro della Grande Guerra. Applicata (md G3 e «Cosa vedere», guida, schede Sellaronda e Dolomiti), con il Giro della Grande Guerra aggiunto in voce di guida (circa 80 km, Dolomiti Superski).
 3. Giorno 5: scialpinismo o fuoripista, con una guida?
 4. Quanto avete pagato skipass e pacchetto, più o meno?
 
 ## Le grandi città italiane in due settimane
 1. Mese e anno?
+   ✅ *Risposta (3/12/2026):* più volte negli anni, senza date precise. Applicata (Periodo del viaggio).
 2. Dove avete dormito nelle quattro città (basta il quartiere)?
+   ✅ *Risposta (3/12/2026):* Roma: la zona cambia secondo cosa cerchi (Trastevere è casino, ma ci sono cibo e vita); Firenze: Oltrarno, a San Frediano «mi sembra», dieci minuti a piedi dal centro; Venezia: Giudecca; Napoli: sia centro storico (caos, subito dentro la città) sia Posillipo (vista e più calma). Applicata in md, viaggi-dati e guida.
 3. I bacari di Venezia (G8) e la trattoria di Testaccio?
+   ✅ *Risposta (3/12/2026):* non li ricorda. Messi come consigli in voce di guida, verificati aperti: bacari Cantina Do Mori, All'Arco, Cantina Do Spade, Al Mercà (San Polo); a Testaccio Felice a Testaccio, Flavio al Velavevodetto, Da Bucatino. Applicata.
 4. Giorno 4: siete entrati alla Domus Aurea?
+   ✅ *Risposta (3/12/2026):* sì. Applicata (nel viaggio la Domus Aurea è al Giorno 2).
 5. Giorno 10, laguna: fin dove siete arrivati?
 
 ## Sicilia orientale in 10 giorni
 1. Mese e anno?
+   ✅ *Risposta (3/12/2026):* ci è tornato più volte, senza date precise. Applicata.
 2. Etna: fino a dove, con che condizioni?
 3. Quali cantine?
+   ✅ *Risposta (3/12/2026):* Donnafugata, che gli era piaciuta tantissimo (tenuta non ricordata). Applicata: G2 con la tenuta dell'Etna (contrada Statella, Randazzo), G6 con quella di Vittoria (Acate); orari e prenotazione da visit.donnafugata.it. Nel viaggio 36 collegata alle cantine storiche di Marsala (G6) e alla tenuta dell'Etna (G15).
 4. Dove avete dormito a Catania, Ortigia e Ragusa?
 5. Giorno 5: la pasticceria o la cioccolateria che ricordi?
 
 ## Le rotte dei grandi vini (Langhe, Valpolicella, Toscana)
 1. Mese e anno? Era la vendemmia?
+   ✅ *Risposta (3/12/2026):* più volte negli anni, senza date precise; non era vendemmia, ma i vini erano tutti molto buoni. Applicata (tolto «tra settembre e ottobre, in vendemmia» dalla guida).
 2. Un vino assaggiato o comprato per ogni zona (anche senza la cantina)?
+   ✅ *Risposta (3/12/2026):* nessun dettaglio oltre a «i vini erano tutti molto buoni».
 3. Dove avete dormito nelle tre zone?
 4. Giorno 6, Prosecco: siete saliti sul Cartizze? Un'osteria senz'oste?
 
 ## Roma in 4 giorni
 1. Mese e anno?
+   ✅ *Risposta (3/12/2026):* più volte negli anni, senza date precise. Applicata (Periodo del viaggio).
 2. Dove avete dormito?
+   ✅ *Risposta (3/12/2026):* la zona cambia secondo cosa cerchi; Trastevere è casino, ma ci sono cibo e vita. Applicata.
 3. Cupola di San Pietro? Domus Aurea?
+   ✅ *Risposta (3/12/2026):* salito sulla cupola di San Pietro ed entrato alla Domus Aurea. Applicata.
 4. Oltre alla Gattabuia, un'altra osteria?
+   ✅ *Risposta (3/12/2026):* non ne ricorda altre. Aggiunte come consigli in voce di guida, verificate aperte: Armando al Pantheon, Da Enzo al 29, Roscioli Salumeria con Cucina, Da Cesare al Casaletto, e a Testaccio Felice, Flavio al Velavevodetto, Da Bucatino. Applicata.
 
 ## Firenze in 3 giorni
 1. Mese e anno, e dove avete dormito?
+   ✅ *Risposta (3/12/2026):* più volte negli anni, senza date precise; dormito in Oltrarno, a San Frediano «mi sembra», dieci minuti a piedi dal centro, subito dopo il fiume. Applicata.
 2. I vespri di San Miniato al tramonto?
+   ✅ *Risposta (3/12/2026):* no, non li ha fatti. Applicata (tolti i vespri dalle esperienze più belle).
 3. Dove la bistecca «incredibile»?
+   ✅ *Risposta (3/12/2026):* in centro da Trattoria Mario (via Rosina 2r, solo a pranzo) e da Perseus (viale Don Giovanni Minzoni 10r); sui colli alla Trattoria Omero ad Arcetri (via del Pian de' Giullari 47), che «merita parecchio». Indirizzi e aperture verificati. Applicata.
 4. Giorno 3: Cappelle Medicee o David, quale ti è rimasto di più?
 
 ## Milano e i laghi
 1. Il Cenacolo l'hai visto? Come hai preso il biglietto?
+   ✅ *Risposta (3/12/2026):* sì, prenotato online molto tempo prima. Applicata.
 2. Dove diresti a un amico di dormire?
+   ✅ *Risposta (3/12/2026):* Brera, Wagner, Repubblica: top per vicinanza e tranquillità (Rick vive a Milano, scritto nell'apertura). Applicata.
 3. Giorno 2: HangarBicocca, Fondazione Prada o tutte e due?
+   ✅ *Risposta (3/12/2026):* preferisce la Fondazione Prada. Applicata.
 4. Isole Borromee: quando ci sei stato? Un posto per mangiare sul lago?
 
 ## Venezia in 3 giorni
 1. Mese e anno? In quale sestiere avete dormito?
+   ✅ *Risposta (3/12/2026):* più volte negli anni, senza date precise; dormito alla Giudecca. Applicata.
 2. Avete visto l'acqua alta?
+   ✅ *Risposta (3/12/2026):* niente acqua alta. Applicata.
 3. Il nome di un bacaro?
+   ✅ *Risposta (3/12/2026):* non lo ricorda. Messi quattro bacari storici come consigli (Cantina Do Mori, All'Arco, Cantina Do Spade, Al Mercà). Applicata.
 4. Siete arrivati a Torcello?
 
 ## Torino in 2 giorni
 1. Mese e anno, e dove avete dormito?
+   ✅ *Risposta (3/12/2026):* più volte negli anni, senza date precise; alloggio non ricordato. Applicata.
 2. Siete saliti sulla Mole?
+   ✅ *Risposta (3/12/2026):* sì. Applicata.
 3. Secondo pomeriggio: Superga o Venaria?
+   ✅ *Risposta (3/12/2026):* Superga (è salito sia sulla Mole sia a Superga). Applicata.
 4. Il bicerin: Al Bicerin, Baratti o Mulassano?
 
 ## Napoli in 3 giorni
 1. Mese e anno, e dove avete dormito?
+   ✅ *Risposta (3/12/2026):* più volte negli anni, senza date precise; dormito sia nel centro storico, per il caos e per essere subito dentro la città, sia a Posillipo, per la vista e più calma. Applicata.
 2. Siete saliti sul Vesuvio?
 3. La pizza migliore: dove?
 4. Giorno 2, Sanità: Catacombe di San Gennaro o Fontanelle?
@@ -367,6 +404,7 @@ Sono 95 viaggi e 440 domande, più 2 sulla Tanzania. Prima vengono i 13 viaggi t
 3. Etna: fino a dove?
 4. Mozia e Cave di Cusa?
 5. Quale cantina, a Marsala o altrove?
+   ✅ *Risposta (3/12/2026):* Donnafugata (vedi Sicilia orientale): collegata alle cantine storiche di Marsala al G6 e alla tenuta dell'Etna al G15, come cantina che gli era piaciuta tantissimo, senza dire quale tenuta abbia visitato. Applicata.
 
 ## Sardegna, le due anime
 1. Mese e anno?

@@ -1,7 +1,7 @@
 # Por las rutas de los grandes vinos: Langhe, Valpolicella y Toscana en 10 días
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:**
+**Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas; no en vendimia
 **Durata:** 10 días, 9 noches
 **Compagni di viaggio:** con amigos, por libre, con coche de alquiler y bodegas reservadas
 **Categoria:** Europa · Italia · vino · enogastronomia · paesaggi
@@ -11,7 +11,7 @@
 ## Apertura personale
 Italia es el mayor productor mundial de vino y tiene más de quinientas variedades autóctonas catalogadas: más que cualquier otro país, y no por poco. Tres paisajes vitivinícolas son patrimonio de la UNESCO. Como viaje, sin embargo, el vino funciona sobre todo como pretexto: es la mejor manera de atravesar la Italia agrícola en lugar de la monumental, y para hablar con quien hace las cosas en lugar de con quien las cuenta. En una bodega italiana, a diferencia de muchas zonas francesas, quien te recibe es casi siempre quien hace el vino, y eso cambia por completo el tipo de conversación. Con una condición, que es también la única regla de verdad de este itinerario: **se reserva, no se presenta uno sin más.**
 
-*Mi recuerdo: elegir la bodega es imposible, es algo demasiado personal. Depende del gusto, del presupuesto y de la experiencia que se busque: algo más refinado o algo más auténtico.*
+*Mi recuerdo: elegir la bodega es imposible, es algo demasiado personal. Depende del gusto, del presupuesto y de la experiencia que se busque: algo más refinado o algo más auténtico. No era la vendimia, pero los vinos estaban todos muy buenos.*
 
 ## Scheda pratica
 - **Cuándo ir:** **septiembre y octubre**, durante la vendimia, cuando las bodegas trabajan y se ve el proceso en lugar del relato. Abril-junio es la segunda ventana. **En agosto muchas bodegas cierran** o están en preparación; de noviembre a marzo las visitas se reducen.
@@ -136,7 +136,7 @@ Del Val d'Orcia a Florencia se sube en algo menos de dos horas, por la Via Cassi
 - **Llevar algo para proteger las botellas**, porque se acumulan.
 
 ## Chiusura personale
-Nuestra ruta fue esta: las Langhe, la Valpolicella, las colinas del Prosecco, el Chianti y Montalcino, hasta la Val d'Orcia. Nombres de bodegas no doy, a propósito: elegirlas es imposible, es algo demasiado personal. Depende del gusto, del presupuesto y de la experiencia que busques, una más refinada o una más auténtica.
+Nuestra ruta fue esta: las Langhe, la Valpolicella, las colinas del Prosecco, el Chianti y Montalcino, hasta la Val d'Orcia. Nombres de bodegas no doy, a propósito: elegirlas es imposible, es algo demasiado personal. Depende del gusto, del presupuesto y de la experiencia que busques, una más refinada o una más auténtica. No era la vendimia, pero los vinos estaban todos muy buenos.
 
 ## Tag
 `#vino` `#italia` `#langhe` `#barolo` `#valpolicella` `#amarone` `#prosecco` `#chianti` `#brunello` `#vendemmia` `#enogastronomia`

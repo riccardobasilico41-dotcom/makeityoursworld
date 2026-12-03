@@ -16,7 +16,7 @@ export const guidaStopoverGolfo: Guida = {
   tripSlug: 'stopover-golfo',
   paese: 'Emirati · Qatar · Arabia Saudita',
   titolo: 'Il Golfo in stopover',
-  sottotitolo: 'Dubai, Abu Dhabi, Doha e Jeddah, a blocchi da 24-48 ore o tutto di fila. Come usare i programmi delle compagnie e cosa vedere in ogni scalo.',
+  sottotitolo: 'Dubai, Sharjah, Abu Dhabi, Doha e Jeddah, a blocchi da 24-48 ore o tutto di fila. Come usare i programmi delle compagnie e cosa vedere in ogni scalo.',
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
@@ -34,6 +34,7 @@ export const guidaStopoverGolfo: Guida = {
   ],
   tappe: [
     { nome: 'Dubai', gps: [25.26423, 55.30017], giorno: 'G1 · G2', etichetta: 'destra' },
+    { nome: 'Sharjah', gps: [25.36489, 55.38926], giorno: 'G2', etichetta: 'sopra' },
     { nome: 'Abu Dhabi', gps: [24.47419, 54.34019], giorno: 'G3 · G4', etichetta: 'sotto' },
     { nome: 'Doha', gps: [25.29554, 51.53942], giorno: 'G5', etichetta: 'sopra' },
     { nome: 'Khor Al Adaid', gps: [24.7702, 51.48139], giorno: 'G6', etichetta: 'sinistra' },
@@ -82,8 +83,10 @@ export const guidaStopoverGolfo: Guida = {
       titolo: 'Dubai, il secondo giorno',
       paginaSito: '/destinazioni/emirati-arabi-uniti/dubai',
       racconto:
-        'La mattina Alserkal Avenue, le gallerie nei vecchi magazzini, oppure il Museo del Futuro con la calligrafia araba sulla facciata. Pomeriggio e sera nel deserto: safari con dune bashing e cena al campo. Organizzato, su dune modeste a mezz\'ora dalla città e con altri dieci fuoristrada, ma resta una serata piacevole.',
-      tratte: [],
+        'La mattina Alserkal Avenue, le gallerie nei vecchi magazzini, oppure il Museo del Futuro con la calligrafia araba sulla facciata. Pomeriggio e sera nel deserto: safari con dune bashing e cena al campo. Organizzato, su dune modeste a mezz\'ora dalla città e con altri dieci fuoristrada, ma resta una serata piacevole. Da Dubai noi siamo andati anche a Sharjah, l\'emirato accanto: mezza giornata per il Museo della Civiltà Islamica e il centro storico restaurato. Lì l\'alcol è vietato del tutto e ci si veste più coperti che a Dubai.',
+      tratte: [
+        { da: 'Al Fahidi (Dubai)', a: 'Museo della Civiltà Islamica (Sharjah)', km: 21, minuti: 24, mezzo: 'taxi o autobus E303', nelMioViaggio: 'nelle ore di punta il traffico tra le due città raddoppia i tempi' },
+      ],
       senzaStrada: 'Metro e taxi in città. Per il safari passa a prenderti l\'operatore in hotel.',
       luoghi: [
         {
@@ -98,6 +101,13 @@ export const guidaStopoverGolfo: Guida = {
           indirizzo: 'Sheikh Zayed Road, accanto alla stazione metro Emirates Towers',
           gps: [25.21915, 55.28187],
           nota: 'Biglietto a fascia oraria online; prezzo e orari non verificati.',
+          fonti: ['osm'],
+        },
+        {
+          nome: 'Museo della Civiltà Islamica, Sharjah',
+          indirizzo: 'Corniche Street, Al Majarrah, Sharjah',
+          gps: [25.36489, 55.38926],
+          nota: 'In un vecchio souq sul lungomare. Biglietto circa 10 AED, il venerdì aperto solo il pomeriggio: orari da ricontrollare sul sito dei Musei di Sharjah. A pochi minuti a piedi c\'è l\'Heart of Sharjah, il centro storico restaurato.',
           fonti: ['osm'],
         },
       ],

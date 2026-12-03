@@ -1,7 +1,7 @@
 # Arabia Saudita in due settimane: Jeddah, Hegra, Riyadh e le montagne dell'Asir
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate e aggiornate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare — mancano date esatte, nomi degli alloggi e prezzi effettivamente pagati)
-**Periodo del viaggio:**
+**Periodo del viaggio:** marzo
 **Durata:** 12 giorni, 11 notti
 **Compagni di viaggio:** con amici, in autonomia, con voli interni, auto a noleggio e visto elettronico
 **Categoria:** Medio Oriente · Arabia Saudita · archeologia · deserto · montagna
@@ -12,8 +12,8 @@
 Fino al 2019 questo viaggio non si poteva fare: il visto turistico non esisteva, e si entrava in Arabia Saudita per lavoro, per affari o per il pellegrinaggio. Poi in pochi mesi è cambiato tutto: si richiede il visto online in mezz'ora, arriva per email, e ci si trova dentro un paese grande sette volte l'Italia che quasi nessuno ha mai visitato. Quello che si trova non somiglia ai vicini del Golfo: c'è una città nabatea gemella di Petra con centoundici tombe e nessuno davanti, un centro storico di pietra corallina che sta in piedi con le impalcature, una capitale costruita quasi interamente dopo gli anni Settanta con accanto la sua capitale originale in mattoni di fango, e a sud-ovest una regione di montagne verdi e terrazzamenti che smentisce l'idea stessa di Arabia. È anche un paese in trasformazione rapidissima e pieno di contraddizioni, e questo va detto: chi ci viaggia oggi lo vede in un momento preciso, che tra cinque anni sarà già un altro.
 
 ## Scheda pratica
-- **Quando andare:** **da novembre a marzo** per tutto il paese, con dicembre e febbraio come mesi migliori per AlUla e il deserto. In estate l'interno supera i 45-50 gradi e Jeddah diventa insopportabile per l'umidità. **L'eccezione è l'Asir:** quelle montagne stanno sopra i 2.000 metri e la loro stagione buona è l'estate, quando i sauditi salgono in massa a prendere il fresco. Chi vuole vederle anche in inverno troverà freddo e nebbia, e deve metterlo in conto.
-- **Visto:** due strade. Il **visto turistico elettronico** su visa.visitsaudi.com, circa 535 riyal (attorno ai 130 €, assicurazione sanitaria obbligatoria inclusa), valido **un anno con ingressi multipli** e soggiorni fino a 90 giorni. Oppure, volando Saudia o flynas, il **visto stopover gratuito**, valido 4 giorni: non basta per questo itinerario, ma basta per Jeddah più AlUla.
+- **Quando andare:** **da novembre a marzo** per tutto il paese, con dicembre e febbraio come mesi migliori per AlUla e il deserto. In estate l'interno supera i 45-50 gradi e Jeddah diventa insopportabile per l'umidità. **L'eccezione è l'Asir:** quelle montagne stanno sopra i 2.000 metri e la loro stagione buona è l'estate, quando i sauditi salgono in massa a prendere il fresco. Chi vuole vederle anche in inverno troverà freddo e nebbia, e deve metterlo in conto. *Noi ci siamo andati a marzo, e di giorno faceva già caldo.*
+- **Visto:** due strade. Il **visto turistico elettronico** su visa.visitsaudi.com, circa 535 riyal (attorno ai 130 €, assicurazione sanitaria obbligatoria inclusa), valido **un anno con ingressi multipli** e soggiorni fino a 90 giorni. Oppure, volando Saudia o flynas, il **visto stopover gratuito**, valido 4 giorni: non basta per questo itinerario, ma basta per Jeddah più AlUla. *Noi siamo entrati con il visto turistico.*
 - **Alcol:** **non esiste nel paese**, in nessuna forma e in nessun hotel, e introdurlo è un reato serio. Non ci sono zone franche.
 - **La Mecca e Medina:** **La Mecca è vietata ai non musulmani**, e i cartelli sulle autostrade indicano le deviazioni obbligatorie, con controlli. Medina ha regole più aperte, ma la zona della moschea del Profeta resta interdetta. Non è una formalità che si possa aggirare.
 - **Abbigliamento:** modesto per tutti. Dal 2019 le donne straniere **non devono indossare l'abaya né coprirsi il capo**, ma servono braccia e gambe coperte e abiti non aderenti. Per gli uomini, niente pantaloncini corti in pubblico. Le effusioni in pubblico vanno evitate.
@@ -179,9 +179,8 @@ Il nostro giro è stato questo: Jeddah e il centro storico di Al-Balad, poi AlUl
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. L'Arabia Saudita è però il paese di questo archivio che **cambia più in fretta**: regole d'ingresso, costi del visto, accessi ai siti e norme di comportamento vanno riverificati sui canali ufficiali prima di partire.
 
 **Cosa manca ancora per chiudere la bozza:**
-- Anno e date esatte del viaggio.
+- Anno e date esatte del viaggio (il mese è marzo).
 - Nomi degli alloggi effettivamente usati e prezzi pagati, soprattutto ad AlUla.
-- Se il visto è stato quello turistico annuale o quello stopover.
 - Se l'Asir è stato fatto davvero, e in quale stagione.
 - Se sono state aggiunte Umluj, il Rub' al-Khali o la costa orientale.
 - Aneddoti veri al posto delle bozze, soprattutto in apertura e chiusura.

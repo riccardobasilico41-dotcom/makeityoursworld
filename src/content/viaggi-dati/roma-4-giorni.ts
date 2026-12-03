@@ -54,8 +54,8 @@ export const roma4GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 1 — La Roma antica: Colosseo, Foro, Palatino',
       tratta: 'Colosseo, Foro Romano, Palatino e San Clemente',
-      pernottamento: 'Roma, zona Monti o centro storico',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Roma, zona secondo cosa cerchi: Monti, Trastevere o Prati',
+      statoPernottamento: 'consigliato',
       intensita: 'intenso',
       costiNoti: 'biglietto Colosseo nominativo con fascia oraria; arena e sotterranei sono biglietti a parte e limitatissimi',
       destinazioneSlug: 'roma',
@@ -65,8 +65,8 @@ export const roma4GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 2 — Vaticano: Musei, Sistina, San Pietro',
       tratta: 'Musei Vaticani, Cappella Sistina e San Pietro',
-      pernottamento: 'Roma',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Roma, zona secondo cosa cerchi',
+      statoPernottamento: 'consigliato',
       intensita: 'intenso',
       costiNoti: 'prenotazione Musei Vaticani di fatto obbligatoria; basilica gratuita, cupola a pagamento',
       destinazioneSlug: 'roma',
@@ -76,8 +76,8 @@ export const roma4GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 3 — Il centro barocco e la Galleria Borghese',
       tratta: 'Centro barocco a piedi e Galleria Borghese',
-      pernottamento: 'Roma',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Roma, zona secondo cosa cerchi',
+      statoPernottamento: 'consigliato',
       intensita: 'medio',
       costiNoti: 'Galleria Borghese solo su prenotazione con slot a numero chiuso; Pantheon a pagamento dal 2023',
       destinazioneSlug: 'roma',

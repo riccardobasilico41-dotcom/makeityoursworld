@@ -50,7 +50,9 @@ Por la mañana está **Alserkal Avenue**, el barrio de las galerías de arte hec
 
 La tarde y la noche las pasamos en el **desierto**: safari nocturno con dune bashing, cena en un campamento de tiendas y regreso. Hay que tomarlo por lo que es (organizado, sobre dunas modestas a media hora de la ciudad, con otros diez todoterrenos en la misma duna), pero sigue siendo una velada agradable. Casi todos los safaris salen a primera hora de la tarde, con recogida en el hotel, y vuelven a la ciudad ya entrada la noche. Antes de pagar conviene preguntar qué incluye (cena, bebidas, espectáculo, paseo en camello) y elegir un operador con reseñas recientes. Quien se marea en el coche puede saltarse el dune bashing o sentarse delante. *El desierto de verdad es otra cosa y está en Liwa: véanse las ampliaciones.*
 
-**En la práctica:** Museo del Futuro con entrada en línea con fecha y hora, unos 169 AED · Alserkal de entrada libre, pero no todas las galerías abren todos los días: consultar los horarios en la web · safari nocturno con recogida en el hotel, precio muy variable según el operador, reservar con uno o dos días de antelación · para dormir, Deira o Bur Dubai cerca del metro.
+Desde Dubái fuimos también a **Sharjah**, el emirato vecino, que se pega a Dubái sin solución de continuidad. Basta media jornada: el **Museo de la Civilización Islámica**, instalado en un antiguo zoco en la Corniche, y el **Heart of Sharjah**, el centro histórico restaurado con el zoco Al Arsah y las casas de piedra coralina. Es el emirato más conservador: el alcohol está prohibido del todo, también en los hoteles, y en público hay que vestir más cubierto que en Dubái. *Entre las dos ciudades el tráfico de las horas punta es denso: mejor salir a media mañana y volver antes de última hora de la tarde.*
+
+**En la práctica:** Museo del Futuro con entrada en línea con fecha y hora, unos 169 AED · Alserkal de entrada libre, pero no todas las galerías abren todos los días: consultar los horarios en la web · safari nocturno con recogida en el hotel, precio muy variable según el operador, reservar con uno o dos días de antelación · para dormir, Deira o Bur Dubai cerca del metro · Sharjah a unos veinte kilómetros del centro de Dubái, en taxi o con el autobús interurbano E303 desde la estación de metro Union hasta la terminal Al Jubail; Museo de la Civilización Islámica unos 10 AED, los viernes abierto solo por la tarde.
 
 ### Día 3 — Abu Dabi, la escala Etihad
 El bloque gratuito: una o dos noches de hotel ofrecidas por Etihad con un billete de ida y vuelta con parada declarada de al menos 24 horas.
@@ -115,6 +117,7 @@ Por la noche fuimos a la **Corniche**, que los jueves es el momento social de la
 ## Extensiones posibles
 - **Liwa y el Rub' al-Khali (+2 días desde Abu Dabi):** el desierto de verdad, con dunas de más de doscientos metros, en lugar del safari nocturno en dunas a media hora de la ciudad. Con noche en campamento.
 - **Al Ain (+1 día desde Abu Dabi):** el oasis Patrimonio de la Humanidad de la UNESCO con los canales falaj en funcionamiento desde hace dos mil años, para entender cómo era este país antes del petróleo.
+- **Sharjah (media jornada desde Dubái):** el Museo de la Civilización Islámica y el centro histórico restaurado, en el emirato donde el alcohol está prohibido del todo. Nosotros fuimos: está en el día 2.
 - **El norte de Catar (+1 día desde Doha):** Al Zubarah, los pueblos abandonados y las placas de Serra en el desierto.
 - **AlUla (+2 días desde Yeda):** Hegra, la segunda ciudad nabatea después de Petra, accesible con un vuelo interno e incluida en los 4 días del visado de escala.
 - **Arabia Saudí completa (+12 días):** en la web hay un itinerario dedicado.

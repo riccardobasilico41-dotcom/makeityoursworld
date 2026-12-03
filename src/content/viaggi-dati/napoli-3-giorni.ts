@@ -54,8 +54,8 @@ export const napoli3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 1 — I decumani, il Cristo Velato e la Napoli sotterranea',
       tratta: 'Spaccanapoli, Santa Chiara, Cappella Sansevero, via dei Tribunali e la città sotterranea',
-      pernottamento: 'Napoli, centro storico o Chiaia',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Napoli, centro storico o Posillipo',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'Cappella Sansevero solo su prenotazione con fascia oraria; Pio Monte della Misericordia a ingresso molto contenuto',
       destinazioneSlug: 'napoli',
@@ -65,8 +65,8 @@ export const napoli3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 2 — MANN, Sanità e la collina',
       tratta: 'MANN al mattino, Rione Sanità nel pomeriggio, Vomero al tramonto',
-      pernottamento: 'Napoli',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Napoli, centro storico o Posillipo',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'le Catacombe di San Gennaro sono gestite da una cooperativa del quartiere e il biglietto finanzia quel progetto',
       destinazioneSlug: 'napoli',

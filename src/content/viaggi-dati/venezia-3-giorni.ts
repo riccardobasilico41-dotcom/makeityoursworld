@@ -54,8 +54,8 @@ export const venezia3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 1 — San Marco, ma all\'ora giusta',
       tratta: 'Basilica di San Marco, Palazzo Ducale e San Giorgio Maggiore',
-      pernottamento: 'Venezia, Cannaregio o Castello',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Venezia, Giudecca',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'prenotazione della basilica per saltare la coda; Loggia dei Cavalli e Pala d\'Oro sono supplementi a parte',
       destinazioneSlug: 'venezia',
@@ -65,8 +65,8 @@ export const venezia3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 2 — Dorsoduro, i Frari e San Rocco',
       tratta: 'Accademia, Frari, Scuola Grande di San Rocco e Dorsoduro',
-      pernottamento: 'Venezia',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Venezia, Giudecca',
+      statoPernottamento: 'provato',
       intensita: 'medio',
       costiNoti: 'il Chorus Pass conviene già dalla terza o quarta chiesa',
       destinazioneSlug: 'venezia',

@@ -1,7 +1,7 @@
 # Semana blanca en Italia: cómo elegir dónde, cuándo y cuánto gastar
 
 **Stato bozza:** 🟡 en preparación
-**Periodo del viaggio:**
+**Periodo del viaggio:** muchas semanas blancas a lo largo de los años
 **Durata:** 7 días, 6 noches
 **Compagni di viaggio:** con amigos, por libre, con forfait y alojamiento reservados en paquete
 **Categoria:** Europa · Italia · sci · Dolomiti · montagna · inverno
@@ -53,7 +53,7 @@ Es el motivo principal para venir a esquiar a los Dolomitas: la **vuelta complet
 
 **Se sale a las nueve en punto**, no más tarde. Los últimos remontes cierran a primera hora de la tarde, y quien sale tarde se arriesga a quedarse en el lado equivocado del macizo, con dos horas de autobús de valle para volver al coche.
 
-**Sentido antihorario** (señales verdes), el menos transitado y con menos colas. Se come a mitad de vuelta, en un refugio de uno de los puertos, sin alargarlo demasiado. *A media tarde conviene mirar el reloj en cada remonte: si se va con retraso, mejor acortar la vuelta y regresar por el camino más corto.* En la mochila ligera se lleva una cantimplora, una capa más para los puertos expuestos y el móvil cargado, útil también para seguir el recorrido en el mapa.
+**El sentido se elige**: antihorario con las señales verdes, horario con las naranjas. *Yo he hecho el Sellaronda muchas veces, en los dos sentidos: valen los dos.* Se come a mitad de vuelta, en un refugio de uno de los puertos, sin alargarlo demasiado. *A media tarde conviene mirar el reloj en cada remonte: si se va con retraso, mejor acortar la vuelta y regresar por el camino más corto.* En la mochila ligera se lleva una cantimplora, una capa más para los puertos expuestos y el móvil cargado, útil también para seguir el recorrido en el mapa.
 
 **Para comprobar la noche anterior:** el viento. Es lo que cierra los remontes de los puertos e interrumpe la vuelta.
 
@@ -99,7 +99,8 @@ Hacia mediodía se devuelven esquís y botas, se recupera la posible fianza de l
 - **Elegir la fecha antes que el lugar.** Enero después de la Epifanía vale un cuarenta por ciento de descuento en el mismo viaje exacto.
 - **Elegir la zona esquiable por cota**, no por fama.
 - **Reservar forfait y alojamiento en paquete**, y el alquiler online.
-- **El Sellaronda a las nueve, en sentido antihorario**, comprobando el viento la noche anterior.
+- **El Sellaronda a las nueve**, en el sentido que se prefiera, comprobando el viento la noche anterior.
+- **El Giro de la Gran Guerra**, el otro anillo: unos 80 km alrededor del Col di Lana entre Alta Badia, Arabba, el Passo Falzarego, el Lagazuoi y Armentarola, con la bajada de 12 km desde el Lagazuoi y, en sentido antihorario, un tramo remolcado por caballos. Taxis, skibuses y remolque se pagan aparte, fuera del forfait. Yo lo he hecho, como el Sellaronda.
 - **Verificar el seguro**: en Italia el rescate se paga y la responsabilidad civil de esquí es obligatoria.
 - **Comer en refugio, sentados**: es el motivo por el que se esquía aquí y no en otro sitio.
 - **Una jornada sin remontes**, con raquetas de nieve o esquí de travesía.
@@ -132,7 +133,7 @@ Hacia mediodía se devuelven esquís y botas, se recupera la posible fianza de l
 - **Mi jornada de esquí**, la que recomiendo siempre: se sube en cuanto abren los remontes, para intentar estar entre los primeros, un tentempié rápido a media mañana y luego a tope hasta las dos, dos y media. En ese momento se desconecta en el refugio y se acaba. Así comes cuando hay menos gente y por la tarde, cuando las pistas están más «comidas», ya has terminado.
 
 ## Chiusura personale
-Hago semanas blancas desde que era pequeño, tanto fines de semana como temporadas más largas. Por eso aquí he puesto más los criterios que los sitios: la altitud antes que la fama, y la semana elegida mirando el calendario, no por costumbre.
+Hago semanas blancas desde que era pequeño, tanto fines de semana como temporadas más largas. He ido muchas veces: el Sellaronda en los dos sentidos, el Giro de la Gran Guerra y, en la práctica, todo. Por eso aquí he puesto más los criterios que los sitios: la altitud antes que la fama, y la semana elegida mirando el calendario, no por costumbre.
 
 ## Tag
 `#sci` `#settimanabianca` `#dolomiti` `#sellaronda` `#scialpinismo` `#italia` `#montagna` `#inverno`

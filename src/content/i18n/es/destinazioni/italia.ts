@@ -268,9 +268,11 @@ export const destinazioniItalia: Destinazione[] = [
       {
         "nome": "Pale di San Martino",
         "testo": "El grupo del Trentino que parece la luna: una meseta de roca a gran altura, sin árboles ni prados, rodeada de agujas. Para la calidad de su paisaje es uno de los lugares menos concurridos de los Dolomitas.",
-        "come": "Desde San Martino di Castrozza, los teleféricos Colverde y Rosetta llevan al Rifugio Rosetta. Desde allí se camina por la meseta.",
-        "quando": "De finales de junio a finales de septiembre. El tiempo cambia rápido: salir temprano por la mañana.",
+        "come": "Desde San Martino di Castrozza, la telecabina Colverde y el teleférico Rosetta llevan al Rifugio Rosetta, en la meseta. Encima del pueblo está el Passo Rolle, con la vista del Cimon della Pala y la Baita Segantini: del 15 de junio al 15 de septiembre la carretera al refugio está cerrada a los coches y se sube a pie o en lanzadera. En la vertiente norte, desde Paneveggio, se entra en la Val Venegia. Desde el Val di Fassa, el Passo Rolle está a unos 40 minutos en coche.",
+        "quando": "De finales de junio a finales de septiembre: en el verano de 2026 Colverde y Rosetta abren del 20 de junio al 27 de septiembre. El tiempo cambia rápido: salir temprano por la mañana.",
         "tempo": "una jornada",
+        "costo": "Colverde más Rosetta 34 € ida y vuelta (verano de 2026); lanzadera Passo Rolle-Baita Segantini 5 €",
+        "url": "https://www.sanmartino.com",
         "lat": 46.26744,
         "lng": 11.83902,
         "consiglio": "En la meseta no hay puntos de referencia y con niebla es fácil perderse: llevar un mapa o el track GPS descargado."
@@ -1030,7 +1032,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "¿El Sellaronda es apto para un esquiador medio?",
-        "risposta": "Sí, las pistas son casi todas azules y rojas. Cansa la longitud: se sale a las nueve, en sentido antihorario (carteles verdes) para encontrar menos cola, y se controlan el viento y el horario de los últimos remontes."
+        "risposta": "Sí, las pistas son casi todas azules y rojas. Cansa la longitud: se sale a las nueve, en el sentido que se prefiera (carteles verdes antihorario, naranjas horario: yo he hecho los dos), y se controlan el viento y el horario de los últimos remontes."
       },
       {
         "domanda": "¿Se puede llegar a las pistas sin coche?",
@@ -1793,7 +1795,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "¿Dónde dormir en Florencia?",
-        "risposta": "Oltrarno o Sant'Ambrogio para un barrio vivido, Santa Maria Novella por la comodidad del tren. En el centro una doble empieza en unos 150 € y a menudo supera los 250 € en temporada alta."
+        "risposta": "El Oltrarno, por ejemplo San Frediano, justo al otro lado del río y a diez minutos a pie del centro, o Sant'Ambrogio para un barrio vivido, Santa Maria Novella por la comodidad del tren. En el centro una doble empieza en unos 150 € y a menudo supera los 250 € en temporada alta."
       }
     ],
     esperienzeSlugs: ['cupola-brunelleschi'],
@@ -2134,7 +2136,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "¿Mejor dormir en Venecia o en Mestre?",
-        "risposta": "Mestre cuesta aproximadamente la mitad y está a diez minutos en tren, pero se pierde la ciudad de noche y a primera hora. Para una o dos noches conviene gastar más y quedarse en Cannaregio o Castello."
+        "risposta": "Mestre cuesta aproximadamente la mitad y está a diez minutos en tren, pero se pierde la ciudad de noche y a primera hora. Para una o dos noches conviene gastar más y quedarse en Cannaregio, en Castello o en la Giudecca, la isla frente a las Zattere."
       },
       {
         "domanda": "¿Qué pasa con el acqua alta?",
@@ -2496,7 +2498,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "¿Dónde dormir en Nápoles?",
-        "risposta": "Centro histórico para tenerlo todo a pie y gastar poco, Chiaia para el mar y los locales, Vomero para la tranquilidad. Una doble va de unos 70 € en el centro a 200 € en el paseo marítimo."
+        "risposta": "Centro histórico para tenerlo todo a pie y gastar poco, Chiaia para el mar y los locales, Posillipo por la vista sobre el golfo y más calma, Vomero para la tranquilidad. Una doble va de unos 70 € en el centro a 200 € en el paseo marítimo."
       }
     ],
     esperienzeSlugs: ['pompei-ercolano', 'napoli-sotterranea', 'pizza-napoletana'],
@@ -2843,7 +2845,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "¿Dónde conviene dormir en Milán?",
-        "risposta": "Brera y el centro para hacerlo todo a pie, los Navigli para la noche, la zona de la Stazione Centrale para gastar menos. Con el metro la ubicación importa menos que en otras ciudades."
+        "risposta": "Brera y el centro para hacerlo todo a pie, Wagner y Repubblica para estar cerca de todo y en una zona tranquila, los Navigli para la noche, la zona de la Stazione Centrale para gastar menos. Con el metro la ubicación importa menos que en otras ciudades."
       },
       {
         "domanda": "¿Se puede entrar en coche al centro de Milán?",

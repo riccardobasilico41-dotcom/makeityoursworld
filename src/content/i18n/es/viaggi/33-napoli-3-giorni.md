@@ -1,7 +1,7 @@
 # Nápoles en 3 días, con Pompeya y Herculano
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:**
+**Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas
 **Durata:** 3 días, 2 noches, con la jornada arqueológica fuera de la ciudad
 **Compagni di viaggio:** con amigos, por libre, todo a pie, metro y trenes locales
 **Categoria:** Europa · Italia · Napoli · archeologia · arte · gastronomia
@@ -95,7 +95,9 @@ Luego volvimos a Nápoles para la última noche en la ciudad.
 - **Paestum (+1 día):** tres templos dóricos del siglo V a. C. entre los mejor conservados del mundo, con el museo y la **Tumba del Nadador**.
 
 ## Dove abbiamo dormito
+- *Mi recuerdo: en Nápoles he dormido tanto en el centro histórico, por el caos y para estar enseguida dentro de la ciudad, como en Posillipo, por la vista y más calma.*
 - **Centro histórico (decumanos)** para estar dentro de la ciudad de verdad, con el ruido que conlleva: en Nápoles el ruido nocturno es la regla.
+- **Posillipo** por la vista sobre el golfo y más calma, en la colina al oeste de Mergellina.
 - **Chiaia** para la zona más elegante y tranquila, cerca del paseo marítimo.
 - **Vomero** por la calma, el aire y los mejores precios, con los funiculares que bajan al centro en pocos minutos.
 - **Zona Estación Central**: cuesta menos y es cómoda para las excavaciones, pero es la parte menos agradable de la ciudad, sobre todo por la noche.

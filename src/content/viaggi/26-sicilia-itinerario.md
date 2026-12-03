@@ -1,7 +1,7 @@
 # Sicilia orientale in 10 giorni: l'Etna, i greci e il barocco
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare)
-**Periodo del viaggio:**
+**Periodo del viaggio:** più volte negli anni, senza date precise
 **Durata:** 10 giorni, 9 notti
 **Compagni di viaggio:** con amici, in autonomia, con auto a noleggio
 **Categoria:** Europa · Italia · Sicilia · archeologia · vulcani · gastronomia
@@ -44,6 +44,8 @@ Siamo saliti con funivia e fuoristrada fino alla zona sommitale, con la guida ob
 
 Nel pomeriggio, i **crateri Silvestri** a quota bassa (gratuiti, raggiungibili in auto) o una **cantina dell'Etna** su appuntamento: qui le viti sono spesso **a piede franco**, perché su questo suolo lavico la fillossera non è mai arrivata, e ci sono ceppi di oltre cento anni. Le cantine sono soprattutto sul versante nord, intorno a Castiglione di Sicilia e Randazzo. *Quando l'attività del vulcano aumenta, la zona sommitale viene chiusa anche con poche ore di preavviso: conviene avere sempre pronto il piano B dei crateri Silvestri e delle cantine.*
 
+*Il mio ricordo: tra le cantine, Donnafugata mi è piaciuta tantissimo.* Sull'Etna Donnafugata ha la tenuta di **contrada Statella, a Randazzo**, sul versante nord: si visita tutto l'anno tranne il lunedì, solo su prenotazione sul sito visit.donnafugata.it, e la degustazione base costa 35 € a persona per un'ora.
+
 **In pratica:** pacchetto funivia, fuoristrada e guida da circa 80-95 € a persona, escursioni più alte a prezzo maggiore · scarponi, giacca a vento e cappello anche d'estate · Rifugio Sapienza-cantine del versante nord circa un'ora di strada.
 
 ### Giorno 3 — Taormina e le Gole dell'Alcantara
@@ -78,7 +80,7 @@ La mattina siamo stati a **Ragusa Ibla**, la città bassa, il pezzo più bello d
 
 Il pomeriggio alla **riserva di Vendicari**, con le saline, la tonnara abbandonata e le spiagge: è una delle zone meglio conservate della costa. In primavera e in autunno ci sono i fenicotteri. Da Ragusa si arriva in circa un'ora. La riserva ha più ingressi: da quello principale si raggiungono i capanni per il birdwatching e la tonnara, mentre la spiaggia di **Calamosche**, una delle più belle della zona, si raggiunge da un ingresso a nord con una camminata di un quarto d'ora. Nella riserva non ci sono bar né ombra: acqua e cappello vanno portati da casa.
 
-**In pratica:** parcheggi a pagamento agli ingressi di Vendicari in estate · binocolo utile per i fenicotteri, che stanno nei pantani lontani dai sentieri · per la notte, Val di Noto o rientro su Siracusa.
+**In pratica:** parcheggi a pagamento agli ingressi di Vendicari in estate · binocolo utile per i fenicotteri, che stanno nei pantani lontani dai sentieri · per la notte, Val di Noto o rientro su Siracusa · nella zona del Cerasuolo di Vittoria, a una quarantina di chilometri da Ragusa, c'è l'altra tenuta di **Donnafugata, ad Acate** (contrada Bidini): aperta da marzo a fine dicembre, dal mercoledì alla domenica, su prenotazione sul sito visit.donnafugata.it.
 
 ### Giorno 7 — Verso l'interno: Piazza Armerina ed Enna
 È la giornata che quasi tutti saltano, e quella che cambia la percezione dell'isola.
@@ -141,7 +143,7 @@ Il ritorno all'aeroporto va organizzato con margine: la restituzione dell'auto n
 - **Siracusa:** ricci, pesce e il mercato di Ortigia al mattino.
 - **Val di Noto:** il cioccolato di Modica lavorato a freddo, che resta granuloso perché lo zucchero non si scioglie.
 - **Ovunque:** cannoli **riempiti al momento** (se sono già pieni in vetrina, la cialda è molliccia), cassata, arancini (maschile a Catania, femminile a Palermo: è una faglia culturale vera) e la **granita con la brioche col tuppo** a colazione.
-- **Da bere:** Etna Rosso, Nero d'Avola, Carricante.
+- **Da bere:** Etna Rosso, Nero d'Avola, Carricante. E i vini di **Donnafugata**, la cantina che mi è piaciuta tantissimo.
 
 ## Consigli pratici / errori da non ripetere
 - **Non provare a fare tutta l'isola.**
@@ -154,12 +156,12 @@ Il ritorno all'aeroporto va organizzato con margine: la restituzione dell'auto n
 - **Non andare in agosto**, il mese peggiore su ogni parametro.
 
 ## Chiusura personale
-Il consiglio che darei è uno: non provare a fare tutta l'isola. Meglio prenderne una metà, l'orientale con l'Etna, e farla con calma, senza saltare l'interno. E non ad agosto.
+Il consiglio che darei è uno: non provare a fare tutta l'isola. Meglio prenderne una metà, l'orientale con l'Etna, e farla con calma, senza saltare l'interno. E non ad agosto. Tra le cantine, Donnafugata mi è piaciuta tantissimo.
 
 ## Nota su questa bozza
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. **L'accesso alla zona sommitale dell'Etna dipende dall'attività del vulcano** e può essere interdetto senza preavviso; lo stato di accesso della Scala dei Turchi è cambiato più volte. Vanno riverificati.
 
-**Cosa manca ancora:** anno e date, alloggi e prezzi, se l'Etna è stato salito fino in cima e in quali condizioni, quali cantine sono state visitate, aneddoti veri al posto delle bozze.
+**Cosa manca ancora:** alloggi e prezzi, se l'Etna è stato salito fino in cima e in quali condizioni, quale tenuta di Donnafugata è stata visitata, aneddoti veri al posto delle bozze.
 
 ## Foto/media
 - [ ] foto dei crateri sommitali dell'Etna con le fumarole

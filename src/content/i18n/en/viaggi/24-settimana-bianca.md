@@ -1,7 +1,7 @@
 # A Ski Week in Italy: How to Choose Where, When and How Much to Spend
 
 **Stato bozza:** 🟡 work in progress (comparisons between ski areas, prices and practical information verified and up to date; the first-person passages are written as a draft to reread and personalize)
-**Periodo del viaggio:**
+**Periodo del viaggio:** many ski weeks over the years
 **Durata:** 7 days, 6 nights
 **Compagni di viaggio:** with friends, independent, with ski pass and lodging booked as a package
 **Categoria:** Europa · Italia · sci · Dolomiti · montagna · inverno
@@ -53,7 +53,7 @@ It's the main reason to come skiing in the Dolomites: the **full loop around the
 
 **You start at nine sharp**, no later. The last lifts close in early afternoon, and anyone who starts late risks ending up on the wrong side of the massif, with two hours of valley bus to get back to the car.
 
-**Counterclockwise** (green signs), the less traveled direction and with fewer lines. Lunch is halfway round, in a hut on one of the passes, without stretching it too long. *From mid-afternoon, check the time at every lift: if you're running late, it's better to cut the loop and head back by the shortest route.* In a light backpack carry a water bottle, an extra layer for the exposed passes and a charged phone, also useful to follow the route on the map.
+**Pick your direction**: counterclockwise with the green signs, clockwise with the orange ones. *I've done the Sellaronda many times, in both directions: either one works.* Lunch is halfway round, in a hut on one of the passes, without stretching it too long. *From mid-afternoon, check the time at every lift: if you're running late, it's better to cut the loop and head back by the shortest route.* In a light backpack carry a water bottle, an extra layer for the exposed passes and a charged phone, also useful to follow the route on the map.
 
 **To check the night before:** the wind. It's what closes the pass lifts and interrupts the loop.
 
@@ -99,7 +99,8 @@ Around noon return skis and boots, collect any deposit on the pass card and get 
 - **Choose the date before the place.** January after Epiphany is worth a forty percent discount on the exact same trip.
 - **Choose the ski area by altitude**, not by fame.
 - **Book the ski pass and lodging as a package**, and the rental online.
-- **The Sellaronda at nine, counterclockwise**, checking the wind the night before.
+- **The Sellaronda at nine**, in whichever direction you prefer, checking the wind the night before.
+- **The Great War ski tour**, the other loop: about 80 km around Col di Lana through Alta Badia, Arabba, Passo Falzarego, Lagazuoi and Armentarola, with the 12 km run down from Lagazuoi and, counterclockwise, a stretch towed by horses. Taxis, ski buses and the tow are paid separately, outside the ski pass. I've done it, like the Sellaronda.
 - **Check the insurance**: in Italy rescue is paid for and ski liability cover is mandatory.
 - **Have lunch in a mountain hut, seated**: it's the reason you ski here and not elsewhere.
 - **A day without lifts**, with snowshoes or ski touring.
@@ -132,7 +133,7 @@ Around noon return skis and boots, collect any deposit on the pass card and get 
 - **My ski day**, the one I always recommend: go up as soon as the lifts open, to try to be among the first, grab a quick snack mid-morning and then keep going until two, two-thirty. At that point you unplug at the mountain hut and call it a day. That way you have lunch when there are fewer people around, and in the afternoon, when the slopes are more "chewed up," you're already done.
 
 ## Chiusura personale
-I've been doing ski weeks since I was little, both weekends and longer stays. That's why I've put the criteria here more than the places: altitude before fame, and the week chosen by looking at the calendar, not out of habit.
+I've been doing ski weeks since I was little, both weekends and longer stays. I've been many times: the Sellaronda in both directions, the Great War tour, and pretty much everything. That's why I've put the criteria here more than the places: altitude before fame, and the week chosen by looking at the calendar, not out of habit.
 
 ## Tag
 `#sci` `#settimanabianca` `#dolomiti` `#sellaronda` `#scialpinismo` `#italia` `#montagna` `#inverno`

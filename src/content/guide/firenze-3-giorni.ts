@@ -21,7 +21,7 @@ export const guidaFirenze3Giorni: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Firenze l\'ho girata con amici, tutta a piedi: il centro è piccolo e ogni tappa sta a dieci minuti dall\'altra. Tre giorni, un grande museo per giorno: il complesso del Duomo, gli Uffizi con l\'Oltrarno, l\'Accademia con le Cappelle Medicee e un pomeriggio a scelta tra Bargello, Santa Croce e Palazzo Vecchio.',
+    'Firenze l\'ho girata più volte, negli anni, con amici e tutta a piedi: il centro è piccolo e ogni tappa sta a dieci minuti dall\'altra. Tre giorni, un grande museo per giorno: il complesso del Duomo, gli Uffizi con l\'Oltrarno, l\'Accademia con le Cappelle Medicee e un pomeriggio a scelta tra Bargello, Santa Croce e Palazzo Vecchio.',
     'Il lavoro vero si fa prima: la cupola si sale solo con la fascia prenotata, Uffizi e Accademia senza prenotazione vogliono dire ore di coda, e molti musei chiudono il lunedì. Qui trovi i canali di vendita ufficiali, i prezzi, i giorni di chiusura e un\'idea di quale giorno mettere dove.',
     'Prezzi e orari li ho ricontrollati a novembre 2026 sui siti ufficiali, elencati in fondo. Il sito del Duomo non sono riuscito a leggerlo: per cupola, battistero e campanile guarda duomo.firenze.it prima di comprare.',
   ],
@@ -81,8 +81,10 @@ export const guidaFirenze3Giorni: Guida = {
           fonti: ['osm'],
         },
       ],
-      mangiare: [],
-      dormire: 'Centro storico o Oltrarno: su un soggiorno corto conviene stare dentro, anche pagando di più. Il nome della struttura non è annotato nei miei appunti.',
+      mangiare: [
+        { nome: 'Perseus', cosa: 'Una delle bistecche incredibili del viaggio, con il banco della macelleria', indirizzo: 'Viale Don Giovanni Minzoni 10r, piazza della Libertà', telefono: '+39 055 588226', stato: 'usato', avviso: 'Pranzo e cena; meglio prenotare. Il giorno di chiusura varia secondo le fonti.', fonti: ['perseus'] },
+      ],
+      dormire: 'Oltrarno, a San Frediano mi sembra: subito dopo il fiume, dieci minuti a piedi dal centro. Il nome della struttura non è annotato nei miei appunti.',
       nota: 'Prenota la cupola prima di tutto il resto: è l\'unico ingresso che si esaurisce davvero. Chi soffre di claustrofobia o ha ginocchia delicate faccia solo Battistero, cripta e museo.',
     },
     {
@@ -90,7 +92,7 @@ export const guidaFirenze3Giorni: Guida = {
       titolo: 'Uffizi e Oltrarno',
       paginaSito: '/destinazioni/italia/firenze',
       racconto:
-        'La mattina agli Uffizi con lo slot, decidendo prima cosa vedere: Botticelli, il Tondo Doni, l\'Annunciazione di Leonardo, i Caravaggio, la Venere di Urbino. Poi Ponte Vecchio e l\'Oltrarno, con le botteghe di restauro e doratura ancora aperte sulla strada, Santo Spirito e la Cappella Brancacci con Masaccio. Al tramonto siamo saliti a San Miniato al Monte invece che al Piazzale Michelangelo: la stessa vista, molta meno gente, e i vespri in gregoriano.',
+        'La mattina agli Uffizi con lo slot, decidendo prima cosa vedere: Botticelli, il Tondo Doni, l\'Annunciazione di Leonardo, i Caravaggio, la Venere di Urbino. Poi Ponte Vecchio e l\'Oltrarno, con le botteghe di restauro e doratura ancora aperte sulla strada, Santo Spirito e la Cappella Brancacci con Masaccio. Al tramonto siamo saliti a San Miniato al Monte invece che al Piazzale Michelangelo: la stessa vista e molta meno gente. Alle 18:30 i monaci cantano i vespri in gregoriano: io non li ho fatti.',
       tratte: [],
       senzaStrada: 'Tutto a piedi. Da Ponte Vecchio a Santo Spirito sono pochi minuti; per San Miniato si sale da San Niccolò, con un tratto di scale.',
       luoghi: [
@@ -141,7 +143,9 @@ export const guidaFirenze3Giorni: Guida = {
           fonti: ['sanminiato', 'osm'],
         },
       ],
-      mangiare: [],
+      mangiare: [
+        { nome: 'Trattoria Omero', cosa: 'La bistecca sui colli, ad Arcetri: merita parecchio', indirizzo: 'Via del Pian de\' Giullari 47, Arcetri', telefono: '+39 055 220053', web: 'ristoranteomero.it', stato: 'usato', avviso: 'Tutti i giorni a pranzo e a cena; prenotazione online o al telefono.', fonti: ['omero'] },
+      ],
       dormire: 'Stesso alloggio. L\'Oltrarno (Santo Spirito, San Frediano) è la zona migliore per stare in centro fuori dal flusso: la sera Piazza Santo Spirito è il salotto del quartiere.',
       costiNoti: ['Uffizi comprati in anticipo: 29 €', 'Cappella Brancacci: 15 €'],
       nota: 'Gli Uffizi chiudono il lunedì, la Brancacci il martedì: il giorno 2 non può cadere di lunedì, e se cade di martedì la Brancacci va spostata a un altro pomeriggio.',
@@ -222,7 +226,9 @@ export const guidaFirenze3Giorni: Guida = {
           fonti: ['osm'],
         },
       ],
-      mangiare: [],
+      mangiare: [
+        { nome: 'Trattoria Mario', cosa: 'La bistecca in centro, ai tavoli comuni dietro il Mercato Centrale, a due passi da San Lorenzo', indirizzo: 'Via Rosina 2r, San Lorenzo', telefono: '055 218550', stato: 'usato', avviso: 'Solo a pranzo, dal lunedì al sabato. Niente prenotazioni, contanti: si fa la coda.', fonti: ['mario'] },
+      ],
       dormire: 'Ultima notte nello stesso alloggio, oppure rientro da Santa Maria Novella.',
       costiNoti: ['Accademia: 20 €', 'Cappelle Medicee: 11 €', 'Bargello 12 € o Santa Croce 10 € o Palazzo Vecchio 18 €'],
       nota: 'Accademia, Cappelle Medicee e Bargello chiudono il lunedì. Se fai Accademia e Bargello, il cumulativo da 26 € costa meno dei due biglietti (32 €); con anche le Cappelle Medicee il cumulativo da 38 € batte i singoli (43 €).',
@@ -445,7 +451,7 @@ export const guidaFirenze3Giorni: Guida = {
     'Se nel 2026 in Toscana il 112 sia già il numero unico attivo (vale comunque: risponde l\'Arma dei Carabinieri)',
     'Centralino di Santa Maria Nuova e guardia medica per turisti',
     'Prezzo della tramvia e tempo del treno da Pisa',
-    'Nomi degli alloggi e dei locali: l\'articolo non li riporta',
+    'Nome dell\'alloggio: l\'articolo non lo riporta',
   ],
   fonti: [
     { id: 'uffizi-orari', titolo: 'Gallerie degli Uffizi, gli Uffizi: orari', url: 'https://www.uffizi.it/gli-uffizi' },
@@ -466,6 +472,9 @@ export const guidaFirenze3Giorni: Guida = {
     { id: 'nue', titolo: 'Numero unico europeo 112', url: 'https://www.112.gov.it/' },
     { id: 'careggi', titolo: 'AOU Careggi', url: 'http://www.aou-careggi.toscana.it/internet/' },
     { id: 'uslcentro', titolo: 'Azienda USL Toscana Centro', url: 'https://www.uslcentro.toscana.it/' },
+    { id: 'mario', titolo: 'Dissapore, Trattoria Mario a Firenze', url: 'https://www.dissapore.com/ristoranti/trattoria-mario-a-firenze-recensione-nei-paradossi-piu-inconfessabili-della-fiorentinita/' },
+    { id: 'perseus', titolo: 'Scatti di Gusto, la bistecca alla fiorentina a Firenze (Perseus)', url: 'https://www.scattidigusto.it/bistecca-alla-fiorentina-migliori-firenze' },
+    { id: 'omero', titolo: 'Trattoria Omero, sito ufficiale', url: 'https://www.ristoranteomero.it/' },
     { id: 'osm', titolo: 'OpenStreetMap / Nominatim (coordinate)', url: 'https://nominatim.openstreetmap.org' },
     { id: 'osrm', titolo: 'OSRM su dati OpenStreetMap (distanze e tempi, traffico libero)', url: 'https://router.project-osrm.org' },
   ],

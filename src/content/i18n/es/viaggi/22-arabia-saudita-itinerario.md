@@ -1,7 +1,7 @@
 # Arabia Saudí en dos semanas: Yeda, Hegra, Riad y las montañas del Asir
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:**
+**Periodo del viaggio:** marzo
 **Durata:** 12 días, 11 noches
 **Compagni di viaggio:** con amigos, por nuestra cuenta, con vuelos internos, coche de alquiler y visado electrónico
 **Categoria:** Medio Oriente · Arabia Saudita · archeologia · deserto · montagna
@@ -12,8 +12,8 @@
 Hasta 2019 este viaje no se podía hacer: el visado turístico no existía, y se entraba en Arabia Saudí por trabajo, por negocios o por la peregrinación. Luego, en pocos meses, todo cambió: el visado se solicita online en media hora, llega por correo electrónico, y uno se encuentra dentro de un país siete veces más grande que Italia que casi nadie ha visitado nunca. Lo que se encuentra no se parece a los vecinos del Golfo: hay una ciudad nabatea gemela de Petra con ciento once tumbas y nadie delante, un casco antiguo de piedra coralina que se sostiene en pie con andamios, una capital construida casi por completo después de los años setenta con, a su lado, su capital original de adobe, y al suroeste una región de montañas verdes y terrazas de cultivo que desmiente la idea misma de Arabia. Es también un país en transformación rapidísima y lleno de contradicciones, y hay que decirlo: quien viaja hoy lo ve en un momento preciso, que dentro de cinco años será ya otro.
 
 ## Scheda pratica
-- **Cuándo ir:** **de noviembre a marzo** para todo el país, con diciembre y febrero como mejores meses para AlUla y el desierto. En verano el interior supera los 45-50 grados y Yeda se vuelve insoportable por la humedad. **La excepción es el Asir:** esas montañas están por encima de los 2.000 metros y su buena estación es el verano, cuando los saudíes suben en masa a buscar el fresco. Quien quiera verlas también en invierno encontrará frío y niebla, y debe tenerlo en cuenta.
-- **Visado:** dos vías. El **visado turístico electrónico** en visa.visitsaudi.com, unos 535 riales (en torno a 130 €, seguro médico obligatorio incluido), válido **un año con entradas múltiples** y estancias de hasta 90 días. O, volando con Saudia o flynas, el **visado de escala gratuito**, válido 4 días: no basta para este itinerario, pero basta para Yeda más AlUla.
+- **Cuándo ir:** **de noviembre a marzo** para todo el país, con diciembre y febrero como mejores meses para AlUla y el desierto. En verano el interior supera los 45-50 grados y Yeda se vuelve insoportable por la humedad. **La excepción es el Asir:** esas montañas están por encima de los 2.000 metros y su buena estación es el verano, cuando los saudíes suben en masa a buscar el fresco. Quien quiera verlas también en invierno encontrará frío y niebla, y debe tenerlo en cuenta. *Nosotros fuimos en marzo, y de día ya hacía calor.*
+- **Visado:** dos vías. El **visado turístico electrónico** en visa.visitsaudi.com, unos 535 riales (en torno a 130 €, seguro médico obligatorio incluido), válido **un año con entradas múltiples** y estancias de hasta 90 días. O, volando con Saudia o flynas, el **visado de escala gratuito**, válido 4 días: no basta para este itinerario, pero basta para Yeda más AlUla. *Nosotros entramos con el visado turístico.*
 - **Alcohol:** **no existe en el país**, en ninguna forma y en ningún hotel, e introducirlo es un delito grave. No hay zonas francas.
 - **La Meca y Medina:** **La Meca está vetada a los no musulmanes**, y los carteles de las autopistas indican los desvíos obligatorios, con controles. Medina tiene normas más abiertas, pero la zona de la mezquita del Profeta sigue vedada. No es una formalidad que se pueda eludir.
 - **Vestimenta:** modesta para todos. Desde 2019 las mujeres extranjeras **no tienen que llevar la abaya ni cubrirse la cabeza**, pero hacen falta brazos y piernas cubiertos y ropa que no sea ajustada. Para los hombres, nada de pantalón corto en público. Hay que evitar las muestras de afecto en público.

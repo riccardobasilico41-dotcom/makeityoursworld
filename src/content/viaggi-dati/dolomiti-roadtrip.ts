@@ -3,7 +3,7 @@ import type { TripMeta } from '@/lib/types'
 // Overlay di metadati strutturati per "Dolomiti Roadtrippin'".
 // Il testo narrativo resta nel markdown (src/content/viaggi/23-dolomiti-roadtrip.md).
 // A differenza degli altri viaggi, qui `giorni[]` non rappresenta giorni di
-// calendario ma le 10 zone del roadtrip modulare — vedi la nota in cima al
+// calendario ma le 11 zone del roadtrip modulare — vedi la nota in cima al
 // markdown. `titoloGiorno` deve combaciare esattamente con le intestazioni
 // "### ..." del file markdown, altrimenti il merge in DayTimeline non trova
 // la corrispondenza.
@@ -24,7 +24,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
     "chi accetta che la parte migliore delle Dolomiti d'estate va prenotata con largo anticipo",
   ],
   puntiForti: [
-    'Dieci zone trattate come luoghi distinti invece che tappe di un unico itinerario, con pro, contro e un\'indicazione di quanto tempo dedicarci',
+    'Undici zone trattate come luoghi distinti invece che tappe di un unico itinerario, con pro, contro e un\'indicazione di quanto tempo dedicarci',
     "Il confronto onesto tra chi cammina forte e chi vuole solo il panorama, con dislivelli e difficoltà indicati per ogni proposta",
     "Tre roadtrip pronti (5, 7, 10 giorni) che combinano le zone senza dover fare il lavoro di incastro da soli",
   ],
@@ -52,6 +52,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
     { nome: 'Brunico e la Val Pusteria', destinazioneSlug: 'dolomiti' },
     { nome: "Vipiteno e l'Alta Val d'Isarco", destinazioneSlug: 'dolomiti' },
     { nome: 'Val di Sole', destinazioneSlug: 'dolomiti' },
+    { nome: 'Pale di San Martino', destinazioneSlug: 'dolomiti' },
   ],
   giorni: [
     {
@@ -144,6 +145,17 @@ export const dolomitiRoadtripMeta: TripMeta = {
       destinazioneSlug: 'dolomiti',
       immagine: '/images/viaggi/dolomiti-roadtrip/val-di-sole.jpg',
       imageAlt: 'Un sentiero di montagna nei pressi di Peio, in Val di Sole, con le vette del gruppo Ortles-Cevedale sullo sfondo',
+    },
+    {
+      titoloGiorno: 'Le Pale di San Martino e il Passo Rolle',
+      tratta: "Da Pozza di Fassa, dove abbiamo dormito, circa 40 minuti fino al Passo Rolle",
+      pernottamento: 'Pozza di Fassa',
+      statoPernottamento: 'provato',
+      intensita: 'medio',
+      costiNoti: 'Colverde più funivia Rosetta 34 € A/R (estate 2026); navetta Passo Rolle-Baita Segantini 5 €',
+      destinazioneSlug: 'dolomiti',
+      immagine: '/images/italia/pale-san-martino-passo-rolle-riccardo.jpg',
+      imageAlt: 'Le guglie delle Pale di San Martino che escono dalle nuvole sopra i prati del Passo Rolle',
     },
   ],
   budget: [

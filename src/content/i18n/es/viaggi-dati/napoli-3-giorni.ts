@@ -47,8 +47,8 @@ export const napoli3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Día 1 — Los decumanos, el Cristo Velado y la Nápoles subterránea',
       tratta: 'Spaccanapoli, Santa Chiara, Capilla Sansevero, via dei Tribunali y la ciudad subterránea',
-      pernottamento: 'Nápoles, centro histórico o Chiaia',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Nápoles, centro histórico o Posillipo',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'Capilla Sansevero solo con reserva de franja horaria; Pio Monte della Misericordia con entrada muy económica',
       destinazioneSlug: 'napoli',
@@ -58,8 +58,8 @@ export const napoli3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Día 2 — MANN, Sanità y la colina',
       tratta: 'MANN por la mañana, Rione Sanità por la tarde, Vomero al atardecer',
-      pernottamento: 'Nápoles',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Nápoles, centro histórico o Posillipo',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'las Catacumbas de San Genaro las gestiona una cooperativa del barrio y la entrada financia ese proyecto',
       destinazioneSlug: 'napoli',

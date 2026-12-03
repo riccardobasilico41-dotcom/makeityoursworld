@@ -1,7 +1,7 @@
 # Milano in 2 giorni, la versione da 1, e i laghi in giornata
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare)
-**Periodo del viaggio:**
+**Periodo del viaggio:** a Milano ci vivo; i laghi più volte negli anni, senza date precise
 **Durata:** 2 giorni, 1 notte, con una versione da 1 giorno e le gite sui laghi
 **Compagni di viaggio:** con amici, in autonomia, metro e treni regionali
 **Categoria:** Europa · Italia · Milano · Lago di Como · design · arte
@@ -15,7 +15,7 @@ Due giorni bastano e avanzano per il centro. Il punto è che Milano, più che un
 
 La cosa da fare **subito**, prima ancora di comprare i voli, è provare a prenotare il **Cenacolo**.
 
-*Il mio ricordo: Milano è casa, quindi per me tutto ha un sapore diverso.*
+*Il mio ricordo: a Milano ci vivo. È casa, quindi per me tutto ha un sapore diverso.*
 
 ## Scheda pratica
 - **Il Cenacolo (l'Ultima Cena di Leonardo):** è **la prenotazione più difficile d'Italia**. Si entra **solo su prenotazione**, in **gruppi contingentati**, per una **visita di pochi minuti** (nell'ordine dei quindici), perché il microclima della sala va protetto. **I biglietti vengono rilasciati a scaglioni con mesi di anticipo e si esauriscono in pochissimo tempo.** Presentarsi sul posto non serve. Bisogna segnarsi in agenda la data e l'ora di apertura delle vendite e provarci quel giorno lì. Chi non ci riesce non ha rovinato il viaggio: va accettato prima, non davanti alla porta chiusa.
@@ -48,13 +48,13 @@ Aperitivo e sera in **Brera** o ai **Navigli**, con la **Darsena** rimessa a pos
 **In pratica:** terrazze del Duomo con biglietto a fasce, a piedi costa meno che in ascensore, da prenotare sul sito ufficiale · Pinacoteca di Brera e musei del Castello chiusi il lunedì, il cortile del Castello è gratuito · tutto il giro si fa a piedi; per i Navigli metro M2, fermata Porta Genova
 
 ### Giorno 2 — Cenacolo, Sant'Ambrogio e la Milano contemporanea
-La mattina è per il **Cenacolo**, se si è riusciti a prenotare: si entra a gruppi, attraverso due porte a tenuta, e si hanno pochi minuti nel refettorio. Conviene sapere cosa si sta guardando. Leonardo **non l'ha dipinto ad affresco**, ma a tempera su muro asciutto, per poter lavorare lentamente e tornare sui dettagli, ed è proprio per questo che ha cominciato a degradarsi **mentre era ancora vivo**. Quello che si vede è il risultato di secoli di restauri e di un intervento durato ventidue anni. Sulla parete opposta, che nessuno guarda, c'è una Crocifissione del Montorfano perfettamente conservata: è il termine di paragone che spiega tutto.
+La mattina è per il **Cenacolo**, se si è riusciti a prenotare. *Il mio ricordo: il Cenacolo l'ho visto, con il biglietto prenotato online molto tempo prima.* Si entra a gruppi, attraverso due porte a tenuta, e si hanno pochi minuti nel refettorio. Conviene sapere cosa si sta guardando. Leonardo **non l'ha dipinto ad affresco**, ma a tempera su muro asciutto, per poter lavorare lentamente e tornare sui dettagli, ed è proprio per questo che ha cominciato a degradarsi **mentre era ancora vivo**. Quello che si vede è il risultato di secoli di restauri e di un intervento durato ventidue anni. Sulla parete opposta, che nessuno guarda, c'è una Crocifissione del Montorfano perfettamente conservata: è il termine di paragone che spiega tutto.
 
 Se il Cenacolo non c'è, **la mattina si riempie senza problemi**. C'è **Sant'Ambrogio**, basilica romanica dell'anno mille con il quadriportico, l'altare d'oro carolingio e la cripta con i corpi dei santi. E soprattutto c'è **San Maurizio al Monastero Maggiore**, a due passi, **interamente affrescata da Bernardino Luini e bottega**, che chiamano la Cappella Sistina di Milano. Una parete la divide in due: davanti la parte per i fedeli, dietro quella per le monache di clausura, che seguivano le funzioni attraverso una grata. **È gratuita, è sempre semivuota, ed è la cosa più sorprendente del centro di Milano.**
 
 Il pomeriggio è per la Milano dell'altro secolo, secondo i gusti:
 - **Pirelli HangarBicocca:** un enorme ex stabilimento industriale convertito in spazio espositivo, con l'installazione permanente **«I Sette Palazzi Celesti» di Anselm Kiefer**: sette torri di cemento alte fino a venti metri, in penombra, dentro un capannone. **L'ingresso è gratuito** (meglio controllarlo prima di andare) ed è una delle cose più forti che si possano vedere in Italia sul contemporaneo.
-- **Fondazione Prada**, con la Torre, il bar progettato da Wes Anderson e il volume rivestito in **foglia d'oro**.
+- **Fondazione Prada**, con la Torre, il bar progettato da Wes Anderson e il volume rivestito in **foglia d'oro**. *Il mio ricordo: tra HangarBicocca e Fondazione Prada preferisco la Fondazione Prada.*
 - **Museo del Novecento**, in piazza Duomo, che chiude con una sala affacciata sulla cattedrale: è il modo migliore di vedere il Duomo dall'interno di un museo.
 - **Cimitero Monumentale**, gratuito, un museo di scultura funeraria a cielo aperto: edicole, templi, monumenti di famiglie industriali e il Famedio all'ingresso.
 
@@ -112,6 +112,7 @@ Treno per **Stresa**, circa un'ora e mezza, e battello per le isole: **Isola Bel
 - **Dolomiti (+5-7 giorni):** Milano è un punto di partenza comodo verso est per l'itinerario alpino.
 
 ## Dove abbiamo dormito
+- *Il mio ricordo: a Milano ci vivo. A un amico direi di dormire a **Brera**, in zona **Wagner** o a **Repubblica**: top per vicinanza e tranquillità.*
 - **Dentro la cerchia dei Navigli** (il centro storico allargato) per stare a piedi da tutto.
 - **Brera** per la posizione migliore e i prezzi più alti; **Porta Venezia** e **Isola** per il miglior compromesso tra prezzo, vita di quartiere e metro.
 - **Zona Centrale** per chi arriva e riparte in treno o fa le gite sui laghi: comoda e poco piacevole.
@@ -142,7 +143,7 @@ Milano per me è casa, quindi tutto ha un sapore diverso. Dei laghi, Como è bel
 ## Nota su questa bozza
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. **Le modalità e le date di rilascio dei biglietti del Cenacolo cambiano**, così come gli ingressi (gratuiti o meno) di HangarBicocca e Cimitero Monumentale, gli orari dei battelli sul Lago di Como e le condizioni di accesso a Villa del Balbianello. Vanno riverificati.
 
-**Cosa manca ancora:** anno e date, se il Cenacolo è stato visto e come si è ottenuto il biglietto, alloggi e prezzi, aneddoti veri al posto delle bozze.
+**Cosa manca ancora:** quando è stata fatta la gita alle Isole Borromee e un posto per mangiare sul lago, prezzi pagati, aneddoti veri al posto delle bozze.
 
 ## Foto/media
 - [ ] foto dalle terrazze del Duomo tra le guglie

@@ -402,7 +402,7 @@ export const destinazioniCoreaDelSud: Destinazione[] = [
     erroriDaEvitare: [
       "Forgetting your passport: without the original you don't pass the checkpoint, and copies or photos don't count",
       "Booking at the last minute: the standard tour should be taken days ahead, the JSA weeks ahead, because passport data must be transmitted in advance for military authorization",
-      "Taking the JSA for granted: since 2023 civilian access to Panmunjom has been suspended several times and depends on the diplomatic situation. Check shortly before leaving, with a plan B ready",
+      "Taking the JSA for granted: it has been closed to tourists since July 2023, and as of December 2026 the UN Command opens it only for special visits by official delegations. Check for updates shortly before leaving",
       "Showing up inappropriately dressed for the JSA tours, where there is a dress code: no ripped jeans, sandals or overly revealing clothes",
       "Photographing outside the permitted points: the restrictions are real and enforced",
       "Going without having read anything: it's the only place on this trip where the historical context matters more than the view",
@@ -411,7 +411,7 @@ export const destinazioniCoreaDelSud: Destinazione[] = [
       {
         titolo: 'Standard DMZ tour or the JSA at Panmunjom?',
         introduzione:
-          "They are two different experiences that are often confused. The standard tour takes you to the controlled areas around the zone: tunnel, observatory, station. The JSA takes you inside Panmunjom, the only point where soldiers of the two countries look at each other a few meters apart. The second tour is much harder to get and since 2023 doesn't always run.",
+          "They are two different experiences that are often confused. The standard tour takes you to the controlled areas around the zone: tunnel, observatory, station. The JSA takes you inside Panmunjom, the only point where soldiers of the two countries look at each other a few meters apart. The second tour has been closed to tourists since July 2023.",
         opzioni: [
           {
             nome: 'Standard DMZ tour',
@@ -442,7 +442,7 @@ export const destinazioniCoreaDelSud: Destinazione[] = [
               "The Bridge of No Return, where in 1953 prisoners chose which side to stay on, once and for all",
             ],
             contro: [
-              "Civilian access suspended several times since 2023 and never guaranteed: it depends on the diplomatic situation of the moment",
+              "Closed to tourists since July 2023: since May 2025 only special visits for official delegations (status checked December 2026)",
               "Must be booked 2-4 weeks ahead, with passport data transmitted days before for military authorization",
               "Dress code, photo restrictions, a liability waiver to sign",
               "Can be canceled at the last minute, with no automatic refund of the rest of the trip",
@@ -451,7 +451,7 @@ export const destinazioniCoreaDelSud: Destinazione[] = [
           },
         ],
         raccomandazione:
-          "Book the standard tour as the sure base and, if dates allow, try the JSA in parallel, checking shortly before departure whether it's open. Building the trip around the JSA is the surest way to end up disappointed: since 2023 it has been closed more often than open.",
+          "We went inside the JSA, but today there is no choice to make: it has been closed to tourists since July 2023 and as of December 2026 there is no reopening date. Book the standard tour and check shortly before departure whether the UN Command has announced any change.",
       },
     ],
     miaEsperienza:
@@ -494,7 +494,7 @@ export const destinazioniCoreaDelSud: Destinazione[] = [
         nome: "Panmunjom JSA",
         testo: "The Joint Security Area, with the blue huts where negotiations took place and soldiers of the two Koreas a few metres apart. Since July 2023, when an American soldier crossed the border during a visit, public tours have been suspended; since May 2025 the UN Command has run only special visits for senior delegations.",
         come: "At the moment it cannot be visited as a tourist. Before buying a tour that includes it, check for updates on the official DMZ portal.",
-        quando: "Closed to the public since 2023 (status checked November 2026).",
+        quando: "Closed to the public since July 2023 (status checked December 2026).",
         tempo: "Half a day, if it reopens",
         url: "https://www.dmz.go.kr/",
         consiglio: "If it reopens, the UN Command will announce the access rules. Meanwhile the Third Tunnel and Dora remain the visit you can make.",

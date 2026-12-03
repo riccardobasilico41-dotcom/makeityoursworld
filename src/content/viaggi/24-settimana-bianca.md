@@ -1,7 +1,7 @@
 # Settimana bianca in Italia: come scegliere dove, quando e quanto spendere
 
 **Stato bozza:** 🟡 in lavorazione (confronti tra comprensori, prezzi e informazioni pratiche verificate e aggiornate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare)
-**Periodo del viaggio:**
+**Periodo del viaggio:** tante settimane bianche negli anni
 **Durata:** 7 giorni, 6 notti
 **Compagni di viaggio:** con amici, in autonomia, con skipass e alloggio prenotati in pacchetto
 **Categoria:** Europa · Italia · sci · Dolomiti · montagna · inverno
@@ -53,7 +53,7 @@ Pranzo in rifugio, che in Italia è metà del motivo per cui si scia: canederli,
 
 **Si parte alle nove in punto**, non più tardi. Gli ultimi impianti chiudono nel primo pomeriggio, e chi parte tardi rischia di restare dalla parte sbagliata del massiccio, con due ore di bus di valle per tornare all'auto.
 
-**Senso antiorario** (segnavia verde), il meno battuto e con meno code. Il pranzo si fa a metà giro, in un rifugio su uno dei passi, senza allungarlo troppo. *A metà pomeriggio conviene guardare l'orologio a ogni impianto: se si è in ritardo, meglio tagliare il giro e rientrare per la via più corta.* Con lo zaino leggero si porta una borraccia, uno strato in più per i passi esposti e il telefono carico, utile anche per seguire il percorso sulla mappa.
+**Il senso si sceglie**: antiorario con i cartelli verdi, orario con gli arancioni. *Io il Sellaronda l'ho fatto tante volte, in tutti e due i sensi: vanno bene tutti e due.* Il pranzo si fa a metà giro, in un rifugio su uno dei passi, senza allungarlo troppo. *A metà pomeriggio conviene guardare l'orologio a ogni impianto: se si è in ritardo, meglio tagliare il giro e rientrare per la via più corta.* Con lo zaino leggero si porta una borraccia, uno strato in più per i passi esposti e il telefono carico, utile anche per seguire il percorso sulla mappa.
 
 **Da controllare la sera prima:** il vento. È quello che chiude gli impianti dei passi e interrompe il giro.
 
@@ -99,7 +99,8 @@ Verso mezzogiorno si riconsegnano sci e scarponi, si recupera l'eventuale cauzio
 - **Scegliere la data prima del posto.** Gennaio dopo l'Epifania vale il quaranta per cento di sconto sullo stesso identico viaggio.
 - **Scegliere il comprensorio per quota**, non per fama.
 - **Prenotare skipass e alloggio in pacchetto**, e il noleggio online.
-- **Il Sellaronda alle nove, in senso antiorario**, controllando il vento la sera prima.
+- **Il Sellaronda alle nove**, nel senso che si preferisce, controllando il vento la sera prima.
+- **Il Giro della Grande Guerra**, l'altro anello: circa 80 km attorno al Col di Lana tra Alta Badia, Arabba, Passo Falzarego, Lagazuoi e Armentarola, con la discesa di 12 km dal Lagazuoi e, in senso antiorario, un tratto trainato dai cavalli. Taxi, skibus e traino si pagano a parte, fuori dallo skipass. Io l'ho fatto, come il Sellaronda.
 - **Verificare l'assicurazione**: in Italia il soccorso si paga e la RC sciistica è obbligatoria.
 - **Pranzare in rifugio, seduti**: è il motivo per cui si scia qui e non altrove.
 - **Una giornata senza impianti**, con ciaspole o scialpinismo.
@@ -132,12 +133,12 @@ Verso mezzogiorno si riconsegnano sci e scarponi, si recupera l'eventuale cauzio
 - **La mia giornata sugli sci**, quella che consiglio sempre: si sale appena aprono gli impianti, per cercare di essere tra i primi, uno spuntino al volo a metà mattina e poi si tira fino alle due, due e mezza. A quel punto si stacca la spina in baita e si smette. Così il pranzo lo fai quando c'è meno gente in giro, e nel pomeriggio, quando le piste sono più «mangiate», sei già a posto.
 
 ## Chiusura personale
-Le settimane bianche le faccio da quando sono piccolo, nei weekend e per periodi più lunghi. Per questo qui ho messo più i criteri che i posti: la quota prima della fama, e la settimana scelta guardando il calendario, non l'abitudine.
+Le settimane bianche le faccio da quando sono piccolo, nei weekend e per periodi più lunghi. Ci sono andato tante volte: il Sellaronda in tutti e due i sensi, il Giro della Grande Guerra, e in pratica tutto. Per questo qui ho messo più i criteri che i posti: la quota prima della fama, e la settimana scelta guardando il calendario, non l'abitudine.
 
 ## Nota su questa bozza
 Confronti, prezzi e informazioni pratiche sono verificati e aggiornati a settembre 2026. **Prezzi degli skipass, obblighi assicurativi e regole sulla circolazione invernale cambiano ogni stagione** e vanno riverificati.
 
-**Cosa manca ancora:** anno e date, comprensorio e struttura effettivamente scelti, prezzi pagati, se sono stati fatti scialpinismo o fuoripista e con chi, aneddoti veri al posto delle bozze.
+**Cosa manca ancora:** strutture effettivamente scelte, prezzi pagati, se sono stati fatti scialpinismo o fuoripista e con chi, aneddoti veri al posto delle bozze.
 
 ## Foto/media
 - [ ] foto della prima pista battuta al mattino

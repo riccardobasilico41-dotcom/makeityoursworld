@@ -50,7 +50,9 @@ In the morning there's **Alserkal Avenue**, the art gallery district carved out 
 
 The afternoon and evening we spent in the **desert**: an evening safari with dune bashing, dinner at a tented camp and back. Take it for what it is (organized, on modest dunes half an hour from the city, with ten other jeeps on the same dune), but it's still a pleasant evening. Almost all safaris leave in the early afternoon, with hotel pickup, and get back to the city late in the evening. Before paying, ask what's included (dinner, drinks, show, camel ride) and pick an operator with recent reviews. If you get carsick, you can skip the dune bashing or sit in front. *The real desert is something else and it's at Liwa: see the extensions.*
 
-**In practice:** Museum of the Future with an online ticket for a set date and time, about AED 169 · Alserkal free to enter, but not every gallery opens every day: check hours on the website · evening safari with hotel pickup, price varies a lot by operator, book a day or two ahead · to sleep, Deira or Bur Dubai near the metro.
+From Dubai we also went to **Sharjah**, the neighboring emirate, which runs into Dubai without a break. Half a day is enough: the **Museum of Islamic Civilization**, set in an old souq on the Corniche, and the **Heart of Sharjah**, the restored old town with Souq Al Arsah and its coral-stone houses. It's the most conservative emirate: alcohol is banned completely, even in hotels, and in public you dress more covered than in Dubai. *Rush-hour traffic between the two cities is heavy: leave mid-morning and head back before late afternoon.*
+
+**In practice:** Museum of the Future with an online ticket for a set date and time, about AED 169 · Alserkal free to enter, but not every gallery opens every day: check hours on the website · evening safari with hotel pickup, price varies a lot by operator, book a day or two ahead · to sleep, Deira or Bur Dubai near the metro · Sharjah about twenty kilometers from central Dubai, by taxi or on intercity bus E303 from Union metro station to Al Jubail terminal; Museum of Islamic Civilization about AED 10, on Fridays open only in the afternoon.
 
 ### Day 3 — Abu Dhabi, the Etihad stopover
 The free block: one or two hotel nights offered by Etihad on a round-trip ticket with a declared stop of at least 24 hours.
@@ -115,6 +117,7 @@ In the evening we went to the **Corniche**, which on Thursday is the city's soci
 ## Possible extensions
 - **Liwa and the Rub' al-Khali (+2 days from Abu Dhabi):** the real desert, with dunes over two hundred meters high, instead of the evening safari on dunes half an hour from the city. With a night in a camp.
 - **Al Ain (+1 day from Abu Dhabi):** the UNESCO-listed oasis with the falaj channels working for two thousand years, to understand what this country was like before oil.
+- **Sharjah (half a day from Dubai):** the Museum of Islamic Civilization and the restored old town, in the emirate where alcohol is banned completely. We went: it's in day 2.
 - **Northern Qatar (+1 day from Doha):** Al Zubarah, the abandoned villages and Serra's slabs in the desert.
 - **AlUla (+2 days from Jeddah):** Hegra, the second Nabataean city after Petra, reachable on a domestic flight and covered by the 4 days of the stopover visa.
 - **Full Saudi Arabia (+12 days):** the site has a dedicated itinerary.

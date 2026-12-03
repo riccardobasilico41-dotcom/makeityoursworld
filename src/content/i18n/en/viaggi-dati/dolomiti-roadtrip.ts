@@ -15,7 +15,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
     'people who accept that the best part of the Dolomites in summer has to be booked well in advance',
   ],
   puntiForti: [
-    "Ten areas treated as distinct places instead of stops on a single itinerary, with pros, cons and an indication of how much time to give each",
+    "Eleven areas treated as distinct places instead of stops on a single itinerary, with pros, cons and an indication of how much time to give each",
     "An honest comparison between strong walkers and those who just want the view, with elevation gain and difficulty given for each proposal",
     "Three ready roadtrips (5, 7, 10 days) that combine the areas without having to do the fitting-together work yourself",
   ],
@@ -43,6 +43,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
     { nome: 'Brunico and the Val Pusteria', destinazioneSlug: 'dolomiti' },
     { nome: 'Vipiteno and the Upper Isarco Valley', destinazioneSlug: 'dolomiti' },
     { nome: 'Val di Sole', destinazioneSlug: 'dolomiti' },
+    { nome: 'Pale di San Martino', destinazioneSlug: 'dolomiti' },
   ],
   giorni: [
     {
@@ -135,6 +136,17 @@ export const dolomitiRoadtripMeta: TripMeta = {
       destinazioneSlug: 'dolomiti',
       immagine: '/images/viaggi/dolomiti-roadtrip/val-di-sole.jpg',
       imageAlt: 'A mountain trail near Peio, in Val di Sole, with the peaks of the Ortles-Cevedale group in the background',
+    },
+    {
+      titoloGiorno: 'The Pale di San Martino and Passo Rolle',
+      tratta: 'From Pozza di Fassa, where we stayed, about 40 minutes to Passo Rolle',
+      pernottamento: 'Pozza di Fassa',
+      statoPernottamento: 'provato',
+      intensita: 'medio',
+      costiNoti: 'Colverde plus Rosetta cable car €34 round trip (summer 2026); Passo Rolle-Baita Segantini shuttle €5',
+      destinazioneSlug: 'dolomiti',
+      immagine: '/images/italia/pale-san-martino-passo-rolle-riccardo.jpg',
+      imageAlt: 'The spires of the Pale di San Martino rising out of the clouds above the meadows of Passo Rolle',
     },
   ],
   budget: [

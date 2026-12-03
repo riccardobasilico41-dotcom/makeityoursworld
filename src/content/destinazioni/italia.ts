@@ -274,9 +274,11 @@ export const destinazioniItalia: Destinazione[] = [
       {
         "nome": "Pale di San Martino",
         "testo": "Il gruppo trentino che sembra la luna: un altopiano di roccia d'alta quota, senza alberi né prati, circondato da guglie. Le Pale sono uno dei posti meno affollati delle Dolomiti rispetto alla qualità del paesaggio.",
-        "come": "Da San Martino di Castrozza la funivia Colverde e la Rosetta portano al Rifugio Rosetta. Da lì si cammina sull'altopiano.",
-        "quando": "Da fine giugno a fine settembre. Il tempo cambia in fretta: partire la mattina presto.",
+        "come": "Da San Martino di Castrozza la cabinovia Colverde e la funivia Rosetta portano al Rifugio Rosetta, sull'altopiano. Sopra il paese c'è il Passo Rolle, con la vista sul Cimon della Pala e la Baita Segantini: dal 15 giugno al 15 settembre la strada per la baita è chiusa alle auto e si sale a piedi o in navetta. Sul versante nord, da Paneveggio, si entra in Val Venegia. Dalla Val di Fassa il Passo Rolle è a circa 40 minuti d'auto.",
+        "quando": "Da fine giugno a fine settembre: nell'estate 2026 Colverde e Rosetta aprono dal 20 giugno al 27 settembre. Il tempo cambia in fretta: partire la mattina presto.",
         "tempo": "una giornata",
+        "costo": "Colverde più Rosetta 34 € andata e ritorno (estate 2026); navetta Passo Rolle-Baita Segantini 5 €",
+        "url": "https://www.sanmartino.com",
         "lat": 46.26744,
         "lng": 11.83902,
         "consiglio": "Sull'altopiano non ci sono punti di riferimento e con la nebbia ci si perde: portare una mappa o la traccia GPS scaricata."
@@ -1036,7 +1038,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "Il Sellaronda è adatto a uno sciatore medio?",
-        "risposta": "Sì, le piste sono quasi tutte blu e rosse. Stanca la lunghezza: si parte alle nove, in senso antiorario (cartelli verdi) per trovare meno coda, e si controllano vento e orari degli ultimi impianti."
+        "risposta": "Sì, le piste sono quasi tutte blu e rosse. Stanca la lunghezza: si parte alle nove, nel senso che si preferisce (cartelli verdi antiorario, arancioni orario: io li ho fatti tutti e due), e si controllano vento e orari degli ultimi impianti."
       },
       {
         "domanda": "Si può arrivare sulle piste senza auto?",
@@ -1799,7 +1801,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "Dove dormire a Firenze?",
-        "risposta": "Oltrarno o Sant'Ambrogio per un quartiere vissuto, Santa Maria Novella per la comodità del treno. In centro una doppia parte da circa 150 € e supera spesso i 250 € in alta stagione."
+        "risposta": "Oltrarno, per esempio a San Frediano, subito dopo il fiume e a dieci minuti a piedi dal centro, o Sant'Ambrogio per un quartiere vissuto, Santa Maria Novella per la comodità del treno. In centro una doppia parte da circa 150 € e supera spesso i 250 € in alta stagione."
       }
     ],
     esperienzeSlugs: ['cupola-brunelleschi'],
@@ -2140,7 +2142,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "Meglio dormire a Venezia o a Mestre?",
-        "risposta": "Mestre costa circa la metà ed è a dieci minuti di treno, ma si perde la città di sera e al mattino presto. Per una o due notti conviene spendere di più e stare a Cannaregio o Castello."
+        "risposta": "Mestre costa circa la metà ed è a dieci minuti di treno, ma si perde la città di sera e al mattino presto. Per una o due notti conviene spendere di più e stare a Cannaregio, a Castello o alla Giudecca, l'isola di fronte alle Zattere."
       },
       {
         "domanda": "Cosa succede con l'acqua alta?",
@@ -2502,7 +2504,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "Dove dormire a Napoli?",
-        "risposta": "Centro storico per avere tutto a piedi e spendere poco, Chiaia per il mare e i locali, Vomero per la tranquillità. Una doppia costa da circa 70 € in centro a 200 € sul lungomare."
+        "risposta": "Centro storico per avere tutto a piedi e spendere poco, Chiaia per il mare e i locali, Posillipo per la vista sul golfo e più calma, Vomero per la tranquillità. Una doppia costa da circa 70 € in centro a 200 € sul lungomare."
       }
     ],
     esperienzeSlugs: ['pompei-ercolano', 'napoli-sotterranea', 'pizza-napoletana'],
@@ -2849,7 +2851,7 @@ export const destinazioniItalia: Destinazione[] = [
       },
       {
         "domanda": "Dove conviene dormire a Milano?",
-        "risposta": "Brera e il centro per fare tutto a piedi, i Navigli per la sera, la zona della Stazione Centrale per spendere meno. Con la metro la posizione conta meno che in altre città."
+        "risposta": "Brera e il centro per fare tutto a piedi, Wagner e Repubblica per stare vicini a tutto e tranquilli, i Navigli per la sera, la zona della Stazione Centrale per spendere meno. Con la metro la posizione conta meno che in altre città."
       },
       {
         "domanda": "Si può entrare in centro a Milano in auto?",

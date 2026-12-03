@@ -1,7 +1,7 @@
 # Malaysia and Singapore in Two Weeks: From Kuala Lumpur to the Strait, Eating All the Way
 
 **Stato bozza:** 🟡 in progress (itinerary and practical information complete and verified)
-**Periodo del viaggio:**
+**Periodo del viaggio:** August 2025
 **Durata:** 14 days, 13 nights
 **Compagni di viaggio:** with friends, independent, using intercity buses, the ETS train and the border bus to Singapore
 **Categoria:** Asia · Malesia · Singapore · gastronomia · città coloniali · giungla
@@ -12,7 +12,7 @@
 Malaysia is the most underrated country in Southeast Asia and probably the easiest one to travel in: good roads, buses that run on time, English spoken everywhere, low prices, and none of the complications that cost you your first few days elsewhere. It's also, without much competition, the place where you eat best in the whole region, because three communities, Malay, Chinese and Indian, have lived side by side in the same cities for generations without any of them watering down its own cooking. This itinerary heads down the west coast, from the capital to the strait, and ends in Singapore: fourteen days that take you from a vertical city to a rainforest 130 million years old, from a highland where you need a sweatshirt to two UNESCO colonial ports, and you eat five times a day without ever spending more than ten euros a meal.
 
 ## Scheda pratica
-- **When to go:** this itinerary follows the **west coast**, so the window is **December to March**. The rule that confuses everyone is that Malaysia's two coasts have opposite monsoons: the east coast and the Perhentian Islands run from May to September and **almost completely shut down from November to February**. Choosing the coast comes before choosing the dates.
+- **When to go:** this itinerary follows the **west coast**, so the window is **December to March**. The rule that confuses everyone is that Malaysia's two coasts have opposite monsoons: the east coast and the Perhentian Islands run from May to September and **almost completely shut down from November to February**. Choosing the coast comes before choosing the dates. We went in August 2025 and added the Perhentian Islands, which are in full season that month.
 - **Documents, Malaysia:** passport with 6 months of remaining validity, no visa for Italian citizens for up to 90 days (check the rules for your nationality), but the **MDAC (Malaysia Digital Arrival Card)** has been mandatory since 1 January 2024 (it was introduced on 1 December 2023): a free online declaration to fill in within the three days before arrival, for any point of entry. You do it on the official Immigration portal: the sites that charge for it are middlemen.
 - **Documents, Singapore:** same logic. No visa for up to 90 days, but the **SG Arrival Card** is mandatory and must be submitted within the three days before arrival on the ICA portal or through the MyICA app. **You need it even when entering by land from Malaysia**, and that's exactly what people arriving by bus from Malacca forget.
 - **Money:** ringgit in Malaysia, Singapore dollars in Singapore. In Malaysia cards work in hotels and restaurants but **cash is essential at food courts and street stalls**, which means the best part of the trip. In Singapore it's the opposite: you pay by contactless card even at the subway turnstiles, with no need to buy a local one.
@@ -69,6 +69,8 @@ Morning among the **plantations**, with green terraces rolling down the hills an
 
 Then the **mossy forest** on Gunung Brinchang, a dwarf forest at 2,000 meters completely covered in moss. *Ask ahead whether the tour goes to the real forest or to the boardwalk next to the tower's parking lot: the cheapest tours do the second.* Since 2022 you can only enter with a licensed guide, and since autumn 2025 the main boardwalk has been closed after a landslide: before booking, ask whether it has reopened. The trail is muddy and slippery even when it isn't raining, so you need shoes with good grip. You're back in Tanah Rata in the afternoon, and if you still have energy you can walk one of the numbered trails that start from town.
 
+*My memory: the Cameron Highlands didn't really thrill us, but we were also tired.*
+
 **In practice:** BOH Sungei Palas open about 8:30am-4:30pm, closed on Mondays, free entry · half-day jeep tour with a guide from Tanah Rata, a few tens of ringgit · mossy forest only with a licensed guide · frequent afternoon rain: rain jacket in your daypack.
 
 ### Day 7 — To Penang
@@ -110,7 +112,7 @@ The hot afternoon suits a break in your room or a boat ride on the river. In the
 ### Day 12 — To Singapore
 **We took the direct Malacca-Singapore bus, 4-5 hours including the border.** You get off twice, when leaving Malaysia and when entering Singapore, and the **SG Arrival Card must already be filled in**: it's the most common mistake for people arriving overland. Buses leave from Melaka Sentral or from stops in town, depending on the company, and arrive at different stops in Singapore: choose one that drops you near your accommodation. The time depends almost entirely on the line at the Woodlands border. *Friday evenings, long weekends and the eves of public holidays are the times to avoid.*
 
-To sleep, Chinatown or Bugis, which are central and much cheaper than Marina Bay. The first evening we went to a **hawker centre**: you look for the stall with a line and join it. Hainanese chicken to start. In Chinatown, **Maxwell Food Centre** is the most convenient, but every neighborhood has its own. To get around, a contactless card at the subway gates is all you need. *A packet of tissues left on a table means the seat is taken, and it should be respected.*
+I've been to Singapore many times; on this trip we stayed in the **Marina Bay** area. If you want to spend less, Chinatown or Bugis are central and much cheaper. The first evening we went to a **hawker centre**: you look for the stall with a line and join it. Hainanese chicken to start. In Chinatown, **Maxwell Food Centre** is the most convenient, but every neighborhood has its own. To get around, a contactless card at the subway gates is all you need. *A packet of tissues left on a table means the seat is taken, and it should be respected.*
 
 **In practice:** Malacca-Singapore bus about 4-5 hours with the border, book at least the day before · SG Arrival Card online on the ICA portal or the MyICA app within the three days before · subway with a contactless card · hawker centre dishes about 4-8 Singapore dollars.
 
@@ -140,7 +142,7 @@ We flew out of Changi, one of the few airports in the world where it's worth arr
 - **Pulau Ubin or MacRitchie**, for the Singapore nobody expects.
 
 ## Possible extensions
-- **East coast islands (Perhentian, +3-4 days):** Malaysia's real sea, with turtles you run into snorkeling from the shore. **It only works from May to September**: from November to February the monsoon closes the islands and stops the ferries. If your trip falls in that window, the itinerary needs flipping: east coast instead of west coast.
+- **East coast islands (Perhentian, +3-4 days):** we did them, adding them to our August trip, and stayed on the big island, **Perhentian Besar**. It's Malaysia's real sea, with turtles you run into snorkeling from the shore. They fit well after Taman Negara or after the Cameron Highlands: direct minivans run from Tanah Rata to the **Kuala Besut** jetty (6-8 hours), otherwise you fly from Kuala Lumpur to Kota Bharu and take a taxi for about an hour. From the jetty the speedboat reaches the islands in 30-45 minutes (about 35-40 ringgit each way) and drops you on the beach or at your lodging's pier. On arrival you pay the **marine park conservation fee**: 30 ringgit for foreign adults, 15 for children aged 6 to 12 and over-60s. **The season runs from March to October, with the best sea from May to September**: with the northeast monsoon, from November until February-March, almost all lodgings close and the boats stop. *My advice: book your accommodation well in advance, because the nice places go fast. Abdul's Chalet, on the west coast of Perhentian Besar, needs booking months and months ahead: we tried in March for August and it was already full.*
 - **Langkawi (+3 days):** the west coast alternative, open in the same season as this itinerary. The sea is mediocre and murky, but the mangrove tour at Kilim and the Sky Bridge are worth the stop, and since it's a duty-free port, alcohol costs a third as much.
 - **Borneo (+10-12 days):** two and a half hours by air from Kuala Lumpur, and it's a trip of its own. The site has a dedicated itinerary.
 
@@ -150,7 +152,8 @@ We flew out of Changi, one of the few airports in the world where it's worth arr
 - **Cameron Highlands:** Tanah Rata. The rooms have no heating: at night it gets seriously cold and blankets matter more than stars.
 - **Penang:** inside the UNESCO perimeter of George Town, in a restored shophouse. Batu Ferringhi has the beaches but cuts you off from the part that counts.
 - **Malacca:** in the historic center, on the Chinatown side.
-- **Singapore:** Chinatown or Bugis. Marina Bay costs double for being ten minutes by subway from where you can sleep perfectly well anyway.
+- **Perhentian:** on the big island, Perhentian Besar. The nice places go fast: book months ahead.
+- **Singapore:** in the Marina Bay area. To spend less, Chinatown or Bugis: they cost about half and are ten minutes by subway from the bay.
 
 ## Dove abbiamo mangiato
 - **Kuala Lumpur:** nasi lemak for breakfast, roti canai with dhal, jianbing from the stalls, charcoal-grilled satay, and Jalan Alor in the evening.

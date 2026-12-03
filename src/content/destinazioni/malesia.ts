@@ -1085,7 +1085,7 @@ export const destinazioniMalesia: Destinazione[] = [
       'Aspettarsi paesaggi incontaminati: l\'altopiano è pesantemente coltivato e in alcune zone le serre di plastica hanno mangiato la vista',
     ],
     miaEsperienza:
-      'Le Cameron Highlands funzionano soprattutto per contrasto: ci siamo arrivati dopo giorni di caldo umido e la sera abbiamo dormito sotto una coperta, che a quel punto sembrava un lusso. Le piantagioni di tè sono belle, con le terrazze verdi che scendono a onde, e la sala da tè affacciata sulle colline è una di quelle cose coloniali che qui non stonano. La mossy forest è la parte che sorprende di più (un bosco nano a 2.000 metri tutto coperto di muschio, con la nebbia tra i rami) e insieme quella su cui conviene essere pratici: ci sono due mossy forest, quella vera e la passerella turistica accanto al parcheggio della torre, e i tour più economici portano solo alla seconda. C\'è anche il rovescio della medaglia: l\'altopiano è agricolo e in certi tratti le serre di plastica coprono interi versanti. È una zona coltivata con dei bei pezzi dentro, non un parco nazionale.',
+      'Le Cameron Highlands funzionano soprattutto per contrasto: ci siamo arrivati dopo giorni di caldo umido e la sera abbiamo dormito sotto una coperta, che a quel punto sembrava un lusso. Le piantagioni di tè sono belle, con le terrazze verdi che scendono a onde, e la sala da tè affacciata sulle colline è una di quelle cose coloniali che qui non stonano. La mossy forest è la parte che sorprende di più (un bosco nano a 2.000 metri tutto coperto di muschio, con la nebbia tra i rami) e insieme quella su cui conviene essere pratici: ci sono due mossy forest, quella vera e la passerella turistica accanto al parcheggio della torre, e i tour più economici portano solo alla seconda. C\'è anche il rovescio della medaglia: l\'altopiano è agricolo e in certi tratti le serre di plastica coprono interi versanti. È una zona coltivata con dei bei pezzi dentro, non un parco nazionale. A dirla tutta, a noi le Cameron Highlands non hanno fatto impazzire, ma eravamo anche stanchi.',
     luoghi: [
       {
         nome: "Piantagioni di tè",
@@ -1925,7 +1925,7 @@ export const destinazioniMalesia: Destinazione[] = [
       'Sottovalutare il codice sociale del Terengganu: è uno stato conservatore, e fuori dalle spiagge l\'abbigliamento coperto è la norma attesa',
     ],
     miaEsperienza:
-      'Per le Perhentian vale la pena riorganizzare un itinerario in Malesia: è l\'unica costa dove il mare è quello delle fotografie, turchese e trasparente, e basta entrare in acqua dalla spiaggia per incrociare una tartaruga che bruca sul fondo senza farsi nessun problema. È anche un posto rimasto indietro di proposito: chalet di legno, ventilatore invece dell\'aria condizionata, elettricità a fasce, niente bancomat funzionante e cene che dopo tre giorni si ripetono. Chi lo sa in anticipo se lo gode, chi si aspetta un resort no. La cosa da mettere in agenda prima di qualsiasi altra è il calendario: da novembre a febbraio il monsone di nord-est chiude le isole, i traghetti si fermano e le strutture serrano. Più che bassa stagione, è chiuso: è l\'errore che fa saltare più itinerari malesi di qualsiasi altro.',
+      'Per le Perhentian vale la pena riorganizzare un itinerario in Malesia: è l\'unica costa dove il mare è quello delle fotografie, turchese e trasparente, e basta entrare in acqua dalla spiaggia per incrociare una tartaruga che bruca sul fondo senza farsi nessun problema. È anche un posto rimasto indietro di proposito: chalet di legno, ventilatore invece dell\'aria condizionata, elettricità a fasce, niente bancomat funzionante e cene che dopo tre giorni si ripetono. Chi lo sa in anticipo se lo gode, chi si aspetta un resort no. La cosa da mettere in agenda prima di qualsiasi altra è il calendario: da novembre a febbraio il monsone di nord-est chiude le isole, i traghetti si fermano e le strutture serrano. Più che bassa stagione, è chiuso: è l\'errore che fa saltare più itinerari malesi di qualsiasi altro. Noi ci siamo stati ad agosto 2025 e abbiamo dormito sull\'isola grande, Perhentian Besar. Il mio consiglio: gli alloggi vanno prenotati con parecchio anticipo, perché quelli belli finiscono subito. Abdul\'s Chalet, sulla costa ovest di Besar, va prenotato mesi e mesi prima: noi ci abbiamo provato a marzo per agosto ed era già pieno.',
     luoghi: [
       {
         nome: "Perhentian Besar",
@@ -1933,8 +1933,8 @@ export const destinazioniMalesia: Destinazione[] = [
         come: "In speedboat dal molo di Kuala Besut.",
         quando: "Nei mesi fuori monsone. Con il monsone di nord-est quasi tutti i resort e i traghetti si fermano.",
         tempo: "almeno 2 notti",
-        costo: "Tassa di conservazione del parco marino: 30 RM per gli stranieri (2022), da pagare all'ufficio del molo di Kuala Besut.",
-        consiglio: "Prenotare chalet e barca in anticipo in alta stagione.",
+        costo: "Tassa di conservazione del parco marino: 30 RM per gli adulti stranieri, 15 RM per bambini dai 6 ai 12 anni e over 60 (tariffe del Dipartimento della Pesca, verificate a dicembre 2026), da pagare al molo di Kuala Besut.",
+        consiglio: "Prenotare gli alloggi con mesi di anticipo: quelli belli finiscono subito. Abdul's Chalet, sulla costa ovest, in alta stagione è pieno già a marzo per agosto.",
         lat: 5.9029,
         lng: 102.7557,
       },
@@ -2132,7 +2132,7 @@ export const destinazioniMalesia: Destinazione[] = [
     faq: [
       {
         domanda: "Quando si può andare alle Perhentian?",
-        risposta: "Da maggio a settembre, i mesi fuori monsone. Da novembre a febbraio il monsone di nord-est chiude quasi tutte le strutture e ferma i traghetti.",
+        risposta: "Da marzo a ottobre, con il mare migliore da maggio a settembre. Da fine ottobre-novembre fino a febbraio-marzo il monsone di nord-est chiude quasi tutte le strutture e ferma le barche.",
       },
       {
         domanda: "Meglio Kecil o Besar?",
@@ -2140,7 +2140,7 @@ export const destinazioniMalesia: Destinazione[] = [
       },
       {
         domanda: "Come si arriva?",
-        risposta: "Volo o autobus fino a Kuala Besut, poi circa mezz'ora di speedboat. Al molo si paga la tassa del parco marino di 30 RM.",
+        risposta: "Volo su Kota Bharu e un'ora di taxi, oppure autobus o minivan fino a Kuala Besut; poi 30-45 minuti di speedboat, circa 35-40 RM a tratta. Al molo si paga la tassa del parco marino di 30 RM (15 RM per bambini e over 60).",
       },
       {
         domanda: "Si vedono le tartarughe?",

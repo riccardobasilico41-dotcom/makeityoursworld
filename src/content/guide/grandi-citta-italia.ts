@@ -22,7 +22,7 @@ export const guidaGrandiCittaItalia: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Questo giro l\'ho fatto con amici, in treno, senza mai prendere l\'auto: quattro giorni a Roma, tre a Firenze, tre a Venezia, due a Napoli con Pompei ed Ercolano. Le città sono collegate dall\'alta velocità e in ognuna si gira a piedi, in metro o in vaporetto.',
+    'Sono città in cui sono tornato più volte, negli anni. Questo giro l\'ho fatto con amici, in treno, senza mai prendere l\'auto: quattro giorni a Roma, tre a Firenze, tre a Venezia, due a Napoli con Pompei ed Ercolano. Le città sono collegate dall\'alta velocità e in ognuna si gira a piedi, in metro o in vaporetto.',
     'La parte che decide il viaggio sono le prenotazioni: Colosseo e Pompei hanno biglietti nominativi, la cupola di Firenze si sale solo con la fascia prenotata, e Uffizi e Musei Vaticani senza prenotazione vogliono dire ore di coda. Qui ci sono i canali ufficiali, i prezzi, i giorni di chiusura e il calendario 2027 del contributo d\'accesso di Venezia.',
     'Prezzi e orari li ho ricontrollati a novembre 2026 sui siti ufficiali, elencati in fondo. Alcuni siti (Duomo di Firenze, Archeologico di Napoli, ACTV) non si sono lasciati leggere: dove manca un dato lo dico, e ti rimando alla pagina ufficiale.',
   ],
@@ -47,7 +47,7 @@ export const guidaGrandiCittaItalia: Guida = {
       titolo: 'Arrivo a Roma',
       paginaSito: '/destinazioni/italia/roma',
       racconto:
-        'Ci siamo sistemati in un rione ancora vivo, tra Monti e Trastevere, e la prima sera l\'abbiamo passata a orientarci a piedi: nel centro di Roma quasi tutto sta nel raggio di due chilometri. A cena siamo andati in trattoria a Testaccio, non in centro, per le quattro paste romane e, per chi se la sente, il quinto quarto.',
+        'A Roma la zona cambia secondo cosa cerchi: Trastevere è casino, ma ci sono cibo e vita. La prima sera l\'abbiamo passata a orientarci a piedi: nel centro di Roma quasi tutto sta nel raggio di due chilometri. A cena siamo andati in trattoria a Testaccio, non in centro, per le quattro paste romane e, per chi se la sente, il quinto quarto.',
       tratte: [
         { da: 'Aeroporto di Fiumicino', a: 'Roma Termini', km: 40, minuti: 32, mezzo: 'Leonardo Express (32 min senza fermate; km su strada)' },
       ],
@@ -68,8 +68,12 @@ export const guidaGrandiCittaItalia: Guida = {
           fonti: ['osm'],
         },
       ],
-      mangiare: [],
-      dormire: 'Monti o Trastevere, per stare in un rione ancora vivo. La sera meglio evitare l\'area subito attorno a Termini.',
+      mangiare: [
+        { nome: 'Felice a Testaccio', cosa: 'Trattoria romana dal 1936, cacio e pepe mantecata al tavolo. Consiglio, non un posto del viaggio', indirizzo: 'Via Mastro Giorgio 29, Testaccio', web: 'feliceatestaccio.com', stato: 'non-provato', avviso: 'Prenotazione solo online, tutti i giorni 12:30-15:30 e 19:00-23:30.', fonti: ['felice'] },
+        { nome: 'Flavio al Velavevodetto', cosa: 'Trattoria scavata nel Monte dei Cocci, con i cocci delle anfore dietro il vetro. Consiglio, non un posto del viaggio', indirizzo: 'Via di Monte Testaccio 97, Testaccio', telefono: '+39 06 574 4194', stato: 'non-provato', fonti: ['flavio'] },
+        { nome: 'Da Bucatino', cosa: 'Trattoria di quartiere, bucatini all\'amatriciana. Consiglio, non un posto del viaggio', indirizzo: 'Via Luca della Robbia 84, Testaccio', telefono: '+39 06 574 6886', stato: 'non-provato', avviso: 'Chiusa il lunedì.', fonti: ['bucatino'] },
+      ],
+      dormire: 'La zona cambia secondo cosa cerchi: Monti per stare a piedi dai Fori, Trastevere se vuoi cibo e vita (è casino), Prati per i prezzi. La sera meglio evitare l\'area subito attorno a Termini.',
       costiNoti: ['Leonardo Express: 14 €'],
       nota: 'Biglietti ATAC: BIT 1,50 € per 100 minuti, Roma 72h 22 €. Ai tornelli della metro si paga anche con la carta contactless.',
     },
@@ -78,7 +82,7 @@ export const guidaGrandiCittaItalia: Guida = {
       titolo: 'Roma antica',
       paginaSito: '/destinazioni/italia/roma',
       racconto:
-        'Siamo entrati a Colosseo, Foro Romano e Palatino con il biglietto unico nominativo, prenotato settimane prima, e il documento d\'identità originale in tasca. Per il pomeriggio c\'è il Foro di Traiano con i Mercati, oppure la Domus Aurea per chi è riuscito a prenotarla: si visita con il casco, dentro un cantiere di restauro.',
+        'Siamo entrati a Colosseo, Foro Romano e Palatino con il biglietto unico nominativo, prenotato settimane prima, e il documento d\'identità originale in tasca. Il pomeriggio siamo entrati alla Domus Aurea, prenotata prima: si visita con il casco, dentro un cantiere di restauro. Chi non trova posto ha il Foro di Traiano con i Mercati.',
       tratte: [],
       senzaStrada: 'A piedi o in metro B (fermata Colosseo).',
       luoghi: [
@@ -104,7 +108,7 @@ export const guidaGrandiCittaItalia: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Stesso alloggio a Monti o Trastevere.',
+      dormire: 'Stesso alloggio.',
       costiNoti: ['Colosseo, biglietto base: 18 €', 'Domus Aurea: 18-26 €'],
       nota: 'La Domus Aurea apre solo dal venerdì alla domenica: se questo giorno cade in settimana, resta il Foro di Traiano.',
     },
@@ -210,7 +214,7 @@ export const guidaGrandiCittaItalia: Guida = {
       titolo: 'Alta velocità per Firenze',
       paginaSito: '/destinazioni/italia/firenze',
       racconto:
-        'Roma-Firenze in un\'ora e mezza di alta velocità, con Santa Maria Novella a un quarto d\'ora a piedi dal Duomo. Ci siamo sistemati in Oltrarno e il pomeriggio l\'abbiamo passato tra le botteghe di restauro, doratura e pelletteria. Al tramonto siamo saliti a San Miniato al Monte, non al Piazzale Michelangelo: stessa vista, molta meno gente, e i monaci che cantano in gregoriano.',
+        'Roma-Firenze in un\'ora e mezza di alta velocità, con Santa Maria Novella a un quarto d\'ora a piedi dal Duomo. Ci siamo sistemati in Oltrarno, a San Frediano se ricordo bene, dieci minuti a piedi dal centro, e il pomeriggio l\'abbiamo passato tra le botteghe di restauro, doratura e pelletteria. Al tramonto siamo saliti a San Miniato al Monte, non al Piazzale Michelangelo: stessa vista, molta meno gente, e, per chi si ferma, i monaci che cantano in gregoriano.',
       tratte: [{ da: 'Roma Termini', a: 'Firenze Santa Maria Novella', km: 276, minuti: 185, mezzo: 'alta velocità', nelMioViaggio: '1 ora e 30' }],
       luoghi: [
         {
@@ -225,7 +229,7 @@ export const guidaGrandiCittaItalia: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Oltrarno, un quartiere ancora vivo a cinque minuti dal centro.',
+      dormire: 'Oltrarno, a San Frediano se ricordo bene: subito dopo il fiume, dieci minuti a piedi dal centro.',
       nota: 'Il centro di Firenze è ZTL con varchi elettronici: anche per questo il treno è la scelta giusta.',
     },
     {
@@ -267,7 +271,7 @@ export const guidaGrandiCittaItalia: Guida = {
       titolo: 'Il museo che nessuno fa',
       paginaSito: '/destinazioni/italia/firenze',
       racconto:
-        'La mattina al Museo dell\'Opera del Duomo, che quasi tutti saltano: dentro ci sono le porte originali del Battistero e l\'ultima Pietà di Michelangelo, e c\'erano quattro persone. Il pomeriggio, a scelta, la Cappella Brancacci o le Cappelle Medicee. A cena la bistecca in una trattoria dell\'Oltrarno o di Sant\'Ambrogio, al sangue e al chilo.',
+        'La mattina al Museo dell\'Opera del Duomo, che quasi tutti saltano: dentro ci sono le porte originali del Battistero e l\'ultima Pietà di Michelangelo, e c\'erano quattro persone. Il pomeriggio, a scelta, la Cappella Brancacci o le Cappelle Medicee. Poi la bistecca, al sangue e al chilo: incredibile. L\'ho mangiata da Trattoria Mario e da Perseus in centro, e alla Trattoria Omero ad Arcetri, sui colli.',
       tratte: [],
       senzaStrada: 'Tutto a piedi.',
       luoghi: [
@@ -306,7 +310,11 @@ export const guidaGrandiCittaItalia: Guida = {
           fonti: ['osm'],
         },
       ],
-      mangiare: [],
+      mangiare: [
+        { nome: 'Trattoria Mario', cosa: 'La bistecca in centro, ai tavoli comuni dietro il Mercato Centrale', indirizzo: 'Via Rosina 2r, San Lorenzo', telefono: '055 218550', stato: 'usato', avviso: 'Solo a pranzo, dal lunedì al sabato. Niente prenotazioni, contanti.', fonti: ['mario'] },
+        { nome: 'Perseus', cosa: 'La bistecca in centro, con il banco della macelleria', indirizzo: 'Viale Don Giovanni Minzoni 10r, piazza della Libertà', telefono: '+39 055 588226', stato: 'usato', avviso: 'Pranzo e cena; meglio prenotare.', fonti: ['perseus'] },
+        { nome: 'Trattoria Omero', cosa: 'La bistecca sui colli, con la vista sulle colline', indirizzo: 'Via del Pian de\' Giullari 47, Arcetri', telefono: '+39 055 220053', web: 'ristoranteomero.it', stato: 'usato', avviso: 'Tutti i giorni a pranzo e cena; prenotazione online o al telefono.', fonti: ['omero'] },
+      ],
       dormire: 'Ultima notte a Firenze.',
       costiNoti: ['Cappella Brancacci 15 € oppure Cappelle Medicee 11 €'],
       nota: 'La Brancacci chiude il martedì, le Cappelle Medicee il lunedì: scegli in base al giorno.',
@@ -316,7 +324,7 @@ export const guidaGrandiCittaItalia: Guida = {
       titolo: 'Alta velocità per Venezia',
       paginaSito: '/destinazioni/italia/venezia',
       racconto:
-        'Firenze-Venezia in due ore, e Santa Lucia è già dentro la città. Abbiamo dormito tra Cannaregio e Castello, zone ancora abitate: dormire in città esenta dal contributo d\'accesso e soprattutto lascia le due finestre in cui Venezia è quella che ci si aspetta, prima delle nove e dopo le sette. La prima sera il giro dei bacari, cicheti in piedi al banco con l\'ombra di vino, lontano dagli assi principali.',
+        'Firenze-Venezia in due ore, e Santa Lucia è già dentro la città. Ho dormito alla Giudecca: dormire in città esenta dal contributo d\'accesso e soprattutto lascia le due finestre in cui Venezia è quella che ci si aspetta, prima delle nove e dopo le sette. La prima sera il giro dei bacari, cicheti in piedi al banco con l\'ombra di vino. I nomi non li ricordo: qui sotto ci sono quattro bacari storici di San Polo.',
       tratte: [{ da: 'Firenze Santa Maria Novella', a: 'Venezia Santa Lucia', km: 253, minuti: 168, mezzo: 'alta velocità', nelMioViaggio: '2 ore' }],
       luoghi: [
         {
@@ -329,8 +337,13 @@ export const guidaGrandiCittaItalia: Guida = {
           fonti: ['cda'],
         },
       ],
-      mangiare: [],
-      dormire: 'Cannaregio o Castello. Il nome della struttura non è annotato nei miei appunti.',
+      mangiare: [
+        { nome: 'Cantina Do Mori', cosa: 'Il bacaro più antico, cicheti e francobolli al banco. Consiglio, non un posto del viaggio', indirizzo: 'Calle dei Do Mori, San Polo 429', telefono: '+39 041 522 5401', stato: 'non-provato', avviso: 'Chiuso la domenica.', fonti: ['bacari'] },
+        { nome: 'All\'Arco', cosa: 'Cicheti fatti al momento, in piedi. Consiglio, non un posto del viaggio', indirizzo: 'Calle dell\'Arco, San Polo 436', telefono: '+39 041 520 5666', stato: 'non-provato', avviso: 'Solo mattina e pranzo; il giorno di chiusura varia secondo le fonti.', fonti: ['bacari'] },
+        { nome: 'Cantina Do Spade', cosa: 'Bacaro-osteria storico, fiori di zucca ripieni di baccalà. Consiglio, non un posto del viaggio', indirizzo: 'Calle de le Do Spade, San Polo 859', telefono: '041 521 0583', stato: 'non-provato', fonti: ['bacari'] },
+        { nome: 'Al Mercà', cosa: 'Un banco senza sedie accanto al mercato, si beve in piedi nel campo. Consiglio, non un posto del viaggio', indirizzo: 'Campo Bella Vienna, San Polo 213', stato: 'non-provato', fonti: ['bacari'] },
+      ],
+      dormire: 'Alla Giudecca. Il nome della struttura non è annotato nei miei appunti.',
       nota: 'ACTV ha pass a tempo per il vaporetto, che si ripagano nella giornata in laguna: prezzi e durate su actv.avmspa.it o al call center 041 041.',
     },
     {
@@ -406,7 +419,7 @@ export const guidaGrandiCittaItalia: Guida = {
       titolo: 'Alta velocità per Napoli',
       paginaSito: '/destinazioni/italia/napoli',
       racconto:
-        'Ci siamo trasferiti a Napoli e abbiamo dormito tra centro storico e Chiaia. Il pomeriggio al Museo Archeologico Nazionale, che va visto prima di Pompei: nell\'Ottocento quasi tutti i mosaici, gli affreschi e i bronzi migliori dei siti vesuviani finirono lì. La sera pizza dove è nata, in una pizzeria di quartiere, con la coda in strada e il numero.',
+        'Ci siamo trasferiti a Napoli. Ho dormito sia nel centro storico, per il caos e per essere subito dentro la città, sia a Posillipo, per la vista e più calma. Il pomeriggio al Museo Archeologico Nazionale, che va visto prima di Pompei: nell\'Ottocento quasi tutti i mosaici, gli affreschi e i bronzi migliori dei siti vesuviani finirono lì. La sera pizza dove è nata, in una pizzeria di quartiere, con la coda in strada e il numero.',
       tratte: [{ da: 'Venezia Santa Lucia', a: 'Napoli Centrale', km: 726, minuti: 441, mezzo: 'alta velocità' }],
       luoghi: [
         {
@@ -420,7 +433,7 @@ export const guidaGrandiCittaItalia: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Centro storico o Chiaia.',
+      dormire: 'Centro storico, per il caos e per essere subito dentro la città, oppure Posillipo, per la vista e più calma.',
       nota: 'Il viaggio Venezia-Napoli è il più lungo del giro: cerca un treno diretto, prenotato con settimane di anticipo quando i prezzi crollano.',
     },
     {
@@ -686,7 +699,8 @@ export const guidaGrandiCittaItalia: Guida = {
     'Orari estivi di chiusura di Pompei e tempi della Circumvesuviana',
     'Se il 112 sia già attivo come numero unico in Toscana, Veneto e Campania (vale comunque: risponde l\'Arma dei Carabinieri)',
     'Indirizzo e centralino dell\'ospedale di Venezia e del pronto soccorso di Santo Spirito',
-    'Nomi degli alloggi, delle trattorie, dei bacari e delle pizzerie: l\'articolo non li riporta',
+    'Nomi degli alloggi e delle pizzerie: l\'articolo non li riporta. Trattorie di Testaccio e bacari sono consigli, non posti del viaggio',
+    'Orari di Perseus e giorno di chiusura di All\'Arco e Al Mercà: le fonti non concordano',
   ],
   fonti: [
     { id: 'leonardo', titolo: 'Trenitalia, Leonardo Express', url: 'https://www.trenitalia.com/it/treni_regionali/lazio/leonardo_express.html' },
@@ -729,6 +743,13 @@ export const guidaGrandiCittaItalia: Guida = {
     { id: 'aslroma1', titolo: 'ASL Roma 1, ospedali', url: 'https://www.aslroma1.it/ospedali' },
     { id: 'careggi', titolo: 'AOU Careggi', url: 'http://www.aou-careggi.toscana.it/internet/' },
     { id: 'aslnapoli', titolo: 'ASL Napoli 1 Centro', url: 'https://www.aslnapoli1centro.it/' },
+    { id: 'felice', titolo: 'Felice a Testaccio, sito ufficiale', url: 'https://www.feliceatestaccio.com/' },
+    { id: 'flavio', titolo: 'Gambero Rosso, Flavio al Velavevodetto', url: 'https://www.gamberorosso.it/luoghi/locali/trattoria/flavio-al-velavevodetto/' },
+    { id: 'bucatino', titolo: 'Restaurant Guru, Da Bucatino', url: 'https://restaurantguru.com/Da-Bucatino-Rome' },
+    { id: 'mario', titolo: 'Dissapore, Trattoria Mario a Firenze', url: 'https://www.dissapore.com/ristoranti/trattoria-mario-a-firenze-recensione-nei-paradossi-piu-inconfessabili-della-fiorentinita/' },
+    { id: 'perseus', titolo: 'Scatti di Gusto, la bistecca alla fiorentina a Firenze (Perseus)', url: 'https://www.scattidigusto.it/bistecca-alla-fiorentina-migliori-firenze' },
+    { id: 'omero', titolo: 'Trattoria Omero, sito ufficiale', url: 'https://www.ristoranteomero.it/' },
+    { id: 'bacari', titolo: 'Venezia Autentica, bacari di Rialto (Do Mori, Al Mercà)', url: 'https://veneziaautentica.com/venice-bar-bacaro-cantina-do-mori/' },
     { id: 'osm', titolo: 'OpenStreetMap / Nominatim (coordinate)', url: 'https://nominatim.openstreetmap.org' },
     { id: 'osrm', titolo: 'OSRM su dati OpenStreetMap (distanze e tempi, traffico libero)', url: 'https://router.project-osrm.org' },
   ],

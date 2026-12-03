@@ -20,7 +20,7 @@ export const guidaTorino2Giorni: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    "Torino l'ho girata con amici, in autonomia, a piedi e in metro: due giorni e una notte, il primo per il Museo Egizio e il centro barocco, il secondo per la Mole e la collina. Buona parte del centro si cammina sotto i portici, quindi la pioggia conta poco.",
+    "A Torino sono tornato più volte, negli anni. Questo giro l'ho fatto con amici, in autonomia, a piedi e in metro: due giorni e una notte, il primo per il Museo Egizio e il centro barocco, il secondo per la Mole e la collina. Buona parte del centro si cammina sotto i portici, quindi la pioggia conta poco.",
     "Sul sito c'è il racconto. Qui ci sono orari e prezzi dei musei, il conto dei biglietti GTT, la tranvia per Superga, l'aeroporto, i numeri utili e un glossario delle sigle che si incontrano in città.",
     "Prezzi e orari li ho ricontrollati a inizio novembre 2026 sui siti ufficiali, elencati in fondo. Quello che non sono riuscito a verificare è segnato come tale.",
   ],
@@ -105,7 +105,7 @@ export const guidaTorino2Giorni: Guida = {
       titolo: 'La Mole, il fiume e la collina',
       paginaSito: '/destinazioni/italia/torino',
       racconto:
-        "La mattina alla Mole Antonelliana: il Museo Nazionale del Cinema lungo la rampa a spirale, con le poltrone rosse al centro, poi l'ascensore di vetro che sale nel vuoto dell'aula fino al tempietto. Il pomeriggio due possibilità. La prima: Piazza Vittorio, il Monte dei Cappuccini, il Valentino con il Borgo Medievale e, se resta tempo, la tranvia per Superga. La seconda: il Museo dell'Automobile e il Lingotto con la pista sul tetto e la Pinacoteca Agnelli. La sera aperitivo e cena piemontese.",
+        "La mattina alla Mole Antonelliana: il Museo Nazionale del Cinema lungo la rampa a spirale, con le poltrone rosse al centro, poi l'ascensore di vetro che sale nel vuoto dell'aula fino al tempietto: in cima ci sono salito. Il pomeriggio due possibilità. La prima: Piazza Vittorio, il Monte dei Cappuccini, il Valentino con il Borgo Medievale e, se resta tempo, la tranvia per Superga, dove sono salito anche io. La seconda: il Museo dell'Automobile e il Lingotto con la pista sul tetto e la Pinacoteca Agnelli. La sera aperitivo e cena piemontese.",
       tratte: [],
       senzaStrada:
         "Mole, Piazza Vittorio e Monte dei Cappuccini a piedi. Per Superga: bus o tram GTT fino a Sassi, poi la tranvia a dentiera. Per MAUTO e Lingotto: metro fino a Lingotto, biglietto City 1,90 €.",

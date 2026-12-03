@@ -18,7 +18,7 @@ export const firenze3GiorniMeta: TripMeta = {
   puntiForti: [
     "Brunelleschi's dome, climbed through the passage between the two shells of the self-supporting double dome",
     "The Museo dell'Opera del Duomo, with the original Gates of Paradise and the Bandini Pietà, which almost everyone skips",
-    "San Miniato al Monte at sunset, with Gregorian vespers and a tenth of the crowd at Piazzale Michelangelo",
+    "San Miniato al Monte at sunset, with a tenth of the crowd at Piazzale Michelangelo",
   ],
   criticita: [
     "The dome can only be climbed with a timed reservation and slots run out in high season",
@@ -32,7 +32,7 @@ export const firenze3GiorniMeta: TripMeta = {
     percheHoScelto: undefined,
     conChiSonoPartito: "independent, everything on foot",
     cosaCercavo: undefined,
-    treEsperienzePiuBelle: "The passage between the two shells of the dome, Michelangelo's unfinished Prisoners at the Accademia, the Gregorian vespers at San Miniato at sunset",
+    treEsperienzePiuBelle: "The passage between the two shells of the dome, Michelangelo's unfinished Prisoners at the Accademia, the bistecca up in the hills at Trattoria Omero in Arcetri",
     cosaCambierei: undefined,
     aChiLoConsiglio: undefined,
   },
@@ -47,8 +47,8 @@ export const firenze3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Day 1 — The Duomo complex and the center',
       tratta: "Dome, Baptistery, Bell Tower and Museo dell'Opera del Duomo",
-      pernottamento: 'Florence, historic center or Oltrarno',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Florence, Oltrarno (San Frediano)',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: "combined ticket for the Duomo complex, valid for a set number of days; dome only by timed reservation",
       destinazioneSlug: 'firenze',
@@ -58,8 +58,8 @@ export const firenze3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Day 2 — Uffizi and Oltrarno',
       tratta: 'Uffizi in the morning, Oltrarno in the afternoon, San Miniato at sunset',
-      pernottamento: 'Florence',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Florence, Oltrarno',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'Uffizi with a strongly recommended slot; Brancacci Chapel with limited access',
       destinazioneSlug: 'firenze',

@@ -47,8 +47,8 @@ export const venezia3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Day 1 — San Marco, But at the Right Hour',
       tratta: "St. Mark's Basilica, Doge's Palace and San Giorgio Maggiore",
-      pernottamento: 'Venice, Cannaregio or Castello',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Venice, Giudecca',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: "basilica reservation to skip the line; Loggia dei Cavalli and Pala d'Oro are separate supplements",
       destinazioneSlug: 'venezia',
@@ -58,8 +58,8 @@ export const venezia3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Day 2 — Dorsoduro, the Frari and San Rocco',
       tratta: 'Accademia, Frari, Scuola Grande di San Rocco and Dorsoduro',
-      pernottamento: 'Venice',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Venice, Giudecca',
+      statoPernottamento: 'provato',
       intensita: 'medio',
       costiNoti: "the Chorus Pass pays off from the third or fourth church",
       destinazioneSlug: 'venezia',

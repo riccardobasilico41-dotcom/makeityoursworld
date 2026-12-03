@@ -94,9 +94,9 @@ The **salt pans between Trapani and Marsala** are shallow basins separated by em
 
 In the middle of the lagoon is **Motya**, a small flat island where the **Phoenicians** founded a colony in the 8th century BC. We reached it with a short boat ride, and the island can be toured on foot in a couple of hours: there are the walls, the **cothon** (an artificial harbor basin), the **tophet** and, in the museum, the **Motya Charioteer** (the *Giovinetto di Mozia*), a Greek marble statue of a young man in a clinging pleated tunic, of a quality you don't expect in western Sicily. There is also, under a few centimeters of water, a **submerged road** that connected the island to the mainland and that under certain conditions can still be walked.
 
-In the afternoon we went to **Marsala**, which gives its name to the wine. It was an English merchant, at the end of the eighteenth century, who realized that the local fortified wine withstood sea voyages, and an industry was born from there. **The historic wineries can be visited by appointment.** **Garibaldi's Thousand** also landed at Marsala, in 1860.
+In the afternoon we went to **Marsala**, which gives its name to the wine. It was an English merchant, at the end of the eighteenth century, who realized that the local fortified wine withstood sea voyages, and an industry was born from there. **The historic wineries can be visited by appointment.** *My memory: of the Sicilian wineries, I loved Donnafugata.* In Marsala it has the family's historic cellars, at Via Sebastiano Lipari 18, open all year Monday to Saturday and by booking only on visit.donnafugata.it. **Garibaldi's Thousand** also landed at Marsala, in 1860.
 
-**In practice:** salt pans at sunset · boat to Mozia from the landing on the Stagnone, a few minutes, with the museum ticket extra · a couple of hours for the island · Marsala wineries by appointment only.
+**In practice:** salt pans at sunset · boat to Mozia from the landing on the Stagnone, a few minutes, with the museum ticket extra · a couple of hours for the island · Marsala wineries by appointment only · Donnafugata in Marsala: visits at 11:00, 13:00 and 16:30, basic tasting €35 per person for an hour.
 
 ### Day 7 — Zingaro, Scopello and San Vito Lo Capo
 A day of coast and walking.
@@ -187,7 +187,7 @@ We moved toward the volcano, for the day you come east for.
 
 **Real layers:** you leave Catania at twenty-five degrees and at three thousand meters it can be five, with strong wind.
 
-In the afternoon there are the **Silvestri craters** at low altitude, free and reachable by car, or an **Etna winery by appointment**. The vines here are often **ungrafted**, because **phylloxera** never reached the volcanic soil, and there are vines over a hundred years old. In twenty years Etna has become one of the most interesting wine territories in Europe, and in a winery you understand why.
+In the afternoon there are the **Silvestri craters** at low altitude, free and reachable by car, or an **Etna winery by appointment**. The vines here are often **ungrafted**, because **phylloxera** never reached the volcanic soil, and there are vines over a hundred years old. In twenty years Etna has become one of the most interesting wine territories in Europe, and in a winery you understand why. Donnafugata has an estate here too, in **Contrada Statella, Randazzo**, open all year except Mondays, by booking.
 
 **In practice:** INGV bulletin the evening before · cable car from Rifugio Sapienza, then off-road vehicle and guide, to book · trekking shoes, windproof jacket, layers · Silvestri craters free · Etna wineries by appointment only.
 
@@ -248,7 +248,7 @@ A last granita with brioche, last purchases (**Bronte pistachio**, Modica chocol
 - **In the south:** Modica chocolate, the fish of Vendicari, Hyblaean cooking.
 - **In the east:** pasta alla Norma in Catania, sea urchins in Syracuse, swordfish.
 - **Everywhere:** cannoli **filled to order**, cassata, granita with a brioche col tuppo for breakfast, and Bronte pistachio.
-- **To drink:** Etna Rosso and Bianco, Nero d'Avola, Cerasuolo di Vittoria, Grillo, Marsala, and Passito for dessert.
+- **To drink:** Etna Rosso and Bianco, Nero d'Avola, Cerasuolo di Vittoria, Grillo, Marsala, and Passito for dessert. And the wines of **Donnafugata**, the winery I loved.
 - **General rule:** in Sicily you eat badly mostly in places with a view. In the interior towns and in neighborhood trattorias the average level is very high and prices are low.
 
 ## Practical tips / mistakes not to repeat

@@ -1,7 +1,7 @@
 # Napoli in 3 giorni, con Pompei ed Ercolano
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare)
-**Periodo del viaggio:**
+**Periodo del viaggio:** più volte negli anni, senza date precise
 **Durata:** 3 giorni, 2 notti, con la giornata archeologica fuori città
 **Compagni di viaggio:** con amici, in autonomia, tutto a piedi, metro e treni locali
 **Categoria:** Europa · Italia · Napoli · archeologia · arte · gastronomia
@@ -95,7 +95,9 @@ Poi siamo rientrati a Napoli per l'ultima sera in città.
 - **Paestum (+1 giorno):** tre templi dorici del V secolo a.C. tra i meglio conservati al mondo, con il museo e la **Tomba del Tuffatore**.
 
 ## Dove abbiamo dormito
+- *Il mio ricordo: a Napoli ho dormito sia nel centro storico, per il caos e per essere subito dentro la città, sia a Posillipo, per la vista e più calma.*
 - **Centro storico (decumani)** per stare dentro la città vera, con il rumore che ne consegue: a Napoli il rumore notturno è la regola.
+- **Posillipo** per la vista sul golfo e più calma, sulla collina a ovest di Mergellina.
 - **Chiaia** per la zona più elegante e tranquilla, vicino al lungomare.
 - **Vomero** per la quiete, l'aria e i prezzi migliori, con le funicolari che scendono in centro in pochi minuti.
 - **Zona Stazione Centrale**: costa meno ed è comoda per gli scavi, ma è la parte meno piacevole della città, soprattutto la sera.
@@ -129,7 +131,7 @@ Di Napoli il consiglio che do è su Pompei ed Ercolano: Pompei è più bella, ma
 ## Nota su questa bozza
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. **Le modalità di prenotazione della Cappella Sansevero e del Vesuvio, gli orari e la stagionalità dei collegamenti ferroviari per gli scavi e lo stato di accesso della Solfatara** vanno riverificati prima di partire.
 
-**Cosa manca ancora:** anno e date, alloggi e prezzi, se si è salito il Vesuvio, dove si è mangiata la pizza, aneddoti veri al posto delle bozze.
+**Cosa manca ancora:** nomi degli alloggi e prezzi, se si è salito il Vesuvio, dove si è mangiata la pizza, aneddoti veri al posto delle bozze.
 
 ## Foto/media
 - [ ] foto di Spaccanapoli dall'alto

@@ -47,8 +47,8 @@ export const milanoEILaghiMeta: TripMeta = {
     {
       titoloGiorno: 'Día 1 — Duomo, centro, Brera y Castello Sforzesco',
       tratta: 'Terrazas del Duomo, Galería, Scala, Brera y Castillo Sforzesco',
-      pernottamento: 'Milán, dentro de la cerchia dei Navigli',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Milán, Brera, Wagner o Repubblica',
+      statoPernottamento: 'consigliato',
       intensita: 'medio',
       costiNoti: 'terrazas del Duomo en entrada aparte o combinada; el patio del Castillo es gratuito',
       destinazioneSlug: 'milano-nord',

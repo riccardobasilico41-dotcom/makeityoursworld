@@ -27,7 +27,7 @@ export const coreaDelSudItinerarioMeta: TripMeta = {
   ],
   criticita: [
     'Google Maps in Corea non calcola i percorsi: senza Naver Map o KakaoMap scaricate prima di partire si perde il primo giorno',
-    'La JSA di Panmunjom non è garantita: l\'accesso civile è stato sospeso più volte dal 2023 e va tenuto come bonus, mai come perno del viaggio',
+    'La JSA di Panmunjom, dove noi siamo entrati, è chiusa ai turisti dal luglio 2023: a dicembre 2026 il Comando ONU apre solo visite speciali per delegazioni ufficiali, quindi la visita possibile è il tour standard della DMZ',
     'Alla DMZ serve il passaporto originale: nessuna copia viene accettata al checkpoint',
     'Le haenyeo non escono a orario: dipendono da maree, stagione e fermo biologico, e le uniche uscite prevedibili sono le dimostrazioni organizzate',
     'Diverse cose sono contingentate e vanno prenotate: Giardino Segreto di Changdeokgung, sentieri di vetta dell\'Hallasan, templestay',

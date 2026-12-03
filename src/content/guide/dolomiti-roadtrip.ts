@@ -3,10 +3,11 @@ import type { Guida } from './types'
 /**
  * Guida PDF «Dolomiti Roadtrippin'». Il racconto viene da
  * src/content/viaggi/23-dolomiti-roadtrip.md e da src/content/viaggi-dati/dolomiti-roadtrip.ts.
- * Il viaggio è modulare: le dieci schede «giorno» sono le dieci zone dell'articolo,
+ * Il viaggio è modulare: le undici schede «giorno» sono le undici zone dell'articolo,
  * nello stesso ordine di `giorni` in viaggi-dati (la pagina abbina la foto N alla zona N).
  *
- * Prezzi, orari, telefoni e regole di accesso verificati sul web il 2/11/2026,
+ * Prezzi, orari, telefoni e regole di accesso verificati sul web il 2/11/2026
+ * (zona 11, Pale di San Martino: il 3/12/2026),
  * con le fonti in fondo (campo `fonti`, per id). Distanze e tempi: router OSRM su
  * dati OpenStreetMap, traffico libero. Coordinate: Nominatim (OpenStreetMap).
  */
@@ -16,12 +17,12 @@ export const guidaDolomitiRoadtrip: Guida = {
   tripSlug: 'dolomiti-roadtrip',
   paese: 'Italia',
   titolo: 'Dolomiti in auto',
-  sottotitolo: 'Dieci zone tra Alto Adige, Trentino e Bellunese, da combinare in un weekend o in due settimane. Con accessi, prenotazioni e numeri per rifarle.',
+  sottotitolo: 'Undici zone tra Alto Adige, Trentino e Bellunese, da combinare in un weekend o in due settimane. Con accessi, prenotazioni e numeri per rifarle.',
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Le Dolomiti le ho girate con amici, in auto e in autonomia. Non è un itinerario a giorni fissi: sono dieci zone diverse, vicine in linea d\'aria ma separate da passi di montagna, e ognuno le combina secondo i giorni che ha. Per questo in questa guida ogni scheda numerata è una zona, non un giorno di calendario.',
-    'Chi vuole un punto di partenza trova nella sezione «Prima di partire» le tre proposte dell\'articolo, da 5, 7 e 10 giorni. La mappa segue quella da 10 giorni, che le tocca tutte.',
+    'Le Dolomiti le ho girate con amici, in auto e in autonomia. Non è un itinerario a giorni fissi: sono undici zone diverse, vicine in linea d\'aria ma separate da passi di montagna, e ognuno le combina secondo i giorni che ha. Per questo in questa guida ogni scheda numerata è una zona, non un giorno di calendario.',
+    'Chi vuole un punto di partenza trova nella sezione «Prima di partire» le tre proposte dell\'articolo, da 5, 7 e 10 giorni. La mappa segue quella da 10 giorni. L\'undicesima zona sono le Pale di San Martino, che amo: si aggiungono a qualunque proposta, e noi dormivamo a Pozza di Fassa, a una quarantina di minuti dal Passo Rolle.',
     'Rispetto al sito qui ci sono le regole d\'accesso aggiornate al 2026 (Tre Cime, Braies, Alpe di Siusi, Seceda), i prezzi degli impianti presi dai siti dei gestori, i chilometri tra le zone, gli ospedali e i numeri per la montagna. Pedaggi e contingentamenti cambiano ogni stagione: prima di partire ricontrolla sui siti ufficiali, elencati in fondo.',
   ],
   cosaInPiu: [
@@ -46,6 +47,7 @@ export const guidaDolomitiRoadtrip: Guida = {
     { nome: 'San Candido', gps: [46.70975, 12.2847], giorno: 'Z7', etichetta: 'sopra' },
     { nome: 'Tre Cime · Rifugio Auronzo', gps: [46.6122, 12.29609], giorno: 'Z7', etichetta: 'destra' },
     { nome: 'Peio · Val di Sole', gps: [46.37664, 10.65427], giorno: 'Z10', etichetta: 'destra' },
+    { nome: 'Passo Rolle · Pale', gps: [46.2964, 11.78506], giorno: 'Z11', etichetta: 'sotto' },
   ],
   giorni: [
     {
@@ -336,11 +338,62 @@ export const guidaDolomitiRoadtrip: Guida = {
       dormire: 'In valle, nome della struttura non annotato. Per il rientro conta due ore abbondanti fino a Bolzano.',
       nota: 'In Val di Sole ci sono ambulatori di assistenza medica per turisti a Dimaro e a Cogolo (Peio): indirizzi nella pagina delle emergenze.',
     },
+    {
+      numero: 11,
+      titolo: 'Le Pale di San Martino e il Passo Rolle',
+      paginaSito: '/destinazioni/italia/dolomiti',
+      racconto:
+        'Il gruppo più a sud della guida, sopra San Martino di Castrozza: oltre le pareti c\'è un altopiano di roccia sopra i 2.500 metri, senza prati né alberi. Io le amo, anche perché c\'è molta meno gente che nelle zone famose. Noi dormivamo a Pozza di Fassa, che non è lontana. Dal Passo Rolle si vede il Cimon della Pala e si sale alla Baita Segantini; da San Martino la cabinovia Colverde e la funivia Rosetta portano sull\'altopiano; sul versante nord c\'è la Val Venegia, con le malghe sotto le stesse pareti.',
+      tratte: [
+        { da: 'Pozza di Fassa', a: 'Passo Rolle', km: 38, minuti: 39, nelMioViaggio: 'una quarantina di minuti' },
+        { da: 'Passo Rolle', a: 'San Martino di Castrozza', km: 9, minuti: 8 },
+        { da: 'Pozza di Fassa', a: 'Pian dei Casoni (Val Venegia)', km: 34, minuti: 37 },
+      ],
+      luoghi: [
+        {
+          nome: 'Passo Rolle e Baita Segantini',
+          gps: [46.29859, 11.80437],
+          orari: 'Navetta dal parcheggio principale del Passo Rolle, circa 8:00-18:00, attesa massima 20 minuti',
+          biglietto: 'Navetta 5 € andata o ritorno; gratis fino a 5 anni; cani di taglia media e grande 3 € a corsa, con museruola',
+          telefono: '+39 379 2573200 (navetta)',
+          nota: 'Dal 15 giugno al 15 settembre 2026 la strada Passo Rolle-Baita Segantini è chiusa alle auto private 24 ore su 24: si sale a piedi o in navetta.',
+          fonti: ['sanmartino-mobilita', 'osm'],
+        },
+        {
+          nome: 'Cabinovia Colverde e funivia Rosetta',
+          indirizzo: 'San Martino di Castrozza (TN)',
+          orari: 'Estate 2026: dal 20 giugno al 27 settembre. Colverde 8:10-16:50; Rosetta ogni 20 minuti, chiusa 13:00-13:40. Ultima salita alla Rosetta 15:50, ultima discesa 16:40',
+          biglietto: 'Colverde più Rosetta: 34 € andata e ritorno, 22 € solo andata (intero). Solo Colverde 20 € A/R, solo Rosetta 22 € A/R. Bambini fino a 1 metro gratis',
+          telefono: '+39 0439 68505 · skipass@sanmartino.com',
+          web: 'sanmartino.com',
+          gps: [46.26234, 11.80283],
+          nota: 'Dal 6 luglio 2026 il parcheggio degli impianti Colverde-Rosetta è a pagamento. Sull\'altopiano non ci sono punti di riferimento: con la nebbia ci si perde, meglio avere la traccia scaricata.',
+          fonti: ['sanmartino-prezzi', 'osm'],
+        },
+        {
+          nome: 'Val Venegia',
+          gps: [46.32156, 11.77886],
+          orari: 'Bus di linea Paneveggio-Malga Venegia ogni giorno dal 27 giugno al 6 settembre 2026, sette corse al giorno a partire dalle 9:35 (dal 1° al 16 agosto sei, dalle 10:38)',
+          nota: 'Si parte dal parcheggio di Pian dei Casoni, all\'imbocco della valle. Tariffa del parcheggio non verificata.',
+          fonti: ['sanmartino-mobilita', 'osm'],
+        },
+        {
+          nome: 'Dolomiti Summer Card San Martino',
+          biglietto: 'Adulti 80 € per 3 giorni su 5, 109 € per 5 giorni su 7 (estate 2026)',
+          nota: 'Vale su Colverde, Rosetta, Tognola, Colbricon Express e seggiovia Paradiso al Passo Rolle. Conviene se si sale più di due volte.',
+          fonti: ['sanmartino-prezzi'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Noi a Pozza di Fassa, in Val di Fassa: nome della struttura non annotato. In alternativa si dorme a San Martino di Castrozza, ai piedi degli impianti.',
+      nota: 'Le Pale sono in Trentino: per le emergenze vale il 112.',
+      costiNoti: ['Colverde più Rosetta A/R: 34 € (2026)', 'Navetta Passo Rolle-Baita Segantini: 5 €'],
+    },
   ],
   mappa: {
     percorso: ['Vipiteno', 'Ortisei', 'Corvara', 'Passo Pordoi', 'Passo Falzarego', 'Malga Ciapela', 'Brunico', 'Lago di Braies', 'Tre Cime', 'San Candido'],
     ritorno: ['San Candido', 'Brunico', 'Bolzano', 'Peio'],
-    legenda: 'Linea piena: l\'ordine della proposta da 10 giorni, da Vipiteno alle Tre Cime. Tratteggio: il trasferimento finale verso il Trentino e la Val di Sole. Le sigle Z1-Z10 sono le zone delle schede.',
+    legenda: 'Linea piena: l\'ordine della proposta da 10 giorni, da Vipiteno alle Tre Cime. Tratteggio: il trasferimento finale verso il Trentino e la Val di Sole. Le sigle Z1-Z11 sono le zone delle schede; le Pale (Z11) sono fuori dalla linea, a sud della Val di Fassa.',
     notaTempi: 'Tempi stimati senza traffico (OSRM su OpenStreetMap). Sui passi in agosto, tra moto, camper e code ai parcheggi, conta anche il doppio. Il tempo «io» è quello indicato nell\'articolo.',
     notaTempiFonti: ['osrm'],
     scalaKm: 20,
@@ -459,6 +512,7 @@ export const guidaDolomitiRoadtrip: Guida = {
         { nome: 'IAT Auronzo e IAT Misurina', cosa: 'Uffici turistici per le Tre Cime', indirizzo: 'Via Roma 24, Auronzo · Via Monte Piana 2, Misurina', stato: 'ufficiale', fonti: ['dolomiti-it-trecime'] },
         { nome: 'Vipiteno', cosa: 'Ufficio turistico dell\'Alta Val d\'Isarco', web: 'vipiteno.com', telefono: '+39 0472 765 325', stato: 'ufficiale', fonti: ['vipiteno'] },
         { nome: 'Val di Sole, Peio e Rabbi', cosa: 'Ufficio turistico', indirizzo: 'Via Marconi 7, Malé', web: 'visitvaldisole.it', telefono: '+39 0463 901280', stato: 'ufficiale', fonti: ['valdisole'] },
+        { nome: 'San Martino di Castrozza, impianti', cosa: 'Biglietti e orari di Colverde, Rosetta e Passo Rolle', web: 'sanmartino.com', telefono: '+39 0439 68505 · skipass@sanmartino.com', stato: 'ufficiale', fonti: ['sanmartino-prezzi'] },
       ],
     },
   ],
@@ -472,6 +526,8 @@ export const guidaDolomitiRoadtrip: Guida = {
       { voce: 'Alpe di Siusi, cabinovia da Siusi A/R', costo: '30 €' },
       { voce: 'Funivia del Lagazuoi A/R', nota: 'listino 2026 da controllare' },
       { voce: 'Funivia Marmolada A/R', costo: '40 €' },
+      { voce: 'Colverde più funivia Rosetta A/R', costo: '34 €', nota: 'Pale di San Martino, estate 2026' },
+      { voce: 'Navetta Passo Rolle-Baita Segantini', costo: '5 €', nota: 'a tratta, dal 15 giugno al 15 settembre' },
       { voce: 'Tre Cime, pedaggio e parcheggio', costo: '40 € per auto' },
       { voce: 'Braies, biglietto combinato', costo: '44 € per auto', nota: 'con buono da 22 € da spendere in valle' },
       { voce: 'Parcheggi ai passi e nei paesi', costo: '3-10 € l\'ora', nota: 'stima dell\'articolo' },
@@ -585,6 +641,7 @@ export const guidaDolomitiRoadtrip: Guida = {
     'Periodi e orari degli ambulatori per turisti del Trentino e numero della Centrale operativa integrata; guardia medica turistica in Alto Adige e nel Bellunese',
     'Centralino dell\'Ospedale di Cles',
     'Prezzi dei parcheggi ai passi, a San Vigilio e a Brunico, mezza pensione in rifugio, noleggio del kit da ferrata: stime dell\'articolo',
+    'Tariffa del parcheggio di Pian dei Casoni (Val Venegia) e del parcheggio degli impianti Colverde-Rosetta',
     'Nomi degli alloggi: non annotati',
   ],
   fonti: [
@@ -633,6 +690,8 @@ export const guidaDolomitiRoadtrip: Guida = {
     { id: 'cortina', titolo: 'Cortina Dolomiti, IAT', url: 'https://cortina.dolomiti.org/it/estate/' },
     { id: 'vipiteno', titolo: 'Vipiteno, ufficio turistico', url: 'https://www.vipiteno.com/it/' },
     { id: 'valdisole', titolo: 'Turismo Val di Sole, Peio e Rabbi', url: 'https://www.visitvaldisole.it/it' },
+    { id: 'sanmartino-prezzi', titolo: 'San Martino di Castrozza, tariffe impianti estate 2026 (PDF del 21/9/2026)', url: 'https://www.sanmartino.com/sanmartino/documenti-files/prezzi-impianti-estate/prezzi-estate-2026.pdf' },
+    { id: 'sanmartino-mobilita', titolo: 'San Martino di Castrozza, mobilità nel Parco: strada Rolle-Segantini, navetta, bus Val Venegia (estate 2026)', url: 'https://www.sanmartino.com/en/plan-your-holiday/mobility/in-the-nature-park' },
     { id: 'osm', titolo: 'OpenStreetMap / Nominatim (coordinate)', url: 'https://nominatim.openstreetmap.org' },
     { id: 'osrm', titolo: 'OSRM su dati OpenStreetMap (distanze e tempi, traffico libero)', url: 'https://router.project-osrm.org' },
   ],

@@ -6,7 +6,8 @@ import type { Guida } from './types'
  * confermato da Rick è Taman Negara (10/11/2026); a dicembre 2026 Rick ha confermato anche le
  * Cameron Highlands. La prima persona resta quindi a Taman Negara, alle Cameron Highlands (solo per
  * ciò che raccontano il md e la scheda esperienza/destinazione) e nel giudizio sul durian; il resto
- * è scritto in forma impersonale.
+ * è scritto in forma impersonale. Il 3/12/2026 Rick ha aggiunto: viaggio ad agosto 2025, Perhentian
+ * (dormito a Besar), Singapore nella zona di Marina Bay, Cameron Highlands «non ci hanno fatto impazzire».
  *
  * Ingresso, emergenze, ambasciate, salute e regole: Viaggiare Sicuri, schede Malaysia
  * (agg. 23/10/2026) e Singapore (agg. 30/11/2026). Prezzi, orari e contatti verificati sul web
@@ -26,7 +27,7 @@ export const guidaMalesiaSingapore: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    "Questo giro l'ho fatto con amici, in autonomia: autobus interurbani, la barca sul fiume per entrare a Taman Negara e il bus che attraversa la frontiera fino a Singapore. Quattordici giorni e tredici notti lungo la costa ovest, dalla capitale allo stretto.",
+    "Questo giro l'ho fatto con amici, in autonomia: autobus interurbani, la barca sul fiume per entrare a Taman Negara e il bus che attraversa la frontiera fino a Singapore. Quattordici giorni e tredici notti lungo la costa ovest, dalla capitale allo stretto, ad agosto 2025; in più abbiamo aggiunto le isole Perhentian, sulla costa est, e trovi una scheda apposta. A Singapore sono stato tante volte.",
     "Sul sito c'è il racconto. Qui ci sono le tratte con chilometri e tempi, gli indirizzi, gli orari e i biglietti dei posti, le coordinate da aprire nel telefono, le due carte d'arrivo da compilare online (MDAC per la Malesia, SG Arrival Card per Singapore), le tasse sugli alloggi, le regole che a Singapore costano care, gli ospedali lungo il percorso e le due ambasciate.",
     "Prezzi, orari e regole li ho ricontrollati a dicembre 2026 sulle fonti ufficiali, elencate in fondo. Due novità da sapere: il KLIA Ekspres passa da 55 a 65 ringgit il 1° gennaio 2027, e a Singapore, dal 27 novembre al 3 gennaio, il Supertree Grove la sera è riservato a chi ha il biglietto del mercatino di Natale. Nomi degli alloggi e prezzi pagati nel diario non ci sono: dove manca il dato, ti dico dove guardare.",
   ],
@@ -251,7 +252,7 @@ export const guidaMalesiaSingapore: Guida = {
       titolo: 'Piantagioni di tè e mossy forest',
       paginaSito: '/esperienze/malesia/piantagioni-te-cameron',
       racconto:
-        "Mattinata tra le piantagioni, con le terrazze che scendono a onde e la sala da tè sulla valle: la più visitata è Sungei Palas, della BOH, da raggiungere presto, prima dei pullman. Tè e scones, poi a piedi tra i filari. Bere tè caldo con quindici gradi fuori, dopo giorni di equatore, è una sensazione strana e piacevole. Dopo, la mossy forest sul Gunung Brinchang, bosco nano a duemila metri coperto di muschio, la parte che ci ha sorpreso di più: va chiesto prima se il tour porta alla foresta vera o alla passerella accanto al parcheggio della torre, perché i tour più economici fanno la seconda. Dal primo pomeriggio arrivano spesso nuvole e pioggia.",
+        "Mattinata tra le piantagioni, con le terrazze che scendono a onde e la sala da tè sulla valle: la più visitata è Sungei Palas, della BOH, da raggiungere presto, prima dei pullman. Tè e scones, poi a piedi tra i filari. Bere tè caldo con quindici gradi fuori, dopo giorni di equatore, è una sensazione strana e piacevole. Dopo, la mossy forest sul Gunung Brinchang, bosco nano a duemila metri coperto di muschio, la parte che sorprende di più: va chiesto prima se il tour porta alla foresta vera o alla passerella accanto al parcheggio della torre, perché i tour più economici fanno la seconda. Dal primo pomeriggio arrivano spesso nuvole e pioggia. A dirla tutta, le Cameron Highlands non ci hanno fatto impazzire, ma eravamo anche stanchi.",
       tratte: [{ da: 'Tanah Rata', a: 'BOH Sungei Palas', km: 12, minuti: 16, mezzo: 'tour in jeep o taxi; strada di montagna stretta' }],
       luoghi: [
         {
@@ -506,7 +507,7 @@ export const guidaMalesiaSingapore: Guida = {
           fonti: ['osm'],
         },
       ],
-      dormire: 'Singapore, Chinatown o Bugis, più economiche di Marina Bay (100-180 € a notte secondo il diario). A Singapore sono vietati gli affitti di stanze e appartamenti per meno di tre mesi: niente affitti brevi tra privati, solo hotel e ostelli autorizzati.',
+      dormire: 'Singapore: noi abbiamo dormito nella zona di Marina Bay. Per spendere meno, Chinatown o Bugis, centrali e molto più economiche (100-180 € a notte secondo il diario). A Singapore sono vietati gli affitti di stanze e appartamenti per meno di tre mesi: niente affitti brevi tra privati, solo hotel e ostelli autorizzati.',
     },
     {
       numero: 13,
@@ -684,8 +685,19 @@ export const guidaMalesiaSingapore: Guida = {
       titolo: 'Trasporti, clima, date',
       righe: [
         { voce: 'Trasporti interni', valore: 'Autobus interurbani comodi ed economici, treno ETS sulla dorsale ovest, Grab nelle città (con carta estera). Per guidare in Malesia serve la patente internazionale del modello di Ginevra 1949 insieme a quella italiana; si guida a sinistra.', fonti: ['vs-my'] },
-        { voce: 'Clima', valore: 'Caldo umido tutto l\'anno, 25-35 gradi. Sulla costa ovest le piogge vanno indicativamente da agosto a dicembre, sulla costa est da ottobre a febbraio; a Singapore temporali brevi e violenti da settembre a marzo. Il diario consiglia dicembre-marzo per questo itinerario.', fonti: ['vs-my', 'vs-sg'] },
+        { voce: 'Clima', valore: 'Caldo umido tutto l\'anno, 25-35 gradi. Sulla costa ovest le piogge vanno indicativamente da agosto a dicembre, sulla costa est da ottobre a febbraio; a Singapore temporali brevi e violenti da settembre a marzo. Il diario consiglia dicembre-marzo per questo itinerario; noi ci siamo andati ad agosto 2025, che è anche il mese giusto per le Perhentian.', fonti: ['vs-my', 'vs-sg'] },
         { voce: 'Festività 2027', valore: 'Thaipusam 22 gennaio (folla enorme alle Batu Caves); capodanno cinese 6-7 febbraio (alloggi pieni, molti banchi chiusi); Ramadan da circa l\'8 febbraio, con Hari Raya Aidilfitri a inizio marzo: di giorno molti locali malesi chiudono, la sera ci sono i bazar.', fonti: ['festivita', 'iamm'] },
+      ],
+    },
+    {
+      titolo: 'Estensione alle Perhentian',
+      righe: [
+        { voce: 'Nel nostro viaggio', valore: 'Le abbiamo aggiunte al giro di agosto 2025 e abbiamo dormito sull\'isola grande, Perhentian Besar. Il mio consiglio: gli alloggi vanno prenotati con parecchio anticipo, perché quelli belli finiscono subito. Abdul\'s Chalet, sulla costa ovest di Perhentian Besar, va prenotato mesi e mesi prima: noi ci abbiamo provato a marzo per agosto ed era già pieno.', fonti: ['abdul'] },
+        { voce: 'Dove si inseriscono', valore: 'Dopo Taman Negara o dopo le Cameron Highlands, aggiungendo 3-4 giorni. Da Tanah Rata partono minivan diretti per il molo di Kuala Besut, 6-8 ore. In alternativa si vola da Kuala Lumpur a Kota Bharu e si prosegue con circa un\'ora di taxi.', fonti: ['besut-minivan'] },
+        { voce: 'La barca', valore: 'Speedboat dal molo di Kuala Besut, 30-45 minuti secondo il mare, circa 35-40 RM a tratta. Lascia sulla spiaggia o al pontile dell\'alloggio: va detto all\'imbarco dove si dorme.', fonti: ['besut-barca'] },
+        { voce: 'Tassa del parco marino', valore: '30 RM per gli adulti stranieri, 15 RM per bambini dai 6 ai 12 anni e over 60, gratis per i disabili. Si paga all\'arrivo al molo.', fonti: ['dof-parchi'] },
+        { voce: 'Stagione', valore: 'Da marzo a ottobre, con il mare migliore da maggio a settembre. Con il monsone di nord-est, da fine ottobre-novembre fino a febbraio-marzo, quasi tutte le strutture chiudono e le barche si fermano: a novembre 2026 era chiuso circa il 90% degli alloggi.', fonti: ['monsone-perhentian'] },
+        { voce: 'Contanti', valore: 'Sulle isole i bancomat sono pochissimi: si preleva a Kuala Besut o a Kota Bharu.', fonti: [] },
       ],
     },
     {
@@ -921,6 +933,7 @@ export const guidaMalesiaSingapore: Guida = {
     { titolo: 'Penang', path: '/destinazioni/malesia/penang' },
     { titolo: 'Street food a Penang', path: '/esperienze/malesia/street-food-penang' },
     { titolo: 'Malacca', path: '/destinazioni/malesia/malacca' },
+    { titolo: 'Isole Perhentian', path: '/destinazioni/malesia/perhentian' },
     { titolo: 'Singapore', path: '/destinazioni/singapore' },
     { titolo: 'Gli hawker centre', path: '/esperienze/singapore/hawker-centre' },
   ],
@@ -935,6 +948,7 @@ export const guidaMalesiaSingapore: Guida = {
     'Prezzo del Baba & Nyonya Heritage Museum, non pubblicato sul sito ufficiale',
     'Orari e prezzi degli autobus interurbani e degli autobus Malacca-Singapore',
     'Telefono dell\'ospedale delle Cameron Highlands',
+    'Orari e prezzi dei minivan Tanah Rata-Kuala Besut e degli speedboat per le Perhentian: tariffe dei rivenditori, non degli operatori',
     'Nomi degli alloggi, dei ristoranti e dei banchi effettivamente usati: il diario non li annota',
   ],
   fonti: [
@@ -976,6 +990,11 @@ export const guidaMalesiaSingapore: Guida = {
     { id: 'sgh', titolo: 'Singapore General Hospital, trasferimento del pronto soccorso', url: 'https://www.sgh.com.sg/news/patient-care/sgh-emergency-department-relocates' },
     { id: 'prese-my', titolo: 'WorldStandards, prese elettriche in Malesia', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/malaysia/' },
     { id: 'prese-sg', titolo: 'WorldStandards, prese elettriche a Singapore', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/singapore/' },
+    { id: 'abdul', titolo: 'Wanderlog, Abdul Chalet (Perhentian Besar)', url: 'https://wanderlog.com/place/details/2685817/abdul-chalet' },
+    { id: 'besut-minivan', titolo: 'BusOnlineTicket, Cameron Highlands-Jetty Kuala Besut', url: 'https://www.busonlineticket.com/booking/cameron-highlands-to-jetty-kuala-besut-bus-tickets' },
+    { id: 'besut-barca', titolo: 'BusOnlineTicket, traghetti Perhentian-Kuala Besut', url: 'https://www.busonlineticket.com/booking/perhentian-island-to-jetty-kuala-besut-ferry-tickets' },
+    { id: 'dof-parchi', titolo: 'Department of Fisheries Malaysia, tariffe di conservazione dei parchi marini', url: 'https://www.dof.gov.my/en/services/marine-park-resource-management/conservation-charge-fee-rates' },
+    { id: 'monsone-perhentian', titolo: 'The Star, «Northeast Monsoon: rough seas shut most Pulau Perhentian accommodation» (4/11/2026)', url: 'https://www.thestar.com.my/news/nation/2026/11/04/northeast-monsoon-rough-seas-shut-most-pulau-perhentian-accommodation' },
     { id: 'osm', titolo: 'OpenStreetMap (coordinate)', url: 'https://www.openstreetmap.org' },
     { id: 'osrm', titolo: 'OSRM su dati OpenStreetMap (distanze e tempi, traffico libero)', url: 'https://router.project-osrm.org' },
   ],

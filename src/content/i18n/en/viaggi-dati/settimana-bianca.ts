@@ -27,7 +27,7 @@ export const settimanaBiancaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: "independent, with ski pass and lodging booked as a package",
+    conChiSonoPartito: "independent, many times over the years, with ski pass and lodging booked as a package",
     cosaCercavo: undefined,
     treEsperienzePiuBelle: "The Sellaronda starting at nine, the first groomed run of the morning, the silent climb with skins",
     cosaCambierei: undefined,

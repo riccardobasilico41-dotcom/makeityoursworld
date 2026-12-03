@@ -1,7 +1,7 @@
 # Venice in 3 Days, Away from the Rialto-San Marco Axis
 
 **Stato bozza:** 🟡 work in progress (itinerary and practical information verified; the first-person passages are written as a draft to reread and personalize)
-**Periodo del viaggio:**
+**Periodo del viaggio:** several times over the years, no precise dates
 **Durata:** 3 days, 2 nights
 **Compagni di viaggio:** with friends, independent, all on foot and by vaporetto
 **Categoria:** Europa · Italia · Venezia · arte · laguna · gastronomia
@@ -20,7 +20,7 @@ Three days is the right measure to do the big things without giving up the rest:
 ## Scheda pratica
 - **Access fee:** on certain dates Venice applies **a fee for those entering the city for the day**, with **a reservation and a code to show**. **Anyone staying overnight in the city is exempt but must still register** (usually the accommodation does it, and applies the tourist tax separately). **Dates, amounts and procedures have changed several times since its introduction**: check the municipality's website before leaving, because the fine for those not in order is steep.
 - **When to go:** **from November to March, outside Carnival**, Venice is itself: fog, few people, low light, reasonable prices. **June to August is the worst time**: hot, humid, saturated, and in summer the minor canals have a smell no guidebook mentions. **April-May and October** are the compromise. **Carnival, the Redentore (July) and the Regata Storica (September)** are spectacular and at the same time unmanageable: you go on purpose or you avoid them.
-- **Acqua alta:** it mostly concerns **autumn and winter**. The **MOSE** movable barrier system has come into operation and has greatly reduced flooding, **but has not eliminated it**: it is activated above thresholds decided case by case, and the smaller tides get through. The municipality's Tide Center publishes forecasts and the city sounds the sirens. The advice: check the forecasts the night before, and **light rubber boots in your pack** if you go in season. Raised walkways cover the main routes, not all of them.
+- **Acqua alta:** it mostly concerns **autumn and winter**. The **MOSE** movable barrier system has come into operation and has greatly reduced flooding, **but has not eliminated it**: it is activated above thresholds decided case by case, and the smaller tides get through. The municipality's Tide Center publishes forecasts and the city sounds the sirens. The advice: check the forecasts the night before, and **light rubber boots in your pack** if you go in season. Raised walkways cover the main routes, not all of them. *My memory: we never ran into acqua alta.*
 - **Useful bookings:**
   - **St. Mark's Basilica:** entry itself costs about €10, but **online booking with a time slot skips a line that in high season is an hour or more**, and is worth every cent. The **Pala d'Oro** and the **St. Mark's Museum with the Loggia dei Cavalli** are additional tickets: **do the Loggia**, because you step out onto the balcony above the square. **Dress code: shoulders and knees covered**, and **large backpacks are not allowed**. There's a free cloakroom in a nearby calle, and anyone who doesn't know loses half an hour.
   - **Doge's Palace:** combined ticket with the museums of Piazza San Marco. The **Secret Itineraries**, which lead into the administrative rooms, the torture chamber and the Piombi from which Casanova escaped, **are by reservation, in small groups, and sell out early**.
@@ -62,7 +62,7 @@ At sunset we went to the **Zattere**, the long quay facing the Giudecca, where V
 
 The evening of **cicchetti** among the bacari of Dorsoduro and San Polo, standing, moving from one counter to another. It's the right way to dine in Venice, and costs a fraction of a restaurant.
 
-**In practice:** Accademia and Peggy Guggenheim with their own tickets, the Guggenheim is closed on Tuesdays · Frari with an entrance ticket, or with the Chorus Pass · Scuola Grande di San Rocco with a ticket, mirrors provided · all on foot between Dorsoduro and San Polo · cicchetti at the counter, a few euros each with an ombra.
+**In practice:** Accademia and Peggy Guggenheim with their own tickets, the Guggenheim is closed on Tuesdays · Frari with an entrance ticket, or with the Chorus Pass · Scuola Grande di San Rocco with a ticket, mirrors provided · all on foot between Dorsoduro and San Polo · cicchetti at the counter, a few euros each with an ombra · four historic bacari in San Polo, behind Rialto: **Cantina Do Mori** (closed Sundays), **All'Arco** (mornings and lunch only), **Cantina Do Spade** and **Al Mercà**, on Campo Bella Vienna.
 
 ### Day 3 — Cannaregio, the Ghetto and the Islands
 The morning in **Cannaregio**, the most lived-in and least visited of the six sestieri. **The Venetian Ghetto is the first ghetto in the world**: in 1516 the Republic obliged Jews to reside in this area closed off by guarded gates, and the word itself comes from here, from the foundry ("geto") that stood there before. Since they couldn't build outward, **they built upward**: the buildings of the Campo di Ghetto Nuovo have **very low ceilings and more levels than any other Venetian building**, and you can see it with the naked eye. There are five historic synagogues, visitable with a guide through the **Jewish Museum**. **Hours and availability change** and depend on holidays: check them beforehand.
@@ -98,6 +98,7 @@ The afternoon is for the **northern lagoon**, by vaporetto:
 
 ## Dove abbiamo dormito
 - **In the city, not in Mestre.** It's the choice the trip depends on: sleeping in Mestre means seeing Venice only in the hours when it is full.
+- **Giudecca**, where we stayed: the island across from the Zattere, over the canal, linked by vaporetto.
 - **Cannaregio** and **Castello** to be in the center at human prices and in lived-in neighborhoods.
 - **Dorsoduro** for the best balance of beauty, quiet and location.
 - **San Marco** costs a lot and in the evening empties of Venetians.
@@ -106,6 +107,7 @@ The afternoon is for the **northern lagoon**, by vaporetto:
 ## Dove abbiamo mangiato
 - **Cicchetti at the counter** in the bacari, with an ombra, changing places every two or three bites.
 - **Sarde in saor**, **baccalà mantecato**, **folpetti**, **liver Venetian-style**.
+- **Four historic bacari to start from** (suggestions, not places from the trip), all in San Polo in the alleys behind the Rialto market: **Cantina Do Mori**, Calle dei Do Mori, the oldest, with francobolli sandwiches and cicchetti at the counter, closed Sundays · **All'Arco**, Calle dell'Arco, with cicchetti made to order, open mornings and lunch only · **Cantina Do Spade**, Calle de le Do Spade, bacaro and osteria, with zucchini flowers stuffed with baccalà · **Al Mercà**, Campo Bella Vienna, a counter with no seats where you drink standing in the square.
 - **Moeche**, if you happen to be there in the brief molting season.
 - **Risotto di gò**, made with a lagoon fish you don't find elsewhere.
 - **To drink:** the **Venetian spritz**, more bitter; the whites of Friuli and the Veneto; Prosecco from the real area, the hills between Conegliano and Valdobbiadene.

@@ -23,7 +23,7 @@ export const guidaSettimanaBianca: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'Le settimane bianche le faccio da quando sono piccolo, nei weekend e per periodi più lunghi. Per questo qui ci sono più criteri che posti: la quota prima della fama, e la settimana scelta guardando il calendario, non l\'abitudine.',
+    'Le settimane bianche le faccio da quando sono piccolo, nei weekend e per periodi più lunghi. Ci sono andato tante volte: il Sellaronda in tutti e due i sensi, il Giro della Grande Guerra, e in pratica tutto. Per questo qui ci sono più criteri che posti: la quota prima della fama, e la settimana scelta guardando il calendario, non l\'abitudine.',
     'Il viaggio è costruito su un comprensorio dolomitico come esempio. In questa guida la base è Corvara, in Alta Badia, sul giro del Sellaronda: chi dorme in Val Gardena, in Val di Fassa o ad Arabba fa lo stesso programma partendo da un\'altra valle. Le schede sono i sette giorni dell\'articolo.',
     'Rispetto al sito qui ci sono i prezzi Dolomiti Superski della stagione 2026/27 con le date di alta stagione, le regole della legge sulle piste (assicurazione RC obbligatoria, casco sotto i 18 anni, ARTVA pala e sonda fuori pista), gomme invernali, navette dagli aeroporti, ospedali e numeri. Ricontrolla prezzi e orari degli impianti prima di partire: cambiano ogni stagione.',
   ],
@@ -106,7 +106,7 @@ export const guidaSettimanaBianca: Guida = {
       titolo: 'Il giro del Sellaronda',
       paginaSito: '/esperienze/italia/sellaronda',
       racconto:
-        'Il giro completo attorno al massiccio del Sella: quattro passi (Gardena, Campolongo, Pordoi, Sella) e quattro valli (Val Gardena, Alta Badia, Arabba, Val di Fassa), circa 26 chilometri di discese e altrettanti di risalite. Piste quasi tutte blu e rosse; stanca la lunghezza. Si parte alle nove, in senso antiorario, segnavia verde, il meno battuto. Pranzo a metà giro su un passo, senza allungarlo. A metà pomeriggio si guarda l\'orologio a ogni impianto: in ritardo si taglia.',
+        'Il giro completo attorno al massiccio del Sella: quattro passi (Gardena, Campolongo, Pordoi, Sella) e quattro valli (Val Gardena, Alta Badia, Arabba, Val di Fassa), circa 26 chilometri di discese e altrettanti di risalite. Piste quasi tutte blu e rosse; stanca la lunghezza. Si parte alle nove, nel senso che si preferisce: io l\'ho fatto tante volte in tutti e due, e vanno bene entrambi. Pranzo a metà giro su un passo, senza allungarlo. A metà pomeriggio si guarda l\'orologio a ogni impianto: in ritardo si taglia.',
       tratte: [
         { da: 'Corvara', a: 'giro del Sellaronda (sugli sci)', km: 26, minuti: 360, mezzo: 'sci e impianti, 26 km di discese', nelMioViaggio: 'la giornata intera' },
         { da: 'Corvara', a: 'Arabba (in auto, se serve recuperare)', km: 10, minuti: 14 },
@@ -119,6 +119,12 @@ export const guidaSettimanaBianca: Guida = {
           fonti: ['valgardena-sellaronda', 'valgardena-verde', 'articolo'],
         },
         { nome: 'Passo Campolongo', gps: [46.51303, 11.87624], fonti: ['wiki-coord'] },
+        {
+          nome: 'In alternativa: il Giro della Grande Guerra',
+          gps: [46.5285, 12.0091],
+          nota: 'L\'altro anello, che ho fatto anch\'io: circa 80 km attorno al Col di Lana tra Alta Badia, Arabba, Passo Falzarego, Lagazuoi e Armentarola, con la discesa di 12 km dal Lagazuoi. In senso antiorario c\'è un tratto trainato dai cavalli. Taxi, skibus e traino si pagano a parte, fuori dallo skipass. Coordinate: rifugio Lagazuoi.',
+          fonti: ['dss-grande-guerra', 'wiki-coord'],
+        },
         { nome: 'Arabba', gps: [46.4975, 11.87944], nota: 'È in provincia di Belluno (Veneto): qui per ambulanza e soccorso si chiama il 118.', fonti: ['nue', 'wiki-coord'] },
         { nome: 'Passo Pordoi', gps: [46.4847, 11.8361], fonti: ['wiki-coord'] },
         { nome: 'Passo Sella', gps: [46.5084, 11.7667], fonti: ['wiki-coord'] },
@@ -446,6 +452,7 @@ export const guidaSettimanaBianca: Guida = {
     { id: 'money-skipass', titolo: 'Money.it, skipass 2026/2027: quanto costa sciare quest\'inverno', url: 'https://www.money.it/skipass-2026-2027-quanto-costa-sciare-quest-inverno' },
     { id: 'dss-comunicato', titolo: 'Dolomiti Superski, comunicato stampa inverno 2026/27: novità e prezzi', url: 'https://www.dolomitisuperski.com/dam/jcr:92f51c2d-ec03-4c05-9a48-8cf67db8e301/Dolomiti_Superski_Comunicato_Stampa_Inverno_2026_27_Novita_Prezzi.pdf' },
     { id: 'valgardena-sellaronda', titolo: 'Val Gardena, il Sellaronda', url: 'https://www.val-gardena.com/it/inverno/sellaronda/' },
+    { id: 'dss-grande-guerra', titolo: 'Dolomiti Superski, il Giro della Grande Guerra', url: 'https://www.dolomitisuperski.com/it/esperienze/attivita-invernali-dolomitisuperski/giri-sciistici/grande-guerra' },
     { id: 'valgardena-verde', titolo: 'Val Gardena, Sellaronda verde in senso antiorario', url: 'https://www.val-gardena.com/it/escursioni/dettaglio/sellaronda-verde-in-senso-antiorario/' },
     { id: 'flyski', titolo: 'ApT Val di Fassa, FlySki Shuttle 2026/27', url: 'https://www.fassa.com/it/come-arrivare/fly-ski-shuttle' },
     { id: 'dlgs40', titolo: 'D.lgs. 28 febbraio 2021, n. 40 (sicurezza nelle discipline sportive invernali)', url: 'https://www.fiscoetasse.com/files/11947/dlgs-del-28022021-40.pdf' },

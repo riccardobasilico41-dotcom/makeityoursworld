@@ -27,7 +27,7 @@ export const arabiaSauditaItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'por nuestra cuenta, con visado electrónico, vuelos internos y coche de alquiler',
+    conChiSonoPartito: 'por nuestra cuenta, en marzo, con el visado turístico electrónico, vuelos internos y coche de alquiler',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'Hegra sin nadie delante, el Edge of the World al atardecer, Al-Balad en la última hora de luz',
     cosaCambierei: undefined,

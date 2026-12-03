@@ -47,8 +47,8 @@ export const napoli3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Day 1 — The decumani, the Veiled Christ and underground Naples',
       tratta: 'Spaccanapoli, Santa Chiara, Sansevero Chapel, Via dei Tribunali and the underground city',
-      pernottamento: 'Naples, historic center or Chiaia',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Naples, historic center or Posillipo',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'Sansevero Chapel only by timed reservation; Pio Monte della Misericordia at very modest admission',
       destinazioneSlug: 'napoli',
@@ -58,8 +58,8 @@ export const napoli3GiorniMeta: TripMeta = {
     {
       titoloGiorno: 'Day 2 — MANN, Sanità and the hill',
       tratta: 'MANN in the morning, Rione Sanità in the afternoon, Vomero at sunset',
-      pernottamento: 'Naples',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Naples, historic center or Posillipo',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: "the Catacombs of San Gennaro are run by a neighborhood cooperative and the ticket funds that project",
       destinazioneSlug: 'napoli',

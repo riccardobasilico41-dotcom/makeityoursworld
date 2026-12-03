@@ -16,11 +16,11 @@ export const guidaRotteDeiVini: Guida = {
   tripSlug: 'rotte-dei-vini-itinerario',
   paese: 'Italia',
   titolo: 'Sulle rotte dei grandi vini',
-  sottotitolo: 'Langhe, Valpolicella, colline del Prosecco e Toscana in dieci giorni d\'auto, in vendemmia, con le cantine prenotate e il problema di chi guida risolto prima.',
+  sottotitolo: 'Langhe, Valpolicella, colline del Prosecco e Toscana in dieci giorni d\'auto, con le cantine prenotate e il problema di chi guida risolto prima.',
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Questo giro l\'ho fatto con amici, in autonomia, con un\'auto a noleggio e le cantine prenotate: dieci giorni e nove notti tra settembre e ottobre, dalle Langhe alla Valpolicella, poi le colline del Prosecco e la Toscana del Chianti e di Montalcino.',
+    'Sono zone in cui sono tornato più volte, negli anni. Questo giro l\'ho fatto con amici, in autonomia, con un\'auto a noleggio e le cantine prenotate: dieci giorni e nove notti fuori dalla vendemmia, dalle Langhe alla Valpolicella, poi le colline del Prosecco e la Toscana del Chianti e di Montalcino. Non era vendemmia, ma i vini erano tutti molto buoni.',
     'Sul sito c\'è il racconto. Qui ci sono le cose da avere in tasca: per ogni giorno i chilometri e i tempi di guida, gli indirizzi e i contatti dei musei e dei consorzi, le coordinate, i numeri utili e le regole su alcol e guida. I nomi delle cantine non ci sono, di proposito: si scelgono sui siti dei consorzi e si prenotano con una mail qualche giorno prima.',
     'Prezzi, orari e regole li ho ricontrollati a inizio novembre 2026 sulle fonti ufficiali, elencate in fondo. Le degustazioni cambiano prezzo per azienda e per stagione.',
   ],

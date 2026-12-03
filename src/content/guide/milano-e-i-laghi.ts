@@ -21,7 +21,7 @@ export const guidaMilanoEILaghi: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    "Milano l'ho girata con amici, in autonomia, con la metro e i treni regionali. Due giorni bastano per il centro; il resto del tempo conviene spenderlo fuori, perché da qui il Lago di Como, Bergamo Alta e il Lago Maggiore si fanno in giornata.",
+    "A Milano ci vivo: questo giro l'ho fatto con amici, in autonomia, con la metro e i treni regionali. Due giorni bastano per il centro; il resto del tempo conviene spenderlo fuori, perché da qui il Lago di Como, Bergamo Alta e il Lago Maggiore si fanno in giornata.",
     "Sul sito c'è il racconto. Qui ci sono le regole del Cenacolo (quando aprono le vendite, quanto dura la visita), orari e prezzi dei musei, biglietti di metro e treni, i numeri utili e la gita sul lago impostata per chi non ha l'auto.",
     'Prezzi e orari li ho ricontrollati a inizio novembre 2026 sui siti ufficiali, elencati in fondo. Quello che non sono riuscito a verificare è segnato come tale.',
   ],
@@ -98,7 +98,7 @@ export const guidaMilanoEILaghi: Guida = {
         },
       ],
       mangiare: [],
-      dormire: "Dentro la cerchia dei Navigli, per stare a piedi da tutto. Il nome dell'alloggio non è annotato nei miei appunti.",
+      dormire: "A Milano ci vivo. A un amico direi Brera, Wagner o Repubblica: top per vicinanza e tranquillità.",
       nota: 'Il centro è in Area C, a pagamento: l\'auto non serve. Si gira in metro e a piedi.',
       costiNoti: ['Museo della Scala 12 €', 'Brera 20 €', 'Cortile del Castello gratis'],
     },
@@ -107,7 +107,7 @@ export const guidaMilanoEILaghi: Guida = {
       titolo: "Cenacolo, Sant'Ambrogio e la Milano contemporanea",
       paginaSito: '/destinazioni/italia/milano-nord',
       racconto:
-        "La mattina è per il Cenacolo, se si è riusciti a prenotare: si entra a gruppi, attraverso porte a tenuta, per pochi minuti. Altrimenti Sant'Ambrogio e, a due passi, San Maurizio al Monastero Maggiore, interamente affrescata da Luini e bottega. Il pomeriggio la Milano contemporanea: HangarBicocca con i Sette Palazzi Celesti di Kiefer, oppure Fondazione Prada, Museo del Novecento o Cimitero Monumentale. A fine giornata Porta Nuova, il Bosco Verticale e Isola.",
+        "La mattina è per il Cenacolo, se si è riusciti a prenotare: si entra a gruppi, attraverso porte a tenuta, per pochi minuti. Io l'ho visto con il biglietto preso online molto tempo prima. Altrimenti Sant'Ambrogio e, a due passi, San Maurizio al Monastero Maggiore, interamente affrescata da Luini e bottega. Il pomeriggio la Milano contemporanea: HangarBicocca con i Sette Palazzi Celesti di Kiefer, oppure Fondazione Prada, che tra le due è quella che preferisco, Museo del Novecento o Cimitero Monumentale. A fine giornata Porta Nuova, il Bosco Verticale e Isola.",
       tratte: [],
       senzaStrada: "Corso Magenta, Sant'Ambrogio e San Maurizio sono a piedi uno dall'altro (metro M1/M2 Cadorna o Conciliazione). Per HangarBicocca e Fondazione Prada serve la metro: biglietto ATM da 2,20 € per 90 minuti.",
       luoghi: [
@@ -455,7 +455,7 @@ export const guidaMilanoEILaghi: Guida = {
     'Prezzo e tempi del treno Milano-Varenna e tariffe dei traghetti del centro lago',
     'Prezzo di Villa Carlotta; giorni, prezzi e accesso di Villa del Balbianello',
     'Guardia medica turistica 2026 sulle sponde del lago',
-    'Nome dell\'alloggio e quale gita sul lago è stata fatta: non annotati nei miei appunti',
+    'Quale gita sul lago è stata fatta: non annotata nei miei appunti',
   ],
   fonti: [
     { id: 'cenacolo', titolo: 'Museo del Cenacolo Vinciano, info utili (biglietti, orari, calendario vendite)', url: 'https://cenacolovinciano.org/cenacolo/info/' },

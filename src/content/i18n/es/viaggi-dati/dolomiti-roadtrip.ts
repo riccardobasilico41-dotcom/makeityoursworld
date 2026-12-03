@@ -15,7 +15,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
     "quien acepta que lo mejor de los Dolomitas en verano hay que reservarlo con mucha antelación",
   ],
   puntiForti: [
-    "Diez zonas tratadas como lugares distintos en lugar de etapas de un único itinerario, con pros, contras y una indicación del tiempo que dedicarles",
+    "Once zonas tratadas como lugares distintos en lugar de etapas de un único itinerario, con pros, contras y una indicación del tiempo que dedicarles",
     "La comparación honesta entre quien camina fuerte y quien solo quiere el panorama, con desniveles y dificultades indicados para cada propuesta",
     "Tres roadtrips listos (5, 7, 10 días) que combinan las zonas sin tener que hacer el trabajo de encaje por uno mismo",
   ],
@@ -43,6 +43,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
     { nome: 'Brunico y el Val Pusteria', destinazioneSlug: 'dolomiti' },
     { nome: "Vipiteno y el Alto Val d'Isarco", destinazioneSlug: 'dolomiti' },
     { nome: 'Val di Sole', destinazioneSlug: 'dolomiti' },
+    { nome: 'Pale di San Martino', destinazioneSlug: 'dolomiti' },
   ],
   giorni: [
     {
@@ -135,6 +136,17 @@ export const dolomitiRoadtripMeta: TripMeta = {
       destinazioneSlug: 'dolomiti',
       immagine: '/images/viaggi/dolomiti-roadtrip/val-di-sole.jpg',
       imageAlt: "Un sendero de montaña cerca de Peio, en el Val di Sole, con las cumbres del grupo Ortles-Cevedale al fondo",
+    },
+    {
+      titoloGiorno: 'Las Pale di San Martino y el Passo Rolle',
+      tratta: 'Desde Pozza di Fassa, donde dormimos, unos 40 minutos hasta el Passo Rolle',
+      pernottamento: 'Pozza di Fassa',
+      statoPernottamento: 'provato',
+      intensita: 'medio',
+      costiNoti: 'Colverde más teleférico Rosetta 34 € ida y vuelta (verano de 2026); lanzadera Passo Rolle-Baita Segantini 5 €',
+      destinazioneSlug: 'dolomiti',
+      immagine: '/images/italia/pale-san-martino-passo-rolle-riccardo.jpg',
+      imageAlt: 'Las agujas de las Pale di San Martino que salen de las nubes sobre los prados del Passo Rolle',
     },
   ],
   budget: [

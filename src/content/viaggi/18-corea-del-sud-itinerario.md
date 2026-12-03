@@ -18,7 +18,7 @@ La Corea del Sud è il paese più facile dell'Asia in cui viaggiare e uno dei pi
 - **Connettività, l'imprevisto che spiazza tutti:** **Google Maps in Corea non calcola i percorsi**, né a piedi né in auto, per via delle norme sull'esportazione dei dati cartografici. Mostra i luoghi ma non porta da nessuna parte. Prima di partire vanno scaricate **Naver Map** o **KakaoMap** per la navigazione (entrambe con interfaccia in inglese), **Kakao T** per i taxi (funziona con carta estera) e **Papago** per tradurre, che con il coreano è molto migliore delle alternative.
 - **Treni:** il KTX collega Seoul a Busan in poco più di 2h30 e si prenota su sito o app di Korail, che accettano carte estere. Sulle tratte principali conviene prenotare qualche giorno prima. Dove il treno non arriva (Sokcho, per esempio) ci sono gli autobus express, comodissimi e frequenti.
 - **Dall'aeroporto al centro:** da **Incheon (ICN)** l'**AREX Express** va senza fermate a Seoul Station in 43-51 minuti, circa 13.000 won; l'All-Stop, circa un'ora, costa circa 4.750-5.350 won con la T-money e ferma anche a Hongdae · **limousine bus** per quartieri e grandi hotel, circa 18.000 won, biglietti ai banchi degli arrivi · taxi circa 65.000-90.000 won con i pedaggi, meglio con Kakao T che con chi recluta clienti nel terminal. **Gimpo (GMP)** è sulla metro. A **Busan Gimhae (PUS)** la metropolitana leggera BGL va a Sasang, circa 1.600 won con la carta, la limousine a Haeundae costa circa 9.500 won. A **Jeju (CJU)** si ritira l'auto a noleggio.
-- **DMZ:** non si accede in autonomia. Serve un tour di un operatore autorizzato, prenotato con giorni di anticipo, e il **passaporto originale**, senza il quale non si passa il checkpoint. La **JSA di Panmunjom** è un'altra cosa: va prenotata con 2-4 settimane di anticipo, i dati del passaporto vanno trasmessi 5-7 giorni prima per l'autorizzazione militare, c'è un codice di abbigliamento, e dal 2023 l'accesso civile è stato sospeso più volte. Conviene controllarne lo stato poco prima di partire, con un piano B già pronto.
+- **DMZ:** non si accede in autonomia. Serve un tour di un operatore autorizzato, prenotato con giorni di anticipo, e il **passaporto originale**, senza il quale non si passa il checkpoint. La **JSA di Panmunjom** è un'altra cosa: dal luglio 2023, dopo che un soldato americano passò il confine durante una visita, è chiusa ai turisti. Dal maggio 2025 il Comando ONU organizza solo visite speciali per delegazioni ufficiali, e a dicembre 2026 non c'è una data di riapertura per il pubblico. Quando era aperta andava prenotata con 2-4 settimane di anticipo, con i dati del passaporto trasmessi giorni prima per l'autorizzazione militare e un codice di abbigliamento. I tour che oggi la promettono vanno evitati.
 - **Elettricità:** 220V, prese di tipo C e F. Le spine italiane entrano senza adattatore, cosa rara in Asia.
 - **Lingua:** l'hangul, l'alfabeto coreano, fu progettato nel Quattrocento per essere imparato in fretta, e funziona: un paio d'ore bastano per decifrare le insegne e i nomi delle fermate, e cambia parecchio. L'inglese è insegnato a tutti ma parlato con esitazione, soprattutto fuori Seoul.
 - **Jeju:** ci si arriva in aereo da Gimpo o Busan, con decine di voli al giorno a prezzi bassissimi. Sull'isola serve l'**auto a noleggio**, e per noleggiarla serve la **patente internazionale**, da fare in Italia prima di partire: non è negoziabile.
@@ -46,7 +46,7 @@ Siamo partiti al mattino presto con un tour autorizzato, **passaporto originale 
 
 Il percorso standard tocca **Imjingak**, con il Ponte della Libertà e la locomotiva crivellata di proiettili lasciata dov'era; il **Terzo Tunnel d'Infiltrazione**, scoperto nel 1978, 1.635 metri scavati dal Nord verso sud a poco più di quaranta chilometri da Seoul, che si percorre a piedi, curvi sotto un soffitto basso; l'**Osservatorio di Dora**, da cui si vedono Kaesong e il villaggio vetrina di Kijong-dong con il suo pennone di 160 metri; e la **stazione di Dorasan**, costruita nel 2002 sulla linea per Pyongyang, che aspetta da allora un treno mai arrivato.
 
-*Se la **JSA di Panmunjom** è accessibile e si è riusciti a prenotarla con settimane di anticipo, è una giornata completamente diversa: le baracche azzurre a cavallo della linea di demarcazione, i soldati dei due paesi a venti metri, il Ponte del Non Ritorno. Ma dal 2023 è stata chiusa più volte che aperta: va tenuta come bonus, mai come perno del viaggio.*
+*Noi siamo entrati anche nella **JSA di Panmunjom**.* È una giornata diversa dal tour standard: le baracche azzurre a cavallo della linea di demarcazione, i soldati dei due paesi a venti metri, il Ponte del Non Ritorno. Oggi però non si può rifare: dal luglio 2023 la JSA è chiusa ai turisti, e dal maggio 2025 il Comando ONU apre solo visite speciali per delegazioni ufficiali. A dicembre 2026 non c'è una data di riapertura: il tour standard è la visita possibile.
 
 **In pratica:** tour della DMZ solo con operatori autorizzati, da prenotare qualche giorno prima · passaporto originale obbligatorio · i tour si cancellano anche il giorno prima per esercitazioni o ragioni di sicurezza · rientro a Seoul nel primo pomeriggio.
 
@@ -164,7 +164,7 @@ Chi preferisce restare in città può passare dal **mercato di Dongmun**, a Jeju
 ## Consigli pratici / errori da non ripetere
 - **Scaricare Naver Map o KakaoMap prima di partire.** Google Maps in Corea mostra i luoghi ma non calcola nessun percorso: è la sorpresa che spiazza quasi tutti il primo giorno.
 - **Passaporto originale per la DMZ.** Nessuna copia, nessuna foto sul telefono. Senza, si resta al checkpoint.
-- **Non costruire il viaggio sulla JSA.** Dal 2023 l'accesso civile è stato sospeso più volte: si prenota il tour standard come base certa e si tenta la JSA in parallelo.
+- **Non contare sulla JSA.** È chiusa ai turisti dal luglio 2023 (a dicembre 2026 solo visite speciali per delegazioni ufficiali): si prenota il tour standard della DMZ e si diffida dei tour che promettono Panmunjom.
 - **Controllare i giorni di chiusura dei palazzi:** Gyeongbokgung il martedì, gli altri il lunedì. È l'errore di programmazione più comune a Seoul.
 - **Prenotare il Giardino Segreto di Changdeokgung**, che è a numero chiuso con orari fissi.
 - **Evitare il Seoraksan nei fine settimana di ottobre**, quando il foliage lo rende impraticabile.
@@ -177,12 +177,11 @@ Chi preferisce restare in città può passare dal **mercato di Dongmun**, a Jeju
 Della Corea mi porto dietro soprattutto le due cose attorno a cui ho costruito il giro: la DMZ all'inizio, con una guerra che non è mai stata chiusa da un trattato di pace, e le haenyeo di Jeju alla fine. In mezzo, un paese dove tutto funziona e muoversi è facilissimo.
 
 ## Nota su questa bozza
-Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. Tre cose vanno però riverificate prima di partire, perché cambiano: l'esenzione dal K-ETA (prorogata anno per anno, oggi valida fino al 31 dicembre 2026), l'accesso civile alla JSA di Panmunjom (sospeso e riaperto più volte dal 2023) e il numero delle haenyeo, che cala ogni anno.
+Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. Tre cose vanno però riverificate prima di partire, perché cambiano: l'esenzione dal K-ETA (prorogata anno per anno, oggi valida fino al 31 dicembre 2026), la JSA di Panmunjom (chiusa ai turisti dal luglio 2023) e il numero delle haenyeo, che cala ogni anno.
 
 **Cosa manca ancora per chiudere la bozza:**
 - Anno e date esatte del viaggio.
 - Nomi degli alloggi effettivamente usati e prezzi pagati.
-- Se la JSA è stata fatta o solo il tour standard della DMZ.
 - Quale monastero per il templestay, e se è stato fatto davvero.
 - Se le haenyeo sono state viste solo alla dimostrazione o anche nei villaggi della costa.
 - Aneddoti veri al posto delle bozze, soprattutto in apertura e chiusura.
