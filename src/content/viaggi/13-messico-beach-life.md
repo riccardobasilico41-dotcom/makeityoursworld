@@ -1,7 +1,7 @@
 # Messico Beach Life: dai cenote dello Yucatán allo squalo balena di Holbox
 
-**Stato bozza:** 🟡 in lavorazione (itinerario giorno per giorno completo grazie al diario personale, arricchito con le info pratiche del Travel Diary/Vade Mecum ufficiali; aneddoti di apertura/chiusura scritti come bozza da rileggere e personalizzare — manca ancora la conferma delle date esatte del viaggio e i nomi degli hotel per Mahahual/Bacalar, Tulum, Playa del Carmen e Holbox)
-**Periodo del viaggio:** da confermare
+**Stato bozza:** 🟡 in lavorazione (itinerario giorno per giorno completo grazie al diario personale, arricchito con le info pratiche del Travel Diary/Vade Mecum ufficiali; aneddoti di apertura/chiusura scritti come bozza da rileggere e personalizzare; alloggi di Mahahual, Tulum e Holbox confermati da Rick a dicembre 2026)
+**Periodo del viaggio:** più viaggi in Messico, d'estate e d'inverno
 **Durata:** 13 giorni, 12 notti (il Giorno 0 è una notte extra pre-tour a Cancún)
 **Compagni di viaggio:** con amici, van privato con autista, supporto di una DMC locale in loco
 **Categoria:** Nord America · Messico · Yucatán · Riviera Maya · mare · cenote
@@ -82,17 +82,21 @@ Nel tardo pomeriggio, **Temazcal Yax Ha**: circa 450 MXN, una cerimonia in mezzo
 
 Siamo partiti da Campeche il prima possibile. Il driver mi ha lasciato in Piazza della Cattedrale (curatissima, con i tipici lustrascarpe), da lì ho attraversato a piedi la **Puerta del Mar** fino al lungomare, dove il driver mi ha recuperato. Poi un'ora e mezza di van fino al **Cenote Miguel Colorado**, da cui bisogna ripartire entro mezzogiorno inoltrato per rispettare i tempi del resto della giornata. Siamo arrivati a Mahahual in serata.
 
+*Il mio ricordo: a Mahahual abbiamo dormito in eco cabañas in mezzo al nulla. Semplici, ma incredibili.*
+
 **In pratica:** Campeche-Mahahual oltre 500 km, 6-7 ore di strada senza contare le soste · entrando in Quintana Roo si sposta l'orologio un'ora avanti · lungo la strada pochi distributori e poco campo: fare il pieno e scaricare le mappe offline · a Mahahual si cena sul malecón.
 
 ### Giorno 7 — Mahahual: Bacalar, snorkeling e Temazcal
 Giornata densa. In mattinata, **tour in barca di 2 ore a Bacalar** (con un'ora di kayak inclusa dopo la barca), sulla famosa laguna dai sette colori. Nel primo pomeriggio, **snorkeling tra le tartarughe a Mahahual**: molto bello e apprezzato. Bacalar è a circa un'ora e mezza di strada da Mahahual, e la mattina è il momento migliore per la laguna: l'acqua è più calma, la luce fa risaltare le sfumature dal turchese al blu scuro e le barche sono meno. Il giro tocca di solito i cenote dentro la laguna, il canale dei pirati e le zone di fondale bianco dove ci si ferma a fare il bagno; a Mahahual lo snorkeling si fa sulla barriera corallina a pochi minuti di barca dalla spiaggia.
+
+*Il mio ricordo: di tartarughe ne abbiamo viste cinque o sei, vicino alla spiaggia.*
 
 In serata, il secondo **Temazcal** del viaggio, un'esperienza che definirei «spirituale», capace di unire emotivamente il gruppo. Oltre al rito con lo sciamano è una vera sauna, molto lunga, al buio: chi soffre di claustrofobia è meglio che lo sappia in anticipo. Resta una di quelle esperienze che non si dimenticano. *Il temazcal è sconsigliato a chi ha problemi di pressione o di cuore e a chi è in gravidanza: chiedere a chi lo conduce prima di entrare.*
 
 **In pratica:** tour in barca di 2 ore sulla laguna, spesso con kayak compreso, da prenotare il giorno prima · a Bacalar solo creme solari biodegradabili, e niente camminate sugli stromatoliti, protetti · snorkeling a Mahahual con attrezzatura e giubbotto inclusi nei tour · per il temazcal portare costume, asciugamano e acqua.
 
 ### Giorno 8 — Tulum: giornata chill
-Giornata rilassata a **Caleta Tankah** (ingresso 300 MXN a persona, niente carte). All'inizio il mare non era invitante e stavo quasi per andarmene dopo pochi minuti, ma non c'è rimborso, nemmeno appena entrati. Poi è uscito il sole e la giornata è cambiata del tutto: il cenote dentro la caleta è molto carino. *Nota pratica: pensarci bene prima di entrare, perché il rimborso non c'è in nessun caso.*
+A Tulum abbiamo dormito in una villa. Giornata rilassata a **Caleta Tankah** (ingresso 300 MXN a persona, niente carte). All'inizio il mare non era invitante e stavo quasi per andarmene dopo pochi minuti, ma non c'è rimborso, nemmeno appena entrati. Poi è uscito il sole e la giornata è cambiata del tutto: il cenote dentro la caleta è molto carino. *Nota pratica: pensarci bene prima di entrare, perché il rimborso non c'è in nessun caso.*
 
 In zona ho fatto anche un bagno in un **cenote vicino a Dos Ojos**, nel sistema di grotte allagate di Sac Actun. È tutt'altro stile rispetto ai cenote a cielo aperto dello Yucatán: qui si scende dentro una vera grotta, con stalattiti e acqua limpidissima.
 
@@ -110,14 +114,16 @@ La sera eravamo a **Playa del Carmen**, al **Clandestino**, dove alle ragazze de
 ### Giorno 10 — Verso Holbox: 3 Islas e bioluminescenza
 Siamo partiti molto presto, prima dell'alba, per arrivare a **Holbox** in tempo per il tour delle **3 Islas** in tarda mattinata, un giro tra fenicotteri, mangrovie e uccelli vari. Carino, ma un po' ripetitivo se nel viaggio si sono già viste cose simili; resta comunque una buona alternativa allo stare fermi in spiaggia tutto il giorno. Holbox si raggiunge solo via mare: si arriva in auto o in bus a **Chiquilá**, si lascia il mezzo nei parcheggi del porto e si prende il traghetto, circa venti minuti di traversata. Sull'isola non ci sono auto, ci si muove a piedi, in bici o con i golf cart che fanno da taxi, e le strade sono di sabbia.
 
-Pranzo e pomeriggio a **Punta Mosquito**. In serata, la **bioluminescenza**, uno dei momenti più belli del viaggio. Occhio alle zanzare, però: meglio portarsi repellente in abbondanza. Punta Mosquito è una lingua di sabbia a est del paese, raggiungibile a piedi con la bassa marea camminando nell'acqua bassa, e al tramonto si riempie di fenicotteri e aironi. La bioluminescenza si vede meglio nelle notti senza luna, da giugno a ottobre: i tour in kayak o a piedi si organizzano in paese e cambiano date secondo il calendario lunare.
+A Holbox abbiamo dormito alla **Naj Casa Holbox**, in paese, a pochi minuti a piedi dalla spiaggia e dal molo dei traghetti. Pranzo e pomeriggio a **Punta Mosquito**. In serata, la **bioluminescenza**, uno dei momenti più belli del viaggio. Occhio alle zanzare, però: meglio portarsi repellente in abbondanza. Punta Mosquito è una lingua di sabbia a est del paese, raggiungibile a piedi con la bassa marea camminando nell'acqua bassa, e al tramonto si riempie di fenicotteri e aironi. La bioluminescenza si vede meglio nelle notti senza luna, da giugno a ottobre: i tour in kayak o a piedi si organizzano in paese e cambiano date secondo il calendario lunare.
 
 **In pratica:** traghetto Chiquilá-Holbox circa 330 pesos a tratta, corse frequenti dal mattino alla sera · parcheggio custodito a Chiquilá a pagamento · golf cart taxi in paese, prezzo da concordare · repellente e scarpe da acqua per Punta Mosquito.
 
 ### Giorno 11 — Holbox: squalo balena
 Escursione di 8 ore per nuotare con lo **squalo balena**, il vero must del viaggio. Costa parecchio, ma vale ogni peso speso: se dovessi consigliare una sola attività dell'intero itinerario sarebbe questa, ed è probabilmente la conclusione perfetta del tour. Le barche partono dal molo di Holbox al mattino presto e navigano un'ora o più al largo, dove gli squali balena si radunano per nutrirsi di plancton. Si entra in acqua a turni di due o tre persone con una guida, per pochi minuti alla volta, e le regole sono rigide: niente contatto, distanza minima, niente flash. Di solito il tour si chiude con una sosta per lo snorkeling e un pranzo leggero a bordo.
 
-È un'attività stagionale: il periodo è all'incirca da metà maggio a metà settembre, con luglio e agosto come mesi migliori, e a inizio stagione gli avvistamenti non sono garantiti. Conviene prenotare con operatori autorizzati e chiedere cosa è incluso, perché a volte il braccialetto del parco si paga a parte. *Il mare aperto può essere mosso: chi soffre il mal di mare prenda i rimedi prima di salire in barca.*
+È un'attività stagionale: il periodo è all'incirca da metà maggio a metà settembre, con luglio e agosto come mesi migliori, e a inizio stagione gli avvistamenti non sono garantiti. In Messico sono stato più volte, d'estate e d'inverno: lo squalo balena va cercato nella sua stagione, fuori da quella finestra il Giorno 11 va sostituito. Conviene prenotare con operatori autorizzati e chiedere cosa è incluso, perché a volte il braccialetto del parco si paga a parte. *Il mare aperto può essere mosso: chi soffre il mal di mare prenda i rimedi prima di salire in barca.*
+
+*Il mio ricordo: di squali balena ne abbiamo visti un paio.*
 
 **In pratica:** tour condiviso indicativamente sui 3.000-4.000 pesos a persona, più eventuale braccialetto del parco · partenza verso le 7-8, rientro nel primo pomeriggio · crema solare biodegradabile, maglia a maniche lunghe, acqua · giubbotto di salvataggio obbligatorio in acqua.
 
@@ -173,22 +179,25 @@ Descritto spesso come «un gioiello nel centro storico di Mérida»: camere puli
 Valutazione molto positiva (8,8/10 su Booking, oltre 400 recensioni): staff sempre citato come disponibile, camere pulite, posizione comoda nel centro storico, a pochi passi dal Forte San Carlos. Tra le critiche più ricorrenti, una struttura «un po' stanca» per un 4 stelle, il rumore del climatizzatore e la mancanza dell'ascensore.
 *Alternative in centro storico:* economiche: Casa Rosanna, Casa Lilia · fascia media: Gamma Campeche Malecón, Misión Campeche América Centro Histórico · lux: Hacienda Puerta Campeche (The Luxury Collection), Casa Don Gustavo Boutique Hotel
 
-**Mahahual (Giorno 6-7)**
+**Mahahual (Giorno 6-7) — eco cabañas**
+Eco cabañas in mezzo al nulla: semplici, ma incredibili. Il nome non lo ricordo.
 *Alternative sul lungomare:* economiche: Hotel Machos, Blue Reef Hotel Mahahual · fascia media: 40 Cañones, Aquastar Boutique Hotel · lux: Hayhu Eco-Luxury Beach Club, Inkanto Luxury Hotel
 
 **Bacalar — visitata solo in giornata (Giorno 7), nessun pernottamento**
 Bacalar è stata un tour in barca in giornata, senza notte in loco. Per chi vuole aggiungere una notte sulla laguna, ecco qualche alternativa.
 *Alternative sulla laguna:* economiche: Mayan Beach Club · fascia media: CasaBakal, Khaban · lux: MÍA Bacalar Luxury Resort & Spa, Our Habitas Bacalar
 
-**Tulum (Giorno 8-9)**
+**Tulum (Giorno 8-9) — una villa**
+Abbiamo dormito in una villa, comoda come base per Caleta Tankah e il sito archeologico.
 *Alternative:* economiche: Huaya Camp (glamping), Latino Hotel Boutique · fascia media: La Zebra Tulum, Sueños Tulum · lux: Hotel Ma'xanab, Hotel Bardo
 
 **Playa del Carmen — solo serata (Giorno 9), nessun pernottamento**
 Playa del Carmen è stata una tappa serale per la vita notturna, senza notte in loco. Per chi la vuole usare come base, qualche alternativa.
 *Alternative in centro:* economiche: Barrio Latino Hotel, Aqualuna Boutique Hotel · fascia media: The Marquee Playa Hotel, Antera · lux: Serenity Hotel Boutique, The Fives Downtown
 
-**Holbox (Giorno 10-11)**
-*Alternative sull'isola:* economiche: Villas Palmar Holbox, Tribu Hostel · fascia media: Villas HM Paraíso del Mar, Hotel Siesta Holbox · lux: Hotel Boutique Naj Casa Holbox, Casa Las Tortugas
+**Holbox (Giorno 10-11) — Naj Casa Holbox**
+Hotel boutique in paese, in calle Hernán Cortés, con piscina all'aperto, bar e ristorante. La spiaggia e il molo dei traghetti sono a pochi minuti a piedi. Nelle recensioni online il voto è alto (9,4/10 sui portali del gruppo Expedia).
+*Alternative sull'isola:* economiche: Villas Palmar Holbox, Tribu Hostel · fascia media: Villas HM Paraíso del Mar, Hotel Siesta Holbox · lux: Casa Las Tortugas
 
 ## Dove abbiamo mangiato
 - **Cancún:** bancarelle e street food a Parque las Palapas, cena da a la Parrilla; il Giorno 12, entrata e drink al Coco Bongo Beach Party
@@ -233,13 +242,11 @@ Tra il Temazcal, lo squalo balena e la bioluminescenza di Punta Mosquito, il pod
 4. **Ricerca web** (Tripadvisor, Booking, Google) per la sezione hotel: caratterizzazione onesta di Selina Cancún Downtown, Hotel Waye (Valladolid), Ontico Urban Design Hotel (Mérida) e Hotel Francis Drake (Campeche), più alternative reali economiche/medie/lux per tutte le tappe, incluse quelle senza un nome di hotel personale (Mahahual, Bacalar, Tulum, Playa del Carmen, Holbox).
 
 **Cosa manca ancora per chiudere la bozza:**
-- Conferma delle date esatte del viaggio (anno e mese — nel diario non ci sono indizi sufficienti per stimarle con sicurezza, quindi il campo "Periodo del viaggio" resta "da confermare").
-- Nomi degli hotel per Mahahual/Bacalar (dove effettivamente si è dormito, visto che Bacalar nel diario risulta solo una visita in giornata), Tulum, Playa del Carmen (se mai c'è stato un pernottamento lì, o è stata solo una serata) e Holbox.
 - Verificare se la notte del Giorno 9 sia stata effettivamente a Tulum o a Playa del Carmen — dal diario non è chiarissimo, ho assunto Tulum come base.
 - Dove si è dormito (se si è dormito) la notte del Giorno 12 a Cancún, visto che il diario si interrompe lì.
-- Se il periodo di viaggio è coerente con le cerimonie Hanal Pixán (fine ottobre-inizio novembre) — al momento è solo un'ipotesi non confermata, quindi lasciata come nota facoltativa in "Cosa vedere/cosa fare" e non nel campo "Periodo del viaggio".
 
 **Note di redazione (revisione 22/10/2026):** già in prima persona: revisione minima (nota «da aggiungere all'itinerario» resa testo per il lettore).
 
 **Note di redazione (revisione 22/10/2026):** tolti dal testo pubblico i promemoria «da completare/da confermare» (nomi di hotel e locali): vanno nel Quaderno dei ricordi.
 
+**Note di redazione (revisione 3/12/2026):** risposte di Rick. È stato in Messico più volte, d'estate e d'inverno: tolta l'ipotesi di fine ottobre (Hanal Pixán), che non torna con lo squalo balena (metà maggio-metà settembre). Alloggi: eco cabañas a Mahahual (nome non ricordato), una villa a Tulum (senza nome), Naj Casa Holbox a Holbox. Squalo balena: operatore non ricordato, ne hanno visti un paio. Tartarughe a Mahahual: 5-6, vicino alla spiaggia.

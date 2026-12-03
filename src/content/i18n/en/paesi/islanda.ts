@@ -56,5 +56,5 @@ export const islanda: Paese = {
   stileViaggio: ['natura', 'avventura', 'campeggio', 'on the road'],
   heroImageAlt: 'A large blue iceberg floating on the Jökulsárlón glacier lagoon, with the Vatnajökull mountains behind',
   heroImage: '/images/islanda/jokulsarlon-iceberg-riccardo.jpg',
-  tripPrincipaleSlug: 'islanda-2024',
+  tripPrincipaleSlug: 'islanda-2023',
 }

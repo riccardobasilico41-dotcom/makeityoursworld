@@ -9,14 +9,14 @@ export const consiglioIslandaTenda: Consiglio = {
     en: 'Drone view of cars driving along Iceland’s Ring Road through green fields under an overcast sky',
     es: 'Coches en fila por la Ring Road de Islandia vistos desde el dron, entre prados verdes y cielo nublado',
   },
-  viaggi: ['islanda-2024', 'lofoten-estate-2025'],
+  viaggi: ['islanda-2023', 'lofoten-estate-2025'],
   testi: {
     it: {
       titolo: 'Islanda in tenda: regole, costi e consigli per la Ring Road',
       descrizione:
         'Islanda in tenda d’estate: dove si può campeggiare, quanto costano i campeggi, noleggio di tenda e auto, notti fredde, assicurazione e cosa portare.',
-      lead: 'Sì, l’Islanda in tenda funziona, ma nei campeggi e con un margine nel programma. L’ho girata così per nove giorni sulla Ring Road, a fine luglio 2024: ecco cosa rifarei e cosa no.',
-      corpo: `L’Islanda in tenda conviene d’estate, da giugno ad agosto, quando la luce non finisce mai e i campeggi della Ring Road sono aperti e attrezzati. Si dorme quasi sempre in campeggio, perché il campeggio libero è molto limitato, si spende tra 1.500 e 2.800 ISK a persona per notte e si guida un’auto a noleggio. Io l’ho fatto a fine luglio 2024 con amici: sei notti in tenda e due in hotel, [nove giorni da Keflavík a Keflavík](/viaggi/islanda-2024). Lo rifarei, con due accortezze: l’assicurazione giusta sull’auto e meno tappe al giorno.
+      lead: 'Sì, l’Islanda in tenda funziona, ma nei campeggi e con un margine nel programma. L’ho girata così per nove giorni sulla Ring Road, a fine luglio-inizio agosto 2023: ecco cosa rifarei e cosa no.',
+      corpo: `L’Islanda in tenda conviene d’estate, da giugno ad agosto, quando la luce non finisce mai e i campeggi della Ring Road sono aperti e attrezzati. Si dorme quasi sempre in campeggio, perché il campeggio libero è molto limitato, si spende tra 1.500 e 2.800 ISK a persona per notte e si guida un’auto a noleggio. Io l’ho fatto a fine luglio-inizio agosto 2023 con amici: sei notti in tenda e due in hotel, [nove giorni da Keflavík a Keflavík](/viaggi/islanda-2023). Lo rifarei, con due accortezze: l’assicurazione giusta sull’auto e meno tappe al giorno.
 
 ## Vale la pena girare l’Islanda in tenda?
 Per me sì. La notte più bella del viaggio è stata la prima: avevamo montato la tenda al campeggio di Skógafoss, ai piedi della cascata, sulla costa sud. Eravamo arrivati stanchi e per niente preparati, e svegliarsi la mattina di fianco alla cascata è stato qualcosa di wow. La tenda ti mette dentro il paesaggio, ti lascia libero di cambiare programma e costa molto meno degli hotel, che in Islanda sono pochi e cari fuori da Reykjavík.
@@ -63,17 +63,17 @@ D’estate di giorno si sta tra 10 e 20 °C, di notte vicino a zero. Quello che 
 - **power bank**: nei campeggi si ricarica una volta al giorno, se va bene;
 - zaino da 50-60 litri invece del trolley, borraccia (l’acqua del rubinetto è ottima) e un kit medico di base.
 
-Per le uscite in mare porta strati in più. A [Húsavík](/viaggi/islanda-2024) abbiamo visto balene e pulcinelle di mare da molto vicino, ma con un freddo tremendo, anche con le tute extra che ci avevano dato a bordo.
+Per le uscite in mare porta strati in più. A [Húsavík](/viaggi/islanda-2023) abbiamo visto balene e pulcinelle di mare da molto vicino, ma con un freddo tremendo, anche con le tute extra che ci avevano dato a bordo.
 
 ## Il lato bello del dormire fuori
-Senza orari da hotel si fanno cose che altrimenti salteresti. La prima sera, invece di dormire, siamo ripartiti per il relitto del DC-3 di Sólheimasandur e alle due di notte c’era ancora luce. Sulla penisola di Reykjanes ho visto da vicino l’eruzione: abbiamo camminato affiancando le colate, a debita distanza, con la lava che scendeva lentamente. Le eruzioni vanno e vengono e l’area viene chiusa spesso, quindi prima di andare controlla [safetravel.is](https://safetravel.is). Il resto del giro, dal kayak tra gli iceberg di [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon) a [Grundarfjörður](/destinazioni/islanda/grundarfjordur) sotto il Kirkjufell, è nel [diario del viaggio](/viaggi/islanda-2024).
+Senza orari da hotel si fanno cose che altrimenti salteresti. La prima sera, invece di dormire, siamo ripartiti per il relitto del DC-3 di Sólheimasandur e alle due di notte c’era ancora luce. Sulla penisola di Reykjanes ho visto da vicino l’eruzione: abbiamo camminato affiancando le colate, a debita distanza, con la lava che scendeva lentamente. Le eruzioni vanno e vengono e l’area viene chiusa spesso, quindi prima di andare controlla [safetravel.is](https://safetravel.is). Il resto del giro, dal kayak tra gli iceberg di [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon) a [Grundarfjörður](/destinazioni/islanda/grundarfjordur) sotto il Kirkjufell, è nel [diario del viaggio](/viaggi/islanda-2023).
 
 ## Domande frequenti
 **Si può campeggiare liberamente in Islanda?**
 Solo in tenda, per una notte, su terreno non coltivato e senza divieti. Nei parchi nazionali e nel sud del paese no. Con camper e van si dorme nei campeggi.
 
 **Quanto costa una notte in campeggio in Islanda?**
-Nel 2024 abbiamo pagato tra 1.500 e 2.800 ISK a persona, con la doccia a volte a parte.
+Nel 2023 abbiamo pagato tra 1.500 e 2.800 ISK a persona, con la doccia a volte a parte.
 
 **Meglio portare la tenda da casa o noleggiarla?**
 Noleggiarla sul posto è comodo: niente bagaglio extra in aereo. Noi l’abbiamo presa da RENTATENT a Kópavogur.
@@ -88,8 +88,8 @@ Sì. Noi non l’avevamo e una batteria scarica ci è costata un carro attrezzi 
       titolo: 'Camping in Iceland: rules, costs and tips for the Ring Road',
       descrizione:
         'Camping in Iceland in summer: where you can legally pitch a tent, campsite prices, tent and car rental, cold nights, car insurance and what to pack.',
-      lead: 'Yes, Iceland by tent works, as long as you use campsites and leave slack in your plan. I travelled the Ring Road this way for nine days in late July 2024: here is what I would do again and what I wouldn’t.',
-      corpo: `Camping in Iceland makes sense in summer, June to August, when the light never really goes and the Ring Road campsites are open and well equipped. You sleep in campsites almost every night, because wild camping is very restricted, you pay roughly 1,500-2,800 ISK per person per night, and you drive a rental car. I did it in late July 2024 with friends: six nights in a tent and two in hotels, [nine days from Keflavík back to Keflavík](/viaggi/islanda-2024). I would do it again with two changes: the right car insurance and fewer stops per day.
+      lead: 'Yes, Iceland by tent works, as long as you use campsites and leave slack in your plan. I travelled the Ring Road this way for nine days in late July and early August 2023: here is what I would do again and what I wouldn’t.',
+      corpo: `Camping in Iceland makes sense in summer, June to August, when the light never really goes and the Ring Road campsites are open and well equipped. You sleep in campsites almost every night, because wild camping is very restricted, you pay roughly 1,500-2,800 ISK per person per night, and you drive a rental car. I did it in late July and early August 2023 with friends: six nights in a tent and two in hotels, [nine days from Keflavík back to Keflavík](/viaggi/islanda-2023). I would do it again with two changes: the right car insurance and fewer stops per day.
 
 ## Is it worth seeing Iceland by tent?
 For me, yes. The best night of the trip was the first one: we pitched the tent at the Skógafoss campsite, at the foot of the waterfall on the south coast. We arrived tired and not at all prepared, and waking up next to the waterfall was simply wow. A tent puts you inside the landscape, lets you change plans on the fly and costs far less than hotels, which are few and expensive outside Reykjavík.
@@ -136,17 +136,17 @@ In summer days are 10-20 °C and nights close to zero. What we actually needed:
 - **a power bank**: at campsites you can charge once a day, if you’re lucky;
 - a 50-60 litre backpack instead of a suitcase, a water bottle (tap water is excellent) and a basic first-aid kit.
 
-Bring extra layers for boat trips. In [Húsavík](/viaggi/islanda-2024) we saw whales and puffins really close, but it was bitterly cold, even with the extra suits they gave us on board.
+Bring extra layers for boat trips. In [Húsavík](/viaggi/islanda-2023) we saw whales and puffins really close, but it was bitterly cold, even with the extra suits they gave us on board.
 
 ## The good side of sleeping outdoors
-With no hotel schedule you do things you would otherwise skip. On the first night, instead of sleeping, we set off for the Sólheimasandur DC-3 wreck, and at 2am it was still light. On the Reykjanes peninsula I saw the eruption up close: we walked alongside the lava flows, at a safe distance, with the lava slowly creeping down. Eruptions come and go and the area often closes, so check [safetravel.is](https://safetravel.is) before you go. The rest of the trip, from kayaking among the icebergs of [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon) to [Grundarfjörður](/destinazioni/islanda/grundarfjordur) under Kirkjufell, is in the [trip diary](/viaggi/islanda-2024).
+With no hotel schedule you do things you would otherwise skip. On the first night, instead of sleeping, we set off for the Sólheimasandur DC-3 wreck, and at 2am it was still light. On the Reykjanes peninsula I saw the eruption up close: we walked alongside the lava flows, at a safe distance, with the lava slowly creeping down. Eruptions come and go and the area often closes, so check [safetravel.is](https://safetravel.is) before you go. The rest of the trip, from kayaking among the icebergs of [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon) to [Grundarfjörður](/destinazioni/islanda/grundarfjordur) under Kirkjufell, is in the [trip diary](/viaggi/islanda-2023).
 
 ## FAQ
 **Is wild camping allowed in Iceland?**
 Only with a tent, for one night, on uncultivated land with no ban posted. Not in national parks or in South Iceland. Campervans and vans must use campsites.
 
 **How much is a night at a campsite in Iceland?**
-In 2024 we paid between 1,500 and 2,800 ISK per person, sometimes with showers extra.
+In 2023 we paid between 1,500 and 2,800 ISK per person, sometimes with showers extra.
 
 **Should I bring my own tent or rent one?**
 Renting locally is easy and saves checked baggage. We used RENTATENT in Kópavogur.
@@ -161,8 +161,8 @@ Yes. We didn’t have it, and a dead battery cost us an expensive tow truck and 
       titolo: 'Islandia en tienda de campaña: normas, precios y consejos',
       descrizione:
         'Islandia en tienda de campaña en verano: dónde se puede acampar, precios de los campings, alquiler de tienda y coche, noches frías, seguro y equipaje.',
-      lead: 'Sí, Islandia en tienda funciona, siempre que duermas en campings y dejes margen en el plan. Así recorrí la Ring Road durante nueve días a finales de julio de 2024: esto es lo que repetiría y lo que no.',
-      corpo: `Recorrer Islandia en tienda de campaña tiene sentido en verano, de junio a agosto, cuando la luz casi no se va y los campings de la Ring Road están abiertos y bien equipados. Se duerme casi siempre en camping, porque la acampada libre está muy limitada, se paga entre 1.500 y 2.800 ISK por persona y noche y se conduce un coche de alquiler. Yo lo hice a finales de julio de 2024 con amigos: seis noches en tienda y dos en hotel, [nueve días de Keflavík a Keflavík](/viaggi/islanda-2024). Lo repetiría con dos cambios: el seguro adecuado para el coche y menos etapas al día.
+      lead: 'Sí, Islandia en tienda funciona, siempre que duermas en campings y dejes margen en el plan. Así recorrí la Ring Road durante nueve días a finales de julio y principios de agosto de 2023: esto es lo que repetiría y lo que no.',
+      corpo: `Recorrer Islandia en tienda de campaña tiene sentido en verano, de junio a agosto, cuando la luz casi no se va y los campings de la Ring Road están abiertos y bien equipados. Se duerme casi siempre en camping, porque la acampada libre está muy limitada, se paga entre 1.500 y 2.800 ISK por persona y noche y se conduce un coche de alquiler. Yo lo hice a finales de julio y principios de agosto de 2023 con amigos: seis noches en tienda y dos en hotel, [nueve días de Keflavík a Keflavík](/viaggi/islanda-2023). Lo repetiría con dos cambios: el seguro adecuado para el coche y menos etapas al día.
 
 ## ¿Merece la pena Islandia en tienda?
 Para mí, sí. La mejor noche del viaje fue la primera: montamos la tienda en el camping de Skógafoss, al pie de la cascada, en la costa sur. Llegamos cansados y nada preparados, y despertarnos por la mañana junto a la cascada fue un auténtico wow. La tienda te mete dentro del paisaje, te deja cambiar de planes y cuesta mucho menos que los hoteles, que fuera de Reikiavik son pocos y caros.
@@ -209,17 +209,17 @@ En verano, de día se está entre 10 y 20 °C, de noche cerca de cero. Lo que de
 - **power bank**: en los campings se carga una vez al día, con suerte;
 - mochila de 50-60 litros en vez de maleta, cantimplora (el agua del grifo es excelente) y un botiquín básico.
 
-Para las salidas en barco, capas extra. En [Húsavík](/viaggi/islanda-2024) vimos ballenas y frailecillos muy de cerca, pero con un frío tremendo, incluso con los trajes extra que nos dieron a bordo.
+Para las salidas en barco, capas extra. En [Húsavík](/viaggi/islanda-2023) vimos ballenas y frailecillos muy de cerca, pero con un frío tremendo, incluso con los trajes extra que nos dieron a bordo.
 
 ## Lo bueno de dormir fuera
-Sin horarios de hotel haces cosas que si no te saltarías. La primera noche, en vez de dormir, salimos hacia el avión DC-3 de Sólheimasandur, y a las dos de la madrugada todavía había luz. En la península de Reykjanes vi la erupción de cerca: caminamos junto a las coladas, a distancia prudente, con la lava bajando despacio. Las erupciones van y vienen y la zona se cierra a menudo, así que consulta [safetravel.is](https://safetravel.is) antes de ir. El resto del viaje, del kayak entre icebergs en [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon) a [Grundarfjörður](/destinazioni/islanda/grundarfjordur) bajo el Kirkjufell, está en el [diario del viaje](/viaggi/islanda-2024).
+Sin horarios de hotel haces cosas que si no te saltarías. La primera noche, en vez de dormir, salimos hacia el avión DC-3 de Sólheimasandur, y a las dos de la madrugada todavía había luz. En la península de Reykjanes vi la erupción de cerca: caminamos junto a las coladas, a distancia prudente, con la lava bajando despacio. Las erupciones van y vienen y la zona se cierra a menudo, así que consulta [safetravel.is](https://safetravel.is) antes de ir. El resto del viaje, del kayak entre icebergs en [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon) a [Grundarfjörður](/destinazioni/islanda/grundarfjordur) bajo el Kirkjufell, está en el [diario del viaje](/viaggi/islanda-2023).
 
 ## Preguntas frecuentes
 **¿Se puede hacer acampada libre en Islandia?**
 Solo con tienda, una noche, en terreno no cultivado y sin prohibición. No en los parques nacionales ni en el sur del país. Autocaravanas y furgonetas, siempre en camping.
 
 **¿Cuánto cuesta una noche de camping en Islandia?**
-En 2024 pagamos entre 1.500 y 2.800 ISK por persona, a veces con la ducha aparte.
+En 2023 pagamos entre 1.500 y 2.800 ISK por persona, a veces con la ducha aparte.
 
 **¿Mejor llevar la tienda o alquilarla?**
 Alquilarla allí es cómodo y te ahorras equipaje en el avión. Nosotros usamos RENTATENT en Kópavogur.

@@ -22,11 +22,11 @@ export const esperienzeCina: Esperienza[] = [
     perChiEAdatta:
       "A minimum of fitness is needed: it is not a technical trek but a continuous up and down of steps, for three or four hours. Those with knee problems suffer more going down than going up.",
     miaEsperienza:
-      "I felt the difference from the other stretches after half an hour of walking, when I turned around and there was nobody. Jinshanling is only partly restored, and in the original stretches everything changes: the steps have different heights, some are crumbled, grass grows between the stones, and the Wall goes up and down following the ridge instead of being flattened for visitors. It is also much harder than photographs let you imagine: it is a continuous climb with the sun on you, far from a scenic stroll. From the towers at the top, though, you see the wall continuing for kilometers in both directions, and that is the image you come all this way for.",
-    giudizio: 'imperdibile',
+      "I didn't go to Jinshanling on this trip: the stretch I did was Simatai, staying overnight at Gubei Water Town, with the transfer arranged by our Beijing hotel (you can also book a car on DiDi). This page stays as an alternative for anyone with a full day who wants to walk a barely restored stretch: the practical information comes from public sources, not from a visit of mine.",
+    giudizio: 'da-verificare',
     alternative: [
       'Mutianyu, restored but beautiful, with a chairlift and toboggan: the right choice with half a day or mixed company',
-      'Gubei Water Town and Simatai, the only stretch that can be visited at night, lit up',
+      'Gubei Water Town and Simatai, the only stretch that can be visited at night, lit up: the one I did, with a night in the town',
       'Badaling, the most convenient and the most crowded, to be used only as a last resort',
     ],
     tripSlugs: ['cina-classica'],

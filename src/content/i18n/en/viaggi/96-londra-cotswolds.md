@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-*My memory: London is home for me too. I went to university in Surrey and lived there for a year, working in the center.*
+*My memory: London is home for me too. I did my master's at Kingston University, in Kingston upon Thames, and then lived in London for about a year, working in the center. Kingston is right there, on the Thames south-west of the city: it's the first day of the [trip south of London, with Kingston, Richmond Park, Brighton and the Seven Sisters](/viaggi/brighton-seven-sisters).*
 
 The first four days are in **London**, with no car: the Tube, buses and many hours on foot along the Thames. Then you take the train at Paddington and get off at **Oxford**, the city of colleges. There you pick up the car and drive into the **Cotswolds**, the hills of honey-coloured stone villages. The last stretch takes you to **Bath**, with its Roman baths, where the train takes you back to London.
 
@@ -107,7 +107,7 @@ Then you walk up to the **Circus** and the **Royal Crescent**, the eighteenth-ce
 - **Whoever drives doesn't drink.** Not even a pint at the village pub.
 
 ## Chiusura personale
-For me London is still home: I went to university in Surrey and lived there for a year, working in the centre. In the Cotswolds, driving on the left is fine for me, but it takes a bit of practice, and in the countryside the roads can get narrow now and then.
+For me London is still home: I did my master's at Kingston University, in Kingston upon Thames, and then lived in the city for about a year, working in the centre. In the Cotswolds, driving on the left is fine for me, but it takes a bit of practice, and in the countryside the roads can get narrow now and then.
 
 ## Tag
 `#inghilterra` `#londra` `#cotswolds` `#oxford` `#bath` `#bibury` `#borghi` `#musei` `#treno` `#campagnainglese` `#regnounito`

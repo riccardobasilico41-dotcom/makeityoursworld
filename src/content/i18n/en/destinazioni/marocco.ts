@@ -801,7 +801,7 @@ export const destinazioniMarocco: Destinazione[] = [
     cosaVedere: ['The Tamnougalt Kasbah'],
     cosaFare: ['Visit to the Tamnougalt Kasbah', 'Free time by the pool'],
     doveDormire:
-      "We spent one night at Kasbah Trane, along the Draa Valley: a quiet area and a good base for the nearby Tamnougalt Kasbah. I couldn't find any reviews under this exact name.\n\nBudget: Kasbah Maktob Tamnougalt, Guest House Jardin de Tamnougalt · mid-range: Maison d'Hôtes Kasbah Azul, Dar Jnane - La Maison Du Jardin · luxury (not over the top): Hotel and Restaurant Kasbah Draa, Kasbah Kissane.",
+      "We spent one night at Kasbah Trane, along the Draa Valley, and it was beautiful: a quiet area and a good base for the nearby Tamnougalt Kasbah. I couldn't find any reviews under this exact name.\n\nBudget: Kasbah Maktob Tamnougalt, Guest House Jardin de Tamnougalt · mid-range: Maison d'Hôtes Kasbah Azul, Dar Jnane - La Maison Du Jardin · luxury (not over the top): Hotel and Restaurant Kasbah Draa, Kasbah Kissane.",
     doveMangiare: 'Dinner at the hotel.',
     comeArrivare: "About 4h from Merzouga: roughly 300 km, with the last stretch through the palm groves of the Draa valley. Agdz is about 65 km south of Ouarzazate and about 92 km north of Zagora, on the road down towards the desert. To carry on to the coast, Taliouine is about 173 km away, two and a half hours' drive. Travel by day, with a car and driver or a rental car.",
     comeSpostarsi: 'On foot in the kasbah.',
@@ -1023,7 +1023,7 @@ export const destinazioniMarocco: Destinazione[] = [
     costi: "Surf lesson 250 MAD per person (showers 10 MAD). Daily budget per person, as a guide: low 40-60 € (guesthouse or surf hostel in Taghazout, fish at the port); mid 80-130 € (seafront hotel, restaurants, a surf lesson); high 200 € and up (Taghazout Bay resort, terrace dinners, car with driver).",
     erroriDaEvitare: ["Buying saffron at the roadside shops aimed at passing tourists: in Taliouine it's best to go only to the places the guide recommends"],
     miaEsperienza:
-      "A different morning from the rest of the trip: after days of desert and kasbahs, surfing at Taghazout was a plunge, literally too, into a completely different world.",
+      "A different morning from the rest of the trip: after days of desert and kasbahs, surfing at Taghazout was a plunge, literally too, into a completely different world. In the water it went badly, but I'm no seasoned surfer: I've also tried in Bali, Sri Lanka and Costa Rica, with the same result.",
     // GUIDA-START
     luoghi: [
       {

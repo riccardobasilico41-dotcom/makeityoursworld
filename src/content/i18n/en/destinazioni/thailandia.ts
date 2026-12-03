@@ -33,7 +33,7 @@ export const destinazioniThailandia: Destinazione[] = [
     costi: "Grand Palace 500 THB, Wat Pho 300, Wat Arun 200 (foreigner prices, 2026). Budget: about €35-45 a day with guesthouses, street food and public transport. Mid-range: €80-120 with a hotel in Sukhumvit or Silom, Grab and some restaurants. High: over €200 with a riverside hotel, rooftops and nice dinners.",
     erroriDaEvitare: ["Showing up late at Jay Fai: it takes no reservations, so arrive early and get on the list", 'Ignoring the dress code of temples and rooftop bars (long pants, shoulders covered)'],
     miaEsperienza:
-      "Bangkok lends itself to being seen again and again. At each visit I discovered a different area, from the street food of Chinatown to the rooftop bars of Sathorn, and the list of things to do never ran out.",
+      "Bangkok lends itself to being seen again and again. At each visit I discovered a different area, from the street food of Chinatown to the rooftop bars of Sathorn, and the list of things to do never ran out. On the rooftops: Lebua is the most famous but the most expensive, a bit too much in my opinion; I like the Le Méridien one, the right compromise; Tichuca if you want more nightlife and more of a scene, though it isn't a real club. They're all beautiful, though.",
     luoghi: [
       {
         nome: "Grand Palace and Wat Phra Kaew",
@@ -783,7 +783,7 @@ export const destinazioniThailandia: Destinazione[] = [
       '"2 days 1 night" package on the lake with sunset cruise',
     ],
     doveDormire:
-      'Smiley Bungalows (base on land) and a night in a basic floating resort on Cheow Lan Lake (no guaranteed phone coverage, wifi only sometimes at the reception).',
+      'Smiley Bungalows, I think (base on land), and a night in a basic floating resort on Cheow Lan Lake (no guaranteed phone coverage, wifi only sometimes at the reception).',
     doveMangiare: 'Bamboo Bistro Khao Sok.',
     comeArrivare: "Van from Chumphon, with stops along the way: about four and a half hours to Khao Sok village, where almost all the accommodation is. Buses and minivans between Surat Thani, Phuket and Krabi drop you at the junction on Highway 401, about 1.8 km from the park entrance, from where you walk or take the guesthouse pick-up. From Surat Thani airport a taxi costs about 1,900 THB (€50) to the village and about 1,600 THB (€42) to the Ratchaprapha dam pier. The lake pier is about an hour's drive from the village: 2-day packages include the transfer.",
     comeSpostarsi: 'Boat on the lake.',
@@ -920,7 +920,7 @@ export const destinazioniThailandia: Destinazione[] = [
       { titolo: "3 days: jungle and lake", tappe: ["Day 1: Wing Hin and Bang Hua Rat trail, night safari","Day 2: dam viewpoint, boat on the lake, Coral Cave, sunset cruise and night in a floating resort","Day 3: sunrise on the lake, excursion to Nam Talu Cave, back to the village"] },
     ],
     zone: [
-      { nome: "Smiley Bungalows (base on land)", perChi: "For those who want a base before the lake", testo: "Cheap bungalows at the park entrance. We stayed here before the night on the lake.", fascia: "25-60 €" },
+      { nome: "Smiley Bungalows (base on land)", perChi: "For those who want a base before the lake", testo: "Cheap bungalows at the park entrance. I think it was our base before the night on the lake.", fascia: "25-60 €" },
       { nome: "Sok River resorts", perChi: "For those who want more comfort on land", testo: "Lodges and resorts with pools along the river, still in the village, a few minutes' walk from the trailheads.", fascia: "€60-120" },
       { nome: "Floating resort", perChi: "For those who want the night on the lake", testo: "A unique, isolated experience with minimal services." },
     ],
@@ -995,7 +995,7 @@ export const destinazioniThailandia: Destinazione[] = [
       "Full-day excursion to Bond Island and canoe to Tham Lot (there is a dedicated experience page)",
       'Visit the Monkey Cave and relax at the waterfalls',
     ],
-    doveDormire: "I didn't note down the hotel name.",
+    doveDormire: "A nice hotel near the sea in Ao Nang, whose name I don't remember.",
     doveMangiare: 'Last Fisherman, Sea Salt Krabi Restaurant, Reeve Beach Club Krabi.',
     usciteSerali: "Carlito's or Slinky (more of a disco).",
     comeArrivare: "You fly into Krabi airport (KBV), with flights from Bangkok (Suvarnabhumi and Don Mueang) of just over an hour; from the airport to Ao Nang it's about half an hour by taxi, shared minivan or hotel transfer. From Khao Sok it's an hour by boat across the lake and two hours by road. Minivans and ferries run from Phuket. There are no roads to Railay: you take a long-tail from Ao Nang beach, a quarter of an hour at sea. Ferries to Koh Phi Phi leave from Ao Nopparat Thara pier, with check-in half an hour before.",
@@ -1253,7 +1253,7 @@ export const destinazioniThailandia: Destinazione[] = [
       'Diving with Blue View Divers',
       'An evening at the Reggae Bar, with amateur Muay Thai bouts',
     ],
-    doveDormire: "I didn't note down the hotel name.",
+    doveDormire: "A nice hotel near the sea, whose name I don't remember.",
     doveMangiare: 'Dow Restaurant or ACQUA Restaurant.',
     usciteSerali: 'Reggae Bar or Backpacker Bar.',
     comeArrivare: "Ferries leave from Ao Nopparat Thara pier, near Ao Nang (Krabi): about two and a half hours to Tonsai Pier, with check-in half an hour before. On the way back some operators dock at Klong Jirat instead of Ao Nopparat Thara, and the transfer changes: check it on the ticket. There are ferries from Phuket too. On arrival you pay a small pier fee, in cash. There are no cars on the island: from the pier to the hotels you walk or use the porters' carts.",
@@ -1756,7 +1756,7 @@ export const destinazioniThailandia: Destinazione[] = [
     costi: "I didn't note down the prices. Indicative for 2026: Similan park fee 500 THB for foreign adults, often not included in the tour price. Budget: about €35-50 a day with a guesthouse in Phuket Town, street food and songthaews. Mid-range: €90-140 with a hotel in Kata or Karon, scooter or Grab and a boat trip. High: over €250 with a seafront resort and private tours.",
     erroriDaEvitare: ["Organizing the Similan Islands without looking at the calendar: the park closes for part of the year"],
     miaEsperienza:
-      "You feel the difference from Koh Phi Phi right away: at the Similan Islands there are no hotels or crowds, just crystal-clear water and the best coral reef on the Andaman coast. If it's the sea you're after, they win.",
+      "You feel the difference from Koh Phi Phi right away: at the Similan Islands there are no hotels or crowds, just crystal-clear water and the best coral reef on the Andaman coast. If it's the sea you're after, they win. We left from Khao Lak; I don't remember the operator.",
     luoghi: [
       {
         nome: "Similan Islands",
@@ -2801,8 +2801,8 @@ export const destinazioniThailandia: Destinazione[] = [
       'A tour of the valley by songthaew or with a driver',
       'The Mae Hong Son loop, only with the right vehicle and licence',
     ],
-    doveDormire: "We haven't been, so we have no hotels to recommend.",
-    doveMangiare: "We haven't been, so we have no addresses to share.",
+    doveDormire: "I spent two nights here, but I don't remember where. In town you choose between guesthouses in the center, handy for the night market, and bungalows just outside, quieter but you need transport.",
+    doveMangiare: "I have no addresses to share: the night market on the main street is the easiest way to eat in town.",
     comeArrivare: "By minivan from Chiang Mai, on a narrow mountain road full of bends: about 130 km, three and a half to four hours with a single stop halfway. Minivans leave several times a day from Arcade station in Chiang Mai or pick you up at your hotel; the ticket costs a few hundred baht and is best booked the day before. If you reach Chiang Mai by plane or on the night train from Bangkok, you can leave for Pai the next morning. If you get carsick, take something beforehand and sit at the front.",
     comeSpostarsi: 'Songthaew, driver or scooter, the last only with an international driving permit, helmet and insurance that covers you.',
     periodoMigliore: 'November-February, cool and dry season',

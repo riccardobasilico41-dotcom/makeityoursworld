@@ -34,7 +34,7 @@ export const sumatraMentawaiMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'with Mentawai Tribe, a Padang operator with Mentawai guides from Siberut, for the stay in the jungle',
+    conChiSonoPartito: 'in August 2025, with Mentawai Tribe, a Padang operator with Mentawai guides from Siberut, for the stay in the jungle',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: undefined,

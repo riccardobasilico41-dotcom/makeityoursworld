@@ -1,7 +1,7 @@
 # New York: grattacieli, quartieri e una partita a testa tra baseball e basket
 
 **Stato bozza:** 🟡 in lavorazione (itinerario, info pratiche e aneddoti pronti — scritti come bozza da rileggere e personalizzare; mancano le foto)
-**Periodo del viaggio:** 7-12 settembre
+**Periodo del viaggio:** 7-12 settembre 2024
 **Durata:** 6 giorni, 5 notti
 **Compagni di viaggio:** con amici, organizzazione flessibile, spese gestite di volta in volta
 **Categoria:** Nord America · USA · New York · città · sport
@@ -10,6 +10,8 @@
 
 ## Apertura personale
 New York si vive a passo svelto, e in sei giorni l'ho attraversata a piedi per 15-20 chilometri al giorno, arrivando a sera cotto ma con la testa piena di skyline diversi: da Times Square illuminata la prima notte al tramonto visto dal Top of the Rock, che i newyorkesi stessi preferiscono all'Empire State come punto panoramico. È un ritmo che non lascia molto respiro, ma è anche l'unico modo per far stare in pochi giorni una città che meriterebbe molto più tempo.
+
+Non era la prima volta: c'ero già stato da piccolo, sotto Natale, e poi ad agosto qualche anno prima. Questo giro è di settembre 2024, e subito dopo il viaggio è continuato in [Florida](/viaggi/florida-road-trip).
 
 ## Scheda pratica
 - **Documenti:** ESTA obbligatorio (autorizzazione elettronica di viaggio, https://esta.cbp.dhs.gov/) per i cittadini UE con passaporto elettronico o biometrico, per soggiorni turistici fino a 90 giorni. Chi è stato a Cuba, Corea del Nord, Siria o Iran non può usare l'ESTA e deve richiedere un visto vero e proprio.
@@ -73,7 +75,7 @@ Per l'aeroporto conviene partire con largo margine: nel pomeriggio il traffico v
 
 ## Sport dal vivo: una partita di baseball e una di basket
 A settembre si possono unire due sport diversi nello stesso viaggio:
-- **Baseball**: a settembre si è in piena corsa verso i playoff MLB, con partite cariche di tensione. In questo periodo giocano regolarmente in casa sia i **New York Yankees** (Yankee Stadium, nel Bronx, con la metro linea 4) sia i **New York Mets** (Citi Field, nel Queens, linea 7). È un'esperienza molto americana: hot dog, birra, settima inning stretch (la pausa canora a metà partita), un'atmosfera da stadio diversa da quella europea.
+- **Baseball**: a settembre si è in piena corsa verso i playoff MLB, con partite cariche di tensione. In questo periodo giocano regolarmente in casa sia i **New York Yankees** (Yankee Stadium, nel Bronx, con la metro linea 4) sia i **New York Mets** (Citi Field, nel Queens, linea 7). È un'esperienza molto americana: hot dog, birra, settima inning stretch (la pausa canora a metà partita), un'atmosfera da stadio diversa da quella europea. *Il mio ricordo: noi abbiamo visto gli Yankees allo Yankee Stadium. Ce ne siamo andati a metà: non conoscevamo le regole e l'abbiamo trovata noiosa. Colpa nostra, non del baseball.*
 - **Basket**: la stagione NBA (Knicks e Nets) comincia solo a ottobre, quindi a settembre per il basket dal vivo restano le **New York Liberty**, la squadra WNBA di New York, che gioca al **Barclays Center** di Brooklyn (lo stesso palazzetto dei Nets). Settembre è il periodo dei playoff WNBA. Le Liberty, campionesse WNBA nel 2024, regalano un'atmosfera elettrica, con biglietti di solito più economici di una partita NBA e un pubblico molto partecipe. Un'ottima alternativa (o aggiunta) se non si vuole aspettare la stagione NBA.
 
 ## Cosa vedere / cosa fare — i momenti clou
@@ -87,6 +89,8 @@ A settembre si possono unire due sport diversi nello stesso viaggio:
 
 ## Dove abbiamo dormito
 Ho dormito al **Paramount Hotel** (oggi ufficialmente "Paramount Times Square – A Generator Hotel"), 235 W 46th St, New York, in pieno Theater District, a due passi da Times Square.
+
+*Il mio giudizio: ok. È super centrale, la hall è molto bella, le camere sono semplici; per quello che costa, secondo me il rapporto qualità-prezzo è buono.*
 
 **Cosa dicono le recensioni:** il punto di forza è la posizione, con punteggi "location" su Booking.com tra i più alti della zona (intorno a 9-9.3 su 10). Le camere però sono piccole, a volte minuscole anche per gli standard newyorkesi (le tariffe base "Broadway Petite" partono da circa 13 mq con letto singolo), con poco spazio per i bagagli e un isolamento acustico non eccezionale. Lobby e aree comuni sono un plus: atmosfera vivace, musica, bar accogliente, staff descritto spesso come cordiale e disponibile. Il punteggio complessivo oscilla tra 6.6 e 7.1 su 10 a seconda del periodo. È un buon compromesso per chi vuole dormire in pieno Theater District senza spendere una fortuna, meno per chi cerca spazio in camera.
 
@@ -123,7 +127,7 @@ Ho dormito al **Paramount Hotel** (oggi ufficialmente "Paramount Times Square �
 - **Partite**: prenotare i biglietti (Yankees/Mets o New York Liberty) con qualche giorno di anticipo, soprattutto per le partite serali più richieste.
 
 ## Chiusura personale
-Di New York porto a casa soprattutto i contrasti tra un quartiere e l'altro: la domenica mattina ad Harlem tra messa gospel e Apollo Theater, il ponte di Manhattan visto da DUMBO, una partita delle New York Liberty al Barclays Center vissuta con un'atmosfera elettrica. Il consiglio più utile che mi sono dato da solo, a metà viaggio, è stato smettere di rincorrere la lista completa: il programma era volutamente più ricco di quanto fosse fattibile in sei giorni, ed è giusto così. Vuol dire che c'è un motivo per tornare.
+Di New York porto a casa soprattutto i contrasti tra un quartiere e l'altro: la domenica mattina ad Harlem tra messa gospel e Apollo Theater, il ponte di Manhattan visto da DUMBO, una partita delle New York Liberty al Barclays Center vissuta con un'atmosfera elettrica. Il consiglio più utile che mi sono dato da solo, a metà viaggio, è stato smettere di rincorrere la lista completa: il programma era volutamente più ricco di quanto fosse fattibile in sei giorni, ed è giusto così. Vuol dire che c'è un motivo per tornare. E, la prossima volta, di imparare le regole del baseball prima di entrare allo stadio.
 
 ## Materiale grezzo (appunti, non ancora editato)
 **Note di redazione (revisione 22/10/2026):** itinerario riscritto in prosa; tolta dal Giorno 3 la nota «da valutare il 9/11 Museum al mattino» (il museo resta nel Giorno 5).

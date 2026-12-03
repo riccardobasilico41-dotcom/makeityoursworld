@@ -1135,7 +1135,7 @@ export const destinazioniMessico: Destinazione[] = [
     percheAndarci: 'Mar tranquilo y punto de apoyo cómodo para la excursión en barca a Bacalar.',
     cosaVedere: ['Paseo marítimo de Mahahual'],
     cosaFare: ['Snorkel con tortugas', 'Temazcal nocturno en la selva'],
-    doveDormire: 'No apunté el nombre del alojamiento; en el paseo marítimo hay opciones en todas las gamas de precio.',
+    doveDormire: 'Dormí en eco cabañas en medio de la nada, sencillas pero increíbles; no recuerdo el nombre. En el paseo marítimo hay opciones en todas las gamas de precio.',
     doveMangiare: 'No anoté dónde comimos en Mahahual.',
     comeArrivare: "Desde Campeche es el traslado más largo del itinerario: más de 500 km, 6-7 horas de carretera sin paradas, cruzando la península por la Federal 186 y luego hacia la costa; al entrar en Quintana Roo el reloj se adelanta una hora. Desde Bacalar se llega en hora y media, desde Cancún en 4-5 horas por la 307. Los autobuses ADO llegan al pueblo desde Chetumal y la Riviera Maya con pocas salidas al día. El aeropuerto más cercano es Chetumal (CTM); el de más vuelos internacionales, Cancún.",
     comeSpostarsi: 'Sobre los desplazamientos en Mahahual no tengo apuntes.',
@@ -1592,7 +1592,7 @@ export const destinazioniMessico: Destinazione[] = [
       "Baño en un cenote de la zona de Dos Ojos/Sac Actun: es en cueva, con estalactitas, distinto de los cenotes a cielo abierto de Yucatán",
       "Para quien tenga más tiempo: Xcacel (100 MXN; prohibidos comida, alcohol y altavoces; abierta de 10 a 16, cerrada los lunes; de abril a octubre se puede ver la eclosión de las tortugas), o Gran Cenote o Cenote Calavera",
     ],
-    doveDormire: 'No apunté el nombre del alojamiento de Tulum.',
+    doveDormire: 'En Tulum dormí en una villa.',
     doveMangiare:
       "Sabor de Mar para el pescado, El Takazo Jr para tacos baratos, Bonita (Tulum Burger Bar) para cambiar de lo mexicano. Para una cena más refinada, TuTulum: cocina mexicana reinterpretada (unos 40 € por persona), con algún plato a base de insectos para los más curiosos.",
     usciteSerali:
@@ -2112,7 +2112,7 @@ export const destinazioniMessico: Destinazione[] = [
       'Beach clubs con consumición mínima (normalmente descontada de la cuenta final): Carolinda, Zomay, Barbarossa, Amaite Beach Club',
       'Si llueve: curso de cocina en la Puerta Rosa (bastante caro, pero una buena alternativa) o clase de yoga',
     ],
-    doveDormire: 'No apunté el nombre del alojamiento de Holbox.',
+    doveDormire: 'Dormí en Naj Casa Holbox, un hotel boutique en el pueblo, a pocos minutos a pie de la playa y del muelle de los ferris.',
     doveMangiare:
       "Para gastar poco: Taco Queto para tacos baratos y buenos, El Crustaceo Kascarudo para pescado y marisco sin florituras. Gama media: Mandarina, Posada Mawimbi, Viva Zapata, Chiringuito Raíces. Para una ocasión: Casa Alebrije o Tacos de Humo (aquí a menudo la casa invita a un tequila de bienvenida).",
     usciteSerali:

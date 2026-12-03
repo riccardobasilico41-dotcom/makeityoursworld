@@ -20,7 +20,7 @@ export const guidaNewYork: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Sono stato a New York con amici dal 7 al 12 settembre: sei giorni, cinque notti al Paramount di Times Square, 15-20 chilometri a piedi al giorno. Il programma era più ricco di quello che si riesce a fare, e a metà viaggio ho smesso di rincorrere la lista.',
+    'Sono stato a New York con amici dal 7 al 12 settembre 2024 (c\'ero già stato da piccolo, sotto Natale, e ad agosto qualche anno prima): sei giorni, cinque notti al Paramount di Times Square, 15-20 chilometri a piedi al giorno. Il programma era più ricco di quello che si riesce a fare, e a metà viaggio ho smesso di rincorrere la lista.',
     'Sul sito c\'è il racconto. Qui ci sono gli indirizzi, gli orari, i prezzi dei biglietti e i telefoni dei posti dove abbiamo mangiato, più i numeri da avere in tasca: consolato, ospedali, trasporti.',
     'Prezzi e orari li ho ricontrollati a novembre 2026. A New York cambiano spesso e i biglietti degli osservatori variano con l\'orario: prima di pagare guarda il sito ufficiale.',
   ],
@@ -58,7 +58,7 @@ export const guidaNewYork: Guida = {
           indirizzo: '235 W 46th St, New York, NY 10036',
           telefono: '+1 212 764 5500',
           gps: [40.75965, -73.98701],
-          nota: 'Oggi si chiama «Paramount Times Square – A Generator Hotel». Camere piccole, posizione ottima.',
+          nota: 'Oggi si chiama «Paramount Times Square – A Generator Hotel». Super centrale, hall molto bella, camere piccole e semplici: per me un buon rapporto qualità-prezzo.',
           fonti: ['paramount', 'osm'],
         },
         {
@@ -245,7 +245,7 @@ export const guidaNewYork: Guida = {
     {
       numero: 6,
       titolo: 'Rientro',
-      racconto: 'Check-out e saluti.',
+      racconto: 'Check-out e saluti a New York. Il viaggio però non finiva qui: subito dopo siamo andati in Florida.',
       tratte: [{ da: 'Midtown', a: 'Aeroporto JFK', km: 29, minuti: 32, mezzo: 'taxi o metro + AirTrain' }],
       luoghi: [{ nome: 'Aeroporto JFK', indirizzo: 'Queens, NY', gps: [40.64295, -73.77937], nota: 'Per i voli internazionali conta almeno tre ore prima.', fonti: ['osm', 'airtrain'] }],
       mangiare: [],
@@ -354,7 +354,7 @@ export const guidaNewYork: Guida = {
     },
     {
       gruppo: 'Sport dal vivo',
-      nota: 'A settembre giocano in casa Yankees e Mets (MLB) e le New York Liberty (WNBA, playoff). L\'NBA comincia a ottobre. Prezzi non verificati: comprali sui siti ufficiali delle squadre.',
+      nota: 'A settembre giocano in casa Yankees e Mets (MLB) e le New York Liberty (WNBA, playoff). L\'NBA comincia a ottobre. Noi abbiamo visto gli Yankees e siamo usciti a metà: senza conoscere le regole ci siamo annoiati, colpa nostra. Leggile prima. Prezzi non verificati: comprali sui siti ufficiali delle squadre.',
       voci: [
         { nome: 'Yankee Stadium', cosa: 'New York Yankees · metro linea 4 (161 St)', indirizzo: '1 E 161st St, Bronx, NY 10451', gps: [40.82958, -73.92652], stato: 'ufficiale', fonti: ['stadi', 'osm'] },
         { nome: 'Citi Field', cosa: 'New York Mets · metro linea 7', indirizzo: '41 Seaver Way, Queens, NY 11368', gps: [40.75703, -73.84576], stato: 'ufficiale', fonti: ['stadi', 'osm'] },
@@ -467,6 +467,7 @@ export const guidaNewYork: Guida = {
     { titolo: 'Top of the Rock al tramonto', path: '/esperienze/new-york/top-of-the-rock' },
     { titolo: 'Messa gospel ad Harlem', path: '/esperienze/new-york/messa-gospel-harlem' },
     { titolo: 'Una partita dal vivo', path: '/esperienze/new-york/partita-sportiva-live' },
+    { titolo: 'Il seguito: Florida in 10 giorni', path: '/viaggi/florida-road-trip' },
   ],
   consultate: 'Consultate il 2 novembre 2026. Prezzi e orari cambiano: prima di pagare, guarda sempre la fonte ufficiale.',
   nonVerificato: [

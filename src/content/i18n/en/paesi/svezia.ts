@@ -6,7 +6,7 @@ export const svezia: Paese = {
   continente: 'Europa',
   titolo: 'Swedish Lapland: New Year under the aurora between Kiruna and Abisko',
   descrizione:
-    "Seven days in the far north of Sweden, between Kiruna, which is moving piece by piece because of the mine, and the mountain station of Abisko, whose dry microclimate makes it one of the best places in the world to see the northern lights. Snowmobiling on a frozen lake, husky sledding under a sky that lights up, and a New Year unlike any other, though paid for at the price of the most expensive time of year in this area.",
+    "Seven days in the far north of Sweden, between Kiruna, which is moving piece by piece because of the mine, and the mountain station of Abisko, whose dry microclimate makes it one of the best places in the world to see the northern lights. Snowmobiling on a frozen lake, a sky that lights up with the aurora, and a New Year unlike any other, though paid for at the price of the most expensive time of year in this area.",
   periodoMigliore: 'late December to March for the northern lights; February-March for the same itinerary at a much lower price than New Year',
   durataConsigliata: '7 days to cover Stockholm (transit only), Kiruna and Abisko without rushing',
   budgetIndicativo: '€1,500 per person for a basic budget, €1,800 for a more comfortable level (flights, accommodation, local transport, excursions and meals included)',

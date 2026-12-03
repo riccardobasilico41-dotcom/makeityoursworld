@@ -223,6 +223,7 @@ export const guidaMontenegroItinerario: Guida = {
         { da: 'Žabljak', a: 'Šćepan Polje (rafting)', km: 72, minuti: 93 },
         { da: 'Ponte di Đurđevića Tara', a: 'Monastero di Morača', km: 89, minuti: 109 },
         { da: 'Monastero di Morača', a: 'Podgorica', km: 46, minuti: 61, nelMioViaggio: 'Žabljak-Podgorica circa 3 ore' },
+        { da: 'Šćepan Polje', a: 'Podgorica (via Plužine e Nikšić)', km: 140, minuti: 195 },
       ],
       luoghi: [
         { nome: 'Ponte di Đurđevića Tara', indirizzo: 'Strada Žabljak-Pljevlja/Mojkovac', biglietto: 'Ponte gratuito; zipline indicativamente 20-30 €', gps: [43.1504, 19.2952], fonti: ['coord'] },
@@ -230,8 +231,8 @@ export const guidaMontenegroItinerario: Guida = {
         { nome: 'Monastero di Morača', indirizzo: 'Strada principale Kolašin-Podgorica', biglietto: 'Ingresso libero', gps: [42.7681, 19.3917], nota: 'Abiti coprenti.', fonti: ['coord'] },
       ],
       mangiare: [],
-      dormire: 'Podgorica, hotel di città per l\'ultima notte; o la costa per chi vola da Tivat.',
-      nota: "Ponte, rafting e Morača nello stesso giorno sono tanti: il rafting occupa quasi tutta la giornata e Šćepan Polje è dalla parte opposta rispetto al ponte. Chi vuole tutto può vedere il ponte la sera dell'ottavo giorno. Il valico di Šćepan Polje porta in Bosnia (Foča, Sarajevo).",
+      dormire: 'Podgorica, hotel di città per l\'ultima notte; o la costa per chi vola da Tivat. Con un giorno in più, la notte in mezzo a Žabljak o in un campo di rafting con bungalow vicino a Šćepan Polje.',
+      nota: "Ponte, rafting e Morača nello stesso giorno sono troppo. In un giorno solo: ponte la mattina, poi Morača e Podgorica, senza rafting (circa 110 km dal ponte, tre ore di guida). Oppure rafting la mattina e Podgorica via Plužine e Nikšić (circa 140 km, almeno tre ore e mezza), senza la Morača. Con un giorno in più: ponte e rafting il primo giorno, con notte a Žabljak o in un campo di rafting, Morača e Podgorica il secondo. Il valico di Šćepan Polje porta in Bosnia (Foča, Sarajevo).",
       costiNoti: ['Rafting: 50-80 € con pranzo (indicativo)', 'Zipline: 20-30 € (indicativo)', 'Autostrada Smokovac-Mateševo: circa 3,50 € l\'auto (indicativo)'],
     },
     {

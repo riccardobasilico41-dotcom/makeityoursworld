@@ -18,7 +18,7 @@ export const destinazioniNewYork: Destinazione[] = [
       "Dinner and a show at Ellen's Stardust Diner, with singing waitstaff",
     ],
     doveDormire:
-      "I stayed at the Paramount Hotel (now \"Paramount Times Square – A Generator Hotel\"), 235 W 46th St, right in the Theater District. Its strength is the location, with \"location\" scores on Booking.com among the highest in the area (9-9.3/10). The rooms, though, are small, sometimes tiny even by New York standards, and the soundproofing isn't great; the lobby and common areas, on the other hand, are a plus, with a lively atmosphere and friendly staff. Overall score 6.6-7.1/10.\n\nAlternatives in Midtown and the Theater District. Budget: Row NYC (700 8th Ave), Pod Times Square (400 W 42nd St, \"pod hotel\" formula) · mid-range (the Paramount falls here, toward the low end of the range because of the reduced room sizes): Novotel New York Times Square (226 W 52nd St), DoubleTree by Hilton New York Times Square West (350 W 40th St) · luxury without excess: citizenM New York Times Square (218 W 50th St), Moxy NYC Times Square (485 7th Ave, a very popular rooftop bar).",
+      "I stayed at the Paramount Hotel (now \"Paramount Times Square – A Generator Hotel\"), 235 W 46th St, right in the Theater District. Its strength is the location, with \"location\" scores on Booking.com among the highest in the area (9-9.3/10). The rooms, though, are small, sometimes tiny even by New York standards, and the soundproofing isn't great; the lobby and common areas, on the other hand, are a plus, with a lively atmosphere and friendly staff. Overall score 6.6-7.1/10. For me it was fine: super central, a really beautiful lobby, simple rooms and good value for money.\n\nAlternatives in Midtown and the Theater District. Budget: Row NYC (700 8th Ave), Pod Times Square (400 W 42nd St, \"pod hotel\" formula) · mid-range (the Paramount falls here, toward the low end of the range because of the reduced room sizes): Novotel New York Times Square (226 W 52nd St), DoubleTree by Hilton New York Times Square West (350 W 40th St) · luxury without excess: citizenM New York Times Square (218 W 50th St), Moxy NYC Times Square (485 7th Ave, a very popular rooftop bar).",
     doveMangiare: "Shake Shack, Kesté Pizza (Neapolitan), Ellen's Stardust Diner; breakfast at Junior's for the cheesecake.",
     usciteSerali: 'Magic Hour Bar; 230 Rooftop (view of the Flatiron, Chrysler and Empire State buildings, free entry, cocktails $9-15).',
     comeArrivare: "International flight to New York (JFK, Newark or LaGuardia). From JFK to Midtown the yellow cab has a flat fare of about 70 $, plus tolls, surcharges and tip, and takes 45-75 minutes depending on traffic; otherwise Uber or Lyft. The cheapest option is the AirTrain to Jamaica (about 8.75 $) and then the subway (3 $, pay with a contactless card at the turnstiles) or the LIRR train to Penn Station, awkward with luggage. From Newark the NJ Transit train reaches Penn Station, on 34th Street.",
@@ -215,7 +215,7 @@ export const destinazioniNewYork: Destinazione[] = [
       {
         nome: "Theater District",
         perChi: "Those who want theatres and evening life on foot",
-        testo: "I slept here, at the Paramount: the location is very handy but the rooms are very small and there is noise. It saves travel time.",
+        testo: "I slept here, at the Paramount: the location is very handy and the lobby really beautiful, the rooms are small and simple and there is noise. For what it costs, it's worth it. It saves travel time.",
         fascia: "€220-400",
       },
       {
@@ -505,7 +505,7 @@ export const destinazioniNewYork: Destinazione[] = [
         nome: "Yankee Stadium, in the Bronx",
         distanza: "about 15-20 minutes by subway from Harlem",
         come: "4, B or D subway to 161 St-Yankee Stadium.",
-        testo: "The Yankees' stadium: between April and September a baseball game, with hot dogs and the seventh-inning stretch, makes for a very American evening. Buy tickets a few days ahead, especially for night games.",
+        testo: "The Yankees' stadium: between April and September a baseball game, with hot dogs and the seventh-inning stretch, makes for a very American evening. Buy tickets a few days ahead, especially for night games. We saw the Yankees and left halfway: without knowing the rules we got bored, our fault.",
       },
     ],
     faq: [

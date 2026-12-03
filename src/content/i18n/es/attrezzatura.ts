@@ -124,7 +124,7 @@ export const listeAttrezzatura: ListaAttrezzatura[] = [
         ],
       },
     ],
-    viaggi: ["islanda-2024"],
+    viaggi: ["islanda-2023"],
   },
   {
     slug: "inverno-artico",

@@ -42,8 +42,8 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 1 — Arrivo a Sofia e trasferimento a Bansko',
       tratta: 'Sofia → Bansko (circa 170 km, 2-2h30 di guida)',
-      pernottamento: 'hotel a pochi minuti dalla stazione della gondola (nome non annotato)',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'hotel a pochi minuti dalla stazione della gondola (nome non ricordato)',
+      statoPernottamento: 'provato',
       intensita: 'leggero',
       destinazioneSlug: 'bansko',
       immagine: '/images/viaggi/bulgaria-bansko-rila/giorno-1-bansko-arrivo.jpg',
@@ -52,8 +52,8 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 2-4 — Sci sulle piste di Bansko',
       tratta: 'Tre giorni pieni sulle piste di Bansko Ski Zone',
-      pernottamento: 'hotel a pochi minuti dalla stazione della gondola (nome non annotato)',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'hotel a pochi minuti dalla stazione della gondola (nome non ricordato)',
+      statoPernottamento: 'provato',
       intensita: 'medio',
       costiNoti: 'Skipass giornaliero adulti 45 € (2026/27); nel viaggio era sui 35-40 €',
       destinazioneSlug: 'bansko',
@@ -62,9 +62,9 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
     },
     {
       titoloGiorno: 'Giorno 5 — Escursione al Monastero di Rila',
-      tratta: 'Bansko → Monastero di Rila → verso Sofia',
-      pernottamento: 'notte verso Sofia prima del volo (struttura non annotata)',
-      statoPernottamento: 'da-confermare',
+      tratta: 'Bansko → Monastero di Rila → Sofia',
+      pernottamento: 'una notte in centro a Sofia (nome dell\'hotel non ricordato)',
+      statoPernottamento: 'provato',
       intensita: 'medio',
       costiNoti: 'Museo di Storia Ecclesiastica 5 € (2026)',
       destinazioneSlug: 'monastero-rila',
@@ -73,7 +73,7 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
     },
     {
       titoloGiorno: 'Giorno 6 — Rientro',
-      tratta: 'Verso Sofia → rientro',
+      tratta: 'Sofia → aeroporto → rientro',
       pernottamento: 'nessun pernottamento (giorno di partenza)',
       statoPernottamento: 'provato',
       intensita: 'leggero',

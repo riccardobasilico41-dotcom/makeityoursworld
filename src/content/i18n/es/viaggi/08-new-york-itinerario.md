@@ -1,7 +1,7 @@
 # Nueva York: rascacielos, barrios y un partido cada uno entre béisbol y baloncesto
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** 7-12 de septiembre
+**Periodo del viaggio:** 7-12 de septiembre de 2024
 **Durata:** 6 días, 5 noches
 **Compagni di viaggio:** con amigos, organización flexible, gastos gestionados sobre la marcha
 **Categoria:** Nord America · USA · New York · città · sport
@@ -10,6 +10,8 @@
 
 ## Apertura personale
 Nueva York se vive a paso ligero, y en seis días la recorrí a pie a razón de 15-20 kilómetros diarios, llegando por la noche molido pero con la cabeza llena de skylines distintos: desde Times Square iluminada la primera noche hasta el atardecer en el Top of the Rock, que los propios neoyorquinos prefieren al Empire State como mirador. Es un ritmo que deja poco respiro, pero también la única manera de meter en pocos días una ciudad que merecería mucho más tiempo.
+
+No era la primera vez: ya había estado de pequeño, en Navidad, y luego en agosto unos años antes. Este viaje es de septiembre de 2024, y justo después siguió en [Florida](/viaggi/florida-road-trip).
 
 ## Scheda pratica
 - **Documentos:** ESTA obligatorio (autorización electrónica de viaje, https://esta.cbp.dhs.gov/) para los ciudadanos de la UE con pasaporte electrónico o biométrico, para estancias turísticas de hasta 90 días. Quien haya estado en Cuba, Corea del Norte, Siria o Irán no puede usar el ESTA y debe solicitar un visado propiamente dicho.
@@ -73,7 +75,7 @@ Para el aeropuerto conviene salir con mucho margen: por la tarde el tráfico hac
 
 ## Deporte en directo: un partido de béisbol y uno de baloncesto
 En septiembre se pueden combinar dos deportes distintos en el mismo viaje:
-- **Béisbol**: en septiembre se vive la carrera hacia los playoffs de la MLB, con partidos cargados de tensión. En esta época juegan con regularidad en casa tanto los **New York Yankees** (Yankee Stadium, en el Bronx, con la línea 4 del metro) como los **New York Mets** (Citi Field, en Queens, línea 7). Es una experiencia muy americana: perritos calientes, cerveza, el seventh inning stretch (la pausa cantada a mitad del partido) y un ambiente de estadio distinto del europeo.
+- **Béisbol**: en septiembre se vive la carrera hacia los playoffs de la MLB, con partidos cargados de tensión. En esta época juegan con regularidad en casa tanto los **New York Yankees** (Yankee Stadium, en el Bronx, con la línea 4 del metro) como los **New York Mets** (Citi Field, en Queens, línea 7). Es una experiencia muy americana: perritos calientes, cerveza, el seventh inning stretch (la pausa cantada a mitad del partido) y un ambiente de estadio distinto del europeo. *Mi recuerdo: nosotros vimos a los Yankees en el Yankee Stadium. Nos fuimos a mitad de partido: no conocíamos las reglas y nos pareció aburrido. Culpa nuestra, no del béisbol.*
 - **Baloncesto**: la temporada de la NBA (Knicks y Nets) empieza solo en octubre, así que en septiembre, para ver baloncesto en directo, quedan las **New York Liberty**, el equipo de la WNBA de Nueva York, que juega en el **Barclays Center** de Brooklyn (el mismo pabellón que los Nets). Septiembre es la época de los playoffs de la WNBA. Las Liberty, campeonas de la WNBA en 2024, regalan un ambiente eléctrico, con entradas normalmente más baratas que las de un partido de la NBA y un público muy participativo. Una excelente alternativa (o añadido) si no se quiere esperar a la temporada de la NBA.
 
 ## Qué ver / qué hacer — los momentos estelares
@@ -87,6 +89,8 @@ En septiembre se pueden combinar dos deportes distintos en el mismo viaje:
 
 ## Dove abbiamo dormito
 Dormí en el **Paramount Hotel** (hoy oficialmente «Paramount Times Square – A Generator Hotel»), 235 W 46th St, Nueva York, en pleno Theater District, a dos pasos de Times Square.
+
+*Mi opinión: bien. Está súper céntrico, el vestíbulo es muy bonito, las habitaciones son sencillas; por lo que cuesta, para mí la relación calidad-precio es buena.*
 
 **Qué dicen las reseñas:** el punto fuerte es la ubicación, con puntuaciones de «location» en Booking.com entre las más altas de la zona (en torno a 9-9,3 sobre 10). Las habitaciones, sin embargo, son pequeñas, a veces minúsculas incluso para los estándares neoyorquinos (las tarifas base «Broadway Petite» parten de unos 13 m² con cama individual), con poco espacio para el equipaje y un aislamiento acústico no excepcional. El vestíbulo y las zonas comunes son un plus: ambiente animado, música, bar acogedor y personal descrito a menudo como cordial y servicial. La puntuación global oscila entre 6,6 y 7,1 sobre 10 según la época. Es un buen compromiso para quien quiere dormir en pleno Theater District sin gastar una fortuna, menos para quien busca espacio en la habitación.
 
@@ -123,7 +127,7 @@ Dormí en el **Paramount Hotel** (hoy oficialmente «Paramount Times Square – 
 - **Partidos**: reservar las entradas (Yankees/Mets o New York Liberty) con algunos días de antelación, sobre todo para los partidos nocturnos más demandados.
 
 ## Chiusura personale
-De Nueva York me llevo a casa sobre todo los contrastes entre un barrio y otro: el domingo por la mañana en Harlem entre misa gospel y Apollo Theater, el puente de Manhattan visto desde DUMBO, un partido de las New York Liberty en el Barclays Center vivido con un ambiente eléctrico. El consejo más útil que me di a mí mismo, a mitad de viaje, fue dejar de perseguir la lista completa: el programa era deliberadamente más cargado de lo que se podía hacer en seis días, y está bien así. Significa que hay una razón para volver.
+De Nueva York me llevo a casa sobre todo los contrastes entre un barrio y otro: el domingo por la mañana en Harlem entre misa gospel y Apollo Theater, el puente de Manhattan visto desde DUMBO, un partido de las New York Liberty en el Barclays Center vivido con un ambiente eléctrico. El consejo más útil que me di a mí mismo, a mitad de viaje, fue dejar de perseguir la lista completa: el programa era deliberadamente más cargado de lo que se podía hacer en seis días, y está bien así. Significa que hay una razón para volver. Y, la próxima vez, para aprender las reglas del béisbol antes de entrar al estadio.
 
 ## Tag
 `#newyork` `#usa` `#broadway` `#baseball` `#basket` `#wnba` `#brooklyn`

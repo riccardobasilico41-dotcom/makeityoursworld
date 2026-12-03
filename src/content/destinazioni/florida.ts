@@ -566,7 +566,7 @@ export const destinazioniFlorida: Destinazione[] = [
       'Passeggiata serale su 5th Ave a Naples',
     ],
     doveDormire:
-      'Anche di questa tappa il nome dell\'hotel non me lo sono segnato.\n\nAlternative. Economiche: Naples Garden Inn, Extended Stay America Naples · fascia media: Hampton Inn & Suites Naples South, AC Hotel by Marriott Naples 5th Avenue · lusso: The Ritz-Carlton Naples, Naples Grande Beach Resort.',
+      'Ho dormito all\'Hilton Naples, al 5111 Tamiami Trail North.\n\nAlternative. Economiche: Naples Garden Inn, Extended Stay America Naples · fascia media: Hampton Inn & Suites Naples South, AC Hotel by Marriott Naples 5th Avenue · lusso: The Ritz-Carlton Naples, Naples Grande Beach Resort.',
     doveMangiare: 'Alberto\'s on 5th (ottima pasta), Taqueria San Julian, Michelbob\'s Ribs and Steaks a Naples.',
     comeArrivare: "Da Miami si prende la Tamiami Trail (US-41) verso ovest: Shark Valley è circa 25 miglia dopo la città, poi la strada attraversa Big Cypress fino a Naples, circa 80 miglia e un'ora e mezza dalle Everglades. L'ingresso principale del parco, con l'Ernest F. Coe Visitor Center e l'Anhinga Trail, è invece a sud, oltre Homestead. Non ci sono mezzi pubblici per il parco: serve l'auto a noleggio. Chi arriva in aereo può atterrare a Miami (MIA) oppure al Southwest Florida International di Fort Myers (RSW), il più comodo per Naples.",
     comeSpostarsi: 'Auto a noleggio; airboat per il tour delle paludi.',
@@ -813,7 +813,7 @@ export const destinazioniFlorida: Destinazione[] = [
     giorniConsigliati: '2-3 giorni',
     visitataPersonalmente: true,
     miaEsperienza:
-      "A Orlando ho dormito due notti in una villa privata in affitto con piscina, durante il road trip in Florida con amici: un giorno al parco a tema e poi via verso il Kennedy Space Center.",
+      "A Orlando ho dormito due notti in una villa privata in affitto con piscina, durante il road trip in Florida con amici: un giorno a Universal e poi via verso il Kennedy Space Center. I parchi sono fighissimi, ma cari e incasinati: meritano se ti piacciono i parchi.",
     introduzione: 'La capitale dei parchi a tema della Florida: Universal Studios o Disney World, da scegliere per la giornata più intensa del viaggio.',
     percheAndarci: 'Per i parchi a tema più famosi al mondo, in una giornata che va organizzata bene ma ripaga con attrazioni che altrove non ci sono.',
     cosaVedere: ['I quattro parchi di Disney World', 'I due parchi di Universal Studios', 'Lake Eola nel centro città'],
@@ -1119,7 +1119,7 @@ export const destinazioniFlorida: Destinazione[] = [
     costi: "Kennedy Space Center 57 $ nel viaggio, oggi 77 $ per gli adulti, circa 66 €, e 67 $ per i bambini, circa 58 €, più 15 $ di parcheggio, circa 13 € (2026); Black Point Wildlife Drive 10 $ per auto, circa 9 €; Canaveral National Seashore 25 $ per auto, circa 21 €. Budget basso circa 120-170 € al giorno a persona (motel a Titusville, biglietto del Kennedy, pranzo veloce); medio 200-300 € (hotel a Cocoa Beach, Kennedy e cena sul mare); alto da 400 € in su (resort sull'oceano, esperienze extra al Kennedy, ristoranti sul pontile).",
     erroriDaEvitare: ['Usare la Florida Turnpike con l\'auto a noleggio senza sapere come il noleggiatore addebita il pedaggio elettronico'],
     miaEsperienza:
-      'La ricostruzione della sala di controllo che lancia il Saturn V, e subito dopo il razzo vero in tutta la sua enormità: è uno dei momenti più impressionanti del viaggio in Florida.',
+      'La ricostruzione della sala di controllo che lancia il Saturn V, e subito dopo il razzo vero in tutta la sua enormità: è uno dei momenti più impressionanti del viaggio in Florida. Quel giorno non c\'erano lanci, ma è stato bellissimo lo stesso, simulatore dello Shuttle Launch Experience compreso.',
     luoghi: [
       {
         nome: "Kennedy Space Center Visitor Complex",

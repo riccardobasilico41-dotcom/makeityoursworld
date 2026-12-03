@@ -19,7 +19,7 @@ export const esperienzeMessico: Esperienza[] = [
     cosaPortare: 'costume, crema solare biodegradabile (obbligatoria in molte aree marine protette), maschera propria se si preferisce non usare quella a noleggio',
     perChiEAdatta: 'chiunque sappia stare in acqua con maschera e boccaglio; nessuna esperienza di immersione richiesta',
     miaEsperienza:
-      'È la cosa da non perdere della vacanza. Costa parecchio, ma vale ogni peso speso: se dovessi consigliare una sola attività di tutto l\'itinerario sarebbe questa, ed è anche il modo migliore di chiudere il viaggio.',
+      'È la cosa da non perdere della vacanza. Costa parecchio, ma vale ogni peso speso: se dovessi consigliare una sola attività di tutto l\'itinerario sarebbe questa, ed è anche il modo migliore di chiudere il viaggio. Ne abbiamo visti un paio. In Messico sono stato più volte, d\'estate e d\'inverno: lo squalo balena va cercato nella sua stagione, da metà maggio a metà settembre.',
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['messico-beach-life'],
@@ -177,7 +177,7 @@ export const esperienzeMessico: Esperienza[] = [
     comePrenotare: 'nel mio viaggio l\'abbiamo organizzato sul posto',
     cosaPortare: 'costume, maschera e boccaglio (spesso forniti), crema solare biodegradabile',
     perChiEAdatta: 'chiunque sappia stare in acqua con maschera e boccaglio',
-    miaEsperienza: 'Molto bello, è piaciuto a tutti: uno dei momenti migliori della giornata più piena del viaggio, insieme a Bacalar e al secondo Temazcal.',
+    miaEsperienza: 'Molto bello, è piaciuto a tutti: uno dei momenti migliori della giornata più piena del viaggio, insieme a Bacalar e al secondo Temazcal. Di tartarughe ne abbiamo viste cinque o sei, vicino alla spiaggia.',
     giudizio: 'la-rifarei',
     alternative: [],
     tripSlugs: ['messico-beach-life'],

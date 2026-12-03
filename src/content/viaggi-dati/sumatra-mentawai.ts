@@ -42,7 +42,7 @@ export const sumatraMentawaiMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'con Mentawai Tribe, operatore di Padang con guide mentawai di Siberut, per il soggiorno in giungla',
+    conChiSonoPartito: 'ad agosto 2025, con Mentawai Tribe, operatore di Padang con guide mentawai di Siberut, per il soggiorno in giungla',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: undefined,

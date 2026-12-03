@@ -20,7 +20,7 @@ export const guidaFlorida: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Ho girato la Florida con amici in dieci giorni e quasi 1.800 km, con un\'auto Sixt presa il secondo giorno e riconsegnata a Miami. Il giro è un anello: giù fino a Key West, su attraverso le Everglades fino a Naples, la costa del Golfo, Orlando, lo Space Center e di nuovo Miami Beach.',
+    'Ho girato la Florida con amici a settembre 2024, subito dopo New York, in dieci giorni e quasi 1.800 km, con un\'auto Sixt presa il secondo giorno e riconsegnata a Miami. Il giro è un anello: giù fino a Key West, su attraverso le Everglades fino a Naples, la costa del Golfo, Orlando, lo Space Center e di nuovo Miami Beach.',
     'Qui ci sono le tratte con i chilometri, gli indirizzi, gli orari e i biglietti dei posti, i pedaggi spiegati bene e i numeri da avere in tasca. Alcune cifre del racconto sul sito sono cambiate: qui trovi quelle aggiornate.',
     'Ho ricontrollato tutto a novembre 2026. Dal 2026 i parchi nazionali fanno pagare 100 $ in più ai visitatori stranieri: è la novità che pesa di più sul budget.',
   ],
@@ -126,7 +126,7 @@ export const guidaFlorida: Guida = {
         { nome: 'Alberto\'s on 5th', cosa: 'Pasta buona, pizza meno', stato: 'usato', avviso: 'Contatti non verificati.', fonti: [] },
         { nome: 'Taqueria San Julian', cosa: 'Messicano economico', stato: 'usato', avviso: 'Contatti non verificati.', fonti: [] },
       ],
-      dormire: 'Hotel a Naples (nome non annotato).',
+      dormire: 'Hilton Naples, 5111 Tamiami Trail North, Naples.',
       nota: 'Repellente, crema, pantaloni lunghi e giacca antipioggia: nelle Everglades servono tutti e quattro.',
     },
     {
@@ -152,7 +152,7 @@ export const guidaFlorida: Guida = {
       titolo: 'Orlando, parco a tema',
       paginaSito: '/destinazioni/florida/orlando',
       racconto:
-        'La giornata più intensa: arrivare un\'ora prima dell\'apertura, restare fino allo show della sera, zaino piccolo e app del parco per le code. Noi abbiamo scelto Universal: con il biglietto per due parchi c\'è anche l\'Hogwarts Express.',
+        'La giornata più intensa: arrivare un\'ora prima dell\'apertura, restare fino allo show della sera, zaino piccolo e app del parco per le code. Noi abbiamo scelto Universal: con il biglietto per due parchi c\'è anche l\'Hogwarts Express. Fighissimi, ma cari e incasinati: merita se ti piacciono i parchi.',
       tratte: [],
       senzaStrada: 'Dalla zona di Kissimmee a Universal o Disney sono 20-30 minuti d\'auto. Il parcheggio si paga: valuta la navetta se l\'alloggio la offre.',
       luoghi: [
@@ -167,7 +167,7 @@ export const guidaFlorida: Guida = {
       titolo: 'Kennedy Space Center e ritorno a Miami',
       paginaSito: '/destinazioni/florida/cape-canaveral',
       racconto:
-        'Check-out all\'alba e un\'ora di strada fino a Cape Canaveral. Lo Space Center chiede almeno mezza giornata: Rocket Garden, il Saturn V con la sala di controllo, lo shuttle Atlantis, l\'incontro con un astronauta. Poi più di tre ore sulla Turnpike fino a Miami Beach.',
+        'Check-out all\'alba e un\'ora di strada fino a Cape Canaveral. Lo Space Center chiede almeno mezza giornata: Rocket Garden, il Saturn V con la sala di controllo, lo shuttle Atlantis, l\'incontro con un astronauta. Noi lanci non ne abbiamo visti, ma è stato bellissimo lo stesso, e nell\'edificio dell\'Atlantis abbiamo fatto il simulatore, lo Shuttle Launch Experience. Poi più di tre ore sulla Turnpike fino a Miami Beach.',
       tratte: [
         { da: 'Orlando', a: 'Kennedy Space Center', km: 75, minuti: 68 },
         { da: 'Kennedy Space Center', a: 'Miami Beach (Turnpike)', km: 347, minuti: 257, nelMioViaggio: 'circa 3 ore e un quarto' },
@@ -373,6 +373,7 @@ export const guidaFlorida: Guida = {
     { titolo: 'Airboat nelle Everglades', path: '/esperienze/florida/everglades-airboat' },
     { titolo: 'Kennedy Space Center', path: '/esperienze/florida/kennedy-space-center' },
     { titolo: 'La casa di Hemingway', path: '/esperienze/florida/hemingway-home' },
+    { titolo: 'Prima della Florida: New York in 6 giorni', path: '/viaggi/new-york-itinerario' },
   ],
   consultate: 'Consultate il 2 novembre 2026. Prezzi e orari cambiano: prima di pagare, guarda sempre la fonte ufficiale.',
   nonVerificato: [
@@ -382,7 +383,7 @@ export const guidaFlorida: Guida = {
     'Tariffa della commissione pedaggi Sixt in Florida e telefono di Sixt MIA',
     'Prezzo ufficiale dell\'airboat senza pass e delle bici a Shark Valley',
     'Parcheggio di Universal (25 o 26 $)',
-    'Nomi degli hotel di Key West, Marathon e Naples e della villa di Orlando: non annotati nei miei documenti',
+    'Nomi degli hotel di Key West e Marathon e della villa di Orlando: non annotati nei miei documenti e non li ricordo',
   ],
   fonti: [
     { id: 'esta', titolo: 'CBP, ESTA', url: 'https://esta.cbp.dhs.gov/' },

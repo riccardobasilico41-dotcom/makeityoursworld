@@ -39,7 +39,7 @@ If there is time, you can also see the **Romanian Athenaeum**, a neoclassical co
 
 In the evening there was the welcome meeting at the hotel, then the **walking tour** with a local guide. Alternatively there are the free walking tours by GuruWalk or Freetour.com, or a personalized guide like Catalina or Stefania, about €100 for a 2.5-3 hour tour.
 
-The **welcome dinner** (included) was at **Caru' cu Bere**, in the historic Lipscani district, a traditional restaurant where you taste a bit of all Romanian cuisine: excellent soups and pork knuckle. For me it was nice, tasty and atmospheric. During the evening, at regular intervals, there are folk shows with dancers in traditional costumes. The budget is €25-30/pax and covers a main dish (sarmale, mici or chicken, always with polenta, sauerkraut and potatoes), an alcoholic drink and a dessert: papanași, fritters with cream and berries, to be shared between two or three people, given the enormous portions. After dinner Lipscani is full of bars and clubs with music until late.
+The **welcome dinner** (included) was at **Caru' cu Bere**, in the historic Lipscani district, a traditional restaurant where you taste a bit of all Romanian cuisine: excellent soups and pork knuckle. For me it was really good, and a lovely place too. During the evening, at regular intervals, there are folk shows with dancers in traditional costumes. The budget is €25-30/pax and covers a main dish (sarmale, mici or chicken, always with polenta, sauerkraut and potatoes), an alcoholic drink and a dessert: papanași, fritters with cream and berries, to be shared between two or three people, given the enormous portions. After dinner Lipscani is full of bars and clubs with music until late.
 
 *Practical note: it's best to withdraw cash as soon as you land and book taxis from the touch screens in the arrivals terminal (the airport-center fare should not exceed 60 LEI). Reliable companies: Cobălcescu and Cris Taxi.*
 
@@ -82,7 +82,7 @@ In the early afternoon, 1h30 by car to reach the **Transfăgărășan**, often d
 
 When the road is open you continue south: **another 3h45 by car to Bucharest**, leaving Lake Bâlea in the early afternoon to keep to the schedule. It's the stretch where you are most likely to see **bears** along the roadway: photos and videos yes, food and getting out of the car no. Getting out of the car when bears are around is forbidden, and in any case common sense is enough: they're wild animals and potentially dangerous. The ones we saw were fairly close, but not on the road, and you could see them clearly with the naked eye. I did the Transfăgărășan both ways, by car along the famous road and by cable car. You can make a photo stop at the **Vidraru Dam**, a large concrete reservoir among the mountains.
 
-In the evening we returned the car to Avis (Gran Hotel Bucuresti). For the **farewell dinner** (not included) there is **Hanu' lui Manuc**, in the Lipscani district: the idea is similar to Caru' cu Bere, prices are higher but the food is excellent, and you need to book. The other option is **Excalibur**, a medieval-style place: nice, but a bit overrated. For those who still have energy there is an organized **pub crawl** (€16/pax, 4 shots in 4 different pubs plus club entry), or the venues of the district: **Freddo**, **St. Patrick** and the lovely open-air garden of **Grădina Dorobanți**.
+In the evening we returned the car to Avis (Gran Hotel Bucuresti). For the **farewell dinner** (not included) there is **Hanu' lui Manuc**, in the Lipscani district: the idea is similar to Caru' cu Bere, prices are higher but the food is excellent, and you need to book. The other option is **Excalibur**, a medieval-style place: we had been there on the night we arrived, fun, but I couldn't tell you much more. For those who still have energy there is an organized **pub crawl** (€16/pax, 4 shots in 4 different pubs plus club entry), or the venues of the district: **Freddo**, **St. Patrick** and the lovely open-air garden of **Grădina Dorobanți**.
 
 **In practice:** Brukenthal Museum closed on Mondays and Tuesdays, the palace open 10am to 6pm on the other days · Transfăgărășan open in summer and autumn until the first snow, with no fixed dates: check its status before you go · Sibiu-Lake Bâlea about an hour and a half, then about 3 hours 45 to Bucharest · feeding the bears is forbidden: stay in the car with the windows closed.
 
@@ -90,6 +90,8 @@ In the evening we returned the car to Avis (Gran Hotel Bucuresti). For the **far
 The last day depends on the flight time: half a day (or the whole day) at **Therme București**. It's a huge spa park divided into three areas (water games, relaxation, restaurants/bars); you pay for everything with a wristband and settle up on the way out. In 2024 a full day cost about €35; today the Galaxy area costs 141-151 lei for the day (about €26-28), The Palm and Elysium more. The spa is right next to the airport, so you can leave calmly even just 2 hours before the flight. The complex is in Balotești, a few minutes' drive from Otopeni, and is reached by taxi or car; you enter with a wristband that opens the lockers and records what you spend.
 
 The areas are designed for different visitors: the one with water slides and wave pools is for families, while the relaxation areas, with palms, saunas and warm pools, have age limits and are quieter. If you don't want the spa, you can spend the morning in town, along Calea Victoriei, in Cișmigiu park and over a last breakfast in the center, and go straight to the airport. *Leave the big luggage at the hotel or in the car and take to the spa only a bag with swimsuit, flip-flops and towel, unless you rent one.*
+
+*My memory: we did go to the Therme. Nice, but this kind of spa doesn't really do it for me: too many people for my standards. I prefer onsen.*
 
 **In practice:** Therme București about 10-15 minutes from Otopeni airport · prices vary by day, time slot and areas chosen, lower on weekdays after 4 pm: check therme.ro · your own flip-flops and towel or rentals · leave at least 2 hours before the flight.
 
@@ -118,7 +120,7 @@ For the last night I slept near the Palace of the Parliament, in a 4-star comple
 *Alternatives in the area:* budget: Hotel Parliament, Volo Hotel Bucharest · mid-range: Filitti Boutique Hotel (Continental Forum is already in this range) · luxury (affordable): Radisson Blu Hotel Bucharest, JW Marriott Bucharest Grand Hotel
 
 ## Dove abbiamo mangiato
-- **Bucharest:** Caru' cu Bere (welcome dinner), Hanu' lui Manuc / Excalibur (farewell dinner)
+- **Bucharest:** Caru' cu Bere (welcome dinner), Excalibur (the night we arrived), Hanu' lui Manuc (the alternative for the farewell dinner)
 - **Brașov:** Sergiana, Casa Românească
 - **Sighișoara:** Gasthaus Altepost, Vlad Dracul Restaurant
 - **Sibiu:** Crama Sibiul Vechi, La Dobrun, Crama Ileana

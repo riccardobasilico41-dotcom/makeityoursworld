@@ -19,7 +19,7 @@ export const guidaMarocco: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Ho fatto questo giro a inizio maggio con un gruppo di amici: nove giorni e otto notti in van privato, con Mustafa come guida dal primo all\'ultimo giorno. Si parte da Marrakech, si passa l\'Atlante fino a Telouet e Aït Benhaddou, si dorme una notte nel deserto a Erg Chebbi e si risale lungo la valle del Draa fino ad Agadir, Taghazout ed Essaouira.',
+    'Ho fatto questo giro dal 3 all\'11 maggio 2024 con un gruppo di amici: nove giorni e otto notti in van privato, con Mustafa come guida dal primo all\'ultimo giorno. Si parte da Marrakech, si passa l\'Atlante fino a Telouet e Aït Benhaddou, si dorme una notte nel deserto a Erg Chebbi e si risale lungo la valle del Draa fino ad Agadir, Taghazout ed Essaouira.',
     'Sul sito c\'è il racconto. Qui ci sono i chilometri di ogni tratta, gli indirizzi e i prezzi dei posti che abbiamo visto, i contatti dei locali dove abbiamo mangiato e dormito, con quanto è affidabile ogni numero, e tutta la parte pratica: documenti, soldi, emergenze, ambasciata, frasario in darija.',
     'Ho ricontrollato i dati a novembre 2026. Per molti monumenti del Marocco non esiste un tariffario ufficiale online e le fonti non vanno d\'accordo: in quei casi scrivo il prezzo che ho pagato io e ti dico di controllare sul posto.',
   ],
@@ -150,7 +150,7 @@ export const guidaMarocco: Guida = {
       titolo: 'Alba nel deserto, poi la valle del Draa',
       paginaSito: '/destinazioni/marocco/agdz',
       racconto:
-        'Sveglia prima dell\'alba per un altro giro in cammello (incluso), colazione e quad nel deserto a 350 MAD a testa. In tarda mattinata quattro ore di strada fino ad Agdz e alla Kasbah Trane, con un po\' di piscina. La sera la Kasbah di Tamnougalt e cena in hotel.',
+        'Sveglia prima dell\'alba per un altro giro in cammello (incluso), colazione e quad nel deserto a 350 MAD a testa. In tarda mattinata quattro ore di strada fino ad Agdz e alla Kasbah Trane, che era bella, con un po\' di piscina. La sera la Kasbah di Tamnougalt e cena in hotel.',
       tratte: [
         { da: 'Merzouga', a: 'Agdz', km: 294, minuti: 337, nelMioViaggio: '300 km, circa 4 ore' },
         { da: 'Agdz', a: 'Kasbah di Tamnougalt', km: 7, minuti: 13 },
@@ -166,7 +166,7 @@ export const guidaMarocco: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Kasbah Trane, Agdz. Non ho trovato recensioni né contatti con questo nome esatto: chiedi il numero all\'agenzia.',
+      dormire: 'Kasbah Trane, Agdz: era bella. Non ho trovato recensioni né contatti con questo nome esatto: chiedi il numero all\'agenzia.',
       costiNoti: ['Quad a Merzouga: 350 MAD a persona', 'Kasbah di Tamnougalt: 20 MAD + 200 MAD di mancia alla guida'],
       nota: 'Chi ha la patente può noleggiare una moto al posto del quad: va prenotata qualche giorno prima, i mezzi sono pochi.',
     },
@@ -221,7 +221,7 @@ export const guidaMarocco: Guida = {
       titolo: 'Surf a Taghazout, sera a Essaouira',
       paginaSito: '/destinazioni/marocco/essaouira',
       racconto:
-        'Mezz\'ora di strada e due ore di surf a Taghazout con Chillout (250 MAD a testa, doccia 10 MAD). Pranzo in paese e due ore e mezza fino a Essaouira. Tour guidato della medina (incluso, mancia di 150-200 MAD in tutto), hammam da Kenza per un\'ora a 250 MAD e cena a scelta tra Triskala, La Table by Madada e Des Rêves.',
+        'Mezz\'ora di strada e due ore di surf a Taghazout con Chillout (250 MAD a testa, doccia 10 MAD). Pranzo in paese e due ore e mezza fino a Essaouira. Tour guidato della medina (incluso, mancia di 150-200 MAD in tutto), hammam da Kenza per un\'ora a 250 MAD e cena a scelta tra Triskala, La Table by Madada e Des Rêves. In acqua è andata male: non sono un surfista provetto, e non per mancanza di tentativi (Bali, Sri Lanka, Costa Rica e altrove; a Essaouira, in un\'altra occasione, con Comesurfing).',
       tratte: [
         { da: 'Agadir', a: 'Taghazout', km: 22, minuti: 21, nelMioViaggio: 'mezz\'ora' },
         { da: 'Taghazout', a: 'Essaouira', km: 153, minuti: 153, nelMioViaggio: '152 km, circa 2 ore e mezza' },

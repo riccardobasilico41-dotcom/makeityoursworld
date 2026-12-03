@@ -1,7 +1,7 @@
 # New York: Skyscrapers, Neighborhoods and One Game Each of Baseball and Basketball
 
 **Stato bozza:** 🟡 in progress
-**Periodo del viaggio:** September 7-12
+**Periodo del viaggio:** September 7-12, 2024
 **Durata:** 6 days, 5 nights
 **Compagni di viaggio:** with friends, flexible planning, expenses sorted out as we went
 **Categoria:** Nord America · USA · New York · città · sport
@@ -10,6 +10,8 @@
 
 ## Apertura personale
 New York moves at a brisk pace, and over six days I crossed it on foot, 9-12 miles (15-20 km) a day, getting back each evening worn out but with my head full of different skylines: from Times Square lit up on the first night to the sunset from Top of the Rock, which New Yorkers themselves prefer to the Empire State Building as a viewpoint. It's a rhythm that leaves little room to breathe, but it's also the only way to fit into a few days a city that deserves far more time.
+
+It wasn't my first time: I'd been as a kid, around Christmas, and then in August a few years earlier. This trip was in September 2024, and right after it the journey went on to [Florida](/viaggi/florida-road-trip).
 
 ## Scheda pratica
 - **Documents:** ESTA required (electronic travel authorization, https://esta.cbp.dhs.gov/) for EU citizens with an electronic or biometric passport, for tourist stays of up to 90 days. Anyone who has been to Cuba, North Korea, Syria or Iran can't use the ESTA and has to apply for a proper visa.
@@ -73,7 +75,7 @@ Leave for the airport with a wide margin: in the afternoon traffic towards JFK c
 
 ## Live sports: one baseball game and one basketball game
 In September you can combine two different sports in the same trip:
-- **Baseball**: in September the race to the MLB playoffs is in full swing, with tense games. During this period both the **New York Yankees** (Yankee Stadium, in the Bronx, on the 4 subway line) and the **New York Mets** (Citi Field, in Queens, on the 7 line) play regularly at home. It's a very American experience: hot dogs, beer, the seventh-inning stretch (the sing-along break midway through the game), a ballpark atmosphere unlike a European stadium.
+- **Baseball**: in September the race to the MLB playoffs is in full swing, with tense games. During this period both the **New York Yankees** (Yankee Stadium, in the Bronx, on the 4 subway line) and the **New York Mets** (Citi Field, in Queens, on the 7 line) play regularly at home. It's a very American experience: hot dogs, beer, the seventh-inning stretch (the sing-along break midway through the game), a ballpark atmosphere unlike a European stadium. *My memory: we saw the Yankees at Yankee Stadium. We left halfway through: we didn't know the rules and found it boring. Our fault, not baseball's.*
 - **Basketball**: the NBA season (Knicks and Nets) only starts in October, so in September the live basketball left is the **New York Liberty**, New York's WNBA team, who play at the **Barclays Center** in Brooklyn (the same arena as the Nets). September is WNBA playoff time. The Liberty, WNBA champions in 2024, deliver an electric atmosphere, with tickets usually cheaper than an NBA game and a very involved crowd. A great alternative (or addition) if you don't want to wait for the NBA season.
 
 ## What to see / what to do — the highlights
@@ -87,6 +89,8 @@ In September you can combine two different sports in the same trip:
 
 ## Dove abbiamo dormito
 I slept at the **Paramount Hotel** (now officially "Paramount Times Square – A Generator Hotel"), 235 W 46th St, New York, right in the Theater District, a couple of steps from Times Square.
+
+*My verdict: fine. It's super central, the lobby is really beautiful, the rooms are simple; for what it costs, I think it's good value for money.*
 
 **What the reviews say:** the strong point is the location, with "location" scores on Booking.com among the highest in the area (around 9-9.3 out of 10). The rooms, however, are small, sometimes tiny even by New York standards (the base "Broadway Petite" rates start at about 140 sq ft with a single bed), with little room for luggage and not-great soundproofing. The lobby and common areas are a plus: lively atmosphere, music, a welcoming bar, staff often described as friendly and helpful. The overall score ranges between 6.6 and 7.1 out of 10 depending on the period. It's a good compromise for anyone who wants to sleep in the heart of the Theater District without spending a fortune, less so for anyone looking for space in the room.
 
@@ -123,7 +127,7 @@ I slept at the **Paramount Hotel** (now officially "Paramount Times Square – A
 - **Games**: book tickets (Yankees/Mets or New York Liberty) a few days ahead, especially for the most in-demand evening games.
 
 ## Chiusura personale
-What I take home from New York is above all the contrasts between one neighborhood and the next: Sunday morning in Harlem between the gospel service and the Apollo Theater, the Manhattan Bridge seen from DUMBO, a New York Liberty game at the Barclays Center with an electric atmosphere. The most useful piece of advice I gave myself, halfway through the trip, was to stop chasing the whole list: the program was deliberately fuller than what was doable in six days, and that's fine. It means there's a reason to go back.
+What I take home from New York is above all the contrasts between one neighborhood and the next: Sunday morning in Harlem between the gospel service and the Apollo Theater, the Manhattan Bridge seen from DUMBO, a New York Liberty game at the Barclays Center with an electric atmosphere. The most useful piece of advice I gave myself, halfway through the trip, was to stop chasing the whole list: the program was deliberately fuller than what was doable in six days, and that's fine. It means there's a reason to go back. And, next time, to learn the rules of baseball before walking into the stadium.
 
 ## Tag
 `#newyork` `#usa` `#broadway` `#baseball` `#basket` `#wnba` `#brooklyn`

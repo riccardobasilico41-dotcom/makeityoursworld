@@ -87,7 +87,13 @@ The **Tara canyon** is up to 4,300 feet (1,300 meters) deep, among the deepest i
 
 In the afternoon we headed south through the **Morača canyon**, stopping at the 13th-century Morača monastery, to **Podgorica** or back to the coast for the last night, depending on the airport of the return flight.
 
-**In practice:** rafting on the classic stretch roughly €50-80 per person with lunch, book with reputable operators with life jackets and helmets · ziplines on the bridge €20-30 · Žabljak-Podgorica about 3 hours via Morača.
+Put all in one day, though, it's too much. Rafting starts near Šćepan Polje, almost two hours by road from Žabljak, and half a day on the river doesn't leave time to drive down the Morača without rushing. Better to choose.
+
+- **In a single day:** the Tara bridge in the morning, with the zipline if you like, then down the Morača canyon, with the monastery, to Podgorica by evening. No rafting. About 110 km (70 miles): two hours from the bridge to the monastery and one from the monastery to Podgorica.
+- **In a single day, with rafting:** rafting in the morning, then Podgorica via Plužine and Nikšić, skipping the Morača. About 140 km (87 miles) and at least three and a half hours of driving after the river: a long day.
+- **With an extra day:** the first day just the bridge and rafting, sleeping in Žabljak or at a rafting camp near Šćepan Polje; the second the Morača, the monastery and Podgorica. The trip becomes 11 days.
+
+**In practice:** rafting on the classic stretch roughly €50-80 per person with lunch, book with reputable operators with life jackets and helmets · ziplines on the bridge €20-30 · Žabljak-bridge about half an hour · Žabljak-Šćepan Polje almost 2 hours · Žabljak-Podgorica about 3 hours via Morača · Šćepan Polje-Podgorica at least 3½ hours via Nikšić · times without stops, mountain roads need slack.
 
 ### Day 10 — Podgorica and departure
 The last day is for heading home. **Podgorica** is a young, not very monumental capital, rebuilt after the war: if you have a few hours you can see the clock tower in the Ottoman quarter of Stara Varoš, the bridge over the Ribnica river and the Orthodox Cathedral of the Resurrection, with its golden mosaics. Then we returned the car at the airport. If you're flying from Tivat, you go back to the coast the evening before and spend the last morning on the Bay.

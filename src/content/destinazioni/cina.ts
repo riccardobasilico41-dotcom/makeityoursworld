@@ -86,19 +86,19 @@ export const destinazioniCina: Destinazione[] = [
           {
             nome: 'Gubei Water Town e Simatai',
             sintesi: 'Un borgo d\'acqua ricostruito ai piedi della Muraglia, con l\'unico tratto visitabile di notte, illuminato.',
-            costo: 'ingresso al borgo più biglietto per la Muraglia, indicativamente 150-200 yuan complessivi',
+            costo: 'visita serale con borgo, Muraglia e funivia andata e ritorno circa 280 yuan; chi dorme in un hotel del borgo entra gratis al borgo e paga circa 120 yuan per Muraglia e funivia',
             durata: 'una notte sul posto',
             pro: ['La Muraglia illuminata dopo il tramonto non si vede da nessun\'altra parte', 'Si dorme ai piedi del sito, evitando la corsa del rientro serale', 'Bello anche solo come borgo, con i canali'],
-            contro: ['Il borgo è una ricostruzione recente e si vede: è un prodotto turistico, non un paese storico', 'Il più caro dei quattro', 'Va prenotato in anticipo, ingresso serale contingentato'],
+            contro: ['Il borgo è una ricostruzione recente e si vede: è un prodotto turistico, non un paese storico', 'Il più caro dei quattro', 'Va prenotato almeno un giorno prima, sull\'account WeChat ufficiale del borgo o tramite agenzia'],
             perChi: 'Chi ha una notte da spendere fuori città e vuole la Muraglia in una versione che nessun altro tour mostra.',
           },
         ],
         raccomandazione:
-          'Con una giornata sola e gambe in ordine, Jinshanling: è quello che resta. Con mezza giornata o compagnia mista, Mutianyu senza esitare. Badaling solo se non ci sono alternative, e mai in un giorno di festa nazionale.',
+          'Con una giornata sola e gambe in ordine, Jinshanling: è quello che resta. Con mezza giornata o compagnia mista, Mutianyu senza esitare. Badaling solo se non ci sono alternative, e mai in un giorno di festa nazionale. Noi abbiamo fatto Simatai, dormendo alla Gubei Water Town.',
       },
     ],
     miaEsperienza:
-      'Pechino è la città che chiede più preparazione di tutto il viaggio, e ripaga subito chi l\'ha fatta. La Città Proibita è più grande di qualsiasi aspettativa, ed è il suo pregio e il suo limite: la si attraversa cortile dopo cortile in una direzione sola, insieme a migliaia di persone, e dopo la terza sala del trono mi sono accorto di guardare senza vedere. Il trucco è uscire dalla via centrale e infilarsi nei palazzi laterali a est: non ci va quasi nessuno e le sale sono piccole, a misura di persona. Il Tempio del Cielo al mattino presto invece non delude mai, e non per il tempio. Nel parco attorno centinaia di pensionati ballano, cantano in coro, giocano a carte e fanno esercizi con la spada: è la scena più bella e meno turistica della città. Sugli hutong va detta la verità. Quelli attorno a Houhai ormai sono bar e negozi; la vita vera è nei vicoli due isolati più in là, ed è lì che conviene perdersi. E se avete tempo, andate al Tempio dei Lama: è meno iconico, ma per me è bellissimo.',
+      'Pechino è la città che chiede più preparazione di tutto il viaggio, e ripaga subito chi l\'ha fatta. La Città Proibita è più grande di qualsiasi aspettativa, ed è il suo pregio e il suo limite: la si attraversa cortile dopo cortile in una direzione sola, insieme a migliaia di persone, e dopo la terza sala del trono mi sono accorto di guardare senza vedere. Il trucco è uscire dalla via centrale e infilarsi nei palazzi laterali a est: non ci va quasi nessuno e le sale sono piccole, a misura di persona. La Muraglia l\'ho fatta a Simatai, dormendo alla Gubei Water Town, con il transfer organizzato dall\'hotel di Pechino. Il Tempio del Cielo al mattino presto invece non delude mai, e non per il tempio. Nel parco attorno centinaia di pensionati ballano, cantano in coro, giocano a carte e fanno esercizi con la spada: è la scena più bella e meno turistica della città. Sugli hutong va detta la verità. Quelli attorno a Houhai ormai sono bar e negozi; la vita vera è nei vicoli due isolati più in là, ed è lì che conviene perdersi. E se avete tempo, andate al Tempio dei Lama: è meno iconico, ma per me è bellissimo.',
     luoghi: [
       {
         nome: "Città Proibita",
@@ -327,7 +327,7 @@ export const destinazioniCina: Destinazione[] = [
       {
         nome: "Gubei Water Town e la Muraglia di Simatai",
         distanza: "circa 2 ore in auto",
-        come: "Bus turistici da Dongzhimen o auto con autista; biglietti online.",
+        come: "Bus turistici da Dongzhimen, auto con autista, transfer organizzato dall'hotel (noi abbiamo fatto così) o auto con DiDi; la visita serale si prenota almeno un giorno prima.",
         testo: "Un borgo d'acqua ricostruito ai piedi della muraglia di Simatai, uno dei pochi tratti che si percorrono anche di sera, illuminato. Merita una notte.",
       },
       {

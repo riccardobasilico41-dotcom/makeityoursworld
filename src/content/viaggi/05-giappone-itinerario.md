@@ -2,7 +2,7 @@
 
 **Stato bozza:** 🟡 in lavorazione (itinerario completo, senza orari fissi, con cibo e logistica,
 e aneddoti di apertura/chiusura — scritti come bozza da rileggere e personalizzare)
-**Periodo del viaggio:** 6-17 aprile *(anno da confermare)*
+**Periodo del viaggio:** 6-17 aprile 2024
 **Durata:** 12 giorni, 11 notti
 **Compagni di viaggio:** con amici, JR Pass per i grandi spostamenti in treno, attivato
 dal quarto giorno in poi
@@ -69,7 +69,7 @@ Nel tardo pomeriggio siamo rientrati a Tokyo. Il tempo libero si può spendere a
 ### Giorno 3 (08.04) — Monte Fuji e Pagoda Chureito
 Siamo partiti presto da Shinjuku verso **Kawaguchiko** con il treno diretto **Fuji Excursion**: circa due ore e 4.130 yen (chi ha già attivato il JR Pass copre il tratto fino a Otsuki e paga solo il supplemento Fujikyu, circa 1.770 yen). In alternativa ci sono i bus diretti da Shinjuku, Shibuya o Tokyo Station, due ore e 2.000-2.500 yen, da prenotare con anticipo. Per la pagoda siamo scesi prima, alla fermata **Chureito/Shimoyoshida**.
 
-Alla **Pagoda Chureito**, nel parco Arakurayama Sengen, abbiamo salito i 398 gradini fino al belvedere più famoso del Giappone: la pagoda rossa a cinque piani davanti, il Fuji dietro. Qui la fioritura arriva circa una settimana dopo Tokyo, e i ciliegi erano ancora pieni: il posto giusto per recuperare i sakura persi in città. *Consiglio: arrivare il prima possibile, per evitare la folla e avere la luce migliore.*
+Alla **Pagoda Chureito**, nel parco Arakurayama Sengen, abbiamo salito i 398 gradini fino al belvedere più famoso del Giappone: la pagoda rossa a cinque piani davanti, il Fuji dietro. Qui la fioritura arriva circa una settimana dopo Tokyo, e i ciliegi erano ancora pieni: il posto giusto per recuperare i sakura persi in città. *Consiglio: arrivare il prima possibile, per evitare la folla e avere la luce migliore.* *Il mio ricordo: il Fuji era scoperto e c'erano ancora i ciliegi in fiore.*
 
 Poi il **lago Kawaguchiko**, che abbiamo girato per guardare il Fuji da un'altra parte; la funivia del monte Tenjo aggiunge un'altra vista dall'alto. E prima di tornare, un **onsen con vista sul Fuji**: la zona dei Cinque Laghi è piena di sorgenti calde, e un bagno con la montagna innevata davanti è tra le cose più giapponesi che si possano fare in un giorno. All'Hotel Mifujien, ryokan storico aperto di giorno anche a chi non dorme lì, l'ingresso è di circa 1.200 yen. In serata siamo rientrati a Tokyo da Shinjuku e abbiamo dormito ancora all'Agora Place Asakusa.
 
@@ -113,20 +113,20 @@ In tarda mattinata siamo stati al **Memoriale della Pace** e al **Parco della Pa
 
 *Il mio ricordo: Hiroshima per me è stata al limite: verso la fine ho dovuto accelerare il passo, perché emotivamente era «troppo». Miyajima mi è piaciuta, ma non la riterrei essenziale, così come Hiroshima: chi ha meno giorni, per me, può tagliare questa parte (giudizio personale).*
 
-Verso sera siamo rientrati, check-in e cena da **Koba**, buono sia prima sia dopo cena senza cambiare locale. Abbiamo dormito al Toyoko Inn Hiroshima Station.
+Verso sera siamo rientrati, check-in e cena da **Koba**, buono sia prima sia dopo cena senza cambiare locale. Abbiamo dormito al Toyoko Inn Hiroshima Station, un hotel normale.
 
 **In pratica:** spedizione dei bagagli con il takkyubin la sera prima, consegna il giorno dopo o quello successivo · Shinkansen Kyoto-Hiroshima circa 2 ore · Museo della Pace con biglietto economico, audioguida a parte · traghetto JR per Miyajima coperto dal JR Pass, più una piccola tassa d'ingresso sull'isola · il torii sembra galleggiare con l'alta marea: le tabelle delle maree si controllano prima.
 
-### Giorno 8 (13.04) — Hiroshima-Himeji-Osaka (o Kobe)
-Lo Shinkansen Kodama per Himeji parte presto. *Se c'è posto, conviene prenotare il treno a tema Hello Kitty, tutto rosa e con una carrozza dedicata: assurdo ma memorabile, gira su alcune corse tra Hiroshima e Himeji.*
+### Giorno 8 (13.04) — Hiroshima-Himeji-Kobe-Osaka
+Lo Shinkansen Kodama per Himeji parte presto. *Il mio ricordo: da Hiroshima siamo partiti sul treno Hello Kitty, tutto rosa. Carino, ma vale solo per foto e video: secondo me non serve salirci apposta. Nella primavera del 2026, comunque, JR West l'ha ritirato.*
 
-In mattinata siamo stati al **Castello di Himeji**, il più bello e meglio conservato del Giappone, con guida; il biglietto combinato con i **Giardini Kokoen** allora costava 1.060 yen (dal 2026 per i visitatori stranieri il castello costa 2.500 yen, 2.600 con il Kokoen). Siamo vicini a Kobe, e il pranzo è l'occasione per il vero **manzo di Kobe**. La scelta pratica è **Fuku-tei**, spiedini e burger da asporto con un ottimo rapporto qualità-prezzo; le steakhouse teppanyaki di Kobe sono un'altra esperienza, 70-80 € per 150 grammi, e chiedono una deviazione e più tempo.
+In mattinata siamo stati al **Castello di Himeji**, il più bello e meglio conservato del Giappone, con guida; il biglietto combinato con i **Giardini Kokoen** allora costava 1.060 yen (dal 2026 per i visitatori stranieri il castello costa 2.500 yen, 2.600 con il Kokoen). Poi siamo andati a pranzo a **Kobe**, per il vero **manzo di Kobe**. La scelta pratica è **Fuku-tei**, spiedini e burger da asporto con un ottimo rapporto qualità-prezzo; le steakhouse teppanyaki di Kobe sono un'altra esperienza, 70-80 € per 150 grammi, e chiedono una deviazione e più tempo.
 
 Il treno per Osaka non va prenotato e si prende con calma dopo pranzo. Dopo il check-in siamo andati al **Castello di Osaka**: dall'ottavo piano la vista sulla città è bellissima, e dentro il museo racconta la storia di Osaka con gli ologrammi. Verso sera **Dotonbori**, poi la **Tombori River Cruise**, venti minuti per 1.000 yen da Tazaemonbashi Harbour. Per cena c'è l'**Osaka Foodie Tour**, a pagamento e da prenotare a parte, oppure **Torikizoku** vicino a Namba: 3.600 yen per due ore di tutto quello che si riesce a mangiare e bere. Abbiamo dormito al Sarasa Hotel Namba.
 
 *Il mio ricordo: la zona di Dotonbori è piena di gente e i miei amici avevano pareri contrastanti, ma a me è piaciuta tantissimo.*
 
-**In pratica:** Shinkansen Kodama da Hiroshima a Himeji, coperto dal JR Pass, mentre per il treno Hello Kitty conviene prenotare il posto · Castello di Himeji circa 2.500 yen per i visitatori stranieri dal 2026, 2.600 con i Giardini Kokoen · Tombori River Cruise 1.000 yen · Torikizoku 3.600 yen per due ore a volontà.
+**In pratica:** Shinkansen Kodama da Hiroshima a Himeji, coperto dal JR Pass · Castello di Himeji circa 2.500 yen per i visitatori stranieri dal 2026, 2.600 con i Giardini Kokoen · Tombori River Cruise 1.000 yen · Torikizoku 3.600 yen per due ore a volontà.
 
 ### Giorno 9 (14.04) — Osaka e Nara
 Da Namba la linea Kintetsu porta a **Nara** (conviene controllare se il JR Pass la copre). La prima tappa è stata golosa: da **Nakatanidou** si mangiano i mochi, e verso metà mattina c'è lo spettacolo della preparazione, sempre affollatissimo, quindi meglio arrivare in anticipo.
@@ -149,7 +149,7 @@ La mattina siamo stati al **mercato di Tsukiji**: l'ingrosso si è trasferito a 
 
 Abbiamo pranzato ad **Akihabara** da **Kyushu Ramen** e siamo rimasti nel regno di manga e anime: **Super Potato**, tre piani di console e videogiochi vintage, **Mandrake** per i collezionabili, **Don Quijote** per qualsiasi souvenir, **Radio Kaikan**, dieci piani di gadget davanti alla stazione. Nel tardo pomeriggio siamo tornati ad Asakusa per **Nakamise Dori** e il **Senso-ji**, aperto dalla mattina al tardo pomeriggio (gli orari possono cambiare, conviene ricontrollarli).
 
-La sera l'abbiamo passata a **Shinjuku**. Se c'è tempo, vale un passaggio al **Golden Gai**, sei vicoletti di minuscoli bar da cinque o sei posti, da provare almeno una volta. L'ultima cena l'abbiamo fatta da **Gonpachi**, il locale che ha ispirato la scena del ristorante in *Kill Bill*. Ultima notte al Sunshine City Prince Hotel.
+La sera l'abbiamo passata a **Shinjuku**. Se c'è tempo, vale un passaggio al **Golden Gai**, sei vicoletti di minuscoli bar da cinque o sei posti, da provare almeno una volta. L'ultima cena l'abbiamo fatta da **Gonpachi**, il locale che ha ispirato la scena del ristorante in *Kill Bill*. *Il mio ricordo: cibo buono, prezzo alto; è più un'esperienza che una cena per il cibo in sé.* Ultima notte al Sunshine City Prince Hotel.
 
 **In pratica:** al mercato esterno di Tsukiji molti banchi chiudono nel primo pomeriggio, e alcuni la domenica e i giorni di chiusura del mercato · negli allenamenti di sumo si guarda in silenzio, senza flash · Senso-ji: il cortile è sempre aperto, la sala principale solo di giorno · Golden Gai: molti bar chiedono un coperto d'ingresso, scritto fuori dalla porta.
 
@@ -191,6 +191,17 @@ pena affrontarlo con un metodo:
   stile kaiseki in versione più informale. Sono entrambi segnalati dalla Guida
   Michelin come Bib Gourmand (buon rapporto qualità-prezzo), e vanno
   prenotati con anticipo.
+
+## Dove abbiamo mangiato
+- **Tokyo:** Gyozaro a Harajuku, Kyushu Ramen ad Akihabara, Kyomachi Koishigure a Shinjuku e l'ultima cena da **Gonpachi**, il locale di *Kill Bill*: buono ma caro, più un'esperienza che una cena per il cibo.
+- **Kyoto:** tra gli altri, un tempura bar di cui non ricordo il nome.
+- **Hiroshima:** Koba.
+- **Kobe:** il pranzo con il manzo di Kobe, il giorno di Himeji.
+- **Nara:** **Maguro Koya**, buonissimo.
+
+**Da provare a Tokyo: due omakase di sushi non stellati.** Questi non li ho provati: sono consigli per chi vuole un omakase senza i prezzi e le liste d'attesa degli stellati. Nessuno dei due è nella Guida Michelin (controllato a dicembre 2026), tutti e due hanno centinaia di recensioni buone su Tabelog (intorno a 3,6) e si prenotano online da stranieri su TableCheck.
+- **Manten Sushi Marunouchi**, al piano interrato del Marunouchi Brick Square, a pochi minuti dalla stazione di Tokyo: omakase da 8.800 yen, omakase speciale da 13.200 yen. Per prenotare serve una carta, ma al ristorante si paga in contanti; chi cancella il giorno stesso paga il menu di una persona.
+- **Sushi Tokyo Ten, Shibuya**, al terzo piano di Shibuya Stream, accanto alla stazione: a cena omakase da 9.900 yen o full omakase da 13.200; a pranzo, nei giorni feriali, omakase da 5.500 yen. Solo pagamenti elettronici, niente contanti; chi cancella il giorno stesso paga tutto il menu.
 
 ## Onsen: l'altra faccia del viaggio
 Il Giappone offre più occasioni di quante il programma ne preveda per
@@ -235,7 +246,7 @@ Monte Fuji):
 | 06-08.04 | Tokyo (Asakusa) | Agora Place Asakusa |
 | 08.04 |  Tokyo | Agora Place Asakusa |
 | 09-11.04 | Kyoto | Agora Kyoto Shijo |
-| 12.04 | Hiroshima | Toyoko Inn Hiroshima Station (o minshuku/ryokan) |
+| 12.04 | Hiroshima | Toyoko Inn Hiroshima Station |
 | 13-14.04 | Osaka | Sarasa Hotel Namba |
 | 15-16.04 | Tokyo | Sunshine City Prince Hotel |
 
@@ -331,12 +342,13 @@ Fonti caricate:
    onsen sono state ampliate rispetto alle fonti con ricerche aggiuntive.
 
 **Cosa manca ancora per chiudere la bozza:**
-- Conferma dell'anno del viaggio.
 - Eventuali correzioni rispetto a quanto realmente successo (il programma
   originale prevede diverse opzioni alternative mai sciolte, es. Giorno 7 e
-  Giorno 8 hanno più varianti — quale avete seguito davvero?).
+  Giorno 8 hanno più varianti — quale avete seguito davvero?). Il Giorno 8 è chiarito: treno Hello Kitty da Hiroshima, Himeji, pranzo a Kobe, sera a Osaka.
 
-**Note di redazione (revisione 22/10/2026):** itinerario riscritto in prosa (VOCE-EDITORIALE.md); tolta l'etichetta «NUOVO» dal Giorno 3 (anche in viaggi-dati e crediti foto) e la nota «giornata aggiunta rispetto al programma originale». Da chiarire: la notte del Giorno 7 era al Toyoko Inn Hiroshima Station o in un minshuku/ryokan? (il testo pubblico ora dice Toyoko Inn).
+**Note di redazione (revisione 22/10/2026):** itinerario riscritto in prosa (VOCE-EDITORIALE.md); tolta l'etichetta «NUOVO» dal Giorno 3 (anche in viaggi-dati e crediti foto) e la nota «giornata aggiunta rispetto al programma originale».
+
+**Risposte di Rick (dicembre 2026):** viaggio dal 6 al 17 aprile 2024; a Hiroshima Toyoko Inn, «normale»; Giorno 8 con il treno Hello Kitty (carino, solo per foto e video, non serve salirci) e pranzo a Kobe: titolo del giorno cambiato in «Hiroshima-Himeji-Kobe-Osaka»; ristoranti: Maguro Koya buonissimo, Gonpachi buono ma caro, più esperienza che cibo, a Kyoto un tempura bar senza nome; a Chureito Fuji scoperto e ciliegi ancora in fiore. Gli omakase di Tokyo (Manten Sushi Marunouchi, Sushi Tokyo Ten Shibuya) sono consigli chiesti da Rick, non provati: controllati il 3/12/2026 su Guida Michelin (non presenti), TableCheck e Tabelog. Senza risposta: il posto di Tokyo che «meriterebbe una vacanza a sé».
 
 ## Foto/media
 - [ ] foto dei ciliegi a Chidorigafuchi/Shinjuku Gyoen

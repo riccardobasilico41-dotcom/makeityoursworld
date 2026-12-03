@@ -1,7 +1,7 @@
 # Perú en dos semanas: Lima, Arequipa, el Titicaca, Cusco y Machu Picchu
 
 **Stato bozza:** 🟡 en preparación (versión de dos semanas del viaje largo por Perú: trayectos, tiempos, costes y advertencias vienen de ahí y hay que volver a comprobarlos antes de salir)
-**Periodo del viaggio:** tres viajes a Perú, en 2018, 2021 y 2024
+**Periodo del viaggio:** tres viajes a Perú, en 2018, 2021 y 2024; este circuito andino en 2018 y 2021, las dos veces en agosto
 **Durata:** 14 días, 13 noches, más 3-4 días opcionales para la Amazonía o para Huaraz
 **Compagni di viaggio:** con amigos, por libre, con vuelos internos, autobuses turísticos, tren a Machu Picchu y tours organizados en el Colca y en el Titicaca
 **Categoria:** Sud America · Perù · Ande · alta quota · cultura inca · Machu Picchu · lago Titicaca
@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-El momento que me llevo de Perú es Machu Picchu al amanecer. Entrar entre los primeros, con la ciudadela todavía casi vacía, compensa el madrugón a oscuras. A Perú he ido tres veces y el recorrido completo que conté dura un mes. Aquí me quedo con la parte andina, la que casi todos hacen en el primer viaje: dos semanas de Lima a Arequipa, el Colca, el Titicaca, Cusco, el Valle Sagrado y Machu Picchu.
+El momento que me llevo de Perú es Machu Picchu al amanecer. Entrar entre los primeros, con la ciudadela todavía casi vacía, compensa el madrugón a oscuras. A Perú he ido tres veces y el recorrido completo que conté dura un mes. Aquí me quedo con la parte andina, la que casi todos hacen en el primer viaje: dos semanas de Lima a Arequipa, el Colca, el Titicaca, Cusco, el Valle Sagrado y Machu Picchu. Esta parte la hice dos veces, en 2018 y en 2021, siempre en agosto.
 
 Respecto al viaje largo he invertido el sentido de la marcha. Se sale desde el sur y se sube de altitud un escalón cada vez: primero Arequipa a 2.300 metros, luego el cañón, luego Puno y por fin Cusco. Machu Picchu llega al final, cuando el cuerpo ya se ha acostumbrado a la altitud.
 
@@ -73,7 +73,7 @@ La tarde hay que tomarla con calma: un paseo por el centro, entre la **Plaza de 
 ### Día 7 — Titicaca: las islas de los Uros y Taquile, noche en Amantaní
 En barca desde el puerto de Puno hacia las islas flotantes de los **Uros**, hechas de totora, la caña del lago, a una media hora de navegación. Hay que decirlo con honestidad: es una puesta en escena turística, media hora interesante sobre cómo se construye la isla y poco más. El paseo en la balsa de totora es opcional y se paga aparte, en efectivo. Luego **Taquile**, Patrimonio de la UNESCO por sus tejidos, con el almuerzo y la vista de la parte boliviana del lago. *En la isla se sube a pie por un sendero largo: a casi 4.000 metros hay que hacerlo despacio, parando a menudo.*
 
-Por la tarde se llega a **Amantaní**, donde dormimos en casa de una familia. Cenamos con ellos y subimos al templo de **Pachatata** para el atardecer. La subida es corta pero lleva por encima de los 4.000 metros, y para bajar de noche hace falta una linterna. Las familias de la isla acogen por turnos a los viajeros de los tours; un pequeño regalo útil para la casa, como fruta, arroz o cuadernos para los niños, siempre se agradece. *A 3.800 metros y sin calefacción, de noche se congela: hace falta ropa de abrigo.*
+Por la tarde se llega a **Amantaní**, donde dormimos en casa de una familia. Cenamos con ellos lo que la familia suele preparar a los huéspedes, y subimos al templo de **Pachatata** para el atardecer. La subida es corta pero lleva por encima de los 4.000 metros, y para bajar de noche hace falta una linterna. Las familias de la isla acogen por turnos a los viajeros de los tours; un pequeño regalo útil para la casa, como fruta, arroz o cuadernos para los niños, siempre se agradece. *A 3.800 metros y sin calefacción, de noche se congela: hace falta ropa de abrigo.*
 
 **En la práctica:** tour de 2 días con barca, comidas y noche en casa de familia unos 65-120 dólares según el operador · entradas a las islas y balsa de totora en efectivo, preguntar si están incluidas · linterna, gorro, protector solar y capas de abrigo.
 
@@ -108,7 +108,7 @@ Luego las **salineras de Maras**, miles de pozas excavadas en la montaña y trab
 ### Día 12 — Ollantaytambo y el tren a Aguas Calientes
 La mañana para **Ollantaytambo**, el único asentamiento inca todavía habitado según su trazado original, con la fortaleza en terrazas sobre el pueblo. Conviene subir temprano, antes de que lleguen los grupos desde Cusco, y luego recorrer las callejuelas estrechas del centro, donde los canales de agua incas siguen corriendo junto a los muros. El sitio está incluido en el Boleto Turístico. *La subida a las terrazas es empinada pero corta: desde arriba se ve todo el valle y el camino hacia Machu Picchu.*
 
-Por la tarde el tren a **Aguas Calientes** (PeruRail o IncaRail): desde aquí las salidas son más frecuentes y baratas que desde Cusco. El viaje dura alrededor de una hora y media junto al río Urubamba, con el valle que se estrecha y la vegetación cada vez más espesa. Yo llegué a Machu Picchu de tres maneras: con un trekking de cinco días, en combi hasta Hidroeléctrica siguiendo a pie, y en tren en clase económica. Aguas Calientes es un pueblo de paso: cena temprano y a la cama, porque mañana hay que levantarse de noche.
+Por la tarde el tren a **Aguas Calientes** (PeruRail o IncaRail): desde aquí las salidas son más frecuentes y baratas que desde Cusco. El viaje dura alrededor de una hora y media junto al río Urubamba, con el valle que se estrecha y la vegetación cada vez más espesa. Yo llegué a Machu Picchu de tres maneras: con un trekking de cinco días, en combi hasta Hidroeléctrica siguiendo a pie, y en tren en clase económica. En el circuito andino llegué a Aguas Calientes a pie desde Hidroeléctrica; el tren desde Ollantaytambo sigue siendo la vía más cómoda. Aguas Calientes es un pueblo de paso: cena temprano y a la cama, porque mañana hay que levantarse de noche.
 
 **En la práctica:** tren Ollantaytambo-Aguas Calientes alrededor de 1 hora y 30, reservar con semanas de antelación en temporada alta · en el tren equipaje limitado a una mochila pequeña, el resto se deja en el hotel · billetes del bus a Machu Picchu para comprar la noche anterior en el pueblo.
 

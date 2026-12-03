@@ -3,14 +3,15 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:** varios viajes a lo largo del tiempo: un recorrido estructurado Bangkok →
 Hua Hin → Chumphon → Khao Sok → Krabi → Koh Phi Phi → Bangkok, más varias
-visitas a Bangkok, y viajes por separado a Chiang Mai, Phuket y las Similan
+visitas a Bangkok, y viajes por separado a Chiang Mai, Phuket y las Similan; el recorrido
+hacia el mar del sur lo hicimos en marzo de 2025
 **Durata:** 11 días para el recorrido principal, más las etapas extra
 **Categoria:** Asia · Thailandia · mare · giungla · cibo · isole
 
 ---
 
 ## Apertura personale
-Bangkok la he visto varias veces a lo largo de los años, y cada vez he descubierto algo distinto: una cola desde las siete de la mañana por la comida callejera con estrella Michelin de Jay Fai, un rooftop bar distinto cada noche, un barrio nuevo descubierto casi por casualidad. Más que un solo viaje, Tailandia para mí es la suma de varios recorridos distintos a lo largo del tiempo (el recorrido principal de 11 días entre selva e islas del sur, más las visitas repetidas a Bangkok y los viajes aparte hacia Chiang Mai y las Similan), cada uno con su Tailandia distinta que contar.
+Bangkok la he visto varias veces a lo largo de los años, y cada vez he descubierto algo distinto: una cola desde las siete de la mañana por la comida callejera con estrella Michelin de Jay Fai, un rooftop bar distinto cada noche, un barrio nuevo descubierto casi por casualidad. Más que un solo viaje, Tailandia para mí es la suma de varios recorridos distintos a lo largo del tiempo (el recorrido principal de 11 días entre selva e islas del sur, más las visitas repetidas a Bangkok y los viajes aparte hacia Chiang Mai y las Similan), cada uno con su Tailandia distinta que contar. El recorrido hacia el mar del sur lo hicimos en marzo de 2025.
 
 Bangkok es increíble: una mezcla de contrastes.
 
@@ -57,14 +58,14 @@ A primera hora de la tarde cambiamos de vehículo para el safari en el **Kui Bur
 **En la práctica:** Sam Roi Yot 200 THB por persona · barca a Laem Sala según el mar, si no sendero de cuarenta minutos · calzado cerrado para la subida a la cueva, la mejor luz es a media mañana · Kui Buri 1.050 THB, prismáticos útiles · tres horas y media de carretera hasta Chumphon.
 
 ### Día 4 — Chumphon-Khao Sok
-Recogida temprano y cuatro horas y media de carretera hasta **Khao Sok**, con dos paradas en estaciones de servicio; la entrada al parque cuesta 220 THB por persona. A la llegada guía y conductor se despiden (la propina es opcional, unos 500 baht por coche).
+Recogida temprano y cuatro horas y media de van hasta **Khao Sok**, con dos paradas en estaciones de servicio; la entrada al parque cuesta 220 THB por persona. A la llegada guía y conductor se despiden (la propina es opcional, unos 500 baht por coche).
 
-Las actividades opcionales, safari con elefantes, bamboo rafting, safari nocturno y trekking en la selva, se reservan a través del hotel, el Smiley Bungalows, al menos 24 horas antes y nunca con proveedores externos no autorizados. Cena en el Bamboo Bistro Khao Sok. Khao Sok es una de las selvas tropicales más antiguas del país, con paredes calizas cubiertas de vegetación y el río que corre entre los bungalós: la tarde va bien para un primer paseo a pie o para el rafting, que es tranquilo y apto para todos. *Si el safari con elefantes prevé montarlos o bañarse con ellos, mejor dejarlo: en la web la postura es la que se explica en el viaje [al norte de Tailandia](/viaggi/thailandia-nord).* El safari nocturno sirve para ver insectos, ranas y serpientes con la linterna.
+Las actividades opcionales, safari con elefantes, bamboo rafting, safari nocturno y trekking en la selva, se reservan a través del hotel al menos 24 horas antes y nunca con proveedores externos no autorizados. Nosotros dormimos en bungalós: me parece que era el **Smiley Bungalows**, en Khlong Sok, cerca de la entrada del parque. Cena en el Bamboo Bistro Khao Sok. Khao Sok es una de las selvas tropicales más antiguas del país, con paredes calizas cubiertas de vegetación y el río que corre entre los bungalós: la tarde va bien para un primer paseo a pie o para el rafting, que es tranquilo y apto para todos. *Si el safari con elefantes prevé montarlos o bañarse con ellos, mejor dejarlo: en la web la postura es la que se explica en el viaje [al norte de Tailandia](/viaggi/thailandia-nord).* El safari nocturno sirve para ver insectos, ranas y serpientes con la linterna.
 
 **En la práctica:** cuatro horas y media de carretera desde Chumphon · entrada al parque 220 THB · actividades a reservar en el hotel al menos 24 horas antes · repelente, zapatillas de trekking y una funda impermeable para el teléfono · por la noche puede llover incluso en la estación seca.
 
 ### Día 5 — Khao Sok, el lago Cheow Lan
-Dos días y una noche en el lago, con desayuno, almuerzo y cena incluidos. El traslado nos llevó al muelle, con una parada en una tienda local, y desde allí una hora y media de barca hasta el **resort flotante**. El alojamiento es muy básico y hay que ajustar las expectativas: el teléfono no siempre tiene cobertura y el wifi hay, a veces, solo en recepción. El resto del día era libre, para disfrutar del lago.
+Dos días y una noche en el lago, con desayuno, almuerzo y cena incluidos. El traslado en van nos llevó al muelle, con una parada en una tienda local, y desde allí una hora y media de barca hasta el **resort flotante**. El alojamiento es muy básico y hay que ajustar las expectativas: el teléfono no siempre tiene cobertura y el wifi hay, a veces, solo en recepción. El resto del día era libre, para disfrutar del lago, y la noche la pasamos allí, sobre el agua.
 
 A última hora de la tarde hicimos el crucero al atardecer, con un guía local que habla inglés, entre las paredes calizas que salen del agua: uno de los escenarios más bonitos de Tailandia, a menudo comparado con una pequeña Guilin. *Atención a las reglas del resort: nada de ruido después de la cena y nada de cerveza traída de fuera.*
 
@@ -73,7 +74,7 @@ El lago **Cheow Lan** es un embalse artificial nacido de una presa, y en las hor
 **En la práctica:** una hora y media de barca desde el muelle · comidas incluidas, bebidas aparte · mochila pequeña para la noche en el lago · linterna, power bank y efectivo, en el resort no siempre se puede pagar con tarjeta · bañador y sandalias de agua.
 
 ### Día 6 — Khao Sok-Krabi
-Una hora de barca y dos de carretera, y hacia el mediodía estábamos en Krabi. Por la tarde fuimos a **Railay Beach**: barca de un cuarto de hora, 200 THB por tramo, luego media hora a pie hasta **Phra Nang Beach** y su cueva. Por la noche, en **Ao Nang Beach**, frente al Boat Service Club, hay un espectáculo de fuego gratuito.
+Una hora de barca y dos de carretera, y hacia el mediodía estábamos en Krabi. Por la tarde fuimos a **Railay Beach**: barca de un cuarto de hora, 200 THB por tramo, luego media hora a pie hasta **Phra Nang Beach** y su cueva. Por la noche, en **Ao Nang Beach**, frente al Boat Service Club, hay un espectáculo de fuego gratuito. En Ao Nang dormimos en un hotel bonito cerca del mar, cuyo nombre no recuerdo.
 
 Para comer el Last Fisherman, para cenar el Sea Salt Krabi Restaurant o un restaurante de cocina tailandesa local. Railay no tiene carreteras y solo se llega en barca, por las paredes de roca que la separan de tierra firme: es uno de los sitios más famosos de Tailandia para la escalada. Muchos consideran Phra Nang Beach la playa más bonita de la zona, con acantilados que caen sobre el agua. *Con la marea baja las long-tail atracan lejos de la orilla y se camina con el agua por las rodillas: bolsa estanca para teléfono y documentos.* Para volver conviene no esperar a que oscurezca, cuando las barcas escasean.
 
@@ -91,7 +92,7 @@ Cogimos el ferri a media mañana en Ao Nopparat Thara Pier (check-in media hora 
 
 Para cenar, el Dow Restaurant o el ACQUA Restaurant. La noche es en el Backpacker Bar o en el Reggae Bar, donde los combates amateur de Muay Thai son muy divertidos de ver. Koh Phi Phi no tiene carreteras para coches: del muelle a los hoteles se va a pie o con los carritos de los porteadores, así que mejor un equipaje fácil de llevar. Al llegar al muelle se paga una pequeña tasa de entrada a la isla. *Quien tenga tiempo sube al **viewpoint** sobre Tonsai, una media hora de escalones, para ver las dos bahías que casi se tocan: es más bonito al atardecer, pero hay que llevar agua.* **Maya Bay** solo se visita con accesos limitados y sin baño en el mar.
 
-*Mi recuerdo: en Phi Phi estábamos en la playa. Cuidado con el hielo y el alcohol local; y cuando hacen espectáculos de fuego, si estás demasiado cerca hueles a queroseno hasta el día siguiente, y de vez en cuando te arriesgas a mancharte la ropa con las cosas que lanzan.*
+*Mi recuerdo: en Phi Phi estábamos en la playa, también aquí en un hotel bonito cerca del mar cuyo nombre no recuerdo. Cuidado con el hielo y el alcohol local; y cuando hacen espectáculos de fuego, si estás demasiado cerca hueles a queroseno hasta el día siguiente, y de vez en cuando te arriesgas a mancharte la ropa con las cosas que lanzan.*
 
 **En la práctica:** ferri desde Ao Nopparat Thara, check-in media hora antes · tasa de entrada en el muelle de Tonsai de unos 20 baht, en efectivo · viewpoint con entrada de unos 30-50 baht · las inmersiones se reservan el día antes · por la noche Tonsai es muy ruidoso: quien quiera dormir elige un hotel lejos de los bares.
 
@@ -133,6 +134,8 @@ elegir al menos un par para noches distintas:
 Atención al código de vestimenta: casi todos exigen pantalones largos (nada de
 chanclas/camiseta de tirantes) y cierran los últimos pedidos pronto (a menudo 00:30, con
 cierre a la 1:00).
+
+*Mi opinión: el Lebua es el más famoso pero también el más caro, un poco demasiado para mi gusto. A mí me gusta el rooftop del Le Méridien, porque es el término medio justo. Si buscáis más vida nocturna y más ambiente está el Tichuca, que de todos modos no es una discoteca de verdad. Eso sí, todos son bonitos.*
 
 ## Bangkok: templos y tours por la ciudad
 - **Gran Palacio**: el palacio real, el monumento más fotografiado de
@@ -319,7 +322,7 @@ turística en todas las islas.
   se nota, sobre todo en temporada alta.
 - **Islas Similan**: otra cosa muy distinta de Phi Phi: es un **parque
   marino nacional deshabitado**, accesible solo con tours organizados desde
-  Khao Lak o Phuket, cerrado de mediados de mayo a mediados de octubre. Nada de hoteles,
+  Khao Lak o Phuket (nosotros salimos de Khao Lak), cerrado de mediados de mayo a mediados de octubre. Nada de hoteles,
   nada de vida nocturna, nada de multitudes comparables a las de Phi Phi: solo aguas
   cristalinas, granito blanco y la mejor barrera de coral de la costa
   de Andamán. La diferencia en una frase: **a Phi Phi se va para vivir

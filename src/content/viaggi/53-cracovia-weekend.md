@@ -87,6 +87,8 @@ Siamo rientrati a Cracovia nel primo pomeriggio per l'ultimo giro: il **Rynek Un
 - **Varsavia:** non è un'estensione da mezza giornata. È un'altra Polonia, quella della capitale ricostruita da zero dopo la distruzione della guerra, e merita un itinerario a sé.
 
 ## Dove abbiamo dormito
+Noi abbiamo dormito in centro, vicino alla città vecchia. Il nome dell'alloggio non lo ricordo.
+
 Il **centro storico** dentro le Planty è la scelta più comoda: tutto a piedi, con la maggior parte dell'offerta turistica concentrata lì. **Kazimierz** è l'alternativa più vissuta e in genere più economica, a dieci-quindici minuti a piedi da Rynek Główny, con una vita serale propria che il centro storico non ha.
 
 ## Dove abbiamo mangiato

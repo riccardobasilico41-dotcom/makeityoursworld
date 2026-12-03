@@ -1,7 +1,7 @@
 # India: Benarés, Ranthambore y Rajastán en 19 días, en tren nocturno y con conductor
 
-**Stato bozza:** 🟡 en elaboración (viaje hecho por Rick a finales de febrero: la ruta, los trenes nocturnos, las clases, la reserva, Ranthambore, el hotel y las cenas de Jaipur, la comida callejera y el conductor vienen de él; itinerario e información práctica verificados con investigación en noviembre de 2026)
-**Periodo del viaggio:** finales de febrero
+**Stato bozza:** 🟡 en elaboración (viaje hecho por Rick a finales de febrero de 2026: la ruta, los trenes nocturnos, las clases, la reserva, Ranthambore, el hotel y las cenas de Jaipur, la comida callejera y el conductor vienen de él; itinerario e información práctica verificados con investigación en noviembre de 2026)
+**Periodo del viaggio:** finales de febrero de 2026
 **Durata:** 19 días, 18 noches
 **Compagni di viaggio:** en compañía, por libre, con dos noches en litera, Delhi-Benarés y Benarés-Agra, y luego un coche con conductor para todo Rajastán
 **Categoria:** Asia · India · Varanasi · Gange · Rajasthan · Ranthambore · safari · deserto del Thar · treni notturni · spiritualità
@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-Nosotros India la recorrimos así: Benarés y luego Rajastán, a finales de febrero. Llegamos a Delhi y cogimos el tren nocturno a Benarés. De Benarés, otro tren nos llevó a Agra. A partir de ahí nos movimos con un conductor, etapa tras etapa, hasta el fondo de Rajastán.
+Nosotros India la recorrimos así: Benarés y luego Rajastán, a finales de febrero de 2026. Llegamos a Delhi y cogimos el tren nocturno a Benarés. De Benarés, otro tren nos llevó a Agra. A partir de ahí nos movimos con un conductor, etapa tras etapa, hasta el fondo de Rajastán.
 
 Viajamos en litera: segunda clase de Delhi a Benarés, tercera de Benarés a Agra. No hay muchísima diferencia entre las dos y, la verdad, no están tan mal como pensábamos, aunque no son lo más. Los baños, eso sí, aparte, que bueno, ya nos entendemos.
 
@@ -51,14 +51,14 @@ Por la noche se sale. Nosotros de Delhi a Benarés fuimos en el **tren nocturno*
 **En la práctica:** Humayun y Qutub Minar unas 600 rupias cada uno · el equipaje grande se deja en el hotel hasta la noche o en la consigna de la estación · cena antes de subir o una comida pedida en el tren · el día antes, mirar los horarios en NTES o en la app de IRCTC.
 
 ### Día 3 — Benarés: la llegada al amanecer, los ghats y el aarti en Dashashwamedh
-Se baja del tren con la luz de la mañana. De la estación al río hace falta media hora larga en e-rickshaw o en taxi. El coche se detiene en los márgenes de la ciudad vieja, y los últimos metros hasta el hotel en los ghats se hacen a pie por los callejones, con el equipaje. *Conviene pedir al hotel que mande a alguien a buscar a los huéspedes donde se bajan: la primera vez los callejones son un laberinto.*
+Se baja del tren con la luz de la mañana. De la estación al río hace falta media hora larga en e-rickshaw o en taxi. El coche se detiene en los márgenes de la ciudad vieja, y los últimos metros hasta el hotel en los ghats se hacen a pie por los callejones, con el equipaje. *Conviene pedir al hotel que mande a alguien a buscar a los huéspedes donde se bajan: la primera vez los callejones son un laberinto.* Nosotros dormimos en el **Wander Station Varanasi**, un hotel junto al río en Rana Mahal Ghat, a pocos minutos a pie de Dashashwamedh: correcto, nada excepcional.
 
 Después de una ducha y unas horas de descanso, la primera vuelta es a pie por los 84 ghats, uno tras otro, entre lavanderos, luchadores, vacas y vendedores de chai. Al atardecer, **Dashashwamedh Ghat** para el **Ganga Aarti**, la ceremonia de la noche: siete sacerdotes hacen girar grandes lámparas de fuego al ritmo de campanas y cantos, ante miles de personas en las escaleras y en las barcas. Para encontrar sitio en los escalones hay que llegar al menos una hora antes; si no, se mira desde el agua, desde una barca.
 
 **En la práctica:** pedir al hotel el check-in anticipado, porque el tren llega antes de la hora normal · Ganga Aarti todas las noches, empieza hacia las 18 en invierno y las 19 en verano · carteristas frecuentes entre la multitud del aarti: el bolso por delante.
 
 ### Día 4 — Benarés: la barca al amanecer, Manikarnika y el Kashi Vishwanath
-El día empieza antes que el sol, en barca. Una barca de remos desde **Assi Ghat** o desde Dashashwamedh remonta el Ganges mientras los peregrinos bajan a hacer el baño ritual, las mujeres dejan flotar lamparillas de flores y los sacerdotes recitan las oraciones de la mañana. En Assi Ghat, al amanecer, está también el Subah-e-Banaras, una ceremonia con cantos, yoga y un pequeño aarti.
+El día empieza antes que el sol, en barca. Una barca de remos desde **Assi Ghat** o desde Dashashwamedh remonta el Ganges mientras los peregrinos bajan a hacer el baño ritual, las mujeres dejan flotar lamparillas de flores y los sacerdotes recitan las oraciones de la mañana. En Assi Ghat, al amanecer, está también el Subah-e-Banaras, una ceremonia con cantos, yoga y un pequeño aarti. *Mi recuerdo: el amanecer en barca sobre el Ganges fue una de las cosas más fuertes del viaje.*
 
 **Manikarnika Ghat** es el principal ghat de cremaciones, donde las piras arden día y noche. Para los hindúes, morir y ser incinerado en Benarés libera del ciclo de las reencarnaciones. Se puede mirar en silencio, de lejos, pero sin hacer fotos y sin dejarse acompañar por quien se ofrece a explicar: *el «guía» espontáneo que te lleva a una terraza a mirar y luego pide una ofrenda para la leña de los pobres es la estafa más conocida de la ciudad*.
 
@@ -134,7 +134,7 @@ La tarde es para los callejones azules de **Navchokiya** y **Brahmpuri**, entre 
 ### Día 14 — Hacia Jaisalmer y la noche en el desierto del Thar
 El traslado a **Jaisalmer** es el más largo con el conductor: unas cinco horas por un paisaje cada vez más seco. El equipaje grande se deja en el hotel de Jaisalmer y por la tarde se sale hacia las dunas de **Sam** o de **Khuri**, a 40-50 kilómetros, para dormir en un campamento de tiendas. Paseo en camello al atardecer, cena alrededor del fuego con la música de los Manganiyar, los músicos del desierto, y una noche bajo un cielo con poquísima luz artificial.
 
-*Las dunas de Sam son las más espectaculares, pero también las más concurridas, con decenas de campamentos y jeeps; Khuri es más pequeña y tranquila.* La calidad de los campamentos varía muchísimo: conviene elegir alojamientos con reseñas recientes y un trato a los animales declarado, y reservarlos uno mismo en lugar de dejar que los elija el conductor.
+*Las dunas de Sam son las más espectaculares, pero también las más concurridas, con decenas de campamentos y jeeps; Khuri es más pequeña y tranquila.* Nosotros dormimos en un campamento de tiendas en Khuri. La calidad de los campamentos varía muchísimo: conviene elegir alojamientos con reseñas recientes y un trato a los animales declarado, y reservarlos uno mismo en lugar de dejar que los elija el conductor.
 
 **En la práctica:** Jodhpur-Jaisalmer unas 5 horas en coche · campamento de tiendas con cena, desayuno y camello, orientativamente 3.000-8.000 rupias por persona según la categoría · en el desierto, de noche, en diciembre-enero se baja de los 5 °C.
 
@@ -169,19 +169,19 @@ Por la tarde, el paseo en barca por el **lago Pichola**, con parada en el **Jag 
 ### Día 19 — De Udaipur a Delhi y salida
 Una última mañana tranquila en Udaipur, quizá con un desayuno junto al lago, y luego la vuelta a **Delhi** para la conexión internacional, a menudo nocturna. Quien tiene el vuelo por la tarde tiene tiempo para un último paseo por los ghats y para las compras ligeras que caben en la maleta. El aeropuerto de Udaipur está a una media hora del centro: conviene salir con margen, porque el tráfico alarga los tiempos.
 
-La solución más cómoda es el vuelo interno, una hora y media aproximadamente. *En Delhi el vuelo interno puede llegar a una terminal distinta de la del vuelo intercontinental: hay que comprobarlo en el billete, contando el tiempo para desplazarse y repetir los controles.* Quien tiene un vuelo a Europa en las primeras horas del día siguiente coge una habitación cerca del aeropuerto, en **Aerocity**, para unas horas de descanso. Las rupias sobrantes conviene gastarlas antes de salir, porque fuera de la India se cambian mal.
+Nosotros volvimos a Delhi en tren. Los directos, como el Chetak Express y el Mewar Express, tardan unas 12 horas y viajan de noche: el vuelo intercontinental hay que ponerlo después de la llegada, con margen. Quien tiene menos tiempo coge el vuelo interno, una hora y media aproximadamente. *En Delhi el vuelo interno puede llegar a una terminal distinta de la del vuelo intercontinental: hay que comprobarlo en el billete, contando el tiempo para desplazarse y repetir los controles.* Quien tiene un vuelo a Europa en las primeras horas del día siguiente coge una habitación cerca del aeropuerto, en **Aerocity**, para unas horas de descanso. Las rupias sobrantes conviene gastarlas antes de salir, porque fuera de la India se cambian mal.
 
-**En la práctica:** aeropuerto de Udaipur a unos 30 minutos del centro · vuelo Udaipur-Delhi 4.000-8.000 rupias si se reserva pronto · dejar al menos 4-5 horas entre la llegada del vuelo interno y el vuelo intercontinental, por los retrasos frecuentes en invierno.
+**En la práctica:** el tren Udaipur-Delhi hay que reservarlo con antelación, como los nocturnos de la ida · aeropuerto de Udaipur a unos 30 minutos del centro · vuelo Udaipur-Delhi 4.000-8.000 rupias si se reserva pronto · dejar al menos 4-5 horas entre la llegada del vuelo interno y el vuelo intercontinental, por los retrasos frecuentes en invierno.
 
 ## Dove abbiamo dormito
 - **Delhi:** Karol Bagh o Connaught Place en gama media, South Delhi para la tranquilidad, Aerocity cerca del aeropuerto para la última noche o para llegadas de madrugada. La primera noche conviene estar cerca de una estación de metro, ya que la tarde siguiente se sale en tren desde Nueva Delhi.
-- **Benarés:** en los **ghats** o en los callejones justo detrás, entre Assi y Dashashwamedh: guesthouses baratas desde 1.500 rupias, hoteles heritage en las havelis sobre el río en gama media y alta. Los hoteles de cadena de la ciudad nueva (Cantonment) son cómodos pero quedan lejos del río, y el río es el motivo para estar aquí.
+- **Benarés:** nosotros en el Wander Station Varanasi, junto al río en Rana Mahal Ghat: correcto, nada excepcional. En general, en los **ghats** o en los callejones justo detrás, entre Assi y Dashashwamedh: guesthouses baratas desde 1.500 rupias, hoteles heritage en las havelis sobre el río en gama media y alta. Los hoteles de cadena de la ciudad nueva (Cantonment) son cómodos pero quedan lejos del río, y el río es el motivo para estar aquí.
 - **Agra:** Taj Ganj y Fatehabad Road, a pie desde la entrada este.
 - **Ranthambore:** lodges y hoteles en la carretera del parque en Sawai Madhopur, muchos con la recogida para los safaris incluida.
 - **Jaipur:** nosotros recomendamos muchísimo el **Jaipur Heritage Palace**, una pasada: cuesta poco y tiene un servicio superatento, con un desayuno exagerado en su alojamiento gemelo, buenísimo de verdad. En general, havelis y hoteles heritage en la ciudad vieja o en Bani Park.
 - **Pushkar:** guesthouses con terraza sobre el lago; durante la feria de camellos, precios multiplicados y reserva con meses de antelación.
 - **Jodhpur:** havelis bajo el fuerte, Ghanta Ghar y Navchokiya.
-- **Jaisalmer:** hoteles en las havelis bajo el fuerte; campamento de tiendas en Sam o Khuri para la noche en el desierto.
+- **Jaisalmer:** hoteles en las havelis bajo el fuerte; campamento de tiendas para la noche en el desierto: el nuestro, en Khuri, más tranquila que Sam.
 - **Udaipur:** Lal Ghat y Gangaur Ghat en gama económica y media, Ambrai y Hanuman Ghat por las vistas; palacios-hotel sobre el lago en gama de lujo.
 - **Con el conductor:** mejor reservar los hoteles uno mismo y preguntar si tienen alojamiento para los conductores. Si el conductor «conoce un sitio mejor», a menudo solo conoce una comisión mejor.
 
@@ -208,10 +208,10 @@ La solución más cómoda es el vuelo interno, una hora y media aproximadamente.
 - **Seguridad del equipaje:** los robos son raros, pero ocurren. Una cadena o un candado para atar la mochila bajo la litera; documentos, dinero y teléfono encima, también mientras se duerme. La litera de arriba es más reservada y queda lejos del pasillo. En la estación, cuidado con los carteristas.
 - **Coche con conductor:** de Agra a Udaipur, es decir, Agra-Ranthambore, Ranthambore-Jaipur, Jaipur-Pushkar-Jodhpur, Jodhpur-Jaisalmer y vuelta, Jodhpur-Ranakpur-Udaipur. A las dunas del Thar se llega con el jeep del campamento o con el conductor. Orientativamente, 2.800-4.000 rupias al día para todo Rajastán, con peajes y aparcamientos por aclarar, y propina al final del viaje.
 - **En Benarés:** se camina por los ghats y los callejones; las barcas unen los ghats por el río; tuk-tuks y e-rickshaws para las distancias hacia la estación, la ciudad nueva y Sarnath.
-- **Regreso:** vuelo Udaipur-Delhi, alrededor de 1 hora y media.
+- **Regreso:** nosotros en tren de Udaipur a Delhi, unas 12 horas con los directos nocturnos; como alternativa el vuelo, alrededor de 1 hora y media.
 
 ## Cómo elegir al conductor en Rajastán
-Nuestro conductor era un chiflado, y no lo recomiendo. El nombre no lo digo. Aquí abajo, en cambio, cómo elegir uno bueno.
+Nuestro conductor era un chiflado, y no lo recomiendo. El nombre no lo digo. Un episodio para hacerse una idea: para ahorrarse 2 € de peaje cogió una pista de tierra que estaban asfaltando, y la recorrió en sentido contrario. Dos euros ahorrados, eso sí. El consejo es sencillo: peajes y recorrido se aclaran con el conductor antes de salir. Aquí abajo, en cambio, cómo elegir uno bueno.
 - **Reservar a través de una agencia registrada.** El Ministerio de Turismo indio publica las listas de operadores y transportistas turísticos aprobados, estado por estado. Una agencia registrada tiene una dirección, responde si algo sale mal y puede cambiar al conductor. También el hotel de la primera noche en Agra puede recomendar un servicio con el que trabaje desde hace años.
 - **Leer reseñas recientes**, del último año, y buscar las que citan el nombre del conductor, no solo el de la agencia. Las agencias grandes pagan publicidad; las reseñas dicen cómo conduce quien te lleva.
 - **Pedir dos o tres presupuestos** con el mismo itinerario, y compararlos partida por partida.
@@ -279,7 +279,7 @@ Precios por persona en habitación doble, vuelos intercontinentales excluidos (I
 - **Elegir uno mismo el campamento del desierto:** el más barato rara vez es el mejor, por higiene y por los animales.
 
 ## Chiusura personale
-La India la hicimos a finales de febrero, Benarés y luego Rajastán. Me acuerdo de las dos noches en litera, que al final no estaban tan mal como pensábamos (los baños aparte, ya nos entendemos). El Taj Mahal visto dos veces, al atardecer y al amanecer del día siguiente. Y el safari de la mañana en Ranthambore: nos habíamos movido tarde y nos tocó el canter, pero vimos tres tigres y dos ositos que corrían.
+La India la hicimos a finales de febrero de 2026, Benarés y luego Rajastán. Me acuerdo de las dos noches en litera, que al final no estaban tan mal como pensábamos (los baños aparte, ya nos entendemos). El Taj Mahal visto dos veces, al atardecer y al amanecer del día siguiente. Y el safari de la mañana en Ranthambore: nos habíamos movido tarde y nos tocó el canter, pero vimos tres tigres y dos ositos que corrían.
 
 Luego Jaipur, con las cenas de maharajá en el Jamavar y en el 1135 AD, donde al final nos invitaron a ver la sala privada de los maharajás, en el último piso. De día siempre comimos en la calle y, aunque parezca mentira, la tripa siempre nos respondió bien. El conductor, en cambio, era un chiflado: no lo recomiendo.
 

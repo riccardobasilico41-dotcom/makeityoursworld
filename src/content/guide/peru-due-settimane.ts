@@ -42,7 +42,7 @@ export const guidaPeruDueSettimane: Guida = {
     'Lima, Arequipa e il Colca, il Titicaca, Cusco, la Valle Sacra e Machu Picchu: quattordici giorni salendo di quota un gradino alla volta.',
   verificatoAl: 'dicembre 2026',
   intro: [
-    "In Perù sono stato tre volte, nel 2018, nel 2021 e nel 2024. Il giro completo dura un mese; qui ne tengo la parte andina, quella che quasi tutti fanno al primo viaggio. Rispetto al viaggio lungo ho invertito il senso di marcia: si parte dal sud e si sale per gradi, prima Arequipa a 2.300 metri, poi il Colca, Puno a 3.812 e infine Cusco. Machu Picchu arriva alla fine, quando il corpo si è abituato alla quota.",
+    "In Perù sono stato tre volte, nel 2018, nel 2021 e nel 2024. Il giro completo dura un mese; qui ne tengo la parte andina, quella che quasi tutti fanno al primo viaggio, e che ho fatto due volte, nel 2018 e nel 2021, sempre ad agosto. Rispetto al viaggio lungo ho invertito il senso di marcia: si parte dal sud e si sale per gradi, prima Arequipa a 2.300 metri, poi il Colca, Puno a 3.812 e infine Cusco. Machu Picchu arriva alla fine, quando il corpo si è abituato alla quota.",
     "Per ogni giorno trovi le tratte con chilometri e tempi, gli indirizzi, gli orari e i biglietti dei siti, le coordinate da aprire nel telefono. In fondo le regole 2026 di Machu Picchu, il conto del Boleto Turístico, i numeri utili e due estensioni da 3-4 giorni: l'Amazzonia e Huaraz. Gli alloggi non hanno un nome perché non me li sono annotati.",
     "Le regole d'ingresso, Machu Picchu e il Boleto li ho verificati a fine ottobre 2026; il 2 dicembre ho ricontrollato la scheda di Viaggiare Sicuri, Santa Catalina e il bus dell'aeroporto di Lima. Prima di pagare qualcosa di caro, guarda il sito ufficiale.",
   ],
@@ -157,7 +157,7 @@ export const guidaPeruDueSettimane: Guida = {
       titolo: 'Titicaca: Uros, Taquile e la notte ad Amantaní',
       paginaSito: '/esperienze/peru/homestay-amantani',
       racconto:
-        "In barca dal porto di Puno agli Uros, le isole galleggianti di totora. Va detto con onestà: è una messa in scena turistica, mezz'ora interessante e poco più. Poi Taquile, Patrimonio UNESCO per la tessitura, con il pranzo e la vista sulla parte boliviana del lago; a quasi 4.000 metri il sentiero va fatto piano. Ad Amantaní abbiamo dormito in casa di una famiglia, abbiamo cenato con loro e siamo saliti al tempio di Pachatata per il tramonto. Senza riscaldamento la notte si gela. La mattina dopo, di nuovo in barca verso Puno: è il momento del lago che mi è rimasto più impresso. Nel pomeriggio, chi ha energie va alle torri funerarie di Sillustani sulla laguna di Umayo.",
+        "In barca dal porto di Puno agli Uros, le isole galleggianti di totora. Va detto con onestà: è una messa in scena turistica, mezz'ora interessante e poco più. Poi Taquile, Patrimonio UNESCO per la tessitura, con il pranzo e la vista sulla parte boliviana del lago; a quasi 4.000 metri il sentiero va fatto piano. Ad Amantaní abbiamo dormito in casa di una famiglia, abbiamo cenato con loro, quello che la famiglia prepara di solito agli ospiti, e siamo saliti al tempio di Pachatata per il tramonto. Senza riscaldamento la notte si gela. La mattina dopo, di nuovo in barca verso Puno: è il momento del lago che mi è rimasto più impresso. Nel pomeriggio, chi ha energie va alle torri funerarie di Sillustani sulla laguna di Umayo.",
       tratte: [{ da: 'Puno', a: 'Sillustani (giorno 8, facoltativo)', km: 33, minuti: 38 }],
       luoghi: g(11).luoghi,
       mangiare: [],
@@ -224,7 +224,7 @@ export const guidaPeruDueSettimane: Guida = {
       titolo: 'Ollantaytambo e il treno per Aguas Calientes',
       paginaSito: '/destinazioni/peru/machu-picchu',
       racconto:
-        "La mattina la fortezza a terrazze sopra Ollantaytambo, l'insediamento inca ancora abitato secondo l'impianto originale. Conviene salire presto, prima dei gruppi da Cusco, e poi girare le stradine dove i canali inca scorrono ancora lungo i muri. Nel pomeriggio il treno per Aguas Calientes, circa un'ora e mezza lungo l'Urubamba, con la valle che si stringe. Io a Machu Picchu ci sono arrivato in tre modi: con un trekking di cinque giorni, col pulmino fino a Hidroeléctrica proseguendo a piedi, e in treno in classe economica. Aguas Calientes è un paese di passaggio: cena presto, domani la sveglia è col buio.",
+        "La mattina la fortezza a terrazze sopra Ollantaytambo, l'insediamento inca ancora abitato secondo l'impianto originale. Conviene salire presto, prima dei gruppi da Cusco, e poi girare le stradine dove i canali inca scorrono ancora lungo i muri. Nel pomeriggio il treno per Aguas Calientes, circa un'ora e mezza lungo l'Urubamba, con la valle che si stringe. Io a Machu Picchu ci sono arrivato in tre modi: con un trekking di cinque giorni, col pulmino fino a Hidroeléctrica proseguendo a piedi, e in treno in classe economica. Nel giro andino ad Aguas Calientes ci sono arrivato a piedi da Hidroeléctrica. Aguas Calientes è un paese di passaggio: cena presto, domani la sveglia è col buio.",
       tratte: g(8).tratte,
       luoghi: [luogo(6, 'Parque Arqueológico de Ollantaytambo'), ...g(8).luoghi],
       mangiare: [],

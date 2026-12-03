@@ -1,7 +1,7 @@
 # Jordania: Fin de Año entre Petra, Wadi Rum y el Mar Muerto
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** 27 de diciembre - 3 de enero *(Fin de Año; viaje hecho en el periodo de fuerte caída turística posterior al estallido del conflicto entre Israel y Palestina en octubre de 2023, cuando Jordania se vació de turistas a pesar de seguir siendo un país seguro y plenamente accesible)*
+**Periodo del viaggio:** 27 de diciembre de 2023 - 3 de enero de 2024 *(Fin de Año; viaje hecho en el periodo de fuerte caída turística posterior al estallido del conflicto entre Israel y Palestina en octubre de 2023, cuando Jordania se vació de turistas a pesar de seguir siendo un país seguro y plenamente accesible)*
 **Durata:** 8 días, 7 noches
 **Compagni di viaggio:** con amigos, organizado a través de un DMC local, con coordinador sobre el terreno para traslados, guías y actividades (útil para contactar si quieres replicar el mismo itinerario)
 **Categoria:** Medio Oriente · Giordania · Capodanno · deserto · storia
@@ -62,7 +62,7 @@ Es el día por el que se viene a Jordania, y lo dedicamos entero a **Petra**, pa
 
 Entramos por el **Siq**, la garganta excavada por el agua en la arenisca rosa. Mide un kilómetro y medio aproximadamente, en algunos puntos apenas tres metros de ancho, encajonada entre paredes altísimas. Tras media hora o cuarenta minutos de camino, por una grieta estrecha apareció el **Tesoro (Al-Khazneh)**: 39-40 metros de fachada esculpida en la roca, el monumento símbolo del país, aún más famoso por *Indiana Jones y la última cruzada*. Verlo a la salida del Siq, sin la multitud delante, vale por sí solo el viaje.
 
-Desde allí el sitio se extiende por más de 8 km y 800 monumentos, Tumbas Reales incluidas. Para quien tenga piernas y tiempo, el verdadero reto es el **Monasterio (Ad-Deir)**: más de 800 escalones tallados en la roca, 40-45 minutos de subida empinada. Arriba está el segundo gran monumento de Petra, más macizo que el Tesoro (45 metros de altura por 50 de ancho), y el esfuerzo se ve recompensado. Antes de bajar, un té con menta en el quiosco de enfrente.
+Desde allí el sitio se extiende por más de 8 km y 800 monumentos, Tumbas Reales incluidas. Para quien tenga piernas y tiempo, el verdadero reto es el **Monasterio (Ad-Deir)**: más de 800 escalones tallados en la roca, 40-45 minutos de subida empinada. Arriba está el segundo gran monumento de Petra, más macizo que el Tesoro (45 metros de altura por 50 de ancho), y el esfuerzo se ve recompensado. Antes de bajar, un té con menta en el quiosco de enfrente. *Mi recuerdo: subimos a pie durante al menos dos o tres horas, pero hasta arriba no llegamos.*
 
 Por la noche, el hammam de **Al Yhakor** (Al Yakhor Turkish Bath, en Wadi Musa) nos soltó las piernas después de un día entero a pie.
 

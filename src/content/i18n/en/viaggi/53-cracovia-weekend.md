@@ -87,6 +87,8 @@ We were back in Kraków in the early afternoon for the last round: the **Rynek U
 - **Warsaw:** it's not a half-day extension. It's a different Poland, that of the capital rebuilt from scratch after the destruction of the war, and deserves an itinerary of its own.
 
 ## Dove abbiamo dormito
+We stayed in the center, near the Old Town. I don't remember the name of the place.
+
 The **historic center** inside the Planty is the most convenient choice: everything on foot, with most of the tourist offering concentrated there. **Kazimierz** is the more lived-in and generally cheaper alternative, ten to fifteen minutes' walk from Rynek Główny, with an evening life of its own that the historic center doesn't have.
 
 ## Dove abbiamo mangiato

@@ -44,7 +44,7 @@ Fonte: suggerimenti Google US (hl=en, gl=us), nessun volume. Titolo max 60 carat
 | india-rajasthan-varanasi | india rajasthan itinerary | Rajasthan and Varanasi itinerary 17 days: Ganges to Thar |
 | india-sud-taj-mahal | south india itinerary | South India itinerary 17 days: Tamil Nadu, Kerala, Hampi |
 | indonesia-itinerario | indonesia itinerary 1 month | Indonesia itinerary 35 days: Sumatra to Sulawesi |
-| islanda-2024 | iceland itinerary | Iceland itinerary 9 days: Ring Road by tent |
+| islanda-2023 | iceland itinerary | Iceland itinerary 9 days: Ring Road by tent |
 | isole-siciliane | sicilian islands itinerary | Sicilian islands itinerary 12 days: Egadi to Lampedusa |
 | lapponia-svedese-abisko | swedish lapland itinerary | Swedish Lapland itinerary 7 days: Abisko aurora, costs |
 | lisbona-weekend | how many days do you need in lisbon | Lisbon itinerary 4 days: Alfama, Belém, Sintra |

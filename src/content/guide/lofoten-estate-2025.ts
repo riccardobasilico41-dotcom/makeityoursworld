@@ -268,7 +268,7 @@ export const guidaLofotenEstate2025: Guida = {
         { nome: 'Festvågtind', gps: [68.17806, 14.22527], nota: 'Partenza dal parcheggio sulla strada prima di Henningsvær: circa 3 km e 500 m di dislivello, circa 3 ore tra salita e discesa. Roccia e terreno sabbioso: servono scarpe con suola che tiene. Dopo 40 minuti un laghetto: a destra un belvedere facile, a sinistra la vetta.', fonti: ['osm'] },
       ],
       mangiare: [
-        { nome: 'Kringla', cosa: 'Panetteria per la colazione, vicino agli appartamenti', indirizzo: 'Svolvær', stato: 'usato', fonti: [] },
+        { nome: 'Kringla Bakeri & Konditori', cosa: 'Panetteria per la colazione, vicino agli appartamenti', indirizzo: 'Torget 21, 8300 Svolvær', stato: 'usato', fonti: [] },
         { nome: 'Fiskekrogen', cosa: 'Pesce sul canale. Prenota e chiedi un tavolo alla finestra', indirizzo: 'Henningsvær', stato: 'usato', fonti: [] },
         { nome: 'Paleo Arctic', cosa: 'Il migliore del viaggio: un po\' più caro della media, qualità nettamente superiore. Prenota', indirizzo: 'Svolvær', stato: 'usato', fonti: [] },
       ],
@@ -280,7 +280,7 @@ export const guidaLofotenEstate2025: Guida = {
       titolo: 'Lofotr, il Reinebringen e Nesland',
       paginaSito: '/esperienze/norvegia/reinebringen',
       racconto:
-        'Pieno di benzina e 55 minuti fino al Viking Museum di Borg: film introduttivo, esposizione curata e la ricostruzione della longhouse. Fuori si tira con l\'arco e l\'ascia; io ho lasciato perdere, tra il freddo e le attese. Pranzo al DIGG di Leknes, semplice e buono. Nel primo pomeriggio Reine e il Reinebringen: 1.978 scalini di pietra posati da sherpa nepalesi, 448 metri di dislivello in 1,1 km. Facile ma faticoso: io ci ho messo un\'ora e cinquanta in tutto, 45 minuti di salita, mezz\'ora in cima e mezz\'ora di discesa. La vista ripaga, ma solo con cielo sereno. Cena al Ramberg Resort e passeggiata sulla spiaggia.',
+        'Pieno di benzina e 55 minuti fino al Viking Museum di Borg: film introduttivo, esposizione curata e la ricostruzione della longhouse. Fuori si tira con l\'arco e l\'ascia; io ho lasciato perdere, tra il freddo e le attese. Pranzo al DIGG di Leknes, semplice e buono. Nel primo pomeriggio Reine e il Reinebringen: 1.978 scalini di pietra posati da sherpa nepalesi, 448 metri di dislivello in 1,1 km. Facile ma faticoso: io ci ho messo un\'ora e cinquanta in tutto, 45 minuti di salita, mezz\'ora in cima e mezz\'ora di discesa. La vista ripaga, ma solo con cielo sereno. Il mio ricordo: è stata una botta di fortuna, c\'era il sole con un vento fortissimo, e il giorno dopo è arrivata la pioggia. Cena al Ramberg Resort e passeggiata sulla spiaggia.',
       tratte: [
         { da: 'Svolvær', a: 'Lofotr Viking Museum (Borg)', km: 56, minuti: 62, nelMioViaggio: '55 minuti' },
         { da: 'Borg', a: 'Leknes', km: 13, minuti: 17 },
@@ -297,7 +297,7 @@ export const guidaLofotenEstate2025: Guida = {
         { nome: 'DIGG Restaurant', cosa: 'Pranzo semplice e buono, non memorabile', indirizzo: 'Leknes', stato: 'usato', fonti: [] },
         { nome: 'Ramberg Resort', cosa: 'Cena a due passi dalla spiaggia di Ramberg', indirizzo: 'Ramberg, Flakstad', stato: 'usato', fonti: [] },
       ],
-      dormire: 'Casa Flakstad, un rorbu privato sul fiordo a Nesland, tre notti: la sistemazione più isolata e silenziosa del viaggio. Porta spesa e una torcia.',
+      dormire: 'Casa Flakstad, un rorbu privato sul fiordo a Nesland, tre notti: la sistemazione più isolata e silenziosa del viaggio. Porta spesa e una torcia. Il mio ricordo: il sole di mezzanotte l\'abbiamo visto da qui, con il fiordo davanti e il sole a filo del mare. È stato emozionante.',
       nota: 'Fai il pieno a Leknes: più a ovest i distributori sono pochi.',
       costiNoti: ['Parcheggio a Reine 200 NOK per 3 ore', 'Lofotr circa 250 NOK in alta stagione'],
     },

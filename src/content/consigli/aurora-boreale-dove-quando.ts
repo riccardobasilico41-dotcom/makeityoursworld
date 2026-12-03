@@ -9,7 +9,7 @@ export const consiglioAurora: Consiglio = {
     en: 'Green northern lights rising above a snowy mountain near Tromsø under a starry sky',
     es: 'Aurora boreal verde sobre una montaña nevada cerca de Tromsø, con el cielo lleno de estrellas',
   },
-  viaggi: ['lapponia-svedese-abisko', 'tromso', 'islanda-2024', 'lofoten-estate-2025'],
+  viaggi: ['lapponia-svedese-abisko', 'tromso', 'islanda-2023', 'lofoten-estate-2025'],
   testi: {
     it: {
       titolo: 'Aurora boreale: dove e quando vederla (Abisko, Tromsø, Islanda)',
@@ -25,7 +25,7 @@ export const consiglioAurora: Consiglio = {
 
 **Tromsø, Norvegia.** È la città più comoda per l’aurora: aeroporto a 5 km dal centro, tanti operatori, tante uscite ogni sera ([il viaggio](/viaggi/tromso), [la destinazione](/destinazioni/norvegia/tromso)). Il limite è il meteo della costa, spesso nuvoloso: per questo qui si «insegue» l’aurora in minibus. Noi siamo usciti due volte. La prima siamo rimasti subito fuori città, la seconda siamo dovuti andare un bel po’ più in là, praticamente verso la Svezia. Con il cielo sereno si può provare anche dall’alto della funivia Fjellheisen, senza uscire dalla città.
 
-**Islanda in inverno.** È l’altra meta classica: si guida fuori da Reykjavík, lontano dalle luci, e si cerca il cielo libero. Io però in Islanda ci sono stato a fine luglio ([in tenda sulla Ring Road](/viaggi/islanda-2024)), quando alle due di notte c’era ancora luce: d’estate l’aurora non si vede. Vale anche per le [Lofoten a luglio](/viaggi/lofoten-estate-2025): sole di mezzanotte, niente aurora. Se vuoi l’aurora in Islanda o alle Lofoten, il viaggio va fatto tra settembre e marzo.
+**Islanda in inverno.** È l’altra meta classica: si guida fuori da Reykjavík, lontano dalle luci, e si cerca il cielo libero. Io però in Islanda ci sono stato a fine luglio ([in tenda sulla Ring Road](/viaggi/islanda-2023)), quando alle due di notte c’era ancora luce: d’estate l’aurora non si vede. Vale anche per le [Lofoten a luglio](/viaggi/lofoten-estate-2025): sole di mezzanotte, niente aurora. Se vuoi l’aurora in Islanda o alle Lofoten, il viaggio va fatto tra settembre e marzo.
 
 ## Quando andare: mesi, buio e luna
 - **Stagione:** da fine settembre a fine marzo. Fuori da questi mesi al nord non fa abbastanza buio.
@@ -92,7 +92,7 @@ Almeno tre o quattro, per avere più possibilità di trovare una sera serena.`,
 
 **Tromsø, Norway.** The easiest city for the aurora: the airport is 5 km from the centre, there are plenty of operators and plenty of trips every night ([the trip](/viaggi/tromso), [the destination](/destinazioni/norvegia/tromso)). The catch is the coastal weather, often cloudy, which is why people chase the lights by minibus. We went out twice. The first time we stayed just outside town; the second time we had to drive a long way, almost to Sweden. On a clear night you can also try from the top of the Fjellheisen cable car without leaving town.
 
-**Iceland in winter.** The other classic: you drive out of Reykjavík, away from the lights, and look for a clear sky. But my Iceland trip was in late July ([camping on the Ring Road](/viaggi/islanda-2024)), when it was still light at 2am: in summer there is no aurora. The same goes for [Lofoten in July](/viaggi/lofoten-estate-2025): midnight sun, no northern lights. If you want the aurora in Iceland or Lofoten, travel between September and March.
+**Iceland in winter.** The other classic: you drive out of Reykjavík, away from the lights, and look for a clear sky. But my Iceland trip was in late July ([camping on the Ring Road](/viaggi/islanda-2023)), when it was still light at 2am: in summer there is no aurora. The same goes for [Lofoten in July](/viaggi/lofoten-estate-2025): midnight sun, no northern lights. If you want the aurora in Iceland or Lofoten, travel between September and March.
 
 ## When to go: months, darkness and the moon
 - **Season:** late September to late March. Outside these months it never gets dark enough up north.
@@ -159,7 +159,7 @@ At least three or four, to give yourself a better chance of a clear evening.`,
 
 **Tromsø, Noruega.** Es la ciudad más cómoda para la aurora: aeropuerto a 5 km del centro, muchos operadores y muchas salidas cada noche ([el viaje](/viaggi/tromso), [el destino](/destinazioni/norvegia/tromso)). El problema es el clima de la costa, a menudo nublado: por eso aquí la aurora se «persigue» en minibús. Salimos dos veces. La primera nos quedamos justo a las afueras; la segunda tuvimos que irnos bastante lejos, prácticamente hacia Suecia. Con el cielo despejado también se puede intentar desde lo alto del teleférico Fjellheisen, sin salir de la ciudad.
 
-**Islandia en invierno.** Es el otro clásico: se conduce fuera de Reikiavik, lejos de las luces, buscando cielo despejado. Pero yo estuve en Islandia a finales de julio ([en tienda por la Ring Road](/viaggi/islanda-2024)), cuando a las dos de la madrugada aún había luz: en verano no hay auroras. Lo mismo vale para las [Lofoten en julio](/viaggi/lofoten-estate-2025): sol de medianoche y ninguna aurora. Si quieres ver la aurora en Islandia o en las Lofoten, el viaje tiene que ser entre septiembre y marzo.
+**Islandia en invierno.** Es el otro clásico: se conduce fuera de Reikiavik, lejos de las luces, buscando cielo despejado. Pero yo estuve en Islandia a finales de julio ([en tienda por la Ring Road](/viaggi/islanda-2023)), cuando a las dos de la madrugada aún había luz: en verano no hay auroras. Lo mismo vale para las [Lofoten en julio](/viaggi/lofoten-estate-2025): sol de medianoche y ninguna aurora. Si quieres ver la aurora en Islandia o en las Lofoten, el viaje tiene que ser entre septiembre y marzo.
 
 ## Cuándo ir: meses, oscuridad y luna
 - **Temporada:** de finales de septiembre a finales de marzo. Fuera de esos meses no oscurece lo suficiente en el norte.

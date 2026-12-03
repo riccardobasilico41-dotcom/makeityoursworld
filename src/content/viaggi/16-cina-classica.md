@@ -43,15 +43,17 @@ Usciti dal cancello nord, abbiamo attraversato la strada e salito i gradini dell
 
 **In pratica:** Città Proibita chiusa il lunedì (salvo festivi), biglietti nominativi sul sito ufficiale o tramite app con il numero di passaporto, la vendita apre pochi giorni prima e i posti finiscono · Jingshan con biglietto di pochi yuan · per Tiananmen la prenotazione online può essere richiesta, conviene controllare prima · l'anatra laccata nei locali storici va prenotata per la sera.
 
-### Giorno 3 — La Grande Muraglia a Jinshanling
-Giornata intera: partenza al mattino presto e circa 2h30 di trasferimento. **Jinshanling** è il tratto solo in parte restaurato più accessibile da Pechino, una decina di chilometri di cinta lungo un crinale, con torri di guardia mezze crollate ed erba tra le pietre. Si cammina 3-4 ore su gradini irregolari, senza un metro d'ombra e senza punti di ristoro: acqua, cappello e scarpe con una buona suola sono obbligatori. In cambio, dopo mezz'ora di cammino ci si volta e non c'è nessuno.
+### Giorno 3 — La Grande Muraglia a Simatai e la Gubei Water Town
+Il tratto di Muraglia che abbiamo fatto noi è **Simatai**, a nord-est di Pechino, sopra la **Gubei Water Town**, un borgo d'acqua ricostruito ai piedi delle mura. Ci siamo arrivati con il transfer organizzato dall'hotel di Pechino e la notte l'abbiamo passata nel borgo. Sono circa due ore di strada; in alternativa al transfer si può prenotare un'auto con DiDi.
 
-*Alternative se la giornata piena non è possibile: **Mutianyu**, restaurato ma bello, con seggiovia per salire e slittino su rotaia per scendere, mezza giornata; **Gubei Water Town e Simatai**, l'unico tratto visitabile di notte, che però richiede un pernottamento fuori città. **Badaling** solo come ultima risorsa: è il più comodo e il più affollato del paese.* La luce migliore sul crinale è quella del mattino e del tardo pomeriggio; in inverno il vento sulla muraglia è gelido e i gradini possono ghiacciare, mentre in estate il caldo pesa più della fatica.
+Simatai è l'unico tratto vicino a Pechino che si visita anche di sera, con le torri illuminate. Di sera è aperto solo il pezzo tra la quinta e la sesta torre est: si sale e si scende per forza in funivia, e dalla stazione a monte sono circa quindici minuti a piedi. Chi vuole il tramonto prende la funivia mezz'ora o un'ora prima che cali il sole; da novembre a gennaio il sole tramonta prima che apra la visita serale.
 
-**In pratica:** per Jinshanling auto con autista o tour organizzato da Pechino, perché i mezzi pubblici sono scomodi · biglietto d'ingresso di circa 65 yuan da aprile a ottobre e 55 nel resto dell'anno, funivia a parte · Gubei Water Town con prenotazione online e notte in uno degli alberghi del borgo · ai festivi cinesi tutti i tratti vicini a Pechino si riempiono.
+*Alternative: **Jinshanling**, restaurato solo in parte, con torri mezze crollate e lunghi tratti senza nessuno, chiede una giornata intera da Pechino, circa 2h30 per lato e 3-4 ore di cammino su gradini irregolari, senza ombra né punti di ristoro. **Mutianyu**, restaurato ma bello, con seggiovia per salire e slittino su rotaia per scendere, si fa in mezza giornata. **Badaling** solo come ultima risorsa: è il più comodo e il più affollato del paese.* In inverno il vento sulla Muraglia è gelido e i gradini possono ghiacciare; in estate il caldo pesa più della fatica.
+
+**In pratica:** transfer dall'hotel di Pechino o auto con DiDi, circa 2 ore · visita serale da prenotare almeno un giorno prima, sull'account WeChat ufficiale della Gubei Water Town o tramite agenzia: biglietto unico per borgo, Muraglia e funivia andata e ritorno, circa 280 yuan · chi dorme in un hotel del borgo non paga l'ingresso al borgo e spende circa 120 yuan per Muraglia e funivia · orari serali indicativi 18:30-21:40 da maggio a ottobre, 17:30-20:10 da novembre ad aprile (fino alle 20:40 venerdì e sabato) · Jinshanling circa 65 yuan da aprile a ottobre e 55 nel resto dell'anno, funivia a parte.
 
 ### Giorno 4 — Tempio del Cielo, hutong e Palazzo d'Estate
-Sveglia presto e **Tempio del Cielo** all'apertura, ma per il parco più che per il tempio: lì, ogni mattina, centinaia di pensionati ballano, cantano in coro, giocano a carte e fanno esercizi con la spada. È la scena più bella e meno turistica della città, e alle dieci è già finita. Sulla strada verso nord vale una sosta al **Tempio dei Lama** (Yonghegong), il grande monastero buddhista tibetano della città, ancora attivo, con il fumo dell'incenso nei cortili e il Buddha alto diciotto metri scolpito in un unico tronco di sandalo nell'ultimo padiglione.
+La giornata è cominciata con il transfer da Gubei: siamo partiti presto dal borgo e, senza passare dall'hotel, siamo andati dritti al **Tempio del Cielo**, circa due ore di strada. Ci si va per il parco più che per il tempio: lì, ogni mattina, centinaia di pensionati ballano, cantano in coro, giocano a carte e fanno esercizi con la spada. È la scena più bella e meno turistica della città, e alle dieci è già finita: chi arriva da Gubei deve partire all'alba per vederla. Sulla strada verso nord vale una sosta al **Tempio dei Lama** (Yonghegong), il grande monastero buddhista tibetano della città, ancora attivo, con il fumo dell'incenso nei cortili e il Buddha alto diciotto metri scolpito in un unico tronco di sandalo nell'ultimo padiglione.
 
 Il pomeriggio siamo andati al **Palazzo d'Estate**, sul lago Kunming, meno monumentale della Città Proibita e molto più piacevole da camminare. Il Lungo Corridoio dipinto e la collina della Longevità si vedono in un paio d'ore; con più tempo si attraversa il lago in barca. Poi rientro in centro e ultima serata negli hutong. Un'avvertenza: quelli attorno a Houhai ormai sono bar e negozi, la vita vera è nei vicoli due isolati più in là.
 
@@ -99,7 +101,7 @@ Due o tre giardini bastano e avanzano. Il **Giardino dell'Umile Amministratore**
 **In pratica:** treni frequenti da Shanghai per Suzhou o Suzhou Nord, da prenotare anche il giorno prima · biglietti dei giardini tra circa 45 e 90 yuan secondo il giardino e la stagione, nominativi con passaporto · nelle festività cinesi i giardini sono pieni da evitare · in città ci si muove in metro o in taxi tramite app.
 
 ### Giorno 10 — Un villaggio d'acqua
-Una giornata in uno dei borghi costruiti sui canali attorno a Shanghai. **Zhujiajiao** si raggiunge in metropolitana in un'ora ed è il più comodo, ma anche il più commerciale. **Tongli** si combina bene con Suzhou e ha un giardino UNESCO. **Wuzhen** è il più curato e il più fotogenico, soprattutto il settore ovest illuminato di notte, ma è un borgo-museo da cui i residenti sono stati trasferiti. **Nanxun** è il meno battuto e l'unico ancora in parte abitato.
+Come villaggio d'acqua noi abbiamo scelto Suzhou, con i suoi canali. Chi vuole un borgo vero e proprio passa la giornata in uno di quelli costruiti sui canali attorno a Shanghai. **Zhujiajiao** si raggiunge in metropolitana in un'ora ed è il più comodo, ma anche il più commerciale. **Tongli** si combina bene con Suzhou e ha un giardino UNESCO. **Wuzhen** è il più curato e il più fotogenico, soprattutto il settore ovest illuminato di notte, ma è un borgo-museo da cui i residenti sono stati trasferiti. **Nanxun** è il meno battuto e l'unico ancora in parte abitato.
 
 *La scelta cambia la giornata più di quanto sembri: chi vuole solo vedere un canale prenda Zhujiajiao e non ci pensi più; chi ha una notte da spendere dorma a Wuzhen e veda il settore ovest dopo il tramonto.* In tutti i borghi le prime ore del mattino e quelle dopo cena sono le più tranquille, mentre a metà giornata arrivano i gruppi da Shanghai. Le barche a remi sui canali si prendono a prezzo fisso esposto all'imbarco; nei negozi di souvenir invece si contratta.
 
@@ -147,7 +149,7 @@ Molte compagnie permettono il check-in in città, alla stazione dell'Airport Exp
 **In pratica:** Airport Express da Hong Kong Station o Kowloon, biglietto più economico in andata e ritorno o con la Octopus card · in-town check-in alla stazione per molte compagnie · per i voli intercontinentali arrivare in aeroporto almeno due-tre ore prima · eventuale saldo residuo della Octopus card rimborsabile ai banchi MTR.
 
 ## Cosa vedere / cosa fare
-- **Il tratto di Muraglia giusto.** Jinshanling con una giornata piena e gambe in ordine, Mutianyu con mezza giornata, Gubei/Simatai per la versione notturna. Badaling solo se non c'è alternativa.
+- **Il tratto di Muraglia giusto.** Jinshanling con una giornata piena e gambe in ordine, Mutianyu con mezza giornata, Gubei/Simatai per la versione notturna, che è quella che abbiamo fatto noi, dormendo nel borgo. Badaling solo se non c'è alternativa.
 - **La Città Proibita fuori dall'asse centrale.** Grazie ai cortili laterali a est la visita non diventa una processione.
 - **Jingshan subito dopo.** Dieci minuti di salita che rendono leggibile tutto quello che si è appena attraversato.
 - **Il Tempio del Cielo alle sette del mattino**, per il parco più che per il tempio.
@@ -159,6 +161,7 @@ Molte compagnie permettono il check-in in città, alla stazione dell'Airport Exp
 - **Taipa Village a Macao**, più delle rovine di San Paolo.
 
 ## Dove abbiamo dormito
+- **Gubei Water Town:** una notte nel borgo ai piedi di Simatai, con il transfer organizzato dall'hotel di Pechino (o un'auto con DiDi). Chi dorme in un hotel del borgo non paga l'ingresso al borgo.
 - **Pechino:** Dongcheng, tra Wangfujing e gli hutong del lago Houhai. Conviene scegliere in base alla fermata della metropolitana più che al quartiere: la città è enorme e in superficie il traffico è pesante.
 - **Xi'an:** dentro le mura, nel quadrante attorno alla Torre della Campana. Si gira tutto a piedi e il Quartiere Musulmano è a dieci minuti.
 - **Shanghai:** ex Concessione Francese, la zona più piacevole e verde. Il Bund e Nanjing Road sono più centrali ma caotici; Pudong conviene solo per comodità di trasferimento.
@@ -195,14 +198,13 @@ Il consiglio che darei è partire preparati sulla cultura e andarci con calma. I
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026, ma in Cina le regole su visto, biglietteria, prenotazioni dei musei e pagamenti cambiano più in fretta che altrove: vanno riverificate sui canali ufficiali prima di partire.
 
 **Cosa manca ancora per chiudere la bozza:**
-- Anno e date esatte del viaggio.
-- Nomi degli alloggi effettivamente usati e prezzi pagati.
-- Quale tratto di Muraglia è stato fatto davvero e quale villaggio d'acqua è stato scelto.
-- Se Macao è stata una gita in giornata o un pernottamento.
+- Nomi degli alloggi effettivamente usati a Pechino, Xi'an, Shanghai e Hong Kong, e prezzi pagati.
 - Altri aneddoti veri al posto delle bozze, soprattutto in chiusura (i ricordi di Rick del 10/11/2026 sono già in apertura, al Giorno 6 e alla voce Pechino di «Dove abbiamo mangiato»).
 
+**Risposte di Rick (dicembre 2026):** il tratto di Muraglia è Gubei/Simatai, non Jinshanling, con notte alla Gubei Water Town e transfer organizzato dall'hotel di Pechino (si può usare anche DiDi): Giorno 3 riscritto e titolo cambiato. Villaggio d'acqua: Suzhou, confermata come scelta il 3/12/2026. Macao in giornata. Mese e anno del viaggio e mercato della trattativa al 70%: non li ricorda. Prezzi e orari serali di Simatai da TravelChinaGuide (agg. 30/11/2026): il sito ufficiale wtown.com non li pubblica in forma leggibile. Risolto il 3/12/2026: da Gubei siamo andati direttamente al Tempio del Cielo, quindi il Giorno 4 comincia con il transfer da Gubei.
+
 ## Foto/media
-- [ ] foto della Muraglia a Jinshanling con le torri non restaurate
+- [ ] foto della Muraglia a Simatai al tramonto o illuminata
 - [ ] foto della Città Proibita dai cortili laterali
 - [ ] foto dei tetti dorati dalla collina di Jingshan
 - [ ] foto del parco del Tempio del Cielo al mattino
@@ -210,7 +212,7 @@ Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026
 - [ ] foto della fossa numero uno dell'Esercito di Terracotta
 - [ ] foto del Bund e di Pudong all'ora blu
 - [ ] foto di un giardino di Suzhou
-- [ ] foto del villaggio d'acqua scelto
+- [ ] foto dei canali di Suzhou
 - [ ] foto dello Star Ferry in traversata
 - [ ] foto delle rovine di San Paolo e di Taipa Village
 - [ ] mappa del percorso Pechino-Xi'an-Shanghai-Hong Kong-Macao

@@ -22,7 +22,7 @@ export const guidaPeru: Guida = {
   autore: 'Rick',
   verificatoAl: 'ottobre 2026',
   intro: [
-    "In Perù sono stato tre volte, nel 2018, nel 2021 e nel 2024, sempre in autonomia: voli interni, bus turistici e notturni, il treno per Machu Picchu, i tour sul Titicaca e nel Colca, le guide in Amazzonia e le agenzie di Huaraz. Questo itinerario mette in fila in trentun giorni quello che ho visto in quei viaggi. Le prime diciassette giornate sono il Perù andino, le altre quattordici aggiungono l'Amazzonia e la Cordillera Blanca, che partono entrambe da Lima.",
+    "In Perù sono stato tre volte, nel 2018, nel 2021 e nel 2024, sempre in autonomia: voli interni, bus turistici e notturni, il treno per Machu Picchu, i tour sul Titicaca e nel Colca, le guide in Amazzonia e le agenzie di Huaraz. Questo itinerario mette in fila in trentun giorni quello che ho visto in quei viaggi. La parte andina l'ho fatta nel 2018 e nel 2021, sempre ad agosto. Le prime diciassette giornate sono il Perù andino, le altre quattordici aggiungono l'Amazzonia e la Cordillera Blanca, che partono entrambe da Lima.",
     "Sul sito c'è il racconto. Qui c'è quello che mi sarebbe servito in tasca: per ogni tappa le tratte con chilometri e tempi, gli indirizzi, gli orari e i biglietti dei siti, le coordinate da aprire nel telefono, i numeri utili, il conto del Boleto Turístico e le regole per prenotare Machu Picchu, il Cammino Inca e i trek della Cordillera Blanca. Gli alloggi non hanno un nome perché non me li sono annotati, e lo stesso vale per quasi tutti i prezzi pagati.",
     "Prezzi, orari e regole li ho ricontrollati a fine ottobre 2026 sulle fonti elencate in fondo. Nel 2026 sono cambiate parecchie cose: le regole di Machu Picchu e del Cammino Inca, l'accesso alla Laguna 69, la tassa di conservazione del santuario. Prima di pagare qualcosa di caro, guarda il sito ufficiale.",
   ],
@@ -297,7 +297,7 @@ export const guidaPeru: Guida = {
       titolo: 'In treno verso Aguas Calientes',
       paginaSito: '/destinazioni/peru/machu-picchu',
       racconto:
-        "Treno del mattino da Ollantaytambo ad Aguas Calientes: da qui le partenze sono più frequenti e costano meno che da Cusco. A Machu Picchu ci sono arrivato in più modi: con un trekking di cinque giorni, col pulmino fino a Hidroeléctrica e poi a piedi, e in treno, in classe economica. Aguas Calientes è un paese di passaggio: si cena presto e si va a letto, perché la sveglia è nel cuore della notte.",
+        "Treno del mattino da Ollantaytambo ad Aguas Calientes: da qui le partenze sono più frequenti e costano meno che da Cusco. A Machu Picchu ci sono arrivato in più modi: con un trekking di cinque giorni, col pulmino fino a Hidroeléctrica e poi a piedi, e in treno, in classe economica; nel giro andino ci sono arrivato a piedi da Hidroeléctrica. Aguas Calientes è un paese di passaggio: si cena presto e si va a letto, perché la sveglia è nel cuore della notte.",
       tratte: [
         { da: 'Ollantaytambo', a: 'Aguas Calientes (Machu Picchu Pueblo)', km: 30, minuti: 90, mezzo: 'treno PeruRail o IncaRail' },
       ],

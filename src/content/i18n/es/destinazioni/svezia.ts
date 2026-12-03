@@ -360,7 +360,7 @@ export const destinazioniSvezia: Destinazione[] = [
     costi: "El centro se visita gratis; la iglesia está cerrada hasta su reapertura prevista en 2027. La mina LKAB cuesta 590 SEK (unos 52 €) por persona por la visita guiada de 3 horas. El ICEHOTEL cuesta 325 SEK (unos 29 €) solo la visita de día hasta diciembre de 2026, desde 3.995 SEK (unos 350 €) por noche para 2 personas para dormir en una habitación de hielo. Habitación doble en hotel de gama media en la ciudad: aproximadamente 100-150 €/noche. Presupuesto diario orientativo por persona: 80-110 € con albergue STF y compra en el supermercado; 160-230 € con hotel en el centro y dos comidas fuera (30-50 € por comida); más de 400 € con una noche en el ICEHOTEL y una visita guiada.",
     erroriDaEvitare: [],
     miaEsperienza:
-      "Para mí Kiruna fue una base práctica más que un destino: a la ida la esencialidad del STF, a la vuelta el spa del Elite Hotel Frost, y de fondo la iglesia roja y el centro en transformación.",
+      "Para mí Kiruna fue una base práctica más que un destino: a la ida la esencialidad del STF, a la vuelta el spa del Elite Hotel Frost, en medio la Nochevieja en un pub famoso del centro (creo que se llamaba Bishops Arms), y de fondo la iglesia roja y el centro en transformación.",
     luoghi: [
       {
         nome: "Iglesia de Kiruna",
@@ -578,7 +578,7 @@ export const destinazioniSvezia: Destinazione[] = [
     giorniConsigliati: '2-3 noches, corazón del viaje',
     visitataPersonalmente: true,
     introduzione: "El motivo del viaje: un parque nacional con un microclima seco que lo convierte en uno de los mejores lugares del mundo para ver la aurora boreal, y la base para la moto de nieve, el trineo de huskies y la Aurora Sky Station.",
-    percheAndarci: "Ante todo por la aurora boreal. Después por la naturaleza ártica del parque nacional y por las dos actividades más adrenalínicas del viaje.",
+    percheAndarci: "Ante todo por la aurora boreal. Después por la naturaleza ártica del parque nacional y por la moto de nieve sobre el lago helado, la actividad más adrenalínica del viaje.",
     cosaVedere: [
       "La vista desde la Aurora Sky Station, en lo alto del monte Nuolja",
       "El lago helado del parque nacional",
@@ -600,7 +600,7 @@ export const destinazioniSvezia: Destinazione[] = [
       "No dejar un margen extra en los transportes: con el frío extremo los trenes a veces se cancelan (no a menudo, pero ocurre), y en esos casos los taxis de la zona tienden a subir un poco los precios",
     ],
     miaEsperienza:
-      "Abisko fue el corazón del viaje: la cena en altura en la Aurora Sky Station, la moto de nieve sobre el lago helado y el trineo de huskies bajo un cielo que en un momento dado se encendió de verdad. Son los recuerdos más fuertes de la semana.",
+      "Abisko fue el corazón del viaje: la cena en altura en la Aurora Sky Station, la moto de nieve sobre el lago helado y, esa noche, la aurora, que se dejó ver, aunque no por mucho tiempo. Son los recuerdos más fuertes de la semana.",
     luoghi: [
       {
         nome: "Aurora Sky Station",
@@ -633,7 +633,7 @@ export const destinazioniSvezia: Destinazione[] = [
         quando: "Invierno, con nieve.",
         tempo: "media jornada",
         costo: "salida nocturna con búsqueda de la aurora 240 €; versiones de día más cortas desde 70 €",
-        consiglio: "Bajo la aurora es una emoción que se queda.",
+        consiglio: "Nosotros no lo hicimos: en Abisko elegimos la moto de nieve. En Nochevieja las plazas se agotan pronto, así que conviene reservarlo antes de salir.",
       },
       {
         nome: "Parque nacional de Abisko y Lapporten",

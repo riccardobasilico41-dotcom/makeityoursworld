@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (itinerario, prezzi 2026, trasporti e regole verificati a ottobre 2026; ricordi personali da aggiungere dal diario)
 **Periodo del viaggio:**
 **Durata:** 21 giorni, 20 notti
-**Compagni di viaggio:** con amici, in autonomia, con autisti e guide locali, un fuoristrada con operatore autorizzato a Siwa, un volo interno, tre notti di crociera sul Nilo e un centro diving sul Mar Rosso
+**Compagni di viaggio:** con amici, in autonomia, con autisti e guide locali, un fuoristrada con operatore autorizzato a Siwa, un volo interno, tre notti di crociera sul Nilo in dahabiya e un centro diving sul Mar Rosso
 **Categoria:** Africa · Egitto · archeologia · deserto · oasi · crociera sul Nilo · immersioni · Mar Rosso
 
 ---
@@ -60,7 +60,7 @@ I prezzi per i turisti stranieri sono saliti più volte dal 2024. Le cifre sono 
 ### Crociera classica o dahabiya
 - **Nave da crociera (3-4 notti):** 60-150 cabine, piscina sul ponte, guida di gruppo inclusa nella maggior parte dei pacchetti. Indicativamente 450-1.200 $ a persona per 4 notti, tutto incluso tranne mance e qualche ingresso. Contro: decine di navi attraccano negli stessi posti agli stessi orari, e a Kom Ombo ed Edfu si visita in folla.
 - **Dahabiya (4-5 notti):** barca a vela con 6-12 cabine, attracchi su isole e rive dove le navi non si fermano. Indicativamente 250-500 $ a persona a notte. Contro: costa il doppio, e senza vento si va a rimorchio.
-- **La scelta di questo itinerario:** nave classica Assuan-Luxor di 3 notti, la più facile da incastrare. Chi può spendere di più e ha due giorni in più sceglie la dahabiya.
+- **La scelta di questo itinerario:** noi l'abbiamo fatta in dahabiya (il nome non lo so). Chi vuole spendere meno sceglie la nave classica Assuan-Luxor di 3 notti, la più facile da incastrare.
 
 ### Le immersioni nel Mar Rosso
 - **Il nord (Hurghada, Sharm, El Gouna):** relitti e reef famosi. Il **Thistlegorm**, nave britannica affondata nel 1941 con il suo carico di moto e camion, si fa in giornata da Hurghada o Sharm o in crociera; i relitti di **Abu Nuhas**; il parco di **Ras Mohammed** (Shark e Yolanda Reef) e lo stretto di **Tiran** da Sharm. Il Blue Hole di Dahab è bellissimo dalla cornice superficiale, mentre l'arco profondo è un'immersione tecnica che ha fatto molte vittime.
@@ -201,25 +201,25 @@ Siamo rientrati ad Assuan entro il primo pomeriggio. Chi non vuole fare sette or
 ### Giorno 12 — Philae e l'imbarco sulla crociera del Nilo
 La mattina siamo stati al **tempio di Philae**, dedicato a Iside, anche questo spostato su un'isola più alta per salvarlo dalle acque; si raggiunge in barca dal molo di Shellal. Sulla strada si vedono la **diga alta** e l'**obelisco incompiuto**, rimasto nella cava perché si era crepato durante il taglio. Il tempio è uno dei più belli dell'Egitto per la posizione, sull'acqua tra le rocce, e la mattina presto è il momento con la luce migliore e meno gruppi. Le barche per l'isola si prendono al molo, con il prezzo per l'intera barca da concordare per andata e ritorno.
 
-Nel primo pomeriggio ci siamo imbarcati sulla nave da crociera, ormeggiata lungo la Corniche. La prima notte la nave resta ferma ad Assuan; la sera molti pacchetti includono una visita a un **villaggio nubiano** sulla riva ovest. Le navi si ormeggiano spesso una accanto all'altra, e per arrivare a terra si attraversano le hall delle altre navi. *Sulle crociere le mance all'equipaggio si lasciano a fine viaggio, in una busta comune: conviene chiedere subito quanto è consigliato.*
+Nel primo pomeriggio ci siamo imbarcati sulla **dahabiya**, la barca a vela del Nilo. La prima notte si resta ad Assuan; la sera molti programmi includono una visita a un **villaggio nubiano** sulla riva ovest. Le grandi navi da crociera si ormeggiano spesso una accanto all'altra, e per arrivare a terra si attraversano le hall delle altre navi: con la dahabiya, piccola, questo problema non c'è. *Sulle crociere le mance all'equipaggio si lasciano a fine viaggio, in una busta comune: conviene chiedere subito quanto è consigliato.*
 
 **In pratica**
 - Philae 550 EGP, barca indicativamente 300-500 EGP a barca
-- Crociera Assuan-Luxor 3 notti: indicativamente 400-1.000 $ a persona secondo la nave
+- Dahabiya indicativamente 250-500 $ a persona a notte; la nave classica Assuan-Luxor di 3 notti 400-1.000 $ a persona
 - Controllare cosa è incluso: ingressi, guida, bevande, mance
 
 ### Giorno 13 — Crociera: Kom Ombo ed Edfu
-La nave è salpata all'alba verso nord. A metà mattina abbiamo attraccato a **Kom Ombo**, l'unico tempio doppio d'Egitto, dedicato a Sobek, il dio coccodrillo, e a Horus; accanto c'è il piccolo museo con le mummie di coccodrillo. Il tempio sta proprio sulla riva, a pochi passi dal molo, e ha due ingressi e due santuari gemelli, uno per ciascun dio. Tra una sosta e l'altra si sta sul ponte a guardare la riva: campi verdi, villaggi, palme, e dietro il deserto.
+Siamo salpati all'alba verso nord. A metà mattina abbiamo attraccato a **Kom Ombo**, l'unico tempio doppio d'Egitto, dedicato a Sobek, il dio coccodrillo, e a Horus; accanto c'è il piccolo museo con le mummie di coccodrillo. Il tempio sta proprio sulla riva, a pochi passi dal molo, e ha due ingressi e due santuari gemelli, uno per ciascun dio. Tra una sosta e l'altra si sta sul ponte a guardare la riva: campi verdi, villaggi, palme, e dietro il deserto.
 
-Nel pomeriggio siamo arrivati a **Edfu**, il tempio di Horus, il meglio conservato del Paese: tetto, pilone, sala ipostila e santuario quasi integri. Le navi attraccano tutte alla stessa ora, e i templi si riempiono. Chi può scendere per primo o visitare Edfu al mattino seguente trova molta meno gente. *Le guide della nave lavorano in gruppi grandi: chi vuole più tempo nei templi può staccarsi e tornare all'orario indicato.*
+Nel pomeriggio siamo arrivati a **Edfu**, il tempio di Horus, il meglio conservato del Paese: tetto, pilone, sala ipostila e santuario quasi integri. Le grandi navi attraccano tutte alla stessa ora, e i templi si riempiono. Chi può scendere prima di loro o visitare Edfu al mattino seguente trova molta meno gente. *Sulle grandi navi le guide lavorano in gruppi numerosi: chi vuole più tempo nei templi può staccarsi e tornare all'orario indicato.*
 
 **In pratica**
 - Kom Ombo 450 EGP ed Edfu 550 EGP, spesso inclusi nel pacchetto
-- A Edfu si arriva al tempio in calesse: prezzo già fissato dalla nave, mancia a parte
+- A Edfu si arriva al tempio in calesse: prezzo spesso già fissato dall'equipaggio, mancia a parte
 - Sul ponte la sera fa fresco anche a ottobre
 
 ### Giorno 14 — Esna e l'arrivo a Luxor: Karnak e il tempio di Luxor
-La nave è passata per la **chiusa di Esna**, dove a volte i venditori lanciano tovaglie e galabeye dalle barche fino al ponte. Siamo arrivati a **Luxor** a fine mattinata. Alcune navi si fermano anche al **tempio di Khnum** a Esna, dove il recente restauro ha riportato alla luce i colori del soffitto: chi ha la sosta in programma non la perde. All'arrivo a Luxor la nave diventa l'hotel per l'ultima notte, comodo per muoversi sulla riva est.
+Siamo passati per la **chiusa di Esna**, dove a volte i venditori lanciano tovaglie e galabeye dalle barche fino al ponte delle navi. Siamo arrivati a **Luxor** a fine mattinata. Molte dahabiye e alcune navi si fermano anche al **tempio di Khnum** a Esna, dove il recente restauro ha riportato alla luce i colori del soffitto: chi ha la sosta in programma non la perde. All'arrivo a Luxor la barca resta l'hotel per l'ultima notte, comodo per muoversi sulla riva est.
 
 Il pomeriggio l'abbiamo dedicato alla riva est: il complesso di **Karnak**, con la sala ipostila di 134 colonne e il lago sacro, e al tramonto il **tempio di Luxor**, collegato a Karnak dal viale delle sfingi riaperto nel 2021. Karnak è enorme e merita almeno due ore, meglio nel tardo pomeriggio, quando il sole è basso e le colonne fanno ombra. *Dentro i templi chi si offre di mostrare un rilievo nascosto chiede poi una mancia: si può dire di no con gentilezza.*
 
@@ -305,7 +305,7 @@ Il transfer si prenota con l'hotel o con il diving, con un orario che tiene cont
 - **Siwa (notti 6-8):** economiche: piccoli hotel in centro, 20-40 € · fascia media: eco-lodge in stile siwano, 60-120 € · lusso: Adrère Amellal, senza elettricità, a lume di candela · in alternativa una notte in campo tendato nel deserto.
 - **Cairo, vicino all'aeroporto (notte 9):** hotel di Heliopolis, 50-90 €.
 - **Assuan (notti 10-11):** economiche: guesthouse nubiane sull'isola Elefantina, 25-45 € · fascia media: hotel sulla Corniche, 60-110 € · lusso: Old Cataract.
-- **Crociera (notti 12-14):** nave da 4 o 5 stelle, oppure dahabiya.
+- **Crociera (notti 12-14):** noi in dahabiya (il nome non lo so); in alternativa una nave da 4 o 5 stelle.
 - **Luxor, riva ovest (notti 15-17):** economiche: guesthouse tra i campi, 25-40 € · fascia media: piccoli hotel con piscina, 50-90 € · lusso: Al Moudira.
 - **Marsa Alam (notti 18-20):** fascia media: resort con reef e diving interno, 70-130 € · per sub: eco-lodge come Wadi Lahami.
 
@@ -323,7 +323,7 @@ A persona, in fascia media e in due, per 21 giorni, voli internazionali esclusi 
 - **Biglietti dei siti:** 180-240 € con GEM, Giza, Saqqara, Dahshur, Tahrir, Abu Simbel, Philae, i templi del Nilo, Valle dei Re con Tutankhamon, Hatshepsut, Medinet Habu e Dendera; 55-60 € in più con Seti I e l'interno di Cheope, più Nefertari se è aperta.
 - **Volo Cairo-Assuan:** 70-140 €.
 - **Autisti:** 300-450 € a testa in due persone (Saqqara, Cairo-Siwa e ritorno, Abu Simbel, riva ovest, Dendera-Abydos, Luxor-mare).
-- **Crociera di 3 notti:** 400-1.000 $.
+- **Crociera di 3 notti:** in dahabiya 250-500 $ a persona a notte; in nave classica 400-1.000 $ in tutto.
 - **Siwa ed escursione nel deserto:** 60-150 €.
 - **Alloggi fuori dalla crociera:** 40-100 € a notte a camera.
 - **Immersioni:** 300-450 € per 6-8 immersioni con attrezzatura; 1.000-1.800 € in più per chi sostituisce la parte mare con una crociera subacquea di una settimana.
@@ -355,7 +355,7 @@ Ordine di grandezza: **2.300-3.500 € a persona** in due, voli internazionali e
 - **Non comprare antichità «vere» né corallo:** è reato, e in aeroporto si controlla.
 
 ## Chiusura personale
-Il nostro giro è stato questo: il Cairo con Giza, Saqqara e Dahshur; la strada fino a Siwa, con la sorgente di Cleopatra, i laghi salati e il Grande Mare di Sabbia; poi Assuan, Abu Simbel, la crociera sul Nilo fino a Luxor e la mongolfiera all'alba sulla riva ovest; e per finire le immersioni a Marsa Alam.
+Il nostro giro è stato questo: il Cairo con Giza, Saqqara e Dahshur; la strada fino a Siwa, con la sorgente di Cleopatra, i laghi salati e il Grande Mare di Sabbia; poi Assuan, Abu Simbel, la crociera sul Nilo in dahabiya fino a Luxor e la mongolfiera all'alba sulla riva ovest; e per finire le immersioni a Marsa Alam.
 
 ## Nota su questa bozza
 Guida costruita su ricerca documentale: scheda Viaggiare Sicuri, portale ufficiale dei siti archeologici egiziani, comunicati del Grand Egyptian Museum sui prezzi dal 1° novembre 2026, operatori di treni notte, crociere e diving, guide recenti. **Non contiene esperienze dirette.** I prezzi dei biglietti sono cambiati più volte dal 2024 e sono indicativi; le condizioni per il deserto occidentale e le regole dei parchi marini vanno ricontrollate prima della partenza.
@@ -365,6 +365,7 @@ Visto: Viaggiare Sicuri riporta ancora 25 $, il nuovo importo è 30 $ dal 1/3/20
 ## Materiale grezzo (appunti, non ancora editato)
 **Note di redazione:**
 - Ricordi personali da aggiungere dal diario.
+- Risposta di Rick (3/12/2026): la crociera sul Nilo era su una dahabiya, di cui non sa il nome. Testo dei giorni 12-14 adattato. Da verificare: molte dahabiye fanno 4-5 notti e sbarcano a Esna, non a Luxor; la struttura di 3 notti con l'ultima a Luxor viene dal piano con la nave classica.
 - Prezzi verificati il 30/10/2026: biglietti dei siti sulla biglietteria online ufficiale egymonuments.com (tra gli altri Saqqara 600, Dahshur 200, Abu Simbel 822 e 1.272 nei giorni del sole, Dendera 300, Abydos 260, Medinet Habu 220, Valle delle Regine 220, Museo nubiano 400, Kom el-Shoqafa 200, Aghurmi e Gebel al-Mawta 120 EGP); GEM 1.830 EGP dal 1/11/2026 (Egypt Independent, Egypt Today); visto all'arrivo 30 $ dal 1/3/2026 (VisasNews); treno notte gestito da Abela Trains, 110-125 $ in doppia condivisa, partenze da Cairo Upper Egypt e Giza (seat61.com, abelatrains.com); Luxor Pass 130/250 $ (guide di ottobre 2026); documenti, Siwa e sicurezza allineati alla scheda Viaggiare Sicuri del 21/07/2026.
 - Ancora aperti: tomba di Nefertari (fonti 2026 discordanti tra chiusa e aperta, nessun prezzo ufficiale: verificare sul posto o con un'agenzia di Luxor); Seti I (2.000 EGP), Tutankhamon (700) e interno di Cheope (1.500) non compaiono sulla biglietteria online, cifre da guide 2026 concordi; Luxor Pass solo da guide, non da fonte ministeriale; e-visa singolo 25 o 30 $ (fonti discordanti, portale non raggiungibile); Viaggiare Sicuri riporta ancora il visto a 25 $; NMEC, Bibliotheca Alexandrina, Deir el-Medina e Shali senza prezzo sulla biglietteria online.
 - Bus notturno Cairo-Siwa: lasciato solo come informazione e segnalato come sconsigliato, in linea con Viaggiare Sicuri (niente strade di notte).

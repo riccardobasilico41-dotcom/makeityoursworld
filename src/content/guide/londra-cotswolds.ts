@@ -4,7 +4,8 @@ import type { ContattoGuida, FonteGuida, FraseGuida, Guida, RigaTabella, Sezione
  * Guida PDF «Londra e le Cotswolds in 8 giorni». Il racconto viene da
  * src/content/viaggi/96-londra-cotswolds.md: il percorso è una proposta pratica
  * sui luoghi che Rick conosce; la prima persona resta solo per i suoi ricordi
- * (Londra come casa, l'università nel Surrey, la guida a sinistra).
+ * (Londra come casa, il master alla Kingston University e circa un anno a
+ * Londra, la guida a sinistra).
  *
  * Ingresso, ambasciata, consolati e ospedali verificati il 2/12/2026 su
  * Viaggiare Sicuri, gov.uk, amblondra.esteri.it e i siti NHS. Prezzi delle
@@ -209,7 +210,7 @@ export const guidaLondraCotswolds: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'Londra per me è casa: ho fatto l\'università nel Surrey e ci ho vissuto un anno, lavorando in centro. Questo percorso mette in fila quattro giorni in città senza auto, poi il treno per Oxford, tre giorni in auto tra i villaggi delle Cotswolds e l\'arrivo a Bath, da dove il treno riporta a Londra.',
+    'Londra per me è casa: ho fatto il master alla Kingston University, a Kingston upon Thames, e poi ho vissuto circa un anno in città, lavorando in centro. Questo percorso mette in fila quattro giorni in città senza auto, poi il treno per Oxford, tre giorni in auto tra i villaggi delle Cotswolds e l\'arrivo a Bath, da dove il treno riporta a Londra.',
     'Qui ci sono le tratte con chilometri e tempi, gli indirizzi, gli orari e i biglietti dei posti, le regole per l\'ETA e per la guida a sinistra, e i numeri da tenere in tasca, dal Consolato agli ospedali.',
     'Ho ricontrollato le informazioni a dicembre 2026. Alcuni siti ufficiali non si lasciano leggere dai controlli automatici: quei prezzi vengono dalla scheda del sito di novembre e sono segnati in fondo, tra le cose da riverificare.',
   ],

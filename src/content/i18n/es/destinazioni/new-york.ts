@@ -18,7 +18,7 @@ export const destinazioniNewYork: Destinazione[] = [
       'Cena-espectáculo en Ellen\'s Stardust Diner, con camareras que cantan',
     ],
     doveDormire:
-      "Dormí en el Paramount Hotel (hoy \"Paramount Times Square – A Generator Hotel\"), 235 W 46th St, en pleno Theater District. El punto fuerte es la ubicación, con puntuaciones de \"location\" en Booking.com entre las más altas de la zona (9-9.3/10). Las habitaciones, sin embargo, son pequeñas, a veces minúsculas incluso para los estándares neoyorquinos, y el aislamiento acústico no es excepcional; el vestíbulo y las zonas comunes, en cambio, son un punto a favor, con ambiente animado y personal cordial. Puntuación global 6.6-7.1/10.\n\nAlternativas en Midtown y en el Theater District. Económicas: Row NYC (700 8th Ave), Pod Times Square (400 W 42nd St, fórmula \"pod hotel\") · gama media (aquí entra el Paramount, hacia la parte baja de la gama por las habitaciones reducidas): Novotel New York Times Square (226 W 52nd St), DoubleTree by Hilton New York Times Square West (350 W 40th St) · lujo sin excesos: citizenM New York Times Square (218 W 50th St), Moxy NYC Times Square (485 7th Ave, bar en la azotea muy concurrido).",
+      "Dormí en el Paramount Hotel (hoy \"Paramount Times Square – A Generator Hotel\"), 235 W 46th St, en pleno Theater District. El punto fuerte es la ubicación, con puntuaciones de \"location\" en Booking.com entre las más altas de la zona (9-9.3/10). Las habitaciones, sin embargo, son pequeñas, a veces minúsculas incluso para los estándares neoyorquinos, y el aislamiento acústico no es excepcional; el vestíbulo y las zonas comunes, en cambio, son un punto a favor, con ambiente animado y personal cordial. Puntuación global 6.6-7.1/10. Para mí estuvo bien: súper céntrico, un vestíbulo muy bonito, habitaciones sencillas y buena relación calidad-precio.\n\nAlternativas en Midtown y en el Theater District. Económicas: Row NYC (700 8th Ave), Pod Times Square (400 W 42nd St, fórmula \"pod hotel\") · gama media (aquí entra el Paramount, hacia la parte baja de la gama por las habitaciones reducidas): Novotel New York Times Square (226 W 52nd St), DoubleTree by Hilton New York Times Square West (350 W 40th St) · lujo sin excesos: citizenM New York Times Square (218 W 50th St), Moxy NYC Times Square (485 7th Ave, bar en la azotea muy concurrido).",
     doveMangiare: 'Shake Shack, Kesté Pizza (napolitana), Ellen\'s Stardust Diner; desayuno en Junior\'s por la tarta de queso.',
     usciteSerali: 'Magic Hour Bar; 230 Rooftop (vista sobre el Flatiron, el Chrysler y el Empire State, entrada gratuita, cócteles 9-15$).',
     comeArrivare: "Vuelo internacional a Nueva York (JFK, Newark o LaGuardia). De JFK a Midtown el taxi amarillo tiene una tarifa fija de unos 70 $, más peajes, recargos y propina, y tarda 45-75 minutos según el tráfico; si no, Uber o Lyft. La opción más barata es el AirTrain hasta Jamaica (unos 8,75 $) y luego el metro (3 $, se paga con tarjeta sin contacto en los torniquetes) o el tren LIRR hasta Penn Station, incómoda con maletas. Desde Newark el tren NJ Transit llega a Penn Station, en la calle 34.",
@@ -215,7 +215,7 @@ export const destinazioniNewYork: Destinazione[] = [
       {
         nome: "Theater District",
         perChi: "Quien quiere teatros y vida nocturna a pie",
-        testo: "Dormí aquí, en el Paramount: la ubicación es comodísima pero las habitaciones son muy pequeñas y hay ruido. Se ahorra tiempo en los desplazamientos.",
+        testo: "Dormí aquí, en el Paramount: la ubicación es comodísima y el vestíbulo muy bonito, las habitaciones son pequeñas y sencillas y hay ruido. Por lo que cuesta, merece la pena. Se ahorra tiempo en los desplazamientos.",
         fascia: "220-400 €",
       },
       {
@@ -505,7 +505,7 @@ export const destinazioniNewYork: Destinazione[] = [
         nome: "Yankee Stadium, en el Bronx",
         distanza: "unos 15-20 minutos en metro desde Harlem",
         come: "Metro 4, B o D hasta 161 St-Yankee Stadium.",
-        testo: "El estadio de los Yankees: entre abril y septiembre un partido de béisbol, con perritos calientes y la pausa cantada de la séptima entrada, es una noche muy americana. Las entradas conviene comprarlas unos días antes, sobre todo para los partidos nocturnos.",
+        testo: "El estadio de los Yankees: entre abril y septiembre un partido de béisbol, con perritos calientes y la pausa cantada de la séptima entrada, es una noche muy americana. Las entradas conviene comprarlas unos días antes, sobre todo para los partidos nocturnos. Nosotros vimos a los Yankees y nos fuimos a mitad: sin conocer las reglas nos aburrimos, culpa nuestra.",
       },
     ],
     faq: [

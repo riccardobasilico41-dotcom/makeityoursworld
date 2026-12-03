@@ -9,7 +9,7 @@ export const consiglioDoveAndareGiugno: Consiglio = {
     en: 'The old town of Dubrovnik seen from above, with the walls, the harbor and the red roofs by the sea',
     es: 'El casco antiguo de Dubrovnik visto desde lo alto, con las murallas, el puerto y los tejados rojos sobre el mar',
   },
-  viaggi: ['croazia-itinerario', 'montenegro-itinerario', 'islanda-2024', 'canada-itinerario', 'peru-due-settimane', 'capitali-nordiche'],
+  viaggi: ['croazia-itinerario', 'montenegro-itinerario', 'islanda-2023', 'canada-itinerario', 'peru-due-settimane', 'capitali-nordiche'],
   testi: {
     it: {
       titolo: 'Dove andare a giugno: 10 mete tra mare e notti chiare',
@@ -36,7 +36,7 @@ Giugno è stagione secca su [Bali](/destinazioni/indonesia/bali), con massime di
 ## Natura
 
 ### Islanda
-Giugno è il mese del sole di mezzanotte: a Reykjavík c'è luce quasi tutta la notte, con massime di 13 gradi e poca pioggia. Le strade F degli altopiani di solito aprono più avanti, da luglio, ma la Ring Road e la costa sud, da [Vík](/destinazioni/islanda/vik) a [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), sono già perfette. È uno dei Paesi più cari d'Europa, circa 255 € al giorno in fascia media; il campeggio, come nel [giro dell'Islanda in tenda](/viaggi/islanda-2024), abbassa molto la voce dormire.
+Giugno è il mese del sole di mezzanotte: a Reykjavík c'è luce quasi tutta la notte, con massime di 13 gradi e poca pioggia. Le strade F degli altopiani di solito aprono più avanti, da luglio, ma la Ring Road e la costa sud, da [Vík](/destinazioni/islanda/vik) a [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), sono già perfette. È uno dei Paesi più cari d'Europa, circa 255 € al giorno in fascia media; il campeggio, come nel [giro dell'Islanda in tenda](/viaggi/islanda-2023), abbassa molto la voce dormire.
 
 ### Norvegia del nord e Lofoten
 Il sole di mezzanotte dura da fine maggio a fine luglio, e a giugno le [Lofoten](/destinazioni/norvegia/reine) hanno massime intorno ai 13 gradi, con vento e freddo sempre possibili. L'alta stagione piena arriva a luglio, quindi giugno è un po' più tranquillo. Il conto è alto: circa 265 € al giorno in fascia media. Il [giro delle Lofoten in 7 giorni](/viaggi/lofoten-estate-2025) racconta trekking e spiagge dell'arcipelago.
@@ -104,7 +104,7 @@ June is dry season on [Bali](/destinazioni/indonesia/bali), with 30 °C highs an
 ## Nature
 
 ### Iceland
-June is the month of the midnight sun: in Reykjavík there is light almost all night, with 13 °C highs and little rain. The F-roads into the highlands usually open later, from July, but the Ring Road and the south coast, from [Vík](/destinazioni/islanda/vik) to [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), are already perfect. It is one of Europe's most expensive countries, about €255 a day mid-range; camping, as on the [Iceland tent trip](/viaggi/islanda-2024), cuts the accommodation cost a lot.
+June is the month of the midnight sun: in Reykjavík there is light almost all night, with 13 °C highs and little rain. The F-roads into the highlands usually open later, from July, but the Ring Road and the south coast, from [Vík](/destinazioni/islanda/vik) to [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), are already perfect. It is one of Europe's most expensive countries, about €255 a day mid-range; camping, as on the [Iceland tent trip](/viaggi/islanda-2023), cuts the accommodation cost a lot.
 
 ### Northern Norway and the Lofoten
 The midnight sun lasts from late May to late July, and in June the [Lofoten](/destinazioni/norvegia/reine) have highs around 13 °C, with wind and cold always possible. Full high season comes in July, so June is a little quieter. The bill is high: about €265 a day mid-range. The [7-day Lofoten trip](/viaggi/lofoten-estate-2025) covers the islands' hikes and beaches.
@@ -172,7 +172,7 @@ Junio es estación seca en [Bali](/destinazioni/indonesia/bali), con máximas de
 ## Naturaleza
 
 ### Islandia
-Junio es el mes del sol de medianoche: en Reikiavik hay luz casi toda la noche, con máximas de 13 grados y poca lluvia. Las carreteras F de las tierras altas suelen abrir más tarde, desde julio, pero la Ring Road y la costa sur, de [Vík](/destinazioni/islanda/vik) a [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), ya están perfectas. Es uno de los países más caros de Europa, unos 255 € al día en gama media; la acampada, como en la [vuelta a Islandia en tienda](/viaggi/islanda-2024), baja mucho el gasto de alojamiento.
+Junio es el mes del sol de medianoche: en Reikiavik hay luz casi toda la noche, con máximas de 13 grados y poca lluvia. Las carreteras F de las tierras altas suelen abrir más tarde, desde julio, pero la Ring Road y la costa sur, de [Vík](/destinazioni/islanda/vik) a [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), ya están perfectas. Es uno de los países más caros de Europa, unos 255 € al día en gama media; la acampada, como en la [vuelta a Islandia en tienda](/viaggi/islanda-2023), baja mucho el gasto de alojamiento.
 
 ### Norte de Noruega y las Lofoten
 El sol de medianoche dura de finales de mayo a finales de julio, y en junio las [Lofoten](/destinazioni/norvegia/reine) tienen máximas de unos 13 grados, con viento y frío siempre posibles. La temporada alta plena llega en julio, así que junio es algo más tranquilo. La cuenta es alta: unos 265 € al día en gama media. La [ruta de las Lofoten en 7 días](/viaggi/lofoten-estate-2025) cuenta los trekkings y las playas del archipiélago.

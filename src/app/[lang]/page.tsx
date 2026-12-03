@@ -87,7 +87,7 @@ const ROTTA_DECORATIVA = [
 // Aggiornare la lista è una decisione editoriale, non un criterio automatico.
 const VIAGGI_HOME_SLUGS = [
   'lofoten-estate-2025', // Lofoten
-  'islanda-2024', // Islanda in tenda / Ring Road
+  'islanda-2023', // Islanda in tenda / Ring Road
   'giappone-itinerario', // Giappone
   'cina-paesaggi', // "L'altra Cina" — Zhangjiajie, Sichuan, Yunnan, Yangshuo
   'giordania-itinerario', // Giordania

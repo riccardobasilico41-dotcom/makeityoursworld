@@ -45,7 +45,7 @@ In Svizzera agosto ha tutti i passi aperti e 24 gradi a Interlaken, con temporal
 Ad agosto [Montréal](/destinazioni/canada/montreal) ha 26 gradi di massima, e le crociere delle balene a [Tadoussac](/destinazioni/canada/charlevoix-tadoussac) sono in piena stagione. Il [road trip di 16 giorni](/viaggi/canada-itinerario) va da Toronto e il Niagara fino al Québec. Circa 200 € al giorno in fascia media, più tasse e mance.
 
 ### Islanda
-Agosto è ancora alta stagione in Islanda, con 14 gradi di massima a Reykjavík e strade F aperte. Rispetto a luglio piove un po' di più, e verso fine mese le notti tornano buie. Il conto medio è di circa 255 € al giorno; con la tenda, come nel [giro dell'isola](/viaggi/islanda-2024), si risparmia molto sul dormire.
+Agosto è ancora alta stagione in Islanda, con 14 gradi di massima a Reykjavík e strade F aperte. Rispetto a luglio piove un po' di più, e verso fine mese le notti tornano buie. Il conto medio è di circa 255 € al giorno; con la tenda, come nel [giro dell'isola](/viaggi/islanda-2023), si risparmia molto sul dormire.
 
 ## Città
 
@@ -113,7 +113,7 @@ In Switzerland August has every pass open and 24 °C in Interlaken, with afterno
 In August [Montréal](/destinazioni/canada/montreal) has 26 °C highs, and whale-watching cruises at [Tadoussac](/destinazioni/canada/charlevoix-tadoussac) are in full season. The [16-day road trip](/viaggi/canada-itinerario) runs from Toronto and Niagara to Québec. About €200 a day mid-range, plus taxes and tips.
 
 ### Iceland
-August is still high season in Iceland, with 14 °C highs in Reykjavík and the F-roads open. It rains a little more than in July, and towards the end of the month the nights get dark again. The mid-range bill is about €255 a day; with a tent, as on the [round-the-island trip](/viaggi/islanda-2024), accommodation costs drop a lot.
+August is still high season in Iceland, with 14 °C highs in Reykjavík and the F-roads open. It rains a little more than in July, and towards the end of the month the nights get dark again. The mid-range bill is about €255 a day; with a tent, as on the [round-the-island trip](/viaggi/islanda-2023), accommodation costs drop a lot.
 
 ## Cities
 
@@ -181,7 +181,7 @@ En Suiza agosto tiene todos los puertos abiertos y 24 grados en Interlaken, con 
 En agosto [Montreal](/destinazioni/canada/montreal) tiene máximas de 26 grados, y los cruceros de ballenas en [Tadoussac](/destinazioni/canada/charlevoix-tadoussac) están en plena temporada. El [road trip de 16 días](/viaggi/canada-itinerario) va de Toronto y el Niágara hasta Quebec. Unos 200 € al día en gama media, más impuestos y propinas.
 
 ### Islandia
-Agosto sigue siendo temporada alta en Islandia, con 14 grados de máxima en Reikiavik y las carreteras F abiertas. Llueve algo más que en julio, y hacia final de mes las noches vuelven a ser oscuras. La cuenta media ronda los 255 € al día; con tienda, como en la [vuelta a la isla](/viaggi/islanda-2024), se ahorra mucho en alojamiento.
+Agosto sigue siendo temporada alta en Islandia, con 14 grados de máxima en Reikiavik y las carreteras F abiertas. Llueve algo más que en julio, y hacia final de mes las noches vuelven a ser oscuras. La cuenta media ronda los 255 € al día; con tienda, como en la [vuelta a la isla](/viaggi/islanda-2023), se ahorra mucho en alojamiento.
 
 ## Ciudades
 

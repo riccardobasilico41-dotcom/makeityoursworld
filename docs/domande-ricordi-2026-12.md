@@ -6,94 +6,147 @@ Sono 95 viaggi e 440 domande, più 2 sulla Tanzania. Prima vengono i 13 viaggi t
 
 ## Lofoten in 7 giorni
 1. Giorni 3-4: la panetteria vicino agli appartamenti si chiama «Kringla» o «Kringala»?
+   ✅ *Risposta (3/12/2026):* Kringla Bakeri & Konditori, sulla piazza di Svolvær (verificato online). Applicata.
 2. Sole di mezzanotte: c'è stata una sera in cui siete rimasti svegli apposta? Dove eravate?
+   ✅ *Risposta:* visto dalla rorbu di Nesland, con il fiordo davanti e il sole a filo del mare; emozionante. Applicata.
 3. Giorno 4, Reinebringen: com'era il cielo sulla baia di Reine, e cosa avete fatto in cima?
+   ✅ *Risposta:* botta di fortuna, sole e molto vento; il giorno dopo pioggia. Applicata.
 4. Nordis Apartment a Svolvær e la rorbu Casa Flakstad a Nesland: un dettaglio da dire a chi ci va?
 5. Giorno 7, Bodø: Kjerringøy non ti ha entusiasmato. Cosa avresti fatto al suo posto?
+   ✅ *Risposta:* non si sa; nessuna aggiunta.
 
 ## Islanda in tenda (Ring Road)
 1. **Quando?** I documenti originali si chiamavano «Islanda_Expedition_2023» e la foto dell'eruzione «litli-hrutur» (eruzione del 10 luglio-5 agosto 2023). A fine luglio 2024 a Reykjanes non c'era nessuna eruzione: la successiva è iniziata il 22 agosto. Era fine luglio 2023, o agosto 2024? (Alle due di notte al relitto del DC-3 c'era luce, il che fa pensare a luglio.)
+   ✅ *Risposta (3/12/2026):* fine luglio-inizio agosto 2023; l'eruzione era il Litli-Hrútur. Applicata: anno corretto ovunque, Litli-Hrútur rimesso nelle didascalie, slug tornato a islanda-2023 con redirect permanenti da islanda-2024 (anche iceland-2024, islandia-2024, pagina di stampa e PDF).
 2. Il vulcano: in che giorno ci siete andati, e da quale parcheggio siete partiti?
+   ✅ *Risposta (3/12/2026):* il parcheggio non lo ricorda. Il punto resta generico.
 3. Giorno 3, Jökulsárlón: con quale operatore avete fatto il kayak, e quanto è durato? Troll Expeditions era solo per il ghiacciaio?
+   ✅ *Risposta (3/12/2026):* kayak con Ice Guide (iceguide.is; ritrovo al furgone «Iceguide», tour collegato a Troll Expeditions); durata non ricordata. Applicata. Uscita in mare a Húsavík in RIB fino all'isola dei puffin (Lundey), rientro anticipato per il freddo; operatore del whale watching non ricordato. Applicata.
 4. La prima notte in tenda era al campeggio di Skógafoss o a quello di Vík?
+   ✅ *Risposta (3/12/2026):* Skógafoss. Tolto da viaggi-dati G2 il prezzo del campeggio di Vík. Applicata.
 5. Campeggi dei giorni 3-7 (ricostruiti): Höfn (Vestrahorn o comunale?), Camp Egilsstaðir, Ásbyrgi, Hamrar ad Akureyri, Grundarfjörður. Quali confermi? I Vök Baths li avete fatti?
+   ✅ *Risposta (3/12/2026):* tutti confermati, Vök Baths compresi; per Höfn non ha detto quale dei due («campeggio di Höfn»). Applicata.
 6. La batteria scarica: quali tappe avete saltato? Hotel e ristorante dell'ultima sera a Reykjavík?
+   ✅ *Risposta (3/12/2026), in parte:* l'ultima notte a Keflavík, non a Reykjavík, con cena da Kaffi Duus. Applicata (Giorno 8 ora «Relax termale e ultima notte a Keflavík»). Tappe saltate e nome dell'hotel: senza risposta.
 
 ## India: Varanasi, Ranthambore e il Rajasthan in 19 giorni
 1. Fine febbraio di che anno?
+   ✅ *Risposta (3/12/2026):* 2026. Applicata (il viaggio 76, versione corta, non ha date).
 2. Che treno notturno avete preso tra Delhi e Varanasi? Il Varanasi-Agra era il Marudhar Express? Le classi erano 2A e 3A?
 3. Giorni 3-4: dove avete dormito sul Gange? Com'è stata la barca all'alba davanti al Manikarnika?
+   ✅ *Risposta:* Wander Station Varanasi, sul ghat (Rana Mahal Ghat; nome verificato online), ok ma niente di eccezionale; l'alba in barca «tanta roba». Applicata. Nome riconfermato da Rick il 3/12/2026.
 4. Giorno 14: campo tendato nel Thar a Sam o a Khuri? Com'era la sera tra le dune?
+   ✅ *Risposta:* Khuri. Applicata (la sera tra le dune resta senza risposta).
 5. Oltre al Jaipur Heritage Palace, un alloggio a Pushkar, Jodhpur o Udaipur?
 6. Giorno 19: da Udaipur a Delhi in volo o in treno? Un episodio con l'autista «squinternato» raccontabile senza nome?
+   ✅ *Risposta:* in treno; l'autista, per risparmiare 2 € di casello, ha preso contromano una strada sterrata in asfaltatura. Applicata.
 
 ## Cina classica in 15 giorni
 1. Mese e anno?
+   ✅ *Risposta (3/12/2026):* non li ricorda.
 2. Giorno 3: quale tratto della Muraglia avete fatto (Jinshanling o altro)?
+   ✅ *Risposta:* Gubei/Simatai, con notte alla Gubei Water Town e transfer organizzato dall'hotel di Pechino (o DiDi). Giorno 3 riscritto, titolo cambiato; Jinshanling resta come alternativa. Risposta del 3/12/2026: da Gubei sono andati direttamente al Tempio del Cielo; il Giorno 4 ora comincia con il transfer da Gubei (md 16 e guida cina-classica).
 3. Giorno 10: quale villaggio d'acqua (Zhouzhuang, Tongli, Xitang, Wuzhen), e cosa ricordi?
+   ✅ *Risposta:* Suzhou. Applicata. Confermata il 3/12/2026: tolte le note di ambiguità.
 4. Giorno 13: Macao in giornata o ci avete dormito?
+   ✅ *Risposta:* in giornata. Il testo lo diceva già.
 5. Dove avete dormito a Pechino, Xi'an, Shanghai e Hong Kong (basta il quartiere)?
 6. In quale mercato hai trattato fino al 70%? Un momento tuo a Shanghai (G8) o a Lantau (G14)?
+   ✅ *Risposta:* il mercato non lo ricorda.
 
 ## Giappone in due settimane
 1. Dal 6 al 17 aprile di che anno?
+   ✅ *Risposta (3/12/2026):* 2024. Applicata.
 2. Giorno 7, Hiroshima: Toyoko Inn Hiroshima Station o ryokan/minshuku?
+   ✅ *Risposta:* Toyoko Inn, normale. Applicata.
 3. Giorno 8: Osaka o Kobe? Osaka Foodie Tour o Torikizoku? Treno Hello Kitty?
+   ✅ *Risposta:* Osaka, con il treno Hello Kitty (carino, solo per foto e video, non serve salirci); pranzo a Kobe. Titolo del giorno ora «Hiroshima-Himeji-Kobe-Osaka». Foodie Tour o Torikizoku: senza risposta.
 4. Dove avete mangiato: oltre a Maguro Koya a Nara, un posto a Tokyo, a Hiroshima e a Shinsekai?
+   ✅ *Risposta:* Maguro Koya buonissimo; Gonpachi a Tokyo buono ma caro, più esperienza che cibo; a Kyoto un tempura bar senza nome. Aggiunti come consiglio (non provati) due omakase non stellati a Tokyo: Manten Sushi Marunouchi e Sushi Tokyo Ten Shibuya.
 5. Giorno 3, Pagoda Chureito: Fuji scoperto o tra le nuvole? C'erano ancora ciliegi in fiore?
+   ✅ *Risposta:* Fuji scoperto, ciliegi ancora in fiore. Applicata.
 6. Ultimi due giorni a Tokyo: il posto che «meriterebbe una vacanza a sé»?
 
 ## Messico Beach Life
 1. Mese e anno? Lo squalo balena a Holbox c'è da metà maggio a metà settembre, quindi l'ipotesi di fine ottobre non torna.
+   ✅ *Risposta (3/12/2026):* più viaggi in Messico, d'estate e d'inverno. Tolta l'ipotesi di fine ottobre; per lo squalo balena indicata la sua stagione (metà maggio-metà settembre). Applicata.
 2. Dove avete dormito a Mahahual (G6-7), Tulum (G8-9) e Holbox (G10-11)?
+   ✅ *Risposta (3/12/2026):* Tulum in una villa (senza nome); Holbox a Naj Casa Holbox (nome verificato online; «Casa Naj» è il ristorante); Mahahual in eco cabañas «in mezzo al nulla, semplici ma incredibili», senza nome. Applicata.
 3. Notte del G9: Tulum o Playa del Carmen? E la notte del G12 a Cancún?
 4. Giorno 11: con quale operatore per lo squalo balena, e quanti ne avete visti?
+   ✅ *Risposta (3/12/2026):* operatore non ricordato; ne hanno visti un paio. Applicata.
 5. Giorno 7, Mahahual: con chi lo snorkeling tra le tartarughe, e quante ne avete viste?
+   ✅ *Risposta (3/12/2026):* operatore non ricordato; 5-6 tartarughe, in spiaggia. Applicata.
 
 ## Perù in due settimane
 1. Quale dei tre viaggi (2018, 2021, 2024) copre questo giro, e in che mese?
+   ✅ *Risposta (3/12/2026):* il giro andino l'ha fatto nel 2018 e nel 2021, in agosto entrambe le volte. Applicata (anche nel Perù in 31 giorni).
 2. Giorni 3-5: dove avete dormito ad Arequipa e nel Colca? Con quale agenzia il tour?
+   ✅ *Risposta (3/12/2026):* non ricorda né alloggi né agenzia. Resta generico.
 3. Giorni 7-8, Amantaní: nome della famiglia o cosa vi hanno preparato per cena?
+   ✅ *Risposta (3/12/2026):* cena standard della famiglia, niente nomi. Applicata.
 4. Giorni 12-13: Aguas Calientes in treno da Ollantaytambo o a piedi da Hidroeléctrica? Dove hai dormito?
+   ✅ *Risposta (3/12/2026):* a piedi da Hidroeléctrica; l'hotel non lo ricorda. Applicata.
 5. Giorno 10, Cusco: dove hai dormito? Un momento con il Proyecto Cusimaky?
 6. Giorno 2, Lima: il ceviche migliore, e in che quartiere?
+   ✅ *Risposta (3/12/2026):* se ne occupa un articolo a parte su Lima.
 
 ## Giava, Bali e Gili
 1. Mese e anno? (I video col drone di Bali sono di agosto 2024.)
+   ✅ *Risposta (3/12/2026):* senza risposta; Rick è stato in Indonesia 6 volte (applicato).
 2. Giorno 2, Borobudur all'alba: sulle terrazze o da Punthuk Setumbu?
+   ✅ *Risposta (3/12/2026):* sulle terrazze. Applicata.
 3. Giorni 4-6: dove avete dormito a Cemoro Lawang e vicino all'Ijen? Con chi jeep e guida?
+   ✅ *Risposta (3/12/2026):* non ricorda. Resta generico.
 4. Giorno 7, Munduk: dove avete dormito? La porta di Handara dal vivo?
 5. Giorni 12-13: quale Gili, e dove avete dormito?
+   ✅ *Risposta (3/12/2026):* tutte e tre (Meno, Air, Trawangan); alloggio non indicato. Applicata.
 6. Giorno 10: Sidemen l'avete fatta davvero?
+   ✅ *Risposta (3/12/2026):* sì, confermata. Applicata.
 
 ## Sumatra e Mentawai
 1. Mese e anno? Quante notti nella giungla di Siberut?
+   ✅ *Risposta (3/12/2026):* agosto 2025. Notti a Siberut non ricordate. Applicata; il calendario resta una proposta per chi parte (orari del Mentawai Fast in vigore dall'11 aprile 2026).
 2. Giorni 1-4: Bukittinggi, Harau e Maninjau li hai fatti in quel viaggio? Dove hai dormito?
+   ✅ *Risposta (3/12/2026):* non ricorda. Lasciato com'è.
 3. Giorno 6: com'è stata la risalita del fiume, e da quale villaggio siete partiti a piedi?
 4. Giorno 7, nella uma: nome della famiglia o della guida? Una cosa che vi hanno insegnato?
+   ✅ *Risposta (3/12/2026):* non ricorda. Lasciato com'è.
 5. Giorni 9-12, Sipora: dove hai dormito? Hai surfato?
+   ✅ *Risposta (3/12/2026):* non ricorda. Lasciato com'è.
 6. Mentawai Fast: in che giorno della settimana siete partiti e tornati? È saltata qualche corsa?
 
 ## Costa Rica in due settimane
 1. Dal 16 al 28 novembre circa, di che anno?
+   ✅ *Risposta (3/12/2026):* 2024, dal 16 al 28 novembre circa. Applicata.
 2. **Corcovado** («l'ho fatto ed è super»): quando? Nei giorni di Uvita con una gita da Sierpe o Bahía Drake, o in un altro viaggio? Con quale guida?
+   ✅ *Risposta (3/12/2026):* nello stesso viaggio, partendo da Bahía Drake. Applicata: Giorno 11 «Bahía Drake e il Parco Nazionale Corcovado», in giornata da Uvita via Sierpe; surf e cavallo spostati nel pomeriggio del Giorno 10. Guida non ricordata.
 3. **Panamá:** il ponte che avete attraversato era quello di Sixaola (Caribe) o Paso Canoas? Siete andati tutti?
+   ✅ *Risposta (3/12/2026):* Rick è rientrato a San José; gli amici sono andati a Panamá, alcuni via terra e uno in aereo. Applicata (tolto «abbiamo attraversato il ponte»).
 4. Giorno 10, Uvita Ballena Jorobada: le balene le avete viste a fine novembre? Quante?
+   ✅ *Risposta (3/12/2026):* le balene non le hanno viste, non era il periodo. Aggiunte le stagioni delle megattere a Uvita (luglio-ottobre e dicembre-marzo). Applicata.
 5. Giorno 12: la sorpresa di compleanno con le empanadas, per chi era?
 6. Rafting sul Pacuare, tartarughe a Tortuguero, birdwatching: quali avete fatto?
+   ✅ *Risposta (3/12/2026):* Pacuaré fatto, «bellissimo»; tartarughe non viste (non era la stagione); a Tortuguero kayak all'alba nei canali, «bellissimo»; birdwatching senza risposta, lasciato com'era. Applicata.
 
 ## Sri Lanka in due settimane
 1. Giorno 6, Kitulgala: anche il canyoning? Con quale operatore?
+   ✅ *Risposta (3/12/2026):* il canyoning avrebbe voluto farlo, ma non c'era tempo. Applicata.
 2. Adam's Peak: a che ora siete partiti dal Wathsala Inn, quanto ci avete messo, all'alba c'era il sole?
+   ✅ *Risposta (3/12/2026):* in cima all'alba sole, nuvole e vento (ci sono i video col drone). Orari non indicati. Applicata.
 3. Giorno 2, Anuradhapura: in bici, a piedi o con la guida? Un momento?
 4. Giorno 9, Yala: avete visto il leopardo?
+   ✅ *Risposta (3/12/2026):* il leopardo no; la jeep di fianco a loro sì. Applicata.
 5. Giorno 5, Kandy: Tempio del Dente alla cerimonia della sera? Il ristorante sud-indiano «scovato» come si chiamava?
 
 ## Giordania: Capodanno
 1. Era il Capodanno 2023-2024 (27 dicembre 2023 - 3 gennaio 2024)?
+   ✅ *Risposta (3/12/2026):* sì, 27 dicembre 2023-3 gennaio 2024 (coerente con il md). Applicata.
 2. Dove avete dormito ad Amman, Wadi Musa e Aqaba? Il campo tendato di Wadi Rum?
+   ✅ *Risposta (3/12/2026):* il campo di Wadi Rum non lo ricorda; hotel senza risposta.
 3. Giorno 7: opzione cultura (Cittadella, Teatro, bagno turco) o avventura (buggy)?
 4. Giorno 4, Petra: fin dove siete arrivati (Monastero, Alto Luogo del Sacrificio)? Un incontro?
+   ✅ *Risposta (3/12/2026):* saliti a piedi per almeno 2-3 ore, ma non fino in cima. Applicata (corretto anche il ricordo della salita al Monastero, che dava la cima per raggiunta).
 5. Giorno 1, Amman: com'è stata la cena di benvenuto da Zajal?
 
 ## Egitto completo in 21 giorni
@@ -101,6 +154,7 @@ Sono 95 viaggi e 440 domande, più 2 sulla Tanzania. Prima vengono i 13 viaggi t
 2. Mese e anno?
 3. Giorni 6-8, Siwa: con quale operatore nel Grande Mare di Sabbia? Dove avete dormito?
 4. Giorni 12-14: nave o dahabiya sul Nilo? Il nome?
+   ✅ *Risposta (3/12/2026):* dahabiya, nome non noto. Applicata nelle tre lingue (md, viaggi-dati, guida, destinazioni). Da verificare: molte dahabiye fanno 4-5 notti e sbarcano a Esna; il piano di 3 notti con l'ultima a Luxor viene dalla nave classica.
 5. Giorno 17: Dendera o Abydos? Giorno 20: Elphinstone o Dolphin House? Quale centro diving?
 6. Giorno 16, mongolfiera su Luxor: com'è stata? Quale momento metteresti in apertura?
 
@@ -108,50 +162,77 @@ Sono 95 viaggi e 440 domande, più 2 sulla Tanzania. Prima vengono i 13 viaggi t
 
 ## Thailandia
 1. Il giro di 11 giorni: mese e anno?
+   ✅ *Risposta (3/12/2026):* «il giro di mare verso Phuket era a marzo 2025». Applicata al giro principale verso il mare del sud, con una formula generica (il giro principale non passa da Phuket: se si riferiva al viaggio separato Phuket-Similan, la data va spostata lì).
 2. Dove avete dormito a Khao Sok, Ao Nang/Krabi e Phi Phi?
+   ✅ *Risposta (3/12/2026):* Khao Sok: «Smile Bungalow, mi sembra»; online esiste il Khao Sok Smiley Bungalow (Smiley Bungalows), già citato nel testo: scritto con cautela. Ao Nang e Phi Phi: un bell'hotel vicino al mare, nome non ricordato. Applicata.
 3. Giorno 4, Chumphon-Khao Sok: come vi siete spostati? Avete dormito sul lago Cheow Lan?
+   ✅ *Risposta (3/12/2026):* in van; sì, notte sul lago. Applicata.
 4. Similan: da Khao Lak o da Phuket, con quale operatore?
+   ✅ *Risposta (3/12/2026):* da Khao Lak; operatore non ricordato. Applicata.
 5. Giorno 11, Bangkok: cosa avete fatto? Il tuo rooftop preferito?
+   ✅ *Risposta (3/12/2026):* parere sui rooftop in prima persona: Lebua il più famoso ma il più caro («un po' troppo secondo me»), il rooftop del Le Méridien il giusto compromesso, Tichuca per più vita notturna ma non è una vera discoteca, «sono tutti belli, però». Applicato nel md, nella guida, nella destinazione Bangkok e nell'articolo dei rooftop. Sul sito Marriott il Le Méridien Bangkok (Surawong Road) non ha un rooftop bar con un nome (c'è il Plunge Bar della piscina): scritto «il rooftop del Le Méridien», senza nome del bar.
 6. Golfo di Thailandia: quale isola e in che anno?
 
 ## Marocco: da Marrakech al Sahara
 1. Dal 3 all'11 maggio di che anno?
+   ✅ *Risposta (3/12/2026):* 2024. Applicata.
 2. Giorno 5, Taghazout: quale scuola di surf, com'è andata?
+   ✅ *Risposta (3/12/2026):* in acqua è andata male, «non sono un surfista provetto», anche se ci ha provato più volte (Bali, Sri Lanka, Costa Rica e altrove); a Essaouira ci aveva provato anche con Comesurfing (scuola verificata online). Applicata con autoironia.
 3. Giorno 4, Kasbah Trane ad Agdz: com'era? Todra o Dadès?
+   ✅ *Risposta (3/12/2026):* bella; Gole del Todra. Applicata.
 
 ## New York
 1. Dal 7 al 12 settembre di che anno?
+   ✅ *Risposta (3/12/2026):* 2024. C'era già stato da piccolo, sotto Natale, e ad agosto qualche anno prima. Applicata.
 2. Confermi il Paramount a Times Square? Com'era la camera?
+   ✅ *Risposta (3/12/2026):* sì: super centrale, hall molto bella, camere semplici, buon rapporto qualità-prezzo. Applicata.
 3. La partita di baseball l'avete vista? In quale stadio?
+   ✅ *Risposta (3/12/2026):* Yankees allo Yankee Stadium; se ne sono andati a metà, noioso e regole sconosciute, «colpa nostra». Applicata.
 4. Tra Kesté, Prince Street Pizza, Virgil's BBQ e Junior's, quale rifaresti?
 
 ## Florida in 10 giorni
 1. Mese e anno?
+   ✅ *Risposta (3/12/2026):* settembre 2024, subito dopo New York. Applicata, con i due viaggi collegati.
 2. Dove avete dormito a Key West/Marathon e a Naples?
+   ✅ *Risposta (3/12/2026):* Keys non ricordato; Naples all'Hilton Naples (verificato). Applicata.
 3. Giorno 6: Universal o Disney World? Perché?
+   ✅ *Risposta (3/12/2026):* Universal: fighissimi, ma cari e incasinati; merita se ti piacciono i parchi. Applicata.
 4. Giorno 7, Kennedy Space Center: un lancio o solo il centro visitatori?
+   ✅ *Risposta (3/12/2026):* nessun lancio, ma bellissimo; hanno fatto il simulatore (Shuttle Launch Experience, verificato). Applicata.
 5. Giorno 4, Everglades: con quale operatore l'airboat?
+   ✅ *Risposta (3/12/2026):* non ricordato.
 
 ## Transilvania Express
 1. Giorno 2: Brașov-Râșnov (circa 15 km) come ci siete andati? La Tâmpa l'avete salita?
+   ✅ *Risposta (3/12/2026):* non ricorda.
 2. Giorno 5, Bucarest: siete andati alle Therme?
+   ✅ *Risposta (3/12/2026):* sì: belle, ma le terme così non lo fanno impazzire, troppa gente per i suoi standard; preferisce gli onsen. Applicata.
 3. Cena di arrivederci: Hanu' lui Manuc o Excalibur?
+   ✅ *Risposta (3/12/2026):* Caru' cu Bere, super buono e bello. All'Excalibur erano andati all'arrivo: simpatico, ma non saprebbe dire di più. Applicata.
 
 ## Bulgaria on the snow
 1. Mese e anno?
+   ✅ *Risposta (3/12/2026):* marzo 2025. Applicata.
 2. L'hotel di Bansko vicino alla gondola?
+   ✅ *Risposta (3/12/2026):* non lo ricorda.
 3. Giorno 5, dopo Rila: Sofia o di nuovo Bansko?
+   ✅ *Risposta (3/12/2026):* Sofia: una notte in centro. Risolto il «notte G5 da confermare». Applicata.
 4. Il nome di una mehana di Bansko?
 
 ## Lapponia svedese: Capodanno
 1. Dal 30 dicembre al 5 gennaio di quale inverno?
+   ✅ *Risposta (3/12/2026):* Capodanno 2025-2026. Applicata.
 2. **Aurora:** nella scheda degli husky c'è scritto che «quella sera l'aurora si è fatta vedere, anche se non a lungo». È vero? La prima sera all'Aurora Sky Station c'era?
+   ✅ *Risposta (3/12/2026):* sì, l'aurora si è fatta vedere quella sera. Frase lasciata com'è, tolta la nota che la dava come non confermata. Applicata. Aggiornamento 3/12/2026: gli husky non li hanno fatti, l'aurora è stata spostata sulla sera della motoslitta (Giorno 4).
 3. Giorno 2: il pub di Kiruna di Capodanno?
+   ✅ *Risposta (3/12/2026):* «un pub famoso, King's qualcosa può essere?». Nessun pub «King's» a Kiruna; il più noto è il Bishops Arms: scritto con cautela («mi sembra si chiamasse Bishops Arms»). Applicata.
 4. Giorno 4: motoslitta o solo husky? Con quale operatore?
+   ✅ *Risposta (3/12/2026):* **motoslitta, niente husky**. Tolta la prima persona sugli husky (scheda esperienza ora in voce di guida, giudizio «da verificare», non più collegata al viaggio); l'aurora resta sulla sera del Giorno 4 e nella scheda motoslitta. Giorno 4 rititolato «Abisko: motoslitta e aurora» (md, viaggi-dati, crediti foto, guida). Operatore non indicato.
 5. Un posto dove avete mangiato a Kiruna, o la cena alla Sky Station?
 
 ## Tromsø
 1. Mese e anno?
+   ✅ *Risposta (3/12/2026):* gennaio 2026. Applicata.
 2. Dove avete dormito?
 3. Giorno 2, caccia all'aurora: con quale operatore? Dove vi siete fermati «quasi fino alla Svezia»?
 4. Giorno 4, giornata sami con le renne: con chi, e cosa avete mangiato?
@@ -394,6 +475,7 @@ Sono 95 viaggi e 440 domande, più 2 sulla Tanzania. Prima vengono i 13 viaggi t
 ## Cracovia
 1. In che anno, più o meno?
 2. Dove avete dormito, e un locale a Kazimierz?
+   ✅ *Risposta (3/12/2026):* l'alloggio non lo ricorda, ma era in centro. Applicata. Locale a Kazimierz: senza risposta.
 3. Wieliczka l'avete fatta?
 
 ## Praga
@@ -499,6 +581,7 @@ Sono 95 viaggi e 440 domande, più 2 sulla Tanzania. Prima vengono i 13 viaggi t
 ## Montenegro
 1. Mese e anno?
 2. **Giorno 9 troppo pieno:** il rafting sul Tara l'avete fatto? Per dividerlo: (a) G9 solo il Tara con notte a Žabljak o in un campo rafting, G10 la Morača e Podgorica con il volo della sera; (b) il viaggio diventa di 11 giorni. Quale corrisponde a quello che avete fatto?
+   ✅ *Risposta (3/12/2026):* si può fare il Tara con il rafting il primo giorno e Morača e Podgorica il secondo, oppure combinare se si ha un giorno solo. Applicata: il viaggio resta di 10 giorni, il Giorno 9 presenta tre opzioni con i tempi OSRM.
 3. Giorno 8: Bobotov Kuk a piedi o la panoramica in auto?
 4. Dove avete dormito a Kotor e a Žabljak?
 5. Cosa ricordi davvero di Kotor e Perast?
@@ -593,6 +676,7 @@ Sono 95 viaggi e 440 domande, più 2 sulla Tanzania. Prima vengono i 13 viaggi t
 
 ## Thailandia del nord
 1. **Pai:** ci sei stato? Due notti (G7-G9)?
+   ✅ *Risposta (3/12/2026):* sì, due notti a Pai, ma non ricorda dove. Applicata (scheda di Pai e viaggi-dati).
 2. Chiang Mai: anno e mese?
 3. Chiang Rai, Tempio Bianco e Triangolo d'oro?
 4. Chiang Mai: città vecchia o Nimman?
@@ -607,6 +691,7 @@ Sono 95 viaggi e 440 domande, più 2 sulla Tanzania. Prima vengono i 13 viaggi t
 
 ## Londra e le Cotswolds
 1. Dove hai vissuto nel Regno Unito e per quanto?
+   ✅ *Risposta (3/12/2026):* master alla Kingston University, a Kingston upon Thames, poi circa un anno a Londra. Applicata (md 96, scheda Inghilterra, viaggi-dati, guida PDF; collegamento al viaggio di Kingston e Brighton).
 2. Le Cotswolds: quando le hai girate, dove hai dormito?
 3. Bath: le Thermae o solo le terme romane?
 4. Un pub o un posto per mangiare a Londra che è «tuo»?

@@ -81,9 +81,11 @@ export const esperienzeFlorida: Esperienza[] = [
     comePrenotare: 'en línea con mucha antelación, también a través de getyourguide.com para entradas cancelables hasta 24 h antes',
     cosaPortare: 'mochila pequeña (las grandes no caben en las taquillas), agua, aperitivos ligeros, calzado cómodo',
     perChiEAdatta: 'cualquiera, con algo de atención a las atracciones más adrenalínicas para quien se marea',
-    giudizio: 'da-verificare',
+    miaEsperienza:
+      "Nosotros elegimos Universal. Una pasada, pero caros y caóticos: merece la pena si te gustan los parques.",
+    giudizio: 'bella-non-essenziale',
     alternative: ['El complejo alternativo al elegido (Universal si se elige Disney, o viceversa)'],
-    tripSlugs: [],
+    tripSlugs: ['florida-road-trip'],
     imageAlt: 'El castillo de Cenicienta del Magic Kingdom al otro lado de un estanque y un puente florido, Walt Disney World, Orlando',
     immagine: '/images/florida/parco-tema-orlando.jpg',
   },
@@ -102,7 +104,7 @@ export const esperienzeFlorida: Esperienza[] = [
     cosaPortare: 'cámara de fotos, gorra para el calor',
     perChiEAdatta: 'cualquiera, y también es adecuado para familias',
     miaEsperienza:
-      'Primero la reconstrucción de la sala de control que lo lanza, luego el Saturn V de verdad, enorme: la escala de la misión Apollo se vuelve concreta, y en foto no se percibe.',
+      'Primero la reconstrucción de la sala de control que lo lanza, luego el Saturn V de verdad, enorme: la escala de la misión Apollo se vuelve concreta,  El día de nuestra visita no hubo ningún lanzamiento, pero fue precioso igualmente, e hicimos el simulador del Shuttle Launch Experience, en el edificio del Atlantis.y en foto no se percibe.',
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['florida-road-trip'],

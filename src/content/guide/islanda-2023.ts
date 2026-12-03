@@ -2,19 +2,18 @@ import type { FonteGuida, Guida } from './types'
 
 /**
  * Guida PDF «Islanda in tenda, Ring Road». Il racconto viene da
- * src/content/viaggi/02-islanda-2024.md e da src/content/viaggi-dati/islanda-2024.ts.
+ * src/content/viaggi/02-islanda-2023.md e da src/content/viaggi-dati/islanda-2023.ts.
  * Il «Giorno 0» del sito (partenza dall'Italia) è dentro la scheda 1.
  *
- * Prima persona solo per i ricordi confermati dall'autore: Kaffi Duus, il relitto
- * del DC-3 di notte, il risveglio accanto a Skógafoss, il trekking con Troll
- * Expeditions, il kayak tra iceberg e foche, balene e pulcinelle a Húsavík, la
- * batteria scarica e il carro attrezzi. I Giorni 4-9 nel markdown sono
- * ricostruiti su logistica reale: qui sono scritti in forma impersonale.
+ * Prima persona solo per i ricordi confermati dall'autore: Kaffi Duus (prima e
+ * ultima sera), l'eruzione del Litli-Hrútur, il relitto del DC-3 di notte, il
+ * risveglio accanto a Skógafoss, il trekking con Troll Expeditions, il kayak con
+ * Ice Guide tra iceberg e foche, l'uscita in RIB da Húsavík fino all'isola dei
+ * puffin, i campeggi dei Giorni 2-7, l'ultima notte a Keflavík, la batteria
+ * scarica e il carro attrezzi.
  *
- * Vulcano: il markdown dice che l'autore ha visto un'eruzione a Reykjanes a
- * fine luglio 2024, ma in quel periodo nessuna eruzione era in corso (una si è
- * chiusa il 22/6/2024, la successiva è iniziata il 22/8/2024). Qui l'area è
- * descritta in modo impersonale; l'incoerenza è segnalata in nonVerificato.
+ * Periodo: fine luglio-inizio agosto 2023 (confermato dall'autore a dicembre 2026).
+ * L'eruzione vista è quella del Litli-Hrútur, attiva dal 10/7 al 5/8/2023.
  *
  * Fonti di Paese: Viaggiare Sicuri, scheda Islanda (agg. 19/8/2026). Prezzi e
  * trasporti ricontrollati sul web il 2/12/2026. Distanze e tempi: OSRM su
@@ -39,6 +38,9 @@ const fonti: FonteGuida[] = [
   { id: 'vatnajokull', titolo: 'Vatnajökulsþjóðgarður, parco nazionale (parcheggi e campeggi)', url: 'https://www.vatnajokulsthjodgardur.is' },
   { id: 'icelagoon', titolo: 'Glacier Lagoon, giri in barca a Jökulsárlón', url: 'https://icelagoon.is' },
   { id: 'troll', titolo: 'Troll Expeditions', url: 'https://troll.is/' },
+  { id: 'iceguide', titolo: 'Ice Guide, kayak e ghiacciai a Jökulsárlón', url: 'https://www.iceguide.is/' },
+  { id: 'troll-kayak', titolo: 'Troll Expeditions, kayak a Jökulsárlón con ritrovo al furgone Iceguide', url: 'https://troll.is/glaciers-in-iceland/glacier-tours/jokulsarlon-glacier-lagoon-kayaking' },
+  { id: 'rib-lundey', titolo: 'Guide to Iceland, RIB da Húsavík con le pulcinelle di Lundey', url: 'https://guidetoiceland.is/book-holiday-trips/2-hour-boat-tour-whale-puffin-watching-husavik' },
   { id: 'vestrahorn', titolo: 'Vestrahorn e Stokksnes, Viking Café', url: 'https://www.vestrahorn.is' },
   { id: 'vok', titolo: 'Vök Baths', url: 'https://www.vokbaths.is' },
   { id: 'northsailing', titolo: 'North Sailing, whale watching da Húsavík', url: 'https://www.northsailing.is' },
@@ -50,9 +52,9 @@ const fonti: FonteGuida[] = [
   { id: 'vegagerdin', titolo: 'Vegagerðin, condizioni delle strade', url: 'https://www.vegagerdin.is/en' },
 ]
 
-export const guidaIslanda2024: Guida = {
-  slug: 'islanda-2024',
-  tripSlug: 'islanda-2024',
+export const guidaIslanda2023: Guida = {
+  slug: 'islanda-2023',
+  tripSlug: 'islanda-2023',
   paese: 'Islanda',
   titolo: 'Islanda in tenda, la Ring Road',
   sottotitolo: 'Nove giorni ad anello da Keflavík a Keflavík, sei notti in tenda: cascate, ghiacciaio, iceberg, balene. Chilometri, campeggi, parcheggi e numeri utili.',
@@ -72,11 +74,11 @@ export const guidaIslanda2024: Guida = {
     'Budget in corone, valigia per la tenda, frasario di islandese',
   ],
   tappe: [
-    { nome: 'Keflavík', gps: [64.00817, -22.55743], giorno: 'G1 · G9', etichetta: 'sinistra' },
+    { nome: 'Keflavík', gps: [64.00817, -22.55743], giorno: 'G1 · G8-9', etichetta: 'sinistra' },
     { nome: 'Geysir', gps: [64.31306, -20.30056], giorno: 'G2', etichetta: 'sopra' },
     { nome: 'Skógafoss', gps: [63.52187, -19.51363], giorno: 'G2', etichetta: 'sotto' },
     { nome: 'Skaftafell', gps: [64.01667, -16.96633], giorno: 'G3', etichetta: 'sotto' },
-    { nome: 'Höfn', gps: [64.25507, -14.99405], giorno: 'G3-4', etichetta: 'destra' },
+    { nome: 'Höfn', gps: [64.2539, -15.2082], giorno: 'G3-4', etichetta: 'destra' },
     { nome: 'Egilsstaðir', gps: [65.25822, -14.40845], giorno: 'G4', etichetta: 'destra' },
     { nome: 'Ásbyrgi', gps: [66.0282, -16.4887], giorno: 'G5', etichetta: 'sopra' },
     { nome: 'Húsavík', gps: [66.04615, -17.34365], giorno: 'G6', etichetta: 'sinistra' },
@@ -90,7 +92,7 @@ export const guidaIslanda2024: Guida = {
       titolo: 'Arrivo a Keflavík e Reykjanes',
       paginaSito: '/destinazioni/islanda/keflavik',
       racconto:
-        'Siamo atterrati a Keflavík nel tardo pomeriggio. Bus 55 fino al Konvin Hotel, il tempo di lasciare lo zaino e fuori a cena da Kaffi Duus: pesce misto per circa 30 €, e lì ho assaggiato il filetto di balena, un piatto che fa discutere. Poi un giro tra i locali di Keflavík e rientro in bus, con un occhio all\'ultima corsa.',
+        'Siamo atterrati a Keflavík nel tardo pomeriggio. Bus 55 fino al Konvin Hotel, il tempo di lasciare lo zaino e fuori a cena da Kaffi Duus: pesce misto per circa 30 €, e lì ho assaggiato il filetto di balena, un piatto che fa discutere. Poi un giro tra i locali di Keflavík e rientro in bus, con un occhio all\'ultima corsa. In questi primi giorni, sulla penisola di Reykjanes, ho visto da vicino l\'eruzione del Litli-Hrútur: ci siamo andati in autonomia e in salita camminavamo accanto alle colate.',
       tratte: [
         { da: 'Italia', a: 'Keflavík (KEF)', km: 2900, minuti: 240, mezzo: 'volo', nelMioViaggio: 'diretto, circa 4 ore' },
         { da: 'Aeroporto di Keflavík', a: 'Konvin Hotel', km: 4, minuti: 7, mezzo: 'bus 55', nelMioViaggio: 'una ventina di minuti fino alla fermata Kellir' },
@@ -100,7 +102,7 @@ export const guidaIslanda2024: Guida = {
         { nome: 'Flybus', orari: 'Corse legate agli arrivi; dal BSÍ fino alle 22:30 verso l\'aeroporto', biglietto: '3.999 ISK a tratta per un adulto (circa 29 €)', web: 'flybus.is', nota: 'Fino al terminal BSÍ di Reykjavík in circa 45 minuti; due bagagli compresi. Se il volo ritarda, posto garantito sulla corsa successiva.', fonti: ['flybus'] },
         { nome: 'Bus Strætó 55', biglietto: '2.400 ISK fino a Reykjavík (circa 17,50 €); si paga con carta o contanti', web: 'straeto.is', nota: 'Il più economico e il più lento. Dal 1° ottobre 2026 ferma davanti al terminal. Alcune corse finiscono a Hafnarfjörður e non al BSÍ: controlla l\'orario. Nel viaggio la tratta breve fino alla fermata Kellir costava circa 4 €.', fonti: ['straeto55'] },
         { nome: 'Kaffi Duus', indirizzo: 'Duusgata 10, 230 Keflavík (Reykjanesbær)', gps: [64.00817, -22.55743], nota: 'Pesce sul porto. Sul menu c\'è anche la balena: in Islanda la caccia è permessa ma molto contestata.', fonti: ['osm'] },
-        { nome: 'Penisola di Reykjanes, area vulcanica', gps: [63.88941, -22.28843], nota: 'Tra il 2021 e il 2025 la penisola ha avuto una lunga serie di eruzioni tra Fagradalsfjall e la fila di crateri di Sundhnúkur, vicino a Grindavík. L\'ultima si è chiusa il 5 agosto 2025; a fine 2026 il magma continua ad accumularsi sotto Svartsengi e l\'Ufficio meteorologico tiene l\'allerta arancione: una nuova eruzione può partire con poco preavviso. Prima di andare controlla chiusure e qualità dell\'aria su safetravel.is e vedur.is.', fonti: ['vedur', 'icelandia-vulcano', 'safetravel', 'osm'] },
+        { nome: 'Penisola di Reykjanes, area vulcanica', gps: [63.88941, -22.28843], nota: 'Nel viaggio, a fine luglio 2023, era in corso l\'eruzione del Litli-Hrútur, nella zona del Fagradalsfjall (10 luglio-5 agosto 2023). Tra il 2021 e il 2025 la penisola ha avuto una lunga serie di eruzioni tra Fagradalsfjall e la fila di crateri di Sundhnúkur, vicino a Grindavík. L\'ultima si è chiusa il 5 agosto 2025; a fine 2026 il magma continua ad accumularsi sotto Svartsengi e l\'Ufficio meteorologico tiene l\'allerta arancione: una nuova eruzione può partire con poco preavviso. Prima di andare controlla chiusure e qualità dell\'aria su safetravel.is e vedur.is.', fonti: ['vedur', 'icelandia-vulcano', 'safetravel', 'osm'] },
       ],
       mangiare: [
         { nome: 'Kaffi Duus', cosa: 'Pesce misto, circa 30 €; filetto di balena', indirizzo: 'Duusgata 10, Keflavík', gps: [64.00817, -22.55743], stato: 'usato', fonti: ['osm'] },
@@ -136,7 +138,7 @@ export const guidaIslanda2024: Guida = {
       mangiare: [
         { nome: 'Cena al campeggio di Skógafoss', cosa: 'Cucina da campeggio con la spesa di Krónan', stato: 'usato', fonti: [] },
       ],
-      dormire: 'Campeggio ai piedi di Skógafoss (GPS 63.52187, -19.51363). Più avanti, il campeggio di Vík: circa 1.950 ISK a persona più 300 ISK per la doccia, con cucina comune; affollato in alta stagione. Alternative a Vík: The Barn e Farmhouse Lodge (economiche), Hotel Kría (media), Hótel Vík í Mýrdal (più curato).',
+      dormire: 'Campeggio ai piedi di Skógafoss (GPS 63.52187, -19.51363), dove abbiamo dormito la prima notte in tenda. Alternativa più avanti, il campeggio di Vík: circa 1.950 ISK a persona più 300 ISK per la doccia, con cucina comune; affollato in alta stagione. Alternative a Vík: The Barn e Farmhouse Lodge (economiche), Hotel Kría (media), Hótel Vík í Mýrdal (più curato).',
       nota: 'Il DC-3 di notte ha senso solo con la luce di fine giugno-luglio e con energie da spendere dopo una giornata già piena. Lascia detto in campeggio dove vai.',
     },
     {
@@ -144,14 +146,14 @@ export const guidaIslanda2024: Guida = {
       titolo: 'Dyrhólaey, Vatnajökull e Jökulsárlón',
       paginaSito: '/esperienze/islanda/kayak-jokulsarlon',
       racconto:
-        'Sveglia tardi, colpa del relitto. La notte in tenda più bella è stata proprio la prima: svegliarsi accanto alla cascata è stato wow. Poi Dyrhólaey, Reynisfjara e il canyon di Fjaðrárgljúfur. Da Skaftafell il trekking sul Vatnajökull con Troll Expeditions, con ramponi, piccozza e guida: crepacci e ghiaccio blu. A Jökulsárlón il kayak tra gli iceberg, con le foche a pochi metri: lì non mi è venuto da dire altro che «wow». Arrivo a Höfn a sera inoltrata.',
+        'Sveglia tardi, colpa del relitto. La notte in tenda più bella è stata proprio la prima: svegliarsi accanto alla cascata è stato wow. Poi Dyrhólaey, Reynisfjara e il canyon di Fjaðrárgljúfur. Da Skaftafell il trekking sul Vatnajökull con Troll Expeditions, con ramponi, piccozza e guida: crepacci e ghiaccio blu. A Jökulsárlón il kayak con Ice Guide tra gli iceberg, con le foche a pochi metri: lì non mi è venuto da dire altro che «wow». Arrivo a Höfn a sera inoltrata e notte in campeggio.',
       tratte: [
         { da: 'Skógafoss', a: 'Dyrhólaey', km: 27, minuti: 29 },
         { da: 'Dyrhólaey', a: 'Reynisfjara', km: 20, minuti: 24 },
         { da: 'Reynisfjara', a: 'Fjaðrárgljúfur', km: 80, minuti: 71, nelMioViaggio: 'un\'ora e un quarto' },
         { da: 'Fjaðrárgljúfur', a: 'Skaftafell', km: 78, minuti: 67, nelMioViaggio: 'tre quarti d\'ora' },
         { da: 'Skaftafell', a: 'Jökulsárlón', km: 54, minuti: 60, nelMioViaggio: 'un\'ora' },
-        { da: 'Jökulsárlón', a: 'Campeggio Vestrahorn (Höfn)', km: 82, minuti: 85, nelMioViaggio: 'l\'ultima ora di guida' },
+        { da: 'Jökulsárlón', a: 'Höfn', km: 72, minuti: 75, nelMioViaggio: 'l\'ultima ora di guida' },
       ],
       luoghi: [
         { nome: 'Dyrhólaey', gps: [63.39972, -19.12639], biglietto: 'Parcheggio 750 ISK per auto (2026)', nota: 'Faro, arco di lava sul mare e, d\'estate, le pulcinelle di mare.', fonti: ['parka', 'osm'] },
@@ -159,12 +161,13 @@ export const guidaIslanda2024: Guida = {
         { nome: 'Fjaðrárgljúfur', gps: [63.77125, -18.17194], biglietto: 'Parcheggio 1.000 ISK per auto, valido tutto il giorno (2026)', nota: 'Canyon profondo un centinaio di metri, sentiero sul bordo; può chiudere con fango o disgelo.', fonti: ['parka', 'osm'] },
         { nome: 'Skaftafell, centro visitatori', gps: [64.01667, -16.96633], biglietto: 'Parcheggio 1.110 ISK per auto fino a 5 posti (2026); metà prezzo se lo stesso giorno hai già pagato in un\'altra area del parco', web: 'vatnajokulsthjodgardur.is', nota: 'Da qui partono i sentieri per Svartifoss e le escursioni sul ghiacciaio.', fonti: ['vatnajokull', 'osm'] },
         { nome: 'Trekking sul Vatnajökull, Troll Expeditions', web: 'troll.is', nota: 'Solo con guida: ramponi, piccozza e casco li dà l\'operatore. Da prenotare in anticipo per luglio e agosto. Prezzo non annotato.', fonti: ['troll'] },
-        { nome: 'Jökulsárlón e Diamond Beach', gps: [64.07832, -16.22742], biglietto: 'Laguna e spiaggia libere; parcheggio del parco 1.110 ISK; barca anfibia 7.100 ISK, Zodiac 16.600 ISK (2026)', nota: 'Il kayak si fa solo con operatori autorizzati e guida; l\'operatore del viaggio non è annotato. Muta stagna fornita.', fonti: ['icelagoon', 'vatnajokull', 'osm'] },
+        { nome: 'Kayak a Jökulsárlón, Ice Guide', gps: [64.0481, -16.17878], biglietto: 'Circa un\'ora e mezza; da circa 147 dollari a persona (prezzo sul sito di Troll Expeditions, dicembre 2026)', orari: 'Da maggio a settembre', web: 'iceguide.is', nota: 'Ritrovo al furgoncino «Iceguide» nel parcheggio della laguna, almeno 20 minuti prima. Muta stagna, giubbotto e stivali li dà l\'operatore. Dai 14 anni.', fonti: ['iceguide', 'troll-kayak'] },
+        { nome: 'Jökulsárlón e Diamond Beach', gps: [64.07832, -16.22742], biglietto: 'Laguna e spiaggia libere; parcheggio del parco 1.110 ISK; barca anfibia 7.100 ISK, Zodiac 16.600 ISK (2026)', nota: 'Il kayak si fa solo con operatori autorizzati e guida: noi eravamo con Ice Guide. Muta stagna fornita.', fonti: ['icelagoon', 'vatnajokull', 'osm'] },
       ],
       mangiare: [
         { nome: 'Baracchino di Reynisfjara', cosa: 'Hot dog o zuppa, 2.000-3.000 ISK', stato: 'usato', fonti: [] },
       ],
-      dormire: 'Höfn: campeggio Vestrahorn, ai piedi della montagna, circa 2.800 ISK a persona con l\'ingresso a Stokksnes (GPS 64.25507, -14.99405), oppure il campeggio comunale in centro, su Hafnarbraut, circa 1.800 ISK. Quale dei due nel viaggio non è annotato. Alternative: Höfn HI Hostel e Guesthouse Dyngja (economiche), Hotel Höfn (media), Fosshotel Vatnajökull (più curato).',
+      dormire: 'Höfn: campeggio Vestrahorn, ai piedi della montagna, circa 2.800 ISK a persona con l\'ingresso a Stokksnes (GPS 64.25507, -14.99405), oppure il campeggio comunale in centro, su Hafnarbraut, circa 1.800 ISK. Noi abbiamo dormito al campeggio di Höfn, senza annotare quale dei due. Alternative: Höfn HI Hostel e Guesthouse Dyngja (economiche), Hotel Höfn (media), Fosshotel Vatnajökull (più curato).',
       nota: 'La giornata più lunga del giro: trekking e kayak insieme funzionano solo con orari prenotati e partenza presto. Benzina a Kirkjubæjarklaustur o a Skaftafell.',
     },
     {
@@ -212,7 +215,7 @@ export const guidaIslanda2024: Guida = {
       titolo: 'Húsavík, balene e lago Mývatn',
       paginaSito: '/esperienze/islanda/whale-watching-husavik',
       racconto:
-        'A Húsavík il whale watching nella baia di Skjálfandi: abbiamo visto balene e pulcinelle di mare da molto vicino, ma con un freddo porco, anche con le tute extra che ci avevano dato loro. Poi il lago Mývatn, con Grjótagjá, il cratere di Hverfjall, le fumarole di Hverir e le lave di Dimmuborgir, e Goðafoss prima di arrivare ad Akureyri, al campeggio Hamrar.',
+        'A Húsavík abbiamo fatto l\'uscita in RIB, non quella con la barca più grande. Siamo andati a vedere l\'isola dei puffin, Lundey, piena di pulcinelle di mare, e abbiamo visto balene da molto vicino. A un certo punto faceva troppo freddo e abbiamo deciso di rientrare, anche se eravamo ben coperti e ci avevano dato altro materiale per coprirci. Il RIB costa di più ma è più flessibile. Poi il lago Mývatn, con Grjótagjá, il cratere di Hverfjall, le fumarole di Hverir e le lave di Dimmuborgir, e Goðafoss prima di arrivare ad Akureyri, al campeggio Hamrar.',
       tratte: [
         { da: 'Ásbyrgi', a: 'Húsavík', km: 61, minuti: 54, nelMioViaggio: 'un\'ora' },
         { da: 'Húsavík', a: 'Hverir (Mývatn)', km: 64, minuti: 71, nelMioViaggio: 'un\'ora' },
@@ -220,7 +223,7 @@ export const guidaIslanda2024: Guida = {
         { da: 'Goðafoss', a: 'Campeggio Hamrar, Akureyri', km: 38, minuti: 40, nelMioViaggio: 'tre quarti d\'ora' },
       ],
       luoghi: [
-        { nome: 'Whale watching, Húsavík', gps: [66.04615, -17.34365], biglietto: 'Tour classico di 3 ore da 12.990 ISK con North Sailing (2026)', web: 'northsailing.is', nota: 'Parte dal porto vecchio su barche tradizionali di quercia. Tute antivento fornite a bordo, ma sotto servono strati caldi. In alta stagione prenota il giorno prima. Operatore del viaggio non annotato.', fonti: ['northsailing', 'osm'] },
+        { nome: 'Whale watching, Húsavík', gps: [66.04615, -17.34365], biglietto: 'Barca grande: tour classico di 3 ore da 12.990 ISK con North Sailing (2026). RIB: circa 2 ore, costa di più', web: 'northsailing.is', nota: 'Barca grande o RIB? La barca grande costa meno e ripara di più. Il RIB costa di più ma è più flessibile, va più veloce e di solito passa da Lundey, l\'isola delle pulcinelle (da metà aprile a metà agosto circa). Fa freddo anche d\'estate: tute fornite a bordo, ma sotto servono strati caldi. In alta stagione prenota il giorno prima. Operatore del viaggio non ricordato.', fonti: ['northsailing', 'rib-lundey', 'osm'] },
         { nome: 'Grjótagjá', gps: [65.62641, -16.88297], biglietto: 'Libero', nota: 'Grotta con una sorgente calda: oggi non ci si bagna, la temperatura è imprevedibile.', fonti: ['osm'] },
         { nome: 'Hverir, Hverfjall e Dimmuborgir', gps: [65.64114, -16.80918], biglietto: 'Aree naturali senza biglietto', nota: 'A Hverir resta sui camminamenti: il terreno intorno alle pozze di fango è sottile e bollente. D\'estate nuvole di moscerini: una retina per la testa aiuta.', fonti: ['osm'] },
         { nome: 'Goðafoss', gps: [65.68282, -17.55062], biglietto: 'Libero', nota: 'La «cascata degli dei», legata alla cristianizzazione dell\'Islanda nell\'anno 1000.', fonti: ['osm'] },
@@ -250,13 +253,14 @@ export const guidaIslanda2024: Guida = {
     },
     {
       numero: 8,
-      titolo: 'Deildartunguhver e Reykjavík',
-      paginaSito: '/destinazioni/islanda/reykjavik',
+      titolo: 'Deildartunguhver e ultima notte a Keflavík',
+      paginaSito: '/destinazioni/islanda/keflavik',
       racconto:
-        'L\'ultima tenda smontata con calma, una sosta calda nel West Iceland a Deildartunguhver e Krauma, poi Reykjavík. Riconsegna di auto e tenda nel tardo pomeriggio e un letto vero in hotel, dopo sei notti in tenda. La sera l\'ultima cena in centro.',
+        'L\'ultima tenda smontata con calma, una sosta calda nel West Iceland a Deildartunguhver e Krauma, poi giù verso Reykjavík e Keflavík. Riconsegna di auto e tenda nel tardo pomeriggio e un letto vero in hotel a Keflavík, dopo sei notti in tenda. Per cena siamo tornati da Kaffi Duus.',
       tratte: [
         { da: 'Kirkjufell', a: 'Deildartunguhver', km: 140, minuti: 126 },
-        { da: 'Deildartunguhver', a: 'Reykjavík', km: 104, minuti: 95, nelMioViaggio: 'due ore e mezza con le soste' },
+        { da: 'Deildartunguhver', a: 'RENTATENT, Kópavogur', km: 106, minuti: 98, nelMioViaggio: 'due ore e mezza con le soste' },
+        { da: 'RENTATENT, Kópavogur', a: 'Keflavík', km: 46, minuti: 48 },
       ],
       luoghi: [
         { nome: 'Deildartunguhver', gps: [64.66363, -21.41057], biglietto: 'Libero, dalle passerelle', nota: 'La sorgente più potente d\'Europa, con il vapore a getto continuo. Accanto c\'è Krauma, spa a pagamento con le vasche riempite con la stessa acqua: prenotazione consigliata.', fonti: ['osm'] },
@@ -264,8 +268,10 @@ export const guidaIslanda2024: Guida = {
         { nome: 'Kolaportið', gps: [64.14889, -21.93861], orari: 'Sabato e domenica', web: 'kolaportid.is', nota: 'Il mercatino dell\'usato al porto.', fonti: ['kolaportid', 'osm'] },
         { nome: 'Piscine comunali di Reykjavík', biglietto: '1.500 ISK per gli adulti (tariffa dal 5 maggio 2026)', nota: 'Dove vanno gli islandesi: costano molto meno delle lagune termali.', fonti: ['piscine'] },
       ],
-      mangiare: [],
-      dormire: 'Hotel a Reykjavík (nome non annotato). Alternative: KEX Hostel e Loft HI Eco Hostel (economiche), Hlemmur Square (media), Canopy by Hilton e The Reykjavik EDITION (più curate).',
+      mangiare: [
+        { nome: 'Kaffi Duus', cosa: 'Di nuovo qui l\'ultima sera', indirizzo: 'Duusgata 10, Keflavík', gps: [64.00817, -22.55743], stato: 'usato', fonti: ['osm'] },
+      ],
+      dormire: 'Hotel a Keflavík, vicino all\'aeroporto (nome non annotato). Chi preferisce l\'ultima sera in città: KEX Hostel e Loft HI Eco Hostel (economiche), Hlemmur Square (media), Canopy by Hilton e The Reykjavik EDITION (più curate) a Reykjavík, a circa 45 minuti dall\'aeroporto.',
       nota: 'Prima della riconsegna fai il pieno e fotografa l\'auto da ogni lato: le contestazioni sui danni sono il fastidio più comune.',
     },
     {
@@ -273,9 +279,9 @@ export const guidaIslanda2024: Guida = {
       titolo: 'Rientro da Keflavík',
       paginaSito: '/destinazioni/islanda/keflavik',
       racconto:
-        'Check-out e trasferimento a Keflavík, a circa 45 minuti da Reykjavík, in base all\'orario del volo.',
+        'Check-out e trasferimento all\'aeroporto, a pochi minuti dagli hotel di Keflavík, in base all\'orario del volo.',
       tratte: [
-        { da: 'BSÍ, Reykjavík', a: 'Aeroporto di Keflavík', km: 48, minuti: 49, mezzo: 'Flybus' },
+        { da: 'BSÍ, Reykjavík', a: 'Aeroporto di Keflavík', km: 48, minuti: 49, mezzo: 'Flybus', nelMioViaggio: 'solo per chi dorme a Reykjavík' },
         { da: 'Aeroporto di Keflavík', a: 'Blue Lagoon', km: 23, minuti: 25, mezzo: 'facoltativo' },
       ],
       luoghi: [
@@ -406,7 +412,8 @@ export const guidaIslanda2024: Guida = {
         { nome: 'Sixt Iceland', cosa: 'Auto a noleggio, ritiro all\'aeroporto di Keflavík', web: 'sixt.is', stato: 'usato', fonti: [] },
         { nome: 'RENTATENT', cosa: 'Noleggio tenda e attrezzatura da campeggio', indirizzo: 'Vesturvör 32b, 200 Kópavogur', gps: [64.11536, -21.94221], stato: 'usato', fonti: ['osm'] },
         { nome: 'Troll Expeditions', cosa: 'Trekking guidato sul Vatnajökull da Skaftafell', web: 'troll.is', stato: 'usato', fonti: ['troll'] },
-        { nome: 'North Sailing', cosa: 'Whale watching da Húsavík (operatore del viaggio non annotato)', web: 'northsailing.is', stato: 'non-provato', fonti: ['northsailing'] },
+        { nome: 'Ice Guide', cosa: 'Kayak tra gli iceberg a Jökulsárlón', web: 'iceguide.is', stato: 'usato', fonti: ['iceguide'] },
+        { nome: 'North Sailing', cosa: 'Whale watching da Húsavík (operatore del viaggio non ricordato)', web: 'northsailing.is', stato: 'non-provato', fonti: ['northsailing'] },
         { nome: 'Konvin Hotel', cosa: 'Prima notte, zona aeroporto', indirizzo: 'Keilisbraut 762, Ásbrú, Reykjanesbær', stato: 'usato', fonti: ['osm'] },
       ],
     },
@@ -428,11 +435,11 @@ export const guidaIslanda2024: Guida = {
       { voce: 'Bus 55', costo: '2.400 ISK', nota: 'fino a Reykjavík; nel viaggio la tratta breve costava circa 4 €' },
       { voce: 'Campeggi', costo: '1.500-2.800 ISK a persona a notte', nota: 'circa 11-20 €; doccia a volte a parte' },
       { voce: 'Parcheggi dei siti naturali', costo: '750-1.110 ISK ciascuno', nota: 'per auto' },
-      { voce: 'Cena da Kaffi Duus', costo: 'circa 30 €', nota: 'nel viaggio' },
+      { voce: 'Cena da Kaffi Duus', costo: 'circa 30 €', nota: 'nel viaggio, la prima sera' },
       { voce: 'Pranzo a Reynisfjara', costo: '2.000-3.000 ISK', nota: 'nel viaggio' },
-      { voce: 'Trekking sul ghiacciaio e kayak', nota: 'prezzi non annotati' },
+      { voce: 'Trekking sul ghiacciaio e kayak', nota: 'prezzi del viaggio non annotati; kayak con Ice Guide oggi da circa 147 dollari' },
       { voce: 'Vök Baths', costo: '7.690 ISK', nota: 'circa 56 €' },
-      { voce: 'Whale watching', costo: 'da 12.990 ISK', nota: 'circa 95 €' },
+      { voce: 'Whale watching', costo: 'da 12.990 ISK', nota: 'circa 95 € in barca grande; il RIB costa di più' },
       { voce: 'Blue Lagoon', costo: 'da 11.990 ISK', nota: 'circa 87,50 €' },
       { voce: 'Torre di Hallgrímskirkja', costo: '1.500 ISK' },
       { voce: 'Spesa e pasti', nota: 'cassa comune; il cibo costa molto: portane un po\' da casa' },
@@ -520,7 +527,7 @@ export const guidaIslanda2024: Guida = {
     { it: '1000', loc: 'thu-sund', scritto: 'þúsund' },
   ],
   pagineSito: [
-    { titolo: 'Il viaggio: Islanda in tenda', path: '/viaggi/islanda-2024' },
+    { titolo: 'Il viaggio: Islanda in tenda', path: '/viaggi/islanda-2023' },
     { titolo: 'Islanda, la scheda', path: '/destinazioni/islanda' },
     { titolo: 'Campeggio in Islanda', path: '/esperienze/islanda/campeggio-in-islanda' },
     { titolo: 'Trekking sul Vatnajökull', path: '/esperienze/islanda/trekking-ghiacciaio-vatnajokull' },
@@ -528,14 +535,13 @@ export const guidaIslanda2024: Guida = {
     { titolo: 'Il relitto del DC-3', path: '/esperienze/islanda/relitto-aereo-solheimasandur' },
   ],
   nonVerificato: [
-    'Eruzione «vista da vicino» nel viaggio: a fine luglio 2024 a Reykjanes non c\'era un\'eruzione in corso (una era finita il 22 giugno, la successiva è iniziata il 22 agosto 2024). Il viaggio è del 2024 (confermato dall\'autore): il mese esatto del giro sul vulcano resta da confermare. Nella guida l\'area è descritta senza esperienza personale',
+    'Giorno esatto e parcheggio di partenza della salita al Litli-Hrútur: non ricordati',
     'Fine dell\'ultima eruzione di Sundhnúkur il 5 agosto 2025: dato da una fonte turistica, non da un bollettino ufficiale',
-    'Prezzi e durata del trekking con Troll Expeditions e del kayak a Jökulsárlón; operatore del kayak e del whale watching non annotati',
+    'Prezzi del viaggio per il trekking con Troll Expeditions e il kayak con Ice Guide; operatore del whale watching non ricordato; prezzo 2026 dei RIB di Húsavík',
     'Parcheggio di Seljalandsfoss: 700 ISK nel viaggio, 900-1.000 ISK nel 2025; tariffa 2026 non confermata. Parcheggio del Kirkjufell: tariffa 2025',
     'Prezzi 2026 dei campeggi di Skógafoss, Vík, Höfn, Hamrar e Grundarfjörður (cifre del viaggio o del sito)',
     'Indirizzo e telefono dell\'ospedale di Akureyri e numero 1700 della consulenza sanitaria',
-    'Prima notte di campeggio: il viaggio-dati indica il prezzo di Vík, il racconto il campeggio di Skógafoss',
-    'Campeggio scelto a Höfn, hotel e ristorante dell\'ultima sera a Reykjavík, luogo del guasto all\'auto: non annotati',
+    'Quale dei due campeggi di Höfn, nome dell\'hotel dell\'ultima notte a Keflavík, luogo del guasto all\'auto: non annotati',
     'Tariffa 2027 della quota giornaliera per la tassa chilometrica (aumento annunciato, legato alla legge di bilancio)',
   ],
   consultate: 'Consultate il 2 dicembre 2026. In Islanda prezzi, parcheggi e stato delle aree vulcaniche cambiano spesso: prima di partire guarda la fonte ufficiale e safetravel.is.',

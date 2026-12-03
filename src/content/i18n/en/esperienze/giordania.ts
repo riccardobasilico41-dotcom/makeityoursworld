@@ -60,7 +60,7 @@ export const esperienzeGiordania: Esperienza[] = [
     cosaPortare: 'hiking shoes, water, a hat',
     perChiEAdatta: 'those with a minimum of fitness: the climb is steep and long',
     miaEsperienza:
-      "The view of the Monastery, even more imposing than the Treasury, pays back every step. A mint tea at the kiosk in front of the monument is the right way to finish before heading down.",
+      "At Petra we climbed on foot for at least two or three hours, but we didn't make it all the way to the top. If you're aiming for the Monastery, start early and save your legs for the last 800 steps: in front of the monument there's a kiosk for a mint tea before heading down.",
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['giordania-itinerario'],

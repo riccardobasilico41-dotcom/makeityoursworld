@@ -1,7 +1,7 @@
 # Peru in 31 Days: From the Andes to the Amazon, to the Cordillera Blanca
 
 **Stato bozza:** 🟡 in progress
-**Periodo del viaggio:** three trips, in 2018, 2021 and 2024
+**Periodo del viaggio:** three trips, in 2018, 2021 and 2024; the Andean part in 2018 and 2021, both times in August
 **Durata:** 31 days, 30 nights
 **Compagni di viaggio:** with friends, independently, with domestic flights, tourist and overnight buses, the train to Machu Picchu, organized tours on Titicaca and in the Colca, mandatory guides in the Amazon and trekking agencies in Huaraz
 **Categoria:** Sud America · Perù · Ande · trekking · alta quota · Amazzonia · cultura inca
@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-The moment I carry with me from Peru is Machu Picchu at dawn. Getting in among the first, when the citadel is still almost empty, pays you back for the alarm in the dark and the road to get there. I've been to Peru three times, in 2018, 2021 and 2024, and this itinerary lines up what I saw on those trips into a single thirty-one-day loop. **Part 1**, seventeen days, is Andean Peru: Lima, Cusco, the Sacred Valley, Machu Picchu, Titicaca, Arequipa and the Colca. **Part 2**, fourteen days, adds the Amazon and the Cordillera Blanca, two extensions that both start from Lima.
+The moment I carry with me from Peru is Machu Picchu at dawn. Getting in among the first, when the citadel is still almost empty, pays you back for the alarm in the dark and the road to get there. I've been to Peru three times, in 2018, 2021 and 2024, and this itinerary lines up what I saw on those trips into a single thirty-one-day loop. I did the Andean part in 2018 and 2021, both times in August. **Part 1**, seventeen days, is Andean Peru: Lima, Cusco, the Sacred Valley, Machu Picchu, Titicaca, Arequipa and the Colca. **Part 2**, fourteen days, adds the Amazon and the Cordillera Blanca, two extensions that both start from Lima.
 
 I've also been to Peru twice as a volunteer: in Cusco with Proyecto Cusimaky, a project I support and invite you to visit, and in Arequipa as a volunteer osteopath.
 
@@ -78,7 +78,7 @@ The order that works best is Chinchero in the morning, Moray around noon and Mar
 **In practice:** Moray and Chinchero in the Boleto Turístico, Maras a separate ticket in cash · car with driver or tour from Ollantaytambo or Cusco, a good half day · muddy dirt roads in the rainy season · second night in Ollantaytambo.
 
 ### Day 8 — By Train to Machu Picchu
-Morning train from **Ollantaytambo** to **Aguas Calientes** (PeruRail or IncaRail): departures from here are more numerous and cheaper than from Cusco/Poroy. *This itinerary uses the train because time is fixed and counted. Those with 4-5 extra days can replace this day and the next with the Salkantay trek or the Inca Trail, both described in the comparison on the Machu Picchu page, keeping in mind the warning about permits further below.* I've gotten to Machu Picchu in several ways: on a five-day trek, by minibus to Hidroeléctrica and then on foot, and by train, in economy class. Free afternoon in Aguas Calientes, a pure tourist transit town: better to spend little time there and go to bed early, because tomorrow's wake-up is in the dead of night, to enter the site on the first shift.
+Morning train from **Ollantaytambo** to **Aguas Calientes** (PeruRail or IncaRail): departures from here are more numerous and cheaper than from Cusco/Poroy. *This itinerary uses the train because time is fixed and counted. Those with 4-5 extra days can replace this day and the next with the Salkantay trek or the Inca Trail, both described in the comparison on the Machu Picchu page, keeping in mind the warning about permits further below.* I've gotten to Machu Picchu in several ways: on a five-day trek, by minibus to Hidroeléctrica and then on foot, and by train, in economy class; on the Andean loop I walked in from Hidroeléctrica. Free afternoon in Aguas Calientes, a pure tourist transit town: better to spend little time there and go to bed early, because tomorrow's wake-up is in the dead of night, to enter the site on the first shift.
 
 **In practice:** Ollantaytambo-Aguas Calientes train about 1 hour 30 minutes, PeruRail or IncaRail, to book weeks ahead in high season · hand luggage is limited on the tourist train: leave the rest at your hotel in Ollantaytambo · Machu Picchu entry 163 soles for the standard circuits, only on tuboleto.cultura.pe · bus tickets for the climb bought online or the day before in Aguas Calientes.
 

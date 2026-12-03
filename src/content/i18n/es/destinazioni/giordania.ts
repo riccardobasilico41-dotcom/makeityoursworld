@@ -1046,7 +1046,7 @@ export const destinazioniGiordania: Destinazione[] = [
     costi: "Presupuesto bajo 50-70 € al día (albergue o guesthouse, falafel y shawarma, entrada aparte); medio 100-150 € (hotel en Wadi Musa, cenas en restaurante, taxis); alto desde 250 € (hotel junto a la entrada, guía privado, transfers). Entrada: 50 JOD (unos 60 €) por un día para quien duerme en Jordania, 90 JOD (unos 109 €) sin pernoctar; el Jordan Pass, desde 70 JOD (unos 85 €), incluye Petra y la tasa del visado.",
     erroriDaEvitare: ['Ir sin botas de trekking: son indispensables, sobre todo para la subida al Monasterio (más de 800 escalones)'],
     miaEsperienza:
-      'Ver el Tesoro asomar del Siq sin la multitud de siempre delante vale por sí solo el viaje. La subida al Monasterio compensa cada escalón con una vista todavía más imponente que el Tesoro. También Little Petra, el día anterior, fue preciosa: menos concurrida, nos dio la primera descarga de entusiasmo. Junto con Wadi Rum, es lo que no hay que perderse de todo el viaje.',
+      'Ver el Tesoro asomar del Siq sin la multitud de siempre delante vale por sí solo el viaje. Subimos a pie durante al menos dos o tres horas, aunque hasta arriba no llegamos. También Little Petra, el día anterior, fue preciosa: menos concurrida, nos dio la primera descarga de entusiasmo. Junto con Wadi Rum, es lo que no hay que perderse de todo el viaje.',
     // GUIDA-START
     luoghi: [
       {

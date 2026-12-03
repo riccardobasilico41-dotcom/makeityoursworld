@@ -801,7 +801,7 @@ export const destinazioniMarocco: Destinazione[] = [
     cosaVedere: ['La Kasbah de Tamnougalt'],
     cosaFare: ['Visita a la Kasbah de Tamnougalt', 'Tiempo libre en la piscina'],
     doveDormire:
-      "Pasamos una noche en la Kasbah Trane, a lo largo del valle del Draa: zona tranquila y buen punto de apoyo para la cercana Kasbah de Tamnougalt. No encontré reseñas con este nombre exacto.\n\nEconómicas: Kasbah Maktob Tamnougalt, Guest House Jardin de Tamnougalt · gama media: Maison d'Hôtes Kasbah Azul, Dar Jnane - La Maison Du Jardin · lujo (sin excesos): Hotel and Restaurant Kasbah Draa, Kasbah Kissane.",
+      "Pasamos una noche en la Kasbah Trane, a lo largo del valle del Draa, y era bonita: zona tranquila y buen punto de apoyo para la cercana Kasbah de Tamnougalt. No encontré reseñas con este nombre exacto.\n\nEconómicas: Kasbah Maktob Tamnougalt, Guest House Jardin de Tamnougalt · gama media: Maison d'Hôtes Kasbah Azul, Dar Jnane - La Maison Du Jardin · lujo (sin excesos): Hotel and Restaurant Kasbah Draa, Kasbah Kissane.",
     doveMangiare: 'Cena en el hotel.',
     comeArrivare: "Unas 4 h desde Merzouga: son unos 300 km, con el último tramo entre los palmerales del valle del Draa. Agdz está a unos 65 km al sur de Uarzazat y a unos 92 km al norte de Zagora, en la carretera que baja hacia el desierto. Para seguir hacia la costa, Taliouine está a unos 173 km, dos horas y media de conducción. Conviene viajar de día, con coche con conductor o de alquiler.",
     comeSpostarsi: 'A pie por la kasbah.',
@@ -1023,7 +1023,7 @@ export const destinazioniMarocco: Destinazione[] = [
     costi: "Clase de surf 250 MAD por persona (duchas 10 MAD). Presupuesto diario por persona, orientativo: bajo 40-60 € (casa de huéspedes o hostal de surf en Taghazout, pescado en el puerto); medio 80-130 € (hotel en el paseo marítimo, restaurantes, una clase de surf); alto 200 € o más (resort de Taghazout Bay, cenas en terraza, coche con conductor).",
     erroriDaEvitare: ['Comprar el azafrán en las tiendas de la carretera pensadas para los turistas de paso: en Taliouine conviene ir solo a los sitios que recomiende el guía'],
     miaEsperienza:
-      "Una mañana distinta del resto del viaje: después de días de desierto y kasbahs, el surf en Taghazout fue un chapuzón, también en sentido literal, en un mundo completamente distinto.",
+      "Una mañana distinta del resto del viaje: después de días de desierto y kasbahs, el surf en Taghazout fue un chapuzón, también en sentido literal, en un mundo completamente distinto. En el agua salió mal, pero no soy un surfista experto: lo he probado también en Bali, Sri Lanka y Costa Rica, con el mismo resultado.",
     // GUIDA-START
     luoghi: [
       {

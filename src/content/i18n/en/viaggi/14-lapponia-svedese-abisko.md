@@ -1,7 +1,7 @@
 # Swedish Lapland: New Year under the aurora between Kiruna and Abisko
 
 **Stato bozza:** 🟡 in progress (itinerary, prices, overnight stays and anecdotes are ready; the closing is a draft to reread; photos still missing)
-**Periodo del viaggio:** December 30 - January 5 (New Year)
+**Periodo del viaggio:** December 30, 2025 - January 5, 2026 (New Year)
 **Durata:** 7 days
 **Compagni di viaggio:** my own trip, later repeated almost identically by my friend Andrea, who did it again at a later time
 **Categoria:** Europa · Svezia · Lapponia · aurora boreale · inverno estremo
@@ -12,7 +12,7 @@
 I wanted the most different New Year possible from the ones I'd had up to then: no big dinner, no crowded cities, just darkness, real cold and a genuine chance of seeing the northern lights. Swedish Lapland, between Kiruna and Abisko, guarantees exactly that, at the price of a decidedly more expensive New Year than usual, something I only really understood later, when I started looking into how much it would cost to do it at a different time.
 
 ## Scheda pratica
-- **When to go:** I left at New Year (December 30 - January 5), the worst period for prices. The alternative is in the practical tips below.
+- **When to go:** I left at New Year (December 30, 2025 - January 5, 2026), the worst period for prices. The alternative is in the practical tips below.
 - **Documents/visa:** none, Sweden is in the Schengen area.
 - **Estimated budget:** about €1,500 per person for a basic budget, €1,800 for a more comfortable level, with flights, accommodation, local transport, excursions and meals included. These are the figures from the agency quote, not yet compared with actual spending on site.
 - **How I got around:** Milan-Stockholm flight, domestic flight Stockholm-Kiruna, scenic train Kiruna-Abisko and back, same domestic and international flights on the way home.
@@ -30,7 +30,7 @@ The Royal Viking is next to Stockholm Central Station, so from Arlanda airport t
 **In practice:** Arlanda Express Arlanda-Stockholm Central about 20 minutes, ticket online or with a contactless card at the gates · in Sweden you pay by card almost everywhere, cash is rarely needed · snow clothing already in your hand luggage, you need it as soon as you land in Kiruna.
 
 ### Day 2 — Stockholm → Kiruna (New Year)
-In the morning I flew to Kiruna. In the afternoon I took my first walk around the city: the famous **red wooden church** and the center, which in the coming years will be dismantled and rebuilt little by little a few kilometers away because of the expansion of the LKAB iron mine. It is one of the most curious things about Kiruna: a city that moves piece by piece. I spent New Year in town, at the pub, with the cold making itself felt right away. I slept at the **STF Malmfältens Folkhögskola**.
+In the morning I flew to Kiruna. In the afternoon I took my first walk around the city: the famous **red wooden church** and the center, which in the coming years will be dismantled and rebuilt little by little a few kilometers away because of the expansion of the LKAB iron mine. It is one of the most curious things about Kiruna: a city that moves piece by piece. I spent New Year in town, in a well-known pub in the center: I think it was called the Bishops Arms. The cold made itself felt right away. I slept at the **STF Malmfältens Folkhögskola**.
 
 Visitors today will find the church somewhere else: in August 2025 it was moved in one piece, on trailers, about five kilometres east, between the cemetery and the new centre. The relocation of the rest of the town will go on for years, and a walk between the old and new centres shows well how it works. From the airport to the centre there is a bus timed to flight arrivals, about twenty minutes, or a taxi. *Around New Year the sun does not rise in Kiruna: for a few weeks there are only a few hours of blue light in the middle of the day, and the walk around town has to fit into that window.*
 
@@ -43,12 +43,12 @@ I devoted the first evening to exactly that, and it was wow: an experience that'
 
 **In practice:** Kiruna-Abisko train with SJ, about an hour and a quarter, tickets on sj.se · Aurora Sky Station Night Visit 2026-27 from late October to late March, price on the STF website · up top the wind makes the cold harsher: layers, balaclava, double gloves.
 
-### Day 4 — Abisko: snowmobile and huskies under the aurora
-A full day, with the two most adrenaline-filled activities of the trip. Between morning and afternoon there is the **snowmobile on the frozen lake** of the national park. In the guided version you sit in a sled pulled by a snowmobile driven by a guide (about 2 hours, €100-110 per person); in self-drive you drive your own vehicle behind the guide at the head of the group (half a day, €150-250). Self-drive requires a driving licence. Operators provide overalls, boots, gloves and helmet: wear thermal layers underneath, because on the open lake the wind is strong and the chill multiplies with speed.
+### Day 4 — Abisko: snowmobile and aurora
+A full day, with the most adrenaline-filled activity of the trip: the **snowmobile on the frozen lake** of the national park. In the guided version you sit in a sled pulled by a snowmobile driven by a guide (about 2 hours, €100-110 per person); in self-drive you drive your own vehicle behind the guide at the head of the group (half a day, €150-250). Self-drive requires a driving licence. Operators provide overalls, boots, gloves and helmet: wear thermal layers underneath, because on the open lake the wind is strong and the chill multiplies with speed.
 
-In the evening I did **husky sledding with aurora hunting**, with pickup directly at the STF Abisko Turiststation (it is best to arrive 45 minutes before departure). It is an hour or two of actual driving, in absolute silence and with the dogs' breath, with the sky that, weather permitting, lights up overhead. This evening version costs €240 per person. I slept again at the STF Abisko Turiststation. *The aurora is not guaranteed: check the forecasts and the sky, and if you have several evenings, put the most expensive outings on the night with the best weather.*
+No huskies: in Abisko we chose the snowmobile. If you want to try them, there is **husky sledding with aurora hunting**, with pickup at the STF Abisko Turiststation (best to arrive 45 minutes early): an hour or two of actual driving, about €240 per person for the evening version. That evening the aurora showed up, though not for long. I slept again at the STF Abisko Turiststation. *The aurora is not guaranteed: check the forecasts and the sky, and if you have several evenings, put the most expensive outings on the night with the best weather.*
 
-**In practice:** snowmobile and huskies to book before you leave, at New Year places run out · licence needed for self-drive · keep phone and camera batteries warm in a pocket, in the cold they drain in minutes.
+**In practice:** snowmobile (and huskies, if you want them) to book before you leave, at New Year places run out · licence needed for self-drive · keep phone and camera batteries warm in a pocket, in the cold they drain in minutes.
 
 ### Day 5 — Abisko → Kiruna
 During the day I took the return train to Kiruna. I slept at the **Elite Hotel Frost - Hotel & Spa**, a clear change of pace from the more basic nights at the mountain station: sauna and relaxation after two intense days in the cold.
@@ -73,8 +73,8 @@ The free morning is for a museum or a last walk: the Vasa, the museum of the sev
 
 ## What to see / what to do
 - **Aurora Sky Station:** chairlift up Mount Nuolja (15-20 min, open until 1:00 a.m.) and dinner up high, at the spot with the best chances of aurora in the whole region. Chairlift only €35-40, package with overnight stay and dinner about €270-310 (Fridays only).
-- **Snowmobiling on the frozen lake:** the most adrenaline-filled activity of the stay in Abisko. Guided version (pulled sled, 2 hours) €100-110; self-drive (half a day, driving license required) €150-250.
-- **Husky sledding with aurora hunting:** the best evening of the trip, between the dogs and the sky. Evening version with aurora hunting €240; shorter daytime versions ("panorama husky hike") from €70.
+- **Snowmobiling on the frozen lake:** the most adrenaline-filled activity of the stay in Abisko, and the one we did. Guided version (pulled sled, 2 hours) €100-110; self-drive (half a day, driving license required) €150-250.
+- **Husky sledding with aurora hunting** (not done on this trip, the alternative to the snowmobile): a sled pulled by dogs, in the evening, with the sky to watch. Evening version with aurora hunting €240; shorter daytime versions ("panorama husky hike") from €70.
 - **Kiruna's wooden church** and the town center, which will change face in the coming years because of the relocation caused by the mine. Free to visit.
 - **Guided tour of the LKAB mine** (not done on this trip): 3 hours, up to 540 m underground in the largest underground iron deposit in the world, about 590 SEK (€52) per person. It is open only some days of the week (Tue/Thu/Fri/Sat) and online booking is mandatory.
 - **Worth considering for a next trip (not done this time):** the ICEHOTEL in Jukkasjärvi, about twenty minutes from Kiruna, the most famous ice hotel in the world, rebuilt every winter. Day admission 325 SEK (about €29, until December 2026), overnight in an ice room from 3,995 SEK (roughly €350) per night for 2 people, artist suite from 4,995 SEK (roughly €440); those who sleep there have free, unlimited access to the structure for the whole stay.
@@ -87,7 +87,7 @@ The free morning is for a museum or a last walk: the Vasa, the museum of the sev
 | Local transport (scenic train + airport transfer) | €80 |
 | Aurora Sky Station (chairlift only) | €35-40 |
 | Guided snowmobile (2h) | €100-110 |
-| Evening husky sledding with aurora hunting | €240 |
+| Evening husky sledding with aurora hunting (alternative, not done) | €240 |
 | Meals (breakfasts + lunches/dinners) | €10-15/day + €30-50/meal |
 | **Approximate total** | **€1,500-1,800** |
 
@@ -111,9 +111,9 @@ For meals the estimated budget was €10-15 a day for breakfasts (often included
 - Dressing in heavy layers seems obvious, but we'll say it again: temperatures stay well below zero all week.
 
 ## Chiusura personale
-I wanted a New Year's Eve unlike any other, and I got it: at the pub in Kiruna, with the cold making itself felt right away, and then days down to -25/-26 °C. It's a dry cold: if you wrap up well it doesn't get into your bones, but your nose is another story.
+I wanted a New Year's Eve unlike any other, and I got it: in a well-known pub in Kiruna, with the cold making itself felt right away, and then days down to -25/-26 °C. It's a dry cold: if you wrap up well it doesn't get into your bones, but your nose is another story.
 
-The first evening at the Aurora Sky Station was wow, hard to put into words. New Year's comes at a high price: I did it because that was exactly what I wanted, but if all you're after is the aurora, it's worth knowing beforehand.
+The first evening at the Aurora Sky Station was wow, hard to put into words. The next day the snowmobile on the frozen lake, and in the evening the aurora showed up, though not for long. New Year's comes at a high price: I did it because that was exactly what I wanted, but if all you're after is the aurora, it's worth knowing beforehand.
 
 ## Tag
 `#svezia` `#lapponia` `#abisko` `#kiruna` `#aurora-boreale` `#inverno-estremo`

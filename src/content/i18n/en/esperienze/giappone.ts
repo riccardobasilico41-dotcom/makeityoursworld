@@ -59,6 +59,7 @@ export const esperienzeGiappone: Esperienza[] = [
     comePrenotare: 'no reservation for the park; train or bus should be booked at peak times',
     cosaPortare: 'comfortable shoes for the 398 steps',
     perChiEAdatta: 'anyone',
+    miaEsperienza: 'I climbed up on 8 April 2024: Fuji was clear of clouds and the cherry trees were still in bloom.',
     giudizio: 'da-verificare',
     alternative: [],
     tripSlugs: [],

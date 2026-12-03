@@ -1,7 +1,7 @@
 # Florida in 10 giorni: dalle Keys a Orlando, on the road tra alligatori, spiagge e razzi
 
 **Stato bozza:** 🟡 in lavorazione (itinerario, info pratiche e aneddoti pronti grazie al Travel Diary e al Vade Mecum ufficiali — aneddoti scritti come bozza da rileggere e personalizzare; manca la conferma di ristoranti/attività effettivamente scelti)
-**Periodo del viaggio:**
+**Periodo del viaggio:** settembre 2024
 **Durata:** 10 giorni, 9 notti
 **Compagni di viaggio:** con amici, auto a noleggio self-drive (Sixt)
 **Categoria:** Nord America · USA · Florida · on the road · road trip · mare
@@ -10,6 +10,8 @@
 
 ## Apertura personale
 Il colpo di caldo umido appena scesi dall'aereo a Miami è stato il primo assaggio di dieci giorni passati quasi sempre in movimento: quasi 1.800 km al volante, tra il verde primordiale delle Everglades, il turchese delle Keys, il kitsch dorato di Orlando e il countdown della Nasa a Cape Canaveral. Ma il momento che ricordo con più chiarezza resta il primo colpo d'occhio sulla Seven Mile Bridge, sospesi letteralmente tra due sfumature di azzurro: mare da una parte e dall'altra, e la strada che sembra galleggiare in mezzo.
+
+Era settembre 2024 e venivamo da [New York](/viaggi/new-york-itinerario): la Florida è arrivata subito dopo, nello stesso viaggio.
 
 ## Scheda pratica
 - **Quando andare:** clima caldo-umido tutto l'anno, con estati molto piovose; il tour può cambiare in caso di meteo avverso (uragani e tempeste tropicali in stagione).
@@ -76,6 +78,8 @@ A **Universal Studios** ci sono Harry Potter Escape from Gringotts, Transformers
 
 Si cena dentro il parco, nel grande Hard Rock Café a forma di Colosseo o alla Willy Wonka's Chocolate Factory, oppure si torna verso l'hotel per il **Mango's Tropical Café**, con spettacolo e balli fino a tardi (menù a 39 $ più tasse).
 
+*Il mio ricordo: noi abbiamo scelto Universal. I parchi sono fighissimi, ma cari e incasinati: merita se i parchi ti piacciono.*
+
 **In pratica:** biglietti dei parchi da comprare online in anticipo per la data scelta, i prezzi cambiano con la stagione · a Universal, gli Express Pass costano a parte e riducono molto le code · Hogwarts Express solo con il biglietto per due parchi · d'estate, temporali quasi ogni pomeriggio: le attrazioni all'aperto chiudono finché passa il fulmine.
 
 ### Giorno 7 — Orlando e Kennedy Space Center
@@ -86,6 +90,8 @@ Le tappe principali: il **Rocket Garden**, dieci minuti; l'**Apollo/Saturn V Cen
 Da Cape Canaveral a Miami Beach sono tre ore e un quarto, 200 miglia sulla Florida Turnpike, che è a pedaggio elettronico: senza SunPass il conto arriva dalla foto della targa e il noleggiatore lo addebita con una sua commissione. Si può pranzare a **Cocoa Beach**, a mezz'ora dallo Space Center, poi fermarsi a **West Palm Beach**, con la lussuosa Worth Avenue e il Norton Museum of Art (18 $, da prenotare), a **Boca Raton** per il Morikami Japanese Garden (15 $, chiuso il lunedì) o a **Fort Lauderdale** per lo shopping al Florida Swap Shop.
 
 A Miami si parcheggia: in strada a Mid Beach costa 3 $ l'ora a qualsiasi ora, nei parcheggi coperti della zona 2 $ l'ora, gratis tra la notte fonda e la mattina presto (spesso serve un'app e si paga con la carta). La serata è tranquilla oppure, per chi vuole, di nuovo tra Lincoln Rd e Ocean Dr.
+
+*Il mio ricordo: quel giorno nessun lancio, ma è stato bellissimo lo stesso. Il simulatore l'abbiamo fatto: è lo Shuttle Launch Experience, dentro l'edificio dell'Atlantis.*
 
 **In pratica:** Orlando-Kennedy Space Center circa un'ora · biglietti del Kennedy Space Center online, bus per l'Apollo/Saturn V Center incluso · nei giorni di lancio gli accessi e il traffico verso Cape Canaveral cambiano: controllare il calendario sul sito ufficiale · Cape Canaveral-Miami Beach circa 3 ore e un quarto.
 
@@ -127,12 +133,12 @@ Ho dormito al Generator Miami, il design hostel della catena Generator a South B
 *Alternative:* economiche: Freehand Miami, Circa39 Hotel · fascia media: The Plymouth South Beach, Kimpton Surfcomber Miami · lux: The Betsy South Beach, The Confidante Miami Beach
 
 **Key West e Marathon**
-Per questa tappa, qualche indirizzo reale tra cui scegliere.
+Il nome dell'alloggio non lo ricordo. Per questa tappa, qualche indirizzo reale tra cui scegliere.
 *Alternative Key West:* economiche: Key Lime Inn, Seashell Motel & Key West Hostel · fascia media: La Concha Hotel & Spa, Old Town Manor · lux: Casa Marina Key West (Curio Collection by Hilton), Southernmost Beach Resort
 *Alternative Marathon:* economiche: Siesta Motel, Ocean Beach Club Marathon · fascia media: Banana Bay Resort & Marina, Coral Lagoon Resort & Marina · lux: Isla Bella Beach Resort & Spa, Tranquility Bay Beachfront Resort
 
-**Naples ed Everglades**
-Anche qui, alcune alternative reali della zona.
+**Naples (Giorno 4) — Hilton Naples**
+Ho dormito all'Hilton Naples, al 5111 Tamiami Trail North, sulla strada che arriva dalle Everglades. Qualche alternativa reale della zona:
 *Alternative:* economiche: Naples Garden Inn, Extended Stay America Naples · fascia media: Hampton Inn & Suites Naples South, AC Hotel by Marriott Naples 5th Avenue · lux: The Ritz-Carlton Naples, Naples Grande Beach Resort
 
 **Orlando (Giorno 6-7) — villa privata in affitto**
@@ -165,14 +171,11 @@ Fonti ufficiali del tour operator (WeRoad):
 2. **Vade Mecum Florida 360°** (in italiano) — informazioni pratiche aggiuntive: contatti del Consolato Generale d'Italia a Miami, dettagli su documenti/ESTA, clima, spostamenti, cibo, moneta, assicurazione, bagaglio, medicinali, vestiario, accessori consigliati e regole della cassa comune (270 € a persona, bonifico con causale "FLORIDA cassa comune - COGNOME NOME").
 
 **Cosa manca ancora per chiudere la bozza:**
-- Anno/mese esatto del viaggio.
-- Nomi degli hotel: confermati Miami (Generator Miami) e Orlando (villa privata in affitto); Key West/Marathon e Naples/Everglades restano da confermare (nel Travel Diary sono volutamente omessi per policy del DMC).
-- Conferma di quali ristoranti/attività "suggerite" sono state effettivamente scelte dal gruppo.
-- Eventuale racconto della scelta Universal vs Disney World al Giorno 6.
+- Conferma di quali ristoranti/attività "suggerite" sono state effettivamente scelte dal gruppo (l'operatore dell'airboat alle Everglades Rick non lo ricorda).
+
+**Risposte di Rick (3/12/2026):** settembre 2024, subito dopo New York; Naples all'Hilton Naples; alloggio di Key West/Marathon non ricordato; Universal scelto al Giorno 6; al Kennedy Space Center nessun lancio, fatto lo Shuttle Launch Experience.
 
 **Note di redazione (revisione 22/10/2026):** itinerario riscritto in prosa (VOCE-EDITORIALE.md), fatti e link invariati.
-
-**Note di redazione (revisione 22/10/2026):** da confermare (tolto dal testo pubblico): nomi degli hotel in cui si è dormito a Key West e nella tappa successiva.
 
 ## Foto/media
 - [ ] foto della Seven Mile Bridge
@@ -182,9 +185,6 @@ Fonti ufficiali del tour operator (WeRoad):
 - [ ] foto dalle attrazioni di Universal Studios/Islands of Adventure
 - [ ] foto della Salsa Night a Miami
 - [ ] mappa del percorso ad anello (Miami → Key West → Everglades → Naples → Orlando → Cape Canaveral → Miami)
-
-## Nota su questa bozza
-Anno e mese del viaggio ancora da confermare: campo «Periodo del viaggio» lasciato vuoto.
 
 ## Tag
 `#florida` `#usa` `#roadtrip` `#keywest` `#everglades` `#orlando` `#capecanaveral` `#miami` `#nordamerica`

@@ -3,14 +3,15 @@
 **Stato bozza:** 🟡 in progress (practical info and anecdotes ready, written as a draft to reread and personalize; photos missing)
 **Periodo del viaggio:** several trips over time: a structured loop Bangkok →
 Hua Hin → Chumphon → Khao Sok → Krabi → Koh Phi Phi → Bangkok, plus several
-visits to Bangkok, and separate trips to Chiang Mai, Phuket and the Similan Islands
+visits to Bangkok, and separate trips to Chiang Mai, Phuket and the Similan Islands; the
+loop to the southern sea we did in March 2025
 **Durata:** 11 days for the main loop, plus the extra stops
 **Categoria:** Asia · Thailandia · mare · giungla · cibo · isole
 
 ---
 
 ## Apertura personale
-I've seen Bangkok many times over the years, and each time I discovered something different: a line from seven in the morning for Jay Fai's Michelin-starred street food, a different rooftop bar every evening, a new neighborhood found almost by chance. More than a single trip, Thailand for me is the sum of several different trips over time (the main 11-day loop through jungle and southern islands, plus repeated visits to Bangkok and separate trips to Chiang Mai and the Similan Islands), each with its own different Thailand to tell.
+I've seen Bangkok many times over the years, and each time I discovered something different: a line from seven in the morning for Jay Fai's Michelin-starred street food, a different rooftop bar every evening, a new neighborhood found almost by chance. More than a single trip, Thailand for me is the sum of several different trips over time (the main 11-day loop through jungle and southern islands, plus repeated visits to Bangkok and separate trips to Chiang Mai and the Similan Islands), each with its own different Thailand to tell. The loop to the southern sea we did in March 2025.
 
 Bangkok is incredible: a mix of contrasts.
 
@@ -57,21 +58,21 @@ In the early afternoon we changed vehicle for the safari in **Kui Buri National 
 **In practice:** Sam Roi Yot 200 THB per person · boat to Laem Sala depending on the sea, otherwise a forty-minute trail · closed shoes for the climb to the cave, the best light is mid-morning · Kui Buri 1,050 THB, binoculars help · three and a half hours of driving to Chumphon.
 
 ### Day 4 — Chumphon-Khao Sok
-Early pickup and four and a half hours of driving to **Khao Sok**, with two stops at service stations; park admission costs 220 THB per person. On arrival the guide and driver say goodbye (the tip is optional, about 500 baht per car).
+Early pickup and four and a half hours by van to **Khao Sok**, with two stops at service stations; park admission costs 220 THB per person. On arrival the guide and driver say goodbye (the tip is optional, about 500 baht per car).
 
-The optional activities, elephant safari, bamboo rafting, night safari and jungle trekking, are booked through the hotel, Smiley Bungalows, at least 24 hours ahead and never with unauthorized outside providers. Dinner at the Bamboo Bistro Khao Sok. Khao Sok is one of the oldest rainforests in the country, with limestone walls covered in vegetation and the river running between the bungalows: the afternoon suits a first walk or the rafting, which is gentle and fine for everyone. *If the elephant safari involves riding the elephants or bathing with them, skip it: the site's stance is the one explained in the trip [to northern Thailand](/viaggi/thailandia-nord).* The night safari is for spotting insects, frogs and snakes by torchlight.
+The optional activities, elephant safari, bamboo rafting, night safari and jungle trekking, are booked through the hotel at least 24 hours ahead and never with unauthorized outside providers. We slept in bungalows: I think it was **Smiley Bungalows**, in Khlong Sok, near the park entrance. Dinner at the Bamboo Bistro Khao Sok. Khao Sok is one of the oldest rainforests in the country, with limestone walls covered in vegetation and the river running between the bungalows: the afternoon suits a first walk or the rafting, which is gentle and fine for everyone. *If the elephant safari involves riding the elephants or bathing with them, skip it: the site's stance is the one explained in the trip [to northern Thailand](/viaggi/thailandia-nord).* The night safari is for spotting insects, frogs and snakes by torchlight.
 
 **In practice:** four and a half hours of driving from Chumphon · park admission 220 THB · activities to book at the hotel at least 24 hours ahead · repellent, trekking shoes and a waterproof pouch for your phone · it can rain in the evening even in the dry season.
 
 ### Day 5 — Khao Sok, Cheow Lan Lake
-Two days and one night on the lake, with breakfast, lunch and dinner included. The transfer took us to the pier, with a stop at a local shop, and from there an hour and a half by boat to the **floating resort**. The accommodation is very basic and expectations should be adjusted: the phone doesn't always get a signal and wifi is only sometimes available, at the reception. The rest of the day was free, to enjoy the lake.
+Two days and one night on the lake, with breakfast, lunch and dinner included. The van transfer took us to the pier, with a stop at a local shop, and from there an hour and a half by boat to the **floating resort**. The accommodation is very basic and expectations should be adjusted: the phone doesn't always get a signal and wifi is only sometimes available, at the reception. The rest of the day was free, to enjoy the lake, and we spent the night there, on the water.
 
 In the late afternoon we did the sunset cruise, with an English-speaking local guide, among the limestone walls rising out of the water: one of the most beautiful sceneries in Thailand, often compared to a small Guilin. *Mind the resort's rules: no noise after dinner and no beer brought from outside.* **Cheow Lan** lake is an artificial reservoir created by a dam, and in the free hours you swim or kayak in front of the bungalows. A few things in your bag are enough; the rest can stay on land.
 
 **In practice:** about an hour and a half by boat from the pier · meals included, drinks extra · small backpack for the night on the lake · torch, power bank and cash, cards aren't always accepted at the resort · swimsuit and water sandals.
 
 ### Day 6 — Khao Sok-Krabi
-One hour by boat and two by road, and around noon we were in Krabi. In the afternoon we went to **Railay Beach**: a quarter of an hour by boat, 200 THB each way, then half an hour on foot to **Phra Nang Beach** and its cave. In the evening, on **Ao Nang Beach**, in front of the Boat Service Club, there is a free fire show.
+One hour by boat and two by road, and around noon we were in Krabi. In the afternoon we went to **Railay Beach**: a quarter of an hour by boat, 200 THB each way, then half an hour on foot to **Phra Nang Beach** and its cave. In the evening, on **Ao Nang Beach**, in front of the Boat Service Club, there is a free fire show. In Ao Nang we stayed in a nice hotel near the sea, whose name I don't remember.
 
 Lunch at the Last Fisherman, dinner at the Sea Salt Krabi Restaurant or a local Thai restaurant. Railay has no roads and is reached only by boat, because of the rock walls that cut it off from the mainland: it's one of Thailand's most famous climbing spots. Many consider Phra Nang Beach the most beautiful beach in the area, with cliffs dropping straight into the water. *At low tide the long-tails moor far from the shore and you wade knee-deep: a dry bag for phone and documents.* Don't wait for dark to head back, when the boats thin out.
 
@@ -89,7 +90,7 @@ We took the ferry in the morning from Ao Nopparat Thara Pier (check-in half an h
 
 For dinner, the Dow Restaurant or the ACQUA Restaurant. The evening is at the Backpacker Bar or the Reggae Bar, where the amateur Muay Thai fights are great fun to watch. Koh Phi Phi has no roads for cars: from the pier to the hotels you walk or use the porters' carts, so bring luggage that's easy to carry. On arrival at the pier you pay a small island entry fee. *If you have time, climb to the **viewpoint** above Tonsai, about half an hour of steps, to see the two bays almost touching: it's best at sunset, but bring water.* **Maya Bay** can only be visited with capped access and no swimming.
 
-*My memory: on Phi Phi we were on the beach. Be careful with ice and local alcohol; and when they put on fire shows, if you stand too close you'll smell of kerosene the next day too, and now and then you risk stains on your clothes from the stuff they throw around.*
+*My memory: on Phi Phi we were on the beach, here too in a nice hotel near the sea whose name I don't remember. Be careful with ice and local alcohol; and when they put on fire shows, if you stand too close you'll smell of kerosene the next day too, and now and then you risk stains on your clothes from the stuff they throw around.*
 
 **In practice:** ferry from Ao Nopparat Thara, check-in half an hour before · entry fee at Tonsai pier of about 20 baht, in cash · viewpoint ticket of about 30-50 baht · book dives the day before · Tonsai is very noisy at night: if you want to sleep, pick a hotel away from the bars.
 
@@ -131,6 +132,8 @@ choose at least a couple for different evenings:
 Mind the dress code: almost all require long pants (no
 flip-flops/tank tops) and close last orders early (often 12:30 a.m., with
 closing at 1:00).
+
+*My take: Lebua is the most famous but also the most expensive, a bit too much in my opinion. I like the Le Méridien rooftop, because it's the right compromise. If you want more nightlife and more of a scene there's Tichuca, though it isn't a real club. They're all beautiful, though.*
 
 ## Bangkok: temples and city tours
 - **Grand Palace**: the royal palace, the most photographed monument in
@@ -317,7 +320,7 @@ tourist season on all the islands.
   especially in high season.
 - **Similan Islands**: something else entirely compared with Phi Phi: it is an **uninhabited
   national marine park**, reachable only with tours organized from
-  Khao Lak or Phuket, closed from mid-May to mid-October. No hotels,
+  Khao Lak or Phuket (we left from Khao Lak), closed from mid-May to mid-October. No hotels,
   no nightlife, no crowd comparable to Phi Phi: just crystal
   clear water, white granite and the best coral reef on the Andaman
   coast. The difference in one sentence: **Phi Phi is visited to experience

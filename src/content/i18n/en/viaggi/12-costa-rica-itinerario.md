@@ -1,7 +1,7 @@
 # Costa Rica in Two Weeks: From the Caribbean to the Pacific, Among Sloths, Volcanoes and Whales
 
-**Stato bozza:** 🟡 in progress (itinerary, practical info and anecdotes ready, based on the day-by-day diary, with real times, local supplier contacts and prices actually paid; anecdotes written as a draft to be reread and personalized; Rick's notes of 5/11/2026 added: Cahuita, horse riding, canyoning, zip line, whales and surfing confirmed)
-**Periodo del viaggio:** mid to late November, roughly November 16-28
+**Stato bozza:** 🟡 in progress (itinerary, practical info and anecdotes ready, based on the day-by-day diary, with real times, local supplier contacts and prices actually paid; anecdotes written as a draft to be reread and personalized; Rick's notes of 5/11/2026 and 3/12/2026 added: year, Cahuita, horse riding, canyoning, zip line, whale watching, surfing, Pacuaré, kayaking in Tortuguero and Corcovado from Drake Bay confirmed)
+**Periodo del viaggio:** mid to late November 2024, roughly November 16-28
 **Durata:** 13 days, 12 nights
 **Compagni di viaggio:** with a small group of friends, arriving in dribs and drabs, each on our own flight; we hired a van with a driver
 **Categoria:** America Centrale · Costa Rica · Pura Vida · giungla · vulcani · Caribe · Pacifico
@@ -42,7 +42,7 @@ On arrival you rent bikes from **Rasta Lion** (+506 8970 8522, about $6, to be r
 
 You have dinner at **Madre Tierra** and, if there's live music, end up at **Hot Rocks**. At night Puerto Viejo calls for a bit more attention: better to go out with company, especially girls on their own.
 
-*Anyone who wants the most extreme rafting of the trip can arrange, at least a week ahead, the **Pacuaré** ($112, full day) on the way to Puerto Viejo. It's among the five best rivers in the world for rafting, but four hours in the water can feel long to first-timers, especially in the dry season, when the water is low. We did our rafting later, on the Sarapiquí, steadier and suitable even for the less experienced.*
+*Anyone who wants the most extreme rafting of the trip can arrange, at least a week ahead, the **Pacuaré** ($112, full day) on the way to Puerto Viejo. It's among the five best rivers in the world for rafting, but four hours in the water can feel long to first-timers, especially in the dry season, when the water is low. We did it, and it was beautiful. The Sarapiquí, later on, is steadier and suitable even for the less experienced.*
 
 **In practice:** San José to Puerto Viejo about 4 to 4.5 hours by transfer or bus · rental bikes to return by late afternoon · at Punta Uva and Cocles currents change: swim where others are swimming
 
@@ -62,14 +62,14 @@ For dinner you choose among the **Beach Break Bar and Restaurant** at Playa Cocl
 ### Day 4 — To Tortuguero, between river and jungle
 A quick breakfast and off: an hour and a half by van to the port of **Moin**, then three hours by boat to **Tortuguero**, along canals immersed in the jungle. The ride is already a spectacle, with crocodiles, caimans, birds and monkeys on the banks. Tortuguero is gorgeous, it looks a lot like the Amazon and it's fantastic for nature. We had lunch on board with a typical casado.
 
-Tortuguero is a village with no roads for cars and you get around it all on foot, among little souvenir shops. The afternoon offers two options. The **Cerro Tortuguero**, on your own ($6 for the boat plus $3 entrance), is a short climb through the jungle to a hill with a view over the whole area. At the right time (usually between July and October, but best to ask locally) there's **turtle nesting**: an evening excursion guided by **Juan** (+506 8500 1369, about $40 per person) to see egg-laying live.
+Tortuguero is a village with no roads for cars and you get around it all on foot, among little souvenir shops. The afternoon offers two options. The **Cerro Tortuguero**, on your own ($6 for the boat plus $3 entrance), is a short climb through the jungle to a hill with a view over the whole area. At the right time (usually between July and October, but best to ask locally) there's **turtle nesting**: an evening excursion guided by **Juan** (+506 8500 1369, about $40 per person) to see egg-laying live. In late November we didn't see them: it wasn't nesting season.
 
 Dinner is included at the hotel; in town there are also **Taylor's Place** and **Mi Niño**.
 
 **In practice:** Moin to Tortuguero only by boat, the village has no roads · national park entry around 15 dollars, to buy online on the SINAC portal · for the turtles you need a certified guide, dark clothes and no flash
 
 ### Day 5 — Tortuguero: kayaking among the mangroves, then Sarapiquí
-The alarm rang before dawn for the **kayak along the canals**, included: two hours in a single or double, at the best time to see animals. We got back in time for breakfast.
+The alarm rang before dawn for the **kayak along the canals**, included: two hours in a single or double, at the best time to see animals. It was beautiful. We got back in time for breakfast.
 
 In late morning we boarded for **Sarapiquí**: an hour and a half by boat and two and a half hours by van. It's worth stopping at a supermarket along the road for drinks before the lodge; in Tortuguero, in front of the pier, there are a small supermarket and a free drinking-water tank.
 
@@ -115,26 +115,28 @@ After lunch, for example at **Tico y Rico**, up to four hours of road awaited us
 
 **In practice:** ziplines around 60 dollars, two shifts a day · Monteverde to Uvita up to 4 hours, stop at the Tárcoles bridge along the Costanera · in Uvita it's best to arrive before dark, side roads are poorly lit
 
-### Day 10 — Uvita: whale watching
-It's **whale watching** day. In Uvita the best seasons are January-March and July-October; November-December and May-June can bring fewer encounters. The outing lasts three and a half hours, four, and costs $70 with water and fruit included. For the whale tour I recommend **Uvita Ballena Jorobada** (+506 8820 6443, also on WhatsApp). *Better to avoid improvised operators, who often lack adequate insurance: always ask before booking.*
+### Day 10 — Uvita: whales, surfing and horses
+It's **whale watching** day. Humpbacks pass Uvita in two seasons: July to October, peaking in August and September, and December to March, peaking in January and February. November falls in between, and in fact we didn't see any whales: it wasn't the right time. The outing lasts three and a half hours, four, and costs $70 with water and fruit included. For the whale tour I recommend **Uvita Ballena Jorobada** (+506 8820 6443, also on WhatsApp). *Better to avoid improvised operators, who often lack adequate insurance: always ask before booking.*
 
-The afternoon is free at the beach. The coast of Uvita, with the whale-tail-shaped sandbar, the **Cola de la Ballena**, which you see mostly at low tide, is one of the most beautiful landscapes of the trip. Dinner at the hotel.
+The afternoon goes at everyone's own pace. Costa Rica is also great for **surfing**: in Uvita I went with **Ariel** (+506 6184 0390). At Nomadic Surf you rent boards for the whole day, about $70 for four. At **Rancho La Merced** (+506 8861 5147) we did the sunset **horseback ride** on the beach, two hours, about $52. I fell off, because I'm not an experienced rider, but it's beautiful. The animals are treated well, which matters hugely to me, and they're gentle. Highly recommended. Alternatively, at sunset there's an hour of **yoga** on a deck with a very beautiful view, about $10, ten people at most. Or just beach, walking to the tip of the **Cola de la Ballena**, the whale-tail-shaped sandbar you see mostly at low tide. Dinner at the hotel.
 
-**In practice:** whale watching about 70 dollars, morning trips when the sea is calmer · best seasons January-March and July-October · the Whale's Tail is in Marino Ballena National Park, with paid entry, and is best seen at low tide
+**In practice:** whale watching about 70 dollars, morning trips when the sea is calmer · humpbacks July to October and December to March · two-hour horse ride about 52 dollars, to book · surfboard rental about 70 dollars a day for four · sunset yoga about 10 dollars · the Whale's Tail is in Marino Ballena National Park, with paid entry
 
-### Day 11 — Uvita: free day for surfing, horses and yoga
-The last full day in Uvita goes at everyone's own pace. At **Rancho La Merced** (+506 8861 5147) we did the sunset **horseback ride** on the beach, two hours, about $52. I fell off, because I'm not an experienced rider, but it's beautiful. The animals are treated well, which matters hugely to me, and they're gentle. Highly recommended. Costa Rica is also great for **surfing**: in Uvita I went with **Ariel** (+506 6184 0390). At Nomadic Surf you rent boards for the whole day, about $70 for four. At sunset there's an hour of **yoga** on a deck with a very beautiful view, about $10, ten people at most. Or just beach, perhaps walking to the tip of the Cola de la Ballena. Dinner is on your own.
+### Day 11 — Drake Bay and Corcovado National Park
+We did **Corcovado** starting from **Drake Bay**, and it's amazing. It's the wildest park in the country, on the Osa Peninsula: primary forest, empty beaches, tapirs, peccaries and scarlet macaws.
 
-**In practice:** two-hour horse ride about 52 dollars, to book · surfboard rental about 70 dollars a day for four · sunset yoga about 10 dollars, ten people at most
+From Uvita you leave before dawn. In under an hour by road you reach **Sierpe**; from there the boat runs down the river through the mangroves and out to sea to Drake Bay, in about an hour and a half. From Drake the tour boats reach **San Pedrillo** station in half an hour to 45 minutes, and **Sirena**, the richest in wildlife, in about an hour. You can only enter the park with an authorized guide and a reservation. In the evening you return to Uvita the same way. *From Uvita it's a very long day: with an extra night, sleep in Drake Bay, the handiest base for the park.*
+
+**In practice:** Uvita-Sierpe about 50 minutes, Sierpe-Drake Bay about an hour and a half by boat · Corcovado only with an authorized guide, entry about 15 dollars plus the guide · book months ahead · the Sirena sector is closed in October · shoes that can get wet, repellent and water
 
 ### Day 12 — Manuel Antonio National Park and return to San José
 We left before dawn, with a quick breakfast, for an hour and a half of road to **Manuel Antonio National Park**, one of the best stops in Costa Rica.
 
-The guided visit, included, lasts one to two hours, depending on pace and encounters: the guide helps you see sloths, monkeys, iguanas and hummingbirds along the trails. Then there's time for one of the most beautiful beaches in the country, inside the park. Manuel Antonio is a beautiful park, but with so many people you almost feel like you're going to the zoo. It's still very beautiful. *The park is closed on Tuesdays: if Day 12 falls on a Tuesday, the visit moves to Day 10 or 11.*
+The guided visit, included, lasts one to two hours, depending on pace and encounters: the guide helps you see sloths, monkeys, iguanas and hummingbirds along the trails. Then there's time for one of the most beautiful beaches in the country, inside the park. Manuel Antonio is a beautiful park, but with so many people you almost feel like you're going to the zoo. It's still very beautiful. *The park is closed on Tuesdays: if Day 12 falls on a Tuesday, the visit moves to Day 10.*
 
-What remained was the last long transfer, three and a half or four hours, to **San José**, with a stop for souvenirs. The farewell dinner was at the **Costa Rica Beer Factory**, where we'd stopped the first night, for a last toast all together with craft beer.
+What remained was the last long transfer, three and a half or four hours, to **San José**, with a stop for souvenirs. The farewell dinner was at the **Costa Rica Beer Factory**, where we'd stopped the first night, for a last toast with craft beer.
 
-*This is where the route splits. If you're carrying on to Panama, after Manuel Antonio you head for the Paso Canoas border instead of going back to San José; if you're flying home, follow days 12 and 13. Both options are explained in «Continuing to Panama».*
+*This is where the route splits. In the end I went back to San José. My friends went on to Panama: some overland, one by plane. If you're carrying on to Panama overland, after Manuel Antonio you head for the Paso Canoas border instead of going back to San José; if you're flying home, follow days 12 and 13. Both options are explained in «Continuing to Panama».*
 
 **In practice:** Manuel Antonio about 18 dollars, only with an online ticket on the SINAC portal, closed on Tuesdays · no food in plastic bags and no alcohol, backpacks are checked · Manuel Antonio to San José about 3.5 to 4 hours
 
@@ -151,8 +153,9 @@ Plan the flight around San José traffic: from the center to **Juan Santamaría*
 - **Manuel Antonio National Park**, with some of the most beautiful beaches in the country and a very high chance of seeing sloths and monkeys. Beautiful, but very crowded: it almost feels like a zoo.
 - **Tortuguero**, which looks a lot like the Amazon.
 - **Canyoning in La Fortuna and the giant zip line in Monteverde**, the two most adrenaline-filled activities of the trip.
-- **Corcovado**, which I did and it's amazing. You can only go in with an authorized guide and a reservation (Costa Rica's tourism board says at least six months ahead). You get there by boat from Drake Bay, Sierpe or Puerto Jiménez, or on foot from the La Leona sector, near Playa Carate.
-- **Whale watching in Uvita**, if you travel in the right season.
+- **Corcovado**, which I did starting from Drake Bay, and it's amazing. You can only go in with an authorized guide and a reservation (Costa Rica's tourism board says at least six months ahead). You get there by boat from Drake Bay, Sierpe or Puerto Jiménez, or on foot from the La Leona sector, near Playa Carate.
+- **Whale watching in Uvita**, if you travel in the right season, July to October or December to March: in late November we didn't see any whales.
+- **Rafting on the Pacuaré**, beautiful, and **kayaking at dawn in the Tortuguero canals**, beautiful too.
 - **Cahuita**, really beautiful: nurse shark, rays, sloths and monkeys. The same tour includes the Bribri community with the chocolate workshop. It's a cultural experience, interesting for seeing how they live and how chocolate is made, but don't expect something authentic deep in the jungle: it's not like the Mentawai.
 
 ## Dove abbiamo dormito
@@ -206,17 +209,17 @@ Among the most cited aspects are the good location and the friendly staff; sever
 - A shared playlist on Spotify for the many long transfers: a simple way to make them part of the trip instead of dead time.
 
 ## Chiusura personale
-Overall Costa Rica is beautiful: incredible nature, surf, animals everywhere. At Cahuita we saw a nurse shark, rays, sloths and every kind of little monkey, and Tortuguero looks a lot like the Amazon. Canyoning in the Lost Canyon is the activity I recommend most, the giant zip line in Monteverde is awesome, and I even fell off the horse in Uvita, but it was still beautiful. I did Corcovado and it's amazing.
+Overall Costa Rica is beautiful: incredible nature, surf, animals everywhere. At Cahuita we saw a nurse shark, rays, sloths and every kind of little monkey, and Tortuguero looks a lot like the Amazon. Canyoning in the Lost Canyon is the activity I recommend most, the giant zip line in Monteverde is awesome, and I even fell off the horse in Uvita, but it was still beautiful. Corcovado, starting from Drake Bay, is amazing. Rafting on the Pacuaré and kayaking at dawn in the Tortuguero canals were beautiful. The turtles and the whales we didn't see: it wasn't the season.
 
-The only thing: activities are really expensive and you almost always pay in dollars. And at the end, instead of heading back to San José, we went to the border, crossed the bridge and the Panama adventure began.
+The only thing: activities are really expensive and you almost always pay in dollars. And at the end our paths split: I went back to San José, my friends went on to Panama, some overland and one by plane.
 
 ## Continuing to Panama
 For the last days there's a choice.
 
-- **Option A, carry on to Panama.** Instead of going back to San José after Manuel Antonio, you cross the border. From the Pacific coast, where this itinerary ends, the nearest crossing is **Paso Canoas**, on the Pan-American Highway. The one we used is the Caribbean crossing, **Sixaola-Guabito**, towards Bocas del Toro: it suits those who end the loop on the Caribbean coast, for example by moving Puerto Viejo and Cahuita to the end, because Uvita to Puerto Viejo is a long day on the road via San José.
-- **Option B, go back to San José** for the flight, as on days 12 and 13.
+- **Option A, carry on to Panama.** Instead of going back to San José after Manuel Antonio, you cross the border. From the Pacific coast, where this itinerary ends, the nearest crossing is **Paso Canoas**, on the Pan-American Highway. The other is the Caribbean crossing, **Sixaola-Guabito**, towards Bocas del Toro: it suits those who end the loop on the Caribbean coast, for example by moving Puerto Viejo and Cahuita to the end, because Uvita to Puerto Viejo is a long day on the road via San José.
+- **Option B, go back to San José** for the flight, as on days 12 and 13. From San José you can also fly to Panama City.
 
-We went to the border, crossed the bridge, and the Panama adventure began.
+I went back to San José. My friends went on to Panama: some overland, one by plane.
 
 **From the Caribbean: Sixaola-Guabito, towards Bocas del Toro**
 

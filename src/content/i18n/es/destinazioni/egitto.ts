@@ -736,7 +736,7 @@ export const destinazioniEgitto: Destinazione[] = [
       "Elegir el globo solo por el precio más bajo: cuenta la compañía, y los vuelos se cancelan con viento",
     ],
     miaEsperienza:
-      "Llegué con amigos en el crucero por el Nilo desde Asuán, durante nuestra ruta de tres semanas por Egipto: Karnak y el templo de Luxor, el Valle de los Reyes y Hatshepsut en la orilla oeste, y el globo al amanecer.",
+      "Llegué con amigos en el crucero por el Nilo desde Asuán, en una dahabiya, durante nuestra ruta de tres semanas por Egipto: Karnak y el templo de Luxor, el Valle de los Reyes y Hatshepsut en la orilla oeste, y el globo al amanecer.",
     // GUIDA-START
     luoghi: [
       {
@@ -1078,7 +1078,7 @@ export const destinazioniEgitto: Destinazione[] = [
       "Subirse a una falúa sin acordar si el precio es por persona o por barca, y por cuánto tiempo",
     ],
     miaEsperienza:
-      "Estuve con amigos durante nuestra ruta de tres semanas por Egipto, llegando en avión desde El Cairo: la falúa al atardecer, Abu Simbel al amanecer y Filae, y luego el embarque en el crucero por el Nilo hacia Luxor.",
+      "Estuve con amigos durante nuestra ruta de tres semanas por Egipto, llegando en avión desde El Cairo: la falúa al atardecer, Abu Simbel al amanecer y Filae, y luego el embarque en la dahabiya para el crucero por el Nilo hacia Luxor.",
     // GUIDA-START
     luoghi: [
       {

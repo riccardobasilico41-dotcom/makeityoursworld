@@ -1,7 +1,7 @@
 # Morocco: from Marrakech to the Sahara
 
 **Stato bozza:** 🟡 in progress (itinerary, practical info and anecdotes ready)
-**Periodo del viaggio:** May 3-11
+**Periodo del viaggio:** May 3-11, 2024
 **Durata:** 9 days, 8 nights
 **Compagni di viaggio:** with friends, local guide Mustafa (+212 649431566), flawless organization, every detail in its place
 **Categoria:** Africa · Marocco · deserto · kasbah · on the road
@@ -48,6 +48,8 @@ The alarm went off before dawn for another camel ride, included, as the dunes ch
 
 In late morning we left for **Agdz**, 300 km and about four hours. In the late afternoon we arrived at Kasbah Trane, with a bit of time by the pool. In the evening we visited the **Tamnougalt Kasbah**, one of the best preserved in the Draa Valley (20 MAD per person plus a 200 MAD tip for the local guide), and had dinner at the hotel.
 
+*My memory: Kasbah Trane was beautiful.*
+
 **In practice:** quad about 350 MAD per person, to be agreed with the guide; motorbike to be booked a few days ahead · camera and phone in a bag during the quad ride: sand gets everywhere · Merzouga-Agdz about 300 km and four hours, with the last stretch in the Draa valley among the palm groves · Kasbah of Tamnougalt 20 MAD plus the tip for the local guide.
 
 ### Day 5 — Agdz-Agadir
@@ -59,6 +61,8 @@ Another three hours, 187 km, and we reached **Agadir**. Check-in at Hotel Oasis 
 
 ### Day 6 — Agadir-Essaouira, with a surf stop at Taghazout
 Half an hour on the road and we arrived at **Taghazout** for two hours of **surfing** with Chillout, 250 MAD per person (showers cost 10 MAD). We had lunch in the village and then drove two and a half hours, 152 km, to **Essaouira**.
+
+*My memory: in the water it went badly. I'm no seasoned surfer, and not for lack of trying: I've had a go in Bali, Sri Lanka, Costa Rica and elsewhere. In Essaouira, on another occasion, I'd already tried with Comesurfing. The result is always the same.*
 
 The late-afternoon guided tour, included, lasts an hour and a half (tip of 150-200 MAD in total). Essaouira is the fortified port town on the Atlantic, with a white-and-blue medina among the most beautiful in Morocco. *Shopping here costs less than in Marrakech.* After days of van rides and sightseeing, the **hammam** at Kenza, an hour for 250 MAD, was a well-placed break. For dinner you can choose between **Triskala**, **La Table by Madada** and **Des Rêves**.
 
@@ -112,7 +116,7 @@ A night in the desert in this tented camp at the foot of the Erg Chebbi dunes: l
 *Alternatives:* budget: Hostel La Liberte Merzouga, Merzouga Camp and Hostel · mid-range: Auberge La Khaima, Nomad Palace Camp · luxury (not over the top): Merzouga Luxury Desert Camp, Sahara Desert Luxury Camp
 
 **Agdz (Day 4) — Kasbah Trane**
-A night along the Draa Valley, with free time by the pool before dinner. A quiet area, a good base for visiting the nearby Tamnougalt Kasbah.
+A night along the Draa Valley, with free time by the pool before dinner. It was beautiful. A quiet area, a good base for visiting the nearby Tamnougalt Kasbah.
 *Alternatives:* budget: Kasbah Maktob Tamnougalt, Guest House Jardin de Tamnougalt · mid-range: Maison d'Hôtes Kasbah Azul, Dar Jnane - La Maison Du Jardin · luxury (not over the top): Hotel and Restaurant Kasbah Draa, Kasbah Kissane
 
 **Agadir (Day 5) — Hotel Oasis**

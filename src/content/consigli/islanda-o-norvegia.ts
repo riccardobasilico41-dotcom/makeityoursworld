@@ -9,7 +9,7 @@ export const consiglioIslandaONorvegia: Consiglio = {
     en: 'Jökulsárlón glacier lagoon from the drone: blue icebergs on still water and the glacier tongue in the distance',
     es: 'La laguna glaciar de Jökulsárlón desde el dron: icebergs azules sobre el agua quieta y la lengua del glaciar al fondo',
   },
-  viaggi: ['islanda-2024', 'lofoten-estate-2025', 'tromso'],
+  viaggi: ['islanda-2023', 'lofoten-estate-2025', 'tromso'],
   testi: {
     it: {
       titolo: 'Islanda o Norvegia (Lofoten): quale scegliere',
@@ -21,7 +21,7 @@ export const consiglioIslandaONorvegia: Consiglio = {
 
 ## A chi conviene l'Islanda
 
-A chi vuole un viaggio on the road e vedere tanto in poco tempo. L'[itinerario di 9 giorni in tenda sulla Ring Road](/viaggi/islanda-2024) fa l'anello completo dell'isola, con ghiacciaio, laguna glaciale, vulcano attivo e terme naturali nello stesso viaggio: [Vík](/destinazioni/islanda/vik), [Skaftafell e Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), [Akureyri](/destinazioni/islanda/akureyri), il canyon di [Ásbyrgi](/destinazioni/islanda/asbyrgi), la penisola di Snæfellsnes da [Grundarfjörður](/destinazioni/islanda/grundarfjordur). Si guida tanto, con tratte di 5-7 ore, e il vento è una costante, soprattutto in tenda.
+A chi vuole un viaggio on the road e vedere tanto in poco tempo. L'[itinerario di 9 giorni in tenda sulla Ring Road](/viaggi/islanda-2023) fa l'anello completo dell'isola, con ghiacciaio, laguna glaciale, vulcano attivo e terme naturali nello stesso viaggio: [Vík](/destinazioni/islanda/vik), [Skaftafell e Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), [Akureyri](/destinazioni/islanda/akureyri), il canyon di [Ásbyrgi](/destinazioni/islanda/asbyrgi), la penisola di Snæfellsnes da [Grundarfjörður](/destinazioni/islanda/grundarfjordur). Si guida tanto, con tratte di 5-7 ore, e il vento è una costante, soprattutto in tenda.
 
 ## A chi conviene la Norvegia
 
@@ -89,7 +89,7 @@ Alle Lofoten ci sono spiagge bianche come Bunes, ma l'acqua è fredda anche ad a
 
 ## Who Iceland suits
 
-Anyone who wants a road trip and to see a lot in little time. The [9-day camping itinerary on the Ring Road](/viaggi/islanda-2024) loops the whole island, with glacier, glacier lagoon, active volcano and natural hot springs in one trip: [Vík](/destinazioni/islanda/vik), [Skaftafell and Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), [Akureyri](/destinazioni/islanda/akureyri), the [Ásbyrgi](/destinazioni/islanda/asbyrgi) canyon, the Snæfellsnes peninsula from [Grundarfjörður](/destinazioni/islanda/grundarfjordur). There is a lot of driving, with 5-7 hour stretches, and the wind never lets up, especially in a tent.
+Anyone who wants a road trip and to see a lot in little time. The [9-day camping itinerary on the Ring Road](/viaggi/islanda-2023) loops the whole island, with glacier, glacier lagoon, active volcano and natural hot springs in one trip: [Vík](/destinazioni/islanda/vik), [Skaftafell and Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), [Akureyri](/destinazioni/islanda/akureyri), the [Ásbyrgi](/destinazioni/islanda/asbyrgi) canyon, the Snæfellsnes peninsula from [Grundarfjörður](/destinazioni/islanda/grundarfjordur). There is a lot of driving, with 5-7 hour stretches, and the wind never lets up, especially in a tent.
 
 ## Who Norway suits
 
@@ -157,7 +157,7 @@ The Lofoten have white beaches such as Bunes, but the water is cold even in Augu
 
 ## A quién le conviene Islandia
 
-A quien quiere un viaje por carretera y ver mucho en poco tiempo. El [itinerario de 9 días en tienda por la Ring Road](/viaggi/islanda-2024) da la vuelta completa a la isla, con glaciar, laguna glaciar, volcán activo y aguas termales en un mismo viaje: [Vík](/destinazioni/islanda/vik), [Skaftafell y Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), [Akureyri](/destinazioni/islanda/akureyri), el cañón de [Ásbyrgi](/destinazioni/islanda/asbyrgi), la península de Snæfellsnes desde [Grundarfjörður](/destinazioni/islanda/grundarfjordur). Se conduce mucho, con tramos de 5-7 horas, y el viento es una constante, sobre todo en tienda.
+A quien quiere un viaje por carretera y ver mucho en poco tiempo. El [itinerario de 9 días en tienda por la Ring Road](/viaggi/islanda-2023) da la vuelta completa a la isla, con glaciar, laguna glaciar, volcán activo y aguas termales en un mismo viaje: [Vík](/destinazioni/islanda/vik), [Skaftafell y Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon), [Akureyri](/destinazioni/islanda/akureyri), el cañón de [Ásbyrgi](/destinazioni/islanda/asbyrgi), la península de Snæfellsnes desde [Grundarfjörður](/destinazioni/islanda/grundarfjordur). Se conduce mucho, con tramos de 5-7 horas, y el viento es una constante, sobre todo en tienda.
 
 ## A quién le conviene Noruega
 

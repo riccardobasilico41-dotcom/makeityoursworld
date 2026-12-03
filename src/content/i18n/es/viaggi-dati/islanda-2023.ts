@@ -1,7 +1,7 @@
 import type { TripMeta } from '@/lib/types'
 
-export const islanda2024Meta: TripMeta = {
-  tripSlug: 'islanda-2024',
+export const islanda2023Meta: TripMeta = {
+  tripSlug: 'islanda-2023',
   paeseSlug: 'islanda',
   ritmo: "Intenso — jornadas largas de conducción alternadas con paradas naturalistas muy densas, con noches casi siempre en tienda",
   trasporti: "Vuelo a Keflavík, coche de alquiler para todo el anillo (Ring Road), tienda de campaña alquilada en el lugar",
@@ -52,7 +52,7 @@ export const islanda2024Meta: TripMeta = {
       costiNoti: "Autobús 55: 4 € por persona y trayecto",
       destinazioneSlug: 'keflavik',
       immagine: '/images/islanda/eruzione-litli-hrutur-piana-riccardo.jpg',
-      imageAlt: 'La erupción en la península de Reykjanes desde el dron: la lava roja y el penacho de humo en medio de la llanura de Reykjanes',
+      imageAlt: 'La erupción del Litli-Hrútur, en la península de Reykjanes, desde el dron: la lava roja y el penacho de humo en medio de la llanura de Reykjanes',
     },
     {
       titoloGiorno: "Día 2 — Golden Circle: Geysir y Gullfoss",
@@ -60,7 +60,7 @@ export const islanda2024Meta: TripMeta = {
       pernottamento: "Camping de Skógafoss, al pie de la cascada",
       statoPernottamento: 'provato',
       intensita: 'intenso',
-      costiNoti: "Camping de Skógafoss: tarifa por confirmar allí (el de Vík, más adelante, unos 1.950 ISK + ducha 300 ISK) · aparcamiento Seljalandsfoss 700 ISK",
+      costiNoti: "Aparcamiento Seljalandsfoss 700 ISK",
       destinazioneSlug: 'vik',
       immagine: '/images/viaggi/islanda-2024/giorno-2-geysir.jpg',
       imageAlt: "El géiser Strokkur en el momento de lanzar un chorro de agua hirviendo contra el cielo del Golden Circle",
@@ -68,8 +68,8 @@ export const islanda2024Meta: TripMeta = {
     {
       titoloGiorno: "Día 3 — Dyrhólaey, Reynisfjara y la laguna glaciar",
       tratta: "Costa sur → Dyrhólaey → Reynisfjara → Fjaðrárgljúfur → Skaftafell (glaciar) → Jökulsárlón (kayak) → Höfn",
-      pernottamento: "Camping Vestrahorn o municipal de Höfn",
-      statoPernottamento: 'da-confermare',
+      pernottamento: "Camping de Höfn",
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: "Comida en Reynisfjara 2-3.000 ISK",
       destinazioneSlug: 'skaftafell-jokulsarlon',
@@ -119,22 +119,22 @@ export const islanda2024Meta: TripMeta = {
       imageAlt: "El monte Kirkjufell con la cascada Kirkjufellsfoss y un arcoíris al fondo",
     },
     {
-      titoloGiorno: "Día 8 — Relax termal y regreso a Reikiavik",
-      tratta: "Grundarfjörður → parada termal (West Iceland) → Reikiavik",
-      pernottamento: "Hotel en Reikiavik",
-      statoPernottamento: 'da-confermare',
+      titoloGiorno: "Día 8 — Relax termal y última noche en Keflavík",
+      tratta: "Grundarfjörður → parada termal (West Iceland) → Reikiavik → Keflavík",
+      pernottamento: "Hotel en Keflavík",
+      statoPernottamento: 'provato',
       intensita: 'medio',
-      destinazioneSlug: 'reykjavik',
+      destinazioneSlug: 'keflavik',
       immagine: '/images/viaggi/islanda-2024/giorno-8-terme.jpg',
       imageAlt: "Las aguas turquesa de una laguna geotérmica islandesa rodeada de campos de lava y montañas nevadas",
     },
     {
       titoloGiorno: "Día 9 — Regreso",
-      tratta: "Reikiavik → Keflavík (regreso)",
+      tratta: "Keflavík → aeropuerto (regreso)",
       pernottamento: "ninguna pernoctación (día de salida)",
       statoPernottamento: 'da-confermare',
       intensita: 'leggero',
-      destinazioneSlug: 'reykjavik',
+      destinazioneSlug: 'keflavik',
       immagine: '/images/viaggi/islanda-2024/giorno-9-keflavik.jpg',
       imageAlt: "La plataforma de embarque del aeropuerto de Keflavík bajo un cielo despejado, último vistazo a Islandia",
     },

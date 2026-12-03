@@ -6,7 +6,7 @@ export const svezia: Paese = {
   continente: 'Europa',
   titolo: 'Lapponia svedese: Capodanno sotto l\'aurora tra Kiruna e Abisko',
   descrizione:
-    'Sette giorni nell\'estremo nord della Svezia, tra Kiruna, che per colpa della miniera si sposta pezzo per pezzo, e la stazione di montagna di Abisko, che con il suo microclima secco è uno dei punti migliori al mondo per vedere l\'aurora boreale. Motoslitta sul lago ghiacciato, husky sledding sotto il cielo che si accende e un Capodanno diverso da tutti gli altri, pagato però al prezzo del periodo più caro dell\'anno per questa zona.',
+    'Sette giorni nell\'estremo nord della Svezia, tra Kiruna, che per colpa della miniera si sposta pezzo per pezzo, e la stazione di montagna di Abisko, che con il suo microclima secco è uno dei punti migliori al mondo per vedere l\'aurora boreale. Motoslitta sul lago ghiacciato, l\'aurora che si accende e un Capodanno diverso da tutti gli altri, pagato però al prezzo del periodo più caro dell\'anno per questa zona.',
   periodoMigliore: 'da fine dicembre a marzo per l\'aurora boreale; febbraio-marzo per lo stesso itinerario a un prezzo molto più basso rispetto a Capodanno',
   durataConsigliata: '7 giorni per coprire Stoccolma (solo transito), Kiruna e Abisko senza fretta',
   budgetIndicativo: '1.500 € a testa per un budget base, 1.800 € per un livello più comodo (voli, alloggi, trasporti interni, escursioni e pasti inclusi)',

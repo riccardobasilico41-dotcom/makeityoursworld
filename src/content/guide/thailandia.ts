@@ -19,7 +19,7 @@ export const guidaThailandia: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'In Thailandia sono stato più volte. Questa guida segue il giro principale, undici giorni fatti con un gruppo di amici: van con guida locale da Bangkok a Khao Sok, poi barca e traghetti tra Krabi e Koh Phi Phi, e il volo interno per tornare a Bangkok.',
+    'In Thailandia sono stato più volte. Questa guida segue il giro principale, undici giorni fatti a marzo 2025 con un gruppo di amici: van con guida locale da Bangkok a Khao Sok, poi barca e traghetti tra Krabi e Koh Phi Phi, e il volo interno per tornare a Bangkok.',
     'Sul sito ci sono il racconto, Bangkok, Chiang Mai, le Similan e le isole del Golfo. Qui c\'è la parte pratica: chilometri e tempi di ogni trasferimento, biglietti per stranieri, coordinate da aprire nel telefono, i numeri che servono in caso di guai e le regole d\'ingresso aggiornate.',
     'Prezzi, orari e regole li ho ricontrollati a novembre 2026. Una novità pesa più delle altre: dal 15 settembre 2026 per gli italiani l\'ingresso senza visto vale 30 giorni e non più 60. Dal 2025 serve anche la Thailand Digital Arrival Card, da compilare online nei tre giorni prima dell\'arrivo.',
   ],
@@ -147,7 +147,7 @@ export const guidaThailandia: Guida = {
       titolo: 'Da Chumphon a Khao Sok',
       paginaSito: '/destinazioni/thailandia/khao-sok',
       racconto:
-        'Pick-up presto e quattro ore e mezza di strada, con due soste nelle stazioni di servizio. All\'arrivo guida e autista ci hanno salutato. Le attività facoltative (elephant safari, bamboo rafting, safari notturno, trekking) si prenotano tramite l\'hotel, almeno 24 ore prima, e mai con venditori esterni senza licenza. Cena al Bamboo Bistro.',
+        'Pick-up presto e quattro ore e mezza di van, con due soste nelle stazioni di servizio. All\'arrivo guida e autista ci hanno salutato. Le attività facoltative (elephant safari, bamboo rafting, safari notturno, trekking) si prenotano tramite l\'hotel, almeno 24 ore prima, e mai con venditori esterni senza licenza. Cena al Bamboo Bistro.',
       tratte: [{ da: 'Chumphon', a: 'Khao Sok (sede del parco)', km: 269, minuti: 218, nelMioViaggio: 'circa 4 ore e mezza, con due soste' }],
       luoghi: [
         {
@@ -160,7 +160,7 @@ export const guidaThailandia: Guida = {
           fonti: ['khaosok-thg', 'khaosok-couples', 'osm'],
         },
         {
-          nome: 'Smiley Bungalow (dove abbiamo dormito)',
+          nome: 'Smiley Bungalow (dove abbiamo dormito, mi sembra)',
           indirizzo: '35/5 Moo 6, Klong Sok, Phanom, Surat Thani',
           telefono: '+66 89 871 5744',
           nota: 'Numero da portali di prenotazione: lo stesso compare anche per lo Smiley Lakehouse, controlla di chiamare la struttura giusta. Le attività si prenotano qui.',
@@ -170,7 +170,7 @@ export const guidaThailandia: Guida = {
       mangiare: [
         { nome: 'Bamboo Bistro Khao Sok', cosa: 'Cena il giorno dell\'arrivo', stato: 'usato', avviso: 'Indirizzo e telefono non verificati.', fonti: [] },
       ],
-      dormire: 'Smiley Bungalow, Khao Sok (scheda qui sopra).',
+      dormire: 'Smiley Bungalow, Khao Sok: mi sembra fosse questo (scheda qui sopra).',
       costiNoti: ['Ingresso al parco: 220 THB nel mio viaggio, oggi 300 THB', 'Mancia a guida e autista: facoltativa, circa 500 THB per auto'],
     },
     {
@@ -216,7 +216,7 @@ export const guidaThailandia: Guida = {
         { nome: 'The Last Fisherman', cosa: 'Pranzo ad Ao Nang', stato: 'usato', avviso: 'Indirizzo e telefono non verificati.', fonti: [] },
         { nome: 'Sea Salt Krabi Restaurant', cosa: 'Cena ad Ao Nang', stato: 'usato', avviso: 'Indirizzo e telefono non verificati.', fonti: [] },
       ],
-      dormire: 'L\'hotel di Krabi non è nei miei appunti.',
+      dormire: 'Un bell\'hotel vicino al mare ad Ao Nang; il nome non lo ricordo.',
       costiNoti: ['Long-tail per Railay: 200 THB a tratta'],
     },
     {
@@ -278,7 +278,7 @@ export const guidaThailandia: Guida = {
         { nome: 'Dow Restaurant', cosa: 'Cena a Tonsai', stato: 'usato', avviso: 'Indirizzo e telefono non verificati.', fonti: [] },
         { nome: 'ACQUA Restaurant', cosa: 'L\'altra cena a Tonsai', stato: 'usato', avviso: 'Indirizzo e telefono non verificati.', fonti: [] },
       ],
-      dormire: 'L\'hotel di Koh Phi Phi non è nei miei appunti.',
+      dormire: 'Un bell\'hotel vicino al mare a Koh Phi Phi; anche qui il nome non lo ricordo.',
     },
     {
       numero: 9,
@@ -291,7 +291,7 @@ export const guidaThailandia: Guida = {
       ],
       luoghi: [],
       mangiare: [],
-      dormire: 'L\'hotel di Krabi non è nei miei appunti.',
+      dormire: 'Un bell\'hotel vicino al mare ad Ao Nang; il nome non lo ricordo.',
     },
     {
       numero: 10,
@@ -314,7 +314,7 @@ export const guidaThailandia: Guida = {
         {
           nome: 'I rooftop di Bangkok',
           indirizzo: 'Vertigo & Moon Bar (Banyan Tree), Lebua at State Tower, Octave (Marriott Sukhumvit), MahaNakhon SkyWalk',
-          nota: 'Quasi tutti chiedono pantaloni lunghi e scarpe chiuse, niente canottiere né infradito. Orari e prezzi non verificati.',
+          nota: 'Il mio parere: il Lebua è il più famoso ma il più caro, un po\' troppo secondo me. A me piace il rooftop del Le Méridien, il giusto compromesso; il Tichuca se vuoi più vita notturna e più scena, ma non è una vera discoteca. Sono tutti belli, però. Quasi tutti chiedono pantaloni lunghi e scarpe chiuse, niente canottiere né infradito. Orari e prezzi non verificati.',
           fonti: [],
         },
       ],
@@ -618,7 +618,7 @@ export const guidaThailandia: Guida = {
   ],
   consultate: 'Consultate tra il 30 ottobre e il 2 novembre 2026. Prezzi e orari cambiano: prima di pagare, guarda sempre la fonte ufficiale.',
   nonVerificato: [
-    'Nomi degli hotel di Bangkok, Hua Hin, Chumphon, Krabi, Koh Phi Phi e del resort galleggiante: non sono nei miei appunti',
+    'Nomi degli hotel di Bangkok, Hua Hin, Chumphon e del resort galleggiante: non sono nei miei appunti. Ad Ao Nang e a Koh Phi Phi un bell\'hotel vicino al mare, di cui non ricordo il nome',
     'Indirizzi e telefoni dei ristoranti e dei locali citati (Cube Bar, Helio, Bamboo Bistro, Last Fisherman, Sea Salt, Reeve Beach Club, Dow, ACQUA, Sawasdee House, Sathorn is Charme, Carlito\'s, Slinky)',
     'Tariffe ufficiali 2026 dei parchi nazionali (Sam Roi Yot, Kui Buri, Khao Sok, Ao Phang Nga): il Department of National Parks non le pubblica in modo consultabile, le cifre vengono da guide non ufficiali',
     'Orari di Wat Pho e di Jay Fai, che cambiano da fonte a fonte; email per prenotare da Jay Fai',

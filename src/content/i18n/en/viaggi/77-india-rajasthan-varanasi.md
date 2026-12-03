@@ -1,7 +1,7 @@
 # India: Varanasi, Ranthambore and Rajasthan in 19 Days, by Overnight Train and with a Driver
 
-**Stato bozza:** 🟡 in progress (a trip Rick actually took in late February: the route, the overnight trains, the classes, the booking, Ranthambore, the Jaipur hotel and dinners, the street food and the driver come from him; itinerary and practical information verified with research in November 2026)
-**Periodo del viaggio:** late February
+**Stato bozza:** 🟡 in progress (a trip Rick actually took in late February 2026: the route, the overnight trains, the classes, the booking, Ranthambore, the Jaipur hotel and dinners, the street food and the driver come from him; itinerary and practical information verified with research in November 2026)
+**Periodo del viaggio:** late February 2026
 **Durata:** 19 days, 18 nights
 **Compagni di viaggio:** with friends, independent, with two nights in a sleeper berth, Delhi-Varanasi and Varanasi-Agra, and then a car with driver for all of Rajasthan
 **Categoria:** Asia · India · Varanasi · Gange · Rajasthan · Ranthambore · safari · deserto del Thar · treni notturni · spiritualità
@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-This is how we did India: Varanasi and then Rajasthan, in late February. We landed in Delhi and took the overnight train to Varanasi. From Varanasi another train took us to Agra. From there on we got around with a driver, stop after stop, all the way to the far end of Rajasthan.
+This is how we did India: Varanasi and then Rajasthan, in late February 2026. We landed in Delhi and took the overnight train to Varanasi. From Varanasi another train took us to Agra. From there on we got around with a driver, stop after stop, all the way to the far end of Rajasthan.
 
 We traveled in sleeper berths: second class from Delhi to Varanasi, third from Varanasi to Agra. There isn't a huge difference between the two, and honestly they're not as bad as we expected, even if they're not exactly top of the line. Except for the bathrooms, which, well, you get the idea.
 
@@ -51,14 +51,14 @@ In the evening you leave. We went from Delhi to Varanasi on the **overnight trai
 **In practice:** Humayun and Qutub Minar about 600 rupees each · leave the big bag at the hotel until evening or in the station's left-luggage office · dinner before boarding or a meal ordered on the train · double-check the times on NTES or the IRCTC app the day before.
 
 ### Day 3 — Varanasi: arriving at dawn, the ghats and the aarti at Dashashwamedh
-You get off the train in the morning light. From the station to the river it's a good half hour by e-rickshaw or taxi. The car stops at the edge of the old city, and the last stretch to the hotel on the ghats is on foot through the alleys, with your luggage. *Ask the hotel to send someone to meet you where you get dropped off: the first time, the alleys are a maze.*
+You get off the train in the morning light. From the station to the river it's a good half hour by e-rickshaw or taxi. The car stops at the edge of the old city, and the last stretch to the hotel on the ghats is on foot through the alleys, with your luggage. *Ask the hotel to send someone to meet you where you get dropped off: the first time, the alleys are a maze.* We stayed at **Wander Station Varanasi**, a hotel on the river at Rana Mahal Ghat, a few minutes' walk from Dashashwamedh: fine, nothing special.
 
 After a shower and a few hours of rest, the first walk is along the 84 ghats, one after another, among washermen, wrestlers, cows and chai sellers. At sunset, **Dashashwamedh Ghat** for the **Ganga Aarti**, the evening ceremony: seven priests swing big fire lamps to the rhythm of bells and chanting, in front of thousands of people on the steps and on the boats. To get a spot on the steps you need to arrive at least an hour early; otherwise you watch from the water, from a boat.
 
 **In practice:** ask the hotel for early check-in, since the train arrives before the usual time · Ganga Aarti every evening, starting around 6 p.m. in winter and 7 p.m. in summer · pickpocketing is common in the aarti crowd: bag in front.
 
 ### Day 4 — Varanasi: the boat at dawn, Manikarnika and the Kashi Vishwanath
-The day starts before sunrise, on a boat. A rowboat from **Assi Ghat** or Dashashwamedh heads up the Ganges while pilgrims come down for their ritual bath, women set flower lamps floating and priests recite the morning prayers. At Assi Ghat, at dawn, there's also Subah-e-Banaras, a ceremony with chanting, yoga and a small aarti.
+The day starts before sunrise, on a boat. A rowboat from **Assi Ghat** or Dashashwamedh heads up the Ganges while pilgrims come down for their ritual bath, women set flower lamps floating and priests recite the morning prayers. At Assi Ghat, at dawn, there's also Subah-e-Banaras, a ceremony with chanting, yoga and a small aarti. *My memory: dawn on the Ganges by boat was one of the most powerful things of the whole trip.*
 
 **Manikarnika Ghat** is the main cremation ghat, where the pyres burn day and night. For Hindus, dying and being cremated in Varanasi frees you from the cycle of rebirth. You can watch in silence, from a distance, but without taking photos and without going along with anyone who offers to explain: *the self-appointed "guide" who takes you up to a terrace to watch and then asks for a donation for wood for the poor is the best-known scam in the city*.
 
@@ -134,7 +134,7 @@ The afternoon is for the blue lanes of **Navchokiya** and **Brahmpuri**, among t
 ### Day 14 — Toward Jaisalmer and the night in the Thar Desert
 The transfer to **Jaisalmer** is the longest with the driver: about five hours through an ever drier landscape. Leave the big bag at the hotel in Jaisalmer, and in the afternoon head out to the dunes of **Sam** or **Khuri**, 40-50 kilometers away, to sleep in a tented camp. A camel ride at sunset, dinner around the fire with the music of the Manganiyar, the desert musicians, and a night under a sky with very little artificial light.
 
-*The Sam dunes are the most spectacular but also the most crowded, with dozens of camps and jeeps; Khuri is smaller and quieter.* The quality of the camps varies hugely: pick places with recent reviews and a stated policy on animal welfare, and book them yourself instead of letting the driver choose.
+*The Sam dunes are the most spectacular but also the most crowded, with dozens of camps and jeeps; Khuri is smaller and quieter.* We slept in a tented camp at Khuri. The quality of the camps varies hugely: pick places with recent reviews and a stated policy on animal welfare, and book them yourself instead of letting the driver choose.
 
 **In practice:** Jodhpur-Jaisalmer about 5 hours by car · tented camp with dinner, breakfast and camel roughly 3,000-8,000 rupees per person depending on the category · in the desert at night in December-January it drops below 5 °C.
 
@@ -169,19 +169,19 @@ In the afternoon, the boat trip on **Lake Pichola**, stopping at **Jag Mandir**,
 ### Day 19 — From Udaipur to Delhi and departure
 A last quiet morning in Udaipur, perhaps with breakfast by the lake, then back to **Delhi** for the international connection, often overnight. If your flight is in the afternoon, there's time for a last walk along the ghats and some light shopping for the suitcase. Udaipur airport is about half an hour from the center: leave with a margin, because traffic stretches the times.
 
-The most convenient option is the domestic flight, about an hour and a half. *In Delhi the domestic flight may arrive at a different terminal from your long-haul flight: check your ticket and allow time to transfer and go through security again.* If your flight to Europe leaves in the early hours of the next day, take a room near the airport, in **Aerocity**, for a few hours' rest. Spend any leftover rupees before leaving, because outside India they're hard to change.
+We went back to Delhi by train. The direct trains, such as the Chetak Express and the Mewar Express, take about 12 hours and run overnight: plan the long-haul flight after you arrive, with a margin. If you have less time, take the domestic flight, about an hour and a half. *In Delhi the domestic flight may arrive at a different terminal from your long-haul flight: check your ticket and allow time to transfer and go through security again.* If your flight to Europe leaves in the early hours of the next day, take a room near the airport, in **Aerocity**, for a few hours' rest. Spend any leftover rupees before leaving, because outside India they're hard to change.
 
-**In practice:** Udaipur airport about 30 minutes from the center · Udaipur-Delhi flight 4,000-8,000 rupees if booked early · leave at least 4-5 hours between the domestic flight's arrival and the long-haul flight, because of frequent winter delays.
+**In practice:** book the Udaipur-Delhi train early, like the overnight trains on the way out · Udaipur airport about 30 minutes from the center · Udaipur-Delhi flight 4,000-8,000 rupees if booked early · leave at least 4-5 hours between the domestic flight's arrival and the long-haul flight, because of frequent winter delays.
 
 ## Dove abbiamo dormito
 - **Delhi:** Karol Bagh or Connaught Place in the mid-range, South Delhi for quiet, Aerocity near the airport for the last night or for late-night arrivals. For the first night it's worth staying near a metro station, since the next evening you leave by train from New Delhi.
-- **Varanasi:** on the **ghats** or in the alleys just behind, between Assi and Dashashwamedh: budget guesthouses from 1,500 rupees, heritage hotels in havelis on the river in the mid and high range. Chain hotels in the new city (Cantonment) are comfortable but far from the river, and the river is the reason to be here.
+- **Varanasi:** we stayed at Wander Station Varanasi, on the river at Rana Mahal Ghat: fine, nothing special. In general, on the **ghats** or in the alleys just behind, between Assi and Dashashwamedh: budget guesthouses from 1,500 rupees, heritage hotels in havelis on the river in the mid and high range. Chain hotels in the new city (Cantonment) are comfortable but far from the river, and the river is the reason to be here.
 - **Agra:** Taj Ganj and Fatehabad Road, walking distance from the east gate.
 - **Ranthambore:** lodges and hotels along the park road in Sawai Madhopur, many with safari pickup included.
 - **Jaipur:** we can't recommend the **Jaipur Heritage Palace** enough, it's amazing: it's cheap and the service is super attentive, with an over-the-top breakfast at its sister property, and it's really, really good. In general, havelis and heritage hotels in the old city or Bani Park.
 - **Pushkar:** guesthouses with a terrace on the lake; during the camel fair prices multiply and you need to book months ahead.
 - **Jodhpur:** havelis below the fort, Ghanta Ghar and Navchokiya.
-- **Jaisalmer:** hotels in the havelis below the fort; a tented camp at Sam or Khuri for the night in the desert.
+- **Jaisalmer:** hotels in the havelis below the fort; a tented camp for the night in the desert: ours was at Khuri, quieter than Sam.
 - **Udaipur:** Lal Ghat and Gangaur Ghat in the budget and mid-range, Ambrai and Hanuman Ghat for the view; palace hotels on the lake at the luxury end.
 - **With a driver:** better to book the hotels yourself and ask whether they have a room for drivers. If the driver "knows a better place," he often just knows a better commission.
 
@@ -208,10 +208,10 @@ The most convenient option is the domestic flight, about an hour and a half. *In
 - **Luggage safety:** theft is rare but it happens. A chain or padlock to lock your pack under the berth, documents, money and phone on you even while you sleep. The upper berth is more private and out of the way. At the station, watch out for pickpockets.
 - **Car with driver:** from Agra to Udaipur, meaning Agra-Ranthambore, Ranthambore-Jaipur, Jaipur-Pushkar-Jodhpur, Jodhpur-Jaisalmer and back, Jodhpur-Ranakpur-Udaipur. The Thar dunes are reached by the camp's jeep or with the driver. Roughly 2,800-4,000 rupees a day for all of Rajasthan, tolls and parking to be clarified, tip at the end of the trip.
 - **In Varanasi:** you walk along the ghats and in the alleys; boats connect the ghats by river; tuk-tuks and e-rickshaws for the longer distances to the station, the new city and Sarnath.
-- **Getting home:** Udaipur-Delhi flight, about 1 hour 30 minutes.
+- **Getting home:** we took the train from Udaipur to Delhi, about 12 hours on the direct overnight trains; the alternative is the flight, about 1 hour 30 minutes.
 
 ## How to choose a driver in Rajasthan
-Our driver was a total loose cannon, and I wouldn't recommend him. I'm not naming him. Here, instead, is how to pick a good one.
+Our driver was a total loose cannon, and I wouldn't recommend him. I'm not naming him. One episode to give you the idea: to save €2 on a toll, he took a dirt road that was being paved, and drove down it the wrong way. Two euros saved, at least. The lesson is simple: agree on tolls and route with the driver before you set off. Here, instead, is how to pick a good one.
 - **Book through a registered agency.** India's Ministry of Tourism publishes lists of approved tour operators and tourist transport operators, state by state. A registered agency has an address, answers if something goes wrong and can swap the driver. The hotel for your first night in Agra can also recommend a service it's worked with for years.
 - **Read recent reviews**, from the last year, and look for the ones that mention the driver by name, not just the agency. Big agencies pay for advertising; reviews tell you how the person driving you actually drives.
 - **Ask for two or three quotes** for the same itinerary, and compare them line by line.
@@ -279,7 +279,7 @@ Prices per person in a double room, intercontinental flights excluded (Italy-Del
 - **Choose the desert camp yourself:** the cheapest is rarely the best, for hygiene and for the animals.
 
 ## Chiusura personale
-We did India in late February, Varanasi and then Rajasthan. I remember the two nights in a sleeper berth, which in the end weren't as bad as we'd thought (toilets aside, you get the idea). The Taj Mahal seen twice, at sunset and again at dawn the next day. And the morning safari at Ranthambore: we'd booked late and ended up on the canter, but we saw three tigers and two little bears running.
+We did India in late February 2026, Varanasi and then Rajasthan. I remember the two nights in a sleeper berth, which in the end weren't as bad as we'd thought (toilets aside, you get the idea). The Taj Mahal seen twice, at sunset and again at dawn the next day. And the morning safari at Ranthambore: we'd booked late and ended up on the canter, but we saw three tigers and two little bears running.
 
 Then Jaipur, with the maharaja dinners at Jamavar and at 1135 AD, where at the end they invited us up to see the maharajas' private dining room on the top floor. During the day we always ate street food and, strange but true, our stomachs were fine the whole time. The driver, on the other hand, was a loose cannon: I wouldn't recommend him.
 

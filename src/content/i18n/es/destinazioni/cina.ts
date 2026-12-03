@@ -81,19 +81,19 @@ export const destinazioniCina: Destinazione[] = [
           {
             nome: 'Gubei Water Town y Simatai',
             sintesi: 'Un pueblo de agua reconstruido a los pies de la Muralla, con el único tramo visitable de noche, iluminado.',
-            costo: 'entrada al pueblo más entrada a la Muralla, indicativamente 150-200 yuanes en total',
+            costo: 'visita nocturna con pueblo, Muralla y teleférico de ida y vuelta unos 280 yuanes; quien duerme en un hotel del pueblo entra gratis al pueblo y paga unos 120 yuanes por Muralla y teleférico',
             durata: 'una noche en el lugar',
             pro: ['La Muralla iluminada tras el atardecer no se ve en ningún otro sitio', 'Se duerme a los pies del sitio, evitando la carrera del regreso nocturno', 'Bonito también solo como pueblo, con los canales'],
-            contro: ['El pueblo es una reconstrucción reciente y se nota: es un producto turístico, no un pueblo histórico', 'El más caro de los cuatro', 'Hay que reservarlo con antelación, entrada nocturna de aforo limitado'],
+            contro: ['El pueblo es una reconstrucción reciente y se nota: es un producto turístico, no un pueblo histórico', 'El más caro de los cuatro', 'Hay que reservarlo al menos un día antes, en la cuenta oficial de WeChat del pueblo o a través de una agencia'],
             perChi: 'Quien tiene una noche que gastar fuera de la ciudad y quiere la Muralla en una versión que ningún otro tour enseña.',
           },
         ],
         raccomandazione:
-          'Con un solo día y las piernas en orden, Jinshanling: es lo que se te queda grabado. Con media jornada o compañía mixta, Mutianyu sin dudar. Badaling solo si no hay alternativas, y nunca en un día de fiesta nacional.',
+          'Con un solo día y las piernas en orden, Jinshanling: es lo que se te queda grabado. Con media jornada o compañía mixta, Mutianyu sin dudar. Badaling solo si no hay alternativas, y nunca en un día de fiesta nacional. Nosotros hicimos Simatai, durmiendo en Gubei Water Town.',
       },
     ],
     miaEsperienza:
-      "Pekín es la ciudad que pide más preparación de todo el viaje, y compensa enseguida a quien la ha hecho. La Ciudad Prohibida es más grande que cualquier expectativa, y ese es su mérito y su límite: se atraviesa patio tras patio en una sola dirección, junto a miles de personas, y después de la tercera sala del trono me di cuenta de que miraba sin ver. El truco es salirse de la vía central y meterse en los palacios laterales del este: casi nadie va y las salas son pequeñas, a medida de persona. El Templo del Cielo a primera hora de la mañana, en cambio, nunca decepciona, y no por el templo. En el parque de alrededor cientos de jubilados bailan, cantan en coro, juegan a las cartas y hacen ejercicios con la espada: es la escena más bonita y menos turística de la ciudad. Sobre los hutongs hay que decir la verdad. Los de alrededor de Houhai ya son bares y tiendas; la vida de verdad está en las callejuelas dos manzanas más allá, y es ahí donde conviene perderse. Y si tenéis tiempo, id al Templo de los Lamas: es menos icónico, pero para mí es precioso.",
+      "Pekín es la ciudad que pide más preparación de todo el viaje, y compensa enseguida a quien la ha hecho. La Ciudad Prohibida es más grande que cualquier expectativa, y ese es su mérito y su límite: se atraviesa patio tras patio en una sola dirección, junto a miles de personas, y después de la tercera sala del trono me di cuenta de que miraba sin ver. El truco es salirse de la vía central y meterse en los palacios laterales del este: casi nadie va y las salas son pequeñas, a medida de persona. La Muralla la hice en Simatai, durmiendo en Gubei Water Town, con el traslado organizado por el hotel de Pekín. El Templo del Cielo a primera hora de la mañana, en cambio, nunca decepciona, y no por el templo. En el parque de alrededor cientos de jubilados bailan, cantan en coro, juegan a las cartas y hacen ejercicios con la espada: es la escena más bonita y menos turística de la ciudad. Sobre los hutongs hay que decir la verdad. Los de alrededor de Houhai ya son bares y tiendas; la vida de verdad está en las callejuelas dos manzanas más allá, y es ahí donde conviene perderse. Y si tenéis tiempo, id al Templo de los Lamas: es menos icónico, pero para mí es precioso.",
     luoghi: [
       {
         nome: "Ciudad Prohibida",
@@ -322,7 +322,7 @@ export const destinazioniCina: Destinazione[] = [
       {
         nome: "Gubei Water Town y la Gran Muralla de Simatai",
         distanza: "unas 2 horas en coche",
-        come: "Autobuses turísticos desde Dongzhimen o coche con conductor; entradas online.",
+        come: "Autobuses turísticos desde Dongzhimen, coche con conductor, traslado organizado por el hotel (lo que hicimos nosotros) o coche con DiDi; la visita nocturna se reserva al menos un día antes.",
         testo: "Un pueblo de agua reconstruido a los pies de la muralla de Simatai, uno de los pocos tramos que se recorren también de noche, iluminado. Merece una noche.",
       },
       {

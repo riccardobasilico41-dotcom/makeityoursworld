@@ -14,7 +14,7 @@ export const florida360Meta: TripMeta = {
   ],
   criticita: [
     'El ritmo es muy denso, con jornadas de conducción de hasta 5 horas',
-    'Varios hoteles (Cayo Hueso/Marathon, Naples/Everglades) no están anotados por su nombre por política del DMC organizador: se indican con alternativas en lugar de un juicio inventado',
+    'El alojamiento de Cayo Hueso/Marathon no está anotado por su nombre (política del DMC organizador) y no lo recuerdo: se indica con alternativas en lugar de un juicio inventado',
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
@@ -47,7 +47,7 @@ export const florida360Meta: TripMeta = {
     {
       titoloGiorno: 'Día 2 — Cayo Hueso',
       tratta: 'Miami → Cayo Hueso',
-      pernottamento: 'hotel no anotado (Cayo Hueso/Marathon)',
+      pernottamento: 'alojamiento no recordado (Cayo Hueso/Marathon)',
       statoPernottamento: 'da-confermare',
       intensita: 'intenso',
       destinazioneSlug: 'key-west-marathon',
@@ -57,7 +57,7 @@ export const florida360Meta: TripMeta = {
     {
       titoloGiorno: 'Día 3 — Cayo Hueso y Marathon',
       tratta: 'Cayo Hueso → Bahia Honda → Marathon',
-      pernottamento: 'hotel no anotado (Cayo Hueso/Marathon)',
+      pernottamento: 'alojamiento no recordado (Cayo Hueso/Marathon)',
       statoPernottamento: 'da-confermare',
       intensita: 'intenso',
       destinazioneSlug: 'key-west-marathon',
@@ -67,8 +67,8 @@ export const florida360Meta: TripMeta = {
     {
       titoloGiorno: 'Día 4 — Everglades y Naples',
       tratta: 'Marathon → Everglades → Naples',
-      pernottamento: 'hotel no anotado (Naples/Everglades)',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Hilton Naples, 5111 Tamiami Trail North',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       destinazioneSlug: 'everglades-naples',
       immagine: '/images/viaggi/florida-360/giorno-4-everglades-alligator.jpg',
@@ -86,7 +86,7 @@ export const florida360Meta: TripMeta = {
     },
     {
       titoloGiorno: 'Día 6 — Orlando (parque temático)',
-      tratta: 'Jornada entera en el parque temático',
+      tratta: 'Jornada entera en Universal',
       pernottamento: 'villa privada de alquiler (Kissimmee/Championsgate)',
       statoPernottamento: 'provato',
       intensita: 'intenso',

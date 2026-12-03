@@ -1,7 +1,7 @@
 # Florida in 10 days: from the Keys to Orlando, on the road among alligators, beaches and rockets
 
 **Stato bozza:** 🟡 in progress
-**Periodo del viaggio:**
+**Periodo del viaggio:** September 2024
 **Durata:** 10 days, 9 nights
 **Compagni di viaggio:** with friends, self-drive rental car (Sixt)
 **Categoria:** Nord America · USA · Florida · on the road · road trip · mare
@@ -10,6 +10,8 @@
 
 ## Apertura personale
 The blast of humid heat as soon as we stepped off the plane in Miami was the first taste of ten days spent almost always on the move: nearly 1,800 km at the wheel, between the primeval green of the Everglades, the turquoise of the Keys, the golden kitsch of Orlando and the NASA countdown at Cape Canaveral. But the moment I remember most clearly is still the first view of the Seven Mile Bridge, literally suspended between two shades of blue: sea on one side and the other, and the road that seems to float in the middle.
+
+It was September 2024 and we'd just come from [New York](/viaggi/new-york-itinerario): Florida came right after, on the same trip.
 
 ## Scheda pratica
 - **When to go:** hot and humid climate all year, with very rainy summers; the tour can change in case of bad weather (hurricanes and tropical storms in season).
@@ -76,6 +78,8 @@ At **Universal Studios** there are Harry Potter Escape from Gringotts, Transform
 
 You have dinner inside the park, at the big Hard Rock Café shaped like the Colosseum or at Willy Wonka's Chocolate Factory, or head back toward the hotel for the **Mango's Tropical Café**, with a show and dancing until late ($39 menu plus tax).
 
+*My memory: we went with Universal. The parks are awesome, but expensive and chaotic: worth it if you like theme parks.*
+
 **In practice:** buy park tickets online in advance for the chosen date, prices change with the season · at Universal, Express Passes cost extra and cut queues a lot · Hogwarts Express only with the two-park ticket · in summer, storms almost every afternoon: outdoor rides close until the lightning passes.
 
 ### Day 7 — Orlando and Kennedy Space Center
@@ -86,6 +90,8 @@ The main stops: the **Rocket Garden**, ten minutes; the **Apollo/Saturn V Center
 From Cape Canaveral to Miami Beach it's three hours and a quarter, 200 miles on the Florida Turnpike, which has electronic tolls: without a SunPass the bill comes from a photo of the plate and the rental company charges it, plus its own fee. You can have lunch at **Cocoa Beach**, half an hour from the Space Center, then stop at **West Palm Beach**, with the luxurious Worth Avenue and the Norton Museum of Art ($18, to book), at **Boca Raton** for the Morikami Japanese Garden ($15, closed Mondays) or at **Fort Lauderdale** for shopping at the Florida Swap Shop.
 
 In Miami you park: on the street in Mid Beach it costs $3 an hour at any hour, in the covered lots of the area $2 an hour, free from late night to early morning (often you need an app and pay by card). The evening is quiet or, for those who want, again between Lincoln Rd and Ocean Dr.
+
+*My memory: no launch that day, but it was wonderful anyway. We did the simulator: it's the Shuttle Launch Experience, inside the Atlantis building.*
 
 **In practice:** Orlando-Kennedy Space Center about an hour · Kennedy Space Center tickets online, bus to the Apollo/Saturn V Center included · on launch days access and traffic toward Cape Canaveral change: check the calendar on the official website · Cape Canaveral-Miami Beach about 3 hours and a quarter.
 
@@ -127,12 +133,12 @@ I slept at Generator Miami, the Generator chain's design hostel in South Beach. 
 *Alternatives:* budget: Freehand Miami, Circa39 Hotel · mid-range: The Plymouth South Beach, Kimpton Surfcomber Miami · luxury: The Betsy South Beach, The Confidante Miami Beach
 
 **Key West and Marathon**
-For this stop, a few real addresses to choose from.
+I don't remember the name of the place we stayed. For this stop, a few real addresses to choose from.
 *Alternatives in Key West:* budget: Key Lime Inn, Seashell Motel & Key West Hostel · mid-range: La Concha Hotel & Spa, Old Town Manor · luxury: Casa Marina Key West (Curio Collection by Hilton), Southernmost Beach Resort
 *Alternatives in Marathon:* budget: Siesta Motel, Ocean Beach Club Marathon · mid-range: Banana Bay Resort & Marina, Coral Lagoon Resort & Marina · luxury: Isla Bella Beach Resort & Spa, Tranquility Bay Beachfront Resort
 
-**Naples and the Everglades**
-Here too, a few real alternatives in the area.
+**Naples (Day 4) — Hilton Naples**
+I slept at the Hilton Naples, 5111 Tamiami Trail North, on the road coming in from the Everglades. A few real alternatives in the area:
 *Alternatives:* budget: Naples Garden Inn, Extended Stay America Naples · mid-range: Hampton Inn & Suites Naples South, AC Hotel by Marriott Naples 5th Avenue · luxury: The Ritz-Carlton Naples, Naples Grande Beach Resort
 
 **Orlando (Day 6-7) — private rental villa**

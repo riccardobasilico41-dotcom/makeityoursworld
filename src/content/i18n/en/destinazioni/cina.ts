@@ -81,19 +81,19 @@ export const destinazioniCina: Destinazione[] = [
           {
             nome: 'Gubei Water Town and Simatai',
             sintesi: 'A rebuilt water village at the foot of the Wall, with the only stretch that can be visited at night, lit up.',
-            costo: 'admission to the village plus ticket for the Wall, roughly 150-200 yuan in total',
+            costo: 'evening visit with village, Wall and round-trip cable car about 280 yuan; hotel guests in the village get in free and pay about 120 yuan for the Wall and cable car',
             durata: 'one night on site',
             pro: ["The illuminated Wall after sunset can't be seen anywhere else", 'You sleep at the foot of the site, avoiding the evening rush back', 'Nice even just as a village, with the canals'],
-            contro: ["The village is a recent reconstruction and it shows: it's a tourist product, not a historic town", 'The most expensive of the four', 'Must be booked in advance, evening entry is capped'],
+            contro: ["The village is a recent reconstruction and it shows: it's a tourist product, not a historic town", 'The most expensive of the four', 'Must be booked at least a day ahead, on the village\'s official WeChat account or through an agency'],
             perChi: 'Anyone with a night to spend outside the city who wants the Wall in a version no other tour shows.',
           },
         ],
         raccomandazione:
-          "With a single day and good legs, Jinshanling: it's the one that stays with you. With half a day or mixed company, Mutianyu without hesitation. Badaling only if there are no alternatives, and never on a national holiday.",
+          "With a single day and good legs, Jinshanling: it's the one that stays with you. With half a day or mixed company, Mutianyu without hesitation. Badaling only if there are no alternatives, and never on a national holiday. We did Simatai, staying overnight at Gubei Water Town.",
       },
     ],
     miaEsperienza:
-      "Beijing is the city that asks for more preparation than anything else on the trip, and it pays back immediately those who did it. The Forbidden City is bigger than any expectation, and that is both its merit and its limit: you cross it courtyard after courtyard in one direction only, with thousands of people, and after the third throne hall I noticed I was looking without seeing. The trick is to leave the central road and slip into the side palaces to the east: almost nobody goes there and the rooms are small, human-sized. The Temple of Heaven early in the morning, on the other hand, never disappoints, and not because of the temple. In the park around it hundreds of retirees dance, sing in chorus, play cards and do sword exercises: it's the most beautiful and least touristy scene in the city. About the hutongs the truth must be told. The ones around Houhai are bars and shops by now; real life is in the alleys two blocks farther on, and that's the place to get lost. And if you have time, go to the Lama Temple: it's less iconic, but to me it's beautiful.",
+      "Beijing is the city that asks for more preparation than anything else on the trip, and it pays back immediately those who did it. The Forbidden City is bigger than any expectation, and that is both its merit and its limit: you cross it courtyard after courtyard in one direction only, with thousands of people, and after the third throne hall I noticed I was looking without seeing. The trick is to leave the central road and slip into the side palaces to the east: almost nobody goes there and the rooms are small, human-sized. I did the Wall at Simatai, staying overnight at Gubei Water Town, with the transfer arranged by our Beijing hotel. The Temple of Heaven early in the morning, on the other hand, never disappoints, and not because of the temple. In the park around it hundreds of retirees dance, sing in chorus, play cards and do sword exercises: it's the most beautiful and least touristy scene in the city. About the hutongs the truth must be told. The ones around Houhai are bars and shops by now; real life is in the alleys two blocks farther on, and that's the place to get lost. And if you have time, go to the Lama Temple: it's less iconic, but to me it's beautiful.",
     luoghi: [
       {
         nome: "Forbidden City",
@@ -322,7 +322,7 @@ export const destinazioniCina: Destinazione[] = [
       {
         nome: "Gubei Water Town and the Great Wall at Simatai",
         distanza: "about 2 hours by car",
-        come: "Tourist buses from Dongzhimen or a car with driver; tickets online.",
+        come: "Tourist buses from Dongzhimen, a car with driver, a transfer arranged by your hotel (what we did) or a car on DiDi; book the evening visit at least a day ahead.",
         testo: "A rebuilt water town at the foot of the Simatai wall, one of the few stretches you can also walk in the evening, lit up. Worth a night.",
       },
       {

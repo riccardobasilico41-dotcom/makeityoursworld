@@ -587,7 +587,7 @@ export const destinazioniCostaRica: Destinazione[] = [
     costi: "Cerro Tortuguero 6$ barca + 3$ ingresso; escursione notturna tartarughe circa 40$ a persona; parco nazionale intorno ai 15 dollari, da comprare online sul portale del SINAC. Budget giornaliero a persona, indicativo per il 2026: basso 60-90 € (cabinas in paese, sodas, escursioni condivise); medio 130-190 € (hotel con cena, kayak e uscite guidate); alto da 250 € (pacchetto in lodge sui canali con trasferimenti, pasti e tour).",
     erroriDaEvitare: [],
     miaEsperienza:
-      "Tortuguero è bellissimo. Assomiglia molto all'Amazzonia ed è fantastico per la natura. Già il tragitto in barca da Moín, tra canali di giungla con coccodrilli e scimmie sulle rive, è stato uno dei trasferimenti più belli di tutto il viaggio.",
+      "Tortuguero è bellissimo. Assomiglia molto all'Amazzonia ed è fantastico per la natura. Già il tragitto in barca da Moín, tra canali di giungla con coccodrilli e scimmie sulle rive, è stato uno dei trasferimenti più belli di tutto il viaggio. Il kayak all'alba nei canali è stato bellissimo. Le tartarughe invece non le abbiamo viste: a fine novembre non era la stagione della nidificazione.",
     luoghi: [
       {
         nome: "Canali di Tortuguero",
@@ -1485,7 +1485,7 @@ export const destinazioniCostaRica: Destinazione[] = [
     costi: "Whale watching 70 $ a persona; equitazione 52 $ a persona; surf 70 $ per 4 tavole al giorno; yoga 10 $ a persona; Parco Marino Ballena 6 $. Budget giornaliero a persona, indicativo per il 2026: basso 55-85 € (ostello o cabinas, sodas, spiaggia e cascate); medio 130-190 € (hotel con piscina, whale watching o cavallo, cene al ristorante); alto da 260 € (lodge con vista sulle colline, tour privati e Isla del Caño).",
     erroriDaEvitare: ['Affidarsi a operatori improvvisati per il whale watching: meglio un operatore serio come Uvita Ballena Jorobada, e chiedere sempre dell\'assicurazione'],
     miaEsperienza:
-      "A Uvita ho fatto un po' di tutto. Per il tour delle balene consiglio Uvita Ballena Jorobada. Al Rancho La Merced abbiamo fatto il giro a cavallo al tramonto in spiaggia: io sono caduto, perché non sono un cavallerizzo esperto, ma è bellissimo. Gli animali sono trattati bene, cosa per me importantissima, e sono docili. Super consigliato. Il Costa Rica è bellissimo anche per il surf, e io qui l'ho fatto con Ariel. E la Cola de la Ballena con la bassa marea resta uno dei paesaggi più belli del viaggio.",
+      "A Uvita ho fatto un po' di tutto. Per il tour delle balene consiglio Uvita Ballena Jorobada. Al Rancho La Merced abbiamo fatto il giro a cavallo al tramonto in spiaggia: io sono caduto, perché non sono un cavallerizzo esperto, ma è bellissimo. Gli animali sono trattati bene, cosa per me importantissima, e sono docili. Super consigliato. Il Costa Rica è bellissimo anche per il surf, e io qui l'ho fatto con Ariel. E la Cola de la Ballena con la bassa marea resta uno dei paesaggi più belli del viaggio. Le balene invece non le abbiamo viste: a fine novembre non era il periodo. Da qui siamo andati anche al Corcovado, partendo da Bahía Drake, ed è super.",
       "luoghi": [
       {
         "nome": "Parco Nazionale Marino Ballena e Cola de la Ballena",
@@ -1535,7 +1535,7 @@ export const destinazioniCostaRica: Destinazione[] = [
         "quando": "Il periodo migliore va da dicembre ad aprile.",
         "tempo": "1-2 giorni",
         "url": "https://www.visitcostarica.com/",
-        "consiglio": "Prenotare con largo anticipo: l'ente del turismo costaricano indica almeno sei mesi.",
+        "consiglio": "Prenotare con largo anticipo: l'ente del turismo costaricano indica almeno sei mesi. Io l'ho fatto partendo da Bahía Drake, ed è super.",
         "orari": "Tutti i giorni 7-16; il settore Sirena è chiuso a ottobre",
         "costo": "15 USD per gli stranieri, circa 13 €, più la guida obbligatoria",
         "lat": 8.48048,

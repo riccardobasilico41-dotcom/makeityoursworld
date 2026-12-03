@@ -6,7 +6,9 @@ import type { FonteGuida, Guida } from './types'
  * src/content/viaggi-dati/lapponia-svedese-abisko.ts. L'itinerario è stato
  * ricostruito dai documenti dell'agenzia: in prima persona solo i ricordi
  * confermati dall'autore (Capodanno al pub, l'Aurora Sky Station, il freddo
- * fino a -25/-26 °C, gli hotel). L'anno del viaggio non è noto.
+ * fino a -25/-26 °C, gli hotel, la motoslitta e l'aurora vista la sera del Giorno 4).
+ * Viaggio dal 30 dicembre 2025 al 5 gennaio 2026. Gli husky non li ha fatti:
+ * restano solo come alternativa, in voce di guida (risposte del 3/12/2026).
  *
  * Fonti di Paese: Viaggiare Sicuri, scheda Svezia (agg. 11/11/2026). Prezzi
  * di Aurora Sky Station, miniera LKAB, ICEHOTEL, treni e trasporti
@@ -45,11 +47,11 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
   tripSlug: 'lapponia-svedese-abisko',
   paese: 'Svezia',
   titolo: 'Lapponia svedese, Capodanno sotto l\'aurora',
-  sottotitolo: 'Sette giorni tra Stoccolma, Kiruna e Abisko: Aurora Sky Station, motoslitta, husky. Voli, treni, prezzi della stagione 2026-27 e numeri utili.',
+  sottotitolo: 'Sette giorni tra Stoccolma, Kiruna e Abisko: Aurora Sky Station e motoslitta. Voli, treni, prezzi della stagione 2026-27 e numeri utili.',
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'Volevo un Capodanno diverso da tutti quelli passati: niente cenone, solo buio, freddo vero e la possibilità di vedere l\'aurora. L\'ho passato al pub di Kiruna, poi due notti ad Abisko con la seggiovia dell\'Aurora Sky Station, la motoslitta e gli husky. Il termometro è arrivato a -25/-26 °C: un freddo secco, che se ti copri bene non entra nelle ossa. Il naso è un\'altra storia.',
+    'Volevo un Capodanno diverso da tutti quelli passati: niente cenone, solo buio, freddo vero e la possibilità di vedere l\'aurora. L\'ho passato in un pub famoso di Kiruna, tra il 2025 e il 2026, poi due notti ad Abisko con la seggiovia dell\'Aurora Sky Station e la motoslitta. Il termometro è arrivato a -25/-26 °C: un freddo secco, che se ti copri bene non entra nelle ossa. Il naso è un\'altra storia.',
     'Qui ci sono i voli e i treni del giro, i prezzi della stagione 2026-27 di Aurora Sky Station, miniera LKAB e ICEHOTEL, gli orari della luce, l\'ambasciata e gli ospedali, il budget in corone e un frasario di svedese.',
     'Il giro l\'ha organizzato un\'agenzia e i prezzi del preventivo non sono quelli di oggi: alcuni sono cambiati parecchio. Li ho ricontrollati a dicembre 2026. Prima di prenotare guarda sempre la fonte.',
   ],
@@ -90,7 +92,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       titolo: 'Kiruna, Capodanno',
       paginaSito: '/destinazioni/svezia/kiruna',
       racconto:
-        'La mattina il volo per Kiruna. Nel pomeriggio il primo giro della città: la chiesa di legno rossa e il centro, che si sposta pezzo per pezzo per l\'espansione della miniera di ferro LKAB. Il Capodanno l\'ho passato in città, al pub, con il freddo che si è fatto sentire da subito. Ho dormito allo STF Malmfältens Folkhögskola.',
+        'La mattina il volo per Kiruna. Nel pomeriggio il primo giro della città: la chiesa di legno rossa e il centro, che si sposta pezzo per pezzo per l\'espansione della miniera di ferro LKAB. Il Capodanno l\'ho passato in città, in un pub famoso del centro: mi sembra si chiamasse Bishops Arms. Il freddo si è fatto sentire da subito. Ho dormito allo STF Malmfältens Folkhögskola.',
       tratte: [
         { da: 'Stoccolma Arlanda', a: 'Kiruna (KRN)', km: 990, minuti: 95, mezzo: 'volo interno' },
         { da: 'Aeroporto di Kiruna', a: 'Malmfältens Folkhögskola', km: 11, minuti: 13, mezzo: 'bus dei voli o taxi', nelMioViaggio: 'circa 20 minuti in bus' },
@@ -101,7 +103,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
         { nome: 'Nuovo centro e municipio Kristallen', gps: [67.849, 20.30277], nota: 'Il municipio del 2018 è stato il primo edificio del nuovo centro, circa tre chilometri a est della vecchia Kiruna. Il giro a piedi tra vecchio e nuovo centro racconta il trasloco.', fonti: ['osm'] },
       ],
       mangiare: [
-        { nome: 'Pub in centro a Kiruna', cosa: 'La sera di Capodanno (nome del locale non annotato)', stato: 'usato', fonti: [] },
+        { nome: 'Pub in centro a Kiruna, mi sembra il Bishops Arms', cosa: 'La sera di Capodanno', stato: 'usato', fonti: [] },
       ],
       dormire: 'STF Malmfältens Folkhögskola, nella zona di Högalid, vicino a Campingvägen (GPS 67.86149, 20.23546): sistemazione semplice in stile STF, l\'associazione escursionistica svedese.',
       nota: 'A cavallo di Natale e Capodanno a Kiruna il sole non sorge: c\'è una luce azzurra di poche ore a metà giornata, e il giro in città va fatto lì. A Capodanno molti ristoranti hanno orari ridotti o chiudono: la cena va prenotata.',
@@ -132,19 +134,19 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
     },
     {
       numero: 4,
-      titolo: 'Abisko, motoslitta e husky',
-      paginaSito: '/esperienze/svezia/husky-sledding-caccia-aurora',
+      titolo: 'Abisko, motoslitta e aurora',
+      paginaSito: '/esperienze/svezia/motoslitta-lago-ghiacciato',
       racconto:
-        'Giornata piena. Di giorno la motoslitta sul lago ghiacciato del parco; la sera l\'husky sledding con caccia all\'aurora, con ritiro alla stazione STF. Un\'oretta o due di guida vera e propria, nel silenzio e nel respiro dei cani. Ho dormito ancora allo STF Abisko Turiststation.',
+        'Giornata piena, con la motoslitta sul lago ghiacciato del parco: l\'attività più adrenalinica del viaggio. Niente husky: abbiamo scelto la motoslitta. Quella sera l\'aurora si è fatta vedere, anche se non a lungo. Ho dormito ancora allo STF Abisko Turiststation.',
       tratte: [],
       senzaStrada: 'Nessuno spostamento: le escursioni partono dalla stazione STF o dal paese, con ritiro dell\'operatore.',
       luoghi: [
         { nome: 'Motoslitta sul Torneträsk', gps: [68.367, 19.1], biglietto: 'Nel preventivo del viaggio: guidata in slitta trainata, circa 2 ore, 100-110 €; self-drive, mezza giornata, 150-250 €', nota: 'Per il self-drive serve la patente. Tuta, stivali, guanti e casco li dà l\'operatore. Chi guida risponde dei danni: chiedi franchigia e assicurazione.', fonti: [] },
-        { nome: 'Husky sledding con caccia all\'aurora', biglietto: '240 € a persona nel preventivo del viaggio; versioni diurne da circa 70 €', nota: 'Ritiro alla STF Abisko Turiststation: essere lì 45 minuti prima. Nella versione da passeggero si sta fermi a lungo e il freddo si sente di più.', fonti: [] },
+        { nome: 'Husky sledding con caccia all\'aurora (alternativa, non fatto)', biglietto: '240 € a persona nel preventivo del viaggio; versioni diurne da circa 70 €', nota: 'Ritiro alla STF Abisko Turiststation: essere lì 45 minuti prima. Nella versione da passeggero si sta fermi a lungo e il freddo si sente di più.', fonti: [] },
       ],
       mangiare: [],
       dormire: 'STF Abisko Turiststation.',
-      nota: 'L\'aurora non è garantita: controlla previsioni e cielo, e se hai più sere metti l\'uscita più cara in quella con il meteo migliore. A Capodanno motoslitta e husky vanno prenotati prima di partire. Batterie di telefono e macchina fotografica al caldo in tasca.',
+      nota: 'L\'aurora non è garantita: controlla previsioni e cielo, e se hai più sere metti l\'uscita più cara in quella con il meteo migliore. A Capodanno la motoslitta (e gli husky, se li vuoi) va prenotata prima di partire. Batterie di telefono e macchina fotografica al caldo in tasca.',
       costiNoti: ['Escursioni ad Abisko: 450-500 € a persona per i tre tour con guida (preventivo del viaggio)'],
     },
     {
@@ -330,7 +332,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       { voce: 'Aurora Sky Station Night Visit', costo: 'da 1.295 SEK', nota: 'circa 115 €, stagione 2026-27' },
       { voce: 'Cena in quota', costo: 'da 2.395 SEK', nota: 'circa 213 €' },
       { voce: 'Motoslitta guidata, 2 ore', costo: '100-110 €', nota: 'preventivo del viaggio' },
-      { voce: 'Husky serale con caccia all\'aurora', costo: '240 €', nota: 'preventivo del viaggio' },
+      { voce: 'Husky serale con caccia all\'aurora', costo: '240 €', nota: 'alternativa alla motoslitta, non fatta; preventivo del viaggio' },
       { voce: 'Miniera LKAB', costo: '590 SEK', nota: 'circa 53 €, facoltativa' },
       { voce: 'ICEHOTEL, visita di giorno', costo: '325 SEK', nota: 'circa 29 €' },
       { voce: 'Pasti', costo: '10-15 € al giorno le colazioni, 30-50 € a pasto', nota: 'colazione spesso compresa nelle STF' },
@@ -424,16 +426,17 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
     { titolo: 'Abisko', path: '/destinazioni/svezia/abisko' },
     { titolo: 'Kiruna', path: '/destinazioni/svezia/kiruna' },
     { titolo: 'Aurora Sky Station', path: '/esperienze/svezia/aurora-sky-station' },
-    { titolo: 'Husky sledding con caccia all\'aurora', path: '/esperienze/svezia/husky-sledding-caccia-aurora' },
+    { titolo: 'Motoslitta sul lago ghiacciato', path: '/esperienze/svezia/motoslitta-lago-ghiacciato' },
+    { titolo: 'Husky sledding con caccia all\'aurora (alternativa)', path: '/esperienze/svezia/husky-sledding-caccia-aurora' },
   ],
   nonVerificato: [
-    'Anno del viaggio: non annotato; i prezzi del preventivo dell\'agenzia possono riferirsi a una stagione passata',
+    'Prezzi del preventivo dell\'agenzia: alcuni oggi sono cambiati, ricontrollali alla fonte',
     'Data d\'inizio della stagione 2026-27 dell\'Aurora Sky Station (1 o 19 ottobre 2026, secondo la pagina STF)',
     'Orari dei treni Kiruna-Abisko dal cambio orario di dicembre 2026 e nuovo contratto SJ',
     'Tariffe 2026 del bus dell\'aeroporto di Kiruna (circa 100-110 SEK nel viaggio) e di Flygbussarna (circa 120-130 SEK nel viaggio)',
     'Prezzi 2026-27 di motoslitta e husky: sono quelli del preventivo dell\'agenzia; operatori non annotati',
     'Tariffa 2027 del Vasamuseet',
-    'Nome del pub di Capodanno e dei ristoranti: non annotati',
+    'Nome del pub di Capodanno: Rick ricorda «King\'s qualcosa», il pub più noto di Kiruna è il Bishops Arms; nomi dei ristoranti non annotati',
   ],
   consultate: 'Consultate il 2 dicembre 2026. Prezzi e orari in Lapponia cambiano da una stagione all\'altra: prima di prenotare guarda la fonte ufficiale.',
   fonti,

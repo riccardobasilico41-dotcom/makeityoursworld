@@ -38,7 +38,7 @@ const ABBINAMENTI: Record<string, string> = {
   'giordania-itinerario': 'egitto-completo',
   'egitto-completo': 'giordania-itinerario',
   'egitto-mare-luxor-cairo': 'giordania-itinerario',
-  'islanda-2024': 'lofoten-estate-2025',
+  'islanda-2023': 'lofoten-estate-2025',
   'lofoten-estate-2025': 'tromso',
   'tromso': 'lapponia-svedese-abisko',
   'giappone-itinerario': 'classic-japan',

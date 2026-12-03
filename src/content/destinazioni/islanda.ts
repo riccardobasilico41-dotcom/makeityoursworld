@@ -1,7 +1,7 @@
 import type { Destinazione } from '@/lib/types'
 
 // Contenuto riutilizzato dal viaggio "Islanda in tenda: 9 giorni sull'isola del
-// ghiaccio e del fuoco" (src/content/viaggi/02-islanda-2024.md).
+// ghiaccio e del fuoco" (src/content/viaggi/02-islanda-2023.md).
 // Dove un dato non è nel diario originale, il campo resta vuoto o con una nota
 // esplicita "da confermare/da completare" — nessun fatto inventato.
 //
@@ -18,23 +18,23 @@ export const destinazioniIslanda: Destinazione[] = [
     tipologia: ['cultura'],
     giorniConsigliati: '1 notte, all\'arrivo',
     visitataPersonalmente: true,
-    introduzione: 'Il primo snodo del viaggio: qui siamo atterrati, abbiamo dormito la prima notte in hotel (l\'unica insieme a Reykjavík) e il giorno dopo abbiamo ritirato auto e tenda.',
+    introduzione: 'Il primo snodo del viaggio: qui siamo atterrati, abbiamo dormito la prima notte in hotel e il giorno dopo abbiamo ritirato auto e tenda. Qui siamo tornati anche per l\'ultima notte, prima del volo.',
     percheAndarci: 'È il punto di partenza obbligato, a pochi minuti dalla penisola di Reykjanes, una zona vulcanica attiva.',
     cosaVedere: ['Il centro di Keflavík', 'La penisola di Reykjanes'],
     cosaFare: [
-      'Cena da Kaffi Duus e giro serale in centro',
-      'Escursione al vulcano in eruzione sulla penisola di Reykjanes (vedi la scheda esperienza dedicata; ci sono andato in autonomia, senza tour, e il giorno esatto non me lo sono segnato)',
+      'Cena da Kaffi Duus, la prima e l\'ultima sera, e giro serale in centro',
+      'Escursione al vulcano in eruzione sulla penisola di Reykjanes (vedi la scheda esperienza dedicata: era l\'eruzione del Litli-Hrútur, nell\'estate 2023; ci sono andato in autonomia, senza tour, e il giorno esatto non me lo sono segnato)',
     ],
     doveDormire:
       'Ho dormito al Konvin Hotel, uno degli hotel più grandi della zona aeroporto: comodo per la navetta, con una colazione abbondante. Le recensioni online (circa 3/5 su quasi 940 recensioni Tripadvisor) lo danno nella media per uno scalo di una notte: chi lo sceglie per la vicinanza all\'aeroporto lo trova pratico e il personale gentile, altri segnalano stanze fredde o bagni non impeccabili. Niente di speciale, ma per la prima notte funziona.\n\nAlternative a Keflavík/Reykjanesbær. Economiche: guesthouse e piccoli B&B della zona · fascia media (qui rientra il Konvin Hotel): altri hotel vicino all\'aeroporto con navetta inclusa · più curate: hotel boutique in centro a Reykjavík (~45 min di auto), per chi alla prima o all\'ultima notte rinuncia volentieri alla comodità dell\'aeroporto.',
-    doveMangiare: 'Kaffi Duus (bus 55 + pochi minuti a piedi): pesce misto, circa 30 € a persona.',
+    doveMangiare: 'Kaffi Duus (bus 55 + pochi minuti a piedi): pesce misto, circa 30 € a persona. Ci abbiamo mangiato la prima sera e siamo tornati l\'ultima.',
     comeArrivare: "Volo su Keflavík; bus 55 (circa 20 minuti, fermata Kellir, 4 € a persona) fino in centro. L'aeroporto di Keflavík (KEF) è a circa 50 km da Reykjavík, 45-50 minuti d'auto. Per la capitale ci sono Flybus fino al terminal BSÍ (circa 45 minuti, circa 4.000 ISK, 29 €), Airport Direct (circa 5.000 ISK, 36 €) e il bus Strætó 55, il più economico (circa 2.400 ISK, 18 €) ma con poche corse. Il taxi costa 20.000-25.000 ISK e Uber non c'è; chi noleggia l'auto la ritira direttamente in aeroporto.",
     comeSpostarsi: 'Bus 55 il primo giorno; auto a noleggio dal giorno dopo (ritiro da Sixt Rent a Car in aeroporto).',
     periodoMigliore: 'quello di tutto il giro: l\'estate, se si gira l\'isola in tenda',
     costi: "Bus 55: 4 € a persona a tratta. Blue Lagoon da 12.990 ISK (circa 95 €), cena di pesce da Kaffi Duus circa 30 €. Indicativamente, a persona al giorno: 90-130 € in guesthouse cucinando da sé; 200-280 € con hotel in centro, una cena al ristorante e la Blue Lagoon; oltre 400 € con hotel curato e tour guidati.",
     erroriDaEvitare: ['L\'ultima corsa del bus 55 parte poco dopo le 23: da non perdere per rientrare in hotel'],
     miaEsperienza:
-      'Keflavík è stata una tappa breve, ma è legata a uno dei ricordi più forti dell\'Islanda: durante il viaggio, sulla penisola di Reykjanes, a pochi minuti da qui, ho visto da vicino un vulcano in eruzione, andandoci in autonomia, senza tour. Il giorno esatto non me lo sono segnato.',
+      'Keflavík è stata una tappa breve, ma è legata a uno dei ricordi più forti dell\'Islanda: durante il viaggio, sulla penisola di Reykjanes, a pochi minuti da qui, ho visto da vicino un vulcano in eruzione, il Litli-Hrútur, a fine luglio 2023, andandoci in autonomia, senza tour. E qui, dopo sei notti in tenda, abbiamo passato anche l\'ultima notte del viaggio. Il giorno esatto non me lo sono segnato.',
     luoghi: [
       {
         nome: "Penisola di Reykjanes e area vulcanica",
@@ -267,7 +267,7 @@ export const destinazioniIslanda: Destinazione[] = [
       },
     ],
     esperienzeSlugs: ['vulcano-reykjanes'],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Colata di lava incandescente durante un\'eruzione notturna sulla penisola di Reykjanes, vicino Keflavík',
     immagine: '/images/islanda/reykjanes-eruzione-notte.jpg',
   },
@@ -563,7 +563,7 @@ export const destinazioniIslanda: Destinazione[] = [
       },
     ],
     esperienzeSlugs: ['relitto-aereo-solheimasandur', 'golden-circle'],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Relitto dell\'aereo DC-3 abbandonato sulla sabbia nera di Sólheimasandur, Islanda',
     immagine: '/images/islanda/solheimasandur-dc3.jpg',
   },
@@ -597,7 +597,7 @@ export const destinazioniIslanda: Destinazione[] = [
     costi: "i prezzi del trekking sul ghiacciaio e del kayak non me li sono segnati: conviene controllarli sui siti degli operatori al momento di prenotare. Parcheggio a Skaftafell e Jökulsárlón 1.110 ISK per auto (circa 8 €; metà prezzo se nello stesso giorno si è già pagato in un'altra area del parco), campeggio di Skaftafell 2.800 ISK a persona, barca anfibia a Jökulsárlón 7.100 ISK, barca a Fjallsárlón 11.300 ISK. Indicativamente, a persona al giorno: 70-100 € in tenda con spesa al supermercato; 220-320 € con hotel nell'Öræfi e un giro in barca; oltre 450 € con hotel vista ghiacciaio e trekking guidato.",
     erroriDaEvitare: ['A Reynisfjara seguire sempre le indicazioni di sicurezza: le onde sono imprevedibili'],
     miaEsperienza:
-      'Il trekking sul ghiacciaio e il kayak tra gli iceberg sono state due delle esperienze più intense del viaggio. Il trekking l\'ho fatto con Troll Expeditions; l\'operatore del kayak, le durate e i prezzi esatti non li ho annotati.',
+      'Il trekking sul ghiacciaio e il kayak tra gli iceberg sono state due delle esperienze più intense del viaggio. Il trekking l\'ho fatto con Troll Expeditions, il kayak con Ice Guide; durate e prezzi esatti non li ho annotati.',
     luoghi: [
       {
         nome: "Dyrhólaey",
@@ -656,7 +656,7 @@ export const destinazioniIslanda: Destinazione[] = [
         tempo: "2-3 ore",
         costo: "laguna e spiaggia libere; barca anfibia 7.100 ISK, Zodiac 16.600 ISK a persona (2026, icelagoon.is)",
         url: "https://www.vatnajokulsthjodgardur.is",
-        consiglio: "Il kayak tra gli iceberg è tra i miei ricordi più forti: non ho annotato operatore e prezzo, controllare le offerte aggiornate.",
+        consiglio: "Il kayak tra gli iceberg è tra i miei ricordi più forti: l'ho fatto con Ice Guide (iceguide.is); il prezzo non l'ho annotato, controllare le offerte aggiornate.",
         orari: "laguna e spiaggia sempre accessibili; barche solo nei mesi indicati",
         lat: 64.07832,
         lng: -16.22742,
@@ -826,7 +826,7 @@ export const destinazioniIslanda: Destinazione[] = [
       },
     ],
     esperienzeSlugs: ['trekking-ghiacciaio-vatnajokull', 'kayak-jokulsarlon'],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Un grande iceberg azzurro galleggia sulla laguna glaciale di Jökulsárlón, con le montagne del Vatnajökull sullo sfondo',
     immagine: '/images/islanda/jokulsarlon-iceberg-riccardo.jpg',
   },
@@ -1047,7 +1047,7 @@ export const destinazioniIslanda: Destinazione[] = [
       },
     ],
     esperienzeSlugs: [],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Montagna Vestrahorn e spiaggia di sabbia nera vicino Höfn, Islanda',
     immagine: '/images/islanda/vestrahorn-stokksnes.jpg',
   },
@@ -1203,7 +1203,7 @@ export const destinazioniIslanda: Destinazione[] = [
       { domanda: "Dove si dorme a Egilsstaðir?", risposta: "In città ci sono il Camp Egilsstaðir, circa 2.000 ISK a persona, guesthouse e qualche hotel sul lago. Chi vuole più natura dorme nel bosco di Hallormsstaður o a Seyðisfjörður." },
     ],
     esperienzeSlugs: ['terme-naturali-islanda'],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Villaggio di Seyðisfjörður tra le montagne innevate di un fiordo dell\'Est islandese',
     immagine: '/images/islanda/seydisfjordur-fiordo.jpg',
   },
@@ -1338,7 +1338,7 @@ export const destinazioniIslanda: Destinazione[] = [
       { nome: "Húsavík", perChi: "Chi vuole servizi e whale watching", testo: "A circa un'ora, con hotel, ristoranti, supermercati e le barche per le balene: la base più comoda se non si campeggia." },
     ],
     gite: [
-      { nome: "Húsavík", distanza: "circa un'ora d'auto", come: "In auto lungo la costa sulla strada 85.", testo: "Il porto del whale watching: uscite di circa tre ore nella baia di Skjálfandi, con tute antivento fornite a bordo." },
+      { nome: "Húsavík", distanza: "circa un'ora d'auto", come: "In auto lungo la costa sulla strada 85.", testo: "Il porto del whale watching: uscite di circa tre ore in barca grande o di un paio d'ore in RIB nella baia di Skjálfandi, con tute antivento fornite a bordo." },
       { nome: "Lago Mývatn", distanza: "circa un'ora e mezza", come: "In auto, passando da Dettifoss o da Húsavík.", testo: "Grjótagjá, il cratere di Hverfjall, le fumarole di Hverir e le lave di Dimmuborgir in poche ore." },
       { nome: "Vesturdalur e Hljóðaklettar", distanza: "circa 15 km", come: "In auto verso sud sulla strada 862.", testo: "Le rocce dell'eco e i crateri lungo il fiume Jökulsá, con sentieri brevi e facili." },
     ],
@@ -1350,7 +1350,7 @@ export const destinazioniIslanda: Destinazione[] = [
       { domanda: "Dove si fa benzina e spesa?", risposta: "Nel nord-est i distributori sono radi: conviene fare il pieno e la spesa a Húsavík, Akureyri o Egilsstaðir prima di arrivare." },
     ],
     esperienzeSlugs: [],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Vista aerea del canyon di Ásbyrgi a forma di ferro di cavallo, Islanda',
     immagine: '/images/islanda/asbyrgi-canyon-aereo.jpg',
   },
@@ -1665,7 +1665,7 @@ export const destinazioniIslanda: Destinazione[] = [
       },
     ],
     esperienzeSlugs: ['whale-watching-husavik', 'zona-geotermale-myvatn'],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Pozza termale fumante nel terreno colorato di zolfo della zona geotermica vicino al lago Mývatn',
     immagine: '/images/islanda/hverir-namafjall-fumarole.jpg',
   },
@@ -1904,7 +1904,7 @@ export const destinazioniIslanda: Destinazione[] = [
       },
     ],
     esperienzeSlugs: [],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Montagna Kirkjufell e la cascata Kirkjufellsfoss, Islanda',
     immagine: '/images/islanda/kirkjufell-kirkjufellsfoss.jpg',
   },
@@ -1923,14 +1923,14 @@ export const destinazioniIslanda: Destinazione[] = [
       'Eventuale sosta in una piscina termale naturale del West Iceland lungo il rientro (per esempio nella zona di Deildartunguhver/Krauma, la sorgente calda più potente d\'Europa)',
       'Giro a piedi del centro città, con eventuale tappa al mercatino di Kolaportið',
     ],
-    doveDormire: 'Il nome dell\'hotel dell\'ultima notte non me lo sono segnato: conviene comunque dormire in centro, per girare tutto a piedi.\n\nAlternative a Reykjavík. Economiche: KEX Hostel, Loft HI Eco Hostel · fascia media: hotel in zona Þingholt, Hlemmur Square · più curate: The Reykjavik EDITION, Canopy by Hilton Reykjavík.',
-    doveMangiare: 'Ultima cena in uno dei ristoranti del centro; il nome del locale non me lo sono segnato.',
+    doveDormire: 'L\'ultima notte del viaggio non l\'abbiamo passata qui ma a Keflavík, vicino all\'aeroporto. Chi vuole dormire a Reykjavík fa bene a scegliere il centro, per girare tutto a piedi.\n\nAlternative a Reykjavík. Economiche: KEX Hostel, Loft HI Eco Hostel · fascia media: hotel in zona Þingholt, Hlemmur Square · più curate: The Reykjavik EDITION, Canopy by Hilton Reykjavík.',
+    doveMangiare: 'L\'ultima cena l\'abbiamo fatta a Keflavík, da Kaffi Duus. In centro a Reykjavík un piatto principale costa spesso 4.000-6.000 ISK.',
     comeArrivare: "Da Grundarfjörður, circa 2h30 di guida (180 km via Borgarnes). Dall'aeroporto di Keflavík (KEF), a circa 50 km, il Flybus arriva al terminal BSÍ in circa 45 minuti, per circa 4.000 ISK, con corse legate agli arrivi; Airport Direct porta al suo terminal o agli hotel per circa 5.000 ISK. Il bus Strætó 55 costa circa 2.400 ISK ma è lento e ha poche corse; il taxi costa 20.000-25.000 ISK e non c'è Uber.",
     comeSpostarsi: 'A piedi in centro.',
     periodoMigliore: 'quello di tutto il giro: l\'estate, se si gira l\'isola in tenda',
     costi: "i costi dell'ultima tappa non li ho annotati. Indicativamente, a persona al giorno: 90-120 € con ostello, spesa al supermercato e piscina comunale; 200-280 € con hotel in centro, una cena al ristorante e un museo; oltre 400 € con hotel di design, terme e uscita in barca. Un piatto principale al ristorante costa spesso 4.000-6.000 ISK.",
     erroriDaEvitare: [],
-    miaEsperienza: 'Dopo sei notti in tenda, l\'ultima notte in un letto vero a Reykjavík è stata quasi surreale: un buon modo per festeggiare la fine del viaggio prima del volo di rientro da Keflavík.',
+    miaEsperienza: 'Nel nostro giro Reykjavík è stata un passaggio: la tenda si riconsegnava a Kópavogur, alle porte della città, e l\'ultima notte, dopo sei in tenda, l\'abbiamo passata in hotel a Keflavík, vicino all\'aeroporto.',
     luoghi: [
       {
         nome: "Hallgrímskirkja",
@@ -2204,7 +2204,7 @@ export const destinazioniIslanda: Destinazione[] = [
       },
     ],
     esperienzeSlugs: [],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Guglia in stile Art Déco della chiesa di Hallgrímskirkja a Reykjavík',
     immagine: '/images/islanda/hallgrimskirkja.jpg',
   },

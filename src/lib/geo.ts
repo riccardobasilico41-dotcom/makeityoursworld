@@ -13,7 +13,7 @@ import { lofotenEstate2025Meta } from '@/content/viaggi-dati/lofoten-estate-2025
 import { islanda } from '@/content/paesi/islanda'
 import { destinazioniIslanda } from '@/content/destinazioni/islanda'
 import { esperienzeIslanda } from '@/content/esperienze/islanda'
-import { islanda2024Meta } from '@/content/viaggi-dati/islanda-2024'
+import { islanda2023Meta } from '@/content/viaggi-dati/islanda-2023'
 import { svezia } from '@/content/paesi/svezia'
 import { destinazioniSvezia } from '@/content/destinazioni/svezia'
 import { esperienzeSvezia } from '@/content/esperienze/svezia'
@@ -271,7 +271,7 @@ const ESPERIENZE: Esperienza[] = [...esperienzeMessico, ...esperienzeNorvegia, .
 const TRIP_META: TripMeta[] = [
   messicoBeachLifeMeta,
   lofotenEstate2025Meta,
-  islanda2024Meta,
+  islanda2023Meta,
   lapponiaSvedeseAbiskoMeta,
   tromsoMeta,
   giordania360Meta,

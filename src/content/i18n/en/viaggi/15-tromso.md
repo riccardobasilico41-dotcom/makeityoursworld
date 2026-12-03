@@ -1,7 +1,7 @@
 # Tromsø: The Arctic Capital, Between Northern Lights, Huskies and Sami Culture
 
 **Stato bozza:** 🟡 in progress
-**Periodo del viaggio:** winter
+**Periodo del viaggio:** January 2026
 **Durata:** 5 days
 **Compagni di viaggio:** with friends
 **Categoria:** Europa · Norvegia · Tromsø · aurora boreale · inverno

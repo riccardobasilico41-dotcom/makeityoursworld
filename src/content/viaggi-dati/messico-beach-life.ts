@@ -24,7 +24,7 @@ export const messicoBeachLifeMeta: TripMeta = {
   criticita: [
     'Ritmo molto denso su alcune giornate (in particolare Giorno 5 e Giorno 6): poco margine per imprevisti',
     'Bacalar vista solo in giornata: meriterebbe una notte in più',
-    'Diversi hotel del secondo tratto del viaggio (Mahahual, Tulum, Playa del Carmen, Holbox) non hanno ancora un nome confermato nella bozza',
+    'Lo squalo balena a Holbox c\'è solo da metà maggio a metà settembre: fuori stagione il Giorno 11 va cambiato',
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
@@ -114,8 +114,8 @@ export const messicoBeachLifeMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 6 — Campeche → Mahahual',
       tratta: 'Campeche → Balam Ku → cenote Miguel Colorado → Mahahual',
-      pernottamento: '',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Eco cabañas a Mahahual',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       destinazioneSlug: 'mahahual',
       immagine: '/images/viaggi/messico-beach-life/giorno-6-mahahual-costa.jpg',
@@ -124,8 +124,8 @@ export const messicoBeachLifeMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 7 — Mahahual: Bacalar, snorkeling e Temazcal',
       tratta: 'Mahahual (tour in giornata a Bacalar)',
-      pernottamento: '',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Eco cabañas a Mahahual',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       destinazioneSlug: 'mahahual',
       immagine: '/images/viaggi/messico-beach-life/giorno-7-bacalar-laguna.jpg',
@@ -134,8 +134,8 @@ export const messicoBeachLifeMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 8 — Tulum: giornata chill',
       tratta: 'Mahahual → Tulum',
-      pernottamento: '',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Una villa a Tulum',
+      statoPernottamento: 'provato',
       intensita: 'leggero',
       costiNoti: 'Caleta Tankah 300 MXN/persona',
       destinazioneSlug: 'tulum',
@@ -145,8 +145,8 @@ export const messicoBeachLifeMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 9 — Tulum e Playa del Carmen',
       tratta: 'Tulum (mattina) → serata a Playa del Carmen',
-      pernottamento: '',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Una villa a Tulum',
+      statoPernottamento: 'provato',
       intensita: 'medio',
       destinazioneSlug: 'tulum',
       immagine: '/images/viaggi/messico-beach-life/giorno-9-playa-del-carmen.jpg',
@@ -155,8 +155,8 @@ export const messicoBeachLifeMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 10 — Verso Holbox: 3 Islas e bioluminescenza',
       tratta: 'Tulum/Playa del Carmen → Chiquilà → Holbox',
-      pernottamento: '',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Naj Casa Holbox',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       destinazioneSlug: 'holbox',
       immagine: '/images/messico/holbox-riva-riccardo.jpg',
@@ -165,8 +165,8 @@ export const messicoBeachLifeMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 11 — Holbox: squalo balena',
       tratta: 'Holbox (escursione in giornata)',
-      pernottamento: '',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Naj Casa Holbox',
+      statoPernottamento: 'provato',
       intensita: 'medio',
       destinazioneSlug: 'holbox',
       immagine: '/images/messico/squalo-balena-nuoto-riccardo.jpg',

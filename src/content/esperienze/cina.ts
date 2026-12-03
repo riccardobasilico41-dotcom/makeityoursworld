@@ -26,11 +26,11 @@ export const esperienzeCina: Esperienza[] = [
     perChiEAdatta:
       'Serve un minimo di allenamento: non è un trekking tecnico ma è un saliscendi continuo di gradini, per tre o quattro ore. Chi ha problemi di ginocchia soffre più in discesa che in salita.',
     miaEsperienza:
-      'La differenza con gli altri tratti l\'ho sentita dopo mezz\'ora di cammino, quando mi sono voltato indietro e non c\'era nessuno. Jinshanling è restaurato solo in parte, e nei tratti originali cambia tutto: i gradini hanno altezze diverse, alcuni sono sbriciolati, l\'erba cresce tra le pietre, e la Muraglia sale e scende seguendo il crinale invece di essere spianata per i visitatori. È anche molto più faticosa di quanto lascino immaginare le fotografie: è una salita continua con il sole addosso, altro che passeggiata panoramica. Dalle torri in cima però si vede la cinta che continua per chilometri in entrambe le direzioni, ed è l\'immagine per cui si viene fin qui.',
-    giudizio: 'imperdibile',
+      'In questo viaggio a Jinshanling non ci sono stato: il tratto che ho fatto è Simatai, dormendo alla Gubei Water Town, con il transfer organizzato dall\'hotel di Pechino (si può prendere anche un\'auto con DiDi). Questa scheda resta come alternativa per chi ha una giornata intera e vuole camminare su un tratto poco restaurato: le informazioni pratiche vengono da fonti pubbliche, non da una visita mia.',
+    giudizio: 'da-verificare',
     alternative: [
       'Mutianyu, restaurato ma bello, con seggiovia e slittino: la scelta giusta con mezza giornata o con compagnia mista',
-      'Gubei Water Town e Simatai, l\'unico tratto visitabile di notte, illuminato',
+      'Gubei Water Town e Simatai, l\'unico tratto visitabile di notte, illuminato: è quello che ho fatto io, con una notte nel borgo',
       'Badaling, il più comodo e il più affollato, da usare solo come ultima risorsa',
     ],
     tripSlugs: ['cina-classica'],

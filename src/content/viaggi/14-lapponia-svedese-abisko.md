@@ -1,7 +1,7 @@
 # Lapponia svedese: Capodanno sotto l'aurora tra Kiruna e Abisko
 
 **Stato bozza:** 🟡 in lavorazione (itinerario, prezzi, pernottamenti e aneddoti pronti — la chiusura è una bozza da rileggere; mancano ancora le foto)
-**Periodo del viaggio:** 30 dicembre - 5 gennaio (Capodanno; anno esatto da confermare)
+**Periodo del viaggio:** dal 30 dicembre 2025 al 5 gennaio 2026 (Capodanno)
 **Durata:** 7 giorni
 **Compagni di viaggio:** il mio giro, poi riproposto praticamente identico al mio amico Andrea, che lo ha rifatto in un secondo momento
 **Categoria:** Europa · Svezia · Lapponia · aurora boreale · inverno estremo
@@ -12,7 +12,7 @@
 Volevo il Capodanno più diverso possibile da quelli passati fino ad allora: niente cenone, niente città affollate, solo buio, freddo vero e la possibilità concreta di vedere l'aurora boreale. La Lapponia svedese, tra Kiruna e Abisko, garantisce esattamente questo, al prezzo di un Capodanno decisamente più caro del solito, cosa che ho capito bene solo dopo, quando ho iniziato a informarmi su quanto sarebbe costato farlo in un periodo diverso.
 
 ## Scheda pratica
-- **Quando andare:** io sono partito a Capodanno (30 dicembre - 5 gennaio), il periodo peggiore per i prezzi. L'alternativa è nei consigli pratici più sotto.
+- **Quando andare:** io sono partito a Capodanno (dal 30 dicembre 2025 al 5 gennaio 2026), il periodo peggiore per i prezzi. L'alternativa è nei consigli pratici più sotto.
 - **Documenti/visto:** nessuno, la Svezia è in area Schengen.
 - **Budget indicativo:** circa 1.500 € a testa per un budget base, 1.800 € per un livello più comodo, con voli, alloggi, trasporti interni, escursioni e pasti inclusi. Sono le cifre del preventivo dell'agenzia, non ancora confrontate con la spesa reale sul posto.
 - **Come mi sono mosso:** volo Milano-Stoccolma, volo interno Stoccolma-Kiruna, treno panoramico Kiruna-Abisko e ritorno, stesso volo interno e internazionale al rientro.
@@ -30,7 +30,7 @@ Il Royal Viking è accanto alla stazione centrale di Stoccolma, quindi dall'aero
 **In pratica:** Arlanda Express Arlanda-Stoccolma centrale circa 20 minuti, biglietto online o con la carta contactless ai tornelli · in Svezia si paga quasi ovunque con la carta, i contanti servono poco · abbigliamento da neve già nel bagaglio a mano, all'arrivo a Kiruna serve subito.
 
 ### Giorno 2 — Stoccolma → Kiruna (Capodanno)
-La mattina sono volato a Kiruna. Nel pomeriggio ho fatto il primo giro della città: la celebre **chiesa di legno rossa** e il centro, che nei prossimi anni verrà smontato e ricostruito a poco a poco qualche chilometro più in là per l'espansione della miniera di ferro LKAB. È una delle cose più curiose di Kiruna: una città che si sposta pezzo per pezzo. Ho passato il Capodanno in città, al pub, con il freddo che si è fatto sentire da subito. Ho dormito allo **STF Malmfältens Folkhögskola**.
+La mattina sono volato a Kiruna. Nel pomeriggio ho fatto il primo giro della città: la celebre **chiesa di legno rossa** e il centro, che nei prossimi anni verrà smontato e ricostruito a poco a poco qualche chilometro più in là per l'espansione della miniera di ferro LKAB. È una delle cose più curiose di Kiruna: una città che si sposta pezzo per pezzo. Ho passato il Capodanno in città, in un pub famoso del centro: mi sembra si chiamasse Bishops Arms. Il freddo si è fatto sentire da subito. Ho dormito allo **STF Malmfältens Folkhögskola**.
 
 Chi ci va oggi trova la chiesa in un altro posto: nell'agosto 2025 è stata spostata intera, su carrelli, di circa cinque chilometri verso est, tra il cimitero e il nuovo centro. Il trasloco del resto della città andrà avanti ancora per anni, e il giro a piedi tra il vecchio e il nuovo centro racconta bene come funziona. Dall'aeroporto al centro c'è un bus legato agli arrivi dei voli, in circa venti minuti, oppure il taxi. *Intorno a Capodanno a Kiruna il sole non sorge: per qualche settimana c'è solo una luce azzurra di poche ore a metà giornata, e il giro in città va fatto in quella finestra.*
 
@@ -43,12 +43,12 @@ La prima sera l'ho dedicata proprio a questo, ed è stato wow: un'esperienza dif
 
 **In pratica:** treno Kiruna-Abisko con SJ, circa un'ora e un quarto, biglietti su sj.se · Night Visit della Aurora Sky Station 2026-27 da fine ottobre a fine marzo, prezzo sul sito STF · in quota il vento rende il freddo più duro: strati, sottocasco, guanti doppi.
 
-### Giorno 4 — Abisko: motoslitta e husky sotto l'aurora
-Giornata piena, con le due attività più adrenaliniche del viaggio. Tra mattina e pomeriggio c'è la **motoslitta sul lago ghiacciato** del parco nazionale. Nella versione guidata si sta in una slitta trainata da una motoslitta condotta da una guida (circa 2 ore, 100-110 € a persona); nel self-drive si guida il proprio mezzo dietro la guida in testa al gruppo (mezza giornata, 150-250 €). Per il self-drive serve la patente di guida. Gli operatori forniscono tuta, stivali, guanti e casco: sotto si mettono gli strati termici, perché sul lago aperto il vento è forte e la sensazione di freddo si moltiplica con la velocità.
+### Giorno 4 — Abisko: motoslitta e aurora
+Giornata piena, con l'attività più adrenalinica del viaggio: la **motoslitta sul lago ghiacciato** del parco nazionale. Nella versione guidata si sta in una slitta trainata da una motoslitta condotta da una guida (circa 2 ore, 100-110 € a persona); nel self-drive si guida il proprio mezzo dietro la guida in testa al gruppo (mezza giornata, 150-250 €). Per il self-drive serve la patente di guida. Gli operatori forniscono tuta, stivali, guanti e casco: sotto si mettono gli strati termici, perché sul lago aperto il vento è forte e la sensazione di freddo si moltiplica con la velocità.
 
-La sera ho fatto **husky sledding con caccia all'aurora**, con ritiro direttamente allo STF Abisko Turiststation (conviene arrivare 45 minuti prima della partenza). Sono un'oretta o due di guida vera e propria, nel silenzio assoluto e nel respiro dei cani, con il cielo che, tempo permettendo, si accende sopra la testa. Questa versione serale costa 240 € a persona. Ho dormito ancora allo STF Abisko Turiststation. *L'aurora non è garantita: si controllano le previsioni e il cielo, e chi ha più sere a disposizione mette le uscite più care nella sera con il meteo migliore.*
+Niente husky: ad Abisko abbiamo scelto la motoslitta. Chi li vuole provare trova la **slitta trainata dagli husky con caccia all'aurora**, con ritiro allo STF Abisko Turiststation (conviene arrivare 45 minuti prima): un'oretta o due di guida vera e propria, circa 240 € a persona nella versione serale. Quella sera l'aurora si è fatta vedere, anche se non a lungo. Ho dormito ancora allo STF Abisko Turiststation. *L'aurora non è garantita: si controllano le previsioni e il cielo, e chi ha più sere a disposizione mette le uscite più care nella sera con il meteo migliore.*
 
-**In pratica:** motoslitta e husky da prenotare prima di partire, a Capodanno i posti finiscono · patente necessaria per il self-drive · batterie del telefono e della macchina fotografica al caldo in tasca, con il freddo si scaricano in pochi minuti.
+**In pratica:** motoslitta (ed eventuali husky) da prenotare prima di partire, a Capodanno i posti finiscono · patente necessaria per il self-drive · batterie del telefono e della macchina fotografica al caldo in tasca, con il freddo si scaricano in pochi minuti.
 
 ### Giorno 5 — Abisko → Kiruna
 In giornata ho preso il treno di ritorno verso Kiruna. Ho dormito all'**Elite Hotel Frost - Hotel & Spa**, un netto cambio di passo rispetto alle notti più essenziali della stazione di montagna: sauna e relax dopo due giorni intensi nel freddo.
@@ -73,8 +73,8 @@ La mattina libera si usa per un museo o per l'ultima passeggiata: il Vasa, il mu
 
 ## Cosa vedere / cosa fare
 - **Aurora Sky Station:** seggiovia sul monte Nuolja (15-20 min, aperta fino all'1:00) e cena in quota, nel punto con le migliori probabilità di aurora di tutta la regione. Solo seggiovia 35-40 €, pacchetto con pernottamento e cena circa 270-310 € (solo il venerdì).
-- **Motoslitta sul lago ghiacciato:** l'attività più adrenalinica del soggiorno ad Abisko. Versione guidata (in slitta trainata, 2 ore) 100-110 €; self-drive (mezza giornata, richiede la patente) 150-250 €.
-- **Husky sledding con caccia all'aurora:** la sera più bella del viaggio, tra i cani e il cielo. Versione serale con caccia all'aurora 240 €; versioni diurne più brevi ("panorama husky hike") da 70 €.
+- **Motoslitta sul lago ghiacciato:** l'attività più adrenalinica del soggiorno ad Abisko, quella che abbiamo fatto noi. Versione guidata (in slitta trainata, 2 ore) 100-110 €; self-drive (mezza giornata, richiede la patente) 150-250 €.
+- **Husky sledding con caccia all'aurora** (non fatto in questo viaggio, l'alternativa alla motoslitta): la slitta trainata dai cani, di sera, con il cielo da guardare. Versione serale con caccia all'aurora 240 €; versioni diurne più brevi ("panorama husky hike") da 70 €.
 - **Chiesa di legno di Kiruna** e il centro città, che nei prossimi anni cambierà volto per la ricollocazione dovuta alla miniera. Si visitano gratis; l'interno della chiesa è chiuso fino alla riapertura prevista nel 2027.
 - **Visita guidata alla miniera LKAB** (non fatta in questo viaggio): 3 ore, fino a 540 m sottoterra nel più grande giacimento di ferro sotterraneo al mondo, circa 590 SEK (52 €) a persona. È aperta solo alcuni giorni della settimana (mar/gio/ven/sab) e la prenotazione online è obbligatoria.
 - **Da valutare per un prossimo viaggio (non fatto questa volta):** l'ICEHOTEL di Jukkasjärvi, a una ventina di minuti da Kiruna, l'hotel di ghiaccio più famoso al mondo, ricostruito ogni inverno. Ingresso giornaliero 325 SEK (circa 29 €, fino a dicembre 2026), pernottamento in camera di ghiaccio da 3.995 SEK (350 € circa) a notte per 2 persone, suite d'artista da 4.995 SEK (440 € circa); chi dorme lì ha accesso gratuito e illimitato alla struttura per tutto il soggiorno.
@@ -87,7 +87,7 @@ La mattina libera si usa per un museo o per l'ultima passeggiata: il Vasa, il mu
 | Trasporti interni (treno panoramico + transfer aeroportuale) | 80 € |
 | Aurora Sky Station (solo seggiovia) | 35-40 € |
 | Motoslitta guidata (2h) | 100-110 € |
-| Husky sledding serale con caccia all'aurora | 240 € |
+| Husky sledding serale con caccia all'aurora (alternativa, non fatto) | 240 € |
 | Pasti (colazioni + pranzi/cene) | 10-15 €/giorno + 30-50 €/pasto |
 | **Totale indicativo** | **1.500-1.800 €** |
 
@@ -111,16 +111,18 @@ Per i pasti il budget indicativo era di 10-15 € al giorno per le colazioni (sp
 - Vestirsi a strati pesanti sembra ovvio, ma lo ripetiamo: le temperature restano ben sotto lo zero per tutta la settimana.
 
 ## Chiusura personale
-Volevo un Capodanno diverso da tutti gli altri, e l'ho avuto: al pub di Kiruna, con il freddo che si è fatto sentire da subito, e poi giorni fino a -25/-26 °C. È un freddo secco: se ti copri bene non ti entra nelle ossa, il naso però è un'altra storia.
+Volevo un Capodanno diverso da tutti gli altri, e l'ho avuto: in un pub famoso di Kiruna, con il freddo che si è fatto sentire da subito, e poi giorni fino a -25/-26 °C. È un freddo secco: se ti copri bene non ti entra nelle ossa, il naso però è un'altra storia.
 
-La prima sera all'Aurora Sky Station è stata wow, difficile da spiegare a parole. Il Capodanno si paga caro: io l'ho fatto perché volevo proprio quello, ma se l'obiettivo è solo l'aurora conviene saperlo prima.
+La prima sera all'Aurora Sky Station è stata wow, difficile da spiegare a parole. Il giorno dopo la motoslitta sul lago ghiacciato, e la sera l'aurora si è fatta vedere, anche se non a lungo. Il Capodanno si paga caro: io l'ho fatto perché volevo proprio quello, ma se l'obiettivo è solo l'aurora conviene saperlo prima.
 
 ## Materiale grezzo (appunti, non ancora editato)
-Contenuto ricostruito da 4 documenti dell'agenzia "Mama Family Travel Partner" (preventivo Lapponia Svedese, piano hotel, piano voli, presentazione comparativa Capodanno con Tromsø e Reykjavík) preparati originariamente per un preventivo. L'itinerario giorno per giorno è stato ricostruito incrociando il piano voli/hotel (date e strutture esatte) con il riepilogo delle attività della presentazione comparativa (Aurora Sky Station, motoslitta, husky). I prezzi e i dettagli operativi di ogni attività (durate, formule guidata/self-drive, orari, come si prenota) sono stati integrati con ricerca sui siti ufficiali degli operatori e della Swedish Tourist Association, per rendere la pagina utile a chi vuole organizzare lo stesso viaggio — vanno comunque sempre riverificati prima di prenotare. Da confermare/completare: anno esatto del viaggio, ristoranti specifici, aneddoti, foto.
+Contenuto ricostruito da 4 documenti dell'agenzia "Mama Family Travel Partner" (preventivo Lapponia Svedese, piano hotel, piano voli, presentazione comparativa Capodanno con Tromsø e Reykjavík) preparati originariamente per un preventivo. L'itinerario giorno per giorno è stato ricostruito incrociando il piano voli/hotel (date e strutture esatte) con il riepilogo delle attività della presentazione comparativa (Aurora Sky Station, motoslitta, husky). I prezzi e i dettagli operativi di ogni attività (durate, formule guidata/self-drive, orari, come si prenota) sono stati integrati con ricerca sui siti ufficiali degli operatori e della Swedish Tourist Association, per rendere la pagina utile a chi vuole organizzare lo stesso viaggio — vanno comunque sempre riverificati prima di prenotare. Da completare: ristoranti specifici, aneddoti, foto.
 
 **Note di redazione (revisione 22/10/2026):** tolti dal testo pubblico i promemoria «da completare/da confermare» (nomi di hotel e locali): vanno nel Quaderno dei ricordi.
 
 **Note di redazione (10/11/2026):** aggiunti i ricordi dell'autore: Capodanno al pub (Giorno 2), Aurora Sky Station «wow, difficile da spiegare a parole» (Giorno 3), freddo secco fino a -25/-26 °C e il naso (Scheda pratica, Clima).
+
+**Note di redazione (3/12/2026):** risposte di Rick. Viaggio dal 30 dicembre 2025 al 5 gennaio 2026. Niente husky: ad Abisko hanno fatto la motoslitta (Giorno 4 rititolato «Abisko: motoslitta e aurora», allineati viaggi-dati e crediti foto); l'aurora vista la sera del Giorno 4 resta. Il pub di Capodanno: Rick ricorda «King's qualcosa»; il pub più noto di Kiruna è il Bishops Arms, scritto con cautela («mi sembra»).
 
 ## Foto/media
 - [ ] foto dell'Aurora Sky Station e della cena in quota

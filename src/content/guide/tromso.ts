@@ -16,7 +16,7 @@ import {
 
 /**
  * Guida PDF «Tromsø: la capitale artica». Il racconto viene da
- * src/content/viaggi/15-tromso.md: viaggio fatto da Rick in inverno, di cui
+ * src/content/viaggi/15-tromso.md: viaggio fatto da Rick a gennaio 2026, di cui
  * restano pochi ricordi diretti. La prima persona è solo per quelli
  * confermati (le due uscite per l'aurora, il giudizio sulla slitta con i
  * cani, le attività fatte); il resto è scritto in forma impersonale.
@@ -37,7 +37,7 @@ export const guidaTromso: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'A Tromsø sono andato d\'inverno, con amici, per cinque giorni con un\'unica base in centro. Di quel viaggio mi restano più flash che un diario: il freddo pungente appena scesi dall\'aereo, il buio della notte polare interrotto dalle luci della città, l\'aurora vista muoversi nel cielo per la prima volta.',
+    'A Tromsø sono andato a gennaio 2026, con amici, per cinque giorni con un\'unica base in centro. Di quel viaggio mi restano più flash che un diario: il freddo pungente appena scesi dall\'aereo, il buio della notte polare interrotto dalle luci della città, l\'aurora vista muoversi nel cielo per la prima volta.',
     'Le attività però le ricordo bene: caccia all\'aurora, slitta con gli husky, mezza giornata con le renne e una guida sami. Qui ci sono prezzi, orari e indirizzi per organizzarle, più la città da vedere tra un\'uscita e l\'altra.',
     'Ho ricontrollato tutto a dicembre 2026. Le escursioni cambiano prezzo durante la stagione: le cifre sono «a partire da», guarda sempre il sito dell\'operatore.',
   ],

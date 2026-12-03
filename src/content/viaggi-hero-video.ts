@@ -27,7 +27,7 @@ export const heroVideoViaggi: Record<string, HeroVideo> = {
     src: '/videos/trips/lofoten-estate-2025.mp4',
     poster: '/videos/trips/lofoten-estate-2025-poster.jpg',
   },
-  'islanda-2024': {
+  'islanda-2023': {
     src: '/videos/trips/islanda-2024.mp4',
     poster: '/videos/trips/islanda-2024-poster.jpg',
   },

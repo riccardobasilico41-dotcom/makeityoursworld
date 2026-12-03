@@ -5,14 +5,16 @@ import { numeriSpagnolo } from './messico-beach-life'
  * Guida PDF «Costa Rica in due settimane». Il racconto viene da
  * src/content/viaggi/12-costa-rica-itinerario.md (diario di Rick, giorni 1-13,
  * note dell'autore del 5/11/2026) e da src/content/viaggi-dati/costa-rica-360.ts.
- * Pacuaré, tartarughe e birdwatching non sono confermati: sono scritti in forma
- * impersonale. I numeri di telefono di guide e fornitori presenti nel diario
- * non sono riportati.
+ * Viaggio di novembre 2024 (dal 16 al 28 circa). Confermati dall'autore il
+ * 3/12/2026: rafting sul Pacuaré («bellissimo»), kayak all'alba a Tortuguero
+ * («bellissimo»), Corcovado partendo da Bahía Drake (Giorno 11); tartarughe e
+ * balene non viste, perché fuori stagione. Il birdwatching resta impersonale.
+ * I numeri di telefono di guide e fornitori presenti nel diario non sono riportati.
  *
- * Finale a bivio (decisione dell'autore, 3/12/2026): opzione A, si prosegue a
- * Panamá (Paso Canoas dal Pacifico, oppure Sixaola-Bocas del Toro dal Caribe,
- * il passaggio fatto da Rick); opzione B, si rientra a San José come nei giorni
- * 12-13. Qui i giorni seguono l'opzione B; l'opzione A sta in «Varianti».
+ * Finale a bivio: opzione A, si prosegue a Panamá (Paso Canoas dal Pacifico,
+ * oppure Sixaola-Bocas del Toro dal Caribe, o in aereo da San José); opzione B,
+ * si rientra a San José come nei giorni 12-13. Rick è rientrato a San José; i
+ * suoi amici sono andati a Panamá, alcuni via terra e uno in aereo.
  *
  * Fonte principale per ingresso, salute, sicurezza e ambasciata: Viaggiare
  * Sicuri, scheda Costa Rica (revisione generale 22/9/2026, in vigore il
@@ -38,6 +40,8 @@ export const fontiCostaRica: FonteGuida[] = [
   { id: 'cambio-crc', titolo: 'ValutaFX, cambio USD/CRC (1/12/2026)', url: 'https://www.valutafx.com/history/usd-crc-2026-12-01' },
   { id: 'osm', titolo: 'OpenStreetMap (coordinate)', url: 'https://www.openstreetmap.org' },
   { id: 'osrm', titolo: 'OSRM su dati OpenStreetMap (distanze e tempi, traffico libero)', url: 'https://router.project-osrm.org' },
+  { id: 'balene-uvita', titolo: 'Rough Guides, whale watching a Uvita (stagioni delle megattere)', url: 'https://www.roughguides.com/costa-rica/uvita-whale-watching/' },
+  { id: 'corcovado-drake', titolo: 'Capture the Atlas, Corcovado da Bahía Drake (barche, stazioni, guida)', url: 'https://capturetheatlas.com/corcovado-costa-rica/' },
 ]
 
 export const cambioCostaRica =
@@ -152,7 +156,7 @@ export const guidaCostaRicaItinerario: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    "Il Costa Rica l'ho attraversato con un gruppetto di amici, arrivati a San José ognuno con il suo volo, e un van con autista per quasi tutti i trasferimenti, più le barche per Tortuguero. Tredici giorni da una costa all'altra, a metà-fine novembre: è il viaggio più denso tra quelli che racconto.",
+    "Il Costa Rica l'ho attraversato con un gruppetto di amici, arrivati a San José ognuno con il suo volo, e un van con autista per quasi tutti i trasferimenti, più le barche per Tortuguero. Tredici giorni da una costa all'altra, a metà-fine novembre 2024: è il viaggio più denso tra quelli che racconto.",
     "Il Paese è bellissimo, con natura, surf e animali ovunque. Le attività però costano care e si pagano quasi sempre in dollari. In questa guida trovi le tratte con chilometri e tempi, i parchi con le regole d'ingresso, i costi annotati, la tassa d'uscita via terra, ospedali e ambasciata, e un frasario.",
     "Ho ricontrollato i dati a dicembre 2026. Le tariffe dei parchi SINAC e i prezzi delle attività cambiano spesso: prima di partire guarda la fonte. Nel diario ci sono i telefoni di guide e fornitori locali: qui non li riporto, si trovano chiedendo in loco o all'hotel.",
   ],
@@ -177,6 +181,7 @@ export const guidaCostaRicaItinerario: Guida = {
     { nome: 'Tárcoles', gps: [9.80087, -84.60611], giorno: 'G9', etichetta: 'sinistra' },
     { nome: 'Manuel Antonio', gps: [9.39898, -84.1596], giorno: 'G12', etichetta: 'sinistra' },
     { nome: 'Uvita', gps: [9.164, -83.743], giorno: 'G9-11', etichetta: 'destra' },
+    { nome: 'Bahía Drake', gps: [8.6946, -83.6683], giorno: 'G11', etichetta: 'sotto' },
     { nome: 'Sixaola', gps: [9.5579, -82.66978], giorno: 'variante', etichetta: 'sotto' },
   ],
   giorni: [
@@ -230,7 +235,7 @@ export const guidaCostaRicaItinerario: Guida = {
         { nome: 'Beach Break, Tasty Waves, Hot Rocks, Selina', cosa: 'Alternative per cena e serata citate nel viaggio', stato: 'non-provato', fonti: [] },
       ],
       dormire: 'Escape Caribeño, Puerto Viejo, bungalow fronte spiaggia con piscina, fascia medio-alta, due notti. Alternative citate nel viaggio: Cabinas Guaraná e Rocking J\'s (economici), Coco Loco Lodge (fascia media), Le Cameleon Boutique Hotel e Cariblue Beach & Jungle Resort (fascia alta).',
-      nota: 'Di notte a Puerto Viejo in compagnia. Chi vuole il rafting sul Pacuaré (circa 112 $, giornata intera, da organizzare una settimana prima) può farlo lungo il tragitto da San José: nel viaggio il rafting si è fatto più avanti, sul Sarapiquí.',
+      nota: 'Di notte a Puerto Viejo in compagnia. Chi vuole il rafting sul Pacuaré (circa 112 $, giornata intera, da organizzare una settimana prima) può farlo lungo il tragitto da San José. Noi l\'abbiamo fatto, ed è stato bellissimo. Il Sarapiquí, più avanti, è più regolare.',
       costiNoti: ['Tour di Cahuita con guida 50 $ in contanti', 'Bici circa 6 $', 'Tuk tuk circa 4 $ a persona'],
     },
     {
@@ -247,7 +252,7 @@ export const guidaCostaRicaItinerario: Guida = {
         { nome: 'Canali di Tortuguero', gps: [10.4232, -83.4967], nota: 'Il trasferimento in barca è già un\'escursione: tieni la macchina fotografica a portata di mano.', fonti: ['osm'] },
         { nome: 'Parque Nacional Tortuguero', orari: '6:00-16:00 (ICT, settore Cuatro Esquinas)', biglietto: 'Circa 15 $; biglietti online sul portale SINAC', web: 'serviciosenlinea.sinac.go.cr', nota: 'I settori Canales e Cerro Tortuguero si comprano online.', fonti: ['sinac', 'ict-parchi'] },
         { nome: 'Cerro Tortuguero', gps: [10.5851, -83.5278], biglietto: 'Nel diario 6 $ di barca più 3 $ d\'ingresso', nota: 'Salita breve nella giungla fino a una collina panoramica, in autonomia.', fonti: ['osm'] },
-        { nome: 'Nidificazione delle tartarughe', nota: 'Di solito tra luglio e ottobre: a novembre è da chiedere in loco. Uscita serale con guida certificata (nel diario circa 40 $), vestiti scuri, niente flash né torce bianche.', fonti: [] },
+        { nome: 'Nidificazione delle tartarughe', nota: 'Di solito tra luglio e ottobre. Noi a fine novembre non le abbiamo viste: non era la stagione della nidificazione. Uscita serale con guida certificata (nel diario circa 40 $), vestiti scuri, niente flash né torce bianche.', fonti: [] },
       ],
       mangiare: [
         { nome: 'Cena in hotel', cosa: 'Inclusa', stato: 'usato', fonti: [] },
@@ -262,7 +267,7 @@ export const guidaCostaRicaItinerario: Guida = {
       titolo: 'Kayak all\'alba, poi Sarapiquí e il rafting',
       paginaSito: '/destinazioni/costa-rica/sarapiqui',
       racconto:
-        "Sveglia prima dell'alba per due ore di kayak tra i canali, incluso, nel momento migliore per gli animali, e rientro per la colazione. In tarda mattinata un'ora e mezza di barca e due ore e mezza di van fino all'Epic Adventure Lodge, in mezzo alla foresta. La sera la cooking class, inclusa: le empanadas diventano la cena. Il giorno dopo il rafting sul Sarapiquí, già pagato, con soste per acqua e frutta fino a mezzogiorno: un fiume regolare, adatto anche a chi non l'ha mai fatto. Nel pomeriggio, tempo permettendo, le cascate di Bajos del Toro.",
+        "Sveglia prima dell'alba per due ore di kayak tra i canali, incluso, nel momento migliore per gli animali: è stato bellissimo. Rientro per la colazione. In tarda mattinata un'ora e mezza di barca e due ore e mezza di van fino all'Epic Adventure Lodge, in mezzo alla foresta. La sera la cooking class, inclusa: le empanadas diventano la cena. Il giorno dopo il rafting sul Sarapiquí, già pagato, con soste per acqua e frutta fino a mezzogiorno: un fiume regolare, adatto anche a chi non l'ha mai fatto. Nel pomeriggio, tempo permettendo, le cascate di Bajos del Toro.",
       tratte: [
         { da: 'Tortuguero', a: 'imbarcadero sulla terraferma', km: 25, minuti: 90, mezzo: 'barca', nelMioViaggio: 'un\'ora e mezza' },
         { da: 'Imbarcadero (zona La Pavona)', a: 'Epic Adventure Lodge, Sarapiquí', km: 110, minuti: 143, nelMioViaggio: 'due ore e mezza' },
@@ -356,17 +361,16 @@ export const guidaCostaRicaItinerario: Guida = {
     },
     {
       numero: 10,
-      fino: 11,
-      titolo: 'Uvita: balene, cavalli e surf',
+      titolo: 'Uvita: balene, surf e cavalli',
       paginaSito: '/destinazioni/costa-rica/uvita',
       racconto:
-        "Il giorno del whale watching, con Uvita Ballena Jorobada: tre ore e mezza, quattro, 70 $ con acqua e frutta. Novembre non è il mese migliore per le balene. Il pomeriggio in spiaggia, verso la Cola de la Ballena, il banco di sabbia a forma di coda che si vede con la bassa marea. Il giorno dopo al ritmo di ciascuno: io ho fatto il giro a cavallo al tramonto con il Rancho La Merced, due ore, circa 52 $. Sono caduto, perché non sono un cavallerizzo esperto, ma è bellissimo; gli animali sono trattati bene e sono docili. Super consigliato. E il surf, con Ariel, un istruttore locale.",
+        "Il giorno del whale watching, con Uvita Ballena Jorobada: tre ore e mezza, quattro, 70 $ con acqua e frutta. Le balene non le abbiamo viste: a fine novembre non era il periodo. Il pomeriggio al ritmo di ciascuno: io ho fatto surf con Ariel, un istruttore locale, e il giro a cavallo al tramonto con il Rancho La Merced, due ore, circa 52 $. Sono caduto, perché non sono un cavallerizzo esperto, ma è bellissimo; gli animali sono trattati bene e sono docili. Super consigliato. In alternativa lo yoga al tramonto, o la spiaggia fino alla Cola de la Ballena, il banco di sabbia a forma di coda che si vede con la bassa marea.",
       tratte: [
         { da: 'Uvita', a: 'Parque Nacional Marino Ballena', km: 2, minuti: 5 },
         { da: 'Uvita', a: 'Rancho La Merced', km: 5, minuti: 6 },
       ],
       luoghi: [
-        { nome: 'Whale watching, Uvita Ballena Jorobada', biglietto: 'Nel diario 70 $ con acqua e frutta', nota: 'Uscite al mattino, con il mare più calmo. Stagioni migliori gennaio-marzo e luglio-ottobre; novembre-dicembre e maggio-giugno danno meno incontri. Evita gli operatori improvvisati e chiedi sempre dell\'assicurazione.', fonti: [] },
+        { nome: 'Whale watching, Uvita Ballena Jorobada', biglietto: 'Nel diario 70 $ con acqua e frutta', nota: 'Uscite al mattino, con il mare più calmo. Le megattere passano da luglio a ottobre (picco ad agosto e settembre) e da dicembre a marzo (picco a gennaio e febbraio): a novembre è fuori stagione. Evita gli operatori improvvisati e chiedi sempre dell\'assicurazione.', fonti: ['balene-uvita'] },
         { nome: 'Parque Nacional Marino Ballena e Cola de la Ballena', orari: '7:00-16:00 (ICT)', biglietto: 'Circa 6 $ per settore (ICT, dato non datato)', gps: [9.14689, -83.76133], nota: 'Con la bassa marea si cammina fino alla punta della coda. Bahía Ballena è una delle poche spiagge con bagnini; è anche tra le zone segnalate per i furti.', fonti: ['ict-parchi', 'vs-cri', 'osm'] },
         { nome: 'Rancho La Merced', gps: [9.18241, -83.75978], biglietto: 'Nel diario circa 52 $ per due ore a cavallo', nota: 'Da prenotare.', fonti: ['osm'] },
         { nome: 'Surf e noleggio tavole', biglietto: 'Da Nomadic Surf circa 70 $ al giorno per quattro tavole', nota: 'Lezione con un istruttore locale: chiedi all\'hotel.', fonti: [] },
@@ -379,6 +383,28 @@ export const guidaCostaRicaItinerario: Guida = {
       costiNoti: ['Whale watching 70 $', 'Cavallo circa 52 $', 'Tavole da surf circa 70 $ al giorno per quattro', 'Yoga circa 10 $'],
     },
     {
+      numero: 11,
+      titolo: 'Bahía Drake e il Corcovado',
+      paginaSito: '/destinazioni/costa-rica/uvita',
+      racconto:
+        "Il Corcovado l'abbiamo fatto partendo da Bahía Drake, ed è super. È il parco più selvaggio del Paese, nella penisola di Osa: foresta primaria, spiagge deserte, tapiri, pecari e are rosse. Da Uvita si parte prima dell'alba: in meno di un'ora si arriva a Sierpe, poi la barca scende il fiume tra le mangrovie ed esce in mare fino a Bahía Drake. Da lì le barche dei tour entrano nel parco, con la guida. La sera si rientra a Uvita con lo stesso giro.",
+      tratte: [
+        { da: 'Uvita', a: 'Sierpe', km: 59, minuti: 50 },
+        { da: 'Sierpe', a: 'Bahía Drake', km: 40, minuti: 90, mezzo: 'barca sul fiume e in mare' },
+        { da: 'Bahía Drake', a: 'Stazione San Pedrillo', km: 15, minuti: 40, mezzo: 'barca' },
+        { da: 'Bahía Drake', a: 'Stazione Sirena', km: 35, minuti: 60, mezzo: 'barca' },
+      ],
+      luoghi: [
+        { nome: 'Sierpe', gps: [8.8578, -83.4719], nota: 'Il paese sul fiume da cui partono le barche per Bahía Drake e per il parco.', fonti: ['osm'] },
+        { nome: 'Bahía Drake', gps: [8.6946, -83.6683], nota: 'La base più comoda per il Corcovado: lodge e piccoli hotel, raggiungibili soprattutto in barca.', fonti: ['osm'] },
+        { nome: 'Parque Nacional Corcovado', orari: 'Tutti i giorni 7-16; il settore Sirena è chiuso a ottobre', biglietto: 'Circa 15 $ per gli stranieri, più la guida obbligatoria', nota: 'Si entra solo con guida autorizzata e prenotazione, con mesi di anticipo (reservaciones.pnc@sinac.go.cr). San Pedrillo è la stazione più vicina a Drake, Sirena la più ricca di animali. Scarpe che si possono bagnare, repellente e acqua.', fonti: ['sinac', 'corcovado-drake'] },
+      ],
+      mangiare: [],
+      dormire: 'El Tecal, Uvita. Con una notte in più conviene dormire a Bahía Drake.',
+      nota: 'Da Uvita è una giornata molto lunga, con partenza prima dell\'alba. I tempi di barca cambiano con il mare; i chilometri in barca sono stimati.',
+      costiNoti: ['Ingresso al Corcovado circa 15 $ più la guida'],
+    },
+    {
       numero: 12,
       titolo: 'Manuel Antonio e rientro a San José',
       paginaSito: '/destinazioni/costa-rica/manuel-antonio',
@@ -389,14 +415,14 @@ export const guidaCostaRicaItinerario: Guida = {
         { da: 'Manuel Antonio', a: 'San José', km: 105, minuti: 188, nelMioViaggio: 'tre ore e mezza-quattro ore' },
       ],
       luoghi: [
-        { nome: 'Parque Nacional Manuel Antonio', orari: '7:00-16:00, chiuso il martedì', biglietto: 'Circa 18 $ per gli stranieri; solo online sul portale SINAC, con fascia oraria, niente biglietti all\'ingresso', web: 'serviciosenlinea.sinac.go.cr', gps: [9.37556, -84.13583], nota: 'Vietati alcol, cibo da fuori, plastica monouso, droni e casse; gli zaini vengono controllati. Se il giorno 12 cade di martedì, la visita si sposta al 10 o all\'11.', fonti: ['ict-ma', 'sinac', 'osm'] },
+        { nome: 'Parque Nacional Manuel Antonio', orari: '7:00-16:00, chiuso il martedì', biglietto: 'Circa 18 $ per gli stranieri; solo online sul portale SINAC, con fascia oraria, niente biglietti all\'ingresso', web: 'serviciosenlinea.sinac.go.cr', gps: [9.37556, -84.13583], nota: 'Vietati alcol, cibo da fuori, plastica monouso, droni e casse; gli zaini vengono controllati. Se il giorno 12 cade di martedì, la visita si sposta al 10.', fonti: ['ict-ma', 'sinac', 'osm'] },
         { nome: 'Playa Manuel Antonio e Playa Espadilla Sur', gps: [9.38088, -84.1456], nota: 'Dentro il parco; spiaggia presidiata da bagnini.', fonti: ['vs-cri', 'osm'] },
       ],
       mangiare: [
         { nome: 'Costa Rica Beer Factory, San José', cosa: 'Cena d\'arrivederci', stato: 'usato', fonti: [] },
       ],
       dormire: 'Casa Boutique Las Orquídeas, San José.',
-      nota: 'Quepos, il paese di Manuel Antonio, è tra le zone segnalate da Viaggiare Sicuri per i furti nelle auto. Qui c\'è il bivio: chi prosegue a Panamá va verso il confine invece di rientrare a San José (vedi «Varianti»).',
+      nota: 'Quepos, il paese di Manuel Antonio, è tra le zone segnalate da Viaggiare Sicuri per i furti nelle auto. Qui c\'è il bivio: io sono rientrato a San José, i miei amici sono andati a Panamá, alcuni via terra e uno in aereo (vedi «Varianti»).',
     },
     {
       numero: 13,
@@ -476,12 +502,12 @@ export const guidaCostaRicaItinerario: Guida = {
     {
       titolo: 'Varianti',
       righe: [
-        { voce: 'Il bivio finale', valore: 'Opzione A: dopo Manuel Antonio, invece di rientrare a San José, si prosegue a Panamá. Dal Pacifico il valico più vicino è Paso Canoas; quello del Caribe, Sixaola-Guabito, è il passaggio che ho fatto io, e conviene a chi chiude il giro sulla costa caraibica, perché da Uvita a Puerto Viejo è una lunga giornata di strada passando da San José. Opzione B: rientro a San José per il volo, come nei giorni 12-13.' },
+        { voce: 'Il bivio finale', valore: 'Opzione A: dopo Manuel Antonio, invece di rientrare a San José, si prosegue a Panamá. Dal Pacifico il valico più vicino è Paso Canoas; quello del Caribe, Sixaola-Guabito, conviene a chi chiude il giro sulla costa caraibica, perché da Uvita a Puerto Viejo è una lunga giornata di strada passando da San José. Opzione B: rientro a San José per il volo, come nei giorni 12-13; da San José si vola anche su Ciudad de Panamá. Io sono rientrato a San José; i miei amici sono andati a Panamá, alcuni via terra e uno in aereo.' },
         { voce: 'Panamá da Paso Canoas', valore: 'Da Uvita circa due ore d\'auto lungo la Costanera e la Panamericana; le auto a noleggio costaricane di solito non passano il confine. Tassa d\'uscita via terra 8 $ anche qui, poi circa un\'ora di bus fino a David, da cui si va a Boquete o si vola su Ciudad de Panamá. Nel 2026 i blocchi dei camionisti hanno chiuso il valico per giorni: controllare le notizie prima di partire.' },
         { voce: 'Panamá da Sixaola', valore: 'Dalla costa di Cahuita si va in bus a Sixaola (un\'ora, un\'ora e mezza), si paga la tassa d\'uscita via terra di 8 $ (online sul sito del Banco de Costa Rica o ai chioschi BCR della frontiera) e si attraversa a piedi il ponte binazionale del 2021. A Guabito l\'ingresso a Panamá, poi bus o taxi collettivo fino ad Almirante e water taxi per Bocas Town (circa mezz\'ora). Partire presto: gli uffici chiudono nel pomeriggio.', fonti: ['bcr-uscita', 'tico-uscita'] },
         { voce: 'Panamá, cosa serve', valore: 'Passaporto con almeno 90 giorni di validità, biglietto di uscita dal Paese; Panamá è un\'ora avanti (UTC-5). Possono chiedere prova di fondi. Il 16/11/2026 il Ministero della Salute panamense ha dichiarato un\'allerta malaria nazionale: repellente e maniche lunghe.', fonti: ['vs-pan'] },
-        { voce: 'Corcovado', valore: 'L\'ho fatto ed è super, ma non rientra nei 13 giorni. Si entra solo con guida autorizzata e prenotazione con mesi di anticipo; ci si arriva in barca da Bahía Drake, Sierpe o Puerto Jiménez, o a piedi dal settore La Leona.', fonti: ['sinac'] },
-        { voce: 'Pacuaré', valore: 'Rafting di un giorno su uno dei fiumi più noti del Paese, circa 112 $, da organizzare una settimana prima; lungo se si è alle prime armi.' },
+        { voce: 'Corcovado con una notte in più', valore: 'Nel Giorno 11 il Corcovado si fa in giornata da Uvita, ed è lunga. Con una notte in più si dorme a Bahía Drake o a Puerto Jiménez; dal settore La Leona si entra anche a piedi.', fonti: ['sinac'] },
+        { voce: 'Pacuaré', valore: 'Rafting di un giorno su uno dei fiumi più noti del Paese, circa 112 $, da organizzare una settimana prima; lungo se si è alle prime armi. Noi l\'abbiamo fatto: bellissimo.' },
       ],
     },
   ],
@@ -591,7 +617,8 @@ export const guidaCostaRicaItinerario: Guida = {
     'Prezzi di Cascada de La Fortuna, Catarata del Toro, zip line, canyoning e tour: costi annotati nel viaggio',
     'Nome esatto del fiume termale gratuito (El Chollín o El Choyín) e distinzione da un complesso a pagamento omonimo',
     'Imbarcadero e durata della barca da Tortuguero il giorno 5; chilometri delle tratte in barca stimati',
-    'Stagione delle tartarughe a Tortuguero a novembre e prezzi di nidificazione, Pacuaré e birdwatching (non confermati nel viaggio)',
+    'Prezzi 2026 di nidificazione, Pacuaré e birdwatching (birdwatching non confermato nel viaggio)',
+    'Tempi di barca Sierpe-Bahía Drake e Drake-San Pedrillo/Sirena: siti degli operatori, non fonti ufficiali; ingresso al Corcovado 15 $ dalle schede del sito',
     'Requisito dei 1.000 $ o della carta di credito all\'ingresso a Panamá e orari di chiusura della frontiera di Sixaola',
     'Telefoni degli ospedali pubblici di Limón e Quepos',
     'Indirizzi e contatti di ristoranti, locali e hotel: non annotati nel viaggio',

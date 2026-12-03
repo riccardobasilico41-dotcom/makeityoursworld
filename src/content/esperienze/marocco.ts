@@ -84,7 +84,7 @@ export const esperienzeMarocco: Esperienza[] = [
     cosaPortare: 'costume, telo, cambio asciutto',
     perChiEAdatta: 'anche principianti assoluti',
     miaEsperienza:
-      'Una mattinata diversa dal resto del viaggio: dopo giorni di deserto e kasbah, il surf a Taghazout è stato un tuffo, anche in senso letterale, in tutt\'altro mondo.',
+      'Una mattinata diversa dal resto del viaggio: dopo giorni di deserto e kasbah, il surf a Taghazout è stato un tuffo, anche in senso letterale, in tutt\'altro mondo. In acqua però è andata male: non sono un surfista provetto, e non per mancanza di tentativi. Ci ho provato a Bali, in Sri Lanka, in Costa Rica e altrove, e a Essaouira, in un\'altra occasione, con Comesurfing. Il risultato è sempre quello.',
     giudizio: 'la-rifarei',
     alternative: [],
     tripSlugs: ['marocco-itinerario'],

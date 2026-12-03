@@ -87,6 +87,8 @@ Volvimos a Cracovia a primera hora de la tarde para el último paseo: el **Museo
 - **Varsovia:** no es una ampliación de medio día. Es otra Polonia, la de la capital reconstruida desde cero tras la destrucción de la guerra, y merece un itinerario propio.
 
 ## Dove abbiamo dormito
+Dormimos en el centro, cerca de la ciudad vieja. El nombre del alojamiento no lo recuerdo.
+
 El **casco antiguo** dentro de las Planty es la opción más cómoda: todo a pie, con la mayor parte de la oferta turística concentrada allí. **Kazimierz** es la alternativa más viva y por lo general más económica, a diez-quince minutos a pie de Rynek Główny, con una vida nocturna propia que el casco antiguo no tiene.
 
 ## Dove abbiamo mangiato

@@ -12,7 +12,7 @@ import type { Lingua } from '@/lib/i18n/config'
 /** I nostri viaggi migliori, nell'ordine in cui compaiono nella fila. */
 export const TOP = [
   'lofoten-estate-2025',
-  'islanda-2024',
+  'islanda-2023',
   'india-rajasthan-varanasi',
   'cina-classica',
   'giappone-itinerario',

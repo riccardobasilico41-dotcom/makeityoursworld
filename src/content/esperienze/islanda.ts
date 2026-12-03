@@ -1,7 +1,7 @@
 import type { Esperienza } from '@/lib/types'
 
 // Contenuto riutilizzato dal viaggio "Islanda in tenda: 9 giorni sull'isola del
-// ghiaccio e del fuoco" (src/content/viaggi/02-islanda-2024.md).
+// ghiaccio e del fuoco" (src/content/viaggi/02-islanda-2023.md).
 
 export const esperienzeIslanda: Esperienza[] = [
   {
@@ -25,7 +25,7 @@ export const esperienzeIslanda: Esperienza[] = [
       'Sei notti su otto in tenda, con temperature che di notte si avvicinavano allo 0°C anche a luglio. La variabile da tenere d\'occhio è il vento: le portiere dell\'auto vanno sempre tenute mentre si aprono e si chiudono, per non rischiare di romperle. I campeggi meglio attrezzati (Hamrar ad Akureyri, Camp Egilsstaðir) avevano cucine al chiuso, lavatrici e wifi; quelli più remoti, come Ásbyrgi, solo i servizi essenziali, ma puliti.',
     giudizio: 'la-rifarei',
     alternative: ['Lo stesso percorso ma in hotel o guesthouse a ogni tappa: molto più caro, senza il pensiero della logistica del campeggio'],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Una tenda verde piantata sul terreno di muschio e pietre di un pendio islandese, con un fiordo e le nuvole basse sullo sfondo',
     immagine: '/images/islanda/campeggio-in-islanda.jpg',
   },
@@ -36,7 +36,7 @@ export const esperienzeIslanda: Esperienza[] = [
     nome: 'Vulcano in eruzione a Reykjanes',
     localita: 'penisola di Reykjanes, vicino Keflavík (zona Grindavík/Fagradalsfjall)',
     cosE:
-      'La possibilità di vedere da vicino la lava di un\'eruzione vulcanica attiva: la penisola di Reykjanes è entrata in eruzione più volte tra il 2023 e il 2024, e in alcuni periodi sono stati organizzati percorsi di accesso in sicurezza per i visitatori.',
+      'La possibilità di vedere da vicino la lava di un\'eruzione vulcanica attiva: la penisola di Reykjanes è entrata in eruzione più volte dal 2021 (nell\'estate 2023, per esempio, quella del Litli-Hrútur, dal 10 luglio al 5 agosto), e in alcuni periodi sono stati organizzati percorsi di accesso in sicurezza per i visitatori.',
     percheFarla: 'Altrove al mondo capita di rado: vedere lava attiva da vicino, in una delle aree geologicamente più attive d\'Europa, a pochi minuti dall\'aeroporto.',
     durata: 'variabile a seconda del tipo di escursione (a piedi fino a un\'area di osservazione, o in elicottero/tour organizzato)',
     periodo: 'dipende dall\'attività vulcanica in corso: prima di avvicinarsi bisogna sempre controllare le indicazioni delle autorità islandesi (Protezione Civile islandese, safetravel.is)',
@@ -45,10 +45,10 @@ export const esperienzeIslanda: Esperienza[] = [
     cosaPortare: 'scarpe da trekking robuste, maschera antigas o fazzoletto per i fumi sulfurei se ci si avvicina; e seguire sempre le indicazioni delle autorità locali',
     perChiEAdatta: 'chi è disposto a seguire alla lettera le indicazioni di sicurezza; l\'accesso alle zone eruttive viene chiuso e riaperto in base all\'attività, e non va mai tentato in autonomia senza aver controllato lo stato ufficiale',
     miaEsperienza:
-      'Vedere la lava da vicino è stata una delle esperienze più forti del viaggio. Ci sono andato in autonomia, senza tour; il giorno esatto non me lo sono segnato.',
+      'Vedere la lava da vicino è stata una delle esperienze più forti del viaggio. Era l\'eruzione del Litli-Hrútur, a fine luglio 2023. Ci sono andato in autonomia, senza tour; il giorno esatto non me lo sono segnato. In salita camminavamo accanto alle colate.',
     giudizio: 'imperdibile',
     alternative: [],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Una bocca eruttiva sulla penisola di Reykjanes, con la lava arancione e il fumo sul campo di lava nera',
     immagine: '/images/islanda/eruzione-litli-hrutur-riccardo.jpg',
   },
@@ -71,7 +71,7 @@ export const esperienzeIslanda: Esperienza[] = [
       'Una delle attività più intense del viaggio: crepacci, formazioni di ghiaccio blu e il silenzio assoluto del ghiacciaio. L\'ho fatto con Troll Expeditions, con guida alpina; la durata esatta non l\'ho annotata.',
     giudizio: 'imperdibile',
     alternative: [],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'La lingua glaciale dello Skaftafellsjökull, propaggine del Vatnajökull, che scende tra le montagne del Parco di Skaftafell, Islanda',
     immagine: '/images/islanda/trekking-ghiacciaio-vatnajokull.jpg',
   },
@@ -91,10 +91,10 @@ export const esperienzeIslanda: Esperienza[] = [
     cosaPortare: 'cambio asciutto, giacca impermeabile (l\'attrezzatura tecnica per il kayak è generalmente fornita)',
     perChiEAdatta: 'chiunque sappia stare in acqua con un minimo di equilibrio; nessuna esperienza di kayak richiesta',
     miaEsperienza:
-      'Pagaiare tra i blocchi di ghiaccio che si staccano dal ghiacciaio, con le foche spesso a pochi metri, è stato tra i momenti più belli del viaggio, molto diverso dal punto panoramico affollato di turisti. Durata e operatore esatti non li ho annotati.',
+      'Pagaiare tra i blocchi di ghiaccio che si staccano dal ghiacciaio, con le foche spesso a pochi metri, è stato tra i momenti più belli del viaggio, molto diverso dal punto panoramico affollato di turisti. L\'ho fatto con Ice Guide; la durata esatta non l\'ho annotata.',
     giudizio: 'imperdibile',
     alternative: ['Punto panoramico gratuito sulla riva della laguna, senza kayak'],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Una fila di kayak colorati pagaia accanto a un grande iceberg azzurro nella laguna di Jökulsárlón',
     immagine: '/images/islanda/kayak-jokulsarlon-riccardo.jpg',
   },
@@ -117,7 +117,7 @@ export const esperienzeIslanda: Esperienza[] = [
       'Era fine luglio e a mezzanotte la luce non calava mai del tutto, così ho deciso all\'ultimo di andarci dopo cena invece che il mattino dopo, come da programma: quattro chilometri di sabbia nera e vento per raggiungere un pezzo di metallo abbandonato nel nulla, con una luce che non è mai calata del tutto. Dopo una giornata già piena è stata una sfacchinata, ma è probabilmente il momento più assurdo del viaggio, e quello che ricordo meglio.',
     giudizio: 'imperdibile',
     alternative: [],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: "Il relitto del DC-3 sulla sabbia nera di Sólheimasandur visto dal drone, con il mare all'orizzonte",
     immagine: '/images/islanda/relitto-dc3-solheimasandur-riccardo.jpg',
   },
@@ -140,7 +140,7 @@ export const esperienzeIslanda: Esperienza[] = [
       'Il Geysir erutta ogni 6-7 minuti: bastano 15-25 minuti per vederlo un paio di volte da vicino. Gullfoss, con i suoi due salti da 11 e 21 metri, vale la sua fama anche con tutta la gente che c\'è.',
     giudizio: 'la-rifarei',
     alternative: [],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Il geyser Strokkur in eruzione con una colonna di vapore e acqua nell\'area geotermica di Geysir, Islanda',
     immagine: '/images/islanda/golden-circle.jpg',
   },
@@ -151,18 +151,18 @@ export const esperienzeIslanda: Esperienza[] = [
     nome: 'Whale watching a Húsavík',
     localita: 'Húsavík, baia di Skjálfandi',
     cosE:
-      'Un tour classico in barca di circa 3 ore, a bordo di una delle tradizionali barche in legno di quercia restaurate, alla ricerca di megattere, balenottere minori e, con un po\' di fortuna, orche o balenottere azzurre.',
+      'Un\'uscita in mare alla ricerca di megattere, balenottere minori e, con un po\' di fortuna, orche o balenottere azzurre. Si sceglie tra il tour classico di circa 3 ore, su una delle tradizionali barche in quercia restaurate, e il RIB, il gommone veloce: un paio d\'ore, di solito con il passaggio da Lundey, l\'isola delle pulcinelle di mare.',
     percheFarla: 'Húsavík è considerata la «capitale mondiale» del whale watching: la baia di Skjálfandi ha una delle concentrazioni di cetacei più alte d\'Islanda.',
-    durata: 'circa 3 ore',
+    durata: 'circa 3 ore in barca grande, circa 2 in RIB',
     periodo: 'primavera-autunno, con l\'estate come periodo di massima probabilità di avvistamenti',
     costo: 'il prezzo non me lo sono segnato: conviene controllarlo sui siti degli operatori del porto',
     comePrenotare: 'con gli operatori del porto vecchio di Húsavík, meglio con anticipo in alta stagione',
     cosaPortare: 'strati pesanti anche in estate (in mare aperto fa molto freddo), una busta impermeabile per telefono e macchina fotografica',
     perChiEAdatta: 'chiunque; le barche forniscono tute termiche per il freddo in mare aperto',
-    miaEsperienza: 'Un classico che vale la sua fama: tre ore in mare aperto nella baia di Skjálfandi, con buone probabilità di avvistamento, visto quanti cetacei ci sono in zona.',
+    miaEsperienza: 'Noi avevamo fatto l\'uscita in RIB, non quella con la barca più grande. Siamo andati a vedere l\'isola dei puffin, piena di pulcinelle di mare, e abbiamo visto balene e pulcinelle da molto vicino. A un certo punto faceva troppo freddo e abbiamo deciso di rientrare, anche se eravamo ben coperti e ci avevano dato altro materiale per coprirci. Il RIB costa di più, ma è più flessibile. L\'operatore non lo ricordo.\n\nIl consiglio: la barca grande costa meno e ripara di più, il RIB costa di più ma si adatta meglio, anche a un rientro anticipato. E fa freddo anche d\'estate: strati pesanti sotto la tuta.',
     giudizio: 'la-rifarei',
     alternative: [],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'La coda di una balena che si immerge nella baia di Skjálfandi, vista dalla barca durante un\'uscita di whale watching da Húsavík, Islanda',
     immagine: '/images/islanda/whale-watching-husavik.jpg',
   },
@@ -184,7 +184,7 @@ export const esperienzeIslanda: Esperienza[] = [
     miaEsperienza: 'Hverir, con le fumarole, le pozze di fango bollente e il forte odore di zolfo, è il punto più «alieno» dell\'Islanda: l\'opposto del ghiaccio che avevo visto pochi giorni prima al Vatnajökull.',
     giudizio: 'la-rifarei',
     alternative: [],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Le pozze di fango bollente di Hverir, vicino al lago Mývatn, tra zolfo, argilla e vapore',
     immagine: '/images/islanda/hverir-myvatn-riccardo.jpg',
   },
@@ -208,7 +208,7 @@ export const esperienzeIslanda: Esperienza[] = [
       'I Vök Baths, con le due vasche che galleggiano sul lago, sono arrivati al momento giusto: il primo vero bagno caldo del viaggio dopo due giorni tra trekking e vento. Sulla strada per Reykjavík mi sono fermato anche in una sorgente naturale meno battuta, molto più semplice ma piacevole uguale.',
     giudizio: 'la-rifarei',
     alternative: ['Blue Lagoon, molto più turistica e cara, vicino a Keflavík'],
-    tripSlugs: ['islanda-2024'],
+    tripSlugs: ['islanda-2023'],
     imageAlt: 'Snorralaug a Reykholt, nel West Iceland: una vasca rotonda di pietra alimentata da una sorgente calda, tra prati verdi',
   },
 ]

@@ -85,7 +85,7 @@ export const esperienzeSriLanka: Esperienza[] = [
     cosaPortare: 'costume, un cambio asciutto, scarpe da acqua',
     perChiEAdatta: 'chiunque, anche i principianti',
     miaEsperienza:
-      'Un bel diversivo prima della fatica dell\'Adam\'s Peak, la notte dopo. Sapere di essere sullo stesso fiume del Ponte sul fiume Kwai dà alla giornata un tocco da film.',
+      'Un bel diversivo prima della fatica dell\'Adam\'s Peak, la notte dopo. Sapere di essere sullo stesso fiume del Ponte sul fiume Kwai dà alla giornata un tocco da film. Il canyoning avrei voluto farlo, ma non c\'era tempo.',
     giudizio: 'la-rifarei',
     alternative: ['Canyoning e camminata nella giungla, da concordare con l\'operatore'],
     tripSlugs: ['sri-lanka-2023'],
@@ -107,7 +107,7 @@ export const esperienzeSriLanka: Esperienza[] = [
     cosaPortare: 'felpa pesante (in cima 3-6°C con vento), torcia frontale, scarpe da trekking',
     perChiEAdatta: 'chi ha una buona resistenza fisica: la salita è lunga e ripida',
     miaEsperienza:
-      'Più del tempio in cima conta la fatica fatta insieme a centinaia di pellegrini locali, in fila indiana a passo di formica sull\'ultimo tratto. In cima il freddo è pungente, ma resta una delle esperienze più intense di tutto il viaggio.',
+      'Più del tempio in cima conta la fatica fatta insieme a centinaia di pellegrini locali, in fila indiana a passo di formica sull\'ultimo tratto. In cima il freddo è pungente (all\'alba c\'erano sole, nuvole e vento), ma resta una delle esperienze più intense di tutto il viaggio.',
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['sri-lanka-2023'],
@@ -150,7 +150,7 @@ export const esperienzeSriLanka: Esperienza[] = [
     cosaPortare: 'macchina fotografica con zoom, cappello, acqua, colazione al sacco',
     perChiEAdatta: 'chiunque',
     miaEsperienza:
-      'La sveglia prestissimo per il safari a Yala è stata ripagata da tanti animali diversi, anche se vedere un leopardo resta questione di fortuna. È stato un bel modo per chiudere la parte più "wild" del viaggio prima delle spiagge del sud.',
+      'La sveglia prestissimo per il safari a Yala è stata ripagata da tanti animali diversi, anche se vedere un leopardo resta questione di fortuna: noi non l\'abbiamo visto, la jeep di fianco alla nostra sì. È stato un bel modo per chiudere la parte più "wild" del viaggio prima delle spiagge del sud.',
     giudizio: 'la-rifarei',
     alternative: [],
     tripSlugs: ['sri-lanka-2023'],

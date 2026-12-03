@@ -196,7 +196,7 @@ export const creditiCopertine: Record<string, CreditoImmagine> = {
     licenza: 'CC BY-SA 3.0',
     fonteUrl: 'https://commons.wikimedia.org/wiki/File:Tromsø_panorama.jpg',
   },
-  'islanda-2024': {
+  'islanda-2023': {
     autore: 'Fabrizio Lecce',
     licenza: 'CC BY 4.0',
     fonteUrl: 'https://commons.wikimedia.org/wiki/File:Icebergs_in_the_Jökulsárlón_Glacier_Lagoon,_Iceland.jpg',

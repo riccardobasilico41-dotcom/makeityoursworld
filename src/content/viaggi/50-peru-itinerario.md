@@ -1,7 +1,7 @@
 # Perù in 31 giorni: dalle Ande all'Amazzonia, fino alla Cordillera Blanca
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche completi e verificati; apertura, chiusura e passaggi in prima persona dai ricordi dell'autore — mancano nomi degli alloggi e prezzi effettivamente pagati)
-**Periodo del viaggio:** tre viaggi, nel 2018, nel 2021 e nel 2024
+**Periodo del viaggio:** tre viaggi, nel 2018, nel 2021 e nel 2024; la parte andina nel 2018 e nel 2021, tutte e due le volte ad agosto
 **Durata:** 31 giorni, 30 notti
 **Compagni di viaggio:** con amici, in autonomia, con voli interni, bus turistici e notturni, treno per Machu Picchu, tour organizzati sul Titicaca e nel Colca, guide obbligatorie in Amazzonia e agenzie di trekking a Huaraz
 **Categoria:** Sud America · Perù · Ande · trekking · alta quota · Amazzonia · cultura inca
@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-Il momento che mi porto dietro dal Perù è Machu Picchu all'alba. Entrare tra i primi, quando la cittadella è ancora quasi vuota, ripaga la sveglia nel buio e la strada per arrivarci. In Perù sono stato tre volte, nel 2018, nel 2021 e nel 2024, e questo itinerario mette in fila in un unico giro di trentun giorni quello che ho visto in quei viaggi. La **Parte 1**, diciassette giorni, è il Perù andino: Lima, Cusco, la Valle Sacra, Machu Picchu, il Titicaca, Arequipa e il Colca. La **Parte 2**, quattordici giorni, aggiunge l'Amazzonia e la Cordillera Blanca, due estensioni che partono entrambe da Lima.
+Il momento che mi porto dietro dal Perù è Machu Picchu all'alba. Entrare tra i primi, quando la cittadella è ancora quasi vuota, ripaga la sveglia nel buio e la strada per arrivarci. In Perù sono stato tre volte, nel 2018, nel 2021 e nel 2024, e questo itinerario mette in fila in un unico giro di trentun giorni quello che ho visto in quei viaggi. La parte andina l'ho fatta nel 2018 e nel 2021, sempre ad agosto. La **Parte 1**, diciassette giorni, è il Perù andino: Lima, Cusco, la Valle Sacra, Machu Picchu, il Titicaca, Arequipa e il Colca. La **Parte 2**, quattordici giorni, aggiunge l'Amazzonia e la Cordillera Blanca, due estensioni che partono entrambe da Lima.
 
 In Perù sono stato anche due volte come volontario: a Cusco con il Proyecto Cusimaky, un progetto che sostengo e che invito a visitare, e ad Arequipa come osteopata volontario.
 
@@ -78,7 +78,7 @@ L'ordine che funziona meglio è Chinchero al mattino, Moray verso mezzogiorno e 
 **In pratica:** Moray e Chinchero nel Boleto Turístico, Maras biglietto a parte in contanti · auto con autista o tour da Ollantaytambo o da Cusco, mezza giornata abbondante · sterrati fangosi nella stagione delle piogge · seconda notte a Ollantaytambo.
 
 ### Giorno 8 — In treno verso Machu Picchu
-Treno del mattino da **Ollantaytambo** ad **Aguas Calientes** (PeruRail o IncaRail): da qui le partenze sono più numerose e più economiche che da Cusco/Poroy. *Questo itinerario usa il treno perché il tempo è fisso e contato. Chi ha 4-5 giorni in più può sostituire questa giornata e la prossima con il trek del Salkantay o con il Cammino Inca, entrambi descritti nel confronto sulla pagina di Machu Picchu, tenendo presente l'avvertenza sui permessi più sotto.* Io a Machu Picchu ci sono arrivato in più modi: con un trekking di cinque giorni, col pulmino fino a Hidroeléctrica proseguendo a piedi, e in treno, nella classe economica. Pomeriggio libero ad Aguas Calientes, paese di puro passaggio turistico: meglio passarci poco tempo e andare a letto presto, perché la sveglia di domani è nel cuore della notte, per entrare al sito al primo turno.
+Treno del mattino da **Ollantaytambo** ad **Aguas Calientes** (PeruRail o IncaRail): da qui le partenze sono più numerose e più economiche che da Cusco/Poroy. *Questo itinerario usa il treno perché il tempo è fisso e contato. Chi ha 4-5 giorni in più può sostituire questa giornata e la prossima con il trek del Salkantay o con il Cammino Inca, entrambi descritti nel confronto sulla pagina di Machu Picchu, tenendo presente l'avvertenza sui permessi più sotto.* Io a Machu Picchu ci sono arrivato in più modi: con un trekking di cinque giorni, col pulmino fino a Hidroeléctrica proseguendo a piedi, e in treno, nella classe economica; nel giro andino ci sono arrivato a piedi da Hidroeléctrica. Pomeriggio libero ad Aguas Calientes, paese di puro passaggio turistico: meglio passarci poco tempo e andare a letto presto, perché la sveglia di domani è nel cuore della notte, per entrare al sito al primo turno.
 
 **In pratica:** treno Ollantaytambo-Aguas Calientes circa 1 ora e mezza, PeruRail o IncaRail, da prenotare con settimane di anticipo in alta stagione · sul treno turistico il bagaglio a mano è limitato: il resto si lascia in hotel a Ollantaytambo · ingresso a Machu Picchu 163 soles per i circuiti base, solo su tuboleto.cultura.pe · biglietti del bus per la salita da comprare online o il giorno prima ad Aguas Calientes.
 
@@ -283,6 +283,8 @@ Machu Picchu: 163 soles per i circuiti base dal 1/5/2026, cioè 152 più 11 sole
 
 ## Materiale grezzo (appunti, non ancora editato)
 **Note di redazione (revisione 22/10/2026):** riscritto dal Quaderno dei ricordi; periodo = tre viaggi 2018, 2021, 2024; Machu Picchu raggiunto con trek di 5 giorni, pulmino fino a Hidroeléctrica + a piedi e treno economico; Huayna Picchu fatto; Rainbow Mountain e Humantay entrambe, più un'altra montagna colorata (forse Palcoyo, da verificare) e due lagune; cucina di Lima e souvenir da Assunta a Cusco; apertura (Machu Picchu all'alba) e chiusura (altitudine, scarpe, agenzie, Amazzonia) dai ricordi; aggiornata la Nota su questa bozza. Da fare: dividere in più viaggi (confermato, anche tre).
+
+**Note di redazione (dicembre 2026):** risposte di Rick: il giro andino nel 2018 e nel 2021, tutte e due le volte ad agosto; ad Aguas Calientes a piedi da Hidroeléctrica (hotel non ricordato); alloggi e agenzia di Arequipa e del Colca non ricordati; ad Amantaní la cena solita della famiglia, nessun nome.
 
 ## Tag
 `#peru` `#machupicchu` `#cusco` `#vallesacra` `#titicaca` `#amazzonia` `#arequipa` `#colca` `#huaraz` `#cordillerablanca` `#trekking` `#altaquota` `#sudamerica`

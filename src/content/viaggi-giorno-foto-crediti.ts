@@ -402,7 +402,7 @@ export const creditiGiornoFoto: Record<string, Record<string, CreditoImmagine>> 
       licenza: 'CC BY-SA 4.0',
       fonteUrl: 'https://commons.wikimedia.org/wiki/File:Abisko_Turiststation_in_Winter.jpg',
     },
-    'Giorno 4 — Abisko: motoslitta e husky sotto l\'aurora': {
+    'Giorno 4 — Abisko: motoslitta e aurora': {
       autore: 'Pavel.shyshkouski (Wikimedia Commons)',
       licenza: 'CC BY-SA 4.0',
       fonteUrl: 'https://commons.wikimedia.org/wiki/File:Aurora_in_Abisko_near_Tornetr%C3%A4sk.jpg',
@@ -732,7 +732,7 @@ export const creditiGiornoFoto: Record<string, Record<string, CreditoImmagine>> 
       fonteUrl: 'https://commons.wikimedia.org/wiki/File:Apparent_whirlpools_of_Saltstraumen_seen_from_the_air.jpg',
     },
   },
-  'islanda-2024': {
+  'islanda-2023': {
     'Giorno 2 — Golden Circle: Geysir e Gullfoss': {
       autore: 'Andreas Tille (Wikimedia Commons)',
       licenza: 'CC BY-SA',
@@ -748,7 +748,7 @@ export const creditiGiornoFoto: Record<string, Record<string, CreditoImmagine>> 
       licenza: 'CC BY 4.0',
       fonteUrl: 'https://commons.wikimedia.org/wiki/File:Kirkjufell,_Iceland,_20240714_1631_0713.jpg',
     },
-    'Giorno 8 — Relax termale e rientro a Reykjavík': {
+    'Giorno 8 — Relax termale e ultima notte a Keflavík': {
       autore: 'Jakub Hałun (Wikimedia Commons)',
       licenza: 'CC BY-SA 4.0',
       fonteUrl: 'https://commons.wikimedia.org/wiki/File:Blue_Lagoon_with_%C3%9Eorbj%C3%B6rn,_Iceland,_20230430_1626_3692.jpg',

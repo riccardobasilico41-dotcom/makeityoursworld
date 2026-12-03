@@ -26,7 +26,7 @@ export const destinazioniNewYork: Destinazione[] = [
       'Cena-spettacolo da Ellen\'s Stardust Diner, con cameriere che cantano',
     ],
     doveDormire:
-      'Ho dormito al Paramount Hotel (oggi "Paramount Times Square – A Generator Hotel"), 235 W 46th St, in pieno Theater District. Il punto di forza è la posizione, con punteggi "location" su Booking.com tra i più alti della zona (9-9.3/10). Le camere però sono piccole, a volte minuscole anche per gli standard newyorkesi, e l\'isolamento acustico non è eccezionale; lobby e aree comuni invece sono un punto a favore, con atmosfera vivace e staff cordiale. Punteggio complessivo 6.6-7.1/10.\n\nAlternative a Midtown e nel Theater District. Economiche: Row NYC (700 8th Ave), Pod Times Square (400 W 42nd St, formula "pod hotel") · fascia media (qui rientra il Paramount, verso il basso della fascia per via delle camere ridotte): Novotel New York Times Square (226 W 52nd St), DoubleTree by Hilton New York Times Square West (350 W 40th St) · lusso senza eccessi: citizenM New York Times Square (218 W 50th St), Moxy NYC Times Square (485 7th Ave, rooftop bar molto frequentato).',
+      'Ho dormito al Paramount Hotel (oggi "Paramount Times Square – A Generator Hotel"), 235 W 46th St, in pieno Theater District. Il punto di forza è la posizione, con punteggi "location" su Booking.com tra i più alti della zona (9-9.3/10). Le camere però sono piccole, a volte minuscole anche per gli standard newyorkesi, e l\'isolamento acustico non è eccezionale; lobby e aree comuni invece sono un punto a favore, con atmosfera vivace e staff cordiale. Punteggio complessivo 6.6-7.1/10. Per me è stato ok: super centrale, hall molto bella, camere semplici e un buon rapporto qualità-prezzo.\n\nAlternative a Midtown e nel Theater District. Economiche: Row NYC (700 8th Ave), Pod Times Square (400 W 42nd St, formula "pod hotel") · fascia media (qui rientra il Paramount, verso il basso della fascia per via delle camere ridotte): Novotel New York Times Square (226 W 52nd St), DoubleTree by Hilton New York Times Square West (350 W 40th St) · lusso senza eccessi: citizenM New York Times Square (218 W 50th St), Moxy NYC Times Square (485 7th Ave, rooftop bar molto frequentato).',
     doveMangiare: 'Shake Shack, Kesté Pizza (napoletana), Ellen\'s Stardust Diner; colazione da Junior\'s per la cheesecake.',
     usciteSerali: 'Magic Hour Bar; 230 Rooftop (vista su Flatiron, Chrysler ed Empire State, ingresso gratuito, cocktail 9-15$).',
     comeArrivare: "Volo internazionale su New York (JFK, Newark o LaGuardia). Da JFK a Midtown il taxi giallo ha una tariffa fissa di circa 70 $, più pedaggi, supplementi e mancia, e impiega 45-75 minuti secondo il traffico; in alternativa Uber o Lyft. La soluzione più economica è l'AirTrain fino a Jamaica (circa 8,75 $) e poi la metro (3 $, si paga con la carta contactless ai tornelli) o il treno LIRR fino a Penn Station, scomoda con le valigie. Da Newark il treno NJ Transit arriva a Penn Station, sulla 34ª strada.",
@@ -224,7 +224,7 @@ export const destinazioniNewYork: Destinazione[] = [
       {
         nome: "Theater District",
         perChi: "Chi vuole teatri e vita serale a piedi",
-        testo: "Ho dormito qui, al Paramount: la posizione è comodissima ma le camere sono molto piccole e c'è rumore. Si risparmia tempo negli spostamenti.",
+        testo: "Ho dormito qui, al Paramount: la posizione è comodissima e la hall molto bella, le camere sono piccole e semplici e c'è rumore. Per quello che costa, ne vale la pena. Si risparmia tempo negli spostamenti.",
         fascia: "220-400 €",
       },
       {
@@ -515,7 +515,7 @@ export const destinazioniNewYork: Destinazione[] = [
         nome: "Yankee Stadium, nel Bronx",
         distanza: "circa 15-20 minuti di metro da Harlem",
         come: "Metro 4, B o D fino a 161 St-Yankee Stadium.",
-        testo: "Lo stadio degli Yankees: tra aprile e settembre una partita di baseball, con hot dog e la pausa cantata del settimo inning, è una serata molto americana. I biglietti si prendono qualche giorno prima, soprattutto per le partite serali.",
+        testo: "Lo stadio degli Yankees: tra aprile e settembre una partita di baseball, con hot dog e la pausa cantata del settimo inning, è una serata molto americana. I biglietti si prendono qualche giorno prima, soprattutto per le partite serali. Noi abbiamo visto gli Yankees e siamo usciti a metà: senza conoscere le regole ci siamo annoiati, colpa nostra.",
       },
     ],
     faq: [

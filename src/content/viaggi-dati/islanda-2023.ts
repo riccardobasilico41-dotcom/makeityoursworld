@@ -1,14 +1,14 @@
 import type { TripMeta } from '@/lib/types'
 
 // Overlay di metadati strutturati per il viaggio "Islanda in tenda".
-// Il testo narrativo resta nel markdown (src/content/viaggi/02-islanda-2024.md):
+// Il testo narrativo resta nel markdown (src/content/viaggi/02-islanda-2023.md):
 // questo file aggiunge solo i campi che il markdown non modella esplicitamente
 // (pernottamento per giorno, intensità, link a destinazioni, budget, mappa).
 // `titoloGiorno` deve combaciare esattamente con le intestazioni "### Giorno N — ..."
 // del file markdown, altrimenti il merge in DayTimeline non trova la corrispondenza.
 
-export const islanda2024Meta: TripMeta = {
-  tripSlug: 'islanda-2024',
+export const islanda2023Meta: TripMeta = {
+  tripSlug: 'islanda-2023',
   paeseSlug: 'islanda',
   provenienza: 'journey',
   mesiConsigliati: [6, 7, 8],
@@ -61,7 +61,7 @@ export const islanda2024Meta: TripMeta = {
       costiNoti: 'Bus 55: 4 € a persona a tratta',
       destinazioneSlug: 'keflavik',
       immagine: '/images/islanda/eruzione-litli-hrutur-piana-riccardo.jpg',
-      imageAlt: "L'eruzione sulla penisola di Reykjanes dal drone: la lava rossa e il pennacchio di fumo in mezzo alla piana di Reykjanes",
+      imageAlt: "L'eruzione del Litli-Hrútur, sulla penisola di Reykjanes, dal drone: la lava rossa e il pennacchio di fumo in mezzo alla piana di Reykjanes",
     },
     {
       titoloGiorno: 'Giorno 2 — Golden Circle: Geysir e Gullfoss',
@@ -69,7 +69,7 @@ export const islanda2024Meta: TripMeta = {
       pernottamento: 'Campeggio di Skógafoss, ai piedi della cascata',
       statoPernottamento: 'provato',
       intensita: 'intenso',
-      costiNoti: 'Campeggio di Skógafoss: tariffa da verificare in loco (quello di Vík, più avanti, circa 1.950 ISK + doccia 300 ISK) · parcheggio Seljalandsfoss 700 ISK',
+      costiNoti: 'Parcheggio Seljalandsfoss 700 ISK',
       destinazioneSlug: 'vik',
       immagine: '/images/viaggi/islanda-2024/giorno-2-geysir.jpg',
       imageAlt: "Il geyser Strokkur nell'atto di eruttare un getto d'acqua bollente contro il cielo del Golden Circle",
@@ -77,8 +77,8 @@ export const islanda2024Meta: TripMeta = {
     {
       titoloGiorno: 'Giorno 3 — Dyrhólaey, Reynisfjara e la laguna glaciale',
       tratta: 'Costa sud → Dyrhólaey → Reynisfjara → Fjaðrárgljúfur → Skaftafell (ghiacciaio) → Jökulsárlón (kayak) → Höfn',
-      pernottamento: 'Campeggio Vestrahorn o comunale di Höfn',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Campeggio di Höfn',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'Pranzo a Reynisfjara 2-3.000 ISK',
       destinazioneSlug: 'skaftafell-jokulsarlon',
@@ -128,22 +128,22 @@ export const islanda2024Meta: TripMeta = {
       imageAlt: 'Il monte Kirkjufell con la cascata Kirkjufellsfoss e un arcobaleno sullo sfondo',
     },
     {
-      titoloGiorno: 'Giorno 8 — Relax termale e rientro a Reykjavík',
-      tratta: 'Grundarfjörður → sosta termale (West Iceland) → Reykjavík',
-      pernottamento: 'Hotel a Reykjavík',
-      statoPernottamento: 'da-confermare',
+      titoloGiorno: 'Giorno 8 — Relax termale e ultima notte a Keflavík',
+      tratta: 'Grundarfjörður → sosta termale (West Iceland) → Reykjavík → Keflavík',
+      pernottamento: 'Hotel a Keflavík',
+      statoPernottamento: 'provato',
       intensita: 'medio',
-      destinazioneSlug: 'reykjavik',
+      destinazioneSlug: 'keflavik',
       immagine: '/images/viaggi/islanda-2024/giorno-8-terme.jpg',
       imageAlt: "Le acque turchesi di una laguna geotermica islandese circondata da campi di lava e montagne innevate",
     },
     {
       titoloGiorno: 'Giorno 9 — Rientro',
-      tratta: 'Reykjavík → Keflavík (rientro)',
+      tratta: 'Keflavík → aeroporto (rientro)',
       pernottamento: 'nessun pernottamento (giorno di partenza)',
       statoPernottamento: 'da-confermare',
       intensita: 'leggero',
-      destinazioneSlug: 'reykjavik',
+      destinazioneSlug: 'keflavik',
       immagine: '/images/viaggi/islanda-2024/giorno-9-keflavik.jpg',
       imageAlt: "Il piazzale d'imbarco dell'aeroporto di Keflavík sotto un cielo terso, ultimo scorcio dell'Islanda",
     },

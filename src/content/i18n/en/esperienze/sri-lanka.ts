@@ -83,7 +83,7 @@ export const esperienzeSriLanka: Esperienza[] = [
     cosaPortare: 'swimsuit, a dry change of clothes, water shoes',
     perChiEAdatta: 'anyone, beginners too',
     miaEsperienza:
-      "A nice diversion before the effort of Adam's Peak the following night. Knowing you are on the same river as The Bridge on the River Kwai gives the day a film-set touch.",
+      "A nice diversion before the effort of Adam's Peak the following night. Knowing you are on the same river as The Bridge on the River Kwai gives the day a film-set touch. I'd have liked to do the canyoning too, but there wasn't time.",
     giudizio: 'la-rifarei',
     alternative: ["Canyoning and a jungle walk, to be arranged with the operator"],
     tripSlugs: ['sri-lanka-2023'],
@@ -105,7 +105,7 @@ export const esperienzeSriLanka: Esperienza[] = [
     cosaPortare: "heavy sweatshirt (3-6°C at the top with wind), headlamp, hiking shoes",
     perChiEAdatta: 'anyone with good physical stamina: the climb is long and steep',
     miaEsperienza:
-      "More than the temple at the top, what counts is the effort shared with hundreds of local pilgrims, in single file at a snail's pace on the last stretch. At the top the cold is biting, but it remains one of the most intense experiences of the whole trip.",
+      "More than the temple at the top, what counts is the effort shared with hundreds of local pilgrims, in single file at a snail's pace on the last stretch. At the top the cold is biting (at dawn there was sun, clouds and wind), but it remains one of the most intense experiences of the whole trip.",
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['sri-lanka-2023'],
@@ -148,7 +148,7 @@ export const esperienzeSriLanka: Esperienza[] = [
     cosaPortare: "camera with zoom, hat, water, packed breakfast",
     perChiEAdatta: 'anyone',
     miaEsperienza:
-      "The very early wake-up for the safari at Yala was repaid by lots of different animals, even though seeing a leopard remains a matter of luck. It was a nice way to close the most \"wild\" part of the trip before the beaches of the south.",
+      "The very early wake-up for the safari at Yala was repaid by lots of different animals, even though seeing a leopard remains a matter of luck: we didn't see one, the jeep next to ours did. It was a nice way to close the most \"wild\" part of the trip before the beaches of the south.",
     giudizio: 'la-rifarei',
     alternative: [],
     tripSlugs: ['sri-lanka-2023'],

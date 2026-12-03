@@ -1,7 +1,7 @@
 # Sumatra y Mentawai en dos semanas: Bukittinggi, la selva de Siberut y el mar de Sipora
 
 **Stato bozza:** 🟡 en preparación (estancia en Siberut con Mentawai Tribe hecha por Rick; el resto del itinerario construido a partir de la investigación del 4 de noviembre de 2026. Días del viaje ajustados el 3 de diciembre de 2026 al horario oficial del Mentawai Fast vigente desde el 11 de abril de 2026; precios de los ferris e importe de la tasa de surf sin confirmar, a volver a comprobar)
-**Periodo del viaggio:**
+**Periodo del viaggio:** agosto de 2025
 **Durata:** 14 días, 13 noches
 **Compagni di viaggio:** por libre en Sumatra, con un operador mentawai y sus guías en Siberut, y de nuevo por libre en Sipora; coche con conductor, ferri rápido, canoa a motor, trekking por el barro y barco
 **Categoria:** Asia · Indonesia · Sumatra · Mentawai · giungla · cultura · surf · spiagge
@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-A las Mentawai fui con **Mentawai Tribe**, un operador de Padang que trabaja con guías mentawai de Siberut. Vivimos unos días en la selva con una familia, en su casa. Son lugares increíbles.
+A las Mentawai fui en agosto de 2025 con **Mentawai Tribe**, un operador de Padang que trabaja con guías mentawai de Siberut. Vivimos unos días en la selva con una familia, en su casa. Son lugares increíbles.
 
 Hay que decir enseguida que no es un viaje para todos. Hay barro por todas partes, hay insectos, no hay electricidad y se duerme en una esterilla. Y hay un lado ético que no se puede saltar: se entra en la vida de una familia, y la manera de hacerlo importa. Hablo de ello con detalle en el día 7.
 

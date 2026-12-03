@@ -1,7 +1,7 @@
 # Sumatra and the Mentawai in Two Weeks: Bukittinggi, the Siberut Jungle and the Sea of Sipora
 
 **Stato bozza:** 🟡 work in progress (stay on Siberut with Mentawai Tribe done by Rick; the rest of the itinerary built on research from November 4, 2026. Trip days aligned on December 3, 2026 with the official Mentawai Fast timetable in force since April 11, 2026; ferry prices and the amount of the surf tax are not confirmed and need to be rechecked)
-**Periodo del viaggio:**
+**Periodo del viaggio:** August 2025
 **Durata:** 14 days, 13 nights
 **Compagni di viaggio:** independently in Sumatra, with a Mentawai operator and its guides on Siberut, then independently again on Sipora; car with driver, fast ferry, motorized canoe, trekking through mud and boat
 **Categoria:** Asia · Indonesia · Sumatra · Mentawai · giungla · cultura · surf · spiagge
@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-I went to the Mentawai with **Mentawai Tribe**, an operator based in Padang that works with Mentawai guides from Siberut. We lived for a few days in the jungle with a family, in their home. These places are unreal.
+I went to the Mentawai in August 2025 with **Mentawai Tribe**, an operator based in Padang that works with Mentawai guides from Siberut. We lived for a few days in the jungle with a family, in their home. These places are unreal.
 
 I should say right away that this isn't a trip for everyone. There's mud everywhere, there are insects, there's no electricity and you sleep on a mat. And there's an ethical side you can't skip: you're entering a family's life, and how you do it matters. I talk about it properly on day 7.
 

@@ -33,7 +33,7 @@ export const esperienzeSvezia: Esperienza[] = [
     localita: "Abisko, parque nacional",
     cosE:
       "Una excursión sobre la superficie helada de uno de los lagos del parque nacional de Abisko. Los operadores locales ofrecen dos fórmulas: guiada, en la que te llevan en un trineo enganchado a la moto de nieve del guía (unas 2 horas), o «self-drive», en la que conduces tu propia moto de nieve siguiendo al guía que va en cabeza del grupo (recorridos más largos, incluso de media jornada).",
-    percheFarla: "Es la actividad más adrenalínica de la estancia en Abisko, y el paisaje ártico se recorre de otra manera que al paso lento del trineo de huskies.",
+    percheFarla: "Fue la actividad más adrenalínica de nuestra estancia en Abisko: el paisaje ártico se recorre de otra manera que al paso lento del trineo de huskies.",
     durata: "desde las 2 horas de la versión guiada «en trineo remolcado» hasta media jornada en los tours self-drive más largos",
     periodo: "invierno, cuando el lago está completamente helado, aproximadamente de diciembre a abril",
     costo:
@@ -42,7 +42,7 @@ export const esperienzeSvezia: Esperienza[] = [
     cosaPortare: "El mono térmico y el casco suele facilitarlos el operador, pero conviene preguntarlo al reservar; los guantes gruesos propios hacen falta siempre.",
     perChiEAdatta: "La versión guiada (en trineo remolcado) no requiere experiencia; para el self-drive hacen falta el carné y un mínimo de atención, pero no hace falta haber conducido antes una moto de nieve.",
     miaEsperienza:
-      "El día más adrenalínico de Abisko: velocidad sobre el hielo y un silencio surrealista cada vez que nos parábamos a mirar el panorama.",
+      "El día más adrenalínico de Abisko: velocidad sobre el hielo y un silencio surrealista cada vez que nos parábamos a mirar el panorama. Esa noche la aurora se dejó ver, aunque no por mucho tiempo.",
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['lapponia-svedese-abisko'],
@@ -57,7 +57,7 @@ export const esperienzeSvezia: Esperienza[] = [
     localita: "Abisko, parque nacional",
     cosE:
       "Una excursión nocturna en trineo tirado por huskies por los alrededores de Abisko, organizada en las horas en que la aurora es más probable. Como con la moto de nieve, hay tours «pasajero» (te lleva un musher) y tours «self-drive» en los que conduces tú el trineo, a menudo en pareja, intercambiándose los papeles a mitad de recorrido.",
-    percheFarla: "Fue la noche más bonita del viaje: el movimiento del trineo, el aliento de los perros en el aire helado y el cielo que, con las condiciones adecuadas, se enciende sobre la cabeza.",
+    percheFarla: "El movimiento del trineo, el aliento de los perros en el aire helado y el cielo que, con las condiciones adecuadas, se enciende sobre la cabeza. En este viaje no lo hicimos: en Abisko elegimos la moto de nieve.",
     durata: "una excursión básica dura unas 1-2 horas de conducción propiamente dicha; con recogida y regreso al pueblo la velada ocupa 3-4 horas",
     periodo: "temporada invernal, aproximadamente de diciembre a abril",
     costo:
@@ -65,11 +65,9 @@ export const esperienzeSvezia: Esperienza[] = [
     comePrenotare: "Tour organizado con guía, con recogida directamente en el STF Abisko Turiststation; conviene estar allí unos 45 minutos antes de la salida. En fechas de Nochevieja, cuando la demanda es más alta, mejor reservar con algo de antelación.",
     cosaPortare: "Capas gruesas, guantes y subguantes: en la versión «pasajero» se está inmóvil en el trineo buena parte del tiempo, y el frío se nota más que en el self-drive, donde uno se mueve.",
     perChiEAdatta: "La versión con musher va bien para cualquiera, sin dificultades físicas; el self-drive requiere un mínimo de equilibrio pero ninguna experiencia.",
-    miaEsperienza:
-      "Antes de la salida había silencio, roto solo por los perros inquietos e impacientes por correr. Luego la carrera en la oscuridad casi total, y esa noche la aurora se dejó ver, aunque no por mucho tiempo.",
-    giudizio: 'imperdibile',
+    giudizio: 'da-verificare',
     alternative: [],
-    tripSlugs: ['lapponia-svedese-abisko'],
+    tripSlugs: [],
     imageAlt: "Abedules sin hojas y una extensión de nieve en el Parque Nacional de Abisko, con las montañas de la Laponia en el horizonte",
     immagine: '/images/svezia/husky-sledding-caccia-aurora.jpg',
   },

@@ -6,7 +6,7 @@ export const svezia: Paese = {
   continente: 'Europa',
   titolo: "Laponia sueca: Nochevieja bajo la aurora entre Kiruna y Abisko",
   descrizione:
-    "Siete días en el extremo norte de Suecia, entre Kiruna, que por culpa de la mina se desplaza trozo a trozo, y la estación de montaña de Abisko, que con su microclima seco es uno de los mejores puntos del mundo para ver la aurora boreal. Moto de nieve sobre el lago helado, trineo de huskies bajo el cielo que se enciende y una Nochevieja distinta a todas las demás, aunque pagada al precio de la época más cara del año en esta zona.",
+    "Siete días en el extremo norte de Suecia, entre Kiruna, que por culpa de la mina se desplaza trozo a trozo, y la estación de montaña de Abisko, que con su microclima seco es uno de los mejores puntos del mundo para ver la aurora boreal. Moto de nieve sobre el lago helado, el cielo que se enciende con la aurora y una Nochevieja distinta a todas las demás, aunque pagada al precio de la época más cara del año en esta zona.",
   periodoMigliore: "de finales de diciembre a marzo para la aurora boreal; febrero-marzo para el mismo itinerario a un precio mucho más bajo que en Nochevieja",
   durataConsigliata: "7 días para cubrir Estocolmo (solo tránsito), Kiruna y Abisko sin prisas",
   budgetIndicativo: "1.500 € por persona para un presupuesto básico, 1.800 € para un nivel más cómodo (vuelos, alojamientos, transportes internos, excursiones y comidas incluidos)",

@@ -1,7 +1,7 @@
 # Bulgaria on the snow: sci a Bansko e il Monastero di Rila
 
 **Stato bozza:** 🟢 pronta per il sito
-**Periodo del viaggio:** stagione sciistica
+**Periodo del viaggio:** marzo 2025
 **Durata:** 5-6 giorni
 **Compagni di viaggio:** con amici, auto a noleggio da Sofia, guidata fino a Bansko
 **Categoria:** Europa · Bulgaria · sci · montagna · Balcani
@@ -57,12 +57,12 @@ Il complesso è racchiuso da mura di pietra alte 24 metri, con oltre 300 stanze 
 
 *Regole pratiche per la visita: coprire spalle e ginocchia per entrare in chiesa, niente foto/video all'interno degli edifici religiosi.*
 
-Dopo le giornate sulla neve, il monastero è stato il vero colpo di scena del viaggio: un contrasto totale, e probabilmente il ricordo più forte di tutto il tour.
+Dopo le giornate sulla neve, il monastero è stato il vero colpo di scena del viaggio: un contrasto totale, e probabilmente il ricordo più forte di tutto il tour. Dal monastero siamo tornati a Sofia e abbiamo dormito una notte in centro.
 
 **In pratica:** da Bansko al monastero circa 2 ore di strada, dal monastero a Sofia altre 2 ore circa · complesso e chiesa gratuiti, Museo di Storia Ecclesiastica 5 € · fuori dalle mura ci sono ristoranti e bancarelle per il pranzo · la strada nella valle di Rila d'inverno può essere ghiacciata: partire presto.
 
 ### Giorno 6 — Rientro
-Ultimo tratto verso Sofia e riconsegna dell'auto in aeroporto. Se il volo è nel pomeriggio, la mattina basta per un giro nel centro di **Sofia**: la cattedrale di **Aleksandr Nevskij**, con le cupole dorate, la piccola rotonda paleocristiana di **San Giorgio**, nascosta in un cortile tra i palazzi del governo, e i resti romani di **Serdica**, che si vedono nel sottopassaggio della metro della stazione Serdika. Il centro si gira a piedi, e l'auto si può lasciare in un parcheggio a pagamento.
+Dal centro di Sofia, dove abbiamo dormito, l'ultimo tratto è la riconsegna dell'auto in aeroporto. Se il volo è nel pomeriggio, la mattina basta per un giro nel centro di **Sofia**: la cattedrale di **Aleksandr Nevskij**, con le cupole dorate, la piccola rotonda paleocristiana di **San Giorgio**, nascosta in un cortile tra i palazzi del governo, e i resti romani di **Serdica**, che si vedono nel sottopassaggio della metro della stazione Serdika. Il centro si gira a piedi, e l'auto si può lasciare in un parcheggio a pagamento.
 
 Chi arriva da sud può fermarsi prima alla **Chiesa di Boyana**, ai piedi del monte Vitosha, patrimonio UNESCO per gli affreschi del 1259, tra i più importanti dell'arte medievale dell'Est europeo. Si entra a piccoli gruppi e per pochi minuti, per proteggere le pitture, quindi nei giorni affollati si aspetta un po'. *Prima di riconsegnare l'auto conviene fare il pieno e fotografarla, come al ritiro.*
 
@@ -75,7 +75,7 @@ Chi arriva da sud può fermarsi prima alla **Chiesa di Boyana**, ai piedi del mo
 - **Chicca poco turistica:** le mehane fuori dal centro turistico, dove i prezzi scendono e la cucina è più genuina.
 
 ## Dove abbiamo dormito
-Ho scelto un hotel a Bansko, a pochi minuti a piedi dalla stazione della gondola: comodo per raggiungere le piste al mattino senza muovere l'auto, e a due passi dal centro storico per le serate in mehana. Non era una struttura di marca né particolarmente ricercata, solo una base pratica per la settimana sulla neve.
+Ho scelto un hotel a Bansko, a pochi minuti a piedi dalla stazione della gondola: comodo per raggiungere le piste al mattino senza muovere l'auto, e a due passi dal centro storico per le serate in mehana. Non era una struttura di marca né particolarmente ricercata, solo una base pratica per la settimana sulla neve, e il nome non lo ricordo. L'ultima notte, dopo il Monastero di Rila, l'abbiamo passata in centro a Sofia.
 
 **Alternative vicino alla gondola:**
 *Economiche:* Hotel Dumanov (a circa 150 metri dalla stazione a valle della gondola), La Vien Guest House (5 minuti a piedi, gestione familiare)

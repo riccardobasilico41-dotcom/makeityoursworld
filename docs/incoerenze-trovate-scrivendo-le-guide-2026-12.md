@@ -39,9 +39,9 @@
 - Email ambasciata Vilnius su VS probabilmente con refuso.
 
 ## Lapponia svedese e Islanda
-- IMPORTANTE Islanda: la foto è «eruzione-litli-hrutur» e il Litli-Hrútur ha eruttato 10/7-5/8/2023; i documenti originali si chiamavano «Islanda_Expedition_2023». Probabilmente il viaggio è di fine luglio 2023, non 2024: rivedere con Rick la «correzione anno» (slug islanda-2024!).
-- Islanda: viaggi-dati G2 prezzo campeggio di Vík, racconto dice Skógafoss. paesi/islanda.ts tassa km 6,95 ISK/km: citare quota giornaliera 1.390 ISK.
-- Lapponia: seggiovia 350-450 SEK e pacchetto 2.990 superati; ICEHOTEL 349 (md, esperienze) vs 325 (destinazioni); chiesa di Kiruna interno chiuso fino al 2027; esperienze/destinazioni svezia: aurora «si è fatta vedere» non confermato.
+- IMPORTANTE Islanda: la foto è «eruzione-litli-hrutur» e il Litli-Hrútur ha eruttato 10/7-5/8/2023; i documenti originali si chiamavano «Islanda_Expedition_2023». Probabilmente il viaggio è di fine luglio 2023, non 2024: rivedere con Rick la «correzione anno» (slug islanda-2023!). → Risolto il 3/12/2026: confermato 2023, slug tornato a islanda-2023 con redirect.
+- Islanda: viaggi-dati G2 prezzo campeggio di Vík, racconto dice Skógafoss. → Risolto il 3/12/2026: prima notte a Skógafoss, prezzo di Vík tolto da viaggi-dati. paesi/islanda.ts tassa km 6,95 ISK/km: citare quota giornaliera 1.390 ISK.
+- Lapponia: seggiovia 350-450 SEK e pacchetto 2.990 superati; ICEHOTEL 349 (md, esperienze) vs 325 (destinazioni); chiesa di Kiruna interno chiuso fino al 2027; esperienze/destinazioni svezia: aurora «si è fatta vedere» confermata dall'autore il 3/12/2026.
 
 ## Lofoten e Tromsø
 - 15-tromso.md: funivia 495 NOK (ufficiale 645); aurora 100-160 € e renne da 145 € troppo bassi; Polar Museum 10-18.

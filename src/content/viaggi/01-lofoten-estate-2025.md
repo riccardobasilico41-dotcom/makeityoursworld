@@ -44,7 +44,7 @@ A Bognes abbiamo preso il traghetto per Lødingen (meglio essere al molo 40 minu
 **In pratica:** dall'aeroporto di Bodø al centro sono pochi minuti d'auto · traghetto Bognes-Lødingen circa un'ora, senza prenotazione: si entra in ordine di arrivo e il pedaggio si paga con l'AutoPASS o a bordo · in Norvegia si paga con la carta quasi ovunque, i contanti servono raramente
 
 ### Giorno 3 — Svolvær → Henningsvær
-Colazione da **Kringla**, una panetteria ottima vicino agli appartamenti. Poi la prima vera emozione delle Lofoten: il gommone di **Lofoten Explorer** verso il **Trollfjord**, due ore con le tute termiche fornite dall'equipaggio, guide simpatiche e le aquile di mare a pochi metri dalla barca. È una delle cose più belle del viaggio. *Consiglio: guanti, sottoguanti e cappellino.*
+Colazione da **Kringla** (Kringla Bakeri & Konditori, sulla piazza di Svolvær), una panetteria ottima vicino agli appartamenti. Poi la prima vera emozione delle Lofoten: il gommone di **Lofoten Explorer** verso il **Trollfjord**, due ore con le tute termiche fornite dall'equipaggio, guide simpatiche e le aquile di mare a pochi metri dalla barca. È una delle cose più belle del viaggio. *Consiglio: guanti, sottoguanti e cappellino.*
 
 In tarda mattinata siamo tornati a Svolvær e in mezz'ora d'auto siamo arrivati a **Henningsvær**. Abbiamo pranzato da **Fiskekrogen**, sul canale del villaggio: cibo ottimo. Meglio prenotare e chiedere un tavolo alla finestra, perché l'effetto «piccola Venezia» è vero. Dopo pranzo il famoso campo da calcio: carino, ma rende molto di più in foto, soprattutto dal drone, che visto di persona. Se non vai col drone, alla fine è un campetto da calcio. Poi un giro tra bakery, artigianato e boutique vintage di un paese piccolo ma vivace.
 
@@ -55,7 +55,7 @@ Il pomeriggio era per il **Festvågtind trail**, con partenza dal Festvågtind P
 ### Giorno 4 — Svolvær → Reine → Nesland
 Colazione da Kringla, pieno di benzina e 55 minuti d'auto fino al **Viking Museum di Borg**, che apre verso metà mattina. Merita una visita con calma: un film introduttivo di una ventina di minuti, un'esposizione ben curata e la ricostruzione della longhouse vichinga. Fuori si può tirare con l'arco, lanciare l'ascia o uscire a cavallo e in barca su prenotazione; io ho lasciato perdere, tra il freddo e le attese. Abbiamo pranzato poco dopo mezzogiorno a Leknes, al **DIGG Restaurant**: semplice, buono, non memorabile.
 
-Nel primo pomeriggio siamo arrivati a **Reine** (parcheggio 200 NOK per tre ore) per il **Reinebringen**, il trekking simbolo delle Lofoten: 1.978 scalini di pietra costruiti da sherpa nepalesi, 448 metri di dislivello in 1,1 km. Tecnicamente è facile, sono solo scalini, ma il dislivello si sente. Il tempo medio è tra due e quattro ore; io ci ho messo un'ora e cinquanta in tutto: 45 minuti di salita, mezz'ora in cima e mezz'ora di discesa. *La vista ripaga la fatica, ma solo con cielo sereno.*
+Nel primo pomeriggio siamo arrivati a **Reine** (parcheggio 200 NOK per tre ore) per il **Reinebringen**, il trekking simbolo delle Lofoten: 1.978 scalini di pietra costruiti da sherpa nepalesi, 448 metri di dislivello in 1,1 km. Tecnicamente è facile, sono solo scalini, ma il dislivello si sente. Il tempo medio è tra due e quattro ore; io ci ho messo un'ora e cinquanta in tutto: 45 minuti di salita, mezz'ora in cima e mezz'ora di discesa. *La vista ripaga la fatica, ma solo con cielo sereno.* *Il mio ricordo: è stata una botta di fortuna. C'era il sole, con un vento fortissimo, e il giorno dopo è arrivata la pioggia.*
 
 Abbiamo cenato al **Ramberg Resort**, a due passi dalla spiaggia di Ramberg, e una passeggiata sulla sabbia dopo cena ha chiuso bene la giornata.
 
@@ -143,6 +143,7 @@ isolata e silenziosa del viaggio. È una struttura piccola, senza abbastanza
 recensioni online da poter citare onestamente: mi limito
 quindi a dire che è un rorbu semplice ed essenziale, con l'atmosfera che ci si
 aspetta da questa zona. Poche luci, tanto silenzio, il fiordo a pochi passi.
+*Il mio ricordo: il sole di mezzanotte l'abbiamo visto da qui, dalla rorbu, con il fiordo davanti e il sole a filo del mare. È stato emozionante.*
 Per un giudizio più solido su una struttura della zona, le due
 alternative qui sotto hanno più riscontri online.
 
@@ -190,7 +191,7 @@ Diario di viaggio originale caricato (BHS Travel) — orari ammorbiditi in fase 
 editing, prezzi in NOK e nomi di locali già integrati sopra. Apertura e chiusura riscritte dai ricordi dell'autore (Quaderno dei ricordi). Da recuperare
 ancora: le foto.
 
-**Note di redazione (revisione 22/10/2026):** itinerario riscritto in prosa (VOCE-EDITORIALE.md), fatti invariati. Da verificare: la panetteria compare come «Kringala» (Giorno 3) e «Kringla» (Giorno 4).
+**Note di redazione (revisione 22/10/2026):** itinerario riscritto in prosa (VOCE-EDITORIALE.md), fatti invariati.
 
 **Note di redazione (22/10/2026):** riscritto dal Quaderno dei ricordi; apertura dal momento indicato (sole di mezzanotte, strade, baia di Reine), chiusura con errore (maltempo) e consiglio (camper/van) e la nota «clamorose se ti piace la natura». Nessun nome nuovo da inserire («non saprei»); prima persona dell'itinerario lasciata com'è (viaggio fatto tutto).
 
@@ -202,6 +203,8 @@ ancora: le foto.
 - [ ] mappa dell'itinerario complessivo (Oslo → Bodø → Svolvær → Reine/Nesland → Å)
 
 ## Nota su questa bozza
+Risposte di Rick (dicembre 2026): la panetteria è Kringla Bakeri & Konditori, sulla piazza di Svolvær (nome verificato online); sole di mezzanotte visto dalla rorbu di Nesland; Reinebringen con il sole e molto vento, pioggia il giorno dopo.
+
 Flytoget allineato al 15/11/2026 su flytoget.no: 276 NOK adulto Oslo S-aeroporto, 19 minuti dal centro (prima nel Giorno 1 c'erano 19 minuti e 210 NOK).
 
 ## Tag

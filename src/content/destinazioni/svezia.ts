@@ -379,7 +379,7 @@ export const destinazioniSvezia: Destinazione[] = [
     costi: "Il centro si visita gratis; la chiesa è chiusa fino alla riapertura prevista nel 2027. La miniera LKAB costa 590 SEK (circa 52 €) a persona per il tour guidato di 3 ore. L'ICEHOTEL costa 325 SEK (circa 29 €) per la sola visita di giorno fino a dicembre 2026, da 3.995 SEK (circa 350 €) a notte per 2 persone per dormire in una camera di ghiaccio. Doppia in hotel di fascia media in città: indicativamente 100-150 €/notte. Budget giornaliero a persona, indicativo: 80-110 € con ostello STF e spesa al supermercato; 160-230 € con hotel in centro e due pasti fuori (30-50 € a pasto); oltre 400 € con notte all'ICEHOTEL e un tour guidato.",
     erroriDaEvitare: [],
     miaEsperienza:
-      'Kiruna per me è stata una base pratica più che una meta: all\'andata l\'essenzialità dello STF, al ritorno la spa dell\'Elite Hotel Frost, e sullo sfondo la chiesa rossa e il centro in trasformazione.',
+      'Kiruna per me è stata una base pratica più che una meta: all\'andata l\'essenzialità dello STF, al ritorno la spa dell\'Elite Hotel Frost, in mezzo il Capodanno in un pub famoso del centro (mi sembra si chiamasse Bishops Arms), e sullo sfondo la chiesa rossa e il centro in trasformazione.',
     luoghi: [
       {
         nome: "Chiesa di Kiruna",
@@ -597,7 +597,7 @@ export const destinazioniSvezia: Destinazione[] = [
     giorniConsigliati: '2-3 notti, cuore del viaggio',
     visitataPersonalmente: true,
     introduzione: 'Il motivo del viaggio: un parco nazionale con un microclima secco che ne fa uno dei posti migliori al mondo per vedere l\'aurora boreale, e la base per motoslitta, husky sledding e la Aurora Sky Station.',
-    percheAndarci: 'Prima di tutto per l\'aurora boreale. Poi per la natura artica del parco nazionale e per le due attività più adrenaliniche del viaggio.',
+    percheAndarci: 'Prima di tutto per l\'aurora boreale. Poi per la natura artica del parco nazionale e per la motoslitta sul lago ghiacciato, l\'attività più adrenalinica del viaggio.',
     cosaVedere: [
       'La vista dalla Aurora Sky Station, in cima al monte Nuolja',
       'Il lago ghiacciato del parco nazionale',
@@ -619,7 +619,7 @@ export const destinazioniSvezia: Destinazione[] = [
       'Non tenere un margine extra sui trasporti: con il freddo estremo i treni a volte vengono cancellati (non spesso, ma succede), e in quei casi i taxi della zona tendono ad alzare un po\' i prezzi',
     ],
     miaEsperienza:
-      'Abisko è stato il cuore del viaggio: la cena in quota alla Aurora Sky Station, la motoslitta sul lago ghiacciato e l\'husky sledding sotto un cielo che a un certo punto si è acceso sul serio. Sono i ricordi più forti della settimana.',
+      'Abisko è stato il cuore del viaggio: la cena in quota alla Aurora Sky Station, la motoslitta sul lago ghiacciato e, quella sera, l\'aurora che si è fatta vedere, anche se non a lungo. Sono i ricordi più forti della settimana.',
     luoghi: [
       {
         nome: "Aurora Sky Station",
@@ -652,7 +652,7 @@ export const destinazioniSvezia: Destinazione[] = [
         quando: "Inverno, con la neve.",
         tempo: "mezza giornata",
         costo: "uscita serale con caccia all'aurora 240 €; versioni di giorno più brevi da 70 €",
-        consiglio: "Sotto l'aurora è un'emozione che resta.",
+        consiglio: "Noi non l'abbiamo fatto: ad Abisko abbiamo scelto la motoslitta. A Capodanno i posti finiscono presto, quindi va prenotato prima di partire.",
       },
       {
         nome: "Parco nazionale di Abisko e Lapporten",

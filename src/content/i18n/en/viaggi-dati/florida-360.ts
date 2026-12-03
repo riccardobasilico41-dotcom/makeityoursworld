@@ -14,7 +14,7 @@ export const florida360Meta: TripMeta = {
   ],
   criticita: [
     'The pace is very dense, with driving days of up to 5 hours',
-    "Several hotels (Key West/Marathon, Naples/Everglades) aren't recorded by name because of the organizing DMC's policy: they're flagged with alternatives instead of an invented opinion",
+    "The Key West/Marathon stay isn't recorded by name (the organizing DMC's policy) and I don't remember it: it's flagged with alternatives instead of an invented opinion",
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
@@ -47,7 +47,7 @@ export const florida360Meta: TripMeta = {
     {
       titoloGiorno: 'Day 2 — Key West',
       tratta: 'Miami → Key West',
-      pernottamento: 'hotel not recorded (Key West/Marathon)',
+      pernottamento: 'place not remembered (Key West/Marathon)',
       statoPernottamento: 'da-confermare',
       intensita: 'intenso',
       destinazioneSlug: 'key-west-marathon',
@@ -57,7 +57,7 @@ export const florida360Meta: TripMeta = {
     {
       titoloGiorno: 'Day 3 — Key West and Marathon',
       tratta: 'Key West → Bahia Honda → Marathon',
-      pernottamento: 'hotel not recorded (Key West/Marathon)',
+      pernottamento: 'place not remembered (Key West/Marathon)',
       statoPernottamento: 'da-confermare',
       intensita: 'intenso',
       destinazioneSlug: 'key-west-marathon',
@@ -67,8 +67,8 @@ export const florida360Meta: TripMeta = {
     {
       titoloGiorno: 'Day 4 — Everglades and Naples',
       tratta: 'Marathon → Everglades → Naples',
-      pernottamento: 'hotel not recorded (Naples/Everglades)',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Hilton Naples, 5111 Tamiami Trail North',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       destinazioneSlug: 'everglades-naples',
       immagine: '/images/viaggi/florida-360/giorno-4-everglades-alligator.jpg',
@@ -86,7 +86,7 @@ export const florida360Meta: TripMeta = {
     },
     {
       titoloGiorno: 'Day 6 — Orlando (theme park)',
-      tratta: 'Full day at the theme park',
+      tratta: 'Full day at Universal',
       pernottamento: 'private rental villa (Kissimmee/Championsgate)',
       statoPernottamento: 'provato',
       intensita: 'intenso',

@@ -21,7 +21,7 @@ export const guidaEgittoCompleto: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Questo è il giro lungo, fatto con amici in autonomia: autisti privati, un fuoristrada con operatore autorizzato a Siwa, un volo interno, tre notti di crociera da Assuan a Luxor e un centro diving sul Mar Rosso. L\'ordine limita i ritorni: prima il Cairo, poi il deserto occidentale fino a Siwa e ritorno, quindi l\'Alto Egitto scendendo il Nilo, e alla fine il mare, da cui si rientra in Italia.',
+    'Questo è il giro lungo, fatto con amici in autonomia: autisti privati, un fuoristrada con operatore autorizzato a Siwa, un volo interno, tre notti di crociera da Assuan a Luxor su una dahabiya e un centro diving sul Mar Rosso. L\'ordine limita i ritorni: prima il Cairo, poi il deserto occidentale fino a Siwa e ritorno, quindi l\'Alto Egitto scendendo il Nilo, e alla fine il mare, da cui si rientra in Italia.',
     'Qui trovi per ogni giorno strade e chilometri, i biglietti dei siti al prezzo della biglietteria ufficiale, le coordinate, poi visto, permessi per il deserto, soldi, truffe comuni, regole per le immersioni, numeri di emergenza, Ambasciata al Cairo e consolati onorari.',
     'I prezzi per i turisti stranieri in Egitto sono cambiati più volte dal 2024. Quelli che trovi sono di fine ottobre 2026: prima di partire ricontrollali su egymonuments.com.',
   ],
@@ -257,7 +257,7 @@ export const guidaEgittoCompleto: Guida = {
       titolo: 'Philae e l\'imbarco sulla crociera',
       paginaSito: '/destinazioni/egitto/assuan-abu-simbel',
       racconto:
-        'La mattina il tempio di Philae, dedicato a Iside e anche lui spostato su un\'isola più alta; si arriva in barca dal molo di Shellal. Lungo la strada la diga alta e l\'obelisco incompiuto, rimasto nella cava perché si era crepato. Nel primo pomeriggio ci siamo imbarcati sulla nave, ormeggiata lungo la Corniche: la prima notte resta ferma ad Assuan.',
+        'La mattina il tempio di Philae, dedicato a Iside e anche lui spostato su un\'isola più alta; si arriva in barca dal molo di Shellal. Lungo la strada la diga alta e l\'obelisco incompiuto, rimasto nella cava perché si era crepato. Nel primo pomeriggio ci siamo imbarcati sulla dahabiya, la barca a vela del Nilo. Il nome non lo so. La prima notte si resta ad Assuan.',
       tratte: [{ da: 'Obelisco incompiuto', a: 'Molo per Philae', km: 7, minuti: 9 }],
       luoghi: [
         { nome: 'Tempio di Philae', biglietto: '550 EGP più la barca (300-500 EGP a barca)', gps: [24.02525, 32.88419], nota: 'Biglietteria e imbarco al molo.', fonti: ['egymon', 'articolo', 'osm'] },
@@ -265,23 +265,23 @@ export const guidaEgittoCompleto: Guida = {
         { nome: 'Diga alta di Assuan', gps: [23.97041, 32.8749], fonti: ['osm'] },
       ],
       mangiare: [],
-      dormire: 'Nave da crociera, ormeggiata ad Assuan.',
-      costiNoti: ['Crociera Assuan-Luxor 3 notti: 400-1.000 $ a persona secondo la nave'],
-      nota: 'Prima di prenotare chiedi cosa è incluso: ingressi, guida, bevande, mance. Le offerte last minute dei procacciatori al porto spesso nascondono navi vecchie o ingressi esclusi.',
+      dormire: 'Dahabiya (il nome non lo so), ormeggiata ad Assuan.',
+      costiNoti: ['Dahabiya: 250-500 $ a persona a notte', 'Nave classica Assuan-Luxor, 3 notti: 400-1.000 $ a persona'],
+      nota: 'Prima di prenotare chiedi cosa è incluso: ingressi, guida, bevande, mance. Le offerte last minute dei procacciatori al porto spesso nascondono barche vecchie o ingressi esclusi.',
     },
     {
       numero: 13,
       titolo: 'Crociera: Kom Ombo ed Edfu',
       racconto:
-        'La nave è salpata all\'alba verso nord. A metà mattina Kom Ombo, l\'unico tempio doppio d\'Egitto, per Sobek, il dio coccodrillo, e per Horus, con il piccolo museo delle mummie di coccodrillo. Nel pomeriggio Edfu, il tempio di Horus, il meglio conservato del Paese. Le navi attraccano tutte alla stessa ora: chi scende per primo trova meno gente.',
+        'Siamo salpati all\'alba verso nord. A metà mattina Kom Ombo, l\'unico tempio doppio d\'Egitto, per Sobek, il dio coccodrillo, e per Horus, con il piccolo museo delle mummie di coccodrillo. Nel pomeriggio Edfu, il tempio di Horus, il meglio conservato del Paese. Le grandi navi attraccano tutte alla stessa ora: chi arriva prima di loro trova meno gente.',
       tratte: [],
-      senzaStrada: 'In nave sul Nilo: Assuan-Kom Ombo-Edfu, circa 115 km (la stessa tratta su strada è di 114 km, 1 ora e mezza).',
+      senzaStrada: 'In dahabiya sul Nilo: Assuan-Kom Ombo-Edfu, circa 115 km (la stessa tratta su strada è di 114 km, 1 ora e mezza).',
       luoghi: [
         { nome: 'Tempio di Kom Ombo', biglietto: '450 EGP, spesso incluso nel pacchetto', gps: [24.45207, 32.92841], fonti: ['egymon', 'osm'] },
-        { nome: 'Tempio di Horus a Edfu', biglietto: '550 EGP, spesso incluso nel pacchetto', gps: [24.97722, 32.87249], nota: 'Al tempio si va in calesse: prezzo fissato dalla nave, mancia a parte.', fonti: ['egymon', 'osm'] },
+        { nome: 'Tempio di Horus a Edfu', biglietto: '550 EGP, spesso incluso nel pacchetto', gps: [24.97722, 32.87249], nota: 'Al tempio si va in calesse: prezzo spesso fissato dall\'equipaggio, mancia a parte.', fonti: ['egymon', 'osm'] },
       ],
       mangiare: [],
-      dormire: 'Nave da crociera.',
+      dormire: 'Dahabiya.',
       nota: 'Sul ponte la sera fa fresco anche a ottobre.',
     },
     {
@@ -289,15 +289,15 @@ export const guidaEgittoCompleto: Guida = {
       titolo: 'Esna, Karnak e il tempio di Luxor',
       paginaSito: '/destinazioni/egitto/luxor',
       racconto:
-        'La nave è passata per la chiusa di Esna, dove a volte i venditori lanciano tovaglie e galabeye dalle barche fino al ponte. Siamo arrivati a Luxor a fine mattinata. Il pomeriggio Karnak, con la sala ipostila di 134 colonne e il lago sacro, e al tramonto il tempio di Luxor, collegato a Karnak dal viale delle sfingi riaperto nel 2021.',
+        'Siamo passati per la chiusa di Esna, dove a volte i venditori lanciano tovaglie e galabeye dalle barche fino al ponte delle navi. Siamo arrivati a Luxor a fine mattinata. Il pomeriggio Karnak, con la sala ipostila di 134 colonne e il lago sacro, e al tramonto il tempio di Luxor, collegato a Karnak dal viale delle sfingi riaperto nel 2021.',
       tratte: [],
-      senzaStrada: 'In nave: Edfu-Esna-Luxor, circa 125 km (su strada 126 km, 1 ora e tre quarti). A Luxor si va a piedi o in Uber.',
+      senzaStrada: 'In dahabiya: Edfu-Esna-Luxor, circa 125 km (su strada 126 km, 1 ora e tre quarti). A Luxor si va a piedi o in Uber.',
       luoghi: [
         { nome: 'Karnak', biglietto: '600 EGP', gps: [25.71969, 32.65273], fonti: ['egymon', 'osm'] },
         { nome: 'Tempio di Luxor', orari: 'Aperto fino a sera, più bello illuminato', biglietto: '500 EGP', gps: [25.69953, 32.63907], fonti: ['egymon', 'osm'] },
       ],
       mangiare: [],
-      dormire: 'Nave da crociera, ormeggiata a Luxor: ultima notte a bordo.',
+      dormire: 'Dahabiya: ultima notte a bordo.',
       costiNoti: ['Karnak: 600 EGP', 'Tempio di Luxor: 500 EGP'],
     },
     {
@@ -452,7 +452,7 @@ export const guidaEgittoCompleto: Guida = {
     {
       titolo: 'Crociera e immersioni',
       righe: [
-        { voce: 'Nave o dahabiya', valore: 'La nave classica (60-150 cabine, guida di gruppo spesso inclusa) è la più facile da incastrare. La dahabiya a vela (6-12 cabine, 4-5 notti) attracca dove le navi non si fermano, ma costa circa il doppio: 250-500 $ a persona a notte.', fonti: ['articolo'] },
+        { voce: 'Nave o dahabiya', valore: 'Io ho fatto la dahabiya. La nave classica (60-150 cabine, guida di gruppo spesso inclusa) è la più facile da incastrare e costa meno. La dahabiya a vela (6-12 cabine, 4-5 notti) attracca dove le navi non si fermano, ma costa circa il doppio: 250-500 $ a persona a notte.', fonti: ['articolo'] },
         { voce: 'Brevetti', valore: 'Con l\'Open Water (18 metri) si fanno Abu Dabbab, i reef dalla riva e molte uscite in barca. Per Elphinstone e le crociere del sud serve di norma l\'Advanced; per Brothers e Daedalus anche almeno 50 immersioni registrate.', fonti: ['articolo'] },
         { voce: 'Regole dei parchi marini', valore: 'Guanti vietati, vietato toccare il corallo e dare da mangiare ai pesci; in alcuni siti limiti orari e niente notturne.', fonti: ['articolo'] },
         { voce: 'Prima del volo', valore: 'Almeno 18-24 ore tra l\'ultima immersione e il volo: l\'itinerario lascia l\'ultimo pomeriggio libero.', fonti: ['articolo'] },
@@ -543,11 +543,11 @@ export const guidaEgittoCompleto: Guida = {
     },
     {
       gruppo: 'Da prenotare prima',
-      nota: 'Nomi di operatori a Siwa, navi da crociera e centri diving non annotati nel viaggio: conviene sceglierli con recensioni recenti e chiedere per iscritto cosa è incluso.',
+      nota: 'Nomi dell\'operatore a Siwa, della dahabiya e del centro diving non annotati nel viaggio: conviene sceglierli con recensioni recenti e chiedere per iscritto cosa è incluso.',
       voci: [
         { nome: 'Grand Egyptian Museum', cosa: 'Biglietto a fascia oraria, solo online', stato: 'ufficiale', fonti: ['articolo'] },
         { nome: 'Operatore autorizzato a Siwa', cosa: 'Fuoristrada e permesso per il Grande Mare di Sabbia', stato: 'usato', avviso: 'Nome non annotato: tempi e costi del permesso da chiedere all\'operatore.', fonti: ['articolo'] },
-        { nome: 'Crociera Assuan-Luxor', cosa: 'Tre notti, nave classica; con mesi di anticipo per ottobre-novembre e Natale', stato: 'usato', fonti: ['articolo'] },
+        { nome: 'Crociera Assuan-Luxor', cosa: 'Tre notti in dahabiya (o nave classica); con mesi di anticipo per ottobre-novembre e Natale', stato: 'usato', fonti: ['articolo'] },
         { nome: 'Centro diving a Marsa Alam', cosa: 'Pacchetto da 6-10 immersioni, Elphinstone solo con Advanced', stato: 'usato', fonti: ['articolo'] },
       ],
     },
@@ -559,7 +559,7 @@ export const guidaEgittoCompleto: Guida = {
       { voce: 'Biglietti dei siti', costo: '180-240 €', nota: 'più 55-60 € con Seti I e l\'interno di Cheope; Nefertari a parte, se aperta' },
       { voce: 'Volo Cairo-Assuan', costo: '70-140 €' },
       { voce: 'Autisti e trasferimenti', costo: '300-450 €', nota: 'a testa, in due' },
-      { voce: 'Crociera Assuan-Luxor, 3 notti', costo: '400-1.000 $' },
+      { voce: 'Crociera sul Nilo, 3 notti', costo: '400-1.000 $', nota: 'nave classica; la dahabiya costa 250-500 $ a persona a notte' },
       { voce: 'Siwa ed escursione nel deserto', costo: '60-150 €' },
       { voce: 'Alloggi fuori dalla crociera', costo: '40-100 €', nota: 'a notte a camera' },
       { voce: 'Immersioni', costo: '300-450 €', nota: '6-8 immersioni con attrezzatura' },
@@ -662,7 +662,7 @@ export const guidaEgittoCompleto: Guida = {
     'Orari dei siti oltre all\'apertura di Giza',
     'Ospedali con telefono fuori dal Cairo; posizione delle camere iperbariche',
     'Prezzi di autisti, crociere, mongolfiere e diving: indicativi',
-    'Nomi di hotel, nave, operatore di Siwa e centro diving: non annotati',
+    'Nomi di hotel, dahabiya, operatore di Siwa e centro diving: non annotati',
   ],
   fonti: [
     { id: 'vs', titolo: 'Viaggiare Sicuri, scheda Egitto (agg. 21/07/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/EGY.json' },

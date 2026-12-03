@@ -9,7 +9,7 @@ export const consiglioDoveAndareLuglio: Consiglio = {
     en: 'The granite tip of Henningsvær with the stadium, the stockfish racks and the Lofoten islets in the blue sea',
     es: 'La punta de granito de Henningsvær con el estadio, los secaderos de bacalao y los islotes de las Lofoten en el mar azul',
   },
-  viaggi: ['lofoten-estate-2025', 'islanda-2024', 'okinawa-estate', 'svizzera-alpi-van', 'brasile-itinerario', 'scozia-highlands-distillerie'],
+  viaggi: ['lofoten-estate-2025', 'islanda-2023', 'okinawa-estate', 'svizzera-alpi-van', 'brasile-itinerario', 'scozia-highlands-distillerie'],
   testi: {
     it: {
       titolo: 'Dove andare a luglio: 10 mete per scappare dal caldo',
@@ -33,7 +33,7 @@ A [Okinawa](/destinazioni/giappone/okinawa-naha) la stagione delle piogge finisc
 Luglio è alta stagione alle Lofoten: sole di mezzanotte fino a fine mese, massime di 16 gradi e vento freddo anche d'estate. Il [giro di 7 giorni](/viaggi/lofoten-estate-2025) è stato fatto proprio a luglio, tra [Reine](/destinazioni/norvegia/reine), [Henningsvær](/destinazioni/norvegia/henningsvaer) e i sentieri sulle creste. È tra i Paesi più cari d'Europa: circa 265 € al giorno in fascia media, con i soli pasti che fanno 500-600 € a testa a settimana.
 
 ### Islanda
-Con luglio aprono le strade F degli altopiani, e a Reykjavík le massime arrivano a 15 gradi con poca pioggia. È alta stagione, e auto, campeggi e alloggi vanno prenotati con molto anticipo. Il [giro dell'Islanda in tenda](/viaggi/islanda-2024) è di fine luglio e passa da [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon); il campeggio abbassa molto un conto medio di circa 255 € al giorno.
+Con luglio aprono le strade F degli altopiani, e a Reykjavík le massime arrivano a 15 gradi con poca pioggia. È alta stagione, e auto, campeggi e alloggi vanno prenotati con molto anticipo. Il [giro dell'Islanda in tenda](/viaggi/islanda-2023) è di fine luglio e passa da [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon); il campeggio abbassa molto un conto medio di circa 255 € al giorno.
 
 ### Alpi svizzere
 A luglio tutti i passi alpini svizzeri sono aperti, da Grimsel a Furka, e a Interlaken si sta sui 24 gradi. I temporali del pomeriggio sono frequenti, quindi le salite in quota conviene farle al mattino, verso [Lauterbrunnen](/destinazioni/svizzera/lauterbrunnen) o [Zermatt](/destinazioni/svizzera/zermatt). In [van tra le Alpi Bernesi](/viaggi/svizzera-alpi-van) si spendono 150-200 franchi al giorno in due, funivie escluse.
@@ -101,7 +101,7 @@ In [Okinawa](/destinazioni/giappone/okinawa-naha) the rainy season usually ends 
 July is high season in the Lofoten: midnight sun until the end of the month, 16 °C highs and a cold wind even in summer. The [7-day trip](/viaggi/lofoten-estate-2025) was done in July, between [Reine](/destinazioni/norvegia/reine), [Henningsvær](/destinazioni/norvegia/henningsvaer) and the ridge trails. It is one of Europe's most expensive countries: about €265 a day mid-range, with meals alone costing €500-600 per person a week.
 
 ### Iceland
-July is when the highland F-roads open, and Reykjavík highs reach 15 °C with little rain. It is high season, and cars, campsites and rooms need booking well ahead. The [Iceland tent trip](/viaggi/islanda-2024) took place in late July and passes [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon); camping brings down a mid-range bill of about €255 a day.
+July is when the highland F-roads open, and Reykjavík highs reach 15 °C with little rain. It is high season, and cars, campsites and rooms need booking well ahead. The [Iceland tent trip](/viaggi/islanda-2023) took place in late July and passes [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon); camping brings down a mid-range bill of about €255 a day.
 
 ### Swiss Alps
 In July every Swiss Alpine pass is open, from Grimsel to Furka, and Interlaken sits around 24 °C. Afternoon thunderstorms are frequent, so high-altitude trips are best done in the morning, towards [Lauterbrunnen](/destinazioni/svizzera/lauterbrunnen) or [Zermatt](/destinazioni/svizzera/zermatt). By [van through the Bernese Alps](/viaggi/svizzera-alpi-van) two people spend 150-200 francs a day, cable cars excluded.
@@ -169,7 +169,7 @@ En [Okinawa](/destinazioni/giappone/okinawa-naha) la época de lluvias suele ter
 Julio es temporada alta en las Lofoten: sol de medianoche hasta final de mes, máximas de 16 grados y viento frío incluso en verano. La [ruta de 7 días](/viaggi/lofoten-estate-2025) se hizo justo en julio, entre [Reine](/destinazioni/norvegia/reine), [Henningsvær](/destinazioni/norvegia/henningsvaer) y los senderos de las crestas. Es de los países más caros de Europa: unos 265 € al día en gama media, y solo las comidas suman 500-600 € por persona a la semana.
 
 ### Islandia
-En julio abren las carreteras F de las tierras altas, y en Reikiavik las máximas llegan a 15 grados con poca lluvia. Es temporada alta, y coche, campings y alojamientos se reservan con mucha antelación. La [vuelta a Islandia en tienda](/viaggi/islanda-2024) es de finales de julio y pasa por [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon); la acampada baja mucho una cuenta media de unos 255 € al día.
+En julio abren las carreteras F de las tierras altas, y en Reikiavik las máximas llegan a 15 grados con poca lluvia. Es temporada alta, y coche, campings y alojamientos se reservan con mucha antelación. La [vuelta a Islandia en tienda](/viaggi/islanda-2023) es de finales de julio y pasa por [Jökulsárlón](/destinazioni/islanda/skaftafell-jokulsarlon); la acampada baja mucho una cuenta media de unos 255 € al día.
 
 ### Alpes suizos
 En julio todos los puertos alpinos suizos están abiertos, del Grimsel al Furka, y en Interlaken se está a unos 24 grados. Las tormentas de la tarde son frecuentes, así que las subidas en altura conviene hacerlas por la mañana, hacia [Lauterbrunnen](/destinazioni/svizzera/lauterbrunnen) o [Zermatt](/destinazioni/svizzera/zermatt). En [furgoneta por los Alpes berneses](/viaggi/svizzera-alpi-van) se gastan 150-200 francos al día entre dos, teleféricos aparte.

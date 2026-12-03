@@ -5,6 +5,8 @@ import type { Guida } from './types'
  * (15 giorni con amici, in autonomia, treni ad alta velocità).
  * Ingresso, emergenze, ambasciata e consolati, salute: Viaggiare Sicuri (agg. 08/10/2026).
  * Città Proibita: sito ufficiale del Palace Museum (consultato il 2/11/2026).
+ * Simatai e Gubei Water Town (visita serale): TravelChinaGuide, agg. 30/11/2026; il sito ufficiale wtown.com
+ * non pubblica prezzi e orari in forma leggibile (consultato il 3/12/2026).
  * Biglietti e orari degli altri siti non sono stati verificati: la guida rimanda ai siti ufficiali.
  *
  * Distanze su strada: OSRM su OpenStreetMap. Treni, voli e traghetti: distanza in linea d'aria,
@@ -34,7 +36,7 @@ export const guidaCinaClassica: Guida = {
   ],
   tappe: [
     { nome: 'Pechino', gps: [39.90571, 116.3913], giorno: 'G1-G4', etichetta: 'sinistra' },
-    { nome: 'Jinshanling', gps: [40.68474, 117.23675], giorno: 'G3', etichetta: 'destra' },
+    { nome: 'Gubei e Simatai', gps: [40.64891, 117.26699], giorno: 'G3', etichetta: 'destra' },
     { nome: 'Xi\'an', gps: [34.261, 108.94234], giorno: 'G5-G6', etichetta: 'sinistra' },
     { nome: 'Esercito di Terracotta', gps: [34.40709, 109.22929], giorno: 'G6', etichetta: 'destra' },
     { nome: 'Shanghai', gps: [31.23127, 121.47002], giorno: 'G7-G10', etichetta: 'destra' },
@@ -88,30 +90,40 @@ export const guidaCinaClassica: Guida = {
     },
     {
       numero: 3,
-      titolo: 'La Grande Muraglia a Jinshanling',
-      paginaSito: '/esperienze/cina/muraglia-jinshanling',
+      titolo: 'La Grande Muraglia a Simatai e la Gubei Water Town',
+      paginaSito: '/destinazioni/cina/pechino',
       racconto:
-        'Giornata intera: partenza presto e circa due ore e mezza di trasferimento. Jinshanling è il tratto solo in parte restaurato più accessibile da Pechino, una decina di chilometri sul crinale con torri mezze crollate. Si cammina tre o quattro ore su gradini irregolari, senza ombra e senza punti di ristoro. Dopo mezz\'ora di cammino ci siamo voltati e non c\'era nessuno.',
-      tratte: [{ da: 'Pechino', a: 'Jinshanling', km: 146, minuti: 105, nelMioViaggio: 'circa 2 ore e mezza' }],
+        'Il tratto di Muraglia che abbiamo fatto noi è Simatai, sopra la Gubei Water Town, un borgo d\'acqua ricostruito ai piedi delle mura. Ci siamo arrivati con il transfer organizzato dall\'hotel di Pechino e abbiamo dormito nel borgo; si può prenotare anche un\'auto con DiDi. Simatai è l\'unico tratto vicino a Pechino aperto anche di sera, con le torri illuminate: di sera si sale e si scende solo in funivia, e si cammina tra la quinta e la sesta torre est. Chi ha una giornata intera e vuole un tratto poco restaurato ha Jinshanling; Mutianyu si fa in mezza giornata.',
+      tratte: [{ da: 'Pechino', a: 'Gubei Water Town', km: 133, minuti: 98, nelMioViaggio: 'transfer organizzato dall\'hotel' }],
       luoghi: [
         {
-          nome: 'Grande Muraglia di Jinshanling',
+          nome: 'Gubei Water Town e Muraglia di Simatai',
+          indirizzo: 'Gubeikou, distretto di Miyun, Pechino',
+          orari: 'Visita serale della Muraglia: maggio-ottobre 18:30-21:40; novembre-aprile 17:30-20:10, venerdì e sabato fino alle 20:40',
+          biglietto: 'Visita serale solo a pacchetto: borgo, Muraglia e funivia andata e ritorno 280 CNY adulti. Ospiti degli hotel del borgo: borgo gratis, Muraglia e funivia 120 CNY',
+          web: 'wtown.com',
+          gps: [40.64891, 117.26699],
+          nota: 'Prenota almeno un giorno prima sull\'account WeChat ufficiale della Gubei Water Town o tramite agenzia. Di sera è aperto solo il tratto tra la quinta e la sesta torre est, con funivia obbligatoria; dalla stazione a monte circa 15 minuti a piedi. Per il tramonto sali 30-60 minuti prima; da novembre a gennaio il sole tramonta prima dell\'apertura serale.',
+          fonti: ['tcg-simatai', 'wtown', 'osm'],
+        },
+        {
+          nome: 'Grande Muraglia di Jinshanling (alternativa)',
           indirizzo: 'Contea di Luanping, Hebei',
           gps: [40.68474, 117.23675],
-          nota: 'Biglietto e orari non verificati: controlla prima di partire. Acqua, cappello e scarpe con una buona suola. Alternative: Mutianyu (mezza giornata, seggiovia e slittino), Gubei e Simatai (visitabile di notte), Badaling solo come ultima risorsa.',
+          nota: 'Non l\'abbiamo fatta: giornata intera da Pechino, circa 2 ore e mezza per lato e 3-4 ore di cammino senza ombra né punti di ristoro. Biglietto e orari non verificati.',
           fonti: ['osm'],
         },
       ],
       mangiare: [],
-      dormire: 'Pechino.',
+      dormire: 'Gubei Water Town, in uno degli hotel del borgo: così l\'ingresso al borgo è compreso.',
     },
     {
       numero: 4,
       titolo: 'Tempio del Cielo e Palazzo d\'Estate',
       paginaSito: '/destinazioni/cina/pechino',
       racconto:
-        'Sveglia presto e Tempio del Cielo all\'apertura, per il parco più che per il tempio: ogni mattina centinaia di pensionati ballano, cantano, giocano a carte e si allenano con la spada. Alle dieci è già finito tutto. Il pomeriggio al Palazzo d\'Estate, sul lago Kunming, più piacevole da camminare della Città Proibita. Ultima serata negli hutong.',
-      tratte: [],
+        'Il Giorno 4 comincia con il transfer da Gubei: siamo partiti presto dal borgo e siamo andati dritti al Tempio del Cielo, circa due ore di strada. Ci si va per il parco più che per il tempio: ogni mattina centinaia di pensionati ballano, cantano, giocano a carte e si allenano con la spada. Alle dieci è già finito tutto. Il pomeriggio al Palazzo d\'Estate, sul lago Kunming, più piacevole da camminare della Città Proibita. Ultima serata negli hutong.',
+      tratte: [{ da: 'Gubei Water Town', a: 'Tempio del Cielo', km: 131, minuti: 101, nelMioViaggio: 'transfer al mattino presto, circa 2 ore' }],
       senzaStrada: 'In metropolitana: Tempio del Cielo e Palazzo d\'Estate sono ai lati opposti della città.',
       luoghi: [
         {
@@ -240,7 +252,7 @@ export const guidaCinaClassica: Guida = {
       titolo: 'Un villaggio d\'acqua',
       paginaSito: '/destinazioni/cina/shanghai',
       racconto:
-        'Una giornata in uno dei borghi sui canali intorno a Shanghai. Zhujiajiao è a un\'ora di metropolitana, il più comodo e il più commerciale. Tongli si abbina a Suzhou, Wuzhen è il più curato e fotogenico (il settore ovest di notte), Nanxun il meno battuto e ancora in parte abitato. Chi vuole solo vedere un canale prenda Zhujiajiao; chi ha una notte da spendere dorma a Wuzhen.',
+        'Come villaggio d\'acqua noi abbiamo scelto Suzhou, con i suoi canali. Chi vuole un borgo vero e proprio ha quelli sui canali intorno a Shanghai. Zhujiajiao è a un\'ora di metropolitana, il più comodo e il più commerciale. Tongli si abbina a Suzhou, Wuzhen è il più curato e fotogenico (il settore ovest di notte), Nanxun il meno battuto e ancora in parte abitato. Chi vuole solo vedere un canale prenda Zhujiajiao; chi ha una notte da spendere dorma a Wuzhen.',
       tratte: [{ da: 'Shanghai', a: 'Zhujiajiao', km: 47, minuti: 34, nelMioViaggio: 'circa un\'ora in metropolitana' }],
       luoghi: [
         {
@@ -491,7 +503,7 @@ export const guidaCinaClassica: Guida = {
       { voce: 'Hotel a Hong Kong', nota: 'la voce più cara del viaggio' },
       { voce: 'Pasti in Cina continentale', costo: '4-10 €' },
       { voce: 'Città Proibita', costo: '60 CNY', nota: '40 CNY da novembre a marzo' },
-      { voce: 'Jinshanling e trasferimento' },
+      { voce: 'Simatai e Gubei Water Town', costo: '120-280 CNY', nota: '120 CNY Muraglia e funivia per chi dorme nel borgo, 280 CNY il pacchetto serale completo; più transfer e hotel' },
       { voce: 'Esercito di Terracotta' },
       { voce: 'Giardini di Suzhou' },
       { voce: 'Traghetti per Macao' },
@@ -502,7 +514,7 @@ export const guidaCinaClassica: Guida = {
   valigia: [
     { gruppo: 'Documenti e telefono', voci: ['Passaporto con 6 mesi di validità', 'Carta d\'ingresso compilata', 'Alipay o WeChat Pay già verificati', 'eSIM estera o VPN provato', 'Account 12306 attivo', 'Prenotazioni di Città Proibita e Terracotta', 'Indirizzo dell\'hotel in caratteri cinesi', 'Polizza sanitaria con rimpatrio'] },
     { gruppo: 'Vestiti', voci: ['Scarpe con una buona suola per la Muraglia', 'Cappello', 'Strati per le stazioni con l\'aria condizionata', 'K-way'] },
-    { gruppo: 'Zaino del giorno', voci: ['Acqua per Jinshanling: non ci sono punti di ristoro', 'Power bank', 'Mappe offline e traduttore scaricati', 'Un po\' di contanti in yuan', 'Mascherina con filtro per i giorni di smog'] },
+    { gruppo: 'Zaino del giorno', voci: ['Strati caldi per la Muraglia di sera', 'Power bank', 'Mappe offline e traduttore scaricati', 'Un po\' di contanti in yuan', 'Mascherina con filtro per i giorni di smog'] },
     { gruppo: 'Tecnica', voci: ['Adattatore universale', 'Caricabatterie', 'Niente drone'] },
   ],
   lingua: {
@@ -574,7 +586,7 @@ export const guidaCinaClassica: Guida = {
     { titolo: 'Il viaggio completo', path: '/viaggi/cina-classica' },
     { titolo: 'Cina, scheda paese', path: '/destinazioni/cina' },
     { titolo: 'Pechino', path: '/destinazioni/cina/pechino' },
-    { titolo: 'Muraglia a Jinshanling', path: '/esperienze/cina/muraglia-jinshanling' },
+    { titolo: 'Muraglia a Jinshanling (alternativa)', path: '/esperienze/cina/muraglia-jinshanling' },
     { titolo: 'Esercito di Terracotta', path: '/esperienze/cina/esercito-terracotta' },
     { titolo: 'Shanghai', path: '/destinazioni/cina/shanghai' },
     { titolo: 'Hong Kong', path: '/destinazioni/cina/hong-kong' },
@@ -582,6 +594,7 @@ export const guidaCinaClassica: Guida = {
   ],
   consultate: 'Consultate il 2 novembre 2026. Prezzi e orari cambiano: prima di pagare, guarda sempre la fonte ufficiale.',
   nonVerificato: [
+    'Prezzi e orari di Simatai e Gubei Water Town: il sito ufficiale non li pubblica in forma leggibile, la fonte è TravelChinaGuide',
     'Biglietti e orari di Jinshanling, Tempio del Cielo, Palazzo d\'Estate, mura di Xi\'an, Esercito di Terracotta, Yuyuan, giardini di Suzhou: i siti ufficiali non si lasciano consultare dall\'estero o non pubblicano le tariffe in modo leggibile',
     'Tariffe e orari di Peak Tram, Star Ferry, Airport Express, TurboJET e Ngong Ping 360: controlla sui rispettivi siti ufficiali',
     'Numeri di emergenza di Hong Kong e Macao',
@@ -593,6 +606,8 @@ export const guidaCinaClassica: Guida = {
     { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina), scheda Cina (agg. 08/10/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/CHN.json' },
     { id: 'dpm', titolo: 'Palace Museum, informazioni per la visita', url: 'https://intl.dpm.org.cn/visit.html?l=en' },
     { id: 'prese-cn', titolo: 'WorldStandards, prese elettriche in Cina', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/china/' },
+    { id: 'tcg-simatai', titolo: 'TravelChinaGuide, Simatai di notte: biglietti e orari (agg. 30/11/2026)', url: 'https://www.travelchinaguide.com/simatai-great-wall-at-night.htm' },
+    { id: 'wtown', titolo: 'Gubei Water Town, sito ufficiale', url: 'https://www.wtown.com/' },
     { id: 'osm', titolo: 'OpenStreetMap (coordinate)', url: 'https://www.openstreetmap.org' },
     { id: 'osrm', titolo: 'OSRM su dati OpenStreetMap (distanze e tempi, traffico libero)', url: 'https://router.project-osrm.org' },
   ],

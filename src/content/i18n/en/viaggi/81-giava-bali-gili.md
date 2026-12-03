@@ -11,7 +11,7 @@
 ## Apertura personale
 This is the stretch of Indonesia I covered in the first half of the long trip, from Yogyakarta to the Gilis. Here it's squeezed into two weeks, which is about all the time most people flying from Europe have.
 
-If I keep going back to Indonesia, the credit goes to the people even before the places: the smiles, just like in Thailand.
+I've been to Indonesia six times, and if I keep going back, the credit goes to the people even before the places: the smiles, just like in Thailand.
 
 Java is the part that feels least like a vacation and leaves the sharpest memory. At Ijen we climbed in the dark with gas masks, and the sulfur miners walked past us with baskets on their shoulders. Sunrise at Bromo is spectacular, even if you share it with hundreds of jeeps. I took the aerial photos on this page with the drone: Bromo at dawn, the Handara gate, the Jatiluwih rice terraces, the little islands of the Gilis.
 
@@ -39,7 +39,7 @@ The most convenient base is the **Prawirotaman** area: quieter than Malioboro, b
 **In practice:** Jakarta-Yogyakarta flight about 1 hour 20 minutes, many departures a day · YIA-Tugu train about 40 minutes, tickets at the station or on the KAI Access app · car and driver for Borobudur and Prambanan to be arranged at the hotel the evening before.
 
 ### Day 2 — Sunrise at Borobudur, sunset at Prambanan
-Wake up in the dark for **sunrise at Borobudur**, the largest Buddhist temple in the world. It's one of the few things that lives up to its reputation. The ticket to climb the structure is capped and sells out well in advance: buy it before you leave. The climb runs in time slots, with a local guide and a daily limit of about 1,200 people; you go up wearing the woven sandals handed out at the entrance. From Prawirotaman it's about an hour and a half by car. *Times and ticket types change often, including for the sunrise climb: check them on the official site when you buy. If you can't get a slot, watch the sunrise from Punthuk Setumbu hill, with the temple in the mist below, and visit Borobudur right after.*
+Wake up in the dark for **sunrise at Borobudur**, the largest Buddhist temple in the world. It's one of the few things that lives up to its reputation. The ticket to climb the structure is capped and sells out well in advance: buy it before you leave. The climb runs in time slots, with a local guide and a daily limit of about 1,200 people; you go up wearing the woven sandals handed out at the entrance. From Prawirotaman it's about an hour and a half by car. *Times and ticket types change often, including for the sunrise climb: check them on the official site when you buy. If you can't get a slot, watch the sunrise from Punthuk Setumbu hill, with the temple in the mist below, and visit Borobudur right after.* *My memory: I climbed up onto the terraces.*
 
 Around midday you head back toward Yogyakarta for a break in the hottest hours. In the afternoon you go to **Prambanan**, the largest Hindu complex in Indonesia, about twenty kilometers east of the city. Arrive at least an hour and a half before closing, to walk among the temples of Shiva, Vishnu and Brahma and then move on to the nearby **Sewu** temple, in the same park. At sunset the stone spires light up with golden light.
 
@@ -97,7 +97,7 @@ If you want a challenge, climb **Gunung Batur** for sunrise, leaving in the nigh
 ### Day 10 — Sidemen and the Gunung Agung valley
 Day trip to **Sidemen**, at the foot of Gunung Agung. The terraces are less touristy than Tegalalang and the tour buses hardly ever come. You walk among the rice fields, pass through the villages where **songket** is woven with gold and silver threads, and stop at a warung with a view of the volcano. Gunung Agung, Bali's highest and most sacred volcano, is clearest in the morning, before the clouds cover it.
 
-From Ubud it's 1h15-1h30 by road. With a driver, a round trip costs roughly 350,000 IDR (about €18). On the way back you can have the driver stop at **Tirta Gangga**, the water garden of the old king of Karangasem, or at **Klungkung**, with its hall of justice and painted ceilings. *If you want to walk the Sidemen rice fields, it's worth taking a village guide for a couple of hours: the paths aren't marked and cross private land.* Sidemen is also a quiet place to spend a night, if the schedule allows.
+From Ubud it's 1h15-1h30 by road. With a driver, a round trip costs roughly 350,000 IDR (about €18). On the way back you can have the driver stop at **Tirta Gangga**, the water garden of the old king of Karangasem, or at **Klungkung**, with its hall of justice and painted ceilings. *If you want to walk the Sidemen rice fields, it's worth taking a village guide for a couple of hours: the paths aren't marked and cross private land.* Sidemen is also a quiet place to spend a night, if the schedule allows. *My memory: I did Sidemen too.*
 
 **In practice:** driver from Ubud about 350,000 IDR round trip, more if you keep him all day · Tirta Gangga and Klungkung with small entry tickets · temples require a sarong and sash, often lent at the entrance.
 
@@ -118,7 +118,7 @@ On the Gilis there are no cars or scooters: only **cidomo**, the horse-drawn car
 ### Day 13 — Gilis: turtles, bikes and sunset
 **Snorkeling with turtles** starts right from the beach, with no boat and no guide. It's the simplest and best thing about the Gilis. The turtles are usually found over the seagrass close to shore, on the east side of Trawangan and around Gili Meno; masks and fins can be rented everywhere for a few euros. Currents between the islands are strong: stay close to the shore and don't try to swim across.
 
-The three islands have different personalities. **Gili Trawangan** is more of a party place in the evening than you'd expect. **Gili Air** sits halfway between amenities and calm. **Gili Meno** is the quietest. With the morning public boat you can spend a day on a different island from the one you're sleeping on and come back in the afternoon. You watch the sunset from the west coast, facing the neighboring islands. *The Gilis are mostly Muslim: away from the beach, cover up a little and, during Ramadan, keep an eye on opening hours.*
+The three islands have different personalities. **Gili Trawangan** is more of a party place in the evening than you'd expect. **Gili Air** sits halfway between amenities and calm. **Gili Meno** is the quietest. With the morning public boat you can spend a day on a different island from the one you're sleeping on and come back in the afternoon. You watch the sunset from the west coast, facing the neighboring islands. *The Gilis are mostly Muslim: away from the beach, cover up a little and, during Ramadan, keep an eye on opening hours.* *My memory: I went round all three, Meno, Air and Trawangan.*
 
 **In practice:** bike rental about 50,000 IDR a day, mask and fins a few euros · shared snorkeling boat trips around the three islands, bookable the evening before · cheaper places to stay on Gili Air and Trawangan, quieter but with less choice on Meno.
 
@@ -153,7 +153,7 @@ If your flight leaves early, it's better to spend the last night near the airpor
 ## Chiusura personale
 Java is the part that left me the sharpest memory: Ijen climbed in the dark with a gas mask, with the miners walking past us carrying baskets of sulphur, and sunrise on Bromo, even if shared with hundreds of jeeps. Of Bali, more than any rice terrace, what stuck with me is the Kecak dance at Uluwatu. The Gilis close with three slow days, no cars or scooters.
 
-I keep going back to Indonesia above all for the people: the smiles, like in Thailand.
+I've been back to Indonesia six times, above all for the people: the smiles, like in Thailand.
 
 ## Tag
 `#indonesia` `#giava` `#bali` `#gili` `#yogyakarta` `#borobudur` `#bromo` `#ijen` `#ubud` `#risaie` `#duesettimane` `#asia`

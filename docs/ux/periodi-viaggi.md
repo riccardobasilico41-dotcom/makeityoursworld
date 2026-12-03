@@ -11,7 +11,7 @@ Generato il 6/11/2026 dai markdown italiani (`src/content/viaggi`) e dai `mesiCo
 | # | Slug | Quando è andato | Mesi reali | Periodo consigliato | Mesi consigliati | Fonte del consiglio | Provenienza | Prima |
 |---|---|---|---|---|---|---|---|---|
 | 01 | lofoten-estate-2025 | 6-13 luglio 2025 | [7] | luglio, in piena estate polare: luce lunghissima, ma clima comunque | [7] | Scheda pratica · «Quando andare» | journey |  |
-| 02 | islanda-2024 | fine luglio 2024 | [7] | estate. Il clima resta comunque variabile, tra 10 e 20°C di giorno, | [6, 7, 8] | Scheda pratica · «Quando andare» | journey |  |
+| 02 | islanda-2023 | fine luglio-inizio agosto 2023 | [7] | estate. Il clima resta comunque variabile, tra 10 e 20°C di giorno, | [6, 7, 8] | Scheda pratica · «Quando andare» | journey |  |
 | 03 | giordania-itinerario | 27 dicembre - 3 gennaio (Capodanno) | [12, 1] | dicembre-gennaio. Di giorno il clima invernale è mite, ma | [12, 1] | Scheda pratica · «Quando andare» | journey |  |
 | 04 | sri-lanka-2023 | 11-22 novembre 2023 | [11] | novembre è già bassa stagione per le piogge sulla costa | — | Scheda pratica · «Quando andare» | journey |  |
 | 05 | giappone-itinerario | 6-17 aprile | [4] | inizio aprile. Clima primaverile, tra 8°C e 18°C, simile | [4] | Scheda pratica · «Quando andare» | journey |  |

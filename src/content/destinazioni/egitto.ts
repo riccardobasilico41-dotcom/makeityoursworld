@@ -741,7 +741,7 @@ export const destinazioniEgitto: Destinazione[] = [
       'Scegliere la mongolfiera solo sul prezzo più basso: conta la compagnia, e i voli si annullano col vento',
     ],
     miaEsperienza:
-      "Ci sono arrivato con amici in crociera sul Nilo da Assuan, durante il nostro giro di tre settimane in Egitto: Karnak e il tempio di Luxor, la Valle dei Re e Hatshepsut sulla riva ovest, e la mongolfiera all'alba.",
+      "Ci sono arrivato con amici in crociera sul Nilo da Assuan, su una dahabiya, durante il nostro giro di tre settimane in Egitto: Karnak e il tempio di Luxor, la Valle dei Re e Hatshepsut sulla riva ovest, e la mongolfiera all'alba.",
     // GUIDA-START
     luoghi: [
       {
@@ -1083,7 +1083,7 @@ export const destinazioniEgitto: Destinazione[] = [
       'Salire in feluca senza concordare se il prezzo è a persona o a barca, e per quanto tempo',
     ],
     miaEsperienza:
-      "Ci sono stato con amici durante il nostro giro di tre settimane in Egitto, arrivando in volo dal Cairo: la feluca al tramonto, Abu Simbel all'alba e Philae, poi l'imbarco sulla crociera del Nilo verso Luxor.",
+      "Ci sono stato con amici durante il nostro giro di tre settimane in Egitto, arrivando in volo dal Cairo: la feluca al tramonto, Abu Simbel all'alba e Philae, poi l'imbarco sulla dahabiya per la crociera del Nilo verso Luxor.",
     // GUIDA-START
     luoghi: [
       {

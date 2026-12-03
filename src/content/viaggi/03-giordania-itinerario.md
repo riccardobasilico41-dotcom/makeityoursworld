@@ -2,9 +2,8 @@
 
 **Stato bozza:** 🟡 in lavorazione (struttura, info pratiche e aneddoti pronti —
 Petra e Wadi Rum arricchiti con dettagli reali del posto; aneddoti scritti come
-bozza da rileggere e personalizzare — manca la conferma delle date/anno esatto)
-**Periodo del viaggio:** 27 dicembre - 3 gennaio *(Capodanno; anno da confermare
-— viaggio fatto nel periodo di forte calo turistico successivo allo scoppio del
+bozza da rileggere e personalizzare)
+**Periodo del viaggio:** 27 dicembre 2023 - 3 gennaio 2024 *(Capodanno; viaggio fatto nel periodo di forte calo turistico successivo allo scoppio del
 conflitto tra Israele e Palestina nell'ottobre 2023, quando la Giordania si è
 svuotata di turisti nonostante sia rimasta un paese sicuro e pienamente
 accessibile)*
@@ -70,7 +69,7 @@ Il castello di Karak si visita in un'ora e mezza: corridoi a volta, sale sotterr
 
 Siamo entrati dal **Siq**, la gola scavata dall'acqua nell'arenaria rosa. È lunga un chilometro e mezzo circa, in certi punti larga appena tre metri, chiusa tra pareti altissime. Dopo mezz'ora o quaranta minuti di cammino, da una fessura stretta è comparso il **Tesoro (Al-Khazneh)**: 39-40 metri di facciata scolpita nella roccia, il monumento simbolo del paese, reso ancora più famoso da *Indiana Jones e l'ultima crociata*. Vederlo all'uscita del Siq, senza la folla davanti, vale da solo il viaggio.
 
-Da lì il sito si allarga per più di 8 km e 800 monumenti, Tombe Reali comprese. Per chi ha gambe e tempo, la vera sfida è il **Monastero (Ad-Deir)**: oltre 800 gradini scolpiti nella roccia, 40-45 minuti di salita ripida. In cima c'è il secondo grande monumento di Petra, più massiccio del Tesoro (45 metri di altezza per 50 di larghezza), e la fatica è ripagata. Prima di scendere, un tè alla menta al chiosco lì davanti.
+Da lì il sito si allarga per più di 8 km e 800 monumenti, Tombe Reali comprese. Per chi ha gambe e tempo, la vera sfida è il **Monastero (Ad-Deir)**: oltre 800 gradini scolpiti nella roccia, 40-45 minuti di salita ripida. In cima c'è il secondo grande monumento di Petra, più massiccio del Tesoro (45 metri di altezza per 50 di larghezza), e la fatica è ripagata. Prima di scendere, un tè alla menta al chiosco lì davanti. *Il mio ricordo: siamo saliti a piedi per almeno due o tre ore, ma fino in cima non ci siamo arrivati.*
 
 La sera l'hammam di **Al Yhakor** (Al Yakhor Turkish Bath, a Wadi Musa) ci ha sciolto le gambe dopo una giornata intera a piedi.
 
@@ -159,8 +158,8 @@ Per l'aeroporto conviene uscire con largo margine, soprattutto dal centro: nelle
   - **Più lussuosi:** Petra Moon Luxury Hotel (boutique, vicinissimo
     all'ingresso), Petra Marriott Hotel.
 
-- **Wadi Rum (Giorno 5)**: ho dormito in un campo tendato nel deserto (nome
-  non annotato), in una classica tenda beduina con cena e colazione incluse e
+- **Wadi Rum (Giorno 5)**: ho dormito in un campo tendato nel deserto (il nome
+  non lo ricordo), in una classica tenda beduina con cena e colazione incluse e
   un cielo stellato impareggiabile. Nella zona questo tipo di sistemazione è
   diffusissimo, dalle tende semplici alle più recenti «martian dome»/bubble tent.
   - **Campo base, bagno condiviso:** Wadi Rum Bedouin Camp, Bedouin Lifestyle
@@ -213,9 +212,10 @@ dare più corpo a due giornate che nel documento originale erano annotate solo
 in poche righe ("Giornata dedicata a Petra").
 
 **Cosa manca ancora per chiudere la bozza:**
-- L'anno esatto del viaggio.
 - Conferma di quale opzione è stata scelta per il Giorno 7 (cultura o
   avventura).
+
+**Note di redazione (3/12/2026):** Rick conferma il Capodanno 2023-2024 (27/12/2023-3/1/2024). A Petra sono saliti a piedi per almeno 2-3 ore, ma non fino in cima. Il nome del campo nel Wadi Rum non lo ricorda.
 
 **Note di redazione (revisione 22/10/2026):** itinerario riscritto in prosa (VOCE-EDITORIALE.md), fatti e opzioni invariati.
 

@@ -1,7 +1,7 @@
 # Bulgaria sobre la nieve: esquí en Bansko y el Monasterio de Rila
 
 **Stato bozza:** 🟢 lista para el sitio
-**Periodo del viaggio:** temporada de esquí
+**Periodo del viaggio:** marzo de 2025
 **Durata:** 5-6 días
 **Compagni di viaggio:** con amigos, coche de alquiler desde Sofía, conduciendo hasta Bansko
 **Categoria:** Europa · Bulgaria · sci · montagna · Balcani
@@ -57,12 +57,12 @@ El conjunto está encerrado por muros de piedra de 24 metros de altura, con más
 
 *Normas prácticas para la visita: cubrir hombros y rodillas para entrar en la iglesia, prohibido hacer fotos/vídeos en el interior de los edificios religiosos.*
 
-Después de los días en la nieve, el monasterio fue el verdadero golpe de efecto del viaje: un contraste total, y probablemente el recuerdo más fuerte de todo el recorrido.
+Después de los días en la nieve, el monasterio fue el verdadero golpe de efecto del viaje: un contraste total, y probablemente el recuerdo más fuerte de todo el recorrido. Desde el monasterio volvimos a Sofía y dormimos una noche en el centro.
 
 **En la práctica:** de Bansko al monasterio unas 2 horas de carretera, del monasterio a Sofía otras 2 horas aproximadamente · conjunto e iglesia gratuitos, Museo de Historia Eclesiástica 5 € · fuera de las murallas hay restaurantes y puestos para comer · en invierno la carretera del valle de Rila puede tener hielo: salir pronto.
 
 ### Día 6 — Regreso
-Último tramo hacia Sofía y devolución del coche en el aeropuerto. Si el vuelo es por la tarde, la mañana basta para una vuelta por el centro de **Sofía**: la catedral de **Alejandro Nevski**, con sus cúpulas doradas, la pequeña rotonda paleocristiana de **San Jorge**, escondida en un patio entre edificios del gobierno, y los restos romanos de **Sérdica**, visibles en el paso subterráneo de la estación de metro Serdika. El centro se recorre a pie, y el coche se puede dejar en un aparcamiento de pago.
+Desde el centro de Sofía, donde dormimos, el último tramo es la devolución del coche en el aeropuerto. Si el vuelo es por la tarde, la mañana basta para una vuelta por el centro de **Sofía**: la catedral de **Alejandro Nevski**, con sus cúpulas doradas, la pequeña rotonda paleocristiana de **San Jorge**, escondida en un patio entre edificios del gobierno, y los restos romanos de **Sérdica**, visibles en el paso subterráneo de la estación de metro Serdika. El centro se recorre a pie, y el coche se puede dejar en un aparcamiento de pago.
 
 Quien llega desde el sur puede parar antes en la **Iglesia de Boyana**, al pie del monte Vitosha, patrimonio de la UNESCO por sus frescos de 1259, de los más importantes del arte medieval de Europa del Este. Se entra en grupos pequeños y durante pocos minutos para proteger las pinturas, así que los días con mucha gente toca esperar un poco. *Antes de devolver el coche conviene llenar el depósito y fotografiarlo, igual que al recogerlo.*
 

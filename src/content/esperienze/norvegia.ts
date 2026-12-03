@@ -48,7 +48,7 @@ export const esperienzeNorvegia: Esperienza[] = [
     cosaPortare: 'scarpe da trekking con buon grip, acqua, strati per il vento in quota',
     perChiEAdatta: 'chi ha un minimo di allenamento: il sentiero è tecnicamente semplice (solo scalini) ma il dislivello si sente',
     miaEsperienza:
-      'Il sentiero è semplice dal punto di vista tecnico (solo scalini), ma il dislivello si sente. La vista è splendida, però vale solo con cielo sereno: con la nebbia o le nuvole basse perde gran parte del senso.',
+      'Il sentiero è semplice dal punto di vista tecnico (solo scalini), ma il dislivello si sente. La vista è splendida, però vale solo con cielo sereno: con la nebbia o le nuvole basse perde gran parte del senso. Per me è stata una botta di fortuna: c\'era il sole, con un vento fortissimo, e il giorno dopo è arrivata la pioggia.',
     giudizio: 'imperdibile',
     alternative: ['Festvågtind trail, più tecnico e meno affollato'],
     tripSlugs: ['lofoten-estate-2025'],

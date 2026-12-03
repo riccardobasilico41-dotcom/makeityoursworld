@@ -151,8 +151,8 @@ export const esperienzeTransilvania: Esperienza[] = [
     cosaPortare: 'costume, ciabatte, accappatoio',
     perChiEAdatta: 'chiunque',
     miaEsperienza:
-      'Dopo giorni di guida tra castelli e tornanti di montagna, le Terme sono state il modo giusto per staccare prima del volo, ed erano proprio accanto all\'aeroporto.',
-    giudizio: 'la-rifarei',
+      'Ci siamo andati l\'ultimo giorno, prima del volo: sono proprio accanto all\'aeroporto. Belle, ma a me le terme così non fanno impazzire: troppa gente per i miei standard. Io preferisco gli onsen.',
+    giudizio: 'bella-non-essenziale',
     alternative: [],
     tripSlugs: ['transilvania-express'],
     imageAlt: 'La facciata di vetro e acciaio a forma di vela del complesso Therme București',

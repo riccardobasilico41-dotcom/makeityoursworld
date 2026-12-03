@@ -74,7 +74,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "Il Trollfjord in gommone è l'esperienza top del viaggio: va prenotato per tempo, e i guanti servono anche a luglio.",
     editorialHookType: 'save-this',
   },
-  'islanda-2024': {
+  'islanda-2023': {
     seoTitle: "Islanda in tenda: la Ring Road in 9 giorni, tappa per tappa",
     seoDescription:
       "Nove giorni ad anello con sei notti in tenda: l'eruzione vista da vicino, il ghiacciaio con i ramponi e il kayak tra gli iceberg di Jökulsárlón.",

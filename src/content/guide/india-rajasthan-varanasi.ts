@@ -5,7 +5,7 @@ import type { ContattoGuida, FonteGuida, FraseGuida, Guida, RigaTabella, Sezione
  * Il racconto viene da src/content/viaggi/77-india-rajasthan-varanasi.md e da
  * src/content/viaggi-dati/india-rajasthan-varanasi.ts (titoli dei giorni: quelli
  * attuali del markdown, non quelli vecchi dei crediti foto). Viaggio fatto da Rick
- * a fine febbraio: da lui vengono rotta, treni notturni (2A e 3A presi su 12Go),
+ * a fine febbraio 2026: da lui vengono rotta, treni notturni (2A e 3A presi su 12Go),
  * Taj Mahal due volte, il canter a Ranthambore, hotel e cene di Jaipur, il cibo di
  * strada e il giudizio sull'autista. I ricordi su Shiva e sulla scimmia di Varanasi
  * vengono dalla scheda src/content/destinazioni/india.ts (miaEsperienza e consigli).
@@ -275,7 +275,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'L\'India l\'abbiamo girata così, a fine febbraio: atterrati a Delhi, treno notturno per Varanasi, un altro treno per Agra e da lì un autista fino in fondo al Rajasthan. Le cuccette le abbiamo prese su 12Go, seconda classe la prima notte e terza la seconda, perché la prima era già finita. Non sono così male come pensavamo. Bagni a parte.',
+    'L\'India l\'abbiamo girata così, a fine febbraio 2026: atterrati a Delhi, treno notturno per Varanasi, un altro treno per Agra e da lì un autista fino in fondo al Rajasthan. Le cuccette le abbiamo prese su 12Go, seconda classe la prima notte e terza la seconda, perché la prima era già finita. Non sono così male come pensavamo. Bagni a parte.',
     'L\'autista invece era uno squinternato e non lo consiglio: per questo la guida ha una pagina su come sceglierne uno con criterio. Ci sono anche le tratte con chilometri e tempi, gli ingressi 2026 per stranieri, le regole di IRCTC per prenotare i treni, la chiusura del venerdì del Taj Mahal, ospedali, ambasciata e un frasario hindi.',
     'Ho ricontrollato le regole e i prezzi a dicembre 2026. Il Rajasthan ha raddoppiato o triplicato i biglietti dei suoi monumenti dal 1° gennaio 2026 e Ranthambore li alza del 10% ogni 1° aprile: prima di pagare guarda sempre la fonte.',
   ],
@@ -298,7 +298,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
     { nome: 'Pushkar', gps: [26.4872, 74.5542], giorno: 'G11-12', etichetta: 'destra' },
     { nome: 'Jodhpur', gps: [26.2972, 73.023], giorno: 'G12-13 · G16', etichetta: 'sopra' },
     { nome: 'Jaisalmer', gps: [26.9127, 70.9126], giorno: 'G15', etichetta: 'sopra' },
-    { nome: 'Dune di Sam', gps: [26.8284, 70.5075], giorno: 'G14', etichetta: 'sotto' },
+    { nome: 'Dune di Khuri', gps: [26.6132, 70.711], giorno: 'G14', etichetta: 'sotto' },
     { nome: 'Ranakpur', gps: [25.1162, 73.4729], giorno: 'G17', etichetta: 'sinistra' },
     { nome: 'Udaipur', gps: [24.5797, 73.684], giorno: 'G17-19', etichetta: 'sotto' },
   ],
@@ -338,7 +338,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
       titolo: 'Varanasi: i ghat, l\'aarti, la barca all\'alba, Manikarnika e il Kashi Vishwanath',
       paginaSito: '/destinazioni/india/varanasi',
       racconto:
-        'Varanasi è stata la prima vera tappa del giro, e ci siamo rimasti tre giorni sul Gange. Si scende dal treno con la luce del mattino; l\'auto si ferma ai margini della città vecchia e gli ultimi metri si fanno a piedi tra i vicoli. Il primo pomeriggio è per la camminata lungo i ghat e la sera per il Ganga Aarti a Dashashwamedh, dai gradini con un\'ora di anticipo o da una barca. Il giorno dopo si parte prima del sole in barca a remi da Assi Ghat, si guarda Manikarnika da lontano e senza foto, e ci si perde nei vicoli fino al Kashi Vishwanath. Varanasi l\'abbiamo girata con Shiva, una guida del posto: raramente ho trovato una persona così gentile e disponibile, è come fare una passeggiata per le vie del tuo paese con un amico.',
+        'Varanasi è stata la prima vera tappa del giro, e ci siamo rimasti tre giorni sul Gange. Si scende dal treno con la luce del mattino; l\'auto si ferma ai margini della città vecchia e gli ultimi metri si fanno a piedi tra i vicoli. Il primo pomeriggio è per la camminata lungo i ghat e la sera per il Ganga Aarti a Dashashwamedh, dai gradini con un\'ora di anticipo o da una barca. Il giorno dopo si parte prima del sole in barca a remi da Assi Ghat, si guarda Manikarnika da lontano e senza foto, e ci si perde nei vicoli fino al Kashi Vishwanath. Il mio ricordo: l\'alba sul Gange in barca è stata una delle cose più forti del viaggio. Varanasi l\'abbiamo girata con Shiva, una guida del posto: raramente ho trovato una persona così gentile e disponibile, è come fare una passeggiata per le vie del tuo paese con un amico.',
       tratte: [
         { da: 'Stazione di Banaras', a: 'Dashashwamedh Ghat', km: 5, minuti: 35, mezzo: 'e-risciò o taxi, ultimo tratto a piedi' },
       ],
@@ -352,7 +352,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
       mangiare: [
         { nome: 'Botteghe della città vecchia', cosa: 'Lassi denso in vasetto di terracotta, kachori sabzi e jalebi al mattino, tamatar chaat a Godowlia, malaiyo d\'inverno, paan di Banaras dolce dopo cena. Molti locali sui ghat sono vegetariani.', stato: 'non-provato', fonti: [] },
       ],
-      dormire: 'Sui ghat o nei vicoli appena dietro, tra Assi e Dashashwamedh: guesthouse da circa 1.500 rupie, hotel heritage nelle haveli sul fiume in fascia media e alta. Chiedi il check-in anticipato e qualcuno che venga a prenderti dove si ferma l\'auto. La città nuova (Cantonment) è lontana dal fiume.',
+      dormire: 'Noi al Wander Station Varanasi, un hotel sul fiume a Rana Mahal Ghat, a pochi minuti da Dashashwamedh: ok, niente di eccezionale. In generale, sui ghat o nei vicoli appena dietro, tra Assi e Dashashwamedh: guesthouse da circa 1.500 rupie, hotel heritage nelle haveli sul fiume in fascia media e alta. Chiedi il check-in anticipato e qualcuno che venga a prenderti dove si ferma l\'auto. La città nuova (Cantonment) è lontana dal fiume.',
       nota: 'A Varanasi la mia fidanzata è stata morsa da una scimmia sul terrazzo dell\'hotel che dava sul Gange: Shiva ci ha accompagnati in ospedale per la visita e le vaccinazioni. Se succede, vai subito per la profilassi antirabbica, e non tenere cibo in vista sui terrazzi. Niente bagno nel Gange né acqua del fiume, nemmeno «benedetta».',
       costiNoti: ['Barca all\'alba 800-1.500 rupie per la barca', 'Ganga Aarti gratuito'],
     },
@@ -517,18 +517,18 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
       titolo: 'Verso Jaisalmer e la notte nel deserto del Thar',
       paginaSito: '/destinazioni/india/jaisalmer',
       racconto:
-        'Ci siamo arrivati da Jodhpur con l\'autista: una notte in campo tendato tra le dune del Thar e il giorno dopo la città d\'oro. Il trasferimento è il più lungo del viaggio. Il bagaglio grande si lascia in hotel a Jaisalmer e nel pomeriggio si va alle dune di Sam o di Khuri: cammello al tramonto, cena intorno al fuoco con la musica dei Manganiyar e un cielo con pochissima luce artificiale.',
+        'Ci siamo arrivati da Jodhpur con l\'autista: una notte in campo tendato tra le dune del Thar e il giorno dopo la città d\'oro. Il trasferimento è il più lungo del viaggio. Il bagaglio grande si lascia in hotel a Jaisalmer e nel pomeriggio si va alle dune: noi abbiamo dormito a Khuri, più piccola e tranquilla di Sam. Cammello al tramonto, cena intorno al fuoco con la musica dei Manganiyar e un cielo con pochissima luce artificiale.',
       tratte: [
         { da: 'Jodhpur', a: 'Jaisalmer', km: 280, minuti: 300, nelMioViaggio: 'con l\'autista, circa 5 ore' },
-        { da: 'Jaisalmer', a: 'Dune di Sam', km: 46, minuti: 60, mezzo: 'jeep del campo o autista' },
+        { da: 'Jaisalmer', a: 'Dune di Khuri', km: 49, minuti: 60, mezzo: 'jeep del campo o autista' },
       ],
       luoghi: [
-        { nome: 'Dune di Sam', gps: [26.8284, 70.5075], biglietto: 'Campo con cena, colazione e cammello indicativamente 3.000-8.000 rupie a persona', nota: 'Le più spettacolari e le più affollate, con decine di campi e jeep. Khuri (circa 49 km da Jaisalmer) è più piccola e tranquilla.', fonti: ['osm'] },
+        { nome: 'Dune di Khuri', gps: [26.6132, 70.711], biglietto: 'Campo con cena, colazione e cammello indicativamente 3.000-8.000 rupie a persona', nota: 'Dove abbiamo dormito noi: più piccola e tranquilla di Sam (circa 46 km da Jaisalmer), che ha le dune più spettacolari ma anche decine di campi e jeep.', fonti: ['osm'] },
       ],
       mangiare: [
         { nome: 'Campi tendati', cosa: 'Cena a buffet con la cucina del Thar: legumi secchi, ker sangri, bajra roti', stato: 'non-provato', fonti: [] },
       ],
-      dormire: 'Campo tendato a Sam o Khuri: scegli tu, con recensioni recenti e un trattamento degli animali dichiarato, invece di lasciarlo scegliere all\'autista.',
+      dormire: 'Campo tendato a Khuri, come noi, o a Sam: scegli tu, con recensioni recenti e un trattamento degli animali dichiarato, invece di lasciarlo scegliere all\'autista.',
       nota: 'Di notte nel deserto, tra dicembre e gennaio, si va sotto i 5 °C: servono vestiti caldi. La sabbia entra ovunque: una busta per l\'elettronica.',
       costiNoti: ['Campo tendato 3.000-8.000 rupie a persona'],
     },
@@ -539,7 +539,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
       racconto:
         'Si rientra presto dalle dune e si sale subito al Forte di Jaisalmer, in arenaria gialla e ancora abitato, perché i templi giainisti accolgono i non giainisti solo la mattina. Poi il palazzo reale e i bastioni. Nel primo pomeriggio, dopo una pausa, le haveli di Patwon e di Nathmal, palazzi di mercanti scolpiti come merletti. Al tramonto i bastioni o il lago di Gadisar, la sera una terrazza con il forte illuminato.',
       tratte: [
-        { da: 'Dune di Sam', a: 'Jaisalmer', km: 46, minuti: 60, mezzo: 'jeep del campo o autista' },
+        { da: 'Dune di Khuri', a: 'Jaisalmer', km: 49, minuti: 60, mezzo: 'jeep del campo o autista' },
       ],
       luoghi: [
         { nome: 'Forte di Jaisalmer', gps: [26.9127, 70.9126], biglietto: 'Ingresso libero alle mura e ai vicoli; palazzo reale e templi giainisti a pagamento', orari: 'Templi giainisti aperti ai non giainisti solo la mattina', nota: 'Niente pelle nei templi giainisti. Dormire dentro il forte pesa sui consumi d\'acqua e sul suo degrado: meglio sotto le mura.', fonti: [] },
@@ -606,24 +606,25 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
       titolo: 'Da Udaipur a Delhi e partenza',
       paginaSito: '/viaggi/india-rajasthan-varanasi',
       racconto:
-        'Un\'ultima mattina tranquilla sul lago, poi il rientro a Delhi per la coincidenza internazionale. La soluzione più comoda è il volo interno, circa un\'ora e mezza. A Delhi il volo interno può arrivare in un terminal diverso da quello intercontinentale: controllalo sul biglietto e conta il tempo per spostarti e rifare i controlli. Chi parte nelle prime ore del giorno dopo prende una camera ad Aerocity, vicino all\'aeroporto.',
+        'Un\'ultima mattina tranquilla sul lago, poi il rientro a Delhi per la coincidenza internazionale. Noi siamo tornati in treno: i diretti, come il Chetak Express e il Mewar Express, impiegano circa 12 ore e viaggiano di notte, quindi il volo intercontinentale va messo dopo l\'arrivo, con margine. Chi ha meno tempo prende il volo interno, circa un\'ora e mezza. A Delhi il volo interno può arrivare in un terminal diverso da quello intercontinentale: controllalo sul biglietto e conta il tempo per spostarti e rifare i controlli. Chi parte nelle prime ore del giorno dopo prende una camera ad Aerocity, vicino all\'aeroporto.',
       tratte: [
-        { da: 'Udaipur', a: 'Aeroporto di Udaipur (UDR)', km: 25, minuti: 35 },
-        { da: 'Udaipur', a: 'Delhi', km: 541, minuti: 90, mezzo: 'volo interno' },
+        { da: 'Udaipur', a: 'Delhi', km: 541, minuti: 730, mezzo: 'treno, come nel nostro viaggio (distanza in linea d\'aria; Chetak e Mewar Express circa 12 ore)' },
+        { da: 'Udaipur', a: 'Aeroporto di Udaipur (UDR)', km: 25, minuti: 35, mezzo: 'auto, se si sceglie il volo' },
+        { da: 'Udaipur', a: 'Delhi', km: 541, minuti: 90, mezzo: 'volo interno, l\'alternativa più rapida' },
       ],
       luoghi: [
         { nome: 'Aeroporto Maharana Pratap (UDR)', gps: [24.61741, 73.89417], fonti: ['osm'] },
       ],
       mangiare: [],
-      dormire: 'Volo di rientro, o una camera di transito ad Aerocity.',
-      nota: 'Lascia almeno 4-5 ore tra l\'arrivo del volo interno e il volo intercontinentale: in inverno i ritardi per nebbia sono frequenti. Spendi le rupie avanzate: non si possono portare fuori.',
-      costiNoti: ['Volo Udaipur-Delhi indicativamente 4.000-8.000 rupie se prenotato presto'],
+      dormire: 'Treno di rientro, poi volo; o una camera di transito ad Aerocity.',
+      nota: 'Il treno va prenotato con anticipo, come i notturni dell\'andata. Col volo interno lascia almeno 4-5 ore tra l\'arrivo e il volo intercontinentale: in inverno i ritardi per nebbia sono frequenti. Spendi le rupie avanzate: non si possono portare fuori.',
+      costiNoti: ['In alternativa al treno, volo Udaipur-Delhi indicativamente 4.000-8.000 rupie se prenotato presto'],
     },
   ],
   mappa: {
     percorso: ['Delhi', 'Varanasi', 'Agra', 'Fatehpur', 'Ranthambore', 'Jaipur', 'Pushkar', 'Jodhpur', 'Jaisalmer', 'Dune', 'Jaisalmer', 'Jodhpur', 'Ranakpur', 'Udaipur'],
     ritorno: ['Udaipur', 'Delhi'],
-    legenda: 'Linea piena: treni notturni fino ad Agra, poi auto con autista. Tratteggio: volo di rientro Udaipur-Delhi.',
+    legenda: 'Linea piena: treni notturni fino ad Agra, poi auto con autista. Tratteggio: treno di rientro Udaipur-Delhi.',
     notaTempi: 'Chilometri su strada calcolati con OSRM su dati OpenStreetMap; i tempi sono quelli realistici del viaggio, perché OSRM a traffico libero in India sottostima molto (camion, villaggi, animali). Treni e volo: distanza in linea d\'aria e orari dalle tabelle delle ferrovie.',
     notaTempiFonti: ['osrm', 'seat61'],
     scalaKm: 200,
@@ -690,7 +691,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
     {
       titolo: 'Clima e periodo',
       righe: [
-        { voce: 'Quando', valore: 'Da ottobre a marzo. Novembre e febbraio sono i mesi più equilibrati per tutto l\'itinerario; noi ci siamo andati a fine febbraio.' },
+        { voce: 'Quando', valore: 'Da ottobre a marzo. Novembre e febbraio sono i mesi più equilibrati per tutto l\'itinerario; noi ci siamo andati a fine febbraio 2026.' },
         { voce: 'Dicembre-gennaio', valore: 'Mattine fredde (5-8 °C a Varanasi), nebbia fitta sul Gange e tra Delhi e Agra, che ferma le barche e ritarda i notturni anche di ore. Notti vicine allo zero nel deserto.' },
         { voce: 'Aprile-giugno', valore: 'Caldo estremo, 40-45 °C e oltre nel Thar. Sconsigliato.' },
         { voce: 'Monsone', valore: 'Da luglio a settembre il Gange sommerge i ghat bassi e le barche possono fermarsi; a Ranthambore le zone 1-5 chiudono dal 1° luglio al 30 settembre. Viaggiare Sicuri segnala piogge violente, frane e strade interrotte.', fonti: ['vs', 'ranth-portale'] },
@@ -763,7 +764,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
       { voce: 'Safari a Ranthambore, due turni', costo: '4.800-6.050 rupie', nota: 'canter o gypsy, stranieri 2026-27' },
       { voce: 'Ingressi ai monumenti, totale', costo: '10.000-12.000 rupie', nota: 'circa 100-120 €, safari esclusi' },
       { voce: 'Notte nel deserto', costo: '3.000-8.000 rupie', nota: 'a persona, con cena, colazione e cammello' },
-      { voce: 'Volo Udaipur-Delhi', costo: '4.000-8.000 rupie', nota: 'se prenotato presto' },
+      { voce: 'Rientro Udaipur-Delhi', nota: 'noi in treno; il volo costa 4.000-8.000 rupie se prenotato presto' },
       { voce: 'Cene da maharaja a Jaipur', nota: 'Jamavar con deposito alla prenotazione; prezzi non annotati' },
       { voce: 'Hotel, 16 notti', nota: 'da 1.500 rupie in guesthouse; fascia media 90-140 € al giorno a persona tutto compreso' },
     ],

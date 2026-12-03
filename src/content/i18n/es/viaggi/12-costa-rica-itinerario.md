@@ -1,7 +1,7 @@
 # Costa Rica en dos semanas: del Caribe al Pacífico, entre perezosos, volcanes y ballenas
 
-**Stato bozza:** 🟡 en elaboración (notas de Rick del 5/11/2026 añadidas: confirmados Cahuita, caballo, canyoning, tirolina, ballenas y surf)
-**Periodo del viaggio:** mediados-finales de noviembre, del 16 al 28 de noviembre aproximadamente
+**Stato bozza:** 🟡 en elaboración (notas de Rick del 5/11/2026 y del 3/12/2026 añadidas: confirmados año, Cahuita, caballo, canyoning, tirolina, whale watching, surf, Pacuaré, kayak en Tortuguero y Corcovado desde Bahía Drake)
+**Periodo del viaggio:** mediados-finales de noviembre de 2024, del 16 al 28 de noviembre aproximadamente
 **Durata:** 13 días, 12 noches
 **Compagni di viaggio:** con un grupito de amigos, llegando a cuentagotas, cada uno con su vuelo; alquilamos una van con conductor
 **Categoria:** America Centrale · Costa Rica · Pura Vida · giungla · vulcani · Caribe · Pacifico
@@ -42,7 +42,7 @@ Al llegar se alquilan las bicis en **Rasta Lion** (+506 8970 8522, unos 6 $, par
 
 Se cena en **Madre Tierra** y, si hay música en vivo, se acaba en el **Hot Rocks**. De noche Puerto Viejo pide algo más de atención: mejor moverse acompañado, sobre todo las chicas solas.
 
-*Quien quiera el rafting más extremo del viaje puede organizar, al menos una semana antes, el **Pacuaré** (112 $, día entero) en el trayecto hacia Puerto Viejo. Es uno de los cinco mejores ríos del mundo para el rafting, pero cuatro horas en el agua pueden hacerse largas a quien lo hace por primera vez, sobre todo en la estación seca, cuando el agua está baja. Nosotros hicimos el rafting más adelante, en el Sarapiquí, más regular y apto también para los menos expertos.*
+*Quien quiera el rafting más extremo del viaje puede organizar, al menos una semana antes, el **Pacuaré** (112 $, día entero) en el trayecto hacia Puerto Viejo. Es uno de los cinco mejores ríos del mundo para el rafting, pero cuatro horas en el agua pueden hacerse largas a quien lo hace por primera vez, sobre todo en la estación seca, cuando el agua está baja. Nosotros lo hicimos, y fue precioso. El Sarapiquí, más adelante, es más regular y apto también para los menos expertos.*
 
 **En la práctica:** San José-Puerto Viejo unas 4-4 horas y media en traslado o autobús · bicis de alquiler a devolver antes del final de la tarde · en Punta Uva y Cocles las corrientes cambian: bañarse donde se bañan los demás
 
@@ -62,14 +62,14 @@ La cena se elige entre el **Beach Break Bar and Restaurant** en Playa Cocles, lo
 ### Día 4 — Hacia Tortuguero, entre río y selva
 Desayuno rápido y en marcha: una hora y media de van hasta el puerto de **Moín**, luego tres horas de barco hasta **Tortuguero**, entre canales sumergidos en la selva. El trayecto ya es un espectáculo, con cocodrilos, caimanes, aves y monos en las orillas. Tortuguero es precioso, se parece mucho a la Amazonia y es fantástico para la naturaleza. Comimos a bordo un casado típico.
 
-Tortuguero es un pueblo sin carreteras para coches y se recorre todo a pie, entre tiendecitas de souvenirs. La tarde ofrece dos posibilidades. El **Cerro Tortuguero**, por libre (6 $ de barco más 3 $ de entrada), es una breve subida por la selva hasta una colina con vistas a toda la zona. En la época adecuada (normalmente entre julio y octubre, pero conviene preguntar allí) está la **anidación de las tortugas**: una excursión nocturna guiada por **Juan** (+506 8500 1369, unos 40 $ por persona) para ver en directo la puesta de huevos.
+Tortuguero es un pueblo sin carreteras para coches y se recorre todo a pie, entre tiendecitas de souvenirs. La tarde ofrece dos posibilidades. El **Cerro Tortuguero**, por libre (6 $ de barco más 3 $ de entrada), es una breve subida por la selva hasta una colina con vistas a toda la zona. En la época adecuada (normalmente entre julio y octubre, pero conviene preguntar allí) está la **anidación de las tortugas**: una excursión nocturna guiada por **Juan** (+506 8500 1369, unos 40 $ por persona) para ver en directo la puesta de huevos. Nosotros, a finales de noviembre, no las vimos: no era la temporada de anidación.
 
 La cena está incluida en el hotel; en el pueblo también están **Taylor's Place** y **Mi Niño**.
 
 **En la práctica:** Moín-Tortuguero solo en barco, el pueblo no tiene carreteras · entrada al parque nacional unos 15 dólares, a comprar online en el portal del SINAC · para las tortugas hacen falta guía certificado, ropa oscura y nada de flash
 
 ### Día 5 — Tortuguero: kayak entre manglares, luego Sarapiquí
-El despertador sonó antes del amanecer para el **kayak por los canales**, incluido: dos horas en individual o en doble, en el mejor momento para ver los animales. Volvimos para el desayuno.
+El despertador sonó antes del amanecer para el **kayak por los canales**, incluido: dos horas en individual o en doble, en el mejor momento para ver los animales. Fue precioso. Volvimos para el desayuno.
 
 A última hora de la mañana embarcamos hacia **Sarapiquí**: una hora y media de barco y dos horas y media de van. Conviene parar en un supermercado por el camino para las bebidas antes del lodge; en Tortuguero, frente al muelle, hay un pequeño supermercado y un depósito de agua potable gratuita.
 
@@ -115,26 +115,28 @@ Después de comer, por ejemplo en **Tico y Rico**, nos esperaban hasta cuatro ho
 
 **En la práctica:** tirolinas unos 60 dólares, dos turnos al día · Monteverde-Uvita hasta 4 horas, parada en el puente de Tárcoles por la Costanera · a Uvita conviene llegar antes de que anochezca, las carreteras secundarias están poco iluminadas
 
-### Día 10 — Uvita: avistamiento de ballenas
-Es el día del **whale watching**. En Uvita las mejores temporadas son enero-marzo y julio-octubre; noviembre-diciembre y mayo-junio pueden dar menos encuentros. La salida dura tres horas y media, cuatro, y cuesta 70 $ con agua y fruta incluidas. Para el tour de las ballenas recomiendo **Uvita Ballena Jorobada** (+506 8820 6443, también por WhatsApp). *Mejor evitar los operadores improvisados, que a menudo no tienen un seguro adecuado: preguntad siempre antes de reservar.*
+### Día 10 — Uvita: ballenas, surf y caballos
+Es el día del **whale watching**. Las yubartas pasan por Uvita en dos temporadas: de julio a octubre, con el pico en agosto y septiembre, y de diciembre a marzo, con el pico en enero y febrero. Noviembre queda en medio, y de hecho nosotros no vimos ballenas: no era la época. La salida dura tres horas y media, cuatro, y cuesta 70 $ con agua y fruta incluidas. Para el tour de las ballenas recomiendo **Uvita Ballena Jorobada** (+506 8820 6443, también por WhatsApp). *Mejor evitar los operadores improvisados, que a menudo no tienen un seguro adecuado: preguntad siempre antes de reservar.*
 
-La tarde es libre en la playa. La costa de Uvita, con el banco de arena en forma de cola de ballena, la **Cola de la Ballena**, que se ve sobre todo con la marea baja, es uno de los paisajes más bonitos del viaje. Cena en el hotel.
+La tarde va al ritmo de cada uno. Costa Rica es preciosa también para el **surf**: yo en Uvita lo hice con **Ariel** (+506 6184 0390). En Nomadic Surf se alquilan las tablas para todo el día, unos 70 $ por cuatro. En el **Rancho La Merced** (+506 8861 5147) hicimos el paseo a **caballo** al atardecer por la playa, dos horas, unos 52 $. Yo me caí, porque no soy un jinete experto, pero es precioso. Los animales están bien tratados, algo importantísimo para mí, y son dóciles. Superrecomendado. Como alternativa, al atardecer hay una hora de **yoga** en un deck con una vista muy bonita, unos 10 $, diez personas como máximo. O solo playa, caminando hasta la punta de la **Cola de la Ballena**, el banco de arena en forma de cola de ballena que se ve sobre todo con la marea baja. Cena en el hotel.
 
-**En la práctica:** avistamiento de ballenas unos 70 dólares, salidas por la mañana con el mar más tranquilo · mejores temporadas enero-marzo y julio-octubre · la Cola de la Ballena está en el Parque Nacional Marino Ballena, con entrada de pago, y se ve bien con marea baja
+**En la práctica:** avistamiento de ballenas unos 70 dólares, salidas por la mañana con el mar más tranquilo · yubartas de julio a octubre y de diciembre a marzo · paseo a caballo de dos horas unos 52 dólares, a reservar · alquiler de tablas de surf unos 70 dólares al día para cuatro · yoga al atardecer unos 10 dólares · la Cola de la Ballena está en el Parque Nacional Marino Ballena, con entrada de pago
 
-### Día 11 — Uvita: día libre entre surf, caballos y yoga
-El último día completo en Uvita va al ritmo de cada uno. En el **Rancho La Merced** (+506 8861 5147) hicimos el paseo a **caballo** al atardecer por la playa, dos horas, unos 52 $. Yo me caí, porque no soy un jinete experto, pero es precioso. Los animales están bien tratados, algo importantísimo para mí, y son dóciles. Superrecomendado. Costa Rica es preciosa también para el **surf**: yo en Uvita lo hice con **Ariel** (+506 6184 0390). En Nomadic Surf se alquilan las tablas para todo el día, unos 70 $ por cuatro. Al atardecer hay una hora de **yoga** en un deck con una vista muy bonita, unos 10 $, diez personas como máximo. O solo playa, quizá caminando hasta la punta de la Cola de la Ballena. La cena es libre.
+### Día 11 — Bahía Drake y el Parque Nacional Corcovado
+El **Corcovado** lo hicimos saliendo desde **Bahía Drake**, y es una pasada. Es el parque más salvaje del país, en la península de Osa: bosque primario, playas desiertas, tapires, pecaríes y guacamayas rojas.
 
-**En la práctica:** paseo a caballo de dos horas unos 52 dólares, a reservar · alquiler de tablas de surf unos 70 dólares al día para cuatro · yoga al atardecer unos 10 dólares, diez personas como máximo
+Desde Uvita se sale antes del amanecer. En menos de una hora de carretera se llega a **Sierpe**; desde allí el barco baja por el río entre los manglares y sale al mar hasta Bahía Drake, en una hora y media aproximadamente. Desde Drake los barcos de los tours llegan a la estación de **San Pedrillo** en media hora o tres cuartos, y a la de **Sirena**, la más rica en animales, en una hora aproximadamente. Al parque solo se entra con un guía autorizado y con reserva. Por la tarde se vuelve a Uvita por el mismo camino. *Desde Uvita es una jornada muy larga: con una noche más, se duerme en Bahía Drake, la base más cómoda para el parque.*
+
+**En la práctica:** Uvita-Sierpe unos 50 minutos, Sierpe-Bahía Drake una hora y media de barco aproximadamente · Corcovado solo con guía autorizado, entrada unos 15 dólares más el guía · reservar con meses de antelación · el sector Sirena cierra en octubre · zapatos que se puedan mojar, repelente y agua
 
 ### Día 12 — Parque Nacional Manuel Antonio y regreso a San José
 Salimos antes del amanecer, con un desayuno rápido, para una hora y media de carretera hasta el **Parque Nacional Manuel Antonio**, una de las paradas más bellas de Costa Rica.
 
-La visita guiada, incluida, dura una o dos horas, según el ritmo y los encuentros: el guía ayuda a ver perezosos, monos, iguanas y colibríes por los senderos. Luego hay tiempo para una de las playas más bonitas del país, dentro del parque. Manuel Antonio es bonito como parque, pero por la cantidad de gente casi tienes la sensación de ir al zoo. Aun así sigue siendo muy bonito. *El parque cierra los martes: si el Día 12 cae en martes, la visita se traslada al Día 10 u 11.*
+La visita guiada, incluida, dura una o dos horas, según el ritmo y los encuentros: el guía ayuda a ver perezosos, monos, iguanas y colibríes por los senderos. Luego hay tiempo para una de las playas más bonitas del país, dentro del parque. Manuel Antonio es bonito como parque, pero por la cantidad de gente casi tienes la sensación de ir al zoo. Aun así sigue siendo muy bonito. *El parque cierra los martes: si el Día 12 cae en martes, la visita se traslada al Día 10.*
 
-Quedaba el último largo traslado, tres horas y media o cuatro, hasta **San José**, con una parada para los souvenirs. La cena de despedida fue en la **Costa Rica Beer Factory**, por donde se había pasado la primera noche, para un último brindis todos juntos con la cerveza artesanal.
+Quedaba el último largo traslado, tres horas y media o cuatro, hasta **San José**, con una parada para los souvenirs. La cena de despedida fue en la **Costa Rica Beer Factory**, por donde se había pasado la primera noche, para un último brindis con la cerveza artesanal.
 
-*Aquí el camino se divide. Quien sigue hacia Panamá, después de Manuel Antonio va hacia la frontera de Paso Canoas en vez de volver a San José; quien vuelve a casa sigue los días 12 y 13. Las dos opciones se explican en «Seguir hacia Panamá».*
+*Aquí el camino se divide. Yo al final volví a San José. Mis amigos se fueron a Panamá: algunos por tierra, uno en avión. Quien sigue hacia Panamá por tierra, después de Manuel Antonio va hacia la frontera de Paso Canoas en vez de volver a San José; quien vuelve a casa sigue los días 12 y 13. Las dos opciones se explican en «Seguir hacia Panamá».*
 
 **En la práctica:** Manuel Antonio unos 18 dólares, solo con entrada online en el portal del SINAC, cerrado los martes · nada de comida en bolsas de plástico ni alcohol, las mochilas se revisan · Manuel Antonio-San José unas 3 horas y media-4 horas
 
@@ -151,8 +153,9 @@ El vuelo hay que calcularlo con el tráfico de San José: del centro al aeropuer
 - **El Parque Nacional Manuel Antonio**, con algunas de las playas más bellas del país y una probabilidad altísima de ver perezosos y monos. Bonito, pero abarrotado: casi parece un zoo.
 - **Tortuguero**, que se parece mucho a la Amazonia.
 - **El canyoning en La Fortuna y la tirolina gigante de Monteverde**, las dos actividades con más adrenalina del viaje.
-- **Corcovado**, que hice y es una pasada. Solo se entra con un guía autorizado y con reserva (el instituto de turismo costarricense indica al menos seis meses antes). Se llega en barco desde Bahía Drake, Sierpe o Puerto Jiménez, o a pie desde el sector La Leona, cerca de Playa Carate.
-- **El whale watching en Uvita**, si se viaja en la temporada adecuada.
+- **Corcovado**, que hice saliendo desde Bahía Drake y es una pasada. Solo se entra con un guía autorizado y con reserva (el instituto de turismo costarricense indica al menos seis meses antes). Se llega en barco desde Bahía Drake, Sierpe o Puerto Jiménez, o a pie desde el sector La Leona, cerca de Playa Carate.
+- **El whale watching en Uvita**, si se viaja en la temporada adecuada, de julio a octubre o de diciembre a marzo: a finales de noviembre nosotros no vimos ballenas.
+- **El rafting en el Pacuaré**, precioso, y el **kayak al amanecer por los canales de Tortuguero**, precioso también.
 - **Cahuita**, preciosa de verdad: tiburón nodriza, rayas, perezosos y monos. En el mismo tour está la comunidad bribri con el taller de chocolate. Es una experiencia cultural, interesante para ver cómo viven y cómo se hace el chocolate, pero no esperéis algo auténtico dentro de la selva: no es como los mentawai.
 
 ## Dove abbiamo dormito
@@ -206,17 +209,17 @@ Entre los aspectos más citados están la buena ubicación y el personal cordial
 - Una playlist compartida en Spotify para los muchos y largos traslados: una forma sencilla de que pasen a formar parte del viaje en vez de ser tiempo muerto.
 
 ## Chiusura personale
-En general Costa Rica es preciosa: naturaleza increíble, surf, animales por todas partes. En Cahuita vimos el tiburón nodriza, las rayas, los perezosos y monitos de todo tipo, y Tortuguero se parece muchísimo a la Amazonía. El barranquismo en el Lost Canyon es la actividad que más recomiendo, la tirolina gigante de Monteverde es una pasada, y en Uvita hasta me caí del caballo, pero fue precioso igualmente. El Corcovado lo hice y es increíble.
+En general Costa Rica es preciosa: naturaleza increíble, surf, animales por todas partes. En Cahuita vimos el tiburón nodriza, las rayas, los perezosos y monitos de todo tipo, y Tortuguero se parece muchísimo a la Amazonía. El barranquismo en el Lost Canyon es la actividad que más recomiendo, la tirolina gigante de Monteverde es una pasada, y en Uvita hasta me caí del caballo, pero fue precioso igualmente. El Corcovado, saliendo desde Bahía Drake, es increíble. El rafting en el Pacuaré y el kayak al amanecer por los canales de Tortuguero fueron preciosos. Las tortugas y las ballenas, en cambio, no las vimos: no era la temporada.
 
-Lo único: las actividades son carísimas y casi siempre se paga en dólares. Y al final, en vez de volver a San José, fuimos a la frontera, cruzamos el puente y empezó la aventura en Panamá.
+Lo único: las actividades son carísimas y casi siempre se paga en dólares. Y al final nuestros caminos se separaron: yo volví a San José y mis amigos se fueron a Panamá, algunos por tierra y uno en avión.
 
 ## Seguir hacia Panamá
 Para los últimos días hay dos opciones.
 
-- **Opción A, seguir hacia Panamá.** En vez de volver a San José después de Manuel Antonio, se cruza la frontera. Desde la costa del Pacífico, donde termina este itinerario, el paso más cercano es **Paso Canoas**, en la Panamericana. El que usamos nosotros es el del Caribe, **Sixaola-Guabito**, hacia Bocas del Toro: conviene a quien cierra el viaje en la costa caribeña, por ejemplo dejando Puerto Viejo y Cahuita para el final, porque de Uvita a Puerto Viejo es un día largo de carretera pasando por San José.
-- **Opción B, volver a San José** para el vuelo, como en los días 12 y 13.
+- **Opción A, seguir hacia Panamá.** En vez de volver a San José después de Manuel Antonio, se cruza la frontera. Desde la costa del Pacífico, donde termina este itinerario, el paso más cercano es **Paso Canoas**, en la Panamericana. El otro es el del Caribe, **Sixaola-Guabito**, hacia Bocas del Toro: conviene a quien cierra el viaje en la costa caribeña, por ejemplo dejando Puerto Viejo y Cahuita para el final, porque de Uvita a Puerto Viejo es un día largo de carretera pasando por San José.
+- **Opción B, volver a San José** para el vuelo, como en los días 12 y 13. Desde San José también se puede volar a Ciudad de Panamá.
 
-Nosotros fuimos a la frontera, cruzamos el puente y empezó la aventura en Panamá.
+Yo volví a San José. Mis amigos se fueron a Panamá: algunos por tierra, uno en avión.
 
 **Desde el Caribe: Sixaola-Guabito, hacia Bocas del Toro**
 

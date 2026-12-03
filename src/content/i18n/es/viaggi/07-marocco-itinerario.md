@@ -1,7 +1,7 @@
 # Marruecos: de Marrakech al Sáhara
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** 3-11 de mayo
+**Periodo del viaggio:** 3-11 de mayo de 2024
 **Durata:** 9 días, 8 noches
 **Compagni di viaggio:** con amigos, guía local Mustafa (+212 649431566), con una organización impecable, cada detalle en su sitio
 **Categoria:** Africa · Marocco · deserto · kasbah · on the road
@@ -48,6 +48,8 @@ El despertador sonó antes del amanecer para otro paseo en camello, incluido, mi
 
 A última hora de la mañana salimos hacia **Agdz**, 300 km y unas cuatro horas. Al final de la tarde llegamos a la Kasbah Trane, con un rato para la piscina. Por la noche visitamos la **Kasbah de Tamnougalt**, una de las mejor conservadas del valle del Draa (20 MAD por persona más 200 MAD de propina para el guía local), y cenamos en el hotel.
 
+*Mi recuerdo: la Kasbah Trane era bonita.*
+
 **En la práctica:** quad unos 350 MAD por persona, a acordar con el guía; moto a reservar unos días antes · cámara y móvil en una bolsa durante el quad: la arena entra por todas partes · Merzouga-Agdz unos 300 km y cuatro horas, con el último tramo por el valle del Draa entre palmerales · Kasbah de Tamnougalt 20 MAD más la propina al guía local.
 
 ### Día 5 — Agdz-Agadir
@@ -59,6 +61,8 @@ Otras tres horas, 187 km, y llegamos a **Agadir**. Check-in en el Hotel Oasis y 
 
 ### Día 6 — Agadir-Essaouira, con parada de surf en Taghazout
 Media hora de carretera y llegamos a **Taghazout** para dos horas de **surf** con Chillout, 250 MAD por persona (las duchas cuestan 10 MAD). Comimos en el pueblo y después hicimos dos horas y media, 152 km, hasta **Essaouira**.
+
+*Mi recuerdo: en el agua salió mal. No soy un surfista experto, y no por falta de intentos: lo he probado en Bali, Sri Lanka, Costa Rica y otros sitios. En Essaouira, en otra ocasión, ya lo había intentado con Comesurfing. El resultado es siempre el mismo.*
 
 La visita guiada de última hora de la tarde, incluida, dura una hora y media (propina de 150-200 MAD en total). Essaouira es la ciudad portuaria fortificada del Atlántico, con una medina blanca y azul de las más bonitas de Marruecos. *Aquí las compras salen más baratas que en Marrakech.* Después de días de furgoneta y visitas, el **hammam** de Kenza, una hora por 250 MAD, fue una pausa muy bien puesta. Para cenar se puede elegir entre **Triskala**, **La Table by Madada** y **Des Rêves**.
 
@@ -112,7 +116,7 @@ Una noche en el desierto en este campamento de jaimas a los pies de las dunas de
 *Alternativas:* económicas: Hostel La Liberte Merzouga, Merzouga Camp and Hostel · gama media: Auberge La Khaima, Nomad Palace Camp · lujo (sin excesos): Merzouga Luxury Desert Camp, Sahara Desert Luxury Camp
 
 **Agdz (Día 4) — Kasbah Trane**
-Una noche a lo largo del valle del Draa, con tiempo libre en la piscina antes de cenar. Zona tranquila, buen punto de apoyo para visitar la cercana Kasbah de Tamnougalt.
+Una noche a lo largo del valle del Draa, con tiempo libre en la piscina antes de cenar. Era bonita. Zona tranquila, buen punto de apoyo para visitar la cercana Kasbah de Tamnougalt.
 *Alternativas:* económicas: Kasbah Maktob Tamnougalt, Guest House Jardin de Tamnougalt · gama media: Maison d'Hôtes Kasbah Azul, Dar Jnane - La Maison Du Jardin · lujo (sin excesos): Hotel and Restaurant Kasbah Draa, Kasbah Kissane
 
 **Agadir (Día 5) — Hotel Oasis**

@@ -11,7 +11,7 @@ export type CreditoVideo = {
 }
 
 export const creditiHeroVideo: Record<string, CreditoVideo> = {
-  'islanda-2024': {
+  'islanda-2023': {
     autore: 'Mixkit',
     licenza: 'Mixkit Stock Video Free License',
     fonteUrl: 'https://mixkit.co/free-stock-video/glacier-lake-in-iceland-8025/',

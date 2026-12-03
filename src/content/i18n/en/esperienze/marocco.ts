@@ -82,7 +82,7 @@ export const esperienzeMarocco: Esperienza[] = [
     cosaPortare: 'swimsuit, towel, dry change of clothes',
     perChiEAdatta: 'even complete beginners',
     miaEsperienza:
-      "A different morning from the rest of the trip: after days of desert and kasbahs, surfing at Taghazout was a plunge, literally too, into a completely different world.",
+      "A different morning from the rest of the trip: after days of desert and kasbahs, surfing at Taghazout was a plunge, literally too, into a completely different world. In the water, though, it went badly: I'm no seasoned surfer, and not for lack of trying. I've had a go in Bali, Sri Lanka, Costa Rica and elsewhere, and in Essaouira, on another occasion, with Comesurfing. The result is always the same.",
     giudizio: 'la-rifarei',
     alternative: [],
     tripSlugs: ['marocco-itinerario'],

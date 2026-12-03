@@ -1,7 +1,7 @@
 # Tromsø: la capitale artica, tra aurora, husky e cultura sami
 
 **Stato bozza:** 🟡 in lavorazione (itinerario, attività e aneddoti pronti — la chiusura è una bozza da rileggere; sezioni pratiche — prezzi, orari, come si prenota — completate con ricerca per farne una guida utile, non solo un ricordo; mancano ancora le foto)
-**Periodo del viaggio:** inverno, periodo esatto da confermare
+**Periodo del viaggio:** gennaio 2026
 **Durata:** 5 giorni
 **Compagni di viaggio:** con amici
 **Categoria:** Europa · Norvegia · Tromsø · aurora boreale · inverno
@@ -102,6 +102,8 @@ Viaggio realmente fatto ma di cui restano pochi ricordi diretti. La struttura de
 **Note di redazione (revisione 22/10/2026):** tolti dal testo pubblico i promemoria «da completare/da confermare» (nomi di hotel e locali): vanno nel Quaderno dei ricordi.
 
 **Note di redazione (10/11/2026):** aggiunti i ricordi dell'autore: due uscite per l'aurora, la prima subito fuori città e la seconda quasi verso la Svezia (Giorno 2, la data della seconda uscita non è indicata); giudizio sulla slitta con i cani (Chiusura). Corretta la chiusura, che diceva che l'husky sledding era l'escursione da rifare «sicuramente»: l'autore non la rifarebbe.
+
+**Note di redazione (3/12/2026):** l'autore conferma il periodo: gennaio 2026.
 
 ## Foto/media
 - [ ] foto della Cattedrale Artica

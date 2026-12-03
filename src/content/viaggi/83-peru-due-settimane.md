@@ -1,7 +1,7 @@
 # Perù in due settimane: Lima, Arequipa, il Titicaca, Cusco e Machu Picchu
 
-**Stato bozza:** 🟡 in lavorazione (versione di due settimane del viaggio lungo in Perù: tratte, tempi, costi e avvertenze vengono da lì e vanno ricontrollati prima di partire; mancano nomi degli alloggi e prezzi effettivamente pagati)
-**Periodo del viaggio:** tre viaggi in Perù, nel 2018, nel 2021 e nel 2024
+**Stato bozza:** 🟡 in lavorazione (versione di due settimane del viaggio lungo in Perù: tratte, tempi, costi e avvertenze vengono da lì e vanno ricontrollati prima di partire; nomi degli alloggi e prezzi pagati non ricordati)
+**Periodo del viaggio:** tre viaggi in Perù, nel 2018, nel 2021 e nel 2024; questo giro andino nel 2018 e nel 2021, tutte e due le volte ad agosto
 **Durata:** 14 giorni, 13 notti, più 3-4 giorni facoltativi per l'Amazzonia o per Huaraz
 **Compagni di viaggio:** con amici, in autonomia, con voli interni, bus turistici, treno per Machu Picchu e tour organizzati nel Colca e sul Titicaca
 **Categoria:** Sud America · Perù · Ande · alta quota · cultura inca · Machu Picchu · lago Titicaca
@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-Il momento che mi porto dietro dal Perù è Machu Picchu all'alba. Entrare tra i primi, con la cittadella ancora quasi vuota, ripaga la sveglia nel buio. In Perù sono stato tre volte e il giro completo che ho raccontato dura un mese. Qui ne tengo la parte andina, quella che quasi tutti fanno al primo viaggio: due settimane da Lima ad Arequipa, il Colca, il Titicaca, Cusco, la Valle Sacra e Machu Picchu.
+Il momento che mi porto dietro dal Perù è Machu Picchu all'alba. Entrare tra i primi, con la cittadella ancora quasi vuota, ripaga la sveglia nel buio. In Perù sono stato tre volte e il giro completo che ho raccontato dura un mese. Qui ne tengo la parte andina, quella che quasi tutti fanno al primo viaggio: due settimane da Lima ad Arequipa, il Colca, il Titicaca, Cusco, la Valle Sacra e Machu Picchu. Questa parte l'ho fatta due volte, nel 2018 e nel 2021, sempre ad agosto.
 
 Rispetto al viaggio lungo ho invertito il senso di marcia. Si parte dal sud e si sale di quota un gradino alla volta: prima Arequipa a 2.300 metri, poi il canyon, poi Puno e infine Cusco. Machu Picchu arriva alla fine, quando il corpo si è abituato all'altitudine.
 
@@ -73,7 +73,7 @@ Il pomeriggio va preso con calma: una passeggiata in centro, tra la **Plaza de A
 ### Giorno 7 — Titicaca: le isole Uros e Taquile, notte ad Amantaní
 In barca dal porto di Puno verso le isole galleggianti degli **Uros**, costruite in totora, la canna del lago, a circa mezz'ora di navigazione. Va detto con onestà: è una messa in scena turistica, mezz'ora interessante su come si costruisce l'isola e poco più. Il giro sulla barca di totora è facoltativo e si paga a parte, in contanti. Poi **Taquile**, Patrimonio UNESCO per la tessitura, con il pranzo e la vista sulla parte boliviana del lago. *Sull'isola si sale a piedi per un sentiero lungo: a quasi 4.000 metri va fatto piano, fermandosi spesso.*
 
-Nel pomeriggio si arriva ad **Amantaní**, dove abbiamo dormito in casa di una famiglia. Abbiamo cenato con loro e siamo saliti al tempio di **Pachatata** per il tramonto. La salita è breve ma porta oltre i 4.000 metri, e per tornare giù col buio serve una torcia. Le famiglie dell'isola ospitano a turno i viaggiatori dei tour; un piccolo regalo utile per la casa, come frutta, riso o quaderni per i bambini, è sempre gradito. *A 3.800 metri senza riscaldamento la notte si gela: servono vestiti pesanti.*
+Nel pomeriggio si arriva ad **Amantaní**, dove abbiamo dormito in casa di una famiglia. Abbiamo cenato con loro, quello che la famiglia prepara di solito agli ospiti, e siamo saliti al tempio di **Pachatata** per il tramonto. La salita è breve ma porta oltre i 4.000 metri, e per tornare giù col buio serve una torcia. Le famiglie dell'isola ospitano a turno i viaggiatori dei tour; un piccolo regalo utile per la casa, come frutta, riso o quaderni per i bambini, è sempre gradito. *A 3.800 metri senza riscaldamento la notte si gela: servono vestiti pesanti.*
 
 **In pratica:** tour di 2 giorni con barca, pasti e notte in famiglia circa 65-120 dollari secondo l'operatore · ingressi alle isole e barca di totora in contanti, da chiedere se inclusi · torcia, cappello, crema solare e strati pesanti.
 
@@ -108,7 +108,7 @@ Poi le **saline di Maras**, migliaia di vasche scavate nella montagna e usate da
 ### Giorno 12 — Ollantaytambo e il treno per Aguas Calientes
 La mattina per **Ollantaytambo**, l'unico insediamento inca ancora abitato secondo l'impianto originale, con la fortezza a terrazze sopra il paese. Conviene salire presto, prima che arrivino i gruppi da Cusco, e poi girare le stradine strette del centro, dove i canali d'acqua inca scorrono ancora lungo i muri. Il sito è compreso nel Boleto Turístico. *La salita alle terrazze è ripida ma breve: dall'alto si vede tutta la valle e la strada per Machu Picchu.*
 
-Nel pomeriggio il treno per **Aguas Calientes** (PeruRail o IncaRail): da qui le partenze sono più numerose ed economiche che da Cusco. Il viaggio dura circa un'ora e mezza lungo il fiume Urubamba, con la valle che si stringe e la vegetazione che diventa sempre più fitta. Io a Machu Picchu ci sono arrivato in tre modi: con un trekking di cinque giorni, col pulmino fino a Hidroeléctrica proseguendo a piedi, e in treno nella classe economica. Aguas Calientes è un paese di passaggio: cena presto e a letto, perché domani la sveglia è col buio.
+Nel pomeriggio il treno per **Aguas Calientes** (PeruRail o IncaRail): da qui le partenze sono più numerose ed economiche che da Cusco. Il viaggio dura circa un'ora e mezza lungo il fiume Urubamba, con la valle che si stringe e la vegetazione che diventa sempre più fitta. Io a Machu Picchu ci sono arrivato in tre modi: con un trekking di cinque giorni, col pulmino fino a Hidroeléctrica proseguendo a piedi, e in treno nella classe economica. Nel giro andino ad Aguas Calientes ci sono arrivato a piedi da Hidroeléctrica; il treno da Ollantaytambo resta la via più comoda. Aguas Calientes è un paese di passaggio: cena presto e a letto, perché domani la sveglia è col buio.
 
 **In pratica:** treno Ollantaytambo-Aguas Calientes circa 1 ora e 30, da prenotare con settimane di anticipo in alta stagione · sul treno bagaglio limitato a uno zaino piccolo, il resto si lascia in hotel · biglietti del bus per Machu Picchu da comprare la sera prima in paese.
 
@@ -154,6 +154,8 @@ L'errore che non rifarei è sottovalutare l'altitudine. E servono scarpe comode,
 
 ## Nota su questa bozza
 Fonti e provenienza (spostate dalla chiusura il 10/11/2026): Il viaggio è di Rick, che è stato in Perù nel 2018, nel 2021 e nel 2024. Da lui vengono Machu Picchu all'alba, il Huayna Picchu, i modi in cui ci è arrivato, la cucina di Lima, Santa Catalina, la Cruz del Cóndor, la notte ad Amantaní, Rainbow Mountain e Humantay, i souvenir da Assunta, l'Amazzonia e la Laguna 69. Questo itinerario di due settimane è una riduzione del suo viaggio lungo in Perù, girato in senso inverso per salire di quota per gradi: tratte, tempi, costi e avvertenze vengono da lì e dalle schede destinazione del sito, verificati a settembre 2026. Prezzi, orari e regole di accesso cambiano: vanno ricontrollati prima di partire.
+
+Risposte di Rick (dicembre 2026): il giro andino l'ha fatto nel 2018 e nel 2021, tutte e due le volte ad agosto; ad Aguas Calientes è arrivato a piedi da Hidroeléctrica; ad Amantaní la cena era quella che la famiglia prepara di solito. Non ricorda gli alloggi e l'agenzia di Arequipa e del Colca né l'hotel di Aguas Calientes: quei punti restano generici.
 
 ## Tag
 `#peru` `#machupicchu` `#cusco` `#vallesacra` `#titicaca` `#arequipa` `#colca` `#lima` `#altaquota` `#duesettimane` `#sudamerica`

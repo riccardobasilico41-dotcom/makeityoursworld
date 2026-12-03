@@ -1,7 +1,7 @@
 # Tromsø: la capital ártica, entre aurora, huskies y cultura sami
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** invierno
+**Periodo del viaggio:** enero de 2026
 **Durata:** 5 días
 **Compagni di viaggio:** con amigos
 **Categoria:** Europa · Norvegia · Tromsø · aurora boreale · inverno

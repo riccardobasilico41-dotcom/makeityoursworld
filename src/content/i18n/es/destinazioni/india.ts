@@ -1655,7 +1655,7 @@ export const destinazioniIndia: Destinazione[] = [
     giorniConsigliati: '2-3 días',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Llegamos a finales de febrero desde Jodhpur, con el conductor: una noche en un campamento de tiendas entre las dunas del Thar y al día siguiente la ciudad dorada.",
+      "Llegamos a finales de febrero desde Jodhpur, con el conductor: una noche en un campamento de tiendas entre las dunas de Khuri, más tranquilas que las de Sam, y al día siguiente la ciudad dorada.",
     introduzione:
       'La ciudad dorada, construida en arenisca amarilla en el desierto del Thar, no lejos de la frontera con Pakistán, con uno de los pocos fuertes todavía habitados del mundo.',
     percheAndarci:
@@ -1930,7 +1930,7 @@ export const destinazioniIndia: Destinazione[] = [
     giorniConsigliati: '1-2 días',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Udaipur fue la última parada del viaje, a finales de febrero: llegamos pasando por el templo de Ranakpur y nos quedamos dos noches. Hasta aquí nos trajo el conductor que teníamos desde Agra, y era un chiflado: no lo recomiendo, elegid el vuestro con cuidado.",
+      "Udaipur fue la última parada del viaje, a finales de febrero: llegamos pasando por el templo de Ranakpur y nos quedamos dos noches. Hasta aquí nos trajo el conductor que teníamos desde Agra, y era un chiflado: no lo recomiendo, elegid el vuestro con cuidado. De Udaipur volvimos a Delhi en tren.",
     introduzione:
       'La ciudad de los lagos, en las colinas de los Aravalli, con el City Palace a orillas del lago Pichola y los palacios blancos en las islas.',
     percheAndarci:
@@ -2207,7 +2207,7 @@ export const destinazioniIndia: Destinazione[] = [
     giorniConsigliati: '3 días',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Varanasi fue la primera parada de verdad de nuestro viaje, a finales de febrero: llegamos en el tren nocturno desde Delhi y nos quedamos tres días junto al Ganges. Nos fuimos con otra noche en litera, esta vez en tercera clase, hasta Agra: entre segunda y tercera no hay muchísima diferencia.",
+      "Varanasi fue la primera parada de verdad de nuestro viaje, a finales de febrero: llegamos en el tren nocturno desde Delhi y nos quedamos tres días junto al Ganges, en el Wander Station Varanasi, un hotel en el ghat: correcto, nada excepcional. El amanecer en barca sobre el río fue una de las cosas más fuertes del viaje. Nos fuimos con otra noche en litera, esta vez en tercera clase, hasta Agra: entre segunda y tercera no hay muchísima diferencia.",
     introduzione:
       'La ciudad santa del hinduismo en la orilla occidental del Ganges, con 84 ghats, las escalinatas donde se reza, uno se baña y se incineran los muertos. A media hora está Sarnath, donde Buda pronunció el primer sermón.',
     percheAndarci:
@@ -2227,7 +2227,7 @@ export const destinazioniIndia: Destinazione[] = [
       'Una caminata por todos los ghats por la tarde',
     ],
     doveDormire:
-      'En los ghats o en los callejones justo detrás, entre Assi y Dashashwamedh: guesthouses económicas, haveli sobre el río en gama media y alta. La ciudad nueva es cómoda pero está lejos del río.',
+      'Nosotros en el Wander Station Varanasi, junto al río en Rana Mahal Ghat: correcto, nada excepcional. En general, en los ghats o en los callejones justo detrás, entre Assi y Dashashwamedh: guesthouses económicas, haveli sobre el río en gama media y alta. La ciudad nueva es cómoda pero está lejos del río.',
     doveMangiare: 'Lassi, kachori sabzi, tamatar chaat, malaiyo en invierno, paan de Benarés. Muchos locales vegetarianos.',
     comeArrivare:
       "Desde Delhi en tren nocturno: el Shiv Ganga Express sale de New Delhi hacia las 20.05 y llega a Banaras hacia las 6.10, en litera por 1.000-3.000 rupias según la clase; el Vande Bharat diurno tarda unas 8 horas. En avión desde Delhi se vuela en 1 hora y media; el aeropuerto Lal Bahadur Shastri está a unos 26 km, una hora de taxi de prepago hasta los ghats. Los coches paran antes de las callejuelas: el último tramo se hace a pie o en e-rickshaw.",

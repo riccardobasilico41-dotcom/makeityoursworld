@@ -736,7 +736,7 @@ export const destinazioniEgitto: Destinazione[] = [
       "Choosing the balloon on the lowest price alone: the company matters, and flights are canceled when it's windy",
     ],
     miaEsperienza:
-      "I arrived with friends on the Nile cruise from Aswan, during our three-week trip around Egypt: Karnak and Luxor Temple, the Valley of the Kings and Hatshepsut on the west bank, and the hot-air balloon at dawn.",
+      "I arrived with friends on the Nile cruise from Aswan, on a dahabiya, during our three-week trip around Egypt: Karnak and Luxor Temple, the Valley of the Kings and Hatshepsut on the west bank, and the hot-air balloon at dawn.",
     // GUIDA-START
     luoghi: [
       {
@@ -1078,7 +1078,7 @@ export const destinazioniEgitto: Destinazione[] = [
       "Getting on a felucca without agreeing on whether the price is per person or per boat, and for how long",
     ],
     miaEsperienza:
-      "I went with friends during our three-week trip around Egypt, flying in from Cairo: the felucca at sunset, Abu Simbel at dawn and Philae, then boarding the Nile cruise to Luxor.",
+      "I went with friends during our three-week trip around Egypt, flying in from Cairo: the felucca at sunset, Abu Simbel at dawn and Philae, then boarding the dahabiya for the Nile cruise to Luxor.",
     // GUIDA-START
     luoghi: [
       {

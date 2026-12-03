@@ -63,7 +63,7 @@ export const esperienzeGiordania: Esperienza[] = [
     cosaPortare: 'scarpe da trekking, acqua, cappello',
     perChiEAdatta: 'chi ha un minimo di allenamento: la salita è ripida e lunga',
     miaEsperienza:
-      'La vista del Monastero, ancora più imponente del Tesoro, ripaga ogni gradino. Un tè alla menta al chiosco davanti al monumento è il modo giusto di chiudere prima di scendere.',
+      'A Petra siamo saliti a piedi per almeno due o tre ore, ma fino in cima non ci siamo arrivati. Chi punta al Monastero parta presto e si tenga le gambe per gli ultimi 800 gradini: davanti al monumento c\'è un chiosco per il tè alla menta prima di scendere.',
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['giordania-itinerario'],

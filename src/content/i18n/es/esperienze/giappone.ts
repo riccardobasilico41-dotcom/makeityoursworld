@@ -59,6 +59,7 @@ export const esperienzeGiappone: Esperienza[] = [
     comePrenotare: 'no hace falta reservar el parque; el tren o el autobús hay que reservarlos en las horas punta',
     cosaPortare: 'calzado cómodo para los 398 escalones',
     perChiEAdatta: 'cualquiera',
+    miaEsperienza: 'Subí el 8 de abril de 2024: el Fuji estaba despejado y los cerezos todavía estaban en flor.',
     giudizio: 'da-verificare',
     alternative: [],
     tripSlugs: [],

@@ -5,7 +5,7 @@ import { guidaIndonesia as id } from './indonesia-itinerario'
  * Guida PDF «Sumatra e Mentawai». Il racconto viene da src/content/viaggi/82-sumatra-mentawai.md
  * e da src/content/viaggi-dati/sumatra-mentawai.ts. Del viaggio di Rick è confermato il soggiorno
  * nella giungla di Siberut con Mentawai Tribe (e il giudizio su posti, condizioni e spiagge):
- * la prima persona resta solo lì. Il resto dell'itinerario viene dalla ricerca del 4/11/2026
+ * la prima persona resta solo lì. Il viaggio è dell'agosto 2025 (risposta di Rick, dicembre 2026). Il resto dell'itinerario viene dalla ricerca del 4/11/2026
  * (docs/indonesia/ricerca-mentawai.md) ed è scritto in forma impersonale.
  *
  * Le parti di Paese (ingresso, salute, numeri di emergenza, ambasciata, frasario) vengono dalla
@@ -41,7 +41,7 @@ export const guidaSumatraMentawai: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    "Alle Mentawai ci sono andato con Mentawai Tribe, un operatore di Padang che lavora con guide mentawai di Siberut. Abbiamo vissuto qualche giorno nella giungla con una famiglia, nella loro casa. Sono posti pazzeschi, ma non per tutti: fango ovunque, insetti, niente elettricità, si dorme su una stuoia.",
+    "Alle Mentawai ci sono andato ad agosto 2025 con Mentawai Tribe, un operatore di Padang che lavora con guide mentawai di Siberut. Abbiamo vissuto qualche giorno nella giungla con una famiglia, nella loro casa. Sono posti pazzeschi, ma non per tutti: fango ovunque, insetti, niente elettricità, si dorme su una stuoia.",
     "Questo itinerario mette la giungla in mezzo a due parti più tranquille: l'altopiano dei Minangkabau intorno a Bukittinggi all'inizio, il mare di Sipora alla fine. Le parti su Sumatra e su Sipora non vengono dal mio viaggio ma da una ricerca fatta a novembre 2026: sono scritte in forma impersonale, e i prezzi vanno presi come indicativi.",
     "Il punto delicato è il traghetto. Ho ricontrollato il 2 dicembre 2026 l'orario ufficiale del Mentawai Fast, in vigore dall'11 aprile 2026: la corsa diretta per Siberut c'è solo il giovedì e quella da Tuapejat per Padang il mercoledì, il venerdì e la domenica. Per questo il viaggio parte per Siberut di giovedì, il giorno 6, e torna da Tuapejat il mercoledì dopo, il giorno 12: si atterra a Padang di sabato e si riparte il venerdì della settimana seguente.",
   ],

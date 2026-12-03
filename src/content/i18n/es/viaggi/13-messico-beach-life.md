@@ -1,7 +1,7 @@
 # México Beach Life: de los cenotes de Yucatán al tiburón ballena de Holbox
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:**
+**Periodo del viaggio:** varios viajes a México, en verano y en invierno
 **Durata:** 13 días, 12 noches (el Día 0 es una noche extra antes del tour en Cancún)
 **Compagni di viaggio:** con amigos, furgoneta privada con conductor, apoyo de una DMC local sobre el terreno
 **Categoria:** Nord America · Messico · Yucatán · Riviera Maya · mare · cenote
@@ -82,17 +82,21 @@ Es el traslado más largo de todo el viaje, de costa a costa (este-oeste), con u
 
 Salimos de Campeche lo antes posible. El conductor me dejó en la Plaza de la Catedral (muy cuidada, con los típicos limpiabotas), desde allí crucé a pie la **Puerta del Mar** hasta el paseo marítimo, donde el conductor me recogió. Luego una hora y media de furgoneta hasta el **Cenote Miguel Colorado**, del que hay que salir antes de que sea bien pasado el mediodía para respetar los tiempos del resto de la jornada. Llegamos a Mahahual por la noche.
 
+*Mi recuerdo: en Mahahual dormimos en eco cabañas en medio de la nada. Sencillas, pero increíbles.*
+
 **En la práctica:** Campeche-Mahahual más de 500 km, 6-7 horas de carretera sin contar las paradas · al entrar en Quintana Roo el reloj se adelanta una hora · por el camino hay pocas gasolineras y poca cobertura: llenar el depósito y descargar los mapas sin conexión · en Mahahual se cena en el malecón.
 
 ### Día 7 — Mahahual: Bacalar, snorkel y Temazcal
 Jornada densa. Por la mañana, **tour en barca de 2 horas por Bacalar** (con una hora de kayak incluida después de la barca), por la famosa laguna de los siete colores. A primera hora de la tarde, **snorkel entre tortugas en Mahahual**: muy bonito y muy apreciado. Bacalar está a una hora y media de carretera de Mahahual, y la mañana es el mejor momento para la laguna: el agua está más tranquila, la luz resalta los tonos del turquesa al azul oscuro y hay menos barcas. El recorrido suele incluir los cenotes dentro de la laguna, el canal de los piratas y las zonas de fondo blanco donde se para a bañarse; en Mahahual el snorkel se hace en el arrecife, a pocos minutos en barca desde la playa.
+
+*Mi recuerdo: vimos cinco o seis tortugas, cerca de la playa.*
 
 Por la noche, el segundo **Temazcal** del viaje, una experiencia que definiría como «espiritual», capaz de unir emocionalmente al grupo. Además del rito con el chamán es una auténtica sauna, muy larga, a oscuras: quien sufra claustrofobia es mejor que lo sepa de antemano. Sigue siendo una de esas experiencias que no se olvidan. *El temazcal no se recomienda a quien tiene problemas de tensión o de corazón ni durante el embarazo: hay que preguntar a quien lo dirige antes de entrar.*
 
 **En la práctica:** tour en barca de 2 horas por la laguna, a menudo con kayak incluido, que se reserva el día antes · en Bacalar solo protector solar biodegradable, y prohibido pisar los estromatolitos, que están protegidos · snorkel en Mahahual con equipo y chaleco incluidos en los tours · para el temazcal llevar traje de baño, toalla y agua.
 
 ### Día 8 — Tulum: día chill
-Jornada relajada en **Caleta Tankah** (entrada 300 MXN por persona, sin tarjetas). Al principio el mar no invitaba y casi me fui a los pocos minutos, pero no hay reembolso, ni siquiera nada más entrar. Luego salió el sol y el día cambió del todo: el cenote dentro de la caleta es muy bonito. *Nota práctica: pensárselo bien antes de entrar, porque no hay reembolso en ningún caso.*
+En Tulum dormimos en una villa. Jornada relajada en **Caleta Tankah** (entrada 300 MXN por persona, sin tarjetas). Al principio el mar no invitaba y casi me fui a los pocos minutos, pero no hay reembolso, ni siquiera nada más entrar. Luego salió el sol y el día cambió del todo: el cenote dentro de la caleta es muy bonito. *Nota práctica: pensárselo bien antes de entrar, porque no hay reembolso en ningún caso.*
 
 Por la zona me bañé también en un **cenote cerca de Dos Ojos**, en el sistema de cuevas inundadas de Sac Actun. Es un estilo totalmente distinto del de los cenotes a cielo abierto de Yucatán: aquí se baja a una cueva de verdad, con estalactitas y agua limpísima.
 
@@ -110,14 +114,16 @@ Por la noche estábamos en **Playa del Carmen**, en el **Clandestino**, donde a 
 ### Día 10 — Hacia Holbox: 3 Islas y bioluminiscencia
 Salimos muy temprano, antes del amanecer, para llegar a **Holbox** a tiempo para el tour de las **3 Islas** a última hora de la mañana, un paseo entre flamencos, manglares y aves varias. Bonito, pero un poco repetitivo si en el viaje ya se han visto cosas parecidas; sigue siendo, de todos modos, una buena alternativa a quedarse quieto en la playa todo el día. A Holbox solo se llega por mar: se va en coche o autobús hasta **Chiquilá**, se deja el vehículo en los estacionamientos del puerto y se toma el ferry, unos veinte minutos de travesía. En la isla no hay coches, se va a pie, en bici o en los carritos de golf que hacen de taxi, y las calles son de arena.
 
-Comida y tarde en **Punta Mosquito**. Por la noche, la **bioluminiscencia**, uno de los momentos más bonitos del viaje. Ojo con los mosquitos, eso sí: mejor llevar repelente en abundancia. Punta Mosquito es una lengua de arena al este del pueblo, a la que se llega a pie con la marea baja caminando por el agua poco profunda, y al atardecer se llena de flamencos y garzas. La bioluminiscencia se ve mejor en las noches sin luna, de junio a octubre: los tours en kayak o a pie se organizan en el pueblo y cambian de fecha según el calendario lunar.
+En Holbox dormimos en **Naj Casa Holbox**, en el pueblo, a pocos minutos a pie de la playa y del muelle de los ferris. Comida y tarde en **Punta Mosquito**. Por la noche, la **bioluminiscencia**, uno de los momentos más bonitos del viaje. Ojo con los mosquitos, eso sí: mejor llevar repelente en abundancia. Punta Mosquito es una lengua de arena al este del pueblo, a la que se llega a pie con la marea baja caminando por el agua poco profunda, y al atardecer se llena de flamencos y garzas. La bioluminiscencia se ve mejor en las noches sin luna, de junio a octubre: los tours en kayak o a pie se organizan en el pueblo y cambian de fecha según el calendario lunar.
 
 **En la práctica:** ferry Chiquilá-Holbox unos 330 pesos por trayecto, salidas frecuentes de la mañana a la noche · estacionamiento vigilado de pago en Chiquilá · carritos de golf taxi en el pueblo, precio a pactar · repelente y escarpines para Punta Mosquito.
 
 ### Día 11 — Holbox: tiburón ballena
 Excursión de 8 horas para nadar con el **tiburón ballena**, el verdadero imprescindible del viaje. Cuesta bastante, pero vale cada peso gastado: si tuviera que recomendar una sola actividad de todo el itinerario sería esta, y es probablemente la conclusión perfecta del tour. Las barcas salen del muelle de Holbox temprano por la mañana y navegan una hora o más mar adentro, donde los tiburones ballena se reúnen para alimentarse de plancton. Se entra al agua por turnos de dos o tres personas con un guía, unos minutos cada vez, y las normas son estrictas: nada de contacto, distancia mínima, sin flash. Normalmente el tour termina con una parada de snorkel y un almuerzo ligero a bordo.
 
-Es una actividad de temporada: el periodo va más o menos de mediados de mayo a mediados de septiembre, con julio y agosto como mejores meses, y al principio de la temporada los avistamientos no están garantizados. Conviene reservar con operadores autorizados y preguntar qué está incluido, porque a veces la pulsera del parque se paga aparte. *El mar abierto puede estar movido: quien se marea, que tome los remedios antes de subir a la barca.*
+Es una actividad de temporada: el periodo va más o menos de mediados de mayo a mediados de septiembre, con julio y agosto como mejores meses, y al principio de la temporada los avistamientos no están garantizados. He estado en México varias veces, en verano y en invierno: al tiburón ballena hay que buscarlo en su temporada, y fuera de esa ventana el Día 11 hay que cambiarlo. Conviene reservar con operadores autorizados y preguntar qué está incluido, porque a veces la pulsera del parque se paga aparte. *El mar abierto puede estar movido: quien se marea, que tome los remedios antes de subir a la barca.*
+
+*Mi recuerdo: vimos un par de tiburones ballena.*
 
 **En la práctica:** tour compartido de unos 3.000-4.000 pesos por persona, más la posible pulsera del parque · salida hacia las 7-8, regreso a primera hora de la tarde · protector solar biodegradable, camiseta de manga larga, agua · chaleco salvavidas obligatorio en el agua.
 
@@ -173,22 +179,25 @@ Descrito a menudo como «una joya en el centro histórico de Mérida»: habitaci
 Valoración muy positiva (8,8/10 en Booking, más de 400 reseñas): personal siempre citado como atento, habitaciones limpias, ubicación cómoda en el casco histórico, a pocos pasos del Fuerte de San Carlos. Entre las críticas más recurrentes, un establecimiento «un poco cansado» para ser de 4 estrellas, el ruido del aire acondicionado y la falta de ascensor.
 *Alternativas en el casco histórico:* económicas: Casa Rosanna, Casa Lilia · gama media: Gamma Campeche Malecón, Misión Campeche América Centro Histórico · lujo: Hacienda Puerta Campeche (The Luxury Collection), Casa Don Gustavo Boutique Hotel
 
-**Mahahual (Día 6-7)**
+**Mahahual (Día 6-7) — eco cabañas**
+Eco cabañas en medio de la nada: sencillas, pero increíbles. No recuerdo el nombre.
 *Alternativas en el paseo marítimo:* económicas: Hotel Machos, Blue Reef Hotel Mahahual · gama media: 40 Cañones, Aquastar Boutique Hotel · lujo: Hayhu Eco-Luxury Beach Club, Inkanto Luxury Hotel
 
 **Bacalar — visitada solo en el día (Día 7), sin pernoctación**
 Bacalar fue un tour en barca de un día, sin noche allí. Para quien quiera añadir una noche en la laguna, aquí van algunas alternativas.
 *Alternativas en la laguna:* económicas: Mayan Beach Club · gama media: CasaBakal, Khaban · lujo: MÍA Bacalar Luxury Resort & Spa, Our Habitas Bacalar
 
-**Tulum (Día 8-9)**
+**Tulum (Día 8-9) — una villa**
+Dormimos en una villa, cómoda como base para Caleta Tankah y el sitio arqueológico.
 *Alternativas:* económicas: Huaya Camp (glamping), Latino Hotel Boutique · gama media: La Zebra Tulum, Sueños Tulum · lujo: Hotel Ma'xanab, Hotel Bardo
 
 **Playa del Carmen — solo la noche (Día 9), sin pernoctación**
 Playa del Carmen fue una etapa nocturna para la vida de noche, sin dormir allí. Para quien la quiera usar como base, algunas alternativas.
 *Alternativas en el centro:* económicas: Barrio Latino Hotel, Aqualuna Boutique Hotel · gama media: The Marquee Playa Hotel, Antera · lujo: Serenity Hotel Boutique, The Fives Downtown
 
-**Holbox (Día 10-11)**
-*Alternativas en la isla:* económicas: Villas Palmar Holbox, Tribu Hostel · gama media: Villas HM Paraíso del Mar, Hotel Siesta Holbox · lujo: Hotel Boutique Naj Casa Holbox, Casa Las Tortugas
+**Holbox (Día 10-11) — Naj Casa Holbox**
+Hotel boutique en el pueblo, en la calle Hernán Cortés, con piscina al aire libre, bar y restaurante. La playa y el muelle de los ferris están a pocos minutos a pie. En las reseñas en línea la nota es alta (9,4/10 en los portales del grupo Expedia).
+*Alternativas en la isla:* económicas: Villas Palmar Holbox, Tribu Hostel · gama media: Villas HM Paraíso del Mar, Hotel Siesta Holbox · lujo: Casa Las Tortugas
 
 ## Dove abbiamo mangiato
 - **Cancún:** puestos y comida callejera en Parque las Palapas, cena en a la Parrilla; el Día 12, entrada y bebidas en el Coco Bongo Beach Party

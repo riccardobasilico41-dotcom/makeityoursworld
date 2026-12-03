@@ -2,7 +2,7 @@ import type { Esperienza } from '@/lib/types'
 
 // Contenuto ricostruito dal viaggio "Giappone in 12 giorni" (src/content/viaggi/05-giappone-360.md).
 // chureito-monte-fuji è collegata alla giornata al Fuji, rimessa nel markdown e vissuta:
-// giudizio ancora 'da-verificare', nessuna miaEsperienza, tripSlugs vuoto.
+// giudizio ancora 'da-verificare', tripSlugs vuoto; miaEsperienza dal ricordo di Rick (dicembre 2026).
 
 export const esperienzeGiappone: Esperienza[] = [
   {
@@ -63,6 +63,7 @@ export const esperienzeGiappone: Esperienza[] = [
     comePrenotare: 'nessuna prenotazione per il parco; treno o bus vanno prenotati negli orari di punta',
     cosaPortare: 'scarpe comode per i 398 gradini',
     perChiEAdatta: 'chiunque',
+    miaEsperienza: 'Ci sono salito l\'8 aprile 2024: il Fuji era scoperto e c\'erano ancora i ciliegi in fiore.',
     giudizio: 'da-verificare',
     alternative: [],
     tripSlugs: [],

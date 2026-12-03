@@ -360,7 +360,7 @@ export const destinazioniSvezia: Destinazione[] = [
     costi: "The centre is free to visit; the church is closed until its planned reopening in 2027. The LKAB mine costs 590 SEK (about €52) per person for the 3-hour guided tour. The ICEHOTEL costs 325 SEK (about €29) for a day visit only until December 2026, from 3,995 SEK (about €350) per night for 2 people to sleep in an ice room. Double room in a mid-range hotel in town: roughly €100-150/night. Indicative daily budget per person: €80-110 with an STF hostel and supermarket food; €160-230 with a hotel in the centre and two meals out (€30-50 per meal); over €400 with a night at the ICEHOTEL and a guided tour.",
     erroriDaEvitare: [],
     miaEsperienza:
-      "For me Kiruna was a practical base more than a destination: on the way out the bareness of the STF, on the way back the spa at the Elite Hotel Frost, and in the background the red church and the center in transformation.",
+      "For me Kiruna was a practical base more than a destination: on the way out the bareness of the STF, on the way back the spa at the Elite Hotel Frost, in between New Year's Eve in a well-known pub in the center (I think it was called the Bishops Arms), and in the background the red church and the center in transformation.",
     luoghi: [
       {
         nome: "Kiruna Church",
@@ -578,7 +578,7 @@ export const destinazioniSvezia: Destinazione[] = [
     giorniConsigliati: '2-3 nights, the heart of the trip',
     visitataPersonalmente: true,
     introduzione: "The reason for the trip: a national park with a dry microclimate that makes it one of the best places in the world to see the northern lights, and the base for snowmobiling, husky sledding and the Aurora Sky Station.",
-    percheAndarci: "First of all for the northern lights. Then for the Arctic nature of the national park and for the two most adrenaline-filled activities of the trip.",
+    percheAndarci: "First of all for the northern lights. Then for the Arctic nature of the national park and for the snowmobile on the frozen lake, the most adrenaline-filled activity of the trip.",
     cosaVedere: [
       "The view from the Aurora Sky Station, at the top of Mount Nuolja",
       "The frozen lake of the national park",
@@ -600,7 +600,7 @@ export const destinazioniSvezia: Destinazione[] = [
       "Not keeping an extra margin on transport: with the extreme cold trains are sometimes canceled (not often, but it happens), and in those cases the local taxis tend to raise prices a bit",
     ],
     miaEsperienza:
-      "Abisko was the heart of the trip: the dinner at altitude at the Aurora Sky Station, the snowmobile on the frozen lake and the husky sledding under a sky that at some point really lit up. They are the strongest memories of the week.",
+      "Abisko was the heart of the trip: the dinner at altitude at the Aurora Sky Station, the snowmobile on the frozen lake and, that evening, the aurora, which showed up, though not for long. They are the strongest memories of the week.",
     luoghi: [
       {
         nome: "Aurora Sky Station",
@@ -633,7 +633,7 @@ export const destinazioniSvezia: Destinazione[] = [
         quando: "Winter, with snow.",
         tempo: "half day",
         costo: "evening outing with aurora hunt €240; shorter daytime versions from €70",
-        consiglio: "Under the aurora it's an emotion that stays with you.",
+        consiglio: "We didn't do it: in Abisko we chose the snowmobile. Around New Year places sell out fast, so book before you leave.",
       },
       {
         nome: "Abisko National Park and Lapporten",

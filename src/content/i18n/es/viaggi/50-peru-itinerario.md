@@ -1,7 +1,7 @@
 # Perú en 31 días: de los Andes a la Amazonia, hasta la Cordillera Blanca
 
 **Stato bozza:** 🟡 en elaboración (itinerario e información práctica completos y verificados; apertura, cierre y pasajes en primera persona a partir de los recuerdos del autor)
-**Periodo del viaggio:** tres viajes, en 2018, 2021 y 2024
+**Periodo del viaggio:** tres viajes, en 2018, 2021 y 2024; la parte andina en 2018 y 2021, las dos veces en agosto
 **Durata:** 31 días, 30 noches
 **Compagni di viaggio:** con amigos, por nuestra cuenta, con vuelos internos, autobuses turísticos y nocturnos, tren a Machu Picchu, tours organizados en el Titicaca y en el Colca, guías obligatorios en la Amazonia y agencias de trekking en Huaraz
 **Categoria:** Sud America · Perù · Ande · trekking · alta quota · Amazzonia · cultura inca
@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-El momento que me llevo de Perú es Machu Picchu al amanecer. Entrar entre los primeros, cuando la ciudadela está todavía casi vacía, compensa el despertador en plena oscuridad y el camino para llegar. He estado en Perú tres veces, en 2018, en 2021 y en 2024, y este itinerario pone en fila en un único recorrido de treinta y un días lo que vi en esos viajes. La **Parte 1**, diecisiete días, es el Perú andino: Lima, Cusco, el Valle Sagrado, Machu Picchu, el Titicaca, Arequipa y el Colca. La **Parte 2**, catorce días, añade la Amazonia y la Cordillera Blanca, dos ampliaciones que parten ambas de Lima.
+El momento que me llevo de Perú es Machu Picchu al amanecer. Entrar entre los primeros, cuando la ciudadela está todavía casi vacía, compensa el despertador en plena oscuridad y el camino para llegar. He estado en Perú tres veces, en 2018, en 2021 y en 2024, y este itinerario pone en fila en un único recorrido de treinta y un días lo que vi en esos viajes. La parte andina la hice en 2018 y en 2021, siempre en agosto. La **Parte 1**, diecisiete días, es el Perú andino: Lima, Cusco, el Valle Sagrado, Machu Picchu, el Titicaca, Arequipa y el Colca. La **Parte 2**, catorce días, añade la Amazonia y la Cordillera Blanca, dos ampliaciones que parten ambas de Lima.
 
 También estuve en Perú dos veces como voluntario: en Cusco con el Proyecto Cusimaky, un proyecto que apoyo y que invito a visitar, y en Arequipa como osteópata voluntario.
 
@@ -78,7 +78,7 @@ El orden que mejor funciona es Chinchero por la mañana, Moray hacia mediodía y
 **En la práctica:** Moray y Chinchero en el Boleto Turístico, Maras entrada aparte en efectivo · coche con conductor o tour desde Ollantaytambo o Cusco, medio día largo · caminos de tierra embarrados en temporada de lluvias · segunda noche en Ollantaytambo.
 
 ### Día 8 — En tren hacia Machu Picchu
-Tren de la mañana de **Ollantaytambo** a **Aguas Calientes** (PeruRail o IncaRail): desde aquí las salidas son más numerosas y más económicas que desde Cusco/Poroy. *Este itinerario usa el tren porque el tiempo es fijo y contado. Quien tenga 4-5 días más puede sustituir esta jornada y la siguiente por el trek del Salkantay o por el Camino Inca, ambos descritos en la comparación de la página de Machu Picchu, teniendo presente la advertencia sobre los permisos más abajo.* Yo a Machu Picchu he llegado de varias maneras: con un trekking de cinco días, con la furgoneta hasta Hidroeléctrica siguiendo a pie, y en tren, en clase económica. Tarde libre en Aguas Calientes, pueblo de puro paso turístico: mejor pasar poco tiempo y acostarse pronto, porque el despertador de mañana es en plena noche, para entrar al sitio en el primer turno.
+Tren de la mañana de **Ollantaytambo** a **Aguas Calientes** (PeruRail o IncaRail): desde aquí las salidas son más numerosas y más económicas que desde Cusco/Poroy. *Este itinerario usa el tren porque el tiempo es fijo y contado. Quien tenga 4-5 días más puede sustituir esta jornada y la siguiente por el trek del Salkantay o por el Camino Inca, ambos descritos en la comparación de la página de Machu Picchu, teniendo presente la advertencia sobre los permisos más abajo.* Yo a Machu Picchu he llegado de varias maneras: con un trekking de cinco días, con la furgoneta hasta Hidroeléctrica siguiendo a pie, y en tren, en clase económica; en el circuito andino llegué a pie desde Hidroeléctrica. Tarde libre en Aguas Calientes, pueblo de puro paso turístico: mejor pasar poco tiempo y acostarse pronto, porque el despertador de mañana es en plena noche, para entrar al sitio en el primer turno.
 
 **En la práctica:** tren Ollantaytambo-Aguas Calientes aproximadamente 1 hora y media, PeruRail o IncaRail, a reservar con semanas de antelación en temporada alta · en el tren turístico el equipaje de mano es limitado: el resto se deja en el hotel de Ollantaytambo · entrada a Machu Picchu 163 soles para los circuitos básicos, solo en tuboleto.cultura.pe · billetes del bus de subida a comprar online o el día anterior en Aguas Calientes.
 

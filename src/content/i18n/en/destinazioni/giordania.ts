@@ -1046,7 +1046,7 @@ export const destinazioniGiordania: Destinazione[] = [
     costi: "Low budget €50-70 a day (hostel or guesthouse, falafel and shawarma, ticket extra); mid-range €100-150 (hotel in Wadi Musa, restaurant dinners, taxis); high from €250 (hotel by the entrance, private guide, transfers). Entry: 50 JOD (about €60) for one day if you stay overnight in Jordan, 90 JOD (about €109) without an overnight stay; the Jordan Pass, from 70 JOD (about €85), covers Petra and the visa fee.",
     erroriDaEvitare: ['Going without hiking shoes: they are indispensable, especially for the climb to the Monastery (over 800 steps)'],
     miaEsperienza:
-      "Seeing the Treasury appear from the Siq without the usual crowd in front is worth the trip on its own. The climb to the Monastery pays back every step with a view even more imposing than the Treasury. Little Petra, the day before, was also beautiful: less crowded, it gave us the first rush of enthusiasm. Together with Wadi Rum, it's the thing not to miss on the whole trip.",
+      "Seeing the Treasury appear from the Siq without the usual crowd in front is worth the trip on its own. We climbed on foot for at least two or three hours, even though we didn't make it all the way to the top. Little Petra, the day before, was also beautiful: less crowded, it gave us the first rush of enthusiasm. Together with Wadi Rum, it's the thing not to miss on the whole trip.",
     // GUIDA-START
     luoghi: [
       {

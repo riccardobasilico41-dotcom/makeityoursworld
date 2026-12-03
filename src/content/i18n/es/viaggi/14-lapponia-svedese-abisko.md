@@ -1,7 +1,7 @@
 # Laponia sueca: Nochevieja bajo la aurora entre Kiruna y Abisko
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** 30 de diciembre - 5 de enero (Nochevieja)
+**Periodo del viaggio:** del 30 de diciembre de 2025 al 5 de enero de 2026 (Nochevieja)
 **Durata:** 7 días
 **Compagni di viaggio:** mi propio viaje, que luego repitió prácticamente igual mi amigo Andrea, que lo rehízo más tarde
 **Categoria:** Europa · Svezia · Lapponia · aurora boreale · inverno estremo
@@ -12,7 +12,7 @@
 Quería la Nochevieja más distinta posible de las que había vivido hasta entonces: nada de cena de gala, nada de ciudades abarrotadas, solo oscuridad, frío de verdad y la posibilidad concreta de ver la aurora boreal. La Laponia sueca, entre Kiruna y Abisko, garantiza exactamente eso, al precio de una Nochevieja decididamente más cara de lo normal, algo que entendí bien solo después, cuando empecé a informarme sobre cuánto costaría hacerlo en otra época.
 
 ## Scheda pratica
-- **Cuándo ir:** yo salí en Nochevieja (30 de diciembre - 5 de enero), la peor época en cuanto a precios. La alternativa está en los consejos prácticos más abajo.
+- **Cuándo ir:** yo salí en Nochevieja (del 30 de diciembre de 2025 al 5 de enero de 2026), la peor época en cuanto a precios. La alternativa está en los consejos prácticos más abajo.
 - **Documentos/visado:** ninguno, Suecia está en el espacio Schengen.
 - **Presupuesto indicativo:** unos 1.500 € por persona para un presupuesto básico, 1.800 € para un nivel más cómodo, con vuelos, alojamientos, transportes internos, excursiones y comidas incluidos.
 - **Cómo me moví:** vuelo Milán-Estocolmo, vuelo interno Estocolmo-Kiruna, tren panorámico Kiruna-Abisko y vuelta, mismo vuelo interno e internacional al regreso.
@@ -30,7 +30,7 @@ El Royal Viking está junto a la estación central de Estocolmo, así que desde 
 **En la práctica:** Arlanda Express Arlanda-Estocolmo central unos 20 minutos, billete online o con la tarjeta contactless en los tornos · en Suecia se paga con tarjeta casi en todas partes, el efectivo sirve poco · ropa de nieve ya en el equipaje de mano, al llegar a Kiruna hace falta enseguida.
 
 ### Día 2 — Estocolmo → Kiruna (Nochevieja)
-Por la mañana volé a Kiruna. Por la tarde di la primera vuelta por la ciudad: la célebre **iglesia de madera roja** y el centro, que en los próximos años será desmontado y reconstruido poco a poco unos kilómetros más allá por la expansión de la mina de hierro LKAB. Es una de las cosas más curiosas de Kiruna: una ciudad que se desplaza trozo a trozo. Pasé la Nochevieja en la ciudad, en el pub, con el frío haciéndose notar desde el primer momento. Dormí en el **STF Malmfältens Folkhögskola**.
+Por la mañana volé a Kiruna. Por la tarde di la primera vuelta por la ciudad: la célebre **iglesia de madera roja** y el centro, que en los próximos años será desmontado y reconstruido poco a poco unos kilómetros más allá por la expansión de la mina de hierro LKAB. Es una de las cosas más curiosas de Kiruna: una ciudad que se desplaza trozo a trozo. Pasé la Nochevieja en la ciudad, en un pub famoso del centro: creo que se llamaba Bishops Arms. El frío se hizo notar desde el primer momento. Dormí en el **STF Malmfältens Folkhögskola**.
 
 Quien va hoy encuentra la iglesia en otro sitio: en agosto de 2025 se trasladó entera, sobre plataformas, unos cinco kilómetros hacia el este, entre el cementerio y el nuevo centro. El traslado del resto de la ciudad seguirá durante años, y el paseo entre el centro viejo y el nuevo cuenta bien cómo funciona. Del aeropuerto al centro hay un autobús ligado a las llegadas de los vuelos, en unos veinte minutos, o el taxi. *En torno a Nochevieja en Kiruna el sol no sale: durante unas semanas solo hay unas pocas horas de luz azul a mediodía, y la vuelta por la ciudad hay que hacerla en esa ventana.*
 
@@ -43,12 +43,12 @@ La primera noche la dediqué precisamente a esto, y fue increíble: una experien
 
 **En la práctica:** tren Kiruna-Abisko con SJ, aproximadamente una hora y cuarto, billetes en sj.se · Night Visit de la Aurora Sky Station 2026-27 de finales de octubre a finales de marzo, precio en la web de STF · arriba el viento hace el frío más duro: capas, pasamontañas, guantes dobles.
 
-### Día 4 — Abisko: moto de nieve y huskies bajo la aurora
-Jornada completa, con las dos actividades más adrenalínicas del viaje. Entre la mañana y la tarde toca la **moto de nieve sobre el lago helado** del parque nacional. En la versión guiada se va en un trineo remolcado por una moto de nieve conducida por un guía (unas 2 horas, 100-110 € por persona); en el self-drive se conduce el propio vehículo detrás del guía que va en cabeza del grupo (media jornada, 150-250 €). Para el self-drive hace falta el carné de conducir. Los operadores dan mono, botas, guantes y casco: debajo se ponen capas térmicas, porque en el lago abierto el viento es fuerte y la sensación de frío se multiplica con la velocidad.
+### Día 4 — Abisko: moto de nieve y aurora
+Jornada completa, con la actividad más adrenalínica del viaje: la **moto de nieve sobre el lago helado** del parque nacional. En la versión guiada se va en un trineo remolcado por una moto de nieve conducida por un guía (unas 2 horas, 100-110 € por persona); en el self-drive se conduce el propio vehículo detrás del guía que va en cabeza del grupo (media jornada, 150-250 €). Para el self-drive hace falta el carné de conducir. Los operadores dan mono, botas, guantes y casco: debajo se ponen capas térmicas, porque en el lago abierto el viento es fuerte y la sensación de frío se multiplica con la velocidad.
 
-Por la noche hice **trineo de huskies con caza de la aurora**, con recogida directamente en el STF Abisko Turiststation (conviene llegar 45 minutos antes de la salida). Son una o dos horas de conducción propiamente dicha, en el silencio absoluto y con el aliento de los perros, con el cielo que, si el tiempo lo permite, se enciende sobre la cabeza. Esta versión nocturna cuesta 240 € por persona. Dormí otra vez en el STF Abisko Turiststation. *La aurora no está garantizada: se miran las previsiones y el cielo, y quien tiene varias noches pone las salidas más caras en la noche con mejor tiempo.*
+Nada de huskies: en Abisko elegimos la moto de nieve. Quien quiera probarlos tiene el **trineo de huskies con caza de la aurora**, con recogida en el STF Abisko Turiststation (conviene llegar 45 minutos antes): una o dos horas de conducción propiamente dicha, unos 240 € por persona en la versión nocturna. Esa noche la aurora se dejó ver, aunque no por mucho tiempo. Dormí otra vez en el STF Abisko Turiststation. *La aurora no está garantizada: se miran las previsiones y el cielo, y quien tiene varias noches pone las salidas más caras en la noche con mejor tiempo.*
 
-**En la práctica:** moto de nieve y huskies que reservar antes de salir, en Nochevieja las plazas se acaban · carné necesario para el self-drive · baterías del móvil y de la cámara al calor en el bolsillo, con el frío se descargan en pocos minutos.
+**En la práctica:** moto de nieve (y huskies, si se quieren) que reservar antes de salir, en Nochevieja las plazas se acaban · carné necesario para el self-drive · baterías del móvil y de la cámara al calor en el bolsillo, con el frío se descargan en pocos minutos.
 
 ### Día 5 — Abisko → Kiruna
 Durante el día cogí el tren de regreso a Kiruna. Dormí en el **Elite Hotel Frost - Hotel & Spa**, un cambio de ritmo neto respecto a las noches más básicas de la estación de montaña: sauna y relax tras dos días intensos en el frío.
@@ -73,8 +73,8 @@ La mañana libre se usa para un museo o para el último paseo: el Vasa, el museo
 
 ## Qué ver / qué hacer
 - **Aurora Sky Station:** telesilla al monte Nuolja (15-20 min, abierto hasta la 1:00) y cena en altura, en el punto con mejores probabilidades de aurora de toda la región. Solo telesilla 35-40 €, paquete con pernoctación y cena unos 270-310 € (solo los viernes).
-- **Moto de nieve sobre el lago helado:** la actividad más adrenalínica de la estancia en Abisko. Versión guiada (en trineo remolcado, 2 horas) 100-110 €; self-drive (media jornada, requiere carné de conducir) 150-250 €.
-- **Trineo de huskies con caza de la aurora:** la noche más bonita del viaje, entre los perros y el cielo. Versión nocturna con caza de la aurora 240 €; versiones diurnas más cortas ("panorama husky hike") desde 70 €.
+- **Moto de nieve sobre el lago helado:** la actividad más adrenalínica de la estancia en Abisko, la que hicimos nosotros. Versión guiada (en trineo remolcado, 2 horas) 100-110 €; self-drive (media jornada, requiere carné de conducir) 150-250 €.
+- **Trineo de huskies con caza de la aurora** (no lo hicimos en este viaje, es la alternativa a la moto de nieve): el trineo tirado por perros, de noche, con el cielo para mirar. Versión nocturna con caza de la aurora 240 €; versiones diurnas más cortas ("panorama husky hike") desde 70 €.
 - **Iglesia de madera de Kiruna** y el centro de la ciudad, que en los próximos años cambiará de cara por el traslado debido a la mina. Se visitan gratis.
 - **Visita guiada a la mina LKAB** (no hecha en este viaje): 3 horas, hasta 540 m bajo tierra en el mayor yacimiento de hierro subterráneo del mundo, unos 590 SEK (52 €) por persona. Solo abre algunos días de la semana (mar/jue/vie/sáb) y la reserva online es obligatoria.
 - **A tener en cuenta para un próximo viaje (no hecho esta vez):** el ICEHOTEL de Jukkasjärvi, a unos veinte minutos de Kiruna, el hotel de hielo más famoso del mundo, reconstruido cada invierno. Entrada diaria 325 SEK (unos 29 €, hasta diciembre de 2026), pernoctación en habitación de hielo desde 3.995 SEK (350 € aprox.) por noche para 2 personas, suite de artista desde 4.995 SEK (440 € aprox.); quien duerme allí tiene acceso gratuito e ilimitado a la estructura durante toda la estancia.
@@ -87,7 +87,7 @@ La mañana libre se usa para un museo o para el último paseo: el Vasa, el museo
 | Transportes internos (tren panorámico + traslado al aeropuerto) | 80 € |
 | Aurora Sky Station (solo telesilla) | 35-40 € |
 | Moto de nieve guiada (2 h) | 100-110 € |
-| Trineo de huskies nocturno con caza de la aurora | 240 € |
+| Trineo de huskies nocturno con caza de la aurora (alternativa, no lo hicimos) | 240 € |
 | Comidas (desayunos + comidas/cenas) | 10-15 €/día + 30-50 €/comida |
 | **Total indicativo** | **1.500-1.800 €** |
 
@@ -111,9 +111,9 @@ Para las comidas el presupuesto indicativo era de 10-15 € al día para los des
 - Vestirse con capas gruesas parece obvio, pero lo repetimos: las temperaturas se mantienen muy por debajo de cero toda la semana.
 
 ## Chiusura personale
-Quería una Nochevieja distinta a todas las demás, y la tuve: en el pub de Kiruna, con el frío haciéndose notar desde el primer momento, y luego días de hasta -25/-26 °C. Es un frío seco: si te abrigas bien no se te mete en los huesos, pero la nariz es otra historia.
+Quería una Nochevieja distinta a todas las demás, y la tuve: en un pub famoso de Kiruna, con el frío haciéndose notar desde el primer momento, y luego días de hasta -25/-26 °C. Es un frío seco: si te abrigas bien no se te mete en los huesos, pero la nariz es otra historia.
 
-La primera noche en la Aurora Sky Station fue wow, difícil de explicar con palabras. La Nochevieja se paga cara: yo la hice porque quería justo eso, pero si el objetivo es solo la aurora, conviene saberlo antes.
+La primera noche en la Aurora Sky Station fue wow, difícil de explicar con palabras. Al día siguiente la moto de nieve sobre el lago helado, y por la noche la aurora se dejó ver, aunque no por mucho tiempo. La Nochevieja se paga cara: yo la hice porque quería justo eso, pero si el objetivo es solo la aurora, conviene saberlo antes.
 
 ## Tag
 `#svezia` `#lapponia` `#abisko` `#kiruna` `#aurora-boreale` `#inverno-estremo`

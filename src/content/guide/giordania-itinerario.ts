@@ -19,7 +19,7 @@ export const guidaGiordania: Guida = {
   autore: 'Rick',
   verificatoAl: 'ottobre 2026',
   intro: [
-    'Ho fatto questo giro a cavallo di Capodanno, otto giorni e sette notti, con un DMC locale che si occupava di transfer, guide e attività. La Giordania in quei giorni era quasi vuota di turisti, per il calo seguito all\'ottobre 2023, e Petra e Wadi Rum li ho visti con pochissima gente intorno.',
+    'Ho fatto questo giro a cavallo del Capodanno 2023-2024, dal 27 dicembre al 3 gennaio, otto giorni e sette notti, con un DMC locale che si occupava di transfer, guide e attività. La Giordania in quei giorni era quasi vuota di turisti, per il calo seguito all\'ottobre 2023, e Petra e Wadi Rum li ho visti con pochissima gente intorno.',
     'Sul sito c\'è il racconto. Qui c\'è quello che mi sarebbe servito in tasca: per ogni giorno la strada con i chilometri, gli indirizzi, gli orari e i biglietti, le coordinate da aprire nel telefono, i numeri dei posti dove ho mangiato e dormito, più tutto il lavoro da fare prima di partire.',
     'Prezzi, orari e regole li ho ricontrollati a ottobre 2026 sulle fonti ufficiali, elencate in fondo. Cambiano spesso: per le cose che costano di più (Jordan Pass, Petra) guarda il sito ufficiale prima di comprare.',
   ],
@@ -200,7 +200,7 @@ export const guidaGiordania: Guida = {
       numero: 4,
       titolo: 'Petra, giornata intera',
       racconto:
-        'Dentro dal Siq, un chilometro e mezzo circa di gola, e dopo mezz\'ora o quaranta minuti il Tesoro con pochissima gente davanti. Poi le Tombe Reali e la salita al Monastero: oltre 800 gradini, 40-45 minuti, e un tè alla menta in cima. La sera l\'hammam a Wadi Musa per rimettere a posto le gambe.',
+        'Dentro dal Siq, un chilometro e mezzo circa di gola, e dopo mezz\'ora o quaranta minuti il Tesoro con pochissima gente davanti. Poi le Tombe Reali e la salita: siamo andati su a piedi per almeno due o tre ore, ma fino in cima non ci siamo arrivati. Chi ha gambe e tempo può puntare al Monastero: oltre 800 gradini, 40-45 minuti, e un tè alla menta al chiosco davanti. La sera l\'hammam a Wadi Musa per rimettere a posto le gambe.',
       tratte: [],
       senzaStrada: 'Niente auto: dall\'hotel di Wadi Musa all\'ingresso di Petra sono pochi minuti a piedi o in navetta, poi si cammina tutto il giorno.',
       luoghi: [
@@ -256,7 +256,7 @@ export const guidaGiordania: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Campo tendato nel deserto (nome non annotato), tenda beduina con cena e colazione comprese. Di notte fa freddo davvero: servono strati pesanti.',
+      dormire: 'Campo tendato nel deserto (il nome non lo ricordo), tenda beduina con cena e colazione comprese. Di notte fa freddo davvero: servono strati pesanti.',
       costiNoti: ['Pranzo al sacco: 10 JOD', 'Cammellata di 45 minuti: 20 JOD'],
       nota: 'Nel cuore del Wadi Rum il telefono prende poco. Salva offline la mappa e scrivi su carta il numero del campo prima di partire da Wadi Musa.',
     },
@@ -700,7 +700,7 @@ export const guidaGiordania: Guida = {
     'Prezzi delle SIM e delle eSIM, tariffa dei taxi dall\'aeroporto, mance usuali',
     'Telefoni di Talet Al Jabal, C.Ling, Suzana e Sheikh El Harah; esistenza dei negozi Soho e Hangover a Madaba',
     'Numeri a fonte unica (Hikayet Sitti, Al Yakhor): li ho stampati con l\'avviso, confermali',
-    'Nomi degli hotel di Amman, Wadi Musa e Aqaba e del campo nel Wadi Rum: non annotati nei miei documenti',
+    'Nomi degli hotel di Amman, Wadi Musa e Aqaba (non annotati nei miei documenti) e del campo nel Wadi Rum (non lo ricordo)',
     'Telefoni del South Shouneh Hospital e dell\'ospedale governativo di Karak',
   ],
   fonti: [

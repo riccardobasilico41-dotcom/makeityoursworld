@@ -564,7 +564,7 @@ export const destinazioniFlorida: Destinazione[] = [
       'Evening stroll on 5th Ave in Naples',
     ],
     doveDormire:
-      "For this stop too I didn't write down the hotel name.\n\nAlternatives. Budget: Naples Garden Inn, Extended Stay America Naples · mid-range: Hampton Inn & Suites Naples South, AC Hotel by Marriott Naples 5th Avenue · luxury: The Ritz-Carlton Naples, Naples Grande Beach Resort.",
+      "I stayed at the Hilton Naples, 5111 Tamiami Trail North.\n\nAlternatives. Budget: Naples Garden Inn, Extended Stay America Naples · mid-range: Hampton Inn & Suites Naples South, AC Hotel by Marriott Naples 5th Avenue · luxury: The Ritz-Carlton Naples, Naples Grande Beach Resort.",
     doveMangiare: "Alberto's on 5th (excellent pasta), Taqueria San Julian, Michelbob's Ribs and Steaks in Naples.",
     comeArrivare: "From Miami take the Tamiami Trail (US-41) west: Shark Valley is about 25 miles past the city, then the road crosses Big Cypress to Naples, about 80 miles and an hour and a half from the Everglades. The park's main entrance, with the Ernest F. Coe Visitor Center and the Anhinga Trail, is to the south, beyond Homestead. There is no public transport to the park: you need a rental car. By air you can land in Miami (MIA) or at Southwest Florida International in Fort Myers (RSW), the most convenient for Naples.",
     comeSpostarsi: "Rental car; airboat for the swamp tour.",
@@ -811,7 +811,7 @@ export const destinazioniFlorida: Destinazione[] = [
     giorniConsigliati: '2-3 days',
     visitataPersonalmente: true,
     miaEsperienza:
-      "In Orlando I stayed two nights in a private rental villa with a pool, during the Florida road trip with friends: one day at the theme park and then off to the Kennedy Space Center.",
+      "In Orlando I stayed two nights in a private rental villa with a pool, during the Florida road trip with friends: one day at Universal and then off to the Kennedy Space Center. The parks are awesome, but expensive and chaotic: worth it if you like theme parks.",
     introduzione: "The theme-park capital of Florida: Universal Studios or Disney World, to choose for the most intense day of the trip.",
     percheAndarci: "For the most famous theme parks in the world, on a day that needs to be well organized but pays back with attractions that don't exist elsewhere.",
     cosaVedere: ['The four Disney World parks', 'The two Universal Studios parks', 'Lake Eola downtown'],
@@ -1117,7 +1117,7 @@ export const destinazioniFlorida: Destinazione[] = [
     costi: "Kennedy Space Center $57 on the trip, now $77 for adults, about €66, and $67 for children, about €58, plus $15 parking, about €13 (2026); Black Point Wildlife Drive $10 per car, about €9; Canaveral National Seashore $25 per car, about €21. Low budget about €120-170 per person per day (motel in Titusville, Kennedy ticket, quick lunch); mid €200-300 (hotel in Cocoa Beach, Kennedy and dinner by the sea); high from €400 (oceanfront resort, extra Kennedy experiences, restaurants on the pier).",
     erroriDaEvitare: ["Using the Florida Turnpike in a rental car without knowing how the company charges the electronic tolls"],
     miaEsperienza:
-      "The reconstruction of the control room that launches the Saturn V, and right after it the real rocket in all its enormity: it's one of the most impressive moments of the Florida trip.",
+      "The reconstruction of the control room that launches the Saturn V, and right after it the real rocket in all its enormity: it's one of the most impressive moments of the Florida trip. There were no launches that day, but it was wonderful anyway, Shuttle Launch Experience simulator included.",
     luoghi: [
       {
         nome: "Kennedy Space Center Visitor Complex",

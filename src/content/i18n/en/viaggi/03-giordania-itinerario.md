@@ -1,7 +1,7 @@
 # Jordan: New Year's Between Petra, Wadi Rum and the Dead Sea
 
 **Stato bozza:** 🟡 in progress (structure, practical info and anecdotes ready; Petra and Wadi Rum enriched with real details of the places)
-**Periodo del viaggio:** December 27 - January 3 *(New Year's; a trip made during the sharp drop in tourism after the Israel-Palestine conflict broke out in October 2023, when Jordan emptied of tourists even though it remained a safe and fully accessible country)*
+**Periodo del viaggio:** December 27, 2023 - January 3, 2024 *(New Year's; a trip made during the sharp drop in tourism after the Israel-Palestine conflict broke out in October 2023, when Jordan emptied of tourists even though it remained a safe and fully accessible country)*
 **Durata:** 8 days, 7 nights
 **Compagni di viaggio:** with friends, organized through a local DMC, with an on-site coordinator for transfers, guides and activities (useful to contact if you want to replicate the same itinerary)
 **Categoria:** Medio Oriente · Giordania · Capodanno · deserto · storia
@@ -50,7 +50,7 @@ This is the day you come to Jordan for, and we gave it entirely to **Petra**, a 
 
 We entered through the **Siq**, the gorge carved by water into pink sandstone. It's about a mile and a half long, barely ten feet wide in places, closed in between towering walls. After half an hour or forty minutes of walking, the **Treasury (Al-Khazneh)** appeared through a narrow crack: 39-40 meters of facade carved into the rock, the symbol of the country, made even more famous by *Indiana Jones and the Last Crusade*. Seeing it at the end of the Siq, with no crowd in front, is worth the whole trip on its own.
 
-From there the site opens out over more than 8 km and 800 monuments, the Royal Tombs included. For those with legs and time, the real challenge is the **Monastery (Ad-Deir)**: over 800 steps carved into the rock, a steep 40-45 minute climb. At the top is Petra's second great monument, bulkier than the Treasury (45 meters high by 50 wide), and the effort pays off. Before heading down, a mint tea at the kiosk right in front.
+From there the site opens out over more than 8 km and 800 monuments, the Royal Tombs included. For those with legs and time, the real challenge is the **Monastery (Ad-Deir)**: over 800 steps carved into the rock, a steep 40-45 minute climb. At the top is Petra's second great monument, bulkier than the Treasury (45 meters high by 50 wide), and the effort pays off. Before heading down, a mint tea at the kiosk right in front. *My memory: we climbed on foot for at least two or three hours, but we didn't make it all the way to the top.*
 
 In the evening, the hammam at **Al Yhakor** (Al Yakhor Turkish Bath, in Wadi Musa) loosened up our legs after a whole day on foot.
 
@@ -115,7 +115,7 @@ For the airport leave with plenty of margin, especially from the center: at rush
   - **Mid-range:** Petra Panorama Hotel, La Maison Hotel Petra.
   - **Luxury:** Petra Moon Luxury Hotel (boutique, very close to the entrance), Petra Marriott Hotel.
 
-- **Wadi Rum (Day 5)**: I stayed in a tent camp in the desert (name not noted), in a classic Bedouin tent with dinner and breakfast included and an unmatched starry sky. This kind of lodging is everywhere in the area, from simple tents to the newer "martian dome"/bubble tents.
+- **Wadi Rum (Day 5)**: I stayed in a tent camp in the desert (I don't remember the name), in a classic Bedouin tent with dinner and breakfast included and an unmatched starry sky. This kind of lodging is everywhere in the area, from simple tents to the newer "martian dome"/bubble tents.
   - **Basic camp, shared bathroom:** Wadi Rum Bedouin Camp, Bedouin Lifestyle Camp.
   - **Private tent with bathroom:** Wadi Rum Serenity Camp, Zeina Desert Lodge.
   - **Luxury desert camp:** Sun City Camp (famous for its "martian domes"), Palmera Camp (panoramic tents/bubble tents with private bathroom).

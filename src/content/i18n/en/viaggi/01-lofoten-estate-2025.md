@@ -44,7 +44,7 @@ At Bognes we took the ferry to Lødingen (best to be at the pier 40 minutes earl
 **In practice:** from Bodø airport to the center is a few minutes by car · Bognes-Lødingen ferry about an hour, no booking: cars board in order of arrival and the fare is paid with AutoPASS or on board · in Norway you pay by card almost everywhere, cash is rarely needed
 
 ### Day 3 — Svolvær → Henningsvær
-Breakfast at **Kringla**, an excellent bakery near the apartments. Then the first real thrill of the Lofoten: the **Lofoten Explorer** RIB boat to the **Trollfjord**, two hours with thermal suits provided by the crew, friendly guides and sea eagles a few meters from the boat. It's one of the best things about the trip. *Tip: gloves, glove liners and a hat.*
+Breakfast at **Kringla** (Kringla Bakeri & Konditori, on Svolvær's main square), an excellent bakery near the apartments. Then the first real thrill of the Lofoten: the **Lofoten Explorer** RIB boat to the **Trollfjord**, two hours with thermal suits provided by the crew, friendly guides and sea eagles a few meters from the boat. It's one of the best things about the trip. *Tip: gloves, glove liners and a hat.*
 
 In late morning we went back to Svolvær and half an hour by car got us to **Henningsvær**. We had lunch at **Fiskekrogen**, on the village canal: excellent food. Best to book and ask for a window table, because the "little Venice" effect is real. After lunch, the famous soccer field: nice, but it looks far better in photos, especially from a drone, than in person. If you don't bring a drone, in the end it's just a little soccer pitch. Then a stroll among bakeries, crafts and vintage boutiques in a small but lively village.
 
@@ -55,7 +55,7 @@ The afternoon was for the **Festvågtind trail**, starting from Festvågtind Par
 ### Day 4 — Svolvær → Reine → Nesland
 Breakfast at Kringla, a full tank of gas and 55 minutes by car to the **Borg Viking Museum**, which opens around mid-morning. It deserves an unhurried visit: an introductory film of about twenty minutes, a well-made exhibition and the reconstruction of the Viking longhouse. Outside you can shoot a bow, throw an axe or go out on horseback and by boat with a reservation; I skipped it, between the cold and the waits. We had lunch shortly after noon in Leknes, at **DIGG Restaurant**: simple, good, not memorable.
 
-In the early afternoon we reached **Reine** (parking 200 NOK for three hours) for **Reinebringen**, the signature hike of the Lofoten: 1,978 stone steps built by Nepalese sherpas, 448 meters of elevation gain in 1.1 km. Technically it's easy, they're just steps, but you feel the elevation gain. The average time is between two and four hours; I took an hour and fifty in all: 45 minutes up, half an hour at the top and half an hour down. *The view repays the effort, but only with a clear sky.*
+In the early afternoon we reached **Reine** (parking 200 NOK for three hours) for **Reinebringen**, the signature hike of the Lofoten: 1,978 stone steps built by Nepalese sherpas, 448 meters of elevation gain in 1.1 km. Technically it's easy, they're just steps, but you feel the elevation gain. The average time is between two and four hours; I took an hour and fifty in all: 45 minutes up, half an hour at the top and half an hour down. *The view repays the effort, but only with a clear sky.* *My memory: we got lucky. The sun was out, with a very strong wind, and the next day the rain came.*
 
 We had dinner at **Ramberg Resort**, a couple of steps from Ramberg beach, and a walk on the sand after dinner closed the day nicely.
 
@@ -143,6 +143,7 @@ isolated and quiet lodging of the trip. It's a small place, without enough
 online reviews to quote honestly: so I'll just
 say it's a simple, basic rorbu, with the atmosphere you'd
 expect from this area. Few lights, lots of silence, the fjord a few steps away.
+*My memory: we watched the midnight sun from here, from the rorbu, with the fjord in front of us and the sun skimming the sea. It was moving.*
 For a more solid verdict on a place in the area, the two
 alternatives below have more feedback online.
 

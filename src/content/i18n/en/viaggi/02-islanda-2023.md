@@ -1,8 +1,8 @@
 # Iceland by Tent: 9 Days on the Island of Ice and Fire (Ring Road)
 
 **Stato bozza:** 🟡 in progress
-**Periodo del viaggio:** late July 2024
-**Durata:** 9 days, 8 nights (6 in a tent, 2 in a hotel)
+**Periodo del viaggio:** late July to early August 2023
+**Durata:** 9 days, 8 nights (6 in a tent, 2 in a hotel in Keflavík)
 **Compagni di viaggio:** with friends, shared rental car, a common kitty for meals along the way
 **Categoria:** Europa · Islanda · on the road · campeggio · Ring Road
 
@@ -42,7 +42,7 @@ We landed in Keflavík in the late afternoon, and the first Iceland was the unro
 
 We ate at **Kaffi Duus**, mixed fish for about €30. Here I tried **whale fillet**. It's a dish that sparks debate: in Iceland whaling is still allowed but highly contested, and it's worth forming an opinion before ordering it. You still get there with the 55: five minutes' walk to the stop, ten by bus, another ten on foot from Hringbraut & Melteigur. Afterwards we did a round of the bars in Keflavík and went back, again by bus, with an eye on the clock: the last run comes just after 11 p.m. and can't be missed.
 
-It's in these first days, on the Reykjanes peninsula, that I saw the **erupting volcano** up close: the Grindavík and Fagradalsfjall area, a few minutes from the airport, became active several times between 2023 and 2024. I went on my own, without a tour. It was one of the most powerful experiences of the whole trip, especially on the way up, when we walked alongside the lava flows: you could see them from a safe distance, the lava slowly creeping down. Glowing rock: wow. Eruptions come and go, though, and the area is often closed: before leaving, check the status of the area on safetravel.is.
+It's in these first days, on the Reykjanes peninsula, that I saw the **erupting volcano** up close: it was the **Litli-Hrútur** eruption, in the Fagradalsfjall area, a few minutes from the airport, active from 10 July to 5 August 2023. I went on my own, without a tour. It was one of the most powerful experiences of the whole trip, especially on the way up, when we walked alongside the lava flows: you could see them from a safe distance, the lava slowly creeping down. Glowing rock: wow. Eruptions come and go, though, and the area is often closed: before leaving, check the status of the area on safetravel.is.
 
 **In practice:** bus 55 from the airport to the Kellir stop about €4 (to Reykjavík about 2,400 ISK), last bus just after 23:00 · dinner at Kaffi Duus about €30 · before heading to the eruption, check closures and air quality on safetravel.is · on Reykjanes you need hiking shoes and a windproof jacket even in summer.
 
@@ -62,11 +62,11 @@ The alarm came later than planned, because of the wreck. The best night in the t
 
 In the afternoon we headed inland. An hour and a quarter of driving takes you to the **Fjaðrárgljúfur** canyon, about a hundred meters deep and two kilometers long, much less crowded than the other places in the area. Another three quarters of an hour and you enter **Skaftafell**, in Vatnajökull park, the largest in Europe, where trails also lead to the black waterfall of Svartifoss.
 
-From Skaftafell I did the **trek on the Vatnajökull glacier** with **[Troll Expeditions](https://troll.is/)**, who I did a couple of excursions with: really nice, with crampons, ice axe and a mountain guide: crevasses, blue ice and absolute silence. It's one of the most intense activities of the trip. An hour further east is **Jökulsárlón**, the lagoon where the glacier calves its icebergs, which float almost out to sea. I saw it by **kayak**, paddling among blocks of ice with seals often just a few meters away: a completely different thing from the crowded viewpoint. Next to it is **Diamond Beach**, where ice washes up on the black sand.
+From Skaftafell I did the **trek on the Vatnajökull glacier** with **[Troll Expeditions](https://troll.is/)**, who I did a couple of excursions with: really nice, with crampons, ice axe and a mountain guide: crevasses, blue ice and absolute silence. It's one of the most intense activities of the trip. An hour further east is **Jökulsárlón**, the lagoon where the glacier calves its icebergs, which float almost out to sea. I saw it by **kayak** with **[Ice Guide](https://www.iceguide.is/)**, paddling among blocks of ice with seals often just a few meters away: a completely different thing from the crowded viewpoint. Next to it is **Diamond Beach**, where ice washes up on the black sand.
 
-The last hour of driving leads to **Höfn**, where we arrived late in the evening. You sleep at a campsite, either Vestrahorn at the foot of the mountain, 18 minutes from town, or the municipal one in the center. For dinner there's fish soup from the "capital of Icelandic lobster," or you cook at the tent.
+The last hour of driving leads to **Höfn**, where we arrived late in the evening and slept at a campsite. There are two in the area: Vestrahorn at the foot of the mountain, 18 minutes from town, and the municipal one in the center. For dinner there's fish soup from the "capital of Icelandic lobster," or you cook at the tent.
 
-**In practice:** at Reynisfjara keep away from the waterline, sneaker waves have killed people · paid parking at Skaftafell and Jökulsárlón · glacier hike and kayak only with a guide, book ahead for July and August · from Skaftafell to Höfn about two hours of driving with the lagoon stop.
+**In practice:** at Reynisfjara keep away from the waterline, sneaker waves have killed people · paid parking at Skaftafell and Jökulsárlón · glacier hike and kayak only with a guide, book ahead for July and August; the Ice Guide kayak tour lasts about an hour and a half, May to September, drysuit provided, ages 14 and up · from Skaftafell to Höfn about two hours of driving with the lagoon stop.
 
 ### Day 4 — Viking Village, the East Fjords and Egilsstaðir
 Breakfast at the campsite and a short walk to the **Viking Village**, the film set built in 2010 next to Vestrahorn: a reconstructed Viking village, with horses grazing around it.
@@ -87,13 +87,15 @@ Forty minutes later comes **Ásbyrgi**, the horseshoe-shaped canyon that legend 
 **In practice:** at Stuðlagil the west side has the viewing platform near the parking lot, the east side needs a walk of a few kilometers but reaches the canyon floor · Dettifoss west side from the paved Route 862 · Ásbyrgi campsite open mid-May to late October · fill up when you can, fuel stations are sparse in the northeast.
 
 ### Day 6 — Húsavík, whale watching and Lake Mývatn
-An hour's drive brought us to **Húsavík**, which calls itself the whale watching capital of the world. The classic outing lasts three hours and leaves from the old harbor, on one of the restored traditional oak boats. In Skjálfandi Bay you look for humpbacks and minke whales; with luck, orcas or blue whales. We saw whales and puffins really up close, but it was freezing cold, even with the extra suits they gave us.
+An hour's drive brought us to **Húsavík**, which calls itself the whale watching capital of the world. Two kinds of trips leave from the harbor. The classic one lasts about three hours, on one of the restored traditional oak boats. The **RIB**, a fast inflatable, usually takes a couple of hours and also passes **Lundey**, the puffin island. In Skjálfandi Bay you look for humpbacks and minke whales; with luck, orcas or blue whales.
+
+We did the RIB trip, not the one on the bigger boat. We went to see the puffin island, packed with puffins, and saw whales and puffins really up close. At some point, though, it got too cold and we decided to head back, even though we were well wrapped up and they had given us extra gear to cover up. The RIB costs more, but it's more flexible.
 
 After a quick lunch, another hour by car took us to **Lake Mývatn**, one of the most active geothermal areas on the island. In a few hours you go from the **Grjótagjá** cave, with the hot spring from a Game of Thrones scene (not swimmable today, the temperature is unpredictable), to the ring crater of **Hverfjall**, to the fumaroles and boiling mud of **Hverir**, where the smell of sulfur is overpowering, to the lava mazes of **Dimmuborgir**, with the natural "church" of Kirkjan. The last stop is **Goðafoss**, the "waterfall of the gods," tied to the Christianization of Iceland in the year 1000.
 
 In the evening, three quarters of an hour later, we arrived in **Akureyri**. We slept at the **Hamrar** campsite, at the edge of the Kjarnaskógur forest, and the groceries bought in town turned into a barbecue.
 
-**In practice:** whale watching about 3 hours, book the day before in high season, usually with a windproof suit provided on board · at Mývatn in summer there are clouds of midges: a head net helps · at Grjótagjá you look, you don't bathe · from Goðafoss to Akureyri about 45 minutes.
+**In practice:** big boat about 3 hours, RIB about 2: the RIB costs more and is more flexible, the big boat gives more shelter · it's cold even in summer: warm layers under the suit they give you on board · puffins on Lundey from about mid-April to mid-August · book the day before in high season · at Mývatn in summer there are clouds of midges: a head net helps · at Grjótagjá you look, you don't bathe · from Goðafoss to Akureyri about 45 minutes.
 
 ### Day 7 — Toward the Snæfellsnes peninsula
 It was almost all transfer: about 390 km from Akureyri to the **Snæfellsnes** peninsula, five actual hours via Route 1 and Borgarnes, six or seven with stops. Along the road in the northwest you meet the **turf houses** with grass roofs and, if there's time, a little-visited natural hot pool like **Guðrúnarlaug**, toward the Westfjords: basic changing room and free entry.
@@ -102,24 +104,26 @@ In the late afternoon **Kirkjufell** appeared, the 463 most photographed meters 
 
 **In practice:** Akureyri-Snæfellsnes about 390 km, five hours of actual driving · Guðrúnarlaug is free · at Kirkjufellsfoss the parking lot is right by the waterfall · Grundarfjörður campsite at the foot of Kirkjufell · shop in Akureyri or Borgarnes, there are few stores along the way.
 
-### Day 8 — Thermal relaxation and return to Reykjavík
-We took down the tent for the last time, unhurriedly. On the way back there's room for one last hot stop in West Iceland, in the area of Deildartunguhver, the most powerful hot spring in Europe, and Krauma. Then two and a half hours, 180 km via Borgarnes, to **Reykjavík**. **Deildartunguhver** can be seen for free from the boardwalks, with steam pouring out nonstop; next to it is **Krauma**, the spa whose pools are filled with the same water, for a fee. *Before returning the car, fill up and photograph it from every side: damage disputes are the most common hassle.*
+### Day 8 — Thermal relaxation and last night in Keflavík
+We took down the tent for the last time, unhurriedly. On the way back there's room for one last hot stop in West Iceland, in the area of Deildartunguhver, the most powerful hot spring in Europe, and Krauma. Then two and a half hours, 180 km via Borgarnes, to the **Reykjavík** area, and another 45 minutes to **Keflavík**. **Deildartunguhver** can be seen for free from the boardwalks, with steam pouring out nonstop; next to it is **Krauma**, the spa whose pools are filled with the same water, for a fee. *Before returning the car, fill up and photograph it from every side: damage disputes are the most common hassle.*
 
-In the late afternoon we returned the car and tent and checked into the hotel: after six nights in a tent, a real bed. The rest of the day is free in the center: the **Kolaportið** flea market if it's Saturday or Sunday, the colorful streets, the Hallgrímskirkja church. In the evening, a last dinner downtown to close out the trip. If you still have energy, go up the Hallgrímskirkja tower, with a separate ticket, for the view over the colorful roofs, or take a dip in a municipal pool, where Icelanders go: it costs much less than the thermal lagoons.
+In the late afternoon we returned the car and tent. We spent the last night in a hotel in **Keflavík**, near the airport: after six nights in a tent, a real bed. For dinner we went back to **Kaffi Duus**, on the harbor.
 
-**In practice:** Deildartunguhver free, Krauma paid with booking recommended · from the thermal area to Reykjavík about two and a half hours · Kolaportið open only on Saturdays and Sundays · central Reykjavík is all walkable.
+With a few spare hours you can stop in central Reykjavík on the way: the **Kolaportið** flea market if it's Saturday or Sunday, the colorful streets, the Hallgrímskirkja church. The tower takes a separate ticket, for the view over the colorful roofs. Or there's a municipal pool, where Icelanders go: it costs much less than the thermal lagoons.
+
+**In practice:** Deildartunguhver free, Krauma paid with booking recommended · from the thermal area to Reykjavík about two and a half hours, then about 45 minutes to Keflavík · Kolaportið open only on Saturdays and Sundays · sleeping in Keflavík the last night makes departure morning shorter.
 
 ### Day 9 — Return
-Check-out and transfer to **Keflavík**, about 45 minutes from Reykjavík, depending on the flight time. Without a car the easiest option is the **Flybus**, the shuttle that leaves from the BSÍ terminal in the center, with pick-ups at some hotels on request. Get to the airport at least two hours early: in summer the security lines at Keflavík are long and the check-in desks open in waves.
+Check-out and transfer to the airport, a few minutes from the Keflavík hotels, depending on the flight time. Without a car there's bus **55**, or a taxi. If you sleep in Reykjavík the last night instead, there's the **Flybus**, the shuttle from the BSÍ terminal in the center, in about 45 minutes. Get to the airport at least two hours early: in summer the security lines at Keflavík are long and the check-in desks open in waves.
 
 With an afternoon flight you can use the morning for one last hot soak: the **Blue Lagoon** is about twenty minutes from the airport, entry is by online booking only and there's luggage storage, so you can go straight there with your backpack. The area is close to the Reykjanes eruptions, though, and is sometimes closed. If you've made major purchases, there's a VAT refund desk at the airport. *Keep the receipt and the item at hand, because they may ask to see it.*
 
-**In practice:** Flybus from BSÍ about 45 minutes, ticket online · at the airport at least two hours early, more in July and August · Blue Lagoon by booking only, check on safetravel.is that the area is open · VAT refund at the airport desk.
+**In practice:** from Keflavík to the airport a few minutes; from Reykjavík Flybus from BSÍ about 45 minutes, ticket online · at the airport at least two hours early, more in July and August · Blue Lagoon by booking only, check on safetravel.is that the area is open · VAT refund at the airport desk.
 
 ## What to see / what to do
-- **Erupting volcano on the Reykjanes peninsula:** seen up close during the trip, one of the most powerful experiences in all of Iceland.
+- **Erupting volcano on the Reykjanes peninsula:** the Litli-Hrútur eruption, seen up close in summer 2023, one of the most powerful experiences in all of Iceland.
 - **Vatnajökull glacier trek** from Skaftafell, with crampons and a guide: crevasses and blue ice a few steps away.
-- **Kayaking among the icebergs at Jökulsárlón:** you experience the glacial lagoon much more from the inside than from the viewpoint alone.
+- **Kayaking among the icebergs at Jökulsárlón** (with Ice Guide): you experience the glacial lagoon much more from the inside than from the viewpoint alone.
 - **Geysir and Gullfoss:** the classic Golden Circle, not to be skipped.
 - **Seljalandsfoss** (you walk behind it) and **Skógafoss**: the most photogenic waterfalls
   in the south.
@@ -141,7 +145,7 @@ With an afternoon flight you can use the morning for one last hot soak: the **Bl
 - **Vök Baths:** floating hot pool near Egilsstaðir, a great break
   midway through the trip.
 - **Whale watching in Húsavík:** the "world capital" of whale
-  sightings, classic 3-hour boat tour.
+  sightings: a big boat for about 3 hours, or a RIB, pricier and more flexible, with a pass by Lundey for the puffins.
 
 ## Dove abbiamo dormito
 - **Keflavík — Konvin Hotel (Day 1).** One of the largest hotels in the airport
@@ -169,7 +173,7 @@ With an afternoon flight you can use the morning for one last hot soak: the **Bl
   - Mid-range: **Hotel Kría**, Nordic design on the town's main street.
   - More refined: **Hótel Vík í Mýrdal**.
 
-- **Höfn — Vestrahorn campsite or municipal campsite (Day 3).** The Vestrahorn campsite (~2,800 ISK per person/night)
+- **Höfn — campsite (Day 3).** There are two in the area. The Vestrahorn campsite (~2,800 ISK per person/night)
   includes entry to the Viking Village and the view over Stokksnes, but some
   reviews mention only two showers, available at limited hours; the
   municipal campsite on Hafnarbraut (~1,800 ISK) is more central, near the
@@ -214,17 +218,16 @@ With an afternoon flight you can use the morning for one last hot soak: the **Bl
   the town itself lacks real budget or luxury alternatives. For more
   choice it's worth looking toward **Stykkishólmur**, about 25 minutes by car.
 
-- **Reykjavík — hotel, last night (Day 8).**
-  #### Alternatives in Reykjavík
+- **Keflavík — hotel, last night (Day 8).** Near the airport, handy for the next day's flight.
+  #### Alternatives in Reykjavík (if you'd rather spend the last evening in town)
   - Budget: **KEX Hostel**, **Loft HI Eco Hostel**.
   - Mid-range: hotels in the Þingholt area, **Hlemmur Square**.
   - More refined: **The Reykjavik EDITION**, **Canopy by Hilton Reykjavík**.
 
 ## Dove abbiamo mangiato
-- Keflavík: Kaffi Duus (mixed fish, ~€30)
+- Keflavík: Kaffi Duus (mixed fish, ~€30), on the first evening and again on the last
 - Reynisfjara: hot dog/soup stand on the beach
-- Days 4-8: almost always camp cooking, with the common kitty
-- Reykjavík: last dinner downtown before heading home
+- Days 4-7: almost always camp cooking, with the common kitty
 
 ## Practical tips / what to pack
 - **Backpack, not a wheeled suitcase**: 50/60 liters, to check in (not as carry-on, especially

@@ -154,7 +154,7 @@ export const guidaMessicoBeachLife: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'Lo Yucatán l\'abbiamo attraversato con amici, da una costa all\'altra, su un van privato con autista e il supporto di un\'agenzia locale. Il driver, Manuel, prenotava guide e pranzi lungo la strada: senza di lui alcune giornate a tappe serrate non sarebbero state possibili.',
+    'Lo Yucatán l\'abbiamo attraversato con amici, da una costa all\'altra, su un van privato con autista e il supporto di un\'agenzia locale. Il driver, Manuel, prenotava guide e pranzi lungo la strada: senza di lui alcune giornate a tappe serrate non sarebbero state possibili. In Messico sono stato più volte, d\'estate e d\'inverno: lo squalo balena però va cercato nella sua stagione, da metà maggio a metà settembre.',
     'Qui ci sono le tratte con chilometri e tempi, gli orari e i prezzi 2026 dei siti archeologici, il traghetto per Holbox, la Visitax, i due fusi orari della penisola, consolati e ospedali, e un frasario di spagnolo. I giorni sono numerati da 1 a 13: sul sito il primo è il «Giorno 0».',
     'Ho ricontrollato i dati a dicembre 2026. I prezzi dei siti dello Yucatán sono cambiati più volte nel 2026 (a Chichén Itzá è arrivato il biglietto unico, a Tulum il Parque del Jaguar): prima di partire guarda sempre la fonte.',
   ],
@@ -323,7 +323,7 @@ export const guidaMessicoBeachLife: Guida = {
       mangiare: [
         { nome: 'Malecón di Mahahual', cosa: 'Cena sul lungomare', stato: 'usato', fonti: [] },
       ],
-      dormire: 'Mahahual, due notti (struttura non annotata). Alternative sul lungomare citate nel viaggio: Hotel Machos e Blue Reef Hotel Mahahual (economici), 40 Cañones e Aquastar Boutique Hotel (fascia media), Hayhu Eco-Luxury Beach Club e Inkanto Luxury Hotel (fascia alta).',
+      dormire: 'Mahahual, due notti in eco cabañas in mezzo al nulla, semplici ma incredibili; il nome non lo ricordo. Alternative sul lungomare citate nel viaggio: Hotel Machos e Blue Reef Hotel Mahahual (economici), 40 Cañones e Aquastar Boutique Hotel (fascia media), Hayhu Eco-Luxury Beach Club e Inkanto Luxury Hotel (fascia alta).',
       nota: 'Oltre 500 km, 6-7 ore di strada senza le soste. Entrando nel Quintana Roo l\'orologio va avanti di un\'ora. Lungo la strada pochi distributori e poco campo: pieno e mappe offline.',
     },
     {
@@ -331,7 +331,7 @@ export const guidaMessicoBeachLife: Guida = {
       titolo: 'Bacalar, le tartarughe e il secondo temazcal',
       paginaSito: '/esperienze/messico/tour-barca-bacalar',
       racconto:
-        'In mattinata due ore in barca sulla laguna di Bacalar, con un\'ora di kayak dopo: la mattina l\'acqua è più calma e le barche sono meno. Nel primo pomeriggio snorkeling tra le tartarughe a Mahahual, sulla barriera a pochi minuti di barca dalla spiaggia. In serata il secondo temazcal: oltre al rito con lo sciamano è una sauna lunga e al buio, e chi soffre di claustrofobia deve saperlo prima.',
+        'In mattinata due ore in barca sulla laguna di Bacalar, con un\'ora di kayak dopo: la mattina l\'acqua è più calma e le barche sono meno. Nel primo pomeriggio snorkeling tra le tartarughe a Mahahual: ne abbiamo viste cinque o sei, vicino alla spiaggia. In serata il secondo temazcal: oltre al rito con lo sciamano è una sauna lunga e al buio, e chi soffre di claustrofobia deve saperlo prima.',
       tratte: [
         { da: 'Mahahual', a: 'Bacalar', km: 143, minuti: 181, nelMioViaggio: 'circa un\'ora e mezza' },
         { da: 'Bacalar', a: 'Mahahual', km: 143, minuti: 181 },
@@ -369,7 +369,7 @@ export const guidaMessicoBeachLife: Guida = {
         { nome: 'Beach club El Paraíso Hotel Tulum', cosa: 'Pranzo e pomeriggio a Playa Paraíso', stato: 'usato', fonti: [] },
         { nome: 'Clandestino, Playa del Carmen', cosa: 'Drink la sera', stato: 'usato', fonti: [] },
       ],
-      dormire: 'Zona di Tulum, due notti (struttura non annotata). Alternative a Tulum citate nel viaggio: Huaya Camp (glamping) e Latino Hotel Boutique (economici), La Zebra Tulum e Sueños Tulum (fascia media), Hotel Ma\'xanab e Hotel Bardo (fascia alta). A Playa del Carmen, per chi la usa come base: Barrio Latino Hotel e Aqualuna Boutique Hotel, The Marquee Playa Hotel e Antera, Serenity Hotel Boutique e The Fives Downtown.',
+      dormire: 'Una villa a Tulum, due notti. Alternative a Tulum citate nel viaggio: Huaya Camp (glamping) e Latino Hotel Boutique (economici), La Zebra Tulum e Sueños Tulum (fascia media), Hotel Ma\'xanab e Hotel Bardo (fascia alta). A Playa del Carmen, per chi la usa come base: Barrio Latino Hotel e Aqualuna Boutique Hotel, The Marquee Playa Hotel e Antera, Serenity Hotel Boutique e The Fives Downtown.',
       nota: 'Viaggiare Sicuri segnala incidenti frequenti sulla costiera Cancún-Tulum, con camion e poca illuminazione: meglio non guidare di notte. A Tulum bici o taxi a prezzo fissato prima.',
     },
     {
@@ -378,7 +378,7 @@ export const guidaMessicoBeachLife: Guida = {
       titolo: 'Holbox',
       paginaSito: '/destinazioni/messico/holbox',
       racconto:
-        'Partiti prima dell\'alba per arrivare a Chiquilá e prendere il traghetto in tempo per il tour delle 3 Islas, tra fenicotteri e mangrovie: carino, un po\' ripetitivo se si sono già viste cose simili. Pranzo e pomeriggio a Punta Mosquito e la sera la bioluminescenza, con le zanzare all\'attacco. Il giorno dopo otto ore in barca per nuotare con lo squalo balena: costa parecchio, ed è l\'attività che consiglierei a chiunque.',
+        'Partiti prima dell\'alba per arrivare a Chiquilá e prendere il traghetto in tempo per il tour delle 3 Islas, tra fenicotteri e mangrovie: carino, un po\' ripetitivo se si sono già viste cose simili. Pranzo e pomeriggio a Punta Mosquito e la sera la bioluminescenza, con le zanzare all\'attacco. Il giorno dopo otto ore in barca per nuotare con lo squalo balena: ne abbiamo visti un paio. Costa parecchio, ed è l\'attività che consiglierei a chiunque, nella sua stagione.',
       tratte: [
         { da: 'Tulum', a: 'Chiquilá', km: 185, minuti: 161 },
         { da: 'Chiquilá', a: 'Holbox', km: 11, minuti: 25, mezzo: 'traghetto', nelMioViaggio: '20-30 minuti di traversata' },
@@ -391,7 +391,7 @@ export const guidaMessicoBeachLife: Guida = {
         { nome: 'Squalo balena', biglietto: 'Fra 180 e 200 USD a persona (3.000-4.000 MXN nel programma del viaggio), a volte più il braccialetto del parco', nota: 'Stagione da metà maggio a metà settembre circa, picco a luglio e agosto; nel 2025 i permessi CONANP sono scaduti il 17 settembre. Partenza alle 7-8, rientro nel primo pomeriggio; in acqua a turni di due o tre con la guida, niente contatto né flash. Solo operatori autorizzati.', fonti: ['ruptura-squalo', 'ruptura-conanp'] },
       ],
       mangiare: [],
-      dormire: 'Holbox, due notti (struttura non annotata). Alternative sull\'isola citate nel viaggio: Villas Palmar Holbox e Tribu Hostel (economici), Villas HM Paraíso del Mar e Hotel Siesta Holbox (fascia media), Hotel Boutique Naj Casa Holbox e Casa Las Tortugas (fascia alta).',
+      dormire: 'Naj Casa Holbox, due notti: hotel boutique in Calle Hernán Cortés, in paese, con piscina all\'aperto, a pochi minuti a piedi dalla spiaggia e dal molo dei traghetti. Alternative sull\'isola citate nel viaggio: Villas Palmar Holbox e Tribu Hostel (economici), Villas HM Paraíso del Mar e Hotel Siesta Holbox (fascia media), Casa Las Tortugas (fascia alta).',
       nota: 'A Holbox c\'è un solo bancomat: arriva con i contanti. Sull\'isola niente auto, solo bici e golf cart taxi a prezzo da concordare; strade di sabbia. Il mare aperto può essere mosso: chi soffre il mal di mare prenda i rimedi prima.',
     },
     {
@@ -597,7 +597,7 @@ export const guidaMessicoBeachLife: Guida = {
     'Importo esatto della Visitax in pesos per il 2026 (dipende dal valore dell\'UMA)',
     'Nome e posizione della spiaggia «Isla C. Olimpios» e della Playa de los Cerditos',
     'Indirizzi e contatti di ristoranti, locali e temazcal: non annotati nel viaggio',
-    'Nomi degli hotel a Mahahual, Tulum e Holbox e della notte finale a Cancún',
+    'Alloggio della notte finale a Cancún, nome delle eco cabañas di Mahahual e della villa di Tulum: non ricordati',
   ],
   fonti: [
     ...fontiMessico,

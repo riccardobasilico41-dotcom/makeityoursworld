@@ -113,7 +113,7 @@ La sera c'è il **Tempio del Dente**. La cerimonia comincia al calare della luce
 **In pratica:** Tempio d'Oro di Dambulla, biglietteria chiusa alle 17 e tempio alle 19, scarpe al deposito · Dambulla-Kandy circa 2 ore, con sosta al Ranweli Spice Garden · Tempio del Dente 2.000 LKR, sarong obbligatorio, in fila dal tardo pomeriggio per la cerimonia della sera.
 
 ### Giorno 6 — Kandy-Nallathanniya: rafting a Kitulgala
-Abbiamo lasciato Kandy in mattinata; se la guida lo concorda, c'è una tappa non in programma in un orfanotrofio locale. Due ore e siamo arrivati a **Kitulgala**, per una giornata d'acqua: **rafting sul fiume Kelani**, lo stesso dove fu girato *Il ponte sul fiume Kwai*, organizzato dal DMC. Il tratto classico si fa in un paio d'ore, con rapide adatte anche a chi non l'ha mai fatto, casco e giubbotto forniti dall'operatore. Con l'operatore si possono aggiungere canyoning, tuffi in cascata e una camminata nella giungla con pranzo. *Il mio ricordo: il rafting è stato super divertente, in mezzo a una natura viva. Molto, molto bello.*
+Abbiamo lasciato Kandy in mattinata; se la guida lo concorda, c'è una tappa non in programma in un orfanotrofio locale. Due ore e siamo arrivati a **Kitulgala**, per una giornata d'acqua: **rafting sul fiume Kelani**, lo stesso dove fu girato *Il ponte sul fiume Kwai*, organizzato dal DMC. Il tratto classico si fa in un paio d'ore, con rapide adatte anche a chi non l'ha mai fatto, casco e giubbotto forniti dall'operatore. Con l'operatore si possono aggiungere canyoning, tuffi in cascata e una camminata nella giungla con pranzo. *Il mio ricordo: il rafting è stato super divertente, in mezzo a una natura viva. Molto, molto bello. Il canyoning avrei voluto farlo, ma non c'era tempo.*
 
 In serata siamo arrivati a **Hatton/Nallathanniya**, la base per la salita all'**Adam's Peak**, la notte stessa o quella dopo. La strada dopo Kitulgala sale tra le piantagioni di tè, con molte curve, e conviene arrivare prima del buio. Cena in hotel, presto. *Chi sale la notte stessa deve andare a letto subito dopo cena: la sveglia è in piena notte, e servono già pronti felpa, frontale, acqua e qualcosa da mangiare.*
 
@@ -122,7 +122,7 @@ In serata siamo arrivati a **Hatton/Nallathanniya**, la base per la salita all'*
 ### Notte Adam's Peak — la sfida fisica del viaggio
 Siamo partiti nel cuore della notte per arrivare in cima, a 2.243 metri, all'alba. Sono due ore e mezza o tre di scalinata da pellegrinaggio, tutta illuminata e affollata: da dicembre a maggio è stagione di pellegrini, e l'ultimo tratto si fa in fila indiana, a passo di formica. Il sentiero da Nallathanniya è fatto di migliaia di gradini, con baracchini di tè e piccoli templi lungo la strada dove fermarsi a riprendere fiato. Fuori stagione le luci possono essere spente e i baracchini chiusi, e salire diventa molto più impegnativo.
 
-In cima fa freddo, tra 3 e 6 gradi con il vento, e una felpa è indispensabile. Si aspetta l'alba davanti al piccolo tempio, e nelle mattine limpide l'ombra triangolare della montagna si allunga sulla valle. Per scendere servono altre due ore e mezza o tre. *La vera attrazione è la fatica condivisa con centinaia di pellegrini, più del tempio in cima: un'esperienza che vale più per il percorso che per la meta.*
+In cima fa freddo, tra 3 e 6 gradi con il vento, e una felpa è indispensabile. Si aspetta l'alba davanti al piccolo tempio, e nelle mattine limpide l'ombra triangolare della montagna si allunga sulla valle. Per scendere servono altre due ore e mezza o tre. *La vera attrazione è la fatica condivisa con centinaia di pellegrini, più del tempio in cima: un'esperienza che vale più per il percorso che per la meta.* *Il mio ricordo: in cima, all'alba, c'erano sole, nuvole e vento.*
 
 **In pratica:** partenza indicativamente tra l'una e le due e mezza di notte · scarpe da trekking, frontale, felpa o piumino leggero, acqua e qualche spuntino · nei giorni di festa e di luna piena la folla è maggiore e la salita più lenta · la discesa pesa sulle ginocchia: bastoncini utili.
 
@@ -147,7 +147,7 @@ La sera c'è stata la cooking class con cena del DMC, poi il **One Love Ella**: 
 **In pratica:** treno Nanu Oya-Ella con posti prenotati, molto richiesti, da prendere in anticipo · niente da mangiare a bordo: provviste prima di partire · Nine Arches Bridge gratuito, orari dei treni non affidabili · zip line Flying Ravana circa 20 € · al One Love Ella attenzione ai drink offerti al tavolo.
 
 ### Giorno 9 — Ella-Yala-Hikkaduwa: safari e prima spiaggia
-Sveglia prestissimo e due ore di strada fino al **Parco Nazionale di Yala**, il parco con la più alta densità di leopardi al mondo, insieme a elefanti, coccodrilli, bufali d'acqua e moltissimi uccelli. Il safari dura circa quattro ore e costa 12.000-16.000 LKR a jeep, più l'ingresso (27-30 € a persona) e la mancia. La colazione, spesso preparata dal resort, si fa a metà mattina.
+Sveglia prestissimo e due ore di strada fino al **Parco Nazionale di Yala**, il parco con la più alta densità di leopardi al mondo, insieme a elefanti, coccodrilli, bufali d'acqua e moltissimi uccelli. Il safari dura circa quattro ore e costa 12.000-16.000 LKR a jeep, più l'ingresso (27-30 € a persona) e la mancia. La colazione, spesso preparata dal resort, si fa a metà mattina. *Il mio ricordo: il leopardo noi non l'abbiamo visto. La jeep di fianco alla nostra sì.*
 
 Poi siamo andati verso la costa, due ore e un quarto o due e quaranta. Lungo la strada ci sono i famosi pescatori sui pali: *oggi sono quasi sempre una messa in scena per turisti, non più un vero modo di pescare.* A Mirissa, nel primo pomeriggio, una pizza buona da un chiosco (circa 4.000 LKR), e nel tardo pomeriggio siamo arrivati a **Hikkaduwa**. Cena in un ristorante sul mare: servizio lento, red snapper ottimo.
 
@@ -338,9 +338,7 @@ Fonti caricate:
    (in inglese), con dettagli aggiuntivi su Adam's Peak, safari, logistica
    generale, usati per arricchire le sezioni corrispondenti.
 
-**Cosa manca ancora per chiudere la bozza:**
-- Eventuali dettagli mancanti su Giorno 6 (canyoning e attività extra a
-  Kitulgala) e sulla notte dell'Adam's Peak vissuta in prima persona.
+**Cosa manca ancora per chiudere la bozza:** niente di essenziale. Risposte di Rick (dicembre 2026): il canyoning a Kitulgala non l'ha fatto per mancanza di tempo; in cima all'Adam's Peak all'alba sole, nuvole e vento; a Yala il leopardo non l'hanno visto (la jeep accanto sì).
 
 **Note di redazione (revisione 22/10/2026):** itinerario riscritto in prosa (VOCE-EDITORIALE.md), fatti invariati.
 

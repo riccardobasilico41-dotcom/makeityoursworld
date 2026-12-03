@@ -83,9 +83,11 @@ export const esperienzeFlorida: Esperienza[] = [
     comePrenotare: 'online con largo anticipo, anche tramite getyourguide.com per i biglietti cancellabili fino a 24h prima',
     cosaPortare: 'zaino piccolo (quelli grandi non entrano negli armadietti), acqua, snack leggeri, scarpe comode',
     perChiEAdatta: 'chiunque, con qualche attenzione alle attrazioni più adrenaliniche per chi soffre il movimento',
-    giudizio: 'da-verificare',
+    miaEsperienza:
+      'Noi abbiamo scelto Universal. Fighissimi, ma cari e incasinati: merita se ti piacciono i parchi.',
+    giudizio: 'bella-non-essenziale',
     alternative: ['Il complesso alternativo a quello scelto (Universal se si sceglie Disney, o viceversa)'],
-    tripSlugs: [],
+    tripSlugs: ['florida-road-trip'],
     imageAlt: 'Il castello di Cenerentola del Magic Kingdom oltre un laghetto e un ponte fiorito, Walt Disney World, Orlando',
     immagine: '/images/florida/parco-tema-orlando.jpg',
   },
@@ -104,7 +106,7 @@ export const esperienzeFlorida: Esperienza[] = [
     cosaPortare: 'macchina fotografica, cappello per il caldo',
     perChiEAdatta: 'chiunque, ed è adatto anche alle famiglie',
     miaEsperienza:
-      'Prima la ricostruzione della sala di controllo che lo lancia, poi il Saturn V vero, enorme: la scala della missione Apollo diventa concreta, e in foto non si rende.',
+      'Prima la ricostruzione della sala di controllo che lo lancia, poi il Saturn V vero, enorme: la scala della missione Apollo diventa concreta,  Il giorno della nostra visita non c\'era nessun lancio, ma è stato bellissimo lo stesso, e il simulatore dello Shuttle Launch Experience, nell\'edificio dell\'Atlantis, l\'abbiamo fatto.e in foto non si rende.',
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['florida-road-trip'],

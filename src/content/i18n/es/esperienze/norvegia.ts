@@ -40,7 +40,7 @@ export const esperienzeNorvegia: Esperienza[] = [
     cosaPortare: 'botas de trekking con buen agarre, agua, capas para el viento en altura',
     perChiEAdatta: 'quien tenga un mínimo de entrenamiento: el sendero es técnicamente sencillo (solo escalones) pero el desnivel se nota',
     miaEsperienza:
-      'El sendero es sencillo desde el punto de vista técnico (solo escalones), pero el desnivel se nota. La vista es espléndida, pero solo vale con el cielo despejado: con niebla o nubes bajas pierde buena parte de su sentido.',
+      'El sendero es sencillo desde el punto de vista técnico (solo escalones), pero el desnivel se nota. La vista es espléndida, pero solo vale con el cielo despejado: con niebla o nubes bajas pierde buena parte de su sentido. Para mí fue un golpe de suerte: hacía sol, con muchísimo viento, y al día siguiente llegó la lluvia.',
     giudizio: 'imperdibile',
     alternative: ['Festvågtind trail, más técnico y menos concurrido'],
     tripSlugs: ['lofoten-estate-2025'],

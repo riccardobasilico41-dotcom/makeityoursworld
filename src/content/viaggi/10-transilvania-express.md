@@ -39,7 +39,7 @@ Se c'è tempo, si può vedere anche il **Romanian Athenaeum**, sala concerti neo
 
 In serata c'è stato il meeting di benvenuto in hotel, poi il **walking tour** con una guida locale. In alternativa ci sono i free walking tour di GuruWalk o Freetour.com, oppure una guida personalizzata come Catalina o Stefania, circa 100 € per 2,5-3h di tour.
 
-La **cena di benvenuto** (inclusa) è stata da **Caru' cu Bere**, nel quartiere storico di Lipscani, un ristorante tipico dove si assaggia un po' di tutta la cucina rumena: ottime zuppe e stinco. Per me è stato bello, buono e suggestivo. Durante la serata, a intervalli regolari, ci sono spettacoli folk con ballerini in abiti tradizionali. Il budget è di 25-30 €/pax e copre un piatto principale (sarmale, mici o pollo, sempre con polenta, crauti e patate), una bevanda alcolica e un dolce: i papanași, frittelle con crema e frutti di bosco, da dividere in due o tre, viste le porzioni enormi. Dopo cena Lipscani è pieno di bar e locali con musica fino a tardi.
+La **cena di benvenuto** (inclusa) è stata da **Caru' cu Bere**, nel quartiere storico di Lipscani, un ristorante tipico dove si assaggia un po' di tutta la cucina rumena: ottime zuppe e stinco. Per me super buono, e bello anche il posto. Durante la serata, a intervalli regolari, ci sono spettacoli folk con ballerini in abiti tradizionali. Il budget è di 25-30 €/pax e copre un piatto principale (sarmale, mici o pollo, sempre con polenta, crauti e patate), una bevanda alcolica e un dolce: i papanași, frittelle con crema e frutti di bosco, da dividere in due o tre, viste le porzioni enormi. Dopo cena Lipscani è pieno di bar e locali con musica fino a tardi.
 
 *Nota pratica: conviene prelevare contante appena atterrati e prenotare i taxi dai touch screen del terminal arrivi (la tariffa aeroporto-centro non dovrebbe superare i 60 LEI). Compagnie affidabili: Cobălcescu e Cris Taxi.*
 
@@ -82,7 +82,7 @@ Nel primo pomeriggio, 1h30 di auto per raggiungere la **Transfăgărășan**, sp
 
 Quando la strada è aperta si prosegue verso sud: **ancora 3h45 di auto fino a Bucarest**, partendo dal Lago Bâlea nel primo pomeriggio per stare nei tempi. È il tratto in cui è più probabile vedere **orsi** lungo la carreggiata: foto e video sì, cibo e discese dall'auto no. Scendere dalla macchina quando ci sono gli orsi è vietato, e comunque basta il buon senso: sono animali selvatici e potenzialmente pericolosi. Quelli che abbiamo visto noi erano abbastanza vicini, ma non sulla strada, e si vedevano bene a occhio nudo. Io la Transfăgărășan l'ho fatta in entrambi i modi, in auto lungo la strada famosa e in funivia. Si può fare una sosta fotografica alla **Diga di Vidraru**, un grande invaso in cemento tra le montagne.
 
-In serata abbiamo riconsegnato l'auto da Avis (Gran Hotel Bucuresti). Per la **cena di arrivederci** (non inclusa) c'è **Hanu' lui Manuc**, nel quartiere di Lipscani: l'idea è simile a Caru' cu Bere, i prezzi sono più alti ma la cucina è eccellente, e serve prenotare. L'altra opzione è l'**Excalibur**, locale in stile medievale: carino, ma un po' sopravvalutato. A chi ha ancora energie resta un **pub crawl** organizzato (16 €/pax, 4 shot in 4 pub diversi più l'ingresso in discoteca), oppure i locali del quartiere: **Freddo**, **St. Patrick** e il bel giardino all'aperto di **Grădina Dorobanți**.
+In serata abbiamo riconsegnato l'auto da Avis (Gran Hotel Bucuresti). Per la **cena di arrivederci** (non inclusa) c'è **Hanu' lui Manuc**, nel quartiere di Lipscani: l'idea è simile a Caru' cu Bere, i prezzi sono più alti ma la cucina è eccellente, e serve prenotare. L'altra opzione è l'**Excalibur**, locale in stile medievale: noi ci eravamo stati la sera dell'arrivo, simpatico, ma non saprei dire di più. A chi ha ancora energie resta un **pub crawl** organizzato (16 €/pax, 4 shot in 4 pub diversi più l'ingresso in discoteca), oppure i locali del quartiere: **Freddo**, **St. Patrick** e il bel giardino all'aperto di **Grădina Dorobanți**.
 
 **In pratica:** Museo Brukenthal chiuso il lunedì e il martedì, il palazzo aperto dalle 10 alle 18 gli altri giorni · Transfăgărășan aperta d'estate e in autunno fino alla prima neve, senza date fisse: controllare lo stato prima di partire · Sibiu-Lago Bâlea circa un'ora e mezza, poi circa 3 ore e 45 fino a Bucarest · dare da mangiare agli orsi è vietato: si resta in auto con i finestrini chiusi.
 
@@ -90,6 +90,8 @@ In serata abbiamo riconsegnato l'auto da Avis (Gran Hotel Bucuresti). Per la **c
 L'ultimo giorno dipende dall'orario del volo: mezza giornata (o la giornata intera) alle **Terme di Bucarest**. È un parco termale enorme diviso in tre aree (giochi d'acqua, relax, ristoranti/bar); si paga tutto con un braccialetto e si salda all'uscita. Nel 2024 la giornata costava circa 35 €; oggi la zona Galaxy costa 141-151 lei la giornata (circa 26-28 €), The Palm ed Elysium di più. Le Terme sono proprio accanto all'aeroporto, quindi si può uscire con calma anche solo 2 ore prima del volo. Il complesso è a Balotești, a pochi minuti di strada da Otopeni, e si raggiunge in taxi o in auto; si entra con il braccialetto che apre gli armadietti e registra le consumazioni.
 
 Le zone sono pensate per pubblici diversi: quella con i giochi d'acqua e le piscine a onde è per famiglie, mentre le zone relax, con le palme, le saune e le piscine calde, hanno limiti di età e sono più tranquille. Chi non vuole le terme può passare la mattina in città, tra Calea Victoriei, il parco Cișmigiu e un'ultima colazione in centro, e andare in aeroporto direttamente. *Conviene lasciare il bagaglio grande in hotel o in auto e portare alle terme solo una borsa con costume, ciabatte e asciugamano, se non lo si noleggia.*
+
+*Il mio ricordo: alle Terme ci siamo andati. Belle, ma a me le terme così non fanno impazzire: troppa gente per i miei standard. Io preferisco gli onsen.*
 
 **In pratica:** Terme di Bucarest a circa 10-15 minuti dall'aeroporto di Otopeni · prezzi variabili secondo il giorno, la fascia oraria e le zone scelte, più bassi nei feriali dopo le 16: controllare su therme.ro · ciabatte e asciugamano propri o a noleggio · uscire almeno 2 ore prima del volo.
 
@@ -118,7 +120,7 @@ Per l'ultima notte ho dormito vicino al Palazzo del Parlamento, in un 4 stelle c
 *Alternative in zona:* economiche: Hotel Parliament, Volo Hotel Bucharest · fascia media: Filitti Boutique Hotel (Continental Forum si colloca già in questa fascia) · lux (contenuto): Radisson Blu Hotel Bucharest, JW Marriott Bucharest Grand Hotel
 
 ## Dove abbiamo mangiato
-- **Bucarest:** Caru' cu Bere (cena di benvenuto), Hanu' lui Manuc / Excalibur (cena di arrivederci)
+- **Bucarest:** Caru' cu Bere (cena di benvenuto), Excalibur (la sera dell'arrivo), Hanu' lui Manuc (l'alternativa per la cena di arrivederci)
 - **Brașov:** Sergiana, Casa Românească
 - **Sighișoara:** Gasthaus Altepost, Vlad Dracul Restaurant
 - **Sibiu:** Crama Sibiul Vechi, La Dobrun, Crama Ileana
@@ -141,7 +143,7 @@ Fonti ufficiali del tour operator (WeRoad):
 4. **Statistiche di sicurezza stradale UE** (Eurostat/Commissione Europea, dati 2024) — usate per contestualizzare il tema "strade belle ma impegnative" richiesto esplicitamente per questo viaggio.
 
 **Cosa manca ancora per chiudere la bozza:**
-- Niente di sostanziale: anno, tappe facoltative e Transfăgărășan confermati dall'autore.
+- Niente di sostanziale: anno, tappe facoltative e Transfăgărășan confermati dall'autore. Terme, Caru' cu Bere ed Excalibur confermati il 3/12/2026; come siano andati da Brașov a Râșnov e se abbiano salito il Tâmpa l'autore non lo ricorda, quindi il testo resta generico.
 
 **Note di redazione (revisione 22/10/2026):** itinerario già in prosa: revisione mirata, tolti i rimandi a «diario/itinerario ufficiale» e le note «da valutare/da verificare».
 

@@ -57,7 +57,7 @@ export const guidaTransilvaniaExpress: Guida = {
       titolo: "Bucarest",
       paginaSito: "/destinazioni/transilvania/bucarest",
       racconto:
-        "Prima notte all'Hotel Duke Romana, in zona Piața Romană. Nel tardo pomeriggio la visita guidata al Palazzo del Parlamento, il palazzo fuori scala voluto da Ceaușescu: un'ora, senza deposito bagagli. In serata il benvenuto in hotel, il walking tour con una guida locale e la cena da Caru' cu Bere, a Lipscani, con le danze folk tra i tavoli: per me bello, buono e suggestivo.",
+        "Prima notte all'Hotel Duke Romana, in zona Piața Romană. Nel tardo pomeriggio la visita guidata al Palazzo del Parlamento, il palazzo fuori scala voluto da Ceaușescu: un'ora, senza deposito bagagli. In serata il benvenuto in hotel, il walking tour con una guida locale e la cena da Caru' cu Bere, a Lipscani, con le danze folk tra i tavoli: per me super buono, e bello anche il posto.",
       tratte: [
         { da: "Aeroporto Henri Coandă (Otopeni)", a: "Piața Romană", km: 17, minuti: 23, mezzo: "taxi o Bolt; treno per la Gara de Nord in 20-25 minuti" },
       ],
@@ -157,7 +157,7 @@ export const guidaTransilvaniaExpress: Guida = {
       mangiare: [
         { nome: "Balea Lac Restaurant", cosa: "Sosta sul lago, quando ci si arriva", stato: "non-provato", fonti: [] },
         { nome: "Hanu' lui Manuc, Bucarest", cosa: "Cena di arrivederci nel vecchio caravanserraglio: simile a Caru' cu Bere, più caro, cucina molto buona. Si prenota", indirizzo: "Strada Franceză 62-64, Bucarest", gps: [44.42944, 26.10194], stato: "non-provato", fonti: ["osm"] },
-        { nome: "Excalibur, Bucarest", cosa: "Locale in stile medievale: carino, ma per me un po' sopravvalutato", stato: "usato", fonti: [] },
+        { nome: "Excalibur, Bucarest", cosa: "Locale in stile medievale: noi ci siamo stati la sera dell'arrivo. Simpatico, ma non saprei dire di più", stato: "usato", fonti: [] },
       ],
       dormire: "Hotel Continental Forum, zona Palazzo del Parlamento, 4 stelle rinnovato nel 2021, colazione abbondante. Alternative citate nel viaggio: Hotel Parliament e Volo Hotel (economici), Filitti Boutique Hotel (fascia media), Radisson Blu e JW Marriott Grand Hotel (fascia alta).",
       nota: "Dal lago a Bucarest sono quasi quattro ore: parti dal Lago Bâlea entro il primo pomeriggio e non guidare di fretta. Al buio occhio ai carretti senza luci e ai pedoni fuori dalle strisce. Dopocena: pub crawl organizzato (16 € nel viaggio) o i locali di Dorobanți (Freddo, St. Patrick, Grădina Dorobanți).",
@@ -167,7 +167,7 @@ export const guidaTransilvaniaExpress: Guida = {
       titolo: "Therme e partenza",
       paginaSito: "/esperienze/transilvania/terme-bucarest",
       racconto:
-        "L'ultimo giorno dipende dall'orario del volo. Il programma prevedeva mezza giornata o una giornata alle Terme di Bucarest, a Balotești, a pochi minuti dall'aeroporto: si paga con un braccialetto e si salda all'uscita. In alternativa una mattina in centro tra Calea Victoriei e il parco Cișmigiu, poi dritti in aeroporto.",
+        "L'ultimo giorno dipende dall'orario del volo. Il programma prevedeva mezza giornata o una giornata alle Terme di Bucarest, a Balotești, a pochi minuti dall'aeroporto: si paga con un braccialetto e si salda all'uscita. Noi ci siamo andati: belle, ma a me le terme così non fanno impazzire, troppa gente per i miei standard. Preferisco gli onsen. In alternativa una mattina in centro tra Calea Victoriei e il parco Cișmigiu, poi dritti in aeroporto.",
       tratte: [
         { da: "Bucarest, Piața Unirii", a: "Therme București", km: 24, minuti: 31 },
         { da: "Therme București", a: "Aeroporto Henri Coandă", km: 6, minuti: 11 },

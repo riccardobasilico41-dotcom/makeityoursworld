@@ -149,8 +149,8 @@ export const esperienzeTransilvania: Esperienza[] = [
     cosaPortare: 'swimsuit, flip-flops, bathrobe',
     perChiEAdatta: 'anyone',
     miaEsperienza:
-      "After days of driving among castles and mountain hairpin bends, the spa was the right way to unwind before the flight, and it was right next to the airport.",
-    giudizio: 'la-rifarei',
+      "We went on the last day, before the flight: it is right next to the airport. Nice, but this kind of spa doesn't really do it for me: too many people for my standards. I prefer onsen.",
+    giudizio: 'bella-non-essenziale',
     alternative: [],
     tripSlugs: ['transilvania-express'],
     imageAlt: "The sail-shaped glass and steel facade of the Therme București complex",

@@ -302,7 +302,7 @@ export const guidaSriLanka: Guida = {
       titolo: 'Rafting a Kitulgala e notte sull\'Adam\'s Peak',
       paginaSito: '/esperienze/sri-lanka/scalata-adams-peak',
       racconto:
-        'Lasciata Kandy, con una tappa fuori programma in un orfanotrofio, in due ore sono arrivato a Kitulgala per il rafting sul Kelani, il fiume del Ponte sul fiume Kwai, organizzato dal DMC. In serata Nallathanniya e cena in hotel. Nel cuore della notte siamo partiti per l\'Adam\'s Peak: 2.243 metri, due ore e mezza o tre di scalinata illuminata, l\'ultimo tratto in fila indiana con centinaia di pellegrini. In cima, all\'alba, tra 3 e 6 gradi con il vento. Altre due ore e mezza o tre per scendere. È la cosa del viaggio che ricordo di più, per la fatica fatta insieme a loro più che per il tempio.',
+        'Lasciata Kandy, con una tappa fuori programma in un orfanotrofio, in due ore sono arrivato a Kitulgala per il rafting sul Kelani, il fiume del Ponte sul fiume Kwai, organizzato dal DMC. Il canyoning avrei voluto farlo, ma non c\'era tempo. In serata Nallathanniya e cena in hotel. Nel cuore della notte siamo partiti per l\'Adam\'s Peak: 2.243 metri, due ore e mezza o tre di scalinata illuminata, l\'ultimo tratto in fila indiana con centinaia di pellegrini. In cima, all\'alba, tra 3 e 6 gradi: sole, nuvole e vento. Altre due ore e mezza o tre per scendere. È la cosa del viaggio che ricordo di più, per la fatica fatta insieme a loro più che per il tempio.',
       tratte: [
         { da: 'Kandy', a: 'Kitulgala', km: 63, minuti: 77, nelMioViaggio: 'circa 2 ore, con la sosta' },
         { da: 'Kitulgala', a: 'Nallathanniya', km: 53, minuti: 63 },
@@ -451,7 +451,7 @@ export const guidaSriLanka: Guida = {
       titolo: 'Safari a Yala e la costa sud',
       paginaSito: '/esperienze/sri-lanka/safari-yala',
       racconto:
-        'Sveglia prestissimo e due ore di strada fino a Yala, il parco dei leopardi, con elefanti, coccodrilli e bufali d\'acqua. Il safari dura circa quattro ore, con la colazione preparata dal resort a metà mattina. Poi la costa: lungo la strada i pescatori sui pali, oggi quasi sempre una messa in scena per turisti. Pizza da un chiosco a Mirissa e arrivo a Hikkaduwa nel tardo pomeriggio. Cena sul mare: servizio lento, red snapper ottimo.',
+        'Sveglia prestissimo e due ore di strada fino a Yala, il parco dei leopardi, con elefanti, coccodrilli e bufali d\'acqua. Il safari dura circa quattro ore, con la colazione preparata dal resort a metà mattina. Il leopardo noi non l\'abbiamo visto, la jeep di fianco alla nostra sì. Poi la costa: lungo la strada i pescatori sui pali, oggi quasi sempre una messa in scena per turisti. Pizza da un chiosco a Mirissa e arrivo a Hikkaduwa nel tardo pomeriggio. Cena sul mare: servizio lento, red snapper ottimo.',
       tratte: [
         { da: 'Ella', a: 'Yala, ingresso di Palatupana', km: 106, minuti: 128, nelMioViaggio: 'circa 2 ore' },
         { da: 'Yala', a: 'Mirissa', km: 139, minuti: 137 },

@@ -40,7 +40,7 @@ export const esperienzeNorvegia: Esperienza[] = [
     cosaPortare: 'hiking shoes with good grip, water, layers for the wind at altitude',
     perChiEAdatta: "anyone with a minimum of fitness: the trail is technically easy (just steps) but you feel the elevation gain",
     miaEsperienza:
-      "The trail is simple from a technical point of view (just steps), but you feel the elevation gain. The view is splendid, but only with a clear sky: with fog or low clouds it loses most of its point.",
+      "The trail is simple from a technical point of view (just steps), but you feel the elevation gain. The view is splendid, but only with a clear sky: with fog or low clouds it loses most of its point. For me it was a stroke of luck: the sun was out, with a very strong wind, and the next day the rain came.",
     giudizio: 'imperdibile',
     alternative: ['Festvågtind trail, more technical and less crowded'],
     tripSlugs: ['lofoten-estate-2025'],

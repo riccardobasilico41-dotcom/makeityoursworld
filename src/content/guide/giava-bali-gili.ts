@@ -5,7 +5,8 @@ import { guidaIndonesia as id } from './indonesia-itinerario'
  * Guida PDF «Giava, Bali e Gili in due settimane». Il racconto viene da
  * src/content/viaggi/81-giava-bali-gili.md (14 giorni, con amici, in autonomia).
  * Il markdown è in lavorazione: la prima persona resta solo per i ricordi confermati nella
- * «Nota su questa bozza» (Ijen, Bromo, Borobudur, la danza Kecak, le Gili, le foto col drone);
+ * «Nota su questa bozza» (Ijen, Bromo, Borobudur salito sulle terrazze, Sidemen, la danza Kecak, le Gili tutte e tre,
+ * le foto col drone, sei viaggi in Indonesia: risposte di Rick, dicembre 2026). Alloggi e jeep di Bromo e Ijen non li ricorda;
  * il resto è raccontato in forma impersonale.
  *
  * Le parti di Paese (ingresso, salute, sicurezza, emergenze, frasario, cambio) vengono dalla guida
@@ -35,7 +36,7 @@ export const guidaGiavaBaliGili: Guida = {
   titolo: 'Giava, Bali e Gili',
   sottotitolo: 'Borobudur all\'alba, il Bromo e il fuoco blu dell\'Ijen, il nord di Bali, le risaie, la danza Kecak e tre giorni senza motori alle Gili. Due settimane.',
   intro: [
-    'Questo è il pezzo di Indonesia che ho fatto nella prima metà del viaggio lungo, da Yogyakarta alle Gili, con amici. Qui è stretto in quattordici giorni, il tempo che ha quasi chiunque parta dall\'Italia.',
+    'In Indonesia ci sono stato sei volte. Questo è il pezzo che ho fatto nella prima metà del viaggio lungo, da Yogyakarta alle Gili, con amici. Qui è stretto in quattordici giorni, il tempo che ha quasi chiunque parta dall\'Italia.',
     'La prima settimana è dura: tre sveglie nel cuore della notte per Borobudur, il Bromo e l\'Ijen, una giornata intera di treni e la più lunga del viaggio tra il cratere, il traghetto e il nord di Bali. Poi Bali lontano dal sud dei beach club, e le Gili per chiudere piano.',
     'Regole d\'ingresso, parchi e contatti sono quelli verificati il 2 dicembre 2026 per la guida completa dell\'Indonesia. Nel 2026 il Bromo e l\'Ijen hanno chiuso per settimane per gli incendi: prima di partire guarda i siti dei parchi. Dove un prezzo non si trova su una fonte ufficiale lo dico.',
   ],
@@ -84,7 +85,7 @@ export const guidaGiavaBaliGili: Guida = {
       titolo: 'Alba a Borobudur, tramonto a Prambanan',
       paginaSito: '/destinazioni/indonesia/giava',
       racconto:
-        'Sveglia col buio per l\'alba a Borobudur, il tempio buddista più grande del mondo. La salita sulla struttura si fa a turni, con una guida locale e i sandali di fibra forniti all\'ingresso, ed è a numero chiuso: va comprata prima di partire. Chi non trova posto guarda il sole sorgere dalla collina di Punthuk Setumbu, con il tempio nella foschia, e poi entra con il primo turno. Nelle ore calde si rientra a Yogyakarta. Nel pomeriggio Prambanan, il complesso induista più grande dell\'Indonesia, con i templi di Shiva, Vishnu e Brahma e il vicino Sewu nello stesso parco. Al tramonto le guglie di pietra prendono una luce dorata.',
+        'Sveglia col buio per l\'alba a Borobudur, il tempio buddista più grande del mondo. La salita sulla struttura si fa a turni, con una guida locale e i sandali di fibra forniti all\'ingresso, ed è a numero chiuso: va comprata prima di partire. Chi non trova posto guarda il sole sorgere dalla collina di Punthuk Setumbu, con il tempio nella foschia, e poi entra con il primo turno. Il mio ricordo: io sono salito sulle terrazze. Nelle ore calde si rientra a Yogyakarta. Nel pomeriggio Prambanan, il complesso induista più grande dell\'Indonesia, con i templi di Shiva, Vishnu e Brahma e il vicino Sewu nello stesso parco. Al tramonto le guglie di pietra prendono una luce dorata.',
       tratte: [
         { da: 'Yogyakarta', a: 'Punthuk Setumbu', km: 47, minuti: 45, nelMioViaggio: 'circa un\'ora e mezza' },
         { da: 'Yogyakarta', a: 'Prambanan', km: 19, minuti: 19, nelMioViaggio: 'circa 40 minuti' },
@@ -262,7 +263,7 @@ export const guidaGiavaBaliGili: Guida = {
       titolo: 'Sidemen e la valle del Gunung Agung',
       paginaSito: '/destinazioni/indonesia/bali',
       racconto:
-        'Gita a Sidemen, ai piedi del Gunung Agung, il vulcano più alto e più sacro di Bali, che si vede meglio la mattina prima che le nuvole lo coprano. Le terrazze sono meno turistiche di Tegalalang e i pullman quasi non arrivano. Si cammina tra le risaie, si passa dai villaggi dove si tesse il songket, con fili d\'oro e d\'argento, e ci si ferma in un warung con vista sul vulcano. I sentieri non sono segnalati e passano su proprietà private: una guida del villaggio per un paio d\'ore risolve. Al ritorno il driver può fermarsi a Tirta Gangga, il giardino d\'acqua del vecchio re di Karangasem, o a Klungkung, con la Kerta Gosa dai soffitti dipinti.',
+        'Gita a Sidemen, ai piedi del Gunung Agung, il vulcano più alto e più sacro di Bali, che si vede meglio la mattina prima che le nuvole lo coprano. Le terrazze sono meno turistiche di Tegalalang e i pullman quasi non arrivano. Si cammina tra le risaie, si passa dai villaggi dove si tesse il songket, con fili d\'oro e d\'argento, e ci si ferma in un warung con vista sul vulcano. I sentieri non sono segnalati e passano su proprietà private: una guida del villaggio per un paio d\'ore risolve. Al ritorno il driver può fermarsi a Tirta Gangga, il giardino d\'acqua del vecchio re di Karangasem, o a Klungkung, con la Kerta Gosa dai soffitti dipinti. Il mio ricordo: Sidemen l\'ho fatta anch\'io.',
       tratte: [
         { da: 'Ubud', a: 'Kerta Gosa (Klungkung)', km: 22, minuti: 17 },
         { da: 'Klungkung', a: 'Sidemen', km: 10, minuti: 16, nelMioViaggio: 'Ubud-Sidemen 1h15-1h30' },
@@ -320,7 +321,7 @@ export const guidaGiavaBaliGili: Guida = {
       titolo: 'Gili: tartarughe, biciclette e tramonto',
       paginaSito: '/destinazioni/indonesia/lombok-gili',
       racconto:
-        'Lo snorkeling con le tartarughe si fa dalla spiaggia, senza barca né guida: le tartarughe stanno sui fondali erbosi vicino a riva, sul lato est di Trawangan e attorno a Gili Meno. Maschera e pinne si noleggiano ovunque. Le tre isole hanno caratteri diversi: Trawangan la sera è più festaiola di quanto ci si aspetti, Air sta a metà tra servizi e calma, Meno è la più silenziosa. Con la barca pubblica del mattino si passa un giorno su un\'altra isola e si torna nel pomeriggio. Il tramonto si guarda dalla costa ovest. Le Gili sono a maggioranza musulmana: lontano dalla spiaggia ci si copre un po\'.',
+        'Lo snorkeling con le tartarughe si fa dalla spiaggia, senza barca né guida: le tartarughe stanno sui fondali erbosi vicino a riva, sul lato est di Trawangan e attorno a Gili Meno. Maschera e pinne si noleggiano ovunque. Le tre isole hanno caratteri diversi: Trawangan la sera è più festaiola di quanto ci si aspetti, Air sta a metà tra servizi e calma, Meno è la più silenziosa. Con la barca pubblica del mattino si passa un giorno su un\'altra isola e si torna nel pomeriggio. Il mio ricordo: le ho girate tutte e tre, Meno, Air e Trawangan. Il tramonto si guarda dalla costa ovest. Le Gili sono a maggioranza musulmana: lontano dalla spiaggia ci si copre un po\'.',
       tratte: [{ da: 'Gili Trawangan', a: 'Gili Air', km: 5, minuti: 20, mezzo: 'barca pubblica tra le isole (linea d\'aria)' }],
       luoghi: [
         { nome: 'Gili Meno', indirizzo: 'Gili Indah, Pemenang, Lombok Utara', gps: [-8.35056, 116.05696], fonti: ['osm'] },

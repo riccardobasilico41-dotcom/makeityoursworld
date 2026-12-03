@@ -64,6 +64,12 @@ export function proxy(request: NextRequest) {
     url.pathname = localizza(`/viaggi/${VECCHI_SLUG_VIAGGI[vecchio]}`, lingua)
     return NextResponse.redirect(url, 308)
   }
+  // stessa cosa per la pagina di stampa della guida (/guide/<slug>/stampa), che usa lo slug del viaggio
+  const vecchiaGuida = percorso.match(/^\/guide\/([^/]+)\/stampa$/)?.[1]
+  if (vecchiaGuida && VECCHI_SLUG_VIAGGI[vecchiaGuida]) {
+    url.pathname = localizza(`/guide/${VECCHI_SLUG_VIAGGI[vecchiaGuida]}/stampa`, lingua)
+    return NextResponse.redirect(url, 308)
+  }
   // scheda di destinazione o esperienza sconosciuta: a un indirizzo senza rotta, cioè alla 404 globale
   // (global-not-found.tsx, completa sul server e col selettore della lingua) invece che a notFound()
   url.pathname = schedaInesistente(percorso) ? `/${lingua}/${NON_TROVATA}` : `/${lingua}${percorso === '/' ? '' : percorso}`

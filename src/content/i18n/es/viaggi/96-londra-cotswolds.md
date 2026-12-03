@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-*Mi recuerdo: Londres también es mi casa. Hice la universidad en Surrey y viví allí un año, trabajando en el centro.*
+*Mi recuerdo: Londres también es mi casa. Hice el máster en la Kingston University, en Kingston upon Thames, y después viví cerca de un año en Londres, trabajando en el centro. Kingston está justo ahí, junto al Támesis al suroeste de la ciudad: es el primer día del [viaje al sur de Londres, entre Kingston, Richmond Park, Brighton y las Seven Sisters](/viaggi/brighton-seven-sisters).*
 
 Los cuatro primeros días son en **Londres**, sin coche: metro, autobús y muchas horas a pie junto al Támesis. Luego se coge el tren en Paddington y se baja en **Oxford**, la ciudad de los colleges. Allí se recoge el coche y se entra en los **Cotswolds**, las colinas de los pueblos de piedra color miel. El último tramo lleva a **Bath**, con las termas romanas, desde donde el tren vuelve a Londres.
 
@@ -107,7 +107,7 @@ Después se sube al **Circus** y al **Royal Crescent**, los edificios georgianos
 - **Quien conduce no bebe.** Ni siquiera una pinta en el pub del pueblo.
 
 ## Chiusura personale
-Para mí Londres sigue siendo casa: estudié en la universidad en Surrey y viví allí un año, trabajando en el centro. En los Cotswolds, conducir por la izquierda para mí está bien, pero hay que entrenarse un poco, y en el campo, de vez en cuando, las carreteras son estrechas.
+Para mí Londres sigue siendo casa: hice el máster en la Kingston University, en Kingston upon Thames, y después viví cerca de un año en la ciudad, trabajando en el centro. En los Cotswolds, conducir por la izquierda para mí está bien, pero hay que entrenarse un poco, y en el campo, de vez en cuando, las carreteras son estrechas.
 
 ## Tag
 `#inghilterra` `#londra` `#cotswolds` `#oxford` `#bath` `#bibury` `#borghi` `#musei` `#treno` `#campagnainglese` `#regnounito`

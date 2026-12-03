@@ -1,10 +1,9 @@
 # Islanda in tenda: 9 giorni sull'isola del ghiaccio e del fuoco (Ring Road)
 
-**Stato bozza:** 🟡 in lavorazione (percorso Giorno 1-9 ricostruito con fasce orarie
-indicative e logistica di dettaglio; apertura e chiusura scritte dai ricordi dell'autore; da confermare campeggi/ristoranti dei
-Giorni 3-8)
-**Periodo del viaggio:** fine luglio 2024
-**Durata:** 9 giorni, 8 notti (6 in tenda, 2 in hotel)
+**Stato bozza:** 🟡 in lavorazione (percorso Giorno 1-9 con fasce orarie
+indicative e logistica di dettaglio; apertura e chiusura scritte dai ricordi dell'autore; campeggi confermati)
+**Periodo del viaggio:** fine luglio-inizio agosto 2023
+**Durata:** 9 giorni, 8 notti (6 in tenda, 2 in hotel a Keflavík)
 **Compagni di viaggio:** con amici, auto a noleggio condivisa, cassa comune per i pasti durante il percorso
 **Categoria:** Europa · Islanda · on the road · campeggio · Ring Road
 
@@ -44,7 +43,7 @@ Siamo atterrati a Keflavík nel tardo pomeriggio, e la prima Islanda è stata qu
 
 Abbiamo cenato da **Kaffi Duus**, pesce misto per circa 30 €. Qui ho assaggiato il **filetto di balena**. È un piatto che fa discutere: in Islanda la caccia alla balena è ancora permessa ma molto contestata, e conviene farsi un'idea prima di ordinarlo. Ci si arriva ancora con il 55: cinque minuti a piedi fino alla fermata, dieci di bus, altri dieci a piedi da Hringbraut & Melteigur. Dopo abbiamo fatto un giro tra i locali di Keflavík e siamo rientrati, sempre in bus, con un occhio all'orologio: l'ultima corsa passa poco dopo le 23 e non va persa.
 
-È in questi primi giorni, sulla penisola di Reykjanes, che ho visto da vicino il **vulcano in eruzione**: la zona di Grindavík e Fagradalsfjall, a pochi minuti dall'aeroporto, entrata in attività più volte tra il 2023 e il 2024. Ci sono andato in autonomia, senza tour. È stata una delle esperienze più forti di tutto il viaggio, soprattutto durante la salita, quando abbiamo camminato affiancando le colate: si vedevano a debita distanza, con la lava che colava lentamente. Pietra incandescente: wow. Le eruzioni però vanno e vengono e l'area viene chiusa spesso: prima di partire controlla lo stato della zona su safetravel.is.
+È in questi primi giorni, sulla penisola di Reykjanes, che ho visto da vicino il **vulcano in eruzione**: era l'eruzione del **Litli-Hrútur**, nella zona del Fagradalsfjall, a pochi minuti dall'aeroporto, attiva dal 10 luglio al 5 agosto 2023. Ci sono andato in autonomia, senza tour. È stata una delle esperienze più forti di tutto il viaggio, soprattutto durante la salita, quando abbiamo camminato affiancando le colate: si vedevano a debita distanza, con la lava che colava lentamente. Pietra incandescente: wow. Le eruzioni però vanno e vengono e l'area viene chiusa spesso: prima di partire controlla lo stato della zona su safetravel.is.
 
 **In pratica:** bus 55 dall'aeroporto alla fermata Kellir circa 4 € (fino a Reykjavík circa 2.400 ISK), ultima corsa poco dopo le 23 · cena da Kaffi Duus circa 30 € · prima di andare verso l'eruzione controllare chiusure e qualità dell'aria su safetravel.is · a Reykjanes servono scarpe da trekking e giacca antivento anche d'estate.
 
@@ -64,11 +63,11 @@ La sveglia è arrivata più tardi del previsto, per colpa del relitto. La notte 
 
 Il pomeriggio siamo andati verso l'interno. Con un'ora e un quarto di guida si arriva al canyon di **Fjaðrárgljúfur**, profondo un centinaio di metri e lungo due chilometri, molto meno affollato degli altri luoghi della zona. Altri tre quarti d'ora e si entra a **Skaftafell**, nel parco del Vatnajökull, il più grande d'Europa, dove i sentieri portano anche alla cascata nera di Svartifoss.
 
-Da Skaftafell ho fatto il **trekking sul ghiacciaio Vatnajökull** con **[Troll Expeditions](https://troll.is/)**, con cui ho fatto un paio di escursioni: molto carino, con ramponi, piccozza e guida alpina: crepacci, ghiaccio blu e un silenzio assoluto. È una delle attività più intense del viaggio. Un'ora più a est c'è **Jökulsárlón**, la laguna dove il ghiacciaio stacca i suoi iceberg, che galleggiano quasi fino al mare. L'ho vista in **kayak**, pagaiando tra i blocchi di ghiaccio con le foche spesso a pochi metri: tutta un'altra cosa rispetto al belvedere affollato. Accanto c'è la **Diamond Beach**, dove il ghiaccio si arena sulla sabbia nera.
+Da Skaftafell ho fatto il **trekking sul ghiacciaio Vatnajökull** con **[Troll Expeditions](https://troll.is/)**, con cui ho fatto un paio di escursioni: molto carino, con ramponi, piccozza e guida alpina: crepacci, ghiaccio blu e un silenzio assoluto. È una delle attività più intense del viaggio. Un'ora più a est c'è **Jökulsárlón**, la laguna dove il ghiacciaio stacca i suoi iceberg, che galleggiano quasi fino al mare. L'ho vista in **kayak** con **[Ice Guide](https://www.iceguide.is/)**, pagaiando tra i blocchi di ghiaccio con le foche spesso a pochi metri: tutta un'altra cosa rispetto al belvedere affollato. Accanto c'è la **Diamond Beach**, dove il ghiaccio si arena sulla sabbia nera.
 
-L'ultima ora di guida porta a **Höfn**, dove siamo arrivati a sera inoltrata. Si dorme in campeggio, al Vestrahorn ai piedi della montagna, a 18 minuti dal paese, o in quello comunale in centro. A cena c'è la zuppa di pesce della «capitale dell'aragosta islandese», oppure si cucina in tenda.
+L'ultima ora di guida porta a **Höfn**, dove siamo arrivati a sera inoltrata e abbiamo dormito in campeggio. In zona ce ne sono due: il Vestrahorn ai piedi della montagna, a 18 minuti dal paese, e quello comunale in centro. A cena c'è la zuppa di pesce della «capitale dell'aragosta islandese», oppure si cucina in tenda.
 
-**In pratica:** a Reynisfjara stare lontani dalla battigia, le onde anomale hanno fatto vittime · parcheggi a pagamento a Skaftafell e Jökulsárlón · trekking sul ghiacciaio e kayak solo con guida, da prenotare in anticipo per luglio e agosto · da Skaftafell a Höfn circa due ore di strada con la sosta alla laguna.
+**In pratica:** a Reynisfjara stare lontani dalla battigia, le onde anomale hanno fatto vittime · parcheggi a pagamento a Skaftafell e Jökulsárlón · trekking sul ghiacciaio e kayak solo con guida, da prenotare in anticipo per luglio e agosto; il kayak di Ice Guide dura circa un'ora e mezza, da maggio a settembre, con muta stagna fornita e dai 14 anni · da Skaftafell a Höfn circa due ore di strada con la sosta alla laguna.
 
 ### Giorno 4 — Viking Village, fiordi dell'Est ed Egilsstaðir
 Colazione in campeggio e due passi al **Viking Village**, il set cinematografico costruito nel 2010 accanto al Vestrahorn: un villaggio vichingo ricostruito, con i cavalli al pascolo intorno.
@@ -89,13 +88,15 @@ Quaranta minuti dopo c'è **Ásbyrgi**, il canyon a ferro di cavallo che la legg
 **In pratica:** a Stuðlagil il lato ovest ha la piattaforma panoramica vicino al parcheggio, il lato est richiede una camminata di qualche chilometro ma arriva sul fondo del canyon · Dettifoss lato ovest dalla Route 862 asfaltata · campeggio di Ásbyrgi aperto da metà maggio a fine ottobre · fare benzina quando capita, nel nord-est i distributori sono radi.
 
 ### Giorno 6 — Húsavík, whale watching e il lago Mývatn
-Con un'ora di strada siamo arrivati a **Húsavík**, che si fa chiamare capitale mondiale del whale watching. L'uscita classica dura tre ore e parte dal porto vecchio, su una delle barche tradizionali in quercia restaurate. Nella baia di Skjálfandi si cercano megattere e balenottere minori; con fortuna, orche o balenottere azzurre. Noi abbiamo visto balene e pulcinelle di mare da molto vicino, ma con un freddo porco, anche con le tute extra che ci avevano dato loro.
+Con un'ora di strada siamo arrivati a **Húsavík**, che si fa chiamare capitale mondiale del whale watching. Dal porto partono due tipi di uscita. Quella classica dura circa tre ore, su una delle barche tradizionali in quercia restaurate. Quella in **RIB**, il gommone veloce, dura di solito un paio d'ore e passa anche da **Lundey**, l'isola delle pulcinelle di mare. Nella baia di Skjálfandi si cercano megattere e balenottere minori; con fortuna, orche o balenottere azzurre.
+
+Noi avevamo fatto l'uscita in RIB, non quella con la barca più grande. Siamo andati a vedere l'isola dei puffin, piena di pulcinelle di mare, e abbiamo visto balene e pulcinelle da molto vicino. A un certo punto però faceva troppo freddo e abbiamo deciso di rientrare, anche se eravamo ben coperti e ci avevano dato altro materiale per coprirci. Il RIB costa di più, ma è più flessibile.
 
 Dopo un pranzo veloce, un'altra ora d'auto ci ha portati al **lago Mývatn**, una delle zone geotermiche più attive dell'isola. In poche ore si passa dalla grotta di **Grjótagjá**, con la sorgente calda di una scena di Game of Thrones (oggi non balneabile, la temperatura è imprevedibile), al cratere ad anello di **Hverfjall**, alle fumarole e al fango bollente di **Hverir**, dove l'odore di zolfo è fortissimo, fino ai labirinti di lava di **Dimmuborgir**, con la «chiesa» naturale di Kirkjan. L'ultima tappa è **Goðafoss**, la «cascata degli dei», legata alla cristianizzazione dell'Islanda nell'anno 1000.
 
 In serata, dopo tre quarti d'ora, siamo arrivati ad **Akureyri**. Abbiamo dormito al campeggio **Hamrar**, ai margini della foresta di Kjarnaskógur, e la spesa fatta in città è diventata un barbecue.
 
-**In pratica:** whale watching circa 3 ore, da prenotare il giorno prima in alta stagione, di solito con tuta antivento fornita a bordo · a Mývatn d'estate ci sono nuvole di moscerini: una retina per la testa aiuta · a Grjótagjá si guarda, non ci si bagna · da Goðafoss ad Akureyri circa tre quarti d'ora.
+**In pratica:** barca grande circa 3 ore, RIB circa 2 ore: il RIB costa di più ed è più flessibile, la barca grande ripara di più · fa freddo anche d'estate: strati caldi sotto la tuta che danno a bordo · le pulcinelle a Lundey si vedono da metà aprile a metà agosto circa · da prenotare il giorno prima in alta stagione · a Mývatn d'estate ci sono nuvole di moscerini: una retina per la testa aiuta · a Grjótagjá si guarda, non ci si bagna · da Goðafoss ad Akureyri circa tre quarti d'ora.
 
 ### Giorno 7 — Verso la penisola di Snæfellsnes
 È stato quasi tutto trasferimento: circa 390 km da Akureyri alla penisola di **Snæfellsnes**, cinque ore effettive via Route 1 e Borgarnes, sei o sette con le soste. Lungo la strada del nord-ovest si incontrano le **case di torba** con il tetto d'erba e, se c'è tempo, una piscina termale naturale poco battuta come **Guðrúnarlaug**, verso i Fiordi Occidentali: spogliatoio essenziale e ingresso gratuito.
@@ -104,24 +105,26 @@ Nel tardo pomeriggio è apparso il **Kirkjufell**, i 463 metri più fotografati 
 
 **In pratica:** Akureyri-Snæfellsnes circa 390 km, cinque ore di guida effettiva · Guðrúnarlaug a ingresso gratuito · al Kirkjufellsfoss il parcheggio è accanto alla cascata · campeggio di Grundarfjörður ai piedi del Kirkjufell · conviene fare la spesa ad Akureyri o a Borgarnes, lungo la strada i negozi sono pochi.
 
-### Giorno 8 — Relax termale e rientro a Reykjavík
-Abbiamo smontato la tenda per l'ultima volta, con calma. Lungo il rientro c'è spazio per un'ultima sosta calda nel West Iceland, nella zona di Deildartunguhver, la sorgente più potente d'Europa, e di Krauma. Poi due ore e mezza, 180 km via Borgarnes, fino a **Reykjavík**. **Deildartunguhver** si guarda gratis dalle passerelle, con il vapore che esce a getto continuo; accanto c'è **Krauma**, la spa con le vasche riempite con la stessa acqua, a pagamento. *Prima della riconsegna conviene fare il pieno e fotografare l'auto da ogni lato: le contestazioni sui danni sono il fastidio più comune.*
+### Giorno 8 — Relax termale e ultima notte a Keflavík
+Abbiamo smontato la tenda per l'ultima volta, con calma. Lungo il rientro c'è spazio per un'ultima sosta calda nel West Iceland, nella zona di Deildartunguhver, la sorgente più potente d'Europa, e di Krauma. Poi due ore e mezza, 180 km via Borgarnes, fino alla zona di **Reykjavík**, e altri tre quarti d'ora fino a **Keflavík**. **Deildartunguhver** si guarda gratis dalle passerelle, con il vapore che esce a getto continuo; accanto c'è **Krauma**, la spa con le vasche riempite con la stessa acqua, a pagamento. *Prima della riconsegna conviene fare il pieno e fotografare l'auto da ogni lato: le contestazioni sui danni sono il fastidio più comune.*
 
-Nel tardo pomeriggio abbiamo riconsegnato auto e tenda e siamo entrati in hotel: dopo sei notti in tenda, un letto vero. Il resto della giornata è libero in centro: il mercatino dell'usato di **Kolaportið** se è sabato o domenica, le vie colorate, la chiesa di Hallgrímskirkja. La sera, l'ultima cena in centro per chiudere il viaggio. Chi ha ancora energie sale sulla torre della Hallgrímskirkja, con un biglietto a parte, per la vista sui tetti colorati, oppure fa un bagno in una piscina comunale, dove vanno gli islandesi: costa molto meno delle lagune termali.
+Nel tardo pomeriggio abbiamo riconsegnato auto e tenda. L'ultima notte l'abbiamo passata in hotel a **Keflavík**, vicino all'aeroporto: dopo sei notti in tenda, un letto vero. Per cena siamo tornati da **Kaffi Duus**, sul porto.
 
-**In pratica:** Deildartunguhver gratuita, Krauma a pagamento con prenotazione consigliata · dalla zona termale a Reykjavík circa due ore e mezza · Kolaportið aperto solo il sabato e la domenica · il centro di Reykjavík si gira tutto a piedi.
+Chi ha qualche ora in più può fermarsi in centro a Reykjavík lungo la strada: il mercatino dell'usato di **Kolaportið** se è sabato o domenica, le vie colorate, la chiesa di Hallgrímskirkja. Sulla torre si sale con un biglietto a parte, per la vista sui tetti colorati. Oppure c'è una piscina comunale, dove vanno gli islandesi: costa molto meno delle lagune termali.
+
+**In pratica:** Deildartunguhver gratuita, Krauma a pagamento con prenotazione consigliata · dalla zona termale a Reykjavík circa due ore e mezza, poi circa 45 minuti fino a Keflavík · Kolaportið aperto solo il sabato e la domenica · dormire a Keflavík l'ultima notte accorcia la mattina della partenza.
 
 ### Giorno 9 — Rientro
-Check-out e trasferimento a **Keflavík**, a circa 45 minuti da Reykjavík, in base all'orario del volo. Senza auto il modo più semplice è il **Flybus**, la navetta che parte dal terminal BSÍ in centro, con raccolta in alcuni hotel su prenotazione. In aeroporto conviene arrivare almeno due ore prima: d'estate i controlli di sicurezza di Keflavík hanno code lunghe e i banchi del check-in aprono a ondate.
+Check-out e trasferimento all'aeroporto, a pochi minuti dagli hotel di Keflavík, in base all'orario del volo. Senza auto c'è il bus **55**, oppure un taxi. Chi invece dorme a Reykjavík l'ultima notte ha il **Flybus**, la navetta che parte dal terminal BSÍ in centro, in circa 45 minuti. In aeroporto conviene arrivare almeno due ore prima: d'estate i controlli di sicurezza di Keflavík hanno code lunghe e i banchi del check-in aprono a ondate.
 
 Chi ha un volo nel pomeriggio può usare la mattina per un ultimo bagno caldo: la **Blue Lagoon** è a una ventina di minuti dall'aeroporto, si entra solo con prenotazione online e c'è un deposito per i bagagli, quindi ci si può andare direttamente con lo zaino. L'area però è vicina alle eruzioni di Reykjanes e a volte viene chiusa. Per chi ha fatto acquisti importanti, in aeroporto c'è lo sportello per il rimborso dell'IVA. *Tenere la ricevuta e il prodotto a portata di mano, perché possono chiedere di vederlo.*
 
-**In pratica:** Flybus da BSÍ circa 45 minuti, biglietto online · in aeroporto almeno due ore prima, di più in luglio e agosto · Blue Lagoon solo su prenotazione, controllare su safetravel.is che l'area sia aperta · rimborso IVA allo sportello in aeroporto.
+**In pratica:** da Keflavík all'aeroporto pochi minuti; da Reykjavík Flybus da BSÍ circa 45 minuti, biglietto online · in aeroporto almeno due ore prima, di più in luglio e agosto · Blue Lagoon solo su prenotazione, controllare su safetravel.is che l'area sia aperta · rimborso IVA allo sportello in aeroporto.
 
 ## Cosa vedere / cosa fare
-- **Vulcano in eruzione sulla penisola di Reykjanes:** visto da vicino durante il viaggio, una delle esperienze più forti di tutta l'Islanda.
+- **Vulcano in eruzione sulla penisola di Reykjanes:** l'eruzione del Litli-Hrútur, vista da vicino nell'estate 2023, una delle esperienze più forti di tutta l'Islanda.
 - **Trekking sul ghiacciaio Vatnajökull** da Skaftafell, con ramponi e guida: crepacci e ghiaccio blu a pochi passi.
-- **Kayak tra gli iceberg a Jökulsárlón:** si vive la laguna glaciale molto più da dentro che dal solo punto panoramico.
+- **Kayak tra gli iceberg a Jökulsárlón** (con Ice Guide): si vive la laguna glaciale molto più da dentro che dal solo punto panoramico.
 - **Geysir e Gullfoss:** il classico Golden Circle, da non saltare.
 - **Seljalandsfoss** (si passa dietro) e **Skógafoss**: le cascate più fotogeniche
   del sud.
@@ -143,7 +146,7 @@ Chi ha un volo nel pomeriggio può usare la mattina per un ultimo bagno caldo: l
 - **Vök Baths:** piscina termale galleggiante vicino a Egilsstaðir, ottima pausa
   a metà viaggio.
 - **Whale watching a Húsavík:** la "capitale mondiale" dell'avvistamento delle
-  balene, tour classico di 3 ore in barca.
+  balene: barca grande per circa 3 ore, oppure RIB, più caro e più flessibile, con il passaggio a Lundey per le pulcinelle.
 
 ## Dove abbiamo dormito
 - **Keflavík — Konvin Hotel (Giorno 1).** Uno degli hotel più grandi della zona
@@ -171,7 +174,7 @@ Chi ha un volo nel pomeriggio può usare la mattina per un ultimo bagno caldo: l
   - Fascia media: **Hotel Kría**, design nordico sulla via principale del paese.
   - Più curate: **Hótel Vík í Mýrdal**.
 
-- **Höfn — campeggio Vestrahorn o campeggio comunale (Giorno 3).** Il campeggio Vestrahorn (~2.800 ISK a persona/notte)
+- **Höfn — campeggio (Giorno 3).** In zona ce ne sono due. Il campeggio Vestrahorn (~2.800 ISK a persona/notte)
   include l'ingresso al Viking Village e la vista su Stokksnes, ma alcune
   recensioni segnalano solo due docce, disponibili in orari limitati; il
   campeggio comunale su Hafnarbraut (~1.800 ISK) è più centrale, vicino alla
@@ -217,17 +220,16 @@ Chi ha un volo nel pomeriggio può usare la mattina per un ultimo bagno caldo: l
   nella stessa cittadina mancano vere alternative economiche o di lusso. Per avere più
   scelta conviene guardare verso **Stykkishólmur**, a circa 25 minuti d'auto.
 
-- **Reykjavík — hotel, ultima notte (Giorno 8).**
-  #### Alternative a Reykjavík
+- **Keflavík — hotel, ultima notte (Giorno 8).** Vicino all'aeroporto, comodo per il volo del giorno dopo.
+  #### Alternative a Reykjavík (per chi preferisce l'ultima sera in città)
   - Economiche: **KEX Hostel**, **Loft HI Eco Hostel**.
   - Fascia media: hotel in zona Þingholt, **Hlemmur Square**.
   - Più curate: **The Reykjavik EDITION**, **Canopy by Hilton Reykjavík**.
 
 ## Dove abbiamo mangiato
-- Keflavík: Kaffi Duus (pesce misto, ~30 €)
+- Keflavík: Kaffi Duus (pesce misto, ~30 €), la prima sera e di nuovo l'ultima
 - Reynisfjara: baracchino hot dog/zuppa in spiaggia
-- Giorni 4-8: quasi sempre cucina da campeggio, con la cassa comune
-- Reykjavík: ultima cena in centro prima del rientro
+- Giorni 4-7: quasi sempre cucina da campeggio, con la cassa comune
 
 ## Consigli pratici / cosa mettere in valigia
 - **Zaino, non trolley**: 50/60 litri, da imbarcare (non in cabina, soprattutto
@@ -272,40 +274,35 @@ Fonti caricate:
    ma **a piedi, a mezzanotte**, dopo cena del Giorno 2 — grazie al sole di
    mezzanotte ancora presente a fine luglio. Spostato nel file di conseguenza.
 5. **Traccia di riferimento con orari** — i Giorni 3 (pomeriggio) → 9 sono stati
-   ricostruiti con lo stesso livello di dettaglio dei Giorni 1-3, incrociando
-   l'ordine dei luoghi del vademecum con un itinerario di riferimento dello
-   stesso percorso (Ring Road in tenda, 9 giorni da Keflavík a Keflavík), tempi
-   di guida reali tra le tappe (fonti stradali/turistiche islandesi) e i
-   campeggi realmente presenti in ogni zona (Vestrahorn/Höfn, Camp Egilsstaðir,
-   Ásbyrgi, Hamrar/Akureyri, Grundarfjörður/Kirkjufell). Gli orari sono stime
-   plausibili basate su tempi di percorrenza reali, non il vostro diario
-   originale: **da confermare o correggere con foto, ricevute o ricordi
-   personali**, specialmente su quale campeggio a Höfn, i ristoranti dei Giorni
-   4-8 e l'ultima cena a Reykjavík.
-
-6. **Correzione anno (confermata dall'autore)**: il viaggio non è del 2023 come
-   nei documenti originali, ma del **2024** — coerente con l'eruzione vista sulla
-   penisola di Reykjanes, che in quella zona è avvenuta più volte tra fine 2023 e
-   il 2024. File e slug rinominati di conseguenza (da islanda-2023 a islanda-2024).
+   scritti con lo stesso livello di dettaglio dei Giorni 1-3, incrociando
+   l'ordine dei luoghi del vademecum con tempi di guida reali tra le tappe.
+   I campeggi sono confermati dall'autore (dicembre 2026): Skógafoss (Giorno 2),
+   Höfn (Giorno 3, senza precisare quale dei due), Camp Egilsstaðir con i Vök Baths
+   (Giorno 4), Ásbyrgi (Giorno 5), Hamrar ad Akureyri (Giorno 6), Grundarfjörður
+   (Giorno 7). Gli orari restano indicativi.
+6. **Anno (confermato dall'autore, dicembre 2026)**: fine luglio-inizio agosto 2023,
+   come nei documenti originali. L'eruzione vista è quella del Litli-Hrútur
+   (10 luglio-5 agosto 2023). Slug tornato a islanda-2023, con redirect permanenti
+   dal vecchio islanda-2024.
 7. **Attività aggiunte su conferma dell'autore, non presenti nei documenti
-   originali**: trekking guidato sul ghiacciaio Vatnajökull da Skaftafell, kayak
-   tra gli iceberg a Jökulsárlón (entrambe inserite nel Giorno 3, dove la
-   logistica di zona le rende plausibili) e l'eruzione vista da vicino sulla
-   penisola di Reykjanes (inserita come nota nel Giorno 1, il più vicino
-   geograficamente, ma il giorno/momento esatto resta da confermare).
+   originali**: trekking guidato sul ghiacciaio Vatnajökull da Skaftafell (Troll
+   Expeditions), kayak tra gli iceberg a Jökulsárlón con Ice Guide (entrambi nel
+   Giorno 3) e l'eruzione vista da vicino sulla penisola di Reykjanes (nel Giorno 1;
+   il parcheggio di partenza non è ricordato).
 
 **Cosa manca ancora per chiudere la bozza:**
-- Le date esatte del viaggio (estate 2024, mese/giorni precisi da confermare).
-- Giorno e logistica esatti dell'escursione al vulcano (operatore, durata, se
-  fatta con tour organizzato o in autonomia).
-- Operatore/durata esatti del trekking sul ghiacciaio e del kayak a Jökulsárlón.
-- Conferma dei campeggi/ristoranti nei punti segnalati "da confermare".
+- I giorni esatti del viaggio (fine luglio-inizio agosto 2023).
+- Giorno esatto dell'escursione al vulcano e parcheggio di partenza (non ricordato).
+- Durata e prezzi di trekking e kayak; operatore del whale watching (non ricordato).
+- Quale dei due campeggi di Höfn; nome dell'hotel dell'ultima notte a Keflavík.
 
-**Note di redazione (revisione 22/10/2026):** itinerario riscritto in prosa (VOCE-EDITORIALE.md). Tolte dal testo pubblico e da confermare: giorno esatto dell'eruzione; operatori e durata di trekking e kayak; quale campeggio a Höfn; nome dell'hotel e del ristorante dell'ultima sera a Reykjavík; locali dei Giorni 4-8. I Giorni 4-9 restano ricostruiti su logistica reale: sostituire con i ricordi veri quando possibile.
+**Note di redazione (revisione 22/10/2026):** itinerario riscritto in prosa (VOCE-EDITORIALE.md).
 
-**Note di redazione (22/10/2026):** riscritto dal Quaderno dei ricordi; periodo corretto in fine luglio 2024 (prima «inizio luglio»: vince la conferma); vulcano fatto in autonomia, aggiunto avviso di controllare la chiusura dell'area; trekking sul ghiacciaio con Troll Expeditions (operatore del kayak non ricordato); filetto di balena da Kaffi Duus con nota sulla caccia; apertura e chiusura dai ricordi (relitto alle due di notte, cascate dalla tenda, kayak tra iceberg e foche; batteria scarica, cibo caro). Campeggi/ristoranti e Giorni 4-9: «non ricordo», lasciati com'erano.
+**Note di redazione (22/10/2026):** riscritto dal Quaderno dei ricordi; vulcano fatto in autonomia, aggiunto avviso di controllare la chiusura dell'area; trekking sul ghiacciaio con Troll Expeditions; filetto di balena da Kaffi Duus con nota sulla caccia; apertura e chiusura dai ricordi (relitto alle due di notte, cascate dalla tenda, kayak tra iceberg e foche; batteria scarica, cibo caro).
 
-**Note di redazione (10/11/2026):** aggiunti i ricordi dell'autore: salita al vulcano accanto alle colate (Giorno 1), prima notte in tenda la più bella col risveglio accanto alla cascata (Giorno 3), balene e pulcinelle a Húsavík con freddo nonostante le tute (Giorno 6), notti fredde e sacco a pelo (Consigli), carro attrezzi pagato caro senza assistenza stradale, luogo incerto «credo vicino alle balene» (Chiusura). Da verificare: il Giorno 2 indica come primo campeggio Vík, ma l'autore ricorda il risveglio «di fianco alla cascata».
+**Note di redazione (10/11/2026):** aggiunti i ricordi dell'autore: salita al vulcano accanto alle colate (Giorno 1), prima notte in tenda la più bella col risveglio accanto alla cascata (Giorno 3), balene e pulcinelle a Húsavík con freddo nonostante le tute (Giorno 6), notti fredde e sacco a pelo (Consigli), carro attrezzi pagato caro senza assistenza stradale, luogo incerto «credo vicino alle balene» (Chiusura).
+
+**Note di redazione (03/12/2026):** risposte dell'autore. Anno 2023 (fine luglio-inizio agosto), eruzione del Litli-Hrútur. Kayak con Ice Guide. Uscita in RIB da Húsavík con l'isola dei puffin (Lundey), rientro anticipato per il freddo; operatore del whale watching non ricordato. Prima notte in tenda a Skógafoss; campeggi dei Giorni 3-7 confermati. Ultima notte in hotel a Keflavík, non a Reykjavík, con cena da Kaffi Duus.
 
 ## Foto/media
 - [ ] foto al vulcano in eruzione

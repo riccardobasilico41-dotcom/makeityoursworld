@@ -33,7 +33,7 @@ export const esperienzeSvezia: Esperienza[] = [
     localita: 'Abisko, national park',
     cosE:
       "An excursion on the frozen surface of one of the lakes of Abisko National Park. Local operators offer two formats: guided, in which you are pulled in a sled hitched to the guide's snowmobile (about 2 hours), or \"self-drive\", in which you drive your own snowmobile following the guide at the head of the group (longer routes, up to half a day).",
-    percheFarla: "It is the most adrenaline-filled activity of the stay in Abisko, and you cross the Arctic landscape in a different way from the slow pace of husky sledding.",
+    percheFarla: "It was the most adrenaline-filled activity of our stay in Abisko: you cross the Arctic landscape in a different way from the slow pace of husky sledding.",
     durata: 'from the 2 hours of the guided "pulled sled" version up to half a day for the longer self-drive tours',
     periodo: 'winter, when the lake is completely frozen, roughly December-April',
     costo:
@@ -42,7 +42,7 @@ export const esperienzeSvezia: Esperienza[] = [
     cosaPortare: "The operator usually provides the thermal suit and helmet, but it is best to ask when booking; your own heavy gloves are always needed.",
     perChiEAdatta: "The guided version (pulled sled) requires no experience; for self-drive you need a driving license and a bit of attention, but you don't need to have driven a snowmobile before.",
     miaEsperienza:
-      "The most adrenaline-filled day in Abisko: speed on the ice and a surreal silence every time we stopped to look at the view.",
+      "The most adrenaline-filled day in Abisko: speed on the ice and a surreal silence every time we stopped to look at the view. That evening the aurora showed up, though not for long.",
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['lapponia-svedese-abisko'],
@@ -57,7 +57,7 @@ export const esperienzeSvezia: Esperienza[] = [
     localita: 'Abisko, national park',
     cosE:
       "An evening excursion on a sled pulled by huskies around Abisko, organized for the hours when the aurora is most likely. As with the snowmobile, there are \"passenger\" tours (a musher takes you) and \"self-drive\" tours in which you drive the sled yourself, often in pairs, swapping roles halfway.",
-    percheFarla: "It was the best evening of the trip: the movement of the sled, the dogs' breath in the freezing air and the sky that, in the right conditions, lights up overhead.",
+    percheFarla: "The movement of the sled, the dogs' breath in the freezing air and the sky that, in the right conditions, lights up overhead. We didn't do it on this trip: in Abisko we chose the snowmobile.",
     durata: 'a basic excursion lasts about 1-2 hours of actual driving; with pickup and drop-off in the village the evening takes 3-4 hours',
     periodo: 'winter season, roughly from December to April',
     costo:
@@ -65,11 +65,9 @@ export const esperienzeSvezia: Esperienza[] = [
     comePrenotare: "Guided tour, with pickup directly at the STF Abisko Turiststation; it is best to be there about 45 minutes before departure. Around New Year, when demand is highest, it is better to book a little in advance.",
     cosaPortare: "Heavy layers, gloves and glove liners: in the \"passenger\" version you stay motionless on the sled for much of the time, and you feel the cold more than in self-drive, where you move around.",
     perChiEAdatta: "The musher version is fine for anyone, with no physical difficulty; self-drive requires a bit of balance but no experience.",
-    miaEsperienza:
-      "Before departure there was silence, broken only by the dogs, restless and impatient to run. Then the ride in almost total darkness, and that evening the aurora showed up, though not for long.",
-    giudizio: 'imperdibile',
+    giudizio: 'da-verificare',
     alternative: [],
-    tripSlugs: ['lapponia-svedese-abisko'],
+    tripSlugs: [],
     imageAlt: 'Bare birch trees and a stretch of snow in Abisko National Park, with the mountains of Lapland on the horizon',
     immagine: '/images/svezia/husky-sledding-caccia-aurora.jpg',
   },

@@ -1,7 +1,7 @@
 # Florida en 10 días: de los Cayos a Orlando, on the road entre caimanes, playas y cohetes
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:**
+**Periodo del viaggio:** septiembre de 2024
 **Durata:** 10 días, 9 noches
 **Compagni di viaggio:** con amigos, coche de alquiler self-drive (Sixt)
 **Categoria:** Nord America · USA · Florida · on the road · road trip · mare
@@ -10,6 +10,8 @@
 
 ## Apertura personale
 El golpe de calor húmedo nada más bajar del avión en Miami fue el primer aperitivo de diez días pasados casi siempre en movimiento: casi 1.800 km al volante, entre el verde primordial de los Everglades, el turquesa de los Cayos, el kitsch dorado de Orlando y la cuenta atrás de la NASA en Cabo Cañaveral. Pero el momento que recuerdo con más claridad sigue siendo la primera vista del Seven Mile Bridge, suspendidos literalmente entre dos tonos de azul: mar a un lado y al otro, y la carretera que parece flotar en medio.
+
+Era septiembre de 2024 y veníamos de [Nueva York](/viaggi/new-york-itinerario): Florida llegó justo después, en el mismo viaje.
 
 ## Scheda pratica
 - **Cuándo ir:** clima cálido y húmedo todo el año, con veranos muy lluviosos; el tour puede cambiar en caso de mal tiempo (huracanes y tormentas tropicales en temporada).
@@ -76,6 +78,8 @@ En **Universal Studios** están Harry Potter Escape from Gringotts, Transformers
 
 Se cena dentro del parque, en el gran Hard Rock Café con forma de Coliseo o en la Willy Wonka's Chocolate Factory, o bien se vuelve hacia el hotel para el **Mango's Tropical Café**, con espectáculo y baile hasta tarde (menú a 39 $ más impuestos).
 
+*Mi recuerdo: nosotros elegimos Universal. Los parques son una pasada, pero caros y caóticos: merece la pena si te gustan los parques.*
+
 **En la práctica:** entradas de los parques online con antelación para la fecha elegida, los precios cambian según la temporada · en Universal, los Express Pass se pagan aparte y reducen mucho las colas · Hogwarts Express solo con la entrada de dos parques · en verano, tormentas casi todas las tardes: las atracciones al aire libre cierran hasta que pasan los rayos.
 
 ### Día 7 — Orlando y Kennedy Space Center
@@ -86,6 +90,8 @@ Las paradas principales: el **Rocket Garden**, diez minutos; el **Apollo/Saturn 
 De Cabo Cañaveral a Miami Beach son tres horas y cuarto, 200 millas por la Florida Turnpike, que tiene peaje electrónico: sin SunPass la factura llega por la foto de la matrícula y la empresa de alquiler la cobra con su propia comisión. Se puede comer en **Cocoa Beach**, a media hora del Space Center, y luego parar en **West Palm Beach**, con la lujosa Worth Avenue y el Norton Museum of Art (18 $, por reservar), en **Boca Raton** para el Morikami Japanese Garden (15 $, cerrado los lunes) o en **Fort Lauderdale** para ir de compras al Florida Swap Shop.
 
 En Miami se aparca: en la calle en Mid Beach cuesta 3 $ la hora a cualquier hora, en los aparcamientos cubiertos de la zona 2 $ la hora, gratis entre la madrugada y primera hora de la mañana (a menudo hace falta una app y se paga con tarjeta). La noche es tranquila o, para quien quiera, de nuevo entre Lincoln Rd y Ocean Dr.
+
+*Mi recuerdo: ese día no hubo ningún lanzamiento, pero fue precioso igualmente. Hicimos el simulador: es el Shuttle Launch Experience, dentro del edificio del Atlantis.*
 
 **En la práctica:** Orlando-Kennedy Space Center alrededor de una hora · entradas del Kennedy Space Center online, autobús al Apollo/Saturn V Center incluido · los días de lanzamiento cambian los accesos y el tráfico hacia Cabo Cañaveral: consultar el calendario en la web oficial · Cabo Cañaveral-Miami Beach unas 3 horas y cuarto.
 
@@ -127,12 +133,12 @@ Dormí en el Generator Miami, el hostel de diseño de la cadena Generator en Sou
 *Alternativas:* económico: Freehand Miami, Circa39 Hotel · gama media: The Plymouth South Beach, Kimpton Surfcomber Miami · lujo: The Betsy South Beach, The Confidante Miami Beach
 
 **Cayo Hueso y Marathon**
-Para esta etapa, algunas direcciones reales entre las que elegir.
+El nombre del alojamiento no lo recuerdo. Para esta etapa, algunas direcciones reales entre las que elegir.
 *Alternativas en Cayo Hueso:* económico: Key Lime Inn, Seashell Motel & Key West Hostel · gama media: La Concha Hotel & Spa, Old Town Manor · lujo: Casa Marina Key West (Curio Collection by Hilton), Southernmost Beach Resort
 *Alternativas en Marathon:* económico: Siesta Motel, Ocean Beach Club Marathon · gama media: Banana Bay Resort & Marina, Coral Lagoon Resort & Marina · lujo: Isla Bella Beach Resort & Spa, Tranquility Bay Beachfront Resort
 
-**Naples y Everglades**
-También aquí, algunas alternativas reales de la zona.
+**Naples (Día 4) — Hilton Naples**
+Dormí en el Hilton Naples, en el 5111 de Tamiami Trail North, en la carretera que llega de los Everglades. Algunas alternativas reales de la zona:
 *Alternativas:* económico: Naples Garden Inn, Extended Stay America Naples · gama media: Hampton Inn & Suites Naples South, AC Hotel by Marriott Naples 5th Avenue · lujo: The Ritz-Carlton Naples, Naples Grande Beach Resort
 
 **Orlando (Día 6-7) — villa privada de alquiler**

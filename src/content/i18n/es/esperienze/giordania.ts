@@ -60,7 +60,7 @@ export const esperienzeGiordania: Esperienza[] = [
     cosaPortare: 'botas de trekking, agua, sombrero',
     perChiEAdatta: 'quien tenga un mínimo de entrenamiento: la subida es empinada y larga',
     miaEsperienza:
-      'La vista del Monasterio, todavía más imponente que el Tesoro, compensa cada escalón. Un té con menta en el quiosco frente al monumento es la manera justa de cerrar antes de bajar.',
+      'En Petra subimos a pie durante al menos dos o tres horas, pero hasta arriba no llegamos. Quien apunte al Monasterio, que salga temprano y guarde las piernas para los últimos 800 escalones: frente al monumento hay un quiosco para tomar un té con menta antes de bajar.',
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['giordania-itinerario'],

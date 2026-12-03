@@ -19,7 +19,7 @@ Viaggi con almeno un mese: **13** su 83.
 | Slug | Periodo del viaggio (testo) | Mesi | Nota |
 | --- | --- | --- | --- |
 | lofoten-estate-2025 | 6-13 luglio 2025 | [7] luglio |  |
-| islanda-2024 | fine luglio 2024 | [7] luglio |  |
+| islanda-2023 | fine luglio-inizio agosto 2023 | [7] luglio |  |
 | giordania-itinerario | 27 dicembre - 3 gennaio | [12,1] dicembre, gennaio |  |
 | sri-lanka-2023 | 11-22 novembre 2023 | [11] novembre |  |
 | giappone-itinerario | 6-17 aprile | [4] aprile |  |

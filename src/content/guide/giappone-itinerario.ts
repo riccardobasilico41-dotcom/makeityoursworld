@@ -19,7 +19,7 @@ export const guidaGiappone: Guida = {
   autore: 'Rick',
   verificatoAl: 'ottobre 2026',
   intro: [
-    "Sono partito per il Giappone a inizio aprile, dodici giorni e undici notti, con un anello classico: Tokyo, Kamakura, il Fuji, Kyoto, Hiroshima e Miyajima, Himeji, Osaka, Nara e di nuovo Tokyo. A Tokyo i ciliegi erano già in calo, a Chureito ancora pieni. Per i grandi spostamenti ho usato il JR Pass, attivato il quarto giorno.",
+    "Sono partito per il Giappone dal 6 al 17 aprile 2024, dodici giorni e undici notti, con un anello classico: Tokyo, Kamakura, il Fuji, Kyoto, Hiroshima e Miyajima, Himeji, Osaka, Nara e di nuovo Tokyo. A Tokyo i ciliegi erano già in calo, a Chureito ancora pieni. Per i grandi spostamenti ho usato il JR Pass, attivato il quarto giorno.",
     "Sul sito c'è il racconto. Qui c'è quello che mi sarebbe servito in tasca: per ogni giorno i treni con tempi e chilometri, gli indirizzi, gli orari e i biglietti, le coordinate da aprire nel telefono, i numeri dei posti dove ho mangiato e dormito, più il lavoro da fare prima di partire.",
     "Prezzi, orari e regole li ho ricontrollati a ottobre 2026 sulle fonti ufficiali, elencate in fondo. In Giappone diversi biglietti sono aumentati rispetto a quanto avevo pagato io (il castello di Himeji, la crociera sul Dotonbori, la torre di Tsutenkaku): per le spese grosse guarda il sito ufficiale prima di comprare.",
   ],
@@ -198,7 +198,7 @@ export const guidaGiappone: Guida = {
       titolo: 'Monte Fuji e Pagoda Chureito',
       paginaSito: '/destinazioni/giappone/monte-fuji-chureito',
       racconto:
-        "Partito presto da Shinjuku con il Fuji Excursion, sono sceso a Shimoyoshida per la pagoda. I 398 gradini fino al belvedere valgono la sveglia: la pagoda rossa davanti, il Fuji dietro e i ciliegi ancora pieni, una settimana dopo Tokyo. Poi il giro del lago Kawaguchiko, la funivia del Tenjo e un bagno all'onsen dell'Hotel Mifujien con la montagna davanti. In serata di nuovo a Tokyo.",
+        "Partito presto da Shinjuku con il Fuji Excursion, sono sceso a Shimoyoshida per la pagoda. I 398 gradini fino al belvedere valgono la sveglia: la pagoda rossa davanti, il Fuji dietro e i ciliegi ancora pieni, una settimana dopo Tokyo. Il mio ricordo: il Fuji era scoperto e c'erano ancora i ciliegi in fiore. Poi il giro del lago Kawaguchiko, la funivia del Tenjo e un bagno all'onsen dell'Hotel Mifujien con la montagna davanti. In serata di nuovo a Tokyo.",
       tratte: [
         { da: 'Shinjuku', a: 'Kawaguchiko (fermata a Shimoyoshida per Chureito)', km: 104, minuti: 113, mezzo: 'Fuji Excursion, tutti posti riservati', nelMioViaggio: 'circa 2 ore' },
         { da: 'Kawaguchiko', a: 'Shinjuku', km: 104, minuti: 113, mezzo: 'Fuji Excursion' },
@@ -382,6 +382,12 @@ export const guidaGiappone: Guida = {
           avviso: "C'è anche una sede alla stazione, lato Hachijo: +81 75-662-0634.",
           fonti: ['musashi'],
         },
+        {
+          nome: 'Un tempura bar',
+          cosa: 'In uno dei giorni a Kyoto abbiamo mangiato anche in un tempura bar, di cui non ricordo il nome',
+          stato: 'usato',
+          fonti: [],
+        },
       ],
       dormire: 'Agora Kyoto Shijo.',
       costiNoti: ['Okochi Sanso: 1.000 yen con tè matcha e dolcetto'],
@@ -510,19 +516,19 @@ export const guidaGiappone: Guida = {
           fonti: ['koba'],
         },
       ],
-      dormire: "Toyoko Inn vicino alla stazione di Hiroshima. Ce ne sono tre: Shinkansen-guchi No.1 (+81 82-506-1045), No.2 (+81 82-569-1045) e Minami-guchi Migi (+81 82-502-1045). Controlla sulla prenotazione quale hai.",
+      dormire: "Toyoko Inn vicino alla stazione di Hiroshima. Ce ne sono tre: Shinkansen-guchi No.1 (+81 82-506-1045), No.2 (+81 82-569-1045) e Minami-guchi Migi (+81 82-502-1045). Controlla sulla prenotazione quale hai. Il mio ricordo: un hotel normale.",
       costiNoti: ['Museo della Pace: 200 yen; audioguida 500', 'Itsukushima: 300 yen', 'Tassa di visita di Miyajima: 100 yen'],
       nota: "Takkyubin Yamato da Kyoto: gli sportelli in città aprono alle 8:00, con spedizione entro le 10:00 c'è la consegna in giornata negli hotel con reception di Osaka (Chuo, Naniwa, Kita e altri quartieri). Altrimenti consegna il giorno dopo.",
     },
     {
       numero: 8,
-      titolo: 'Hiroshima, Himeji e Osaka',
+      titolo: 'Hiroshima, Himeji, Kobe e Osaka',
       paginaSito: '/destinazioni/giappone/osaka',
       racconto:
-        "Shinkansen Kodama presto per Himeji. In mattinata il castello con la guida e i giardini Koko-en. A pranzo il manzo di Kobe, nella versione pratica degli spiedini; le steakhouse teppanyaki chiedono più tempo e 70-80 euro per 150 grammi. Treno per Osaka senza prenotare, check-in, castello di Osaka, poi Dotonbori e la crociera sul canale. Cena da Torikizoku vicino a Namba.",
+        "Shinkansen Kodama presto per Himeji: noi siamo partiti da Hiroshima sul treno Hello Kitty, carino ma solo per foto e video, e secondo me non serviva salirci apposta. In mattinata il castello con la guida e i giardini Koko-en. Poi a pranzo a Kobe per il manzo, nella versione pratica degli spiedini; le steakhouse teppanyaki chiedono più tempo e 70-80 euro per 150 grammi. Treno per Osaka senza prenotare, check-in, castello di Osaka, poi Dotonbori e la crociera sul canale. Cena da Torikizoku vicino a Namba.",
       tratte: [
-        { da: 'Hiroshima', a: 'Himeji', km: 220, minuti: 101, mezzo: 'Shinkansen Kodama' },
-        { da: 'Himeji', a: 'Osaka', km: 88, minuti: 62, mezzo: 'JR Shinkaisoku (rapido speciale), diretto' },
+        { da: 'Hiroshima', a: 'Himeji', km: 220, minuti: 101, mezzo: 'Shinkansen Kodama', nelMioViaggio: 'sul treno Hello Kitty, ritirato nel 2026' },
+        { da: 'Himeji', a: 'Osaka', km: 88, minuti: 62, mezzo: 'JR Shinkaisoku (rapido speciale), diretto', nelMioViaggio: 'con sosta a Kobe per il pranzo' },
       ],
       luoghi: [
         {
@@ -584,7 +590,7 @@ export const guidaGiappone: Guida = {
         'Torikizoku a volontà: io 3.600 yen, oggi 4.100',
         'Himeji-Osaka in rapido speciale: 1.460 yen (coperto dal JR Pass)',
       ],
-      nota: "Il treno Hello Kitty che consigliavo non c'è più: JR West lo ha ritirato in primavera 2026. Fuku-tei, il locale di spiedini di Kobe dove ho pranzato, non l'ho ritrovato in nessuna fonte. Anche l'«Osaka Foodie Tour» con quel nome non esiste più online.",
+      nota: "Il treno Hello Kitty su cui abbiamo viaggiato non c'è più: JR West lo ha ritirato in primavera 2026. Fuku-tei, il locale di spiedini di Kobe dove ho pranzato, non l'ho ritrovato in nessuna fonte. Anche l'«Osaka Foodie Tour» con quel nome non esiste più online.",
     },
     {
       numero: 9,
@@ -788,7 +794,7 @@ export const guidaGiappone: Guida = {
       mangiare: [
         {
           nome: 'Gonpachi Nishi-Azabu',
-          cosa: "L'ultima cena, nel locale di Kill Bill",
+          cosa: "L'ultima cena, nel locale di Kill Bill. Il mio ricordo: cibo buono, prezzo alto, più un'esperienza che una cena per il cibo in sé",
           indirizzo: '1-13-11 Nishi-Azabu, Minato-ku',
           telefono: '+81 50-5443-1691',
           web: 'gonpachi.jp',
@@ -986,6 +992,15 @@ export const guidaGiappone: Guida = {
         { nome: 'JR West', cosa: 'Shinkansen Sanyo, traghetto per Miyajima, treni del Kansai. Richieste in inglese solo con modulo online', web: 'westjr.co.jp/global/en', stato: 'ufficiale', fonti: ['jrwest-contatti'] },
         { nome: 'Fujikyu Railway', cosa: 'Tratta Otsuki-Kawaguchiko e tariffe del Fuji Excursion', web: 'fujikyu-railway.jp', stato: 'ufficiale', fonti: ['fujikyu-tariffe', 'fujikyu-kaiyu'] },
         { nome: 'Yamato Transport, TA-Q-BIN', cosa: 'Spedizione dei bagagli tra hotel. Servizio clienti in inglese 8:00-21:00, tutti i giorni', telefono: '0120-67-9625 · +81 3-6834-7503', web: 'kuronekoyamato.co.jp/ytc/en', stato: 'ufficiale', fonti: ['yamato'] },
+      ],
+    },
+    {
+      gruppo: 'Sushi omakase a Tokyo: due consigli non provati',
+      nota: 'Non li ho provati: sono suggerimenti per un omakase senza i prezzi degli stellati. Nessuno dei due è nella Guida Michelin (controllato il 3/12/2026); tutti e due hanno centinaia di recensioni buone su Tabelog e si prenotano online da stranieri su TableCheck.',
+      notaFonti: ['michelin'],
+      voci: [
+        { nome: 'Manten Sushi Marunouchi', cosa: 'Omakase 8.800 yen, omakase speciale 13.200 yen. Carta per prenotare, pagamento in contanti al ristorante; cancellazione nel giorno stesso: il menu di una persona', indirizzo: 'Marunouchi Brick Square B1F, 2-6-1 Marunouchi, Chiyoda-ku', telefono: '+81 3-6269-9100', web: 'tablecheck.com/en/shops/manten-sushi-marunouchi', stato: 'non-provato', fonti: ['manten-tc', 'manten-tabelog'] },
+        { nome: 'Sushi Tokyo Ten, Shibuya', cosa: 'Cena: omakase 9.900 yen, full omakase 13.200 yen. Pranzo nei giorni feriali: omakase 5.500 yen. Solo pagamenti elettronici; cancellazione nel giorno stesso: menu intero', indirizzo: 'Shibuya Stream 3F, 3-21-3 Shibuya, Shibuya-ku', web: 'tablecheck.com/en/shops/sushitokyo-ten-shibuya', stato: 'non-provato', fonti: ['tokyoten-tc', 'tokyoten-tabelog'] },
       ],
     },
     {
@@ -1290,5 +1305,10 @@ export const guidaGiappone: Guida = {
     { id: 'tsukiji-calendario', titolo: 'Tsukiji Outer Market, calendario', url: 'https://www.tsukiji.or.jp/calendar/' },
     { id: 'sensoji', titolo: 'Senso-ji', url: 'https://www.senso-ji.jp/about/' },
     { id: 'gonpachi', titolo: 'Gonpachi Nishi-Azabu', url: 'https://gonpachi.jp/nishi-azabu/' },
+    { id: 'michelin', titolo: 'Guida Michelin, ricerca ristoranti (3/12/2026)', url: 'https://guide.michelin.com/en/restaurants' },
+    { id: 'manten-tc', titolo: 'TableCheck, Manten Sushi Marunouchi', url: 'https://www.tablecheck.com/en/shops/manten-sushi-marunouchi/reserve' },
+    { id: 'manten-tabelog', titolo: 'Tabelog, Manten Sushi Marunouchi', url: 'https://tabelog.com/en/tokyo/A1302/A130201/13096429/' },
+    { id: 'tokyoten-tc', titolo: 'TableCheck, Sushi Tokyo Ten Shibuya', url: 'https://www.tablecheck.com/en/shops/sushitokyo-ten-shibuya/reserve' },
+    { id: 'tokyoten-tabelog', titolo: 'Tabelog, Sushi Tokyo Ten Shibuya', url: 'https://tabelog.com/en/tokyo/A1303/A130301/13225919/' },
   ],
 }

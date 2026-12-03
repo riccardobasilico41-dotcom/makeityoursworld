@@ -10,7 +10,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "El Trollfjord en neumática es la experiencia estrella del viaje: hay que reservarlo con tiempo, y los guantes hacen falta incluso en julio.",
     editorialHookType: 'save-this',
   },
-  'islanda-2024': {
+  'islanda-2023': {
     seoTitle: "Islandia en tienda: la Ring Road en 9 días, etapa a etapa",
     seoDescription:
       "Nueve días en circuito con seis noches en tienda: la erupción de cerca, el glaciar con crampones y el kayak entre los icebergs de Jökulsárlón.",

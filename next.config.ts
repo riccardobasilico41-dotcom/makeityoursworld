@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import guidePdf from "./src/content/guide-pdf.json";
 import { siteConfig } from "./src/lib/site-config";
+import { VECCHI_SLUG_GUIDE_PDF } from "./src/lib/vecchi-slug";
 
 const nextConfig: NextConfig = {
   // Le guide PDF (public/guide-pdf/<slug>.pdf, in italiano) ripetono il testo della pagina del viaggio:
@@ -10,6 +11,14 @@ const nextConfig: NextConfig = {
     return Object.keys(guidePdf).map((slug) => ({
       source: `/guide-pdf/${slug}.pdf`,
       headers: [{ key: "Link", value: `<${siteConfig.url}/it/viaggi/${slug}>; rel="canonical"` }],
+    }));
+  },
+  // Guide PDF rinominate (public/guide-pdf/ è fuori dal proxy): 308 dal vecchio nome al nuovo.
+  async redirects() {
+    return Object.entries(VECCHI_SLUG_GUIDE_PDF).map(([vecchio, nuovo]) => ({
+      source: `/guide-pdf/${vecchio}.pdf`,
+      destination: `/guide-pdf/${nuovo}.pdf`,
+      permanent: true,
     }));
   },
   images: {

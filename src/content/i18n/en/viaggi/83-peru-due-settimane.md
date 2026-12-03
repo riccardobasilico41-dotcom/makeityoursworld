@@ -1,7 +1,7 @@
 # Peru in Two Weeks: Lima, Arequipa, Lake Titicaca, Cusco and Machu Picchu
 
 **Stato bozza:** 🟡 work in progress (two-week version of the long trip through Peru: routes, times, costs and warnings come from there and need to be rechecked before you go)
-**Periodo del viaggio:** three trips to Peru, in 2018, 2021 and 2024
+**Periodo del viaggio:** three trips to Peru, in 2018, 2021 and 2024; this Andean loop in 2018 and 2021, both times in August
 **Durata:** 14 days, 13 nights, plus 3-4 optional days for the Amazon or for Huaraz
 **Compagni di viaggio:** with friends, independently, with domestic flights, tourist buses, the train to Machu Picchu and organized tours in the Colca and on Titicaca
 **Categoria:** Sud America · Perù · Ande · alta quota · cultura inca · Machu Picchu · lago Titicaca
@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-The moment I carry with me from Peru is Machu Picchu at sunrise. Getting in among the first, with the citadel still almost empty, pays you back for the wake-up in the dark. I've been to Peru three times, and the complete loop I wrote up takes a month. Here I keep the Andean part, the one almost everyone does on a first trip: two weeks from Lima to Arequipa, the Colca, Titicaca, Cusco, the Sacred Valley and Machu Picchu.
+The moment I carry with me from Peru is Machu Picchu at sunrise. Getting in among the first, with the citadel still almost empty, pays you back for the wake-up in the dark. I've been to Peru three times, and the complete loop I wrote up takes a month. Here I keep the Andean part, the one almost everyone does on a first trip: two weeks from Lima to Arequipa, the Colca, Titicaca, Cusco, the Sacred Valley and Machu Picchu. I did this part twice, in 2018 and 2021, both times in August.
 
 Compared to the long trip, I reversed the direction. You start in the south and climb one step at a time: first Arequipa at 2,300 meters (about 7,500 ft), then the canyon, then Puno and finally Cusco. Machu Picchu comes at the end, when your body has gotten used to the altitude.
 
@@ -73,7 +73,7 @@ Take the afternoon slowly: a walk in the center, between the **Plaza de Armas** 
 ### Day 7 — Titicaca: the Uros and Taquile islands, night on Amantaní
 By boat from the port of Puno to the floating islands of the **Uros**, built of totora, the lake reed, about half an hour away. To be honest: it's a tourist show, an interesting half hour on how the island is built and little more. The ride on the totora boat is optional and paid separately, in cash. Then **Taquile**, UNESCO-listed for its weaving, with lunch and a view of the Bolivian side of the lake. *On the island you climb a long path on foot: at almost 4,000 metres take it slowly, stopping often.*
 
-In the afternoon you reach **Amantaní**, where we slept in a family's home. We had dinner with them and climbed to the temple of **Pachatata** for sunset. The climb is short but takes you above 4,000 metres, and you need a torch to come down in the dark. The island's families take turns hosting the tour travellers; a small useful gift for the house, such as fruit, rice or notebooks for the children, is always welcome. *At 3,800 metres with no heating the night is freezing: you need heavy clothes.*
+In the afternoon you reach **Amantaní**, where we slept in a family's home. We had dinner with them, whatever the family usually cooks for guests, and climbed to the temple of **Pachatata** for sunset. The climb is short but takes you above 4,000 metres, and you need a torch to come down in the dark. The island's families take turns hosting the tour travellers; a small useful gift for the house, such as fruit, rice or notebooks for the children, is always welcome. *At 3,800 metres with no heating the night is freezing: you need heavy clothes.*
 
 **In practice:** 2-day tour with boat, meals and family homestay about 65-120 dollars depending on the operator · island entry fees and totora boat in cash, ask whether included · torch, hat, sunscreen and warm layers.
 
@@ -108,7 +108,7 @@ Then the **Maras salt pans**, thousands of pools carved into the mountain and wo
 ### Day 12 — Ollantaytambo and the train to Aguas Calientes
 The morning for **Ollantaytambo**, the only Inca settlement still inhabited along its original layout, with the terraced fortress above the town. Go up early, before the groups from Cusco arrive, then wander the narrow streets of the center, where Inca water channels still run along the walls. The site is included in the Boleto Turístico. *The climb to the terraces is steep but short: from the top you see the whole valley and the route to Machu Picchu.*
 
-In the afternoon the train to **Aguas Calientes** (PeruRail or IncaRail): from here departures are more frequent and cheaper than from Cusco. The ride takes about an hour and a half along the Urubamba river, with the valley narrowing and the vegetation getting ever denser. I've reached Machu Picchu in three ways: on a five-day trek, by minibus to Hidroeléctrica and then on foot, and by train in economy class. Aguas Calientes is a place you pass through: early dinner and bed, because tomorrow you get up in the dark.
+In the afternoon the train to **Aguas Calientes** (PeruRail or IncaRail): from here departures are more frequent and cheaper than from Cusco. The ride takes about an hour and a half along the Urubamba river, with the valley narrowing and the vegetation getting ever denser. I've reached Machu Picchu in three ways: on a five-day trek, by minibus to Hidroeléctrica and then on foot, and by train in economy class. On the Andean loop I reached Aguas Calientes on foot from Hidroeléctrica; the train from Ollantaytambo is still the easiest way. Aguas Calientes is a place you pass through: early dinner and bed, because tomorrow you get up in the dark.
 
 **In practice:** Ollantaytambo-Aguas Calientes train about 1 hour 30, book weeks ahead in high season · luggage on the train limited to a small backpack, leave the rest at your hotel · buy Machu Picchu bus tickets in town the evening before.
 

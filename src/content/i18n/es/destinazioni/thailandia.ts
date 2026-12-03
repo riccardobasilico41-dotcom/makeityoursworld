@@ -33,7 +33,7 @@ export const destinazioniThailandia: Destinazione[] = [
     costi: "Gran Palacio 500 THB, Wat Pho 300, Wat Arun 200 (precios para extranjeros, 2026). Económico: unos 35-45 € al día con guesthouse, comida callejera y transporte público. Medio: 80-120 € con hotel en Sukhumvit o Silom, Grab y algún restaurante. Alto: más de 200 € con hotel junto al río, rooftops y cenas cuidadas.",
     erroriDaEvitare: ["Presentarse tarde en Jay Fai: no acepta reservas, hay que llegar pronto y apuntarse en la lista", "Ignorar el código de vestimenta de templos y rooftop bars (pantalones largos, hombros cubiertos)"],
     miaEsperienza:
-      "Bangkok se presta a volver a verla más veces. En cada visita he descubierto una zona distinta, desde la comida callejera de Chinatown hasta los rooftop bars de Sathorn, y la lista de cosas por hacer nunca se ha agotado.",
+      "Bangkok se presta a volver a verla más veces. En cada visita he descubierto una zona distinta, desde la comida callejera de Chinatown hasta los rooftop bars de Sathorn, y la lista de cosas por hacer nunca se ha agotado. Sobre los rooftops: el Lebua es el más famoso pero el más caro, un poco demasiado para mi gusto; a mí me gusta el del Le Méridien, el término medio justo; el Tichuca si quieres más vida nocturna y más ambiente, aunque no es una discoteca de verdad. Eso sí, todos son bonitos.",
     luoghi: [
       {
         nome: "Gran Palacio y Wat Phra Kaew",
@@ -783,7 +783,7 @@ export const destinazioniThailandia: Destinazione[] = [
       "Paquete de «2 días 1 noche» en el lago con crucero al atardecer",
     ],
     doveDormire:
-      "Smiley Bungalows (base en tierra) y una noche en un resort flotante básico en el lago Cheow Lan (sin cobertura telefónica garantizada, wifi solo a veces en recepción).",
+      "Smiley Bungalows, me parece (base en tierra), y una noche en un resort flotante básico en el lago Cheow Lan (sin cobertura telefónica garantizada, wifi solo a veces en recepción).",
     doveMangiare: "Bamboo Bistro Khao Sok.",
     comeArrivare: "Van desde Chumphon, con paradas en el camino: unas cuatro horas y media hasta el pueblo de Khao Sok, donde está casi todo el alojamiento. Los autobuses y minivanes entre Surat Thani, Phuket y Krabi dejan en el cruce de la carretera 401, a unos 1,8 km de la entrada del parque, desde donde se sigue a pie o con la recogida de las guesthouses. Desde el aeropuerto de Surat Thani un taxi cuesta unos 1.900 THB (50 €) hasta el pueblo y unos 1.600 THB (42 €) hasta el muelle de la presa de Ratchaprapha. El muelle del lago está a una hora en coche del pueblo: los paquetes de 2 días incluyen el traslado.",
     comeSpostarsi: "Barca en el lago.",
@@ -920,7 +920,7 @@ export const destinazioniThailandia: Destinazione[] = [
       { titolo: "3 días: selva y lago", tappe: ["Día 1: sendero de Wing Hin y Bang Hua Rat, safari nocturno","Día 2: mirador de la presa, barca por el lago, cueva del coral, crucero al atardecer y noche en un resort flotante","Día 3: amanecer en el lago, excursión a la cueva de Nam Talu, regreso al pueblo"] },
     ],
     zone: [
-      { nome: "Smiley Bungalows (base en tierra)", perChi: "Para quien quiere una base antes del lago", testo: "Bungalows baratos a la entrada del parque. Estuvimos antes de la noche en el lago.", fascia: "25-60 €" },
+      { nome: "Smiley Bungalows (base en tierra)", perChi: "Para quien quiere una base antes del lago", testo: "Bungalows baratos a la entrada del parque. Me parece que fue nuestra base antes de la noche en el lago.", fascia: "25-60 €" },
       { nome: "Resorts junto al río Sok", perChi: "Para quien quiere más comodidad en tierra", testo: "Lodges y resorts con piscina a lo largo del río, también en el pueblo, a pocos minutos a pie del inicio de los senderos.", fascia: "60-120 €" },
       { nome: "Resort flotante", perChi: "Para quien quiere la noche en el lago", testo: "Experiencia única y aislada, con servicios mínimos." },
     ],
@@ -995,7 +995,7 @@ export const destinazioniThailandia: Destinazione[] = [
       "Excursión de día completo a Bond Island y canoa hasta Tham Lot (hay una ficha de experiencia dedicada)",
       "Visita a la Monkey Cave y relax en las cascadas",
     ],
-    doveDormire: "No apunté el nombre del hotel.",
+    doveDormire: "Un hotel bonito cerca del mar en Ao Nang, cuyo nombre no recuerdo.",
     doveMangiare: "Last Fisherman, Sea Salt Krabi Restaurant, Reeve Beach Club Krabi.",
     usciteSerali: "Carlito's o Slinky (más discoteca).",
     comeArrivare: "Se vuela al aeropuerto de Krabi (KBV), con vuelos desde Bangkok (Suvarnabhumi y Don Mueang) de poco más de una hora; del aeropuerto a Ao Nang hay una media hora de carretera, en taxi, minivan compartida o con el traslado del hotel. Desde Khao Sok se llega con una hora de barca por el lago y dos de carretera. Desde Phuket hay minivans y ferris. A Railay no llegan carreteras: se toma la long-tail desde la playa de Ao Nang, un cuarto de hora de mar. Los ferris a Koh Phi Phi salen del muelle de Ao Nopparat Thara, con check-in media hora antes.",
@@ -1253,7 +1253,7 @@ export const destinazioniThailandia: Destinazione[] = [
       "Buceo con Blue View Divers",
       "Noche en el Reggae Bar, con combates amateur de Muay Thai",
     ],
-    doveDormire: "No apunté el nombre del hotel.",
+    doveDormire: "Un hotel bonito cerca del mar, cuyo nombre no recuerdo.",
     doveMangiare: "Dow Restaurant o ACQUA Restaurant.",
     usciteSerali: "Reggae Bar o Backpacker Bar.",
     comeArrivare: "Los ferris salen del muelle de Ao Nopparat Thara, cerca de Ao Nang (Krabi): unas dos horas y media de navegación hasta el Tonsai Pier, con check-in media hora antes. A la vuelta algunos operadores atracan en Klong Jirat en lugar de Ao Nopparat Thara, y el traslado cambia: hay que mirarlo en el billete. También hay ferris desde Phuket. Al llegar se paga una pequeña tasa en el muelle, en efectivo. En la isla no circulan coches: del muelle a los hoteles se va a pie o con los carritos de los porteadores.",
@@ -1756,7 +1756,7 @@ export const destinazioniThailandia: Destinazione[] = [
     costi: "No apunté los precios. Orientativos para 2026: parque de las Similan 500 THB para extranjeros adultos, a menudo no incluido en el precio del tour. Económico: unos 35-50 € al día con guesthouse en Phuket Town, comida callejera y songthaews. Medio: 90-140 € con hotel en Kata o Karon, scooter o Grab y una excursión en barco. Alto: más de 250 € con resort junto al mar y tours privados.",
     erroriDaEvitare: ["Organizar las Similan sin mirar el calendario: el parque cierra durante una parte del año"],
     miaEsperienza:
-      "La diferencia con Koh Phi Phi se nota enseguida: en las Similan no hay hoteles ni multitudes, solo agua cristalina y la mejor barrera de coral de la costa de Andamán. Si se busca mar, ganan ellas.",
+      "La diferencia con Koh Phi Phi se nota enseguida: en las Similan no hay hoteles ni multitudes, solo agua cristalina y la mejor barrera de coral de la costa de Andamán. Si se busca mar, ganan ellas. Nosotros salimos de Khao Lak; el operador no lo recuerdo.",
     luoghi: [
       {
         nome: "Islas Similan",
@@ -2801,8 +2801,8 @@ export const destinazioniThailandia: Destinazione[] = [
       'Vuelta por el valle en songthaew o con conductor',
       'El loop de Mae Hong Son, solo con vehículo y permiso adecuados',
     ],
-    doveDormire: 'No hemos estado, así que no tenemos hoteles que recomendar.',
-    doveMangiare: 'No hemos estado, así que no tenemos direcciones que recomendar.',
+    doveDormire: 'Dormí aquí dos noches, pero no recuerdo dónde. En el pueblo se elige entre guesthouses en el centro, cómodas para el mercado nocturno, y bungalós a las afueras, más tranquilos pero hace falta transporte.',
+    doveMangiare: 'No tengo direcciones que recomendar: el mercado nocturno de la calle principal es la forma más sencilla de comer en el pueblo.',
     comeArrivare: "En minivan desde Chiang Mai, por una carretera de montaña estrecha y llena de curvas: unos 130 km, de tres horas y media a cuatro con una sola parada a mitad de camino. Los minivans salen varias veces al día desde la estación Arcade de Chiang Mai o recogen en el hotel; el billete cuesta unos cientos de baht y conviene reservarlo el día antes. Quien llega a Chiang Mai en avión o en el tren nocturno desde Bangkok puede salir hacia Pai a la mañana siguiente. Quien se marea en coche, que tome algo antes y se siente delante.",
     comeSpostarsi: 'Songthaew, conductor o scooter, este último solo con permiso internacional, casco y seguro que cubra.',
     periodoMigliore: 'noviembre-febrero, estación fresca y seca',

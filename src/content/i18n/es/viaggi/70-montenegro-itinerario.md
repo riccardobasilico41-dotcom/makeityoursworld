@@ -87,7 +87,13 @@ El **cañón del Tara** tiene hasta 1.300 metros de profundidad, entre los más 
 
 Por la tarde bajamos hacia el sur por el **cañón de la Morača**, con parada en el monasterio de Morača, del siglo XIII, hasta **Podgorica** o de nuevo a la costa para la última noche, según el aeropuerto del vuelo de regreso.
 
-**En la práctica:** rafting en el tramo clásico aproximadamente 50-80 € por persona con comida, reservar con operadores serios y con chaleco y casco · tirolina sobre el puente 20-30 € · Žabljak-Podgorica aproximadamente 3 horas por la Morača.
+Todo en un día, sin embargo, es demasiado. El rafting sale de la zona de Šćepan Polje, a casi dos horas de carretera de Žabljak, y media jornada en el río no deja tiempo para bajar con calma por la Morača. Conviene elegir.
+
+- **En un solo día:** el puente sobre el Tara por la mañana, con la tirolina para quien quiera, y luego la bajada por el cañón de la Morača, con el monasterio, hasta Podgorica por la noche. Sin rafting. Son unos 110 km: dos horas del puente al monasterio y una del monasterio a Podgorica.
+- **En un solo día, con rafting:** rafting por la mañana y luego Podgorica pasando por Plužine y Nikšić, sin la Morača. Unos 140 km y al menos tres horas y media de carretera después del río: una jornada larga.
+- **Con un día más:** el primer día solo el puente y el rafting, durmiendo en Žabljak o en un campamento de rafting cerca de Šćepan Polje; el segundo la Morača, el monasterio y Podgorica. El viaje pasa a ser de 11 días.
+
+**En la práctica:** rafting en el tramo clásico aproximadamente 50-80 € por persona con comida, reservar con operadores serios y con chaleco y casco · tirolina sobre el puente 20-30 € · Žabljak-puente media hora · Žabljak-Šćepan Polje casi 2 horas · Žabljak-Podgorica aproximadamente 3 horas por la Morača · Šćepan Polje-Podgorica al menos 3 horas y media por Nikšić · tiempos sin paradas, en carreteras de montaña hace falta margen.
 
 ### Día 10 — Podgorica y salida
 El último día es de regreso. **Podgorica** es una capital joven y poco monumental, reconstruida después de la guerra: quien tiene unas horas ve la torre del reloj del barrio otomano de Stara Varoš, el puente sobre el río Ribnica y la catedral ortodoxa de la Resurrección, con los mosaicos dorados. Después devolvimos el coche en el aeropuerto. Quien vuela desde Tivat vuelve a la costa la noche anterior y pasa la última mañana en la bahía.

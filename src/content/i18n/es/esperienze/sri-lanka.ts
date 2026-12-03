@@ -83,7 +83,7 @@ export const esperienzeSriLanka: Esperienza[] = [
     cosaPortare: 'bañador, una muda seca, calzado de agua',
     perChiEAdatta: 'cualquiera, también principiantes',
     miaEsperienza:
-      'Un buen cambio de aires antes del esfuerzo del Adam\'s Peak, la noche siguiente. Saber que estás en el mismo río de El puente sobre el río Kwai le da a la jornada un toque de película.',
+      'Un buen cambio de aires antes del esfuerzo del Adam\'s Peak, la noche siguiente. Saber que estás en el mismo río de El puente sobre el río Kwai le da a la jornada un toque de película. El barranquismo me habría gustado hacerlo, pero no había tiempo.',
     giudizio: 'la-rifarei',
     alternative: ['Barranquismo y caminata por la jungla, a acordar con el operador'],
     tripSlugs: ['sri-lanka-2023'],
@@ -105,7 +105,7 @@ export const esperienzeSriLanka: Esperienza[] = [
     cosaPortare: 'sudadera gruesa (en la cima 3-6 °C con viento), linterna frontal, botas de senderismo',
     perChiEAdatta: 'quien tenga buena resistencia física: la subida es larga y empinada',
     miaEsperienza:
-      'Más que el templo de la cima cuenta el esfuerzo hecho junto a cientos de peregrinos locales, en fila india a paso de hormiga en el último tramo. En la cima el frío pica, pero sigue siendo una de las experiencias más intensas de todo el viaje.',
+      'Más que el templo de la cima cuenta el esfuerzo hecho junto a cientos de peregrinos locales, en fila india a paso de hormiga en el último tramo. En la cima el frío pica (al amanecer había sol, nubes y viento), pero sigue siendo una de las experiencias más intensas de todo el viaje.',
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['sri-lanka-2023'],
@@ -148,7 +148,7 @@ export const esperienzeSriLanka: Esperienza[] = [
     cosaPortare: 'cámara con zoom, gorra, agua, desayuno para llevar',
     perChiEAdatta: 'cualquiera',
     miaEsperienza:
-      'Madrugar muchísimo para el safari en Yala valió la pena por los muchos animales distintos, aunque ver un leopardo sigue siendo cuestión de suerte. Fue una bonita forma de cerrar la parte más "wild" del viaje antes de las playas del sur.',
+      'Madrugar muchísimo para el safari en Yala valió la pena por los muchos animales distintos, aunque ver un leopardo sigue siendo cuestión de suerte: nosotros no lo vimos, el jeep de al lado sí. Fue una bonita forma de cerrar la parte más "wild" del viaje antes de las playas del sur.',
     giudizio: 'la-rifarei',
     alternative: [],
     tripSlugs: ['sri-lanka-2023'],

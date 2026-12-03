@@ -11,7 +11,7 @@
 ## Apertura personale
 Este es el tramo de Indonesia que hice en la primera mitad del viaje largo, de Yogyakarta a las Gili. Aquí está condensado en dos semanas, que es el tiempo que tiene casi cualquiera que sale desde Europa.
 
-Si sigo volviendo a Indonesia, el mérito es de la gente, incluso antes que de los lugares: las sonrisas, como en Tailandia.
+En Indonesia he estado seis veces, y si sigo volviendo, el mérito es de la gente, incluso antes que de los lugares: las sonrisas, como en Tailandia.
 
 Java es la parte que menos parece vacaciones y la que deja el recuerdo más nítido. En el Ijen subimos a oscuras con la máscara antigás y a nuestro lado pasaban los mineros con las cestas de azufre a la espalda. En el Bromo el amanecer es espectacular, aunque lo compartes con cientos de jeeps. Las fotos aéreas de esta página las hice con el dron: el Bromo al amanecer, la puerta de Handara, los arrozales de Jatiluwih, los islotes de las Gili.
 
@@ -39,7 +39,7 @@ La base más cómoda es la zona de **Prawirotaman**: más tranquila que Maliobor
 **En la práctica:** vuelo Yakarta-Yogyakarta de aproximadamente 1 hora y 20 minutos, con muchas frecuencias al día · tren YIA-Tugu de unos 40 minutos, billete en la estación o con la app KAI Access · coche con conductor para Borobudur y Prambanan, a contratar en el hotel la noche anterior.
 
 ### Día 2 — Amanecer en Borobudur, atardecer en Prambanan
-Despertador de madrugada para el **amanecer en Borobudur**, el templo budista más grande del mundo. Es una de las pocas cosas que están a la altura de su fama. La entrada para subir a la estructura tiene aforo limitado y se agota con mucha antelación: hay que comprarla antes de salir de viaje. La subida se hace por turnos, con un guía local y un límite diario de unas 1.200 personas; se sube con las sandalias de fibra que entregan en la entrada. Desde Prawirotaman se llega en aproximadamente una hora y media en coche. *Horarios y modalidades cambian a menudo, también para la subida al amanecer: hay que comprobarlos en la web oficial al comprar. Quien no consiga plaza ve salir el sol desde la colina de Punthuk Setumbu, con el templo entre la bruma, y visita Borobudur justo después.*
+Despertador de madrugada para el **amanecer en Borobudur**, el templo budista más grande del mundo. Es una de las pocas cosas que están a la altura de su fama. La entrada para subir a la estructura tiene aforo limitado y se agota con mucha antelación: hay que comprarla antes de salir de viaje. La subida se hace por turnos, con un guía local y un límite diario de unas 1.200 personas; se sube con las sandalias de fibra que entregan en la entrada. Desde Prawirotaman se llega en aproximadamente una hora y media en coche. *Horarios y modalidades cambian a menudo, también para la subida al amanecer: hay que comprobarlos en la web oficial al comprar. Quien no consiga plaza ve salir el sol desde la colina de Punthuk Setumbu, con el templo entre la bruma, y visita Borobudur justo después.* *Mi recuerdo: yo subí a las terrazas.*
 
 A mediodía se vuelve hacia Yogyakarta para descansar en las horas de más calor. Por la tarde se va a **Prambanan**, el complejo hinduista más grande de Indonesia, a unos veinte kilómetros al este de la ciudad. Conviene llegar al menos hora y media antes del cierre, para recorrer los templos de Shiva, Vishnu y Brahma y luego pasar al cercano templo de **Sewu**, dentro del mismo parque. Al atardecer, las agujas de piedra se encienden con una luz dorada.
 
@@ -97,7 +97,7 @@ Quien quiera esfuerzo sube al **Gunung Batur** para el amanecer, saliendo de noc
 ### Día 10 — Sidemen y el valle del Gunung Agung
 Excursión a **Sidemen**, a los pies del Gunung Agung. Las terrazas son menos turísticas que las de Tegalalang y los autocares casi no llegan. Se camina entre los arrozales, se pasa por los pueblos donde se teje el **songket**, con hilos de oro y plata, y se hace una parada en un warung con vistas al volcán. El Gunung Agung, el volcán más alto y más sagrado de Bali, se ve mejor por la mañana, antes de que lo cubran las nubes.
 
-Desde Ubud son 1h15-1h30 de carretera. Con conductor, ida y vuelta cuestan aproximadamente 350.000 IDR (unos 18 €). A la vuelta se puede pedir al conductor una parada en **Tirta Gangga**, el jardín acuático del antiguo rey de Karangasem, o en **Klungkung**, con su pabellón de justicia de techos pintados. *Quien quiera caminar entre los arrozales de Sidemen hace bien en contratar a un guía del pueblo para un par de horas: los senderos no están señalizados y pasan por propiedades privadas.* Sidemen también es un lugar tranquilo para dormir una noche, si el programa lo permite.
+Desde Ubud son 1h15-1h30 de carretera. Con conductor, ida y vuelta cuestan aproximadamente 350.000 IDR (unos 18 €). A la vuelta se puede pedir al conductor una parada en **Tirta Gangga**, el jardín acuático del antiguo rey de Karangasem, o en **Klungkung**, con su pabellón de justicia de techos pintados. *Quien quiera caminar entre los arrozales de Sidemen hace bien en contratar a un guía del pueblo para un par de horas: los senderos no están señalizados y pasan por propiedades privadas.* Sidemen también es un lugar tranquilo para dormir una noche, si el programa lo permite. *Mi recuerdo: Sidemen también la hice.*
 
 **En la práctica:** conductor desde Ubud, unos 350.000 IDR ida y vuelta, más si se le tiene todo el día · Tirta Gangga y Klungkung con pequeñas entradas · en los templos hacen falta sarong y fajín, a menudo prestados en la entrada.
 
@@ -118,7 +118,7 @@ En las Gili no circulan coches ni motos: solo **cidomo**, los carros tirados por
 ### Día 13 — Gili: tortugas, bicicletas y atardecer
 El **snorkel con tortugas** se hace directamente desde la playa, sin barca ni guía. Es lo más sencillo y lo más bonito de las Gili. Las tortugas suelen estar sobre las praderas marinas cerca de la orilla, en el lado este de Trawangan y alrededor de Gili Meno; gafas y aletas se alquilan en todas partes por pocos euros. Las corrientes entre las islas son fuertes: conviene quedarse cerca de la costa y no intentar cruzar a nado.
 
-Las tres islas tienen caracteres distintos. **Gili Trawangan** por la noche es más juerguista de lo que se espera. **Gili Air** está a medio camino entre servicios y calma. **Gili Meno** es la más silenciosa. Con la barca pública de la mañana se puede pasar un día en una isla distinta de aquella en la que se duerme y volver por la tarde. El atardecer se mira desde la costa oeste, hacia las islas vecinas. *Las Gili son de mayoría musulmana: lejos de la playa conviene taparse un poco y, durante el Ramadán, tener en cuenta los horarios de los locales.*
+Las tres islas tienen caracteres distintos. **Gili Trawangan** por la noche es más juerguista de lo que se espera. **Gili Air** está a medio camino entre servicios y calma. **Gili Meno** es la más silenciosa. Con la barca pública de la mañana se puede pasar un día en una isla distinta de aquella en la que se duerme y volver por la tarde. El atardecer se mira desde la costa oeste, hacia las islas vecinas. *Las Gili son de mayoría musulmana: lejos de la playa conviene taparse un poco y, durante el Ramadán, tener en cuenta los horarios de los locales.* *Mi recuerdo: las recorrí las tres, Meno, Air y Trawangan.*
 
 **En la práctica:** alquiler de bici, unos 50.000 IDR al día, gafas y aletas pocos euros · excursiones de snorkel en barca compartida por las tres islas, reservables la noche antes · alojamientos más baratos en Gili Air y Trawangan, más tranquilos pero con menos oferta en Meno.
 
@@ -153,7 +153,7 @@ Si el vuelo sale temprano, es mejor pasar la última noche cerca del aeropuerto 
 ## Chiusura personale
 Java es la parte que me dejó el recuerdo más nítido: el Ijen subido a oscuras con la máscara antigás, con los mineros pasando a nuestro lado con las cestas de azufre, y el amanecer en el Bromo, aunque compartido con cientos de jeeps. De Bali, más que cualquier arrozal, se me quedó grabada la danza kecak en Uluwatu. Las Gili cierran con tres días lentos, sin coches ni motos.
 
-A Indonesia sigo volviendo sobre todo por la gente: las sonrisas, como en Tailandia.
+A Indonesia he vuelto seis veces, sobre todo por la gente: las sonrisas, como en Tailandia.
 
 ## Tag
 `#indonesia` `#giava` `#bali` `#gili` `#yogyakarta` `#borobudur` `#bromo` `#ijen` `#ubud` `#risaie` `#duesettimane` `#asia`

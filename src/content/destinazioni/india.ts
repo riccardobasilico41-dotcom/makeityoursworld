@@ -1668,7 +1668,7 @@ export const destinazioniIndia: Destinazione[] = [
     giorniConsigliati: '2-3 giorni',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Ci siamo arrivati a fine febbraio da Jodhpur, con l'autista: una notte in campo tendato tra le dune del Thar e il giorno dopo la città d'oro.",
+      "Ci siamo arrivati a fine febbraio da Jodhpur, con l'autista: una notte in campo tendato tra le dune di Khuri, più tranquille di quelle di Sam, e il giorno dopo la città d'oro.",
     introduzione:
       'La città d\'oro, costruita in arenaria gialla nel deserto del Thar, non lontano dal confine con il Pakistan, con uno dei pochi forti ancora abitati al mondo.',
     percheAndarci:
@@ -1943,7 +1943,7 @@ export const destinazioniIndia: Destinazione[] = [
     giorniConsigliati: '1-2 giorni',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Udaipur è stata l'ultima tappa del giro, a fine febbraio: ci siamo arrivati passando dal tempio di Ranakpur e ci siamo rimasti due notti. Fin qui ci ha portati l'autista che avevamo da Agra, ed era uno squinternato: non lo consiglio, sceglietelo con cura.",
+      "Udaipur è stata l'ultima tappa del giro, a fine febbraio: ci siamo arrivati passando dal tempio di Ranakpur e ci siamo rimasti due notti. Fin qui ci ha portati l'autista che avevamo da Agra, ed era uno squinternato: non lo consiglio, sceglietelo con cura. Da Udaipur siamo tornati a Delhi in treno.",
     introduzione:
       'La città dei laghi, nelle colline dell\'Aravalli, con il City Palace sulla riva del lago Pichola e i palazzi bianchi sulle isole.',
     percheAndarci:
@@ -2220,7 +2220,7 @@ export const destinazioniIndia: Destinazione[] = [
     giorniConsigliati: '3 giorni',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Varanasi è stata la prima vera tappa del nostro giro, a fine febbraio: ci siamo arrivati con il treno notturno da Delhi e siamo rimasti tre giorni sul Gange. Siamo ripartiti con un'altra notte in cuccetta, questa volta in terza classe, fino ad Agra: tra seconda e terza non c'è tantissima differenza.",
+      "Varanasi è stata la prima vera tappa del nostro giro, a fine febbraio: ci siamo arrivati con il treno notturno da Delhi e siamo rimasti tre giorni sul Gange, al Wander Station Varanasi, un hotel sul ghat: ok, niente di eccezionale. L'alba in barca sul fiume è stata una delle cose più forti del viaggio. Siamo ripartiti con un'altra notte in cuccetta, questa volta in terza classe, fino ad Agra: tra seconda e terza non c'è tantissima differenza.",
     introduzione:
       'La città santa dell\'induismo sulla riva occidentale del Gange, con 84 ghat, le scalinate dove si prega, ci si bagna e si cremano i morti. A mezz\'ora c\'è Sarnath, dove il Buddha tenne il primo sermone.',
     percheAndarci:
@@ -2240,7 +2240,7 @@ export const destinazioniIndia: Destinazione[] = [
       'Una camminata lungo tutti i ghat al pomeriggio',
     ],
     doveDormire:
-      'Sui ghat o nei vicoli appena dietro, tra Assi e Dashashwamedh: guesthouse economiche, haveli sul fiume in fascia media e alta. La città nuova è comoda ma lontana dal fiume.',
+      'Noi al Wander Station Varanasi, sul fiume a Rana Mahal Ghat: ok, niente di eccezionale. In generale, sui ghat o nei vicoli appena dietro, tra Assi e Dashashwamedh: guesthouse economiche, haveli sul fiume in fascia media e alta. La città nuova è comoda ma lontana dal fiume.',
     doveMangiare: 'Lassi, kachori sabzi, tamatar chaat, malaiyo d\'inverno, paan di Banaras. Molti locali vegetariani.',
     comeArrivare:
       "Da Delhi in treno notturno: lo Shiv Ganga Express parte da New Delhi verso le 20.05 e arriva a Banaras verso le 6.10, in cuccetta 1.000-3.000 rupie secondo la classe; il Vande Bharat diurno impiega circa 8 ore. In aereo da Delhi si vola in circa 1 ora e mezza; l'aeroporto Lal Bahadur Shastri è a circa 26 km, un'ora di taxi prepagato fino ai ghat. Le auto si fermano prima dei vicoli: l'ultimo tratto si fa a piedi o in e-risciò.",

@@ -81,9 +81,11 @@ export const esperienzeFlorida: Esperienza[] = [
     comePrenotare: 'online well in advance, also through getyourguide.com for tickets cancelable up to 24 hours before',
     cosaPortare: 'small backpack (big ones don\'t fit in the lockers), water, light snacks, comfortable shoes',
     perChiEAdatta: 'anyone, with some care about the most thrilling rides for people who get motion sick',
-    giudizio: 'da-verificare',
+    miaEsperienza:
+      "We went with Universal. Awesome, but expensive and chaotic: worth it if you like theme parks.",
+    giudizio: 'bella-non-essenziale',
     alternative: ['The other complex from the one chosen (Universal if you choose Disney, or vice versa)'],
-    tripSlugs: [],
+    tripSlugs: ['florida-road-trip'],
     imageAlt: "Cinderella's Castle at the Magic Kingdom beyond a small lake and a flowered bridge, Walt Disney World, Orlando",
     immagine: '/images/florida/parco-tema-orlando.jpg',
   },
@@ -102,7 +104,7 @@ export const esperienzeFlorida: Esperienza[] = [
     cosaPortare: 'camera, hat for the heat',
     perChiEAdatta: 'anyone, and it suits families too',
     miaEsperienza:
-      "First the recreation of the control room that launches it, then the real Saturn V, enormous: the scale of the Apollo mission becomes concrete, and photos don't do it justice.",
+      "First the recreation of the control room that launches it, then the real Saturn V, enormous: the scale of the Apollo mission becomes concrete,  There was no launch the day we went, but it was wonderful anyway, and we did the Shuttle Launch Experience simulator in the Atlantis building.and photos don't do it justice.",
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['florida-road-trip'],

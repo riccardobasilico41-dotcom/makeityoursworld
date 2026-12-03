@@ -1,7 +1,7 @@
 # Mexico Beach Life: From the Cenotes of the Yucatán to the Whale Shark of Holbox
 
 **Stato bozza:** 🟡 in progress (complete day-by-day itinerary from the personal diary, enriched with practical info from the official Travel Diary/Vade Mecum)
-**Periodo del viaggio:** 
+**Periodo del viaggio:** several trips to Mexico, in summer and in winter
 **Durata:** 13 days, 12 nights (Day 0 is an extra pre-tour night in Cancún)
 **Compagni di viaggio:** with friends, private van with a driver, support from a local DMC on site
 **Categoria:** Nord America · Messico · Yucatán · Riviera Maya · mare · cenote
@@ -82,17 +82,21 @@ It's the longest transfer of the whole trip, from coast to coast (east-west), wi
 
 We left Campeche as soon as possible. The driver dropped me in Cathedral Square (very well kept, with the typical shoe shiners), from there I walked through the **Puerta del Mar** to the waterfront, where the driver picked me up. Then an hour and a half by van to the **Miguel Colorado Cenote**, from which you have to leave by late noon to respect the timing of the rest of the day. We reached Mahahual in the evening.
 
+*My memory: in Mahahual we slept in eco cabañas in the middle of nowhere. Simple, but incredible.*
+
 **In practice:** Campeche-Mahahual over 500 km, 6-7 hours of driving not counting stops · entering Quintana Roo the clock moves one hour forward · few gas stations and little signal along the way: fill up and download offline maps · in Mahahual you eat on the malecón.
 
 ### Day 7 — Mahahual: Bacalar, snorkeling and Temazcal
 A dense day. In the morning, a **2-hour boat tour at Bacalar** (with an hour of kayak included after the boat), on the famous lagoon of seven colors. In the early afternoon, **snorkeling among the turtles at Mahahual**: very beautiful and well liked. Bacalar is about an hour and a half by road from Mahahual, and the morning is the best time for the lagoon: the water is calmer, the light brings out the shades from turquoise to deep blue and there are fewer boats. The tour usually takes in the cenotes inside the lagoon, the pirates' channel and the white-bottomed shallows where you stop for a swim; in Mahahual you snorkel on the reef a few minutes by boat from the beach.
+
+*My memory: we saw five or six turtles, close to the beach.*
 
 In the evening, the trip's second **Temazcal**, an experience I'd call "spiritual", able to bring the group together emotionally. Besides the rite with the shaman it's a real sauna, very long, in the dark: if you suffer from claustrophobia, best to know in advance. It remains one of those experiences you don't forget. *The temazcal is not advised for anyone with blood pressure or heart problems, or during pregnancy: ask whoever leads it before going in.*
 
 **In practice:** 2-hour boat tour on the lagoon, often with kayaking included, to book the day before · in Bacalar only biodegradable sunscreen, and no walking on the stromatolites, which are protected · snorkeling in Mahahual with gear and life vest included in the tours · for the temazcal bring a swimsuit, towel and water.
 
 ### Day 8 — Tulum: chill day
-A relaxed day at **Caleta Tankah** (entry 300 MXN per person, no cards). At first the sea wasn't inviting and I was almost about to leave after a few minutes, but there's no refund, not even right after going in. Then the sun came out and the day changed completely: the cenote inside the caleta is very nice. *Practical note: think carefully before going in, because there's no refund under any circumstances.*
+In Tulum we slept in a villa. A relaxed day at **Caleta Tankah** (entry 300 MXN per person, no cards). At first the sea wasn't inviting and I was almost about to leave after a few minutes, but there's no refund, not even right after going in. Then the sun came out and the day changed completely: the cenote inside the caleta is very nice. *Practical note: think carefully before going in, because there's no refund under any circumstances.*
 
 In the area I also swam in a **cenote near Dos Ojos**, in the Sac Actun system of flooded caves. It's a completely different style from the open-air cenotes of the Yucatán: here you descend into a real cave, with stalactites and crystal-clear water.
 
@@ -110,14 +114,16 @@ In the evening we were in **Playa del Carmen**, at **Clandestino**, where the gi
 ### Day 10 — To Holbox: 3 Islas and bioluminescence
 We left very early, before dawn, to reach **Holbox** in time for the **3 Islas** tour in late morning, a trip among flamingos, mangroves and assorted birds. Nice, but a bit repetitive if you've already seen similar things on the trip; it remains a good alternative to staying on the beach all day. Holbox can only be reached by sea: you get to **Chiquilá** by car or bus, leave the vehicle in the port car parks and take the ferry, about twenty minutes across. There are no cars on the island; you get around on foot, by bike or on the golf carts that serve as taxis, and the streets are sand.
 
-Lunch and afternoon at **Punta Mosquito**. In the evening, the **bioluminescence**, one of the best moments of the trip. Watch out for the mosquitoes, though: better to bring plenty of repellent. Punta Mosquito is a sand spit east of the village, reachable on foot at low tide by wading through shallow water, and at sunset it fills with flamingos and herons. Bioluminescence is best on moonless nights, from June to October: kayak or walking tours are arranged in the village and change dates with the lunar calendar.
+In Holbox we slept at **Naj Casa Holbox**, in the village, a few minutes' walk from the beach and the ferry pier. Lunch and afternoon at **Punta Mosquito**. In the evening, the **bioluminescence**, one of the best moments of the trip. Watch out for the mosquitoes, though: better to bring plenty of repellent. Punta Mosquito is a sand spit east of the village, reachable on foot at low tide by wading through shallow water, and at sunset it fills with flamingos and herons. Bioluminescence is best on moonless nights, from June to October: kayak or walking tours are arranged in the village and change dates with the lunar calendar.
 
 **In practice:** Chiquilá-Holbox ferry about 330 pesos each way, frequent departures from morning to evening · paid guarded parking in Chiquilá · golf cart taxis in the village, price to agree · repellent and water shoes for Punta Mosquito.
 
 ### Day 11 — Holbox: whale shark
 An 8-hour excursion to swim with the **whale shark**, the real must of the trip. It costs quite a bit, but it's worth every peso spent: if I had to recommend a single activity from the whole itinerary it would be this one, and it's probably the perfect conclusion to the tour. The boats leave the Holbox pier early in the morning and sail an hour or more offshore, where the whale sharks gather to feed on plankton. You go into the water in turns of two or three people with a guide, for a few minutes at a time, and the rules are strict: no touching, minimum distance, no flash. The tour usually ends with a snorkeling stop and a light lunch on board.
 
-It's a seasonal activity: the season runs roughly from mid-May to mid-September, with July and August as the best months, and early in the season sightings aren't guaranteed. Book with licensed operators and ask what's included, because sometimes the park wristband is paid separately. *The open sea can be rough: if you get seasick, take remedies before boarding.*
+It's a seasonal activity: the season runs roughly from mid-May to mid-September, with July and August as the best months, and early in the season sightings aren't guaranteed. I've been to Mexico several times, in summer and in winter: the whale shark has to be sought in its season, and outside that window Day 11 needs replacing. Book with licensed operators and ask what's included, because sometimes the park wristband is paid separately. *The open sea can be rough: if you get seasick, take remedies before boarding.*
+
+*My memory: we saw a couple of whale sharks.*
 
 **In practice:** shared tour roughly 3,000-4,000 pesos per person, plus a possible park wristband · departure around 7-8 am, back in the early afternoon · biodegradable sunscreen, long-sleeved top, water · life jacket mandatory in the water.
 
@@ -173,22 +179,25 @@ Often described as "a jewel in the historic center of Mérida": clean rooms with
 Very positive rating (8.8/10 on Booking, over 400 reviews): staff always mentioned as helpful, clean rooms, a convenient location in the old town, a few steps from Fort San Carlos. Among the most recurring criticisms, a place that's "a bit tired" for a 4-star, air-conditioner noise and no elevator.
 *Alternatives in the old town:* budget: Casa Rosanna, Casa Lilia · mid-range: Gamma Campeche Malecón, Misión Campeche América Centro Histórico · luxury: Hacienda Puerta Campeche (The Luxury Collection), Casa Don Gustavo Boutique Hotel
 
-**Mahahual (Day 6-7)**
+**Mahahual (Day 6-7) — eco cabañas**
+Eco cabañas in the middle of nowhere: simple, but incredible. I don't remember the name.
 *Alternatives on the waterfront:* budget: Hotel Machos, Blue Reef Hotel Mahahual · mid-range: 40 Cañones, Aquastar Boutique Hotel · luxury: Hayhu Eco-Luxury Beach Club, Inkanto Luxury Hotel
 
 **Bacalar — visited only in a day (Day 7), no overnight stay**
 Bacalar was a day boat tour, with no night on site. For those who want to add a night on the lagoon, here are a few alternatives.
 *Alternatives on the lagoon:* budget: Mayan Beach Club · mid-range: CasaBakal, Khaban · luxury: MÍA Bacalar Luxury Resort & Spa, Our Habitas Bacalar
 
-**Tulum (Day 8-9)**
+**Tulum (Day 8-9) — a villa**
+We slept in a villa, a handy base for Caleta Tankah and the archaeological site.
 *Alternatives:* budget: Huaya Camp (glamping), Latino Hotel Boutique · mid-range: La Zebra Tulum, Sueños Tulum · luxury: Hotel Ma'xanab, Hotel Bardo
 
 **Playa del Carmen — evening only (Day 9), no overnight stay**
 Playa del Carmen was an evening stop for the nightlife, with no night on site. For those who want to use it as a base, a few alternatives.
 *Alternatives downtown:* budget: Barrio Latino Hotel, Aqualuna Boutique Hotel · mid-range: The Marquee Playa Hotel, Antera · luxury: Serenity Hotel Boutique, The Fives Downtown
 
-**Holbox (Day 10-11)**
-*Alternatives on the island:* budget: Villas Palmar Holbox, Tribu Hostel · mid-range: Villas HM Paraíso del Mar, Hotel Siesta Holbox · luxury: Hotel Boutique Naj Casa Holbox, Casa Las Tortugas
+**Holbox (Day 10-11) — Naj Casa Holbox**
+A boutique hotel in the village, on Calle Hernán Cortés, with an outdoor pool, a bar and a restaurant. The beach and the ferry pier are a few minutes away on foot. Online reviews rate it highly (9.4/10 on the Expedia group sites).
+*Alternatives on the island:* budget: Villas Palmar Holbox, Tribu Hostel · mid-range: Villas HM Paraíso del Mar, Hotel Siesta Holbox · luxury: Casa Las Tortugas
 
 ## Dove abbiamo mangiato
 - **Cancún:** stalls and street food at Parque las Palapas, dinner at a la Parrilla; on Day 12, entry and drinks at the Coco Bongo Beach Party

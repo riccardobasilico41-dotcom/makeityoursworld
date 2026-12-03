@@ -147,9 +147,11 @@ export const esperienzeNewYork: Esperienza[] = [
     comePrenotare: 'a few days ahead, especially for the most in-demand evening games',
     cosaPortare: 'no particular requirements',
     perChiEAdatta: 'anyone who wants to see American sport live, among home fans',
+    miaEsperienza:
+      "We saw the Yankees at Yankee Stadium and left halfway through: we didn't know the rules and found it boring. Our fault. If you go, read up on the rules first.",
     giudizio: 'da-verificare',
     alternative: ['New York Liberty (WNBA) at the Barclays Center, an alternative to baseball if you prefer basketball at this time of year'],
-    tripSlugs: [],
+    tripSlugs: ['new-york-itinerario'],
     imageAlt: "The packed stands and the lit baseball field during an evening game at Yankee Stadium, New York",
     immagine: '/images/new-york/partita-sportiva-live.jpg',
   },

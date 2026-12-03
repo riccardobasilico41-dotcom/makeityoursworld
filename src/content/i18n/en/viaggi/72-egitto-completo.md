@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (itinerary, 2026 prices, transport and rules verified in October 2026)
 **Periodo del viaggio:**
 **Durata:** 21 days, 20 nights
-**Compagni di viaggio:** with friends, independent, with local drivers and guides, a 4x4 with an authorized operator in Siwa, a domestic flight, three nights on a Nile cruise and a dive center on the Red Sea
+**Compagni di viaggio:** with friends, independent, with local drivers and guides, a 4x4 with an authorized operator in Siwa, a domestic flight, three nights cruising the Nile on a dahabiya and a dive center on the Red Sea
 **Categoria:** Africa · Egitto · archeologia · deserto · oasi · crociera sul Nilo · immersioni · Mar Rosso
 
 ---
@@ -60,7 +60,7 @@ Prices for foreign tourists have gone up several times since 2024. The figures a
 ### Classic cruise or dahabiya
 - **Cruise ship (3-4 nights):** 60-150 cabins, deck pool, group guide included in most packages. Roughly $450-1,200 per person for 4 nights, all inclusive except tips and a few entrance fees. Downside: dozens of ships dock at the same places at the same times, and at Kom Ombo and Edfu you visit in a crowd.
 - **Dahabiya (4-5 nights):** sailing boat with 6-12 cabins, mooring at islands and banks where ships don't stop. Roughly $250-500 per person per night. Downside: it costs double, and without wind you're towed.
-- **The choice for this itinerary:** a classic 3-night Aswan-Luxor ship, the easiest to fit in. Anyone who can spend more and has two extra days chooses the dahabiya.
+- **The choice for this itinerary:** we did it on a dahabiya (I don't know its name). If you want to spend less, the classic 3-night Aswan-Luxor ship is the easiest to fit in.
 
 ### Diving in the Red Sea
 - **The north (Hurghada, Sharm, El Gouna):** famous wrecks and reefs. The **Thistlegorm**, a British ship sunk in 1941 with its cargo of motorcycles and trucks, is done in a day from Hurghada or Sharm or on a cruise; the wrecks of **Abu Nuhas**; the **Ras Mohammed** park (Shark and Yolanda Reef) and the **Tiran** strait from Sharm. The Blue Hole in Dahab is beautiful from the shallow rim, while the deep arch is a technical dive that has claimed many victims.
@@ -201,25 +201,25 @@ We were back in Aswan by early afternoon. Those who don't want to do seven hours
 ### Day 12 — Philae and boarding the Nile cruise
 In the morning we visited the **Temple of Philae**, dedicated to Isis, also moved to a higher island to save it from the water; it's reached by boat from the Shellal landing. On the way you see the **High Dam** and the **Unfinished Obelisk**, left in the quarry because it cracked while being cut. The temple is one of the most beautiful in Egypt for its setting, on the water among the rocks, and early morning is when the light is best and the groups fewest. Boats to the island are taken at the landing, with the price for the whole boat to be agreed for the return trip.
 
-In the early afternoon we boarded the cruise ship, moored along the Corniche. The first night the ship stays in Aswan; in the evening many packages include a visit to a **Nubian village** on the west bank. Ships often moor side by side, and to get ashore you walk through the lobbies of the other ships. *On cruises, tips for the crew are left at the end of the trip, in a shared envelope: ask straight away how much is recommended.*
+In the early afternoon we boarded the **dahabiya**, the Nile sailing boat. The first night you stay in Aswan; in the evening many programs include a visit to a **Nubian village** on the west bank. The big cruise ships often moor side by side, and to get ashore you walk through the lobbies of the other ships: on a small dahabiya that problem doesn't exist. *On cruises, tips for the crew are left at the end of the trip, in a shared envelope: ask straight away how much is recommended.*
 
 **In practice**
 - Philae 550 EGP, boat roughly 300-500 EGP per boat
-- Aswan-Luxor cruise 3 nights: roughly $400-1,000 per person depending on the ship
+- Dahabiya roughly $250-500 per person per night; the classic 3-night Aswan-Luxor ship $400-1,000 per person
 - Check what's included: tickets, guide, drinks, tips
 
 ### Day 13 — Cruise: Kom Ombo and Edfu
-The ship sailed north at dawn. Mid-morning we docked at **Kom Ombo**, Egypt's only double temple, dedicated to Sobek, the crocodile god, and to Horus; next to it is the small museum with crocodile mummies. The temple stands right on the bank, a few steps from the jetty, and has two entrances and twin sanctuaries, one for each god. Between stops you sit on deck watching the bank: green fields, villages, palms, and the desert behind.
+We set sail north at dawn. Mid-morning we docked at **Kom Ombo**, Egypt's only double temple, dedicated to Sobek, the crocodile god, and to Horus; next to it is the small museum with crocodile mummies. The temple stands right on the bank, a few steps from the jetty, and has two entrances and twin sanctuaries, one for each god. Between stops you sit on deck watching the bank: green fields, villages, palms, and the desert behind.
 
-In the afternoon we arrived at **Edfu**, the Temple of Horus, the best preserved in the country: roof, pylon, hypostyle hall and sanctuary almost intact. Ships all dock at the same time, and the temples fill up. If you can get off first or visit Edfu the following morning, you'll find far fewer people. *Ship guides work with large groups: if you want more time in the temples you can break away and return at the stated time.*
+In the afternoon we arrived at **Edfu**, the Temple of Horus, the best preserved in the country: roof, pylon, hypostyle hall and sanctuary almost intact. The big ships all dock at the same time, and the temples fill up. If you can get there before them or visit Edfu the following morning, you'll find far fewer people. *On the big ships, guides work with large groups: if you want more time in the temples you can break away and return at the stated time.*
 
 **In practice**
 - Kom Ombo 450 EGP and Edfu 550 EGP, often included in the package
-- At Edfu you reach the temple by horse carriage: price already set by the ship, tip extra
+- At Edfu you reach the temple by horse carriage: price often already set by the crew, tip extra
 - On deck the evenings are cool even in October
 
 ### Day 14 — Esna and arrival in Luxor: Karnak and Luxor Temple
-The ship went through the **Esna lock**, where vendors sometimes throw tablecloths and galabiyas from their boats up onto the deck. We reached **Luxor** at the end of the morning. Some ships also stop at the **Temple of Khnum** in Esna, where recent restoration has brought the ceiling's colors back to light: if the stop is on your program, don't miss it. On arrival in Luxor the ship becomes the hotel for the last night, handy for getting around the east bank.
+We went through the **Esna lock**, where vendors sometimes throw tablecloths and galabiyas from their boats up onto the decks of the ships. We reached **Luxor** at the end of the morning. Many dahabiyas and some ships also stop at the **Temple of Khnum** in Esna, where recent restoration has brought the ceiling's colors back to light: if the stop is on your program, don't miss it. On arrival in Luxor the boat stays the hotel for the last night, handy for getting around the east bank.
 
 We devoted the afternoon to the east bank: the **Karnak** complex, with the hypostyle hall of 134 columns and the sacred lake, and at sunset the **Luxor Temple**, linked to Karnak by the avenue of sphinxes reopened in 2021. Karnak is huge and deserves at least two hours, best in the late afternoon, when the sun is low and the columns cast shade. *Inside the temples, people who offer to show you a hidden relief then ask for a tip: you can politely say no.*
 
@@ -305,7 +305,7 @@ The transfer is booked through the hotel or the dive center, at a time that allo
 - **Siwa (nights 6-8):** budget: small hotels in the center, €20-40 · mid-range: Siwan-style eco-lodges, €60-120 · luxury: Adrère Amellal, with no electricity, by candlelight · alternatively one night in a tent camp in the desert.
 - **Cairo, near the airport (night 9):** Heliopolis hotels, €50-90.
 - **Aswan (nights 10-11):** budget: Nubian guesthouses on Elephantine Island, €25-45 · mid-range: hotels on the Corniche, €60-110 · luxury: Old Cataract.
-- **Cruise (nights 12-14):** 4 or 5 star ship, or dahabiya.
+- **Cruise (nights 12-14):** we were on a dahabiya (I don't know its name); alternatively a 4 or 5 star ship.
 - **Luxor, west bank (nights 15-17):** budget: guesthouses among the fields, €25-40 · mid-range: small hotels with a pool, €50-90 · luxury: Al Moudira.
 - **Marsa Alam (nights 18-20):** mid-range: resorts with a reef and in-house diving, €70-130 · for divers: eco-lodges like Wadi Lahami.
 
@@ -323,7 +323,7 @@ Per person, mid-range and in pairs, for 21 days, international flights excluded 
 - **Site tickets:** €180-240 with GEM, Giza, Saqqara, Dahshur, Tahrir, Abu Simbel, Philae, the Nile temples, Valley of the Kings with Tutankhamun, Hatshepsut, Medinet Habu and Dendera; €55-60 more with Seti I and the inside of Khufu, plus Nefertari if open.
 - **Cairo-Aswan flight:** €70-140.
 - **Drivers:** €300-450 each for two people (Saqqara, Cairo-Siwa and back, Abu Simbel, west bank, Dendera-Abydos, Luxor-sea).
-- **3-night cruise:** $400-1,000.
+- **3-night cruise:** on a dahabiya $250-500 per person per night; on a classic ship $400-1,000 in total.
 - **Siwa and desert excursion:** €60-150.
 - **Lodging outside the cruise:** €40-100 a night per room.
 - **Diving:** €300-450 for 6-8 dives with equipment; €1,000-1,800 more for those who replace the sea section with a week-long dive cruise.
@@ -355,7 +355,7 @@ Order of magnitude: **€2,300-3,500 per person** in pairs, international flight
 - **Don't buy "real" antiquities or coral:** it's a crime, and they check at the airport.
 
 ## Chiusura personale
-This was our route: Cairo with Giza, Saqqara and Dahshur; the road out to Siwa, with Cleopatra's Spring, the salt lakes and the Great Sand Sea; then Aswan, Abu Simbel, the Nile cruise to Luxor and the balloon at dawn over the west bank; and to finish, diving at Marsa Alam.
+This was our route: Cairo with Giza, Saqqara and Dahshur; the road out to Siwa, with Cleopatra's Spring, the salt lakes and the Great Sand Sea; then Aswan, Abu Simbel, the Nile cruise on a dahabiya to Luxor and the balloon at dawn over the west bank; and to finish, diving at Marsa Alam.
 
 ## Tag
 `#egitto` `#cairo` `#piramidi` `#saqqara` `#siwa` `#assuan` `#abusimbel` `#crocieranilo` `#luxor` `#marsaalam` `#immersioni` `#marrosso` `#archeologia`

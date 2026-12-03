@@ -53,8 +53,8 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
     },
     {
       titoloGiorno: 'Day 5 — Excursion to Rila Monastery',
-      tratta: 'Bansko → Rila Monastery → toward Sofia',
-      pernottamento: 'night near Sofia before the flight (place not noted)',
+      tratta: 'Bansko → Rila Monastery → Sofia',
+      pernottamento: 'one night in central Sofia (hotel name not remembered)',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
       costiNoti: 'Museum of Ecclesiastical History €5 (2026)',
@@ -64,7 +64,7 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
     },
     {
       titoloGiorno: 'Day 6 — Return',
-      tratta: 'Toward Sofia → return',
+      tratta: 'Sofia → airport → return',
       pernottamento: 'no overnight stay (departure day)',
       statoPernottamento: 'provato',
       intensita: 'leggero',

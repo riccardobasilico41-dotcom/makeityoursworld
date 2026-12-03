@@ -10,7 +10,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "The Trollfjord by RIB is the trip's top experience: book early, and bring gloves even in July.",
     editorialHookType: 'save-this',
   },
-  'islanda-2024': {
+  'islanda-2023': {
     seoTitle: "Iceland itinerary 9 days: Ring Road by tent",
     seoDescription:
       "An Iceland Ring Road trip in 9 days with six nights in a tent: an eruption up close, a glacier with crampons, kayaking among the icebergs of Jökulsárlón.",

@@ -34,7 +34,7 @@ export const copertineViaggi: Record<string, CopertinaViaggio> = {
     immagine: '/images/norvegia/henningsvaer-punta-riccardo.jpg',
     imageAlt: 'La punta di granito di Henningsvær con lo stadio, le rastrelliere del merluzzo e gli isolotti delle Lofoten nel mare blu',
   },
-  'islanda-2024': {
+  'islanda-2023': {
     immagine: '/images/islanda/jokulsarlon-laguna-riccardo.jpg',
     imageAlt: "La laguna glaciale di Jökulsárlón dal drone: iceberg azzurri sull'acqua ferma e la lingua del ghiacciaio in fondo",
   },

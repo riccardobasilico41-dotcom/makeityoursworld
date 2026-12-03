@@ -11,7 +11,7 @@
 ## Apertura personale
 Questo è il pezzo di Indonesia che ho fatto nella prima metà del viaggio lungo, da Yogyakarta alle Gili. Qui è stretto in due settimane, che è il tempo che ha quasi chiunque parta dall'Italia.
 
-Se in Indonesia continuo a tornare, il merito è della gente prima ancora dei posti: i sorrisi, come in Thailandia.
+In Indonesia ci sono stato sei volte, e se continuo a tornare il merito è della gente prima ancora dei posti: i sorrisi, come in Thailandia.
 
 Giava è la parte che fa meno vacanza e lascia il ricordo più netto. All'Ijen siamo saliti al buio con la maschera antigas e accanto a noi passavano i minatori con le ceste di zolfo sulle spalle. Al Bromo l'alba è spettacolare, anche se si divide con centinaia di jeep. Le foto dall'alto di questa pagina le ho fatte col drone: il Bromo all'alba, la porta di Handara, le risaie di Jatiluwih, le isolette delle Gili.
 
@@ -39,7 +39,7 @@ La base più comoda è la zona di **Prawirotaman**: più tranquilla di Malioboro
 **In pratica:** volo Giacarta-Yogyakarta circa 1 ora e 20 minuti, molte frequenze al giorno · treno YIA-Tugu circa 40 minuti, da prenotare in stazione o con l'app KAI Access · auto con autista per Borobudur e Prambanan da fissare in hotel la sera prima.
 
 ### Giorno 2 — Alba a Borobudur, tramonto a Prambanan
-Sveglia col buio per l'**alba a Borobudur**, il tempio buddista più grande del mondo. È una delle poche cose che reggono la propria fama. Il biglietto per salire sulla struttura è a numero chiuso e finisce con largo anticipo: va comprato prima di partire. La salita avviene a turni, con una guida locale e un limite giornaliero di circa 1.200 persone; si sale con i sandali di fibra forniti all'ingresso. Da Prawirotaman si arriva in un'ora e mezza circa di auto. *Orari e formule cambiano spesso, anche per la salita all'alba: vanno controllati sul sito ufficiale al momento dell'acquisto. Chi non trova posto vede il sorgere del sole dalla collina di Punthuk Setumbu, con il tempio nella foschia sotto di sé, e visita Borobudur subito dopo.*
+Sveglia col buio per l'**alba a Borobudur**, il tempio buddista più grande del mondo. È una delle poche cose che reggono la propria fama. Il biglietto per salire sulla struttura è a numero chiuso e finisce con largo anticipo: va comprato prima di partire. La salita avviene a turni, con una guida locale e un limite giornaliero di circa 1.200 persone; si sale con i sandali di fibra forniti all'ingresso. Da Prawirotaman si arriva in un'ora e mezza circa di auto. *Orari e formule cambiano spesso, anche per la salita all'alba: vanno controllati sul sito ufficiale al momento dell'acquisto. Chi non trova posto vede il sorgere del sole dalla collina di Punthuk Setumbu, con il tempio nella foschia sotto di sé, e visita Borobudur subito dopo.* *Il mio ricordo: io sono salito sulle terrazze.*
 
 A metà giornata si rientra verso Yogyakarta per una pausa nelle ore più calde. Nel pomeriggio si va a **Prambanan**, il complesso induista più grande dell'Indonesia, a una ventina di chilometri a est della città. Conviene arrivare almeno un'ora e mezza prima della chiusura, per girare tra i templi di Shiva, Vishnu e Brahma e poi spostarsi verso il vicino tempio di **Sewu**, compreso nello stesso parco. Al tramonto le guglie di pietra si accendono di luce dorata.
 
@@ -97,7 +97,7 @@ Chi vuole fatica sale sul **Gunung Batur** per l'alba, con partenza nella notte.
 ### Giorno 10 — Sidemen e la valle del Gunung Agung
 Gita a **Sidemen**, ai piedi del Gunung Agung. Le terrazze sono meno turistiche di Tegalalang e i pullman quasi non arrivano. Si cammina tra le risaie, si passa dai villaggi dove si tesse il **songket**, con fili d'oro e d'argento, e ci si ferma in un warung con vista sul vulcano. Il Gunung Agung, il vulcano più alto e più sacro di Bali, si vede meglio di mattina, prima che le nuvole lo coprano.
 
-Da Ubud sono 1h15-1h30 di strada. Con un driver, andata e ritorno costano di massima 350.000 IDR (18 € circa). Sulla strada del ritorno si può fermare il driver al **Tirta Gangga**, il giardino d'acqua del vecchio re di Karangasem, o a **Klungkung**, con il padiglione di giustizia dai soffitti dipinti. *Chi vuole camminare tra le risaie di Sidemen fa bene a prendere una guida del villaggio per un paio d'ore: i sentieri non sono segnalati e passano su proprietà private.* Sidemen è anche un posto tranquillo per dormire una notte, se il programma lo permette.
+Da Ubud sono 1h15-1h30 di strada. Con un driver, andata e ritorno costano di massima 350.000 IDR (18 € circa). Sulla strada del ritorno si può fermare il driver al **Tirta Gangga**, il giardino d'acqua del vecchio re di Karangasem, o a **Klungkung**, con il padiglione di giustizia dai soffitti dipinti. *Chi vuole camminare tra le risaie di Sidemen fa bene a prendere una guida del villaggio per un paio d'ore: i sentieri non sono segnalati e passano su proprietà private.* Sidemen è anche un posto tranquillo per dormire una notte, se il programma lo permette. *Il mio ricordo: Sidemen l'ho fatta anch'io.*
 
 **In pratica:** driver da Ubud circa 350.000 IDR andata e ritorno, di più se lo si tiene tutto il giorno · Tirta Gangga e Klungkung con piccoli biglietti d'ingresso · per i templi servono sarong e fascia in vita, spesso prestati all'ingresso.
 
@@ -118,7 +118,7 @@ Sulle Gili non circolano auto né motorini: solo **cidomo**, i calessi a cavallo
 ### Giorno 13 — Gili: tartarughe, biciclette e tramonto
 Lo **snorkeling con le tartarughe** si fa partendo direttamente dalla spiaggia, senza barca né guida. È la cosa più semplice e più bella delle Gili. Le tartarughe si trovano di solito sui fondali erbosi vicino a riva, sul lato est di Trawangan e attorno a Gili Meno; maschera e pinne si noleggiano ovunque per pochi euro. Le correnti tra le isole sono forti: conviene restare vicino alla costa e non provare ad attraversare a nuoto.
 
-Le tre isole hanno caratteri diversi. **Gili Trawangan** la sera è più festaiola di quanto ci si aspetti. **Gili Air** sta a metà tra servizi e calma. **Gili Meno** è la più silenziosa. Con la barca pubblica del mattino si può passare un giorno su un'isola diversa da quella in cui si dorme e tornare nel pomeriggio. Il tramonto si guarda dalla costa ovest, verso le isole vicine. *Le Gili sono a maggioranza musulmana: lontano dalla spiaggia è meglio coprirsi un po' e, durante il Ramadan, fare attenzione agli orari dei locali.*
+Le tre isole hanno caratteri diversi. **Gili Trawangan** la sera è più festaiola di quanto ci si aspetti. **Gili Air** sta a metà tra servizi e calma. **Gili Meno** è la più silenziosa. Con la barca pubblica del mattino si può passare un giorno su un'isola diversa da quella in cui si dorme e tornare nel pomeriggio. Il tramonto si guarda dalla costa ovest, verso le isole vicine. *Le Gili sono a maggioranza musulmana: lontano dalla spiaggia è meglio coprirsi un po' e, durante il Ramadan, fare attenzione agli orari dei locali.* *Il mio ricordo: le ho girate tutte e tre, Meno, Air e Trawangan.*
 
 **In pratica:** noleggio bici circa 50.000 IDR al giorno, maschera e pinne pochi euro · gite in barca di snorkeling condivise sulle tre isole, prenotabili la sera prima · sistemazioni più economiche a Gili Air e Trawangan, più tranquille ma con meno scelta a Meno.
 
@@ -153,10 +153,10 @@ Se il volo parte presto, è meglio passare l'ultima notte vicino all'aeroporto e
 ## Chiusura personale
 Giava è la parte che mi ha lasciato il ricordo più netto: l'Ijen salito al buio con la maschera antigas, con i minatori che ci passavano accanto con le ceste di zolfo, e l'alba sul Bromo, anche se divisa con centinaia di jeep. Di Bali, più di qualsiasi risaia, mi è rimasta impressa la danza Kecak a Uluwatu. Le Gili chiudono con tre giorni lenti, senza auto né motorini.
 
-In Indonesia continuo a tornare soprattutto per la gente: i sorrisi, come in Thailandia.
+In Indonesia sono tornato sei volte, soprattutto per la gente: i sorrisi, come in Thailandia.
 
 ## Nota su questa bozza
-Testo di provenienza e fonti tolto dalla chiusura (10/11/2026): Le tappe le ha fatte Rick nel suo viaggio lungo in Indonesia, e da lui vengono i ricordi di Ijen, Bromo, Borobudur, della danza Kecak e delle Gili, oltre alle foto dal drone. Tratte, tempi, prezzi indicativi e regole d'ingresso vengono dall'itinerario di 35 giorni e dalle schede destinazione del sito, verificati a settembre 2026: vanno ricontrollati prima di partire.
+Testo di provenienza e fonti tolto dalla chiusura (10/11/2026): Le tappe le ha fatte Rick nel suo viaggio lungo in Indonesia, e da lui vengono i ricordi di Ijen, Bromo, Borobudur (salito sulle terrazze), Sidemen, della danza Kecak e delle Gili (tutte e tre: Meno, Air e Trawangan), oltre alle foto dal drone. In Indonesia Rick è stato sei volte (risposte di dicembre 2026). Mese e anno di questo viaggio non sono noti; alloggi, jeep e guide di Bromo e Ijen non li ricorda, quindi quei giorni restano generici. Tratte, tempi, prezzi indicativi e regole d'ingresso vengono dall'itinerario di 35 giorni e dalle schede destinazione del sito, verificati a settembre 2026: vanno ricontrollati prima di partire.
 
 ## Tag
 `#indonesia` `#giava` `#bali` `#gili` `#yogyakarta` `#borobudur` `#bromo` `#ijen` `#ubud` `#risaie` `#duesettimane` `#asia`

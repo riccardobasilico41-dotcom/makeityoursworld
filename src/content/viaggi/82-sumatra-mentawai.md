@@ -1,7 +1,7 @@
 # Sumatra e Mentawai in due settimane: Bukittinggi, la giungla di Siberut e il mare di Sipora
 
 **Stato bozza:** 🟡 in lavorazione (soggiorno a Siberut con Mentawai Tribe fatto da Rick; resto dell'itinerario costruito sulla ricerca del 4 novembre 2026. Giorni del viaggio allineati il 3 dicembre 2026 all'orario ufficiale del Mentawai Fast in vigore dall'11 aprile 2026; prezzi dei traghetti e importo della tassa surf non sono confermati e vanno ricontrollati)
-**Periodo del viaggio:**
+**Periodo del viaggio:** agosto 2025
 **Durata:** 14 giorni, 13 notti
 **Compagni di viaggio:** in autonomia a Sumatra, con un operatore mentawai e le sue guide a Siberut, poi di nuovo in autonomia a Sipora; auto con autista, traghetto veloce, canoa a motore, trekking nel fango e barca
 **Categoria:** Asia · Indonesia · Sumatra · Mentawai · giungla · cultura · surf · spiagge
@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-Alle Mentawai ci sono andato con **Mentawai Tribe**, un operatore di Padang che lavora con guide mentawai di Siberut. Abbiamo vissuto qualche giorno nella giungla con una famiglia, nella loro casa. Sono posti pazzeschi.
+Alle Mentawai ci sono andato ad agosto 2025 con **Mentawai Tribe**, un operatore di Padang che lavora con guide mentawai di Siberut. Abbiamo vissuto qualche giorno nella giungla con una famiglia, nella loro casa. Sono posti pazzeschi.
 
 Va detto subito che non è un viaggio per tutti. C'è fango ovunque, ci sono insetti, non c'è elettricità e si dorme su una stuoia. E c'è un lato etico che non si può saltare: si entra nella vita di una famiglia, e il modo in cui lo si fa conta. Ne parlo per bene al giorno 7.
 
@@ -153,7 +153,7 @@ Alle Mentawai ci sono andato con Mentawai Tribe, e abbiamo vissuto qualche giorn
 Poi c'è il mare, e le spiagge delle Mentawai sono bellissime.
 
 ## Nota su questa bozza
-Da Rick vengono il soggiorno nella giungla di Siberut con Mentawai Tribe, il giudizio sui posti, sulle condizioni dure e sulle spiagge, e l'invito a pensare al lato etico. Fonti della ricerca del 4 novembre 2026, tolte dalla chiusura: il sito di Mentawai Tribe per pacchetti, logistica e regole; Mongabay e Wikipedia per la storia della repressione delle tradizioni; Perfect Wave, Surfer Today e indonesia.travel per surf, stagioni e prezzi; Bucketlistly e Journey Beyond Horizon per traghetti e strade di Sumatra; il CDC per la malaria; il sito del progetto per Max Mariola. Il 3 dicembre 2026 i giorni del viaggio sono stati spostati sull'orario ufficiale del Mentawai Fast in vigore dall'11 aprile 2026 (mentawaifast.com): partenza per Siberut il giovedì, rientro da Tuapejat il mercoledì dopo, un giorno in meno a Sipora e un giorno di margine a Padang. Prezzi del Mentawai Fast e importo della tassa surf non confermati.
+Da Rick vengono il soggiorno nella giungla di Siberut con Mentawai Tribe, il giudizio sui posti, sulle condizioni dure e sulle spiagge, e l'invito a pensare al lato etico. Fonti della ricerca del 4 novembre 2026, tolte dalla chiusura: il sito di Mentawai Tribe per pacchetti, logistica e regole; Mongabay e Wikipedia per la storia della repressione delle tradizioni; Perfect Wave, Surfer Today e indonesia.travel per surf, stagioni e prezzi; Bucketlistly e Journey Beyond Horizon per traghetti e strade di Sumatra; il CDC per la malaria; il sito del progetto per Max Mariola. Il 3 dicembre 2026 i giorni del viaggio sono stati spostati sull'orario ufficiale del Mentawai Fast in vigore dall'11 aprile 2026 (mentawaifast.com): partenza per Siberut il giovedì, rientro da Tuapejat il mercoledì dopo, un giorno in meno a Sipora e un giorno di margine a Padang. Prezzi del Mentawai Fast e importo della tassa surf non confermati. Il viaggio di Rick è dell'agosto 2025 (risposta di dicembre 2026), quando valeva un orario del Mentawai Fast precedente a quello dell'aprile 2026: il calendario dei giorni (giovedì per Siberut, mercoledì da Tuapejat) è una proposta per chi parte oggi, non il racconto dei suoi giorni. Notti a Siberut, Bukittinggi, Harau e Maninjau, nome della famiglia nella uma e Sipora: Rick non li ricorda, restano come sono.
 
 Tolte dal testo e dai dati le fonti sulla tassa surf (75-130 USD secondo le fonti) e la dicitura «secondo le fonti» sul Mentawai Fast (300.000-400.000 IDR).
 

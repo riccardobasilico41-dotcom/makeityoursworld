@@ -43,7 +43,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       'Meter demasiadas cosas en un día: las distancias entre un barrio y otro son grandes',
     ],
     miaEsperienza:
-      "Londres también es mi casa: hice la universidad en Surrey y viví allí un año, trabajando en el centro.",
+      "Londres también es mi casa: hice el máster en la Kingston University, en Kingston upon Thames, y después viví cerca de un año en Londres, trabajando en el centro.",
     // GUIDA-START
     luoghi: [
       {

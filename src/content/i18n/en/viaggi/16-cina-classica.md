@@ -43,15 +43,17 @@ Out of the north gate, we crossed the road and climbed the steps of **Jingshan H
 
 **In practice:** Forbidden City closed on Mondays (except holidays), named tickets on the official website or via app with your passport number, sales open a few days ahead and places run out · Jingshan with a ticket of a few yuan · Tiananmen may require an online reservation, check beforehand · Peking duck at the historic restaurants should be booked for the evening.
 
-### Day 3 — The Great Wall at Jinshanling
-A full day: early-morning departure and about 2h30 of transfer. **Jinshanling** is the most accessible only partly restored stretch from Beijing, about ten kilometers of wall along a ridge, with half-collapsed watchtowers and grass between the stones. You walk 3-4 hours on uneven steps, without a meter of shade and with no refreshment points: water, hat and shoes with good soles are mandatory. In return, after half an hour of walking you turn around and there's nobody.
+### Day 3 — The Great Wall at Simatai and Gubei Water Town
+The stretch of Wall we did is **Simatai**, north-east of Beijing, above **Gubei Water Town**, a rebuilt canal town at the foot of the wall. We got there with a transfer arranged by our Beijing hotel and spent the night in the town. It's about two hours by road; instead of the transfer you can book a car on DiDi.
 
-*Alternatives if a full day isn't possible: **Mutianyu**, restored but beautiful, with a chairlift up and a toboggan down, half a day; **Gubei Water Town and Simatai**, the only stretch you can visit at night, which however requires a night outside the city. **Badaling** only as a last resort: it's the most convenient and the most crowded in the country.* The best light on the ridge is in the morning and late afternoon; in winter the wind on the wall is freezing and the steps can ice over, while in summer the heat weighs more than the effort.
+Simatai is the only stretch near Beijing you can also visit in the evening, with the towers lit up. In the evening only the section between the fifth and sixth east towers is open: you have to go up and down by cable car, and from the top station it's about fifteen minutes on foot. If you want the sunset, take the cable car half an hour to an hour before the sun goes down; from November to January the sun sets before the evening visit opens.
 
-**In practice:** for Jinshanling a car with driver or an organized tour from Beijing, as public transport is awkward · entrance ticket of about 65 yuan from April to October and 55 the rest of the year, cable car extra · Gubei Water Town with online booking and a night in one of the town's hotels · on Chinese holidays all the stretches near Beijing fill up.
+*Alternatives: **Jinshanling**, only partly restored, with half-collapsed towers and long stretches with nobody around, takes a full day from Beijing, about 2h30 each way and 3-4 hours of walking on uneven steps, with no shade and no refreshment points. **Mutianyu**, restored but beautiful, with a chairlift up and a toboggan down, takes half a day. **Badaling** only as a last resort: it's the most convenient and the most crowded in the country.* In winter the wind on the Wall is freezing and the steps can ice over; in summer the heat weighs more than the effort.
+
+**In practice:** transfer from your Beijing hotel or a car on DiDi, about 2 hours · book the evening visit at least a day ahead, on Gubei Water Town's official WeChat account or through an agency: a single ticket for the town, the Wall and the round-trip cable car, about 280 yuan · if you stay in a hotel in the town, entry to the town is free and the Wall plus cable car costs about 120 yuan · evening hours roughly 18:30-21:40 from May to October, 17:30-20:10 from November to April (until 20:40 on Friday and Saturday) · Jinshanling about 65 yuan from April to October and 55 the rest of the year, cable car extra.
 
 ### Day 4 — Temple of Heaven, hutongs and Summer Palace
-Early start and the **Temple of Heaven** at opening, but for the park more than the temple: there, every morning, hundreds of retirees dance, sing in choirs, play cards and do sword exercises. It's the most beautiful and least touristy scene in the city, and by ten it's over. On the way north it's worth stopping at the **Lama Temple** (Yonghegong), the city's great Tibetan Buddhist monastery, still active, with incense smoke in the courtyards and the eighteen-meter Buddha carved from a single sandalwood trunk in the last hall.
+The day began with the transfer from Gubei: we left the town early and, without stopping at the hotel, went straight to the **Temple of Heaven**, about two hours by road. You go for the park more than the temple: there, every morning, hundreds of retirees dance, sing in choirs, play cards and do sword exercises. It's the most beautiful and least touristy scene in the city, and by ten it's over. On the way north it's worth stopping at the **Lama Temple** (Yonghegong), the city's great Tibetan Buddhist monastery, still active, with incense smoke in the courtyards and the eighteen-meter Buddha carved from a single sandalwood trunk in the last hall.
 
 In the afternoon we went to the **Summer Palace**, on Kunming Lake, less monumental than the Forbidden City and much nicer to walk. The painted Long Corridor and Longevity Hill take a couple of hours; with more time you cross the lake by boat. Then back to the center and a last evening in the hutong. A warning: the ones around Houhai are now bars and shops, real life is in the lanes two blocks further on.
 
@@ -99,7 +101,7 @@ Two or three gardens are more than enough. The **Humble Administrator's Garden**
 **In practice:** frequent trains from Shanghai to Suzhou or Suzhou North, bookable even the day before · garden tickets of about 45-90 yuan depending on the garden and season, in your name with passport · avoid the gardens during Chinese holidays · in town get around by metro or by taxi via app.
 
 ### Day 10 — A water village
-A day in one of the canal towns around Shanghai. **Zhujiajiao** is reached by metro in an hour and is the most convenient, but also the most commercial. **Tongli** combines well with Suzhou and has a UNESCO garden. **Wuzhen** is the best kept and the most photogenic, especially the west sector lit up at night, but it's a museum-town from which residents were moved out. **Nanxun** is the least visited and the only one still partly inhabited.
+For our water village we chose Suzhou and its canals. If you want a proper canal town, spend the day in one of those around Shanghai. **Zhujiajiao** is reached by metro in an hour and is the most convenient, but also the most commercial. **Tongli** combines well with Suzhou and has a UNESCO garden. **Wuzhen** is the best kept and the most photogenic, especially the west sector lit up at night, but it's a museum-town from which residents were moved out. **Nanxun** is the least visited and the only one still partly inhabited.
 
 *The choice changes the day more than it seems: if you just want to see a canal, take Zhujiajiao and don't think twice; if you have a night to spend, sleep in Wuzhen and see the west sector after sunset.* In all the towns the early morning and after-dinner hours are the quietest, while at midday the groups from Shanghai arrive. Rowing boats on the canals have fixed prices posted at the pier; in souvenir shops, on the other hand, you bargain.
 
@@ -147,7 +149,7 @@ Many airlines allow in-town check-in at the Airport Express Hong Kong station, d
 **In practice:** Airport Express from Hong Kong Station or Kowloon, cheaper as a return ticket or with the Octopus card · in-town check-in at the station for many airlines · for intercontinental flights get to the airport at least two to three hours ahead · any remaining Octopus balance is refundable at MTR counters.
 
 ## What to see / what to do
-- **The right stretch of Wall.** Jinshanling with a full day and legs in shape, Mutianyu with half a day, Gubei/Simatai for the night version. Badaling only if there's no alternative.
+- **The right stretch of Wall.** Jinshanling with a full day and legs in shape, Mutianyu with half a day, Gubei/Simatai for the night version, which is the one we did, sleeping in the town. Badaling only if there's no alternative.
 - **The Forbidden City off the central axis.** Thanks to the side courtyards to the east, the visit doesn't turn into a procession.
 - **Jingshan right afterward.** Ten minutes of climbing that make everything you've just walked through readable.
 - **The Temple of Heaven at seven in the morning**, for the park more than the temple.
@@ -159,6 +161,7 @@ Many airlines allow in-town check-in at the Airport Express Hong Kong station, d
 - **Taipa Village in Macau**, more than the Ruins of St. Paul's.
 
 ## Dove abbiamo dormito
+- **Gubei Water Town:** one night in the town at the foot of Simatai, with the transfer arranged by the Beijing hotel (or a car on DiDi). If you stay in a hotel in the town, entry to the town is free.
 - **Beijing:** Dongcheng, between Wangfujing and the hutongs around Houhai lake. Choose based on the subway stop more than the neighborhood: the city is huge and traffic above ground is heavy.
 - **Xi'an:** inside the walls, in the quadrant around the Bell Tower. You get around everything on foot and the Muslim Quarter is ten minutes away.
 - **Shanghai:** former French Concession, the nicest and greenest area. The Bund and Nanjing Road are more central but chaotic; Pudong makes sense only for transfer convenience.

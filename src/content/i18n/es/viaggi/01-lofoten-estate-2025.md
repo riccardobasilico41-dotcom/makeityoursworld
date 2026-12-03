@@ -44,7 +44,7 @@ En Bognes cogimos el ferri a Lødingen (mejor estar en el muelle 40 minutos ante
 **En la práctica:** del aeropuerto de Bodø al centro hay pocos minutos en coche · ferri Bognes-Lødingen una hora, sin reserva: se embarca por orden de llegada y el billete se paga con AutoPASS o a bordo · en Noruega se paga con tarjeta casi en todas partes, el efectivo rara vez hace falta
 
 ### Día 3 — Svolvær → Henningsvær
-Desayuno en **Kringla**, una panadería excelente cerca de los apartamentos. Luego la primera emoción de verdad de las Lofoten: la zódiac de **Lofoten Explorer** hacia el **Trollfjord**, dos horas con los trajes térmicos facilitados por la tripulación, guías simpáticos y águilas marinas a pocos metros de la barca. Es una de las mejores cosas del viaje. *Consejo: guantes, subguantes y gorro.*
+Desayuno en **Kringla** (Kringla Bakeri & Konditori, en la plaza de Svolvær), una panadería excelente cerca de los apartamentos. Luego la primera emoción de verdad de las Lofoten: la zódiac de **Lofoten Explorer** hacia el **Trollfjord**, dos horas con los trajes térmicos facilitados por la tripulación, guías simpáticos y águilas marinas a pocos metros de la barca. Es una de las mejores cosas del viaje. *Consejo: guantes, subguantes y gorro.*
 
 A última hora de la mañana volvimos a Svolvær y en media hora de coche llegamos a **Henningsvær**. Comimos en **Fiskekrogen**, junto al canal del pueblo: comida excelente. Mejor reservar y pedir una mesa junto a la ventana, porque el efecto «pequeña Venecia» es real. Después de comer, el famoso campo de fútbol: bonito, pero luce mucho más en foto, sobre todo desde el dron, que en persona. Si no vas con dron, al final es un campito de fútbol. Luego un paseo entre panaderías, artesanía y boutiques vintage de un pueblo pequeño pero animado.
 
@@ -55,7 +55,7 @@ La tarde era para el **Festvågtind trail**, con salida desde el Festvågtind Pa
 ### Día 4 — Svolvær → Reine → Nesland
 Desayuno en Kringla, depósito lleno y 55 minutos en coche hasta el **Viking Museum de Borg**, que abre hacia media mañana. Merece una visita tranquila: una película introductoria de unos veinte minutos, una exposición muy cuidada y la reconstrucción de la longhouse vikinga. Fuera se puede tirar con arco, lanzar el hacha o salir a caballo y en barco con reserva; yo pasé, entre el frío y las esperas. Comimos poco después del mediodía en Leknes, en el **DIGG Restaurant**: sencillo, bueno, no memorable.
 
-A primera hora de la tarde llegamos a **Reine** (aparcamiento 200 NOK por tres horas) para el **Reinebringen**, el trekking emblemático de las Lofoten: 1.978 escalones de piedra construidos por sherpas nepalíes, 448 metros de desnivel en 1,1 km. Técnicamente es fácil, son solo escalones, pero el desnivel se nota. El tiempo medio está entre dos y cuatro horas; yo tardé una hora y cincuenta en total: 45 minutos de subida, media hora en la cima y media hora de bajada. *La vista compensa el esfuerzo, pero solo con el cielo despejado.*
+A primera hora de la tarde llegamos a **Reine** (aparcamiento 200 NOK por tres horas) para el **Reinebringen**, el trekking emblemático de las Lofoten: 1.978 escalones de piedra construidos por sherpas nepalíes, 448 metros de desnivel en 1,1 km. Técnicamente es fácil, son solo escalones, pero el desnivel se nota. El tiempo medio está entre dos y cuatro horas; yo tardé una hora y cincuenta en total: 45 minutos de subida, media hora en la cima y media hora de bajada. *La vista compensa el esfuerzo, pero solo con el cielo despejado.* *Mi recuerdo: fue un golpe de suerte. Hacía sol, con muchísimo viento, y al día siguiente llegó la lluvia.*
 
 Cenamos en el **Ramberg Resort**, a un paso de la playa de Ramberg, y un paseo por la arena después de cenar cerró bien el día.
 
@@ -143,6 +143,7 @@ aislado y silencioso del viaje. Es un establecimiento pequeño, sin suficientes
 reseñas online como para citarlas honestamente: me limito
 por tanto a decir que es un rorbu sencillo y esencial, con el ambiente que uno
 espera de esta zona. Pocas luces, mucho silencio, el fiordo a pocos pasos.
+*Mi recuerdo: el sol de medianoche lo vimos desde aquí, desde el rorbu, con el fiordo delante y el sol a ras del mar. Fue emocionante.*
 Para una opinión más sólida sobre un alojamiento de la zona, las dos
 alternativas de aquí abajo tienen más respaldo online.
 

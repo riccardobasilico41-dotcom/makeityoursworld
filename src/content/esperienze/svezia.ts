@@ -46,7 +46,7 @@ export const esperienzeSvezia: Esperienza[] = [
     localita: 'Abisko, parco nazionale',
     cosE:
       'Un\'escursione sulla superficie ghiacciata di uno dei laghi del parco nazionale di Abisko. Gli operatori locali offrono due formule: guidata, in cui si viene trainati in una slitta agganciata alla motoslitta della guida (circa 2 ore), oppure «self-drive», in cui si guida la propria motoslitta seguendo la guida in testa al gruppo (percorsi più lunghi, anche di mezza giornata).',
-    percheFarla: 'È l\'attività più adrenalinica del soggiorno ad Abisko, e il paesaggio artico si attraversa in un altro modo rispetto al passo lento dell\'husky sledding.',
+    percheFarla: 'È stata l\'attività più adrenalinica del soggiorno ad Abisko: il paesaggio artico si attraversa in un altro modo rispetto al passo lento dell\'husky sledding.',
     durata: 'dalle 2 ore della versione guidata «in slitta trainata» fino a mezza giornata per i tour self-drive più lunghi',
     periodo: 'inverno, quando il lago è completamente ghiacciato, indicativamente dicembre-aprile',
     costo:
@@ -55,7 +55,7 @@ export const esperienzeSvezia: Esperienza[] = [
     cosaPortare: 'Tuta termica e casco di solito li fornisce l\'operatore, ma conviene chiederlo quando si prenota; i propri guanti pesanti servono sempre.',
     perChiEAdatta: 'La versione guidata (in slitta trainata) non richiede esperienza; per il self-drive servono la patente e un minimo di attenzione, ma non serve aver già guidato una motoslitta.',
     miaEsperienza:
-      'Il giorno più adrenalinico di Abisko: velocità sul ghiaccio e un silenzio surreale ogni volta che ci fermavamo a guardare il panorama.',
+      'Il giorno più adrenalinico di Abisko: velocità sul ghiaccio e un silenzio surreale ogni volta che ci fermavamo a guardare il panorama. Quella sera l\'aurora si è fatta vedere, anche se non a lungo.',
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['lapponia-svedese-abisko'],
@@ -70,7 +70,7 @@ export const esperienzeSvezia: Esperienza[] = [
     localita: 'Abisko, parco nazionale',
     cosE:
       'Un\'escursione serale in slitta trainata dagli husky nei dintorni di Abisko, organizzata nelle ore in cui l\'aurora è più probabile. Come per la motoslitta, ci sono tour «passeggeri» (ti porta un musher) e tour «self-drive» in cui guidi tu la slitta, spesso in coppia, scambiandosi i ruoli a metà percorso.',
-    percheFarla: 'È stata la serata più bella del viaggio: il movimento della slitta, il fiato dei cani nell\'aria gelida e il cielo che, con le condizioni giuste, si accende sopra la testa.',
+    percheFarla: 'Il movimento della slitta, il fiato dei cani nell\'aria gelida e il cielo che, con le condizioni giuste, si accende sopra la testa. In questo viaggio non l\'abbiamo fatta: ad Abisko abbiamo scelto la motoslitta.',
     durata: 'un\'escursione base dura circa 1-2 ore di guida vera e propria; con ritiro e riconsegna in paese la serata occupa 3-4 ore',
     periodo: 'stagione invernale, indicativamente da dicembre ad aprile',
     costo:
@@ -78,11 +78,9 @@ export const esperienzeSvezia: Esperienza[] = [
     comePrenotare: 'Tour organizzato con guida, con ritiro direttamente allo STF Abisko Turiststation; conviene esserci circa 45 minuti prima della partenza. Nel periodo di Capodanno, quando la richiesta è più alta, meglio prenotare con un po\' di anticipo.',
     cosaPortare: 'Strati pesanti, guanti e sottoguanti: nella versione «passeggero» si resta immobili sulla slitta per buona parte del tempo, e il freddo si sente più che nel self-drive, dove ci si muove.',
     perChiEAdatta: 'La versione con musher va bene per chiunque, senza difficoltà fisiche; il self-drive richiede un minimo di equilibrio ma nessuna esperienza.',
-    miaEsperienza:
-      'Prima della partenza c\'era silenzio, rotto solo dai cani agitati e impazienti di correre. Poi la corsa nel buio quasi totale, e quella sera l\'aurora si è fatta vedere, anche se non a lungo.',
-    giudizio: 'imperdibile',
+    giudizio: 'da-verificare',
     alternative: [],
-    tripSlugs: ['lapponia-svedese-abisko'],
+    tripSlugs: [],
     imageAlt: 'Betulle spoglie e una distesa di neve nel Parco nazionale di Abisko, con le montagne della Lapponia all\'orizzonte',
     immagine: '/images/svezia/husky-sledding-caccia-aurora.jpg',
   },

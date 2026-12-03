@@ -1656,7 +1656,7 @@ export const destinazioniIndia: Destinazione[] = [
     giorniConsigliati: '2-3 days',
     visitataPersonalmente: true,
     miaEsperienza:
-      "We got here from Jodhpur at the end of February, with our driver: one night in a tented camp among the Thar dunes and the golden city the next day.",
+      "We got here from Jodhpur at the end of February, with our driver: one night in a tented camp among the Khuri dunes, quieter than Sam, and the golden city the next day.",
     introduzione:
       "The golden city, built in yellow sandstone in the Thar desert, not far from the Pakistani border, with one of the few forts in the world still inhabited.",
     percheAndarci:
@@ -1931,7 +1931,7 @@ export const destinazioniIndia: Destinazione[] = [
     giorniConsigliati: '1-2 days',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Udaipur was the last stop of the trip, at the end of February: we got here via the Ranakpur temple and stayed two nights. The driver we'd had since Agra brought us this far, and he was a total nutcase: I don't recommend him, choose yours carefully.",
+      "Udaipur was the last stop of the trip, at the end of February: we got here via the Ranakpur temple and stayed two nights. The driver we'd had since Agra brought us this far, and he was a total nutcase: I don't recommend him, choose yours carefully. From Udaipur we went back to Delhi by train.",
     introduzione:
       "The city of lakes, in the Aravalli hills, with the City Palace on the shore of Lake Pichola and white palaces on the islands.",
     percheAndarci:
@@ -2208,7 +2208,7 @@ export const destinazioniIndia: Destinazione[] = [
     giorniConsigliati: '3 days',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Varanasi was the first real stop of our trip, at the end of February: we arrived on the night train from Delhi and stayed three days on the Ganges. We left with another night in a sleeper, third class this time, to Agra: there isn't a huge difference between second and third.",
+      "Varanasi was the first real stop of our trip, at the end of February: we arrived on the night train from Delhi and stayed three days on the Ganges, at Wander Station Varanasi, a hotel on the ghat: fine, nothing special. Dawn on the river by boat was one of the most powerful things of the trip. We left with another night in a sleeper, third class this time, to Agra: there isn't a huge difference between second and third.",
     introduzione:
       "The holy city of Hinduism on the western bank of the Ganges, with 84 ghats, the stairways where people pray, bathe and cremate the dead. Half an hour away is Sarnath, where the Buddha gave his first sermon.",
     percheAndarci:
@@ -2228,7 +2228,7 @@ export const destinazioniIndia: Destinazione[] = [
       "An afternoon walk along all the ghats",
     ],
     doveDormire:
-      "On the ghats or in the alleys just behind, between Assi and Dashashwamedh: budget guesthouses, riverside havelis in the mid and high range. The new city is convenient but far from the river.",
+      "We stayed at Wander Station Varanasi, on the river at Rana Mahal Ghat: fine, nothing special. In general, on the ghats or in the alleys just behind, between Assi and Dashashwamedh: budget guesthouses, riverside havelis in the mid and high range. The new city is convenient but far from the river.",
     doveMangiare: "Lassi, kachori sabzi, tamatar chaat, malaiyo in winter, Banaras paan. Many vegetarian places.",
     comeArrivare:
       "From Delhi by overnight train: the Shiv Ganga Express leaves New Delhi around 8:05 pm and arrives at Banaras around 6:10 am, in a sleeper for 1,000-3,000 rupees depending on class; the daytime Vande Bharat takes about 8 hours. Flights from Delhi take about 1.5 hours; Lal Bahadur Shastri airport is about 26 km away, an hour by prepaid taxi to the ghats. Cars stop before the lanes: the last stretch is on foot or by e-rickshaw.",

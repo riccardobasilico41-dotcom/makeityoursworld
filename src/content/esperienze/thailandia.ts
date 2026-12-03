@@ -104,7 +104,7 @@ export const esperienzeThailandia: Esperienza[] = [
     durata: 'giornata intera',
     periodo: 'metà ottobre-metà maggio, quando il parco è aperto',
     costo: 'Il prezzo non me lo sono segnato.',
-    comePrenotare: 'tour organizzato da Khao Lak o Phuket',
+    comePrenotare: 'tour organizzato da Khao Lak o Phuket (noi siamo partiti da Khao Lak)',
     cosaPortare: 'costume, crema solare biodegradabile (obbligatoria in molti tour), maschera propria se si preferisce',
     perChiEAdatta: 'chiunque sappia nuotare',
     miaEsperienza:

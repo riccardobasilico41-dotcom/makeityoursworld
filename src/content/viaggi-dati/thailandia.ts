@@ -29,7 +29,7 @@ export const thailandiaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'gruppo organizzato con van e guida locale per il giro principale',
+    conChiSonoPartito: 'gruppo organizzato con van e guida locale per il giro principale, a marzo 2025',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'La crociera al tramonto sul lago Cheow Lan, Bond Island in canoa, Koh Phi Phi dal punto panoramico',
     cosaCambierei: undefined,
@@ -80,8 +80,8 @@ export const thailandiaMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 4 — Chumphon-Khao Sok',
       tratta: 'Chumphon → Khao Sok (circa 4h30)',
-      pernottamento: 'Smiley Bungalows',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'Smiley Bungalows, mi sembra (Khlong Sok)',
+      statoPernottamento: 'provato',
       intensita: 'medio',
       costiNoti: 'Ingresso al parco 220 THB a persona',
       destinazioneSlug: 'khao-sok',
@@ -101,8 +101,8 @@ export const thailandiaMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 6 — Khao Sok-Krabi',
       tratta: 'Lago Cheow Lan → Krabi (1h barca + 2h strada)',
-      pernottamento: 'da completare',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'un bell\'hotel vicino al mare ad Ao Nang',
+      statoPernottamento: 'provato',
       intensita: 'medio',
       destinazioneSlug: 'krabi',
       immagine: '/images/viaggi/thailandia/giorno-6-krabi-ao-nang.jpg',
@@ -111,8 +111,8 @@ export const thailandiaMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 7 — Krabi: Bond Island e canoa',
       tratta: 'Escursione di giornata intera a Bond Island e Koh Panyee',
-      pernottamento: 'da completare',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'un bell\'hotel vicino al mare ad Ao Nang',
+      statoPernottamento: 'provato',
       intensita: 'intenso',
       destinazioneSlug: 'krabi',
       immagine: '/images/viaggi/thailandia/giorno-7-james-bond-island.jpg',
@@ -121,8 +121,8 @@ export const thailandiaMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 8 — Krabi-Koh Phi Phi',
       tratta: 'Krabi → Koh Phi Phi, traghetto (circa 2h30)',
-      pernottamento: 'da completare',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'un bell\'hotel vicino al mare a Koh Phi Phi',
+      statoPernottamento: 'provato',
       intensita: 'medio',
       destinazioneSlug: 'koh-phi-phi',
       immagine: '/images/thailandia/maya-bay-faraglioni-riccardo.jpg',
@@ -131,8 +131,8 @@ export const thailandiaMeta: TripMeta = {
     {
       titoloGiorno: 'Giorno 9 — Koh Phi Phi-Krabi',
       tratta: 'Koh Phi Phi → Krabi, traghetto di ritorno',
-      pernottamento: 'da completare',
-      statoPernottamento: 'da-confermare',
+      pernottamento: 'un bell\'hotel vicino al mare ad Ao Nang',
+      statoPernottamento: 'provato',
       intensita: 'leggero',
       destinazioneSlug: 'krabi',
       immagine: '/images/viaggi/thailandia/giorno-9-loh-dalum-bay.jpg',

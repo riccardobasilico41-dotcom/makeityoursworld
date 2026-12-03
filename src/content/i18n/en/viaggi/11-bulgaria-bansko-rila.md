@@ -1,7 +1,7 @@
 # Bulgaria on the Snow: Skiing in Bansko and Rila Monastery
 
 **Stato bozza:** 🟢 ready for the site
-**Periodo del viaggio:** ski season
+**Periodo del viaggio:** March 2025
 **Durata:** 5-6 days
 **Compagni di viaggio:** with friends, rental car from Sofia, driven to Bansko
 **Categoria:** Europa · Bulgaria · sci · montagna · Balcani
@@ -57,12 +57,12 @@ The complex is enclosed by 24-meter-high stone walls, with over 300 rooms and 11
 
 *Practical rules for the visit: cover shoulders and knees to enter the church, no photos/video inside the religious buildings.*
 
-After the days on the snow, the monastery was the real twist of the trip: a total contrast, and probably the strongest memory of the whole tour.
+After the days on the snow, the monastery was the real twist of the trip: a total contrast, and probably the strongest memory of the whole tour. From the monastery we went back to Sofia and spent one night in the center.
 
 **In practice:** from Bansko to the monastery about 2 hours by road, from the monastery to Sofia about 2 more hours · complex and church free, Museum of Ecclesiastical History €5 · outside the walls there are restaurants and stalls for lunch · in winter the road up the Rila valley can be icy: leave early.
 
 ### Day 6 — Return
-Last stretch to Sofia and drop-off of the car at the airport. If your flight is in the afternoon, the morning is enough for a walk around central **Sofia**: the **Alexander Nevsky** cathedral with its gilded domes, the small early-Christian rotunda of **St George**, tucked into a courtyard between government buildings, and the Roman remains of **Serdica**, visible in the underpass of Serdika metro station. The center is walkable, and the car can be left in a paid parking lot.
+From central Sofia, where we slept, the last stretch is dropping off the car at the airport. If your flight is in the afternoon, the morning is enough for a walk around central **Sofia**: the **Alexander Nevsky** cathedral with its gilded domes, the small early-Christian rotunda of **St George**, tucked into a courtyard between government buildings, and the Roman remains of **Serdica**, visible in the underpass of Serdika metro station. The center is walkable, and the car can be left in a paid parking lot.
 
 Coming from the south, you can stop first at the **Boyana Church**, at the foot of Mount Vitosha, a UNESCO site for its frescoes from 1259, among the most important in medieval Eastern European art. Visitors go in small groups for a few minutes to protect the paintings, so on busy days there's a short wait. *Before returning the car, fill the tank and photograph it, as you did at pickup.*
 

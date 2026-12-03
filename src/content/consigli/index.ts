@@ -74,6 +74,8 @@ import { consiglioPortogalloOSpagnaNord } from './portogallo-o-spagna-del-nord'
 import { consiglioSriLankaOMaldive } from './sri-lanka-o-maldive'
 import { consiglioBerninaExpress } from './bernina-express-tirano-st-moritz'
 import { consiglioDomodossolaBerna } from './domodossola-berna-in-treno'
+import { consiglioDoveMangiareLima } from './dove-mangiare-a-lima'
+import { consiglioGiliTrawanganAirMeno } from './gili-trawangan-air-o-meno'
 
 /** Registro degli articoli «Consigli» (generato da tools/indice-consigli.mjs). */
 export const CONSIGLI: Consiglio[] = [
@@ -152,4 +154,6 @@ export const CONSIGLI: Consiglio[] = [
   consiglioSriLankaOMaldive,
   consiglioBerninaExpress,
   consiglioDomodossolaBerna,
+  consiglioDoveMangiareLima,
+  consiglioGiliTrawanganAirMeno,
 ]

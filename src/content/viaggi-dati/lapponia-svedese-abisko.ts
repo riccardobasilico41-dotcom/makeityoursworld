@@ -18,7 +18,7 @@ export const lapponiaSvedeseAbiskoMeta: TripMeta = {
   adattoA: ['coppie', 'amici', 'chi cerca l\'aurora boreale più delle grandi città'],
   puntiForti: [
     'Abisko ha uno dei microclimi più favorevoli al mondo per vedere l\'aurora, grazie al suo caratteristico "buco blu" di cielo sereno',
-    'Mix di attività molto diverse tra loro nello stesso soggiorno: seggiovia panoramica, motoslitta e husky sledding',
+    'Mix di attività molto diverse tra loro nello stesso soggiorno: seggiovia panoramica alla Aurora Sky Station e motoslitta sul lago ghiacciato',
     'Il contrasto tra le notti essenziali in stile STF e la spa dell\'Elite Hotel Frost al ritorno spezza bene il ritmo del viaggio',
   ],
   criticita: [
@@ -73,7 +73,7 @@ export const lapponiaSvedeseAbiskoMeta: TripMeta = {
       imageAlt: "La STF Abisko Turiststation innevata, con i suoi edifici in mattoni rossi e le persone che camminano nella neve",
     },
     {
-      titoloGiorno: 'Giorno 4 — Abisko: motoslitta e husky sotto l\'aurora',
+      titoloGiorno: 'Giorno 4 — Abisko: motoslitta e aurora',
       tratta: 'Abisko (parco nazionale)',
       pernottamento: 'STF Abisko Turiststation',
       statoPernottamento: 'provato',

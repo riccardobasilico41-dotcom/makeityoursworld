@@ -2,7 +2,7 @@ import type { Consiglio } from './tipi'
 
 export const consiglioBangkokRooftopBar: Consiglio = {
   slug: 'bangkok-rooftop-bar',
-  aggiornato: '2026-11-11',
+  aggiornato: '2026-12-03',
   immagine: '/images/thailandia/bangkok-skyline-notte-riccardo.jpg',
   imageAlt: {
     it: 'Bangkok di notte vista da un rooftop: grattacieli illuminati, finestre accese e la città che si perde fino all’orizzonte',
@@ -20,6 +20,8 @@ export const consiglioBangkokRooftopBar: Consiglio = {
       lead:
         'Bangkok ha più terrazze panoramiche di quasi ogni altra città al mondo. Ecco le tredici che valgono la salita, divise per atmosfera e budget.',
       corpo: `Per un primo rooftop a Bangkok le scelte sicure sono tre: lo **Sky Bar del Lebua**, per la vista sul fiume, il **Vertigo & Moon Bar** del Banyan Tree, per la terrazza aperta sopra Sathorn, e lo **Sky Beach** della torre MahaNakhon, il più alto della città. Chi vuole spendere meno sceglie **Tichuca** o **Octave** sulla Sukhumvit. A Bangkok sono stato più volte, e ogni volta ho provato un rooftop diverso: è il modo migliore per chiudere una giornata in città.
+
+*Il mio parere: il Lebua è il più famoso ma anche il più caro, un po' troppo secondo me. A me piace il rooftop del Le Méridien, perché è il giusto compromesso. Se cercate più vita notturna e più scena c'è Tichuca, che però non è una vera discoteca. Sono tutti belli, però.*
 
 Una regola vale per quasi tutti: **pantaloni lunghi e scarpe chiuse**. Con infradito, canottiera o pantaloncini spesso non si entra.
 
@@ -95,6 +97,8 @@ Dipende dal locale. Lo Sky Bar del Lebua accetta ospiti dai 7 anni, mentre Tichu
         'Bangkok has more sky bars than almost any city in the world. These are the thirteen worth the elevator ride, sorted by mood and budget.',
       corpo: `For a first rooftop in Bangkok there are three safe bets: **Sky Bar at Lebua**, for the river view, **Vertigo & Moon Bar** at the Banyan Tree, for the open-air deck above Sathorn, and **Sky Beach** on the MahaNakhon tower, the highest in town. If you want to spend less, pick **Tichuca** or **Octave** on Sukhumvit. I've been to Bangkok several times, and every time I tried a different rooftop: it's the best way to end a day in the city.
 
+*My take: Lebua is the most famous but also the most expensive, a bit too much in my opinion. I like the Le Méridien rooftop, because it's the right compromise. If you want more nightlife and more of a scene there's Tichuca, though it isn't a real club. They're all beautiful, though.*
+
 One rule applies almost everywhere: **long trousers and closed shoes**. In flip-flops, a tank top or shorts you often won't get in.
 
 ## The 13 best rooftop bars in Bangkok
@@ -168,6 +172,8 @@ It depends on the venue. Sky Bar at Lebua admits guests from age 7, while Tichuc
       lead:
         'Bangkok tiene más terrazas panorámicas que casi cualquier otra ciudad del mundo. Estas son las trece que merecen la subida, según ambiente y presupuesto.',
       corpo: `Para un primer rooftop en Bangkok hay tres apuestas seguras: el **Sky Bar del Lebua**, por las vistas al río, el **Vertigo & Moon Bar** del Banyan Tree, por la terraza al aire libre sobre Sathorn, y el **Sky Beach** de la torre MahaNakhon, el más alto de la ciudad. Quien quiera gastar menos tiene **Tichuca** u **Octave** en Sukhumvit. He estado en Bangkok varias veces, y cada vez probé un rooftop distinto: es la mejor manera de cerrar un día en la ciudad.
+
+*Mi opinión: el Lebua es el más famoso pero también el más caro, un poco demasiado para mi gusto. A mí me gusta el rooftop del Le Méridien, porque es el término medio justo. Si buscáis más vida nocturna y más ambiente está Tichuca, que de todos modos no es una discoteca de verdad. Eso sí, todos son bonitos.*
 
 Hay una regla que vale casi en todas partes: **pantalón largo y zapato cerrado**. Con chanclas, camiseta de tirantes o pantalón corto muchas veces no se entra.
 

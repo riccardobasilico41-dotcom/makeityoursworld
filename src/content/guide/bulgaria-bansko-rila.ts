@@ -3,8 +3,8 @@ import type { Guida } from './types'
 /**
  * Guida PDF «Bulgaria on the snow». Il racconto viene da
  * src/content/viaggi/11-bulgaria-bansko-rila.md e da
- * src/content/viaggi-dati/bulgaria-bansko-rila.ts (anno del viaggio e nome
- * dell'hotel non annotati). Dati di Paese: Viaggiare Sicuri, scheda Bulgaria
+ * src/content/viaggi-dati/bulgaria-bansko-rila.ts. Viaggio di marzo 2025; il nome
+ * dell'hotel di Bansko Rick non lo ricorda; dopo Rila una notte in centro a Sofia. Dati di Paese: Viaggiare Sicuri, scheda Bulgaria
  * (agg. 30/7/2026, in vigore il 2/12/2026). La Bulgaria usa l'euro dal 1/1/2026:
  * i prezzi in lev del viaggio sono convertiti al cambio fisso 1,95583.
  * Prezzi e orari ricontrollati sui siti ufficiali il 2/12/2026.
@@ -21,7 +21,7 @@ export const guidaBulgariaBanskoRila: Guida = {
   autore: "Rick",
   verificatoAl: "dicembre 2026",
   intro: [
-    "Dallo sci in Bulgaria non mi aspettavo grandi cose, e così è stato: piste carine, ben tenute, niente di esagerato rispetto alle Alpi. Ci si va per l'esperienza un po' esotica di sciare fuori dal solito giro, spendendo poco. Il finale a sorpresa è stato il Monastero di Rila, sulla strada del ritorno verso Sofia.",
+    "A Bansko ci sono andato a marzo 2025. Dallo sci in Bulgaria non mi aspettavo grandi cose, e così è stato: piste carine, ben tenute, niente di esagerato rispetto alle Alpi. Ci si va per l'esperienza un po' esotica di sciare fuori dal solito giro, spendendo poco. Il finale a sorpresa è stato il Monastero di Rila, sulla strada del ritorno verso Sofia.",
     "In questa guida ci sono le tratte con chilometri e tempi, lo skipass e le date della stagione 2026/27, le regole per guidare d'inverno, la vignetta, i musei di Rila, ambasciata e ospedali, e un frasario di bulgaro con l'alfabeto cirillico.",
     "Dal 1° gennaio 2026 la Bulgaria usa l'euro. Fino a fine 2026 i prezzi sono esposti in euro e in lev; le cifre in lev dei vecchi racconti si dividono per 1,95583. Ho ricontrollato i dati a dicembre 2026: lo skipass è salito rispetto al mio viaggio.",
   ],
@@ -60,7 +60,7 @@ export const guidaBulgariaBanskoRila: Guida = {
       mangiare: [
         { nome: "Mehana del centro vecchio", cosa: "Kapama in pentola di coccio, banitsa, shopska salata e rakia. Nel viaggio 15-20 € a testa a cena", stato: "usato", avviso: "Nome del locale non annotato.", fonti: [] },
       ],
-      dormire: "Hotel a pochi minuti a piedi dalla stazione della gondola, nome non annotato. Alternative citate nel viaggio: Hotel Dumanov e La Vien Guest House (economici), Hotel Ida e MPM Hotel Sport (fascia media), Kempinski Hotel Grand Arena, di fronte alla gondola, e Premier Luxury Mountain Resort (fascia alta).",
+      dormire: "Hotel a pochi minuti a piedi dalla stazione della gondola; il nome non lo ricordo. Alternative citate nel viaggio: Hotel Dumanov e La Vien Guest House (economici), Hotel Ida e MPM Hotel Sport (fascia media), Kempinski Hotel Grand Arena, di fronte alla gondola, e Premier Luxury Mountain Resort (fascia alta).",
       nota: "Dal 15 novembre al 1° marzo le gomme invernali sono obbligatorie; con neve e ghiaccio servono le catene, e con le catene si va al massimo a 50 km/h. Viaggia con la luce: l'ultimo tratto verso Bansko può essere innevato. Chiedi al banco se l'auto ha la vignetta.",
     },
     {
@@ -104,7 +104,7 @@ export const guidaBulgariaBanskoRila: Guida = {
       mangiare: [
         { nome: "Ristoranti fuori dalle mura del monastero", cosa: "Pranzo veloce prima di ripartire", stato: "non-provato", fonti: [] },
       ],
-      dormire: "Non annotato nel viaggio: la notte prima del volo si può passare a Sofia o vicino all'aeroporto.",
+      dormire: "Dopo il monastero siamo tornati a Sofia e abbiamo dormito una notte in centro; il nome dell'hotel non lo ricordo. Il centro è comodo per il giro a piedi del giorno dopo, e l'aeroporto è a circa 10 km.",
       nota: "Per il monastero si lascia l'autostrada Struma all'altezza di Kocherinovo. La strada nella valle di Rila d'inverno può essere ghiacciata: parti presto e arriva a Sofia con la luce.",
       costiNoti: ["Museo di Storia Ecclesiastica: 5 € (2026)"],
     },
@@ -354,7 +354,7 @@ export const guidaBulgariaBanskoRila: Guida = {
     { titolo: "La discesa notturna", path: "/esperienze/bulgaria/discesa-notturna-bansko" },
   ],
   nonVerificato: [
-    "Anno del viaggio e nome dell'hotel di Bansko: non annotati",
+    "Nome dell'hotel di Bansko e di quello di Sofia: Rick non li ricorda",
     "Prezzi 2026/27 degli skipass di più giorni e sconti online (il listino ufficiale riporta solo il giornaliero a 45 €)",
     "Giorno e orari 2026/27 dello sci notturno sulla discesa fino al paese",
     "Prezzo 2026 in euro della Chiesa di Boyana e orari esatti",

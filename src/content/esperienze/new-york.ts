@@ -152,9 +152,11 @@ export const esperienzeNewYork: Esperienza[] = [
     comePrenotare: 'con qualche giorno di anticipo, soprattutto per le partite serali più richieste',
     cosaPortare: 'nessun requisito particolare',
     perChiEAdatta: 'chiunque voglia vedere lo sport americano dal vivo, tra i tifosi di casa',
+    miaEsperienza:
+      'Noi abbiamo visto gli Yankees allo Yankee Stadium e ce ne siamo andati a metà: non conoscevamo le regole e l\'abbiamo trovata noiosa. Colpa nostra. Chi ci va, si legga le regole prima.',
     giudizio: 'da-verificare',
     alternative: ['New York Liberty (WNBA) al Barclays Center, alternativa al baseball se si preferisce il basket in questo periodo dell\'anno'],
-    tripSlugs: [],
+    tripSlugs: ['new-york-itinerario'],
     imageAlt: 'Le tribune gremite e il campo da baseball illuminato durante una partita serale allo Yankee Stadium, New York',
     immagine: '/images/new-york/partita-sportiva-live.jpg',
   },

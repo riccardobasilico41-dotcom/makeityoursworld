@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-*Il mio ricordo: anche Londra per me è casa. Ho fatto l'università nel Surrey e ci ho vissuto un anno, lavorando in centro.*
+*Il mio ricordo: anche Londra per me è casa. Ho fatto il master alla Kingston University, a Kingston upon Thames, e poi ho vissuto circa un anno a Londra, lavorando in centro. Kingston è proprio lì, sul Tamigi a sud-ovest della città: è il primo giorno del [viaggio a sud di Londra, tra Kingston, Richmond Park, Brighton e le Seven Sisters](/viaggi/brighton-seven-sisters).*
 
 I primi quattro giorni sono a **Londra**, senza auto: metropolitana, bus e tante ore a piedi lungo il Tamigi. Poi si prende il treno a Paddington e si scende a **Oxford**, la città dei college. Lì si ritira l'auto e si entra nelle **Cotswolds**, le colline dei villaggi di pietra color miele. L'ultimo tratto porta a **Bath**, con le terme romane, da dove il treno riporta a Londra.
 
@@ -107,7 +107,7 @@ Poi si sale al **Circus** e al **Royal Crescent**, i palazzi georgiani del Sette
 - **Chi guida non beve.** Nemmeno una pinta al pub di villaggio.
 
 ## Chiusura personale
-Per me Londra resta casa: ho fatto l'università nel Surrey e ci ho vissuto un anno, lavorando in centro. Nelle Cotswolds la guida a sinistra per me è ok, ma bisogna allenarsi un po', e in campagna ogni tanto le strade sono strette.
+Per me Londra resta casa: ho fatto il master alla Kingston University, a Kingston upon Thames, e poi ho vissuto circa un anno in città, lavorando in centro. Nelle Cotswolds la guida a sinistra per me è ok, ma bisogna allenarsi un po', e in campagna ogni tanto le strade sono strette.
 
 ## Nota su questa bozza
 Fonti (spostate dalla chiusura il 10/11/2026): Le informazioni pratiche vengono da fonti ufficiali: gov.uk (ETA, ingresso dei cittadini UE, patente e limiti alcol), Transport for London (Congestion Charge), NHS (TEAM), VisitBritain (prese), il Natural History Museum, VisitCotswolds e National Rail, verificate a novembre 2026. Tempi dei treni indicativi. Orari, prezzi e regole cambiano: vanno ricontrollati prima di partire.

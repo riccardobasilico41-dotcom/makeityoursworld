@@ -585,7 +585,7 @@ export const destinazioniCostaRica: Destinazione[] = [
     costi: "Cerro Tortuguero 6$ boat + 3$ entry; night turtle walk about 40$ per person; national park around 15 dollars, bought online on the SINAC portal. Rough daily budget per person for 2026: low €60-90 (cabinas in the village, sodas, shared trips); mid €130-190 (hotel with dinner, kayak and guided trips); high from €250 (canal lodge package with transfers, meals and tours).",
     erroriDaEvitare: [],
     miaEsperienza:
-      "Tortuguero is gorgeous. It looks a lot like the Amazon and it's fantastic for nature. Even the boat ride from Moín, along jungle canals with crocodiles and monkeys on the banks, was one of the best transfers of the whole trip.",
+      "Tortuguero is gorgeous. It looks a lot like the Amazon and it's fantastic for nature. Even the boat ride from Moín, along jungle canals with crocodiles and monkeys on the banks, was one of the best transfers of the whole trip. Kayaking at dawn in the canals was beautiful. The turtles, though, we didn't see: in late November it wasn't nesting season.",
     luoghi: [
       {
         nome: "Tortuguero canals",
@@ -1483,7 +1483,7 @@ export const destinazioniCostaRica: Destinazione[] = [
     costi: "Whale watching $70 per person; horseback riding $52 per person; surfing $70 for 4 boards a day; yoga $10 per person; Marino Ballena Park $6. Daily budget per person, indicative for 2026: low €55-85 (hostel or cabinas, sodas, beach and waterfalls); mid €130-190 (hotel with pool, whale watching or horseback ride, restaurant dinners); high from €260 (hillside lodge with a view, private tours and Isla del Caño).",
     erroriDaEvitare: ["Trusting improvised operators for whale watching: better a serious one like Uvita Ballena Jorobada, and always ask about insurance"],
     miaEsperienza:
-      "In Uvita I did a bit of everything. For the whale tour I recommend Uvita Ballena Jorobada. At Rancho La Merced we did the sunset horseback ride on the beach: I fell off, because I'm not an experienced rider, but it's beautiful. The animals are treated well, which matters hugely to me, and they're gentle. Highly recommended. Costa Rica is also great for surfing, and here I went with Ariel. And the Cola de la Ballena at low tide is still one of the most beautiful landscapes of the trip.",
+      "In Uvita I did a bit of everything. For the whale tour I recommend Uvita Ballena Jorobada. At Rancho La Merced we did the sunset horseback ride on the beach: I fell off, because I'm not an experienced rider, but it's beautiful. The animals are treated well, which matters hugely to me, and they're gentle. Highly recommended. Costa Rica is also great for surfing, and here I went with Ariel. And the Cola de la Ballena at low tide is still one of the most beautiful landscapes of the trip. The whales, though, we didn't see: in late November it wasn't the season. From here we also went to Corcovado, starting from Drake Bay, and it's amazing.",
       "luoghi": [
       {
         "nome": "Marino Ballena National Park and Cola de la Ballena",
@@ -1533,7 +1533,7 @@ export const destinazioniCostaRica: Destinazione[] = [
         "quando": "The best period is December to April.",
         "tempo": "1-2 days",
         "url": "https://www.visitcostarica.com/",
-        "consiglio": "Book well ahead: Costa Rica's tourism board says at least six months.",
+        "consiglio": "Book well ahead: Costa Rica's tourism board says at least six months. I did it starting from Drake Bay, and it's amazing.",
         "orari": "Daily 7am-4pm; the Sirena sector is closed in October",
         "costo": "USD 15 for foreigners, about €13, plus the mandatory guide",
         "lat": 8.48048,

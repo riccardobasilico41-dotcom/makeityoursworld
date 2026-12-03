@@ -87,7 +87,13 @@ Il **canyon del Tara** è profondo fino a 1.300 metri, tra i più profondi d'Eur
 
 Nel pomeriggio siamo scesi verso sud attraverso il **canyon della Morača**, con sosta al monastero di Morača del Duecento, fino a **Podgorica** o di nuovo sulla costa per l'ultima notte, secondo l'aeroporto del volo di rientro.
 
-**In pratica:** rafting sul tratto classico indicativamente 50-80 € a persona con pranzo, prenotare con operatori seri e con giubbotto e casco · zipline sul ponte 20-30 € · Žabljak-Podgorica circa 3 ore via Morača.
+Messo tutto in un giorno, però, è troppo. Il rafting parte nella zona di Šćepan Polje, a quasi due ore di strada da Žabljak, e mezza giornata sul fiume non lascia il tempo di scendere con calma per la Morača. Conviene scegliere.
+
+- **In un giorno solo:** il ponte sul Tara la mattina, con la zipline per chi vuole, poi la discesa per il canyon della Morača, con il monastero, fino a Podgorica in serata. Senza rafting. Sono circa 110 km, due ore dal ponte al monastero e un'ora dal monastero a Podgorica.
+- **In un giorno solo, con il rafting:** rafting la mattina, poi Podgorica passando da Plužine e Nikšić, senza la Morača. Circa 140 km e almeno tre ore e mezza di strada dopo il fiume: una giornata lunga.
+- **Con un giorno in più:** il primo giorno solo il ponte e il rafting, con la notte a Žabljak o in un campo di rafting vicino a Šćepan Polje; il secondo la Morača, il monastero e Podgorica. Il viaggio diventa di 11 giorni.
+
+**In pratica:** rafting sul tratto classico indicativamente 50-80 € a persona con pranzo, prenotare con operatori seri e con giubbotto e casco · zipline sul ponte 20-30 € · Žabljak-ponte circa mezz'ora · Žabljak-Šćepan Polje quasi 2 ore · Žabljak-Podgorica circa 3 ore via Morača · Šćepan Polje-Podgorica almeno 3 ore e mezza via Nikšić · tempi senza soste, sulle strade di montagna servono margini.
 
 ### Giorno 10 — Podgorica e partenza
 L'ultimo giorno è di rientro. **Podgorica** è una capitale giovane e poco monumentale, ricostruita dopo la guerra: chi ha qualche ora vede la torre dell'orologio del quartiere ottomano di Stara Varoš, il ponte sul fiume Ribnica e la cattedrale ortodossa della Resurrezione, con i mosaici dorati. Poi abbiamo riconsegnato l'auto in aeroporto. Chi vola da Tivat torna sulla costa la sera prima e passa l'ultima mattina sulle Bocche.
@@ -173,6 +179,8 @@ Il Montenegro è un viaggio di contrasti a distanza ravvicinata: le pietre venez
 Itinerario e informazioni pratiche costruiti con ricerca documentale (ente nazionale del turismo, parchi nazionali del Montenegro, Viaggiare Sicuri, noleggiatori, guide e blog recenti), aggiornati a ottobre 2026. Prezzi di mura, parchi, traghetti, noleggi e alloggi cambiano spesso e sono indicativi: vanno riverificati prima di partire. Il viaggio è di Rick (confermato): il testo è in voce di guida e i suoi ricordi si aggiungono dal diario.
 
 ## Materiale grezzo (appunti, non ancora editato)
+**Note di redazione (03/12/2026):** Giorno 9 troppo pieno: lasciati 10 giorni e aggiunte tre opzioni (un giorno senza rafting via Morača; un giorno con rafting e rientro via Nikšić; un giorno in più). Tempi OSRM: Žabljak-ponte 23 km/31 min, ponte-monastero di Morača 89 km/1h50, monastero-Podgorica 46 km/1h, Žabljak-Šćepan Polje 77 km/1h50, Šćepan Polje-Podgorica 140 km/3h15 (senza traffico).
+
 **Note di redazione (ottobre 2026):** Ricordi personali da aggiungere dal diario. Da integrare: alloggi usati e prezzi pagati, noleggiatore, operatore di rafting. Foto dei giorni da recuperare.
 
 Prezzi verificati il 30/10/2026: parchi nazionali dal listino ufficiale nparkovi.me (Lovćen 3 €, Durmitor 5 €, Skadar 5 € al giorno a persona); documenti, tassa di soggiorno, salute, guida, frontiere e traghetti dalla scheda Viaggiare Sicuri del 21/08/2026 (CIE solo fino a 30 giorni; nessun traghetto diretto Italia-Montenegro nell'estate 2026: corretta la voce Bari-Bar); mura di Kotor 15 € confermati dalle guide 2026 (gli 8 € erano un dato vecchio o di bassa stagione).
