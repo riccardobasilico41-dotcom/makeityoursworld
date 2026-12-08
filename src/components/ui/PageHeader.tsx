@@ -117,7 +117,11 @@ export async function PageHeader({
       </h1>
       {lead && <div className={`mt-6 max-w-[52ch] text-lg leading-relaxed ${chiaro ? 'text-cream' : 'text-stone'}`}>{lead}</div>}
       {riquadro && <div className="mt-8">{riquadro}</div>}
-      {meta && <div className={`mt-8 border-t pt-6 ${chiaro ? 'border-cream/25 text-cream' : 'border-ink/15'}`}>{meta}</div>}
+      {/* sulla foto scura il testo secondario resta crema anche se chi passa `meta` scrive text-stone
+          (era 1,15:1 nelle destinazioni) */}
+      {meta && (
+        <div className={`mt-8 border-t pt-6 ${chiaro ? 'border-cream/25 text-cream [&_.text-stone]:text-cream' : 'border-ink/15'}`}>{meta}</div>
+      )}
       {actions && <div className="mt-8 flex flex-wrap items-center gap-6">{actions}</div>}
     </div>
   )

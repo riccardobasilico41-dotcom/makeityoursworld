@@ -137,6 +137,47 @@ export function alternaSalvato(el: ElementoSalvato) {
   else aggiungiSalvato(el)
 }
 
+/** Aggiunge più elementi in un colpo (lista condivisa), saltando quelli già salvati. */
+export function aggiungiTutti(elementi: ElementoSalvato[]) {
+  const lista = snapshot()
+  const nuovi = elementi.filter((e) => !isSalvato(lista, e)).map((e) => ({ ...e, href: canonicoHref(e.href) }))
+  if (nuovi.length) salva([...lista, ...nuovi])
+}
+
+// --- Lista condivisa: /salvati?v=<viaggi>&d=<destinazioni>&e=<esperienze>, slug canonici separati da virgole ---
+
+const PARAMETRO: Record<TipoSalvato, string> = { viaggio: 'v', destinazione: 'd', esperienza: 'e' }
+const SEZIONE: Record<TipoSalvato, string> = { viaggio: '/viaggi/', destinazione: '/destinazioni/', esperienza: '/esperienze/' }
+/** Slug del viaggio, oppure «paese/slug» per destinazioni ed esperienze. */
+const ID_VALIDO = /^[a-z0-9-]{1,80}(?:\/[a-z0-9-]{1,80})?$/
+const MAX_CONDIVISI = 60
+
+export type RiferimentoSalvato = { tipo: TipoSalvato; id: string; href: string }
+
+/** Query string della lista (senza «?»): solo tipi e slug, niente titoli né foto. */
+export function queryCondivisione(lista: Pick<ElementoSalvato, 'tipo' | 'id'>[]): string {
+  const p = new URLSearchParams()
+  for (const tipo of TIPI) {
+    const ids = lista.filter((e) => e.tipo === tipo && ID_VALIDO.test(e.id)).map((e) => e.id)
+    if (ids.length) p.set(PARAMETRO[tipo], ids.join(','))
+  }
+  return p.toString().replace(/%2C/g, ',').replace(/%2F/g, '/')
+}
+
+/** Legge una lista condivisa dall'URL; gli slug non validi vengono scartati. */
+export function leggiCondivisione(params: { get(nome: string): string | null }): RiferimentoSalvato[] {
+  const out: RiferimentoSalvato[] = []
+  for (const tipo of TIPI) {
+    const ids = (params.get(PARAMETRO[tipo]) ?? '').split(',').map((s) => s.trim()).filter((s) => ID_VALIDO.test(s))
+    for (const id of new Set(ids)) {
+      // i viaggi hanno uno slug solo, destinazioni ed esperienze «paese/slug»
+      if ((tipo === 'viaggio') === id.includes('/')) continue
+      out.push({ tipo, id, href: SEZIONE[tipo] + id })
+    }
+  }
+  return out.slice(0, MAX_CONDIVISI)
+}
+
 /** true solo dopo l'idratazione: per non mostrare lo stato vuoto prima di aver letto il browser. */
 export function useIdratato(): boolean {
   return useSyncExternalStore(

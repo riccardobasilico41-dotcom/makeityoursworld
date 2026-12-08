@@ -21,6 +21,7 @@ import { PracticalInfo } from '@/components/ui/PracticalInfo'
 import { CountrySheet } from '@/components/CountrySheet'
 import { PrimaDiPartire } from '@/components/scheda/PrimaDiPartire'
 import { FaqPaese } from '@/components/FaqPaese'
+import { ConsigliPaese } from '@/components/ConsigliPaese'
 import { MappaPaeseSezione } from '@/components/MappaPaeseSezione'
 import { JsonLd } from '@/components/JsonLd'
 import { breadcrumbJsonLd, paginaLuogoJsonLd } from '@/lib/structured-data'
@@ -429,6 +430,9 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
         </Container>
       </section>
       )}
+
+      {/* Le guide pratiche dei Consigli che parlano del Paese */}
+      <ConsigliPaese paeseSlug={paeseSlug} nomePaese={paese.nome} />
 
       {/* Mappa dopo destinazioni ed esperienze: in alto spingeva il viaggio e le card una
           schermata più giù; qui riassume sul contorno del Paese quello che si è appena visto */}

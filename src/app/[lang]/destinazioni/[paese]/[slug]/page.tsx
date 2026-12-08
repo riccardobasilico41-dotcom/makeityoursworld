@@ -296,7 +296,7 @@ export default async function DestinazionePage({
         media={destinazione.immagine ? { tipo: 'foto', src: destinazione.immagine, alt: destinazione.imageAlt } : undefined}
         meta={
           date ? (
-            <p className="text-sm text-stone">
+            <p className="text-sm">
               {ETICHETTA_AGGIORNATO[lingua]} <time dateTime={date.aggiornato}>{dataLeggibile(date.aggiornato, lingua)}</time>
             </p>
           ) : undefined

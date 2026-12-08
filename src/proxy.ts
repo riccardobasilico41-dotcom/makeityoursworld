@@ -2,7 +2,7 @@ import { NextResponse, type NextRequest } from 'next/server'
 import { canonico, localizza, schedaInesistente } from '@/lib/i18n/percorsi'
 import { LINGUE_PUBBLICATE, SEGMENTI, isLingua } from '@/lib/i18n/config'
 import { VECCHI_SLUG_VIAGGI } from '@/lib/vecchi-slug'
-import { HEADER_LINGUA } from '@/lib/i18n/lingua-header'
+import { HEADER_LINGUA, HEADER_LINGUA_INCERTA } from '@/lib/i18n/lingua-header'
 
 /*
  * Lingue negli indirizzi. Ogni indirizzo pubblico (/trips/japan-itinerary,
@@ -17,6 +17,8 @@ import { HEADER_LINGUA } from '@/lib/i18n/lingua-header'
 
 // parole italiane del primo segmento che in inglese cambiano: senza prefisso sono vecchi indirizzi italiani
 const VECCHI_IT = new Set(Object.keys(SEGMENTI.en).filter((k) => SEGMENTI.en[k] !== k))
+// primo segmento degli indirizzi inglesi delle sezioni (/trips, /destinations…)
+const SEZIONI_EN = new Set(Object.values(SEGMENTI.en))
 
 /** Segmento interno senza rotta: chi ci viene riscritto riceve la 404 globale. */
 const NON_TROVATA = '_pagina-non-trovata'
@@ -77,6 +79,10 @@ export function proxy(request: NextRequest) {
   // e senza questo non saprebbe in che lingua rispondere a /it/pagina-inesistente
   const headers = new Headers(request.headers)
   headers.set(HEADER_LINGUA, lingua)
+  // /xyz: niente prefisso e nessuna sezione inglese, l'inglese è solo dedotto. Se la pagina non esiste,
+  // la 404 globale risponde nella lingua del browser (Accept-Language), non sempre in inglese.
+  if (lingua === 'en' && primo && !SEZIONI_EN.has(primo)) headers.set(HEADER_LINGUA_INCERTA, '1')
+  else headers.delete(HEADER_LINGUA_INCERTA)
   return NextResponse.rewrite(url, { request: { headers } })
 }
 
