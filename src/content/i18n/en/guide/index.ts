@@ -51,6 +51,16 @@ import { guidaCapitaliBaltiche } from './capitali-baltiche'
 import { guidaEgittoMare } from './egitto-mare-luxor-cairo'
 import { guidaMaroccoCittaImperiali } from './marocco-citta-imperiali'
 import { guidaThailandiaNord } from './thailandia-nord'
+import { guidaBoliviaItinerario } from './bolivia-itinerario'
+import { guidaBrasileItinerario } from './brasile-itinerario'
+import { guidaCalifornia } from './california-road-trip'
+import { guidaCentroAmericaItinerario } from './centro-america-itinerario'
+import { guidaHokkaidoSciGiappone } from './hokkaido-sci-giappone'
+import { guidaOkinawaEstate } from './okinawa-estate'
+import { guidaArabiaSaudita } from './arabia-saudita-itinerario'
+import { guidaStopoverGolfo } from './stopover-golfo'
+import { guidaPragaWeekend } from './praga-weekend'
+import { guidaViennaWeekend } from './vienna-weekend'
 
 /**
  * Guide PDF tradotte in inglese: slug del viaggio (italiano, canonico) → guida.
@@ -119,4 +129,14 @@ export const guide: Record<string, Guida> = {
   'egitto-mare-luxor-cairo': guidaEgittoMare,
   'marocco-citta-imperiali': guidaMaroccoCittaImperiali,
   'thailandia-nord': guidaThailandiaNord,
+  'bolivia-itinerario': guidaBoliviaItinerario,
+  'brasile-itinerario': guidaBrasileItinerario,
+  'california-road-trip': guidaCalifornia,
+  'centro-america-itinerario': guidaCentroAmericaItinerario,
+  'hokkaido-sci-giappone': guidaHokkaidoSciGiappone,
+  'okinawa-estate': guidaOkinawaEstate,
+  'arabia-saudita-itinerario': guidaArabiaSaudita,
+  'stopover-golfo': guidaStopoverGolfo,
+  'praga-weekend': guidaPragaWeekend,
+  'vienna-weekend': guidaViennaWeekend,
 }
