@@ -105,7 +105,7 @@ export const guidaGiavaBaliGili: Guida = {
       mangiare: [],
       dormire: 'Yogyakarta, Prawirotaman.',
       nota: 'Shoulders and legs covered. The trip notes that on Mondays the temple area may be closed for maintenance: check on the website when you buy. Tickets only on InJourney (call centre WhatsApp +62 811 2688 000).',
-      costiNoti: ['Prambanan about 25 dollars for foreigners (from the trip, not confirmed)'],
+      costiNoti: ['Prambanan about $25 for foreigners (from the trip, not confirmed)'],
     },
     {
       numero: 3,
@@ -444,7 +444,7 @@ export const guidaGiavaBaliGili: Guida = {
     { titolo: 'Sunrise at Bromo', path: '/esperienze/indonesia/alba-bromo-jeep' },
   ],
   nonVerificato: [
-    'Foreigners\' fees for Borobudur and Prambanan: the InJourney website only shows them during purchase; the 25 dollars for Prambanan from the trip is not confirmed. The Monday maintenance closure is not confirmed by an official source',
+    'Foreigners\' fees for Borobudur and Prambanan: the InJourney website only shows them during purchase; the $25 for Prambanan from the trip is not confirmed. The Monday maintenance closure is not confirmed by an official source',
     'Jatiluwih entry: latest official fee found 50,000 IDR (April 2024), 75,000 IDR in the trip',
     'Prices at Uluwatu (temple and Kecak), Tegalalang, Padang Padang and for the Batur permit: only from the trip and the press, no official website',
     'Opening hours and tickets of the kraton and Taman Sari: the official website does not publish them',

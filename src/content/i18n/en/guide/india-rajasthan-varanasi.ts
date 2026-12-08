@@ -52,7 +52,7 @@ export const fontiIndia: FonteGuida[] = [
 
 /** Exchange rate used in both guides. */
 export const cambioIndia =
-  'Reference exchange rate: 1 € = 100.95 INR and 1 € = 1.0856 USD (ECB, 2 Dec 2026). For 1,000 rupees count about 9.90 €; a $25 e-Visa is about 23 €.'
+  'Reference exchange rate: €1 = 100.95 INR and €1 = 1.0856 USD (ECB, 2 Dec 2026). For 1,000 rupees count about €9.90; a $25 e-Visa is about €23.'
 
 export const ingressoIndia: RigaTabella[] = [
   { voce: 'Passport', valore: 'At least six months\' remaining validity from the date of the e-Visa application, with two blank pages.', fonti: ['vs'] },
@@ -78,7 +78,7 @@ export const saluteIndia: RigaTabella[] = [
 ]
 
 export const soldiIndia: RigaTabella[] = [
-  { voce: 'Currency', valore: 'Indian rupee (INR). On 2 December 2026, 1 € was worth 100.95 INR.', fonti: ['vs', 'cambio'] },
+  { voce: 'Currency', valore: 'Indian rupee (INR). On 2 December 2026, €1 was worth 100.95 INR.', fonti: ['vs', 'cambio'] },
   { voce: 'Withdrawals', valore: 'At the ATMs of the big banks (SBI, HDFC, ICICI, Axis), often with a cap of 10,000 rupees per withdrawal and a local fee. Make your first withdrawal at the airport.' },
   { voce: 'Cards', valore: 'Accepted in hotels, upmarket restaurants, fixed-price shops and for online monument tickets.', fonti: ['vs'] },
   { voce: 'Cash', valore: 'For tuk-tuks, boats, markets, temple offerings, shoe deposits, toilets and tips. Keep 100 and 200 notes: change for a 500 is often a problem.' },
@@ -756,21 +756,21 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
   ],
   budget: {
     righe: [
-      { voce: 'Flight Italy-Delhi', costo: '450-900 €', nota: 'return, indicative' },
-      { voce: '30-day e-Tourist Visa', costo: '$25', nota: 'about 23 €, plus the bank fee' },
+      { voce: 'Flight Italy-Delhi', costo: '€450-900', nota: 'return, indicative' },
+      { voce: '30-day e-Tourist Visa', costo: '$25', nota: 'about €23, plus the bank fee' },
       { voce: 'Delhi-Varanasi night train, 2A', costo: '1,000-3,000 rupees', nota: 'indicative; a bit more on 12Go' },
       { voce: 'Varanasi-Agra night train, 3A', costo: '1,000-3,000 rupees', nota: 'indicative' },
-      { voce: 'Driver Agra-Udaipur, 12 days', costo: '2,800-4,000 rupees a day', nota: 'about 28-40 € a day; tolls and tip to be agreed' },
+      { voce: 'Driver Agra-Udaipur, 12 days', costo: '2,800-4,000 rupees a day', nota: 'about €28-40 a day; tolls and tip to be agreed' },
       { voce: 'Boat at dawn in Varanasi', costo: '800-1,500 rupees', nota: 'for the boat' },
       { voce: 'Taj Mahal, two entries', costo: '2,600 rupees', nota: '1,100 + 200 per entry' },
       { voce: 'Ranthambore safaris, two shifts', costo: '4,800-6,050 rupees', nota: 'canter or gypsy, foreigners 2026-27' },
-      { voce: 'Monument entry fees, total', costo: '10,000-12,000 rupees', nota: 'about 100-120 €, safaris excluded' },
+      { voce: 'Monument entry fees, total', costo: '10,000-12,000 rupees', nota: 'about €100-120, safaris excluded' },
       { voce: 'Night in the desert', costo: '3,000-8,000 rupees', nota: 'per person, with dinner, breakfast and camel' },
       { voce: 'Udaipur-Delhi return', nota: 'we took the train; the flight costs 4,000-8,000 rupees if booked early' },
       { voce: 'Maharaja dinners in Jaipur', nota: 'Jamavar with a deposit when booking; prices not noted' },
-      { voce: 'Hotels, 16 nights', nota: 'from 1,500 rupees in a guesthouse; mid-range 90-140 € a day per person all-inclusive' },
+      { voce: 'Hotels, 16 nights', nota: 'from 1,500 rupees in a guesthouse; mid-range €90-140 a day per person all-inclusive' },
     ],
-    nota: 'Indicative ranges per person sharing a double room, long-haul flights excluded: budget 40-60 € a day, mid-range 90-140 €, upper range from 250 €. The two night trains save you two hotel nights.',
+    nota: 'Indicative ranges per person sharing a double room, long-haul flights excluded: budget €40-60 a day, mid-range €90-140, upper range from €250. The two night trains save you two hotel nights.',
     cambio: cambioIndia,
     cambioFonti: ['cambio'],
   },

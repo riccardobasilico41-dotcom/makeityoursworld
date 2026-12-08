@@ -21,7 +21,7 @@ import type { ContattoGuida, FonteGuida, FraseGuida, Guida, RigaTabella, Sezione
  * - e-Tourist Visa fees: official table on indianvisaonline.gov.in.
  * - Taj Mahal, Agra Fort, Itimad-ud-Daulah, Mehtab Bagh: official website tajmahal.gov.in.
  * - Tamil Nadu temples and phones: Indian press (DT Next, The Federal), September-October 2026.
- * - Exchange rate: ECB, 2 Dec 2026 (1 € = 100.949 INR; 1 € = 1.0856 USD).
+ * - Exchange rate: ECB, 2 Dec 2026 (€1 = 100.949 INR; €1 = 1.0856 USD).
  * Everything from unofficial sources is marked as such; the rest is in `nonVerificato`.
  *
  * Road distances and times: OSRM on OpenStreetMap, free-flowing traffic. Trains and flights:
@@ -32,7 +32,7 @@ import type { ContattoGuida, FonteGuida, FraseGuida, Guida, RigaTabella, Sezione
 /* Country sections, reusable by other India guides                    */
 /* ------------------------------------------------------------------ */
 
-export const cambioIndia = 'ECB exchange rate of 2 Dec 2026: 1 € = 100.95 INR. For 1,000 rupees count about 10 €.'
+export const cambioIndia = 'ECB exchange rate of 2 Dec 2026: €1 = 100.95 INR. For 1,000 rupees count about €10.'
 
 export const ingressoIndia: RigaTabella[] = [
   { voce: 'Passport', valore: 'At least 6 months\' validity from the date of the visa application and two blank pages. On arrival they may ask for your return ticket and proof of sufficient funds.', fonti: ['vs-in'] },
@@ -242,7 +242,7 @@ export const guidaIndiaSudTajMahal: Guida = {
       ],
       dormire: 'Delhi, same area.',
       nota: 'The train to Agra leaves early: have your luggage ready the night before.',
-      costiNoti: ['Humayun and Qutub Minar: 600 rupees each (about 6 €)'],
+      costiNoti: ['Humayun and Qutub Minar: 600 rupees each (about €6)'],
     },
     {
       numero: 3,
@@ -284,7 +284,7 @@ export const guidaIndiaSudTajMahal: Guida = {
       mangiare: [],
       dormire: 'Mamallapuram: guesthouses near the fishermen\'s beach on a budget, resorts on the East Coast Road in the mid and upper range. Or Chennai, if the plane lands late.',
       nota: 'Leave at least 3-4 hours between the train\'s arrival in Delhi and the flight: in December and January fog delays trains. Book the driver for Tamil Nadu and Kerala from here to Fort Kochi.',
-      costiNoti: ['Taj Mahal 1,300 rupees with the mausoleum (about 13 €)', 'Delhi-Chennai flight: 3,000-8,000 rupees if booked early'],
+      costiNoti: ['Taj Mahal 1,300 rupees with the mausoleum (about €13)', 'Delhi-Chennai flight: 3,000-8,000 rupees if booked early'],
     },
     {
       numero: 5,
@@ -579,19 +579,19 @@ export const guidaIndiaSudTajMahal: Guida = {
   ],
   budget: {
     righe: [
-      { voce: 'Long-haul flights', costo: 'about 550-1,000 €', nota: 'arriving in Delhi, leaving from Bangalore, one stopover' },
-      { voce: '30-day e-Tourist Visa', costo: '$25', nota: 'about 23 €, plus the fee; $10 from April to June' },
-      { voce: 'Delhi-Agra train and back', costo: '800-1,600 rupees per leg', nota: '8-16 €' },
-      { voce: 'Domestic flights (2)', costo: '3,000-8,000 rupees per leg', nota: '30-80 €' },
-      { voce: 'Driver Chennai-Fort Kochi', costo: '3,000-4,500 rupees a day', nota: '30-45 €, plus tolls and interstate tax' },
-      { voce: 'Houseboat, one night', costo: '8,000-25,000 rupees for the boat', nota: '80-250 €, meals included' },
+      { voce: 'Long-haul flights', costo: 'about €550-1,000', nota: 'arriving in Delhi, leaving from Bangalore, one stopover' },
+      { voce: '30-day e-Tourist Visa', costo: '$25', nota: 'about €23, plus the fee; $10 from April to June' },
+      { voce: 'Delhi-Agra train and back', costo: '800-1,600 rupees per leg', nota: '€8-16' },
+      { voce: 'Domestic flights (2)', costo: '3,000-8,000 rupees per leg', nota: '€30-80' },
+      { voce: 'Driver Chennai-Fort Kochi', costo: '3,000-4,500 rupees a day', nota: '€30-45, plus tolls and interstate tax' },
+      { voce: 'Houseboat, one night', costo: '8,000-25,000 rupees for the boat', nota: '€80-250, meals included' },
       { voce: 'Hampi Express return', nota: 'in 2A or 3A, price on IRCTC' },
-      { voce: 'Taj Mahal with mausoleum', costo: '1,300 rupees', nota: 'about 13 €' },
+      { voce: 'Taj Mahal with mausoleum', costo: '1,300 rupees', nota: 'about €13' },
       { voce: 'Other paid monuments', costo: 'about 5,000-6,000 rupees', nota: 'Humayun, Qutub, Fort, Itimad, Mehtab Bagh, Mamallapuram, Eravikulam, Vittala' },
       { voce: 'Accommodation', nota: 'homestays 1,500-3,000 rupees, heritage hotels 4,000-9,000 rupees a night' },
       { voce: 'Kathakali, coracle, tuk-tuks, tips' },
     ],
-    nota: 'Figures from the trip (indicative 2026 ranges) and official fees where stated. Per day, per person sharing a double room: about 40-60 € on a budget, 90-140 € mid-range, from 250 € upper range. Many big temples in the South are free.',
+    nota: 'Figures from the trip (indicative 2026 ranges) and official fees where stated. Per day, per person sharing a double room: about €40-60 on a budget, €90-140 mid-range, from €250 upper range. Many big temples in the South are free.',
     cambio: cambioIndia,
     cambioFonti: ['bce'],
   },

@@ -182,7 +182,7 @@ export const guidaPeru: Guida = {
         },
       ],
       dormire: 'Same hotel in Cusco.',
-      costiNoti: ['Full Cusco Boleto Turístico: 130 soles (about 34 €)'],
+      costiNoti: ['Full Cusco Boleto Turístico: 130 soles (about €34)'],
     },
     {
       numero: 5,
@@ -323,7 +323,7 @@ export const guidaPeru: Guida = {
       ],
       mangiare: [],
       dormire: 'One night in Aguas Calientes, the only base that lets you enter in the first slot without depending on the first train. Name not noted.',
-      costiNoti: ['Train: 70-500 dollars one way depending on the class (figures from the website)'],
+      costiNoti: ['Train: $70-500 one way depending on the class (figures from the website)'],
     },
     {
       numero: 9,
@@ -363,7 +363,7 @@ export const guidaPeru: Guida = {
       ],
       mangiare: [],
       dormire: 'Cusco, historic centre or San Blas.',
-      costiNoti: ['Shuttle bus: about 24 dollars return on my trip', 'Entry to the citadel: 163 soles; about 211 with Huayna Picchu or Montaña'],
+      costiNoti: ['Shuttle bus: about $24 return on my trip', 'Entry to the citadel: 163 soles; about 211 with Huayna Picchu or Montaña'],
       nota: 'You cannot eat inside the site: bring water and something for afterwards.',
     },
     {
@@ -449,7 +449,7 @@ export const guidaPeru: Guida = {
       ],
       mangiare: [],
       dormire: 'Amantaní in a family home (day 11), then Puno (day 12).',
-      costiNoti: ['Two-day tour with homestay: about 65-120 dollars per person depending on the operator'],
+      costiNoti: ['Two-day tour with homestay: about $65-120 per person depending on the operator'],
       nota:
         'As the crow flies Puno-Uros is 7 km, Uros-Taquile 31, Taquile-Amantaní 14, Amantaní-Puno 39. Sailing times not checked: they depend on the tour boat. Bring cash in small notes, cards are not accepted on the islands.',
     },
@@ -585,7 +585,7 @@ export const guidaPeru: Guida = {
       ],
       mangiare: [],
       dormire: 'Lodge in the Tambopata forest, two nights as a package with transfers, meals and excursions (name not noted); on day 20, Lima.',
-      costiNoti: ['Lodge: roughly 300-600 dollars for 3 nights all inclusive (figures from the website)'],
+      costiNoti: ['Lodge: roughly $300-600 for 3 nights all inclusive (figures from the website)'],
       nota: 'Viaggiare Sicuri reports dengue and yellow fever in the Amazon and recommends the vaccine, which some lodges ask for. Repellent, long sleeves, rubber boots (SERNANP lists them too) and dry bags for electronics.',
     },
     {
@@ -811,7 +811,7 @@ export const guidaPeru: Guida = {
     occhiello: 'The first decision in Cusco',
     calcoloTitolo: 'The maths on the sites of this itinerary (soles)',
     esito:
-      'With the full ticket you spend 130 soles, about 34 €. With the two partial tickets you actually need (Saqsayhuamán and Sacred Valley) you spend 140, and you miss out on the Qorikancha museum.',
+      'With the full ticket you spend 130 soles, about €34. With the two partial tickets you actually need (Saqsayhuamán and Sacred Valley) you spend 140, and you miss out on the Qorikancha museum.',
     regola:
       'It is run by COSITUC and the sites it covers do not sell individual tickets: either the Boleto or nothing. The full ticket costs 130 soles, is valid for 10 days and covers the three circuits, 16 sites. The partial tickets for foreigners cost 70 soles each: Circuito I Saqsayhuamán (with Q\'enqo, Puka Pukara and Tambomachay), Circuito II City and South Valley (Museo de Sitio Qorikancha, city museums, Tipón, Pikillaqta; 2 days), Circuito III Sacred Valley (Pisaq, Ollantaytambo, Moray, Chinchero; 2 days). Foreign students: full ticket at 70 soles with a valid student card or ISIC. Not in the Boleto: Machu Picchu, the Qorikancha with the convent of Santo Domingo, the Maras salt pans, Raqchi.',
     scenari: [
@@ -864,7 +864,7 @@ export const guidaPeru: Guida = {
     {
       titolo: 'Money',
       righe: [
-        { voce: 'Currency', valore: 'Sol (PEN). On 29 October 2026, 1 € was worth 3.86 soles: 100 soles is about 26 €.', fonti: ['eur-pen'] },
+        { voce: 'Currency', valore: 'Sol (PEN). On 29 October 2026, €1 was worth 3.86 soles: 100 soles is about €26.', fonti: ['eur-pen'] },
         { voce: 'Dollars and euros', valore: 'Dollars are accepted almost everywhere; euros can only be changed at some banks, at a poor rate. Bring clean dollar notes in cash or withdraw soles.', fonti: ['vs'] },
         { voce: 'Exchange', valore: 'Only banks or exchange offices: street money changers hand out counterfeit notes.', fonti: ['vs'] },
         { voce: 'Withdrawals', valore: 'The Foreign Office recommends ATMs inside banks, supermarkets or large buildings, during opening hours.', fonti: ['fcdo-sicurezza'] },
@@ -999,17 +999,17 @@ export const guidaPeru: Guida = {
       { voce: 'Domestic flights', nota: 'Lima-Cusco, Arequipa-Lima, Lima-Puerto Maldonado and back' },
       { voce: 'Full Cusco Boleto Turístico', costo: '130 soles' },
       { voce: 'Maras salt pans', costo: 'about 20 soles' },
-      { voce: 'Train to Machu Picchu', costo: '70-500 dollars one way', nota: 'depending on the class' },
-      { voce: 'Machu Picchu shuttle bus', costo: 'about 24 dollars return' },
+      { voce: 'Train to Machu Picchu', costo: '$70-500 one way', nota: 'depending on the class' },
+      { voce: 'Machu Picchu shuttle bus', costo: 'about $24 return' },
       { voce: 'Machu Picchu, citadel', costo: '163 soles', nota: 'about 211 with Huayna Picchu or Montaña' },
       { voce: 'Cusco-Puno tourist bus' },
       { voce: 'Raqchi', costo: '20 soles' },
-      { voce: 'Titicaca tour with a night on Amantaní', costo: '65-120 dollars', nota: 'depending on the operator' },
+      { voce: 'Titicaca tour with a night on Amantaní', costo: '$65-120', nota: 'depending on the operator' },
       { voce: 'Sillustani', costo: '15 soles' },
       { voce: 'Puno-Arequipa bus' },
       { voce: 'Santa Catalina', costo: '6-50 soles', nota: 'depending on the category' },
       { voce: 'Colca tour and canyon ticket' },
-      { voce: 'Lodge in Tambopata, 3 nights', costo: '300-600 dollars', nota: 'all inclusive' },
+      { voce: 'Lodge in Tambopata, 3 nights', costo: '$300-600', nota: 'all inclusive' },
       { voce: 'Lima-Huaraz bus and back', costo: 'from 68-112 soles one way' },
       { voce: 'Huascarán Park, 4-30 days', costo: '150 soles' },
       { voce: 'Chavín, site and museum', costo: '15 + 10 soles' },
@@ -1022,7 +1022,7 @@ export const guidaPeru: Guida = {
     ],
     nota:
       'The figures are the ones noted on the trip or the official fees found in October 2026. You fill in the empty rows: my notes do not have the prices of flights, accommodation and agencies.',
-    cambio: 'Exchange rate of 29 October 2026: 1 € = 3.86 soles. 100 soles is about 26 €; the 130 of the Boleto about 34 €.',
+    cambio: 'Exchange rate of 29 October 2026: €1 = 3.86 soles. 100 soles is about €26; the 130 of the Boleto about €34.',
     cambioFonti: ['eur-pen'],
   },
   valigia: [

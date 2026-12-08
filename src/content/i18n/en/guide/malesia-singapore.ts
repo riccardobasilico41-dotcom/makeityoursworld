@@ -512,7 +512,7 @@ export const guidaMalesiaSingapore: Guida = {
           fonti: ['osm'],
         },
       ],
-      dormire: 'Singapore: we stayed in the Marina Bay area. To spend less, Chinatown or Bugis, central and much cheaper (100-180 € a night according to the diary). In Singapore renting rooms and flats for less than three months is banned: no short-term rentals between private individuals, only licensed hotels and hostels.',
+      dormire: 'Singapore: we stayed in the Marina Bay area. To spend less, Chinatown or Bugis, central and much cheaper (€100-180 a night according to the diary). In Singapore renting rooms and flats for less than three months is banned: no short-term rentals between private individuals, only licensed hotels and hostels.',
     },
     {
       numero: 13,
@@ -678,7 +678,7 @@ export const guidaMalesiaSingapore: Guida = {
     {
       titolo: 'Money, phone, power',
       righe: [
-        { voce: 'Currencies', valore: 'Malaysian ringgit (MYR or RM) in Malaysia, Singapore dollar (SGD) in Singapore. ECB exchange rate on 2 December 2026: 1 € = 4.52 RM; 1 € = 1.41 SGD.', fonti: ['vs-my', 'vs-sg', 'bce'] },
+        { voce: 'Currencies', valore: 'Malaysian ringgit (MYR or RM) in Malaysia, Singapore dollar (SGD) in Singapore. ECB exchange rate on 2 December 2026: €1 = 4.52 RM; €1 = 1.41 SGD.', fonti: ['vs-my', 'vs-sg', 'bce'] },
         { voce: 'Cards and cash', valore: 'In Malaysia cards work in hotels and restaurants, but at street stalls and in Taman Negara you need cash. In Singapore a contactless card is enough almost everywhere, including the metro gates (0.60 SGD flat fee per day with a foreign card).', fonti: ['simplygo'] },
         { voce: 'Phone', valore: 'Good mobile coverage throughout Malaysia; with an Italian contract you can also call from Singapore, but a local SIM or eSIM is better value. Country codes: Malaysia +60, Singapore +65.', fonti: ['vs-my', 'vs-sg'] },
         { voce: 'Power', valore: '230 V, 50 Hz in both countries. Type G sockets (British): you need a type G adapter, the European plug does not fit.', fonti: ['prese-my', 'prese-sg'] },
@@ -856,11 +856,11 @@ export const guidaMalesiaSingapore: Guida = {
       { voce: 'Malacca-Singapore bus', nota: 'a few euros according to the diary; price not checked' },
       { voce: 'Flower Dome and Cloud Forest', costo: '46 SGD' },
       { voce: 'National Orchid Garden', costo: '15 SGD' },
-      { voce: 'Hotels in Singapore', costo: '100-180 € a night', nota: 'the most expensive item of the trip' },
-      { voce: 'Meals', costo: '2-4 € at Malaysian stalls, 4-8 SGD at hawker centres' },
+      { voce: 'Hotels in Singapore', costo: '€100-180 a night', nota: 'the most expensive item of the trip' },
+      { voce: 'Meals', costo: '€2-4 at Malaysian stalls, 4-8 SGD at hawker centres' },
     ],
     nota: 'The prices paid are not noted in the diary: the figures without a note are the ones checked in December 2026 against the official sources, the others come from the diary or need checking.',
-    cambio: 'ECB exchange rate on 2 December 2026: 1 € = 4.52 RM; 1 € = 1.41 SGD.',
+    cambio: 'ECB exchange rate on 2 December 2026: €1 = 4.52 RM; €1 = 1.41 SGD.',
     cambioFonti: ['bce'],
   },
   valigia: [

@@ -102,7 +102,7 @@ export const guidaIndonesia: Guida = {
       mangiare: [],
       dormire: 'Bukit Lawang, same guesthouse.',
       nota: 'Long trousers and long sleeves, repellent, shoes with a good sole.',
-      costiNoti: ['Half-day guided trek: roughly 25-40 €, more for multi-day treks (from the trip)'],
+      costiNoti: ['Half-day guided trek: roughly €25-40, more for multi-day treks (from the trip)'],
     },
     {
       numero: 3,
@@ -118,7 +118,7 @@ export const guidaIndonesia: Guida = {
       mangiare: [],
       dormire: 'Berastagi (name not noted).',
       nota: 'By scooter only with real experience of mountain riding. The Farnesina (Italian Foreign Ministry) requires an international driving permit also valid for motorbikes and a helmet at all times.',
-      costiNoti: ['Private driver for the leg: roughly 800,000-900,000 IDR, about 40-45 € at the December 2026 rate (from the trip)'],
+      costiNoti: ['Private driver for the leg: roughly 800,000-900,000 IDR, about €40-45 at the December 2026 rate (from the trip)'],
     },
     {
       numero: 4,
@@ -463,7 +463,7 @@ export const guidaIndonesia: Guida = {
       mangiare: [],
       dormire: 'Canggu. Spending a night on Nusa Penida saves the double crossing in one day.',
       nota: 'Small entry or parking tickets at the viewpoints.',
-      costiNoti: ['Day tour: 30-50 € per person, manta rays extra (from the trip)'],
+      costiNoti: ['Day tour: €30-50 per person, manta rays extra (from the trip)'],
     },
     {
       numero: 21,
@@ -506,7 +506,7 @@ export const guidaIndonesia: Guida = {
       mangiare: [],
       dormire: 'Tent camp on the crater rim.',
       nota: 'At the camp the temperature drops close to zero: check the agency\'s sleeping bag before leaving. Trekking poles, gloves and a thermal layer. The park rules require insurance.',
-      costiNoti: ['Package with guide, porters, tents and meals: from 150-250 € per person depending on the length, 2 days and 1 night or 3 days and 2 nights (from the trip)'],
+      costiNoti: ['Package with guide, porters, tents and meals: from €150-250 per person depending on the length, 2 days and 1 night or 3 days and 2 nights (from the trip)'],
     },
     {
       numero: 23,
@@ -603,7 +603,7 @@ export const guidaIndonesia: Guida = {
       mangiare: [],
       dormire: 'Labuan Bajo, preferably near the road out of town (name not noted).',
       nota: 'Anyone with their period or open wounds should tell the ranger before setting off. Closed shoes and light trousers. Tips for the ranger and crew at the end of the tour. Book the car with driver for the Trans-Flores while still in Labuan Bajo.',
-      costiNoti: ['Park entry plus ranger: roughly 15-25 € per person (from the trip)'],
+      costiNoti: ['Park entry plus ranger: roughly €15-25 per person (from the trip)'],
     },
     {
       numero: 29,

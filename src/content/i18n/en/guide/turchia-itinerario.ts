@@ -11,10 +11,10 @@ import type { Guida } from '@/content/guide/types'
  * Checked on 2 Dec 2026:
  * - Entry, safety, health, driving, emergencies, embassy and consulates: Viaggiare Sicuri,
  *   Turkey page (revised 21 Oct 2026).
- * - Museums and state sites: muze.gov.tr (Ephesus 40 €, Hierapolis 30 € rechecked on 2 Dec),
+ * - Museums and state sites: muze.gov.tr (Ephesus €40, Hierapolis €30 rechecked on 2 Dec),
  *   millisaraylar.gov.tr (Topkapı) and turkishmuseums.com for the coastal sites, as collected
  *   in the site's destination pages.
- * - Exchange rate: ECB on 2 Dec 2026, 1 € = 55.22 TRY.
+ * - Exchange rate: ECB on 2 Dec 2026, €1 = 55.22 TRY.
  * - Hospitals: UK government list (revised 26 Jun 2024).
  * Basilica Cistern, Museum Pass, balloons, Bosphorus ferry, transport and car hire:
  * unofficial sources, marked as indicative and listed in `nonVerificato`.
@@ -40,7 +40,7 @@ export const guidaTurchiaItinerario: Guida = {
   cosaInPiu: [
     "A page for each stage with kilometres, driving times, GPS coordinates and a QR code to the page on the site",
     "Passport or Italian ID card (CIE) with at least 5 months' validity and a blank page: what they check at the border",
-    "The 2026 tickets for state sites in euros, from Hagia Sophia (25 €) to Ephesus with the Terrace Houses (40 + 15 €)",
+    "The 2026 tickets for state sites in euros, from Hagia Sophia (€25) to Ephesus with the Terrace Houses (40 + €15)",
     "Museum Pass Istanbul and Cappadocia: the maths on this itinerary",
     "The recurring Istanbul scams and how to avoid them, the balloon flight with a licensed operator",
     "Italian Embassy in Ankara, consulates in Istanbul and Izmir with the emergency mobiles, tourist police, hospitals",
@@ -69,14 +69,14 @@ export const guidaTurchiaItinerario: Guida = {
         { da: 'Eminönü', a: 'Anadolu Kavağı', km: 30, minuti: 90, mezzo: 'public Bosphorus ferry (straight line)', nelMioViaggio: 'about an hour and a half one way' },
       ],
       luoghi: [
-        { nome: 'Hagia Sophia', indirizzo: 'Sultan Ahmet, Ayasofya Meydanı 1, Fatih', biglietto: '25 € for foreign visitors, dedicated route to the upper galleries', gps: [41.0085, 28.98001], nota: "The main floor is reserved for prayer. The «history and experience» museum next door is a different thing, with a separate ticket.", fonti: ['coord'] },
+        { nome: 'Hagia Sophia', indirizzo: 'Sultan Ahmet, Ayasofya Meydanı 1, Fatih', biglietto: '€25 for foreign visitors, dedicated route to the upper galleries', gps: [41.0085, 28.98001], nota: "The main floor is reserved for prayer. The «history and experience» museum next door is a different thing, with a separate ticket.", fonti: ['coord'] },
         { nome: 'Blue Mosque (Sultanahmet Camii)', indirizzo: 'Sultan Ahmet, Atmeydanı Cd. 7, Fatih', orari: 'April-September 08:30-19:00, October-March 08:30-17:00; Fridays from 14:30; closed to visitors during prayers', biglietto: 'Free entry', web: 'sultanahmetcami.org', gps: [41.00539, 28.97682], nota: 'Barefoot, shoulders and legs covered, headscarf for women (on loan at the entrance).', fonti: ['coord'] },
         { nome: 'Basilica Cistern', indirizzo: 'Alemdar, Yerebatan Cd. 1/3, Fatih', orari: 'Daytime 09:00-18:30, evening session 19:30-22:00', biglietto: 'Roughly 1,950-2,250 TL by day, 3,000 TL in the evening; not in the Museum Pass', gps: [41.00806, 28.97778], nota: "In 2026 management passed from the municipality to the Foundations (Vakıflar), with legal appeals and a few days of closure: check before going.", fonti: ['coord'] },
-        { nome: 'Topkapı Palace with harem', indirizzo: 'Cankurtaran, Fatih', orari: '09:00-17:30, ticket office until 17:00; closed on Tuesdays', biglietto: '2,750 TL (about 50 €) with harem and Hagia Irene; harem or Hagia Irene alone 1,050 TL', web: 'millisaraylar.gov.tr', gps: [41.013, 28.984], fonti: ['topkapi', 'coord'] },
+        { nome: 'Topkapı Palace with harem', indirizzo: 'Cankurtaran, Fatih', orari: '09:00-17:30, ticket office until 17:00; closed on Tuesdays', biglietto: '2,750 TL (about €50) with harem and Hagia Irene; harem or Hagia Irene alone 1,050 TL', web: 'millisaraylar.gov.tr', gps: [41.013, 28.984], fonti: ['topkapi', 'coord'] },
         { nome: 'Grand Bazaar', indirizzo: 'Beyazıt, Fatih', orari: 'Closed on Sundays', biglietto: 'Free entry', gps: [41.01058, 28.96793], nota: 'Haggle, starting from half the asking price.', fonti: ['coord'] },
         { nome: 'Süleymaniye Mosque', indirizzo: 'Süleymaniye, Fatih', biglietto: 'Free entry, outside prayer times', gps: [41.01611, 28.96389], fonti: ['coord'] },
         { nome: 'Long Bosphorus ferry (Şehir Hatları)', indirizzo: 'Eminönü pier', orari: 'Departs at 10:35, returns from Anadolu Kavağı at 15:00', biglietto: 'About 320 TL return (June 2026)', gps: [41.01722, 28.97111], nota: "Timetable and price from secondary sources: the operator's website blocks automated reading.", fonti: ['coord'] },
-        { nome: 'Galata Tower', indirizzo: 'Bereketzade, Galata Kulesi, Beyoğlu', orari: 'Daily 08:30-18:30', biglietto: 'About 30 € for foreign visitors', web: 'muze.gov.tr', gps: [41.02564, 28.97421], nota: 'Often with a queue.', fonti: ['muze', 'coord'] },
+        { nome: 'Galata Tower', indirizzo: 'Bereketzade, Galata Kulesi, Beyoğlu', orari: 'Daily 08:30-18:30', biglietto: 'About €30 for foreign visitors', web: 'muze.gov.tr', gps: [41.02564, 28.97421], nota: 'Often with a queue.', fonti: ['muze', 'coord'] },
         { nome: 'Kadıköy', indirizzo: 'Asian side, 20 minutes by ferry from Eminönü', biglietto: 'Ferry with the Istanbulkart', gps: [40.99339, 29.03736], fonti: ['coord'] },
       ],
       mangiare: [
@@ -84,9 +84,9 @@ export const guidaTurchiaItinerario: Guida = {
         { nome: 'Beyoğlu meyhanes', cosa: 'Meze and rakı in the side streets off İstiklal, around the Balık Pazarı', indirizzo: 'Beyoğlu', stato: 'non-provato', avviso: "Area tip from the trip: no specific venue checked. Ask for the menu with prices before ordering.", fonti: [] },
         { nome: 'Lokantas away from Sultanahmet square', cosa: 'Home cooking at half the prices of the square', indirizzo: 'Sultanahmet and Sirkeci', stato: 'non-provato', avviso: "Area tip from the trip: no specific venue checked.", fonti: [] },
       ],
-      dormire: 'Four nights in Sultanahmet or Sirkeci: small hotels 50-80 €, boutique hotels in Sultanahmet or Karaköy 90-160 € (indicative, from the trip).',
+      dormire: 'Four nights in Sultanahmet or Sirkeci: small hotels €50-80, boutique hotels in Sultanahmet or Karaköy €90-160 (indicative, from the trip).',
       nota: "Taxis only through an app (BiTaksi or Uber, which sends the yellow taxis) and with the meter running; count banknotes out loud. Mosques are closed to tourists during prayers, especially at midday on Fridays.",
-      costiNoti: ['Hagia Sophia 25 €', 'Topkapı with harem 2,750 TL', 'Cistern 1,950-2,250 TL (indicative)', 'Galata Tower about 30 €', 'Havaist about 275 TL (indicative)'],
+      costiNoti: ['Hagia Sophia €25', 'Topkapı with harem 2,750 TL', 'Cistern 1,950-2,250 TL (indicative)', 'Galata Tower about €30', 'Havaist about 275 TL (indicative)'],
     },
     {
       numero: 5,
@@ -103,19 +103,19 @@ export const guidaTurchiaItinerario: Guida = {
         { da: 'Derinkuyu', a: 'Uçhisar', km: 38, minuti: 30 },
       ],
       luoghi: [
-        { nome: 'Balloon flight at dawn', biglietto: 'Roughly 150-350 € with transfer and breakfast; there is no official price', nota: "Viaggiare Sicuri reports an increase in accidents: check the operator's licence and insurance, book through your hotel or directly, never with touts in the street. Ask how many people there are in the basket.", fonti: ['vs-tur'] },
-        { nome: 'Göreme Open-Air Museum', indirizzo: 'Göreme-Ürgüp road, 1.5 km from the village', orari: 'Daily 08:00-17:00, ticket office until 16:15', biglietto: '20 €; Dark Church 6 € extra', web: 'muze.gov.tr', gps: [38.6427, 34.84503], fonti: ['muze-goreme', 'coord'] },
-        { nome: 'Zelve and Paşabağ', indirizzo: 'Göreme-Avanos road', orari: 'Daily 08:00-17:00', biglietto: '12 €', web: 'muze.gov.tr', gps: [38.66917, 34.86337], fonti: ['coord'] },
-        { nome: 'Derinkuyu underground city (or Kaymaklı)', indirizzo: 'Derinkuyu, Nevşehir', orari: 'Daily 08:00-17:00, ticket office until 16:15', biglietto: '13 € each', web: 'muze.gov.tr', gps: [38.37357, 34.7351], nota: 'Low, narrow passages, cool all year round.', fonti: ['coord'] },
+        { nome: 'Balloon flight at dawn', biglietto: 'Roughly €150-350 with transfer and breakfast; there is no official price', nota: "Viaggiare Sicuri reports an increase in accidents: check the operator's licence and insurance, book through your hotel or directly, never with touts in the street. Ask how many people there are in the basket.", fonti: ['vs-tur'] },
+        { nome: 'Göreme Open-Air Museum', indirizzo: 'Göreme-Ürgüp road, 1.5 km from the village', orari: 'Daily 08:00-17:00, ticket office until 16:15', biglietto: '€20; Dark Church €6 extra', web: 'muze.gov.tr', gps: [38.6427, 34.84503], fonti: ['muze-goreme', 'coord'] },
+        { nome: 'Zelve and Paşabağ', indirizzo: 'Göreme-Avanos road', orari: 'Daily 08:00-17:00', biglietto: '€12', web: 'muze.gov.tr', gps: [38.66917, 34.86337], fonti: ['coord'] },
+        { nome: 'Derinkuyu underground city (or Kaymaklı)', indirizzo: 'Derinkuyu, Nevşehir', orari: 'Daily 08:00-17:00, ticket office until 16:15', biglietto: '€13 each', web: 'muze.gov.tr', gps: [38.37357, 34.7351], nota: 'Low, narrow passages, cool all year round.', fonti: ['coord'] },
         { nome: 'Uçhisar citadel', indirizzo: 'Uçhisar, Nevşehir', gps: [38.63033, 34.80556], fonti: ['coord'] },
         { nome: 'Red Valley and Rose Valley', indirizzo: 'Trails from Göreme and Çavuşin', biglietto: 'Free', gps: [38.65099, 34.85359], nota: 'At sunset; a head torch for the way back.', fonti: ['coord'] },
       ],
       mangiare: [
         { nome: 'Restaurants in Göreme and Ürgüp', cosa: 'Testi kebab cooked in a clay pot, mantı with yoghurt, wines from Ürgüp and Uçhisar', indirizzo: 'Göreme, Ürgüp', stato: 'non-provato', avviso: "Area tip from the trip: no specific venue checked.", fonti: [] },
       ],
-      dormire: 'Two nights in a cave hotel in Göreme (guesthouses 40-70 €, cave hotels 90-170 €, indicative); the third night on the night bus.',
-      nota: "Evenings are cold even in summer: bring a jacket for the dawn flight. The night bus to Denizli/Pamukkale (9-10 hours, roughly 20-35 €) is booked the day before at the agencies in Göreme; ask about the shuttle to Nevşehir bus station.",
-      costiNoti: ['Istanbul-Cappadocia flight 40-90 €, transfer 10-15 € (indicative)', 'Göreme 20 €, Dark Church 6 €, Derinkuyu 13 €', 'Balloon 150-350 € (indicative)'],
+      dormire: 'Two nights in a cave hotel in Göreme (guesthouses €40-70, cave hotels €90-170, indicative); the third night on the night bus.',
+      nota: "Evenings are cold even in summer: bring a jacket for the dawn flight. The night bus to Denizli/Pamukkale (9-10 hours, roughly €20-35) is booked the day before at the agencies in Göreme; ask about the shuttle to Nevşehir bus station.",
+      costiNoti: ['Istanbul-Cappadocia flight €40-90, transfer €10-15 (indicative)', 'Göreme €20, Dark Church €6, Derinkuyu €13', 'Balloon €150-350 (indicative)'],
     },
     {
       numero: 8,
@@ -125,15 +125,15 @@ export const guidaTurchiaItinerario: Guida = {
         "The bus reaches Denizli early in the morning; a minibus takes you to the village of Pamukkale, at the foot of the white hill. You climb the travertine terraces barefoot from the lower entrance in about half an hour; at the top is Hierapolis, with the Roman theatre, the necropolis, the Martyrium of St Philip and the Antique Pool, where you swim among fallen columns. Many pools are left dry in rotation to protect the limestone. In the afternoon rest, then sunset on the terraces, when the white turns pink. The hire car is picked up in Denizli today or tomorrow morning.",
       tratte: [{ da: 'Denizli, bus station', a: 'Pamukkale', km: 18, minuti: 19, mezzo: 'minibus (dolmuş)' }],
       luoghi: [
-        { nome: 'Pamukkale-Hierapolis', indirizzo: 'Pamukkale, Denizli', orari: 'Daily 08:00-18:00, ticket office until 17:00', biglietto: '30 €, terraces and Hierapolis', web: 'muze.gov.tr', gps: [37.92389, 29.12333], nota: "You walk barefoot on the terraces: a bag for your shoes, sunglasses and sun cream, the white reflects like snow.", fonti: ['muze-pamukkale', 'coord'] },
-        { nome: 'Antique Pool', indirizzo: 'Inside Hierapolis', biglietto: 'Extra, in lira (roughly 6-13 €)', gps: [37.925, 29.12583], fonti: ['coord'] },
+        { nome: 'Pamukkale-Hierapolis', indirizzo: 'Pamukkale, Denizli', orari: 'Daily 08:00-18:00, ticket office until 17:00', biglietto: '€30, terraces and Hierapolis', web: 'muze.gov.tr', gps: [37.92389, 29.12333], nota: "You walk barefoot on the terraces: a bag for your shoes, sunglasses and sun cream, the white reflects like snow.", fonti: ['muze-pamukkale', 'coord'] },
+        { nome: 'Antique Pool', indirizzo: 'Inside Hierapolis', biglietto: 'Extra, in lira (roughly €6-13)', gps: [37.925, 29.12583], fonti: ['coord'] },
         { nome: 'Theatre of Hierapolis', biglietto: 'Included', gps: [37.9267, 29.1292], fonti: ['coord'] },
       ],
       mangiare: [
         { nome: 'Guesthouses and eateries in Pamukkale village', cosa: 'Gözleme, Denizli kebab, ayran', indirizzo: 'Pamukkale', stato: 'non-provato', avviso: "Area tip from the trip: no specific venue checked.", fonti: [] },
       ],
-      dormire: 'Pamukkale, a guesthouse in the village, many with a thermal pool: 35-70 € (indicative).',
-      costiNoti: ['Pamukkale-Hierapolis 30 €', 'Antique Pool 6-13 € (indicative)'],
+      dormire: 'Pamukkale, a guesthouse in the village, many with a thermal pool: €35-70 (indicative).',
+      costiNoti: ['Pamukkale-Hierapolis €30', 'Antique Pool €6-13 (indicative)'],
     },
     {
       numero: 9,
@@ -149,19 +149,19 @@ export const guidaTurchiaItinerario: Guida = {
         { da: 'Selçuk', a: 'Şirince', km: 8, minuti: 13, nelMioViaggio: 'about 10 minutes' },
       ],
       luoghi: [
-        { nome: 'Aphrodisias', indirizzo: 'Geyre, Karacasu, Aydın', orari: 'Daily 08:30-17:30', biglietto: '12 €', gps: [37.7086, 28.724], nota: 'UNESCO World Heritage Site since 2017. Two hours are enough, often with the place almost to yourself.', fonti: [] },
-        { nome: 'Ephesus', indirizzo: 'Acarlar, Selçuk, İzmir', orari: 'Daily 08:00-18:00, ticket office until 17:30', biglietto: '40 €, including the experience museum', web: 'muze.gov.tr', gps: [37.94097, 27.34147], fonti: ['muze-efeso', 'coord'] },
-        { nome: 'Terrace Houses', indirizzo: 'Inside Ephesus, along Curetes Street', orari: 'Daily 09:00-17:00, ticket office until 16:30', biglietto: '15 € extra', gps: [37.93806, 27.34139], fonti: ['coord'] },
-        { nome: 'Ephesus Museum', indirizzo: 'Selçuk centre', orari: 'Daily 08:30-17:30', biglietto: '10 €', gps: [37.94896, 27.36767], fonti: ['coord'] },
-        { nome: 'Basilica of St John and Selçuk castle', indirizzo: 'Ayasuluk hill, Selçuk', orari: 'Daily 08:00-18:00', biglietto: '6 €', gps: [37.95292, 27.36697], fonti: ['coord'] },
+        { nome: 'Aphrodisias', indirizzo: 'Geyre, Karacasu, Aydın', orari: 'Daily 08:30-17:30', biglietto: '€12', gps: [37.7086, 28.724], nota: 'UNESCO World Heritage Site since 2017. Two hours are enough, often with the place almost to yourself.', fonti: [] },
+        { nome: 'Ephesus', indirizzo: 'Acarlar, Selçuk, İzmir', orari: 'Daily 08:00-18:00, ticket office until 17:30', biglietto: '€40, including the experience museum', web: 'muze.gov.tr', gps: [37.94097, 27.34147], fonti: ['muze-efeso', 'coord'] },
+        { nome: 'Terrace Houses', indirizzo: 'Inside Ephesus, along Curetes Street', orari: 'Daily 09:00-17:00, ticket office until 16:30', biglietto: '€15 extra', gps: [37.93806, 27.34139], fonti: ['coord'] },
+        { nome: 'Ephesus Museum', indirizzo: 'Selçuk centre', orari: 'Daily 08:30-17:30', biglietto: '€10', gps: [37.94896, 27.36767], fonti: ['coord'] },
+        { nome: 'Basilica of St John and Selçuk castle', indirizzo: 'Ayasuluk hill, Selçuk', orari: 'Daily 08:00-18:00', biglietto: '€6', gps: [37.95292, 27.36697], fonti: ['coord'] },
         { nome: 'House of the Virgin Mary (Meryem Ana)', indirizzo: 'Mount Bülbül, 15 minutes from the upper gate of Ephesus', gps: [37.91154, 27.33406], fonti: ['coord'] },
         { nome: 'Şirince', indirizzo: 'Şirince, Selçuk', gps: [37.94139, 27.43306], fonti: ['coord'] },
       ],
       mangiare: [
         { nome: 'Selçuk centre and Şirince', cosa: 'Köfte, gözleme, vegetables cooked in olive oil (zeytinyağlı), fruit wines in Şirince', indirizzo: 'Selçuk, Şirince', stato: 'non-provato', avviso: "Area tip from the trip: no specific venue checked.", fonti: [] },
       ],
-      dormire: 'Two nights in Selçuk (guesthouses 35-60 €) or in the stone houses of Şirince (70-120 €), indicative.',
-      costiNoti: ['Aphrodisias 12 €', 'Ephesus 40 € + Terrace Houses 15 €', 'Ephesus Museum 10 €', 'St John 6 €'],
+      dormire: 'Two nights in Selçuk (guesthouses €35-60) or in the stone houses of Şirince (€70-120), indicative.',
+      costiNoti: ['Aphrodisias €12', 'Ephesus €40 + Terrace Houses €15', 'Ephesus Museum €10', 'St John €6'],
     },
     {
       numero: 11,
@@ -177,16 +177,16 @@ export const guidaTurchiaItinerario: Guida = {
         { da: 'Kayaköy', a: 'Fethiye', km: 8, minuti: 13 },
       ],
       luoghi: [
-        { nome: 'Tomb of Amyntas', indirizzo: 'Above Fethiye town centre', orari: '08:30-19:30 April to October, 08:30-17:30 November to March', biglietto: '3 €', web: 'turkishmuseums.com', gps: [36.6183, 29.1178], fonti: ['tm-aminta', 'coord'] },
-        { nome: 'Ölüdeniz and Butterfly Valley', indirizzo: 'Ölüdeniz, Fethiye', biglietto: 'Small fee for the lagoon, Belcekız beach free; boat to Butterfly Valley 10-20 € return (indicative); paragliding 100-150 € (indicative)', gps: [36.5495, 29.1116], fonti: ['coord'] },
-        { nome: 'Kayaköy', indirizzo: 'Kayaköy, Fethiye', orari: '08:30-19:30 April to October, 08:30-17:30 November to March', biglietto: '3 €', web: 'turkishmuseums.com', gps: [36.5767, 29.0867], fonti: ['tm-kayakoy', 'coord'] },
+        { nome: 'Tomb of Amyntas', indirizzo: 'Above Fethiye town centre', orari: '08:30-19:30 April to October, 08:30-17:30 November to March', biglietto: '€3', web: 'turkishmuseums.com', gps: [36.6183, 29.1178], fonti: ['tm-aminta', 'coord'] },
+        { nome: 'Ölüdeniz and Butterfly Valley', indirizzo: 'Ölüdeniz, Fethiye', biglietto: 'Small fee for the lagoon, Belcekız beach free; boat to Butterfly Valley €10-20 return (indicative); paragliding €100-150 (indicative)', gps: [36.5495, 29.1116], fonti: ['coord'] },
+        { nome: 'Kayaköy', indirizzo: 'Kayaköy, Fethiye', orari: '08:30-19:30 April to October, 08:30-17:30 November to March', biglietto: '€3', web: 'turkishmuseums.com', gps: [36.5767, 29.0867], fonti: ['tm-kayakoy', 'coord'] },
       ],
       mangiare: [
         { nome: 'Fethiye fish market', cosa: 'Fish chosen at the counter and cooked in the restaurants around it, for a fixed cooking charge', indirizzo: 'Fethiye centre', stato: 'non-provato', avviso: "Area tip from the trip: ask the price per kilo before it is weighed.", fonti: [] },
       ],
-      dormire: 'Two nights in Fethiye (guesthouses 40-70 €) or near the Ölüdeniz lagoon (80-140 €), indicative.',
+      dormire: 'Two nights in Fethiye (guesthouses €40-70) or near the Ölüdeniz lagoon (€80-140), indicative.',
       nota: 'HGS tolls on the first stretch: the device is usually included in the hire and charged at the end.',
-      costiNoti: ['Tomb of Amyntas 3 €, Kayaköy 3 €', 'Paragliding 100-150 € (indicative)'],
+      costiNoti: ['Tomb of Amyntas €3, Kayaköy €3', 'Paragliding €100-150 (indicative)'],
     },
     {
       numero: 13,
@@ -202,17 +202,17 @@ export const guidaTurchiaItinerario: Guida = {
         { da: 'Kaş', a: 'Üçağız (boats to Kekova)', km: 33, minuti: 42 },
       ],
       luoghi: [
-        { nome: 'Saklıkent Gorge', indirizzo: 'Saklıkent, Fethiye', biglietto: 'Roughly 5-10 €', gps: [36.4688, 29.4034], fonti: ['coord'] },
-        { nome: 'Patara, ruins and beach', indirizzo: 'Gelemiş, Kaş', orari: '08:30-19:00 April to October (ticket office until 18:30), 08:30-17:30 November to March', biglietto: '15 €', web: 'turkishmuseums.com', gps: [36.2603, 29.3142], fonti: ['tm-patara', 'coord'] },
+        { nome: 'Saklıkent Gorge', indirizzo: 'Saklıkent, Fethiye', biglietto: 'Roughly €5-10', gps: [36.4688, 29.4034], fonti: ['coord'] },
+        { nome: 'Patara, ruins and beach', indirizzo: 'Gelemiş, Kaş', orari: '08:30-19:00 April to October (ticket office until 18:30), 08:30-17:30 November to March', biglietto: '€15', web: 'turkishmuseums.com', gps: [36.2603, 29.3142], fonti: ['tm-patara', 'coord'] },
         { nome: 'Kaputaş', indirizzo: 'Kalkan-Kaş coast road', gps: [36.2292, 29.4492], nota: 'Steps down from the road and a small car park.', fonti: ['coord'] },
-        { nome: 'Kekova and Simena castle', indirizzo: 'Kaleköy, departures from Kaş and Üçağız', orari: 'Castle: 08:30-19:00 April to October, 08:30-17:30 November to March', biglietto: 'Castle 4 €; boat with lunch 25-45 €, kayak 40-60 € (indicative)', web: 'turkishmuseums.com', gps: [36.1906, 29.8615], fonti: ['tm-simena', 'coord'] },
+        { nome: 'Kekova and Simena castle', indirizzo: 'Kaleköy, departures from Kaş and Üçağız', orari: 'Castle: 08:30-19:00 April to October, 08:30-17:30 November to March', biglietto: 'Castle €4; boat with lunch €25-45, kayak €40-60 (indicative)', web: 'turkishmuseums.com', gps: [36.1906, 29.8615], fonti: ['tm-simena', 'coord'] },
       ],
       mangiare: [
         { nome: 'Kaş tavernas', cosa: 'Meze made with yoghurt and herbs, grilled fish, octopus', indirizzo: 'Kaş centre', stato: 'non-provato', avviso: "Area tip from the trip: no specific venue checked.", fonti: [] },
       ],
-      dormire: 'Two nights in Kaş: guesthouses in the centre 45-80 €, hotels with a sea-view terrace 90-160 € (indicative). In July and August book early.',
+      dormire: 'Two nights in Kaş: guesthouses in the centre €45-80, hotels with a sea-view terrace €90-160 (indicative). In July and August book early.',
       nota: "From Kaş the ferry to Kastellorizo, a Greek island, takes you out of Turkey: make sure your entry stamp is put in when you come back, as without it your entry is considered illegal. No night driving on the mountain roads of the coast.",
-      costiNoti: ['Patara 15 €', 'Saklıkent 5-10 € (indicative)', 'Kekova by boat 25-45 € (indicative)'],
+      costiNoti: ['Patara €15', 'Saklıkent €5-10 (indicative)', 'Kekova by boat €25-45 (indicative)'],
     },
     {
       numero: 15,
@@ -229,19 +229,19 @@ export const guidaTurchiaItinerario: Guida = {
         { da: 'Antalya, centre', a: 'Antalya Airport (AYT)', km: 17, minuti: 25, nelMioViaggio: '20-30 minutes' },
       ],
       luoghi: [
-        { nome: 'Myra and the Church of St Nicholas', indirizzo: 'Demre, Antalya', orari: '08:30-19:00 April to October, 08:30-17:30 November to March', biglietto: 'Myra 13 €, Church of St Nicholas 17 €', web: 'turkishmuseums.com', gps: [36.2592, 29.9853], fonti: ['tm-myra', 'coord'] },
-        { nome: 'Olympos and the Chimaera', indirizzo: 'Olympos and Çıralı, Kumluca', biglietto: 'Olympos 10 €', nota: 'The Chimaera is about half an hour uphill from Çıralı: closed shoes and a torch.', fonti: [] },
+        { nome: 'Myra and the Church of St Nicholas', indirizzo: 'Demre, Antalya', orari: '08:30-19:00 April to October, 08:30-17:30 November to March', biglietto: 'Myra €13, Church of St Nicholas €17', web: 'turkishmuseums.com', gps: [36.2592, 29.9853], fonti: ['tm-myra', 'coord'] },
+        { nome: 'Olympos and the Chimaera', indirizzo: 'Olympos and Çıralı, Kumluca', biglietto: 'Olympos €10', nota: 'The Chimaera is about half an hour uphill from Çıralı: closed shoes and a torch.', fonti: [] },
         { nome: "Kaleiçi and Hadrian's Gate", indirizzo: 'Antalya old town', biglietto: 'Free', gps: [36.8853, 30.7083], fonti: ['coord'] },
         { nome: 'Antalya Archaeological Museum', indirizzo: 'Konyaaltı Cd., Antalya', gps: [36.8856, 30.6797], nota: 'Closed for rebuilding since July 2025; at the end of 2026 it did not appear to have reopened: check on muze.gov.tr.', fonti: ['muze', 'coord'] },
         { nome: 'Lower Düden Waterfalls', indirizzo: 'Lara, Antalya', gps: [36.851, 30.7835], fonti: ['coord'] },
-        { nome: 'Aspendos', indirizzo: 'Serik, Antalya', orari: '08:00-19:00 in summer, 08:00-17:00 November to April', biglietto: '15 €', web: 'turkishmuseums.com', gps: [36.9389, 31.1722], fonti: ['tm-aspendos', 'coord'] },
+        { nome: 'Aspendos', indirizzo: 'Serik, Antalya', orari: '08:00-19:00 in summer, 08:00-17:00 November to April', biglietto: '€15', web: 'turkishmuseums.com', gps: [36.9389, 31.1722], fonti: ['tm-aspendos', 'coord'] },
       ],
       mangiare: [
         { nome: 'Eateries in Kaleiçi and the harbour', cosa: "Piyaz, Antalya's bean salad with tahini, şiş köfte", indirizzo: 'Kaleiçi', stato: 'non-provato', avviso: "Area tip from the trip: no specific venue checked. In high season book dinner.", fonti: [] },
       ],
-      dormire: 'Antalya, one night in a restored Ottoman house in Kaleiçi: 60-130 € (indicative).',
+      dormire: 'Antalya, one night in a restored Ottoman house in Kaleiçi: €60-130 (indicative).',
       nota: "When you return the car, check the full tank and the HGS charge. In high season the airport is crowded: arrive 2.5-3 hours before.",
-      costiNoti: ['Myra 13 €, St Nicholas 17 €', 'Aspendos 15 €'],
+      costiNoti: ['Myra €13, St Nicholas €17', 'Aspendos €15'],
     },
   ],
   mappa: {
@@ -256,11 +256,11 @@ export const guidaTurchiaItinerario: Guida = {
     titolo: 'Museum Pass: is it worth it?',
     occhiello: 'The maths before you leave',
     regola:
-      "The Museum Pass Istanbul costs around 6,500 TL (about 118 € at the rate of 2 December 2026) and is valid for 5 days from the first entry: it covers Topkapı with the harem, the Archaeological Museums, the Hagia Sophia «history and experience» museum, Chora and the Mosaic Museum. It does not cover Hagia Sophia (galleries), the Basilica Cistern or the Galata Tower. The Museum Pass Cappadocia costs around 65 € for 3 days.",
+      "The Museum Pass Istanbul costs around 6,500 TL (about €118 at the rate of 2 December 2026) and is valid for 5 days from the first entry: it covers Topkapı with the harem, the Archaeological Museums, the Hagia Sophia «history and experience» museum, Chora and the Mosaic Museum. It does not cover Hagia Sophia (galleries), the Basilica Cistern or the Galata Tower. The Museum Pass Cappadocia costs around €65 for 3 days.",
     scenari: [
       { situazione: 'You do the itinerary as it is (Topkapı, Hagia Sophia, Cistern, Galata)', scelta: 'Single tickets: you would only use the pass for Topkapı' },
       { situazione: 'You add the Archaeological Museums, Chora and the Mosaic Museum', scelta: 'The pass starts to pay off: compare prices on muze.gov.tr' },
-      { situazione: 'In Cappadocia you see Göreme, the Dark Church and Derinkuyu', scelta: 'Single tickets (39 €) against about 65 € for the pass' },
+      { situazione: 'In Cappadocia you see Göreme, the Dark Church and Derinkuyu', scelta: 'Single tickets (€39) against about €65 for the pass' },
       { situazione: 'In Cappadocia you add Kaymaklı, Zelve and other museums', scelta: 'Do the maths: with 4-5 sites the pass comes close' },
     ],
     calcolo: [
@@ -272,7 +272,7 @@ export const guidaTurchiaItinerario: Guida = {
       { voce: 'Museum Pass Cappadocia', senzaPass: 0, conPass: 65 },
     ],
     calcoloTitolo: 'The maths on this itinerary (€)',
-    esito: "On the basic itinerary single tickets cost 89 €, the two passes 183 €. The pass only pays off if you add quite a few museums; pass prices from 2026 guidebooks, to be rechecked on the official website.",
+    esito: "On the basic itinerary single tickets cost €89, the two passes €183. The pass only pays off if you add quite a few museums; pass prices from 2026 guidebooks, to be rechecked on the official website.",
     fonti: ['muze', 'topkapi', 'muze-goreme', 'cambio'],
   },
   primaDiPartire: [
@@ -289,7 +289,7 @@ export const guidaTurchiaItinerario: Guida = {
     {
       titolo: 'Money, phone, power, time',
       righe: [
-        { voce: 'Currency', valore: "Turkish lira (TRY). On 2 December 2026 1 € was worth 55.22 TRY. High inflation: prices in lira change from month to month. State museums, balloon flights and many hotels are priced in euros.", fonti: ['cambio', 'vs-tur'] },
+        { voce: 'Currency', valore: "Turkish lira (TRY). On 2 December 2026 €1 was worth 55.22 TRY. High inflation: prices in lira change from month to month. State museums, balloon flights and many hotels are priced in euros.", fonti: ['cambio', 'vs-tur'] },
         { voce: 'Payments', valore: "Cards almost everywhere. At the card terminal always choose to pay in lira, not in euros. Cash for markets, dolmuş, tips and public toilets." },
         { voce: 'Tips', valore: '5-10 % at restaurants if service is not included; a few dozen lira for porters and at the hammam.' },
         { voce: 'SIM', valore: "You buy one with your passport; foreign phones with a Turkish SIM must be registered so they are not blocked. Tourist eSIMs avoid the problem. Outside the EU: no «roam like at home» for Italian SIMs.", fonti: ['vs-tur'] },
@@ -304,7 +304,7 @@ export const guidaTurchiaItinerario: Guida = {
       righe: [
         { voce: 'Istanbul', valore: "Istanbulkart for the T1 tram, metro, funiculars and ferries; one card works for several people. Taxis only through an app (BiTaksi or Uber) and with the meter running." },
         { voce: 'Flights and buses', valore: 'Domestic flights are the most efficient way to travel; the big coach companies give good service, the trains less so.', fonti: ['vs-tur'] },
-        { voce: 'Licence and car hire', valore: "For Italian citizens, the Italian driving licence is valid. Local insurance on hire cars has very low cover limits: ask for higher cover. One-way supplement Denizli-Antalya (roughly 50-150 €); HGS toll device usually included.", fonti: ['vs-tur'] },
+        { voce: 'Licence and car hire', valore: "For Italian citizens, the Italian driving licence is valid. Local insurance on hire cars has very low cover limits: ask for higher cover. One-way supplement Denizli-Antalya (roughly €50-150); HGS toll device usually included.", fonti: ['vs-tur'] },
         { voce: 'Rules', valore: "Alcohol: limit 0.5 g/l. Motorways are tolled. After an accident you must wait for the police. If you do not pay a fine on the spot your car may be impounded; for speeding or drink-driving your licence is withdrawn.", fonti: ['vs-tur'] },
         { voce: 'Roads', valore: "Frequent accidents in summer and reckless driving; at night in rural areas, farm vehicles without lights. No night driving on the mountain roads of the coast.", fonti: ['vs-tur'] },
       ],
@@ -387,16 +387,16 @@ export const guidaTurchiaItinerario: Guida = {
   budget: {
     righe: [
       { voce: 'Flights Italy-Istanbul and back from Antalya' },
-      { voce: 'Museums and sites', costo: '280-380 € per person', nota: 'Hagia Sophia, Topkapı, Cistern, Galata, Göreme, Derinkuyu, Pamukkale, Aphrodisias, Ephesus with the Terrace Houses, coastal sites' },
-      { voce: 'Balloon flight', costo: '150-350 €', nota: 'indicative' },
-      { voce: 'Domestic flight and night bus', costo: '60-125 €', nota: 'indicative' },
-      { voce: 'Car for 8 days one-way, fuel and tolls', costo: '200-350 € each for two', nota: 'indicative; petrol 1.1-1.3 € per litre' },
-      { voce: 'Accommodation', costo: '70-150 € per room per night' },
-      { voce: 'Meals', costo: '25-45 € per day' },
-      { voce: 'Boats and activities on the coast', costo: '60-200 €', nota: 'paragliding excluded' },
+      { voce: 'Museums and sites', costo: '€280-380 per person', nota: 'Hagia Sophia, Topkapı, Cistern, Galata, Göreme, Derinkuyu, Pamukkale, Aphrodisias, Ephesus with the Terrace Houses, coastal sites' },
+      { voce: 'Balloon flight', costo: '€150-350', nota: 'indicative' },
+      { voce: 'Domestic flight and night bus', costo: '€60-125', nota: 'indicative' },
+      { voce: 'Car for 8 days one-way, fuel and tolls', costo: '€200-350 each for two', nota: 'indicative; petrol €1.1-1.3 per litre' },
+      { voce: 'Accommodation', costo: '€70-150 per room per night' },
+      { voce: 'Meals', costo: '€25-45 per day' },
+      { voce: 'Boats and activities on the coast', costo: '€60-200', nota: 'paragliding excluded' },
     ],
-    nota: "Ballpark: 2,000-3,000 € per person for two, international flights excluded. The indicative figures come from the trip (October 2026) and should be rechecked: with inflation, prices in lira go up every month.",
-    cambio: '1 € = 55.22 TRY (ECB, 2 December 2026). 1,000 TL is about 18 €.',
+    nota: "Ballpark: €2,000-3,000 per person for two, international flights excluded. The indicative figures come from the trip (October 2026) and should be rechecked: with inflation, prices in lira go up every month.",
+    cambio: '€1 = 55.22 TRY (ECB, 2 December 2026). 1,000 TL is about €18.',
     cambioFonti: ['cambio'],
   },
   valigia: [
@@ -477,12 +477,12 @@ export const guidaTurchiaItinerario: Guida = {
   ],
   nonVerificato: [
     'Basilica Cistern: prices in lira from consistent unofficial sources; management disputed after the handover to the Foundations on 2 June 2026',
-    'Museum Pass Istanbul (about 6,500 TL) and Museum Pass Cappadocia (about 65 €): from recent guidebooks, not from the official website',
+    'Museum Pass Istanbul (about 6,500 TL) and Museum Pass Cappadocia (about €65): from recent guidebooks, not from the official website',
     'Dark Church in Göreme: it is not clear whether it still has a separate ticket in 2026',
     'Antique Pool at Pamukkale: price in lira not found on an official source',
     "Long Bosphorus ferry: 10:35/15:00 timetable and price (about 320 TL return) from secondary sources; the operator's website blocks automated checks",
     'Balloon flight, domestic flight, night bus, transfers, taxi from the airport, Havaist, one-way car hire and petrol: indicative figures from the trip',
-    'Aphrodisias (12 €) and Olympos (10 €): from the site pages, not rechecked on the official source on 2 Dec 2026',
+    'Aphrodisias (€12) and Olympos (€10): from the site pages, not rechecked on the official source on 2 Dec 2026',
     'Reopening of the Antalya Archaeological Museum: announced for the end of 2026, no date',
     'Public and private hospitals in Cappadocia, Denizli/Pamukkale and Kaş: the UK list does not include any; Lokman Hekim number in Fethiye with a doubtful area code',
     'Coordinates checked against the site pages: Nominatim was not responding on 2 December 2026',

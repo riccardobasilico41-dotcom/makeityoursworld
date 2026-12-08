@@ -413,7 +413,7 @@ export const guidaGiordania: Guida = {
     titolo: 'Jordan Pass: is it worth it?',
     occhiello: 'The first decision',
     calcoloTitolo: 'The maths on this itinerary (JOD)',
-    esito: 'With the Wanderer you save 42 JOD, about 52 € at the October 2026 exchange rate. The visa and Petra alone cost more than the pass.',
+    esito: 'With the Wanderer you save 42 JOD, about €52 at the October 2026 exchange rate. The visa and Petra alone cost more than the pass.',
     regola:
       'The Jordan Pass (jordanpass.jo) costs 70 JOD (Wanderer, 1 day at Petra), 75 JOD (Explorer, 2 consecutive days) or 80 JOD (Expert, 3 consecutive days). It covers more than 40 sites and waives the visa fee only if you buy it before arriving and stay at least 2 consecutive nights. It is valid for 3 months from purchase and expires one month after the first scan. Mount Nebo, Little Petra and Petra by Night are not included.',
     scenari: [
@@ -449,7 +449,7 @@ export const guidaGiordania: Guida = {
     {
       titolo: 'Money',
       righe: [
-        { voce: 'Currency', valore: 'Jordanian dinar (JOD), effectively pegged to the dollar (1 USD ≈ 0.709 JOD). In summer 2026 1 € was worth about 0.81 JOD, so 1 JOD ≈ 1.23 €. Recheck the rate before you leave.', fonti: ['eur-jod'] },
+        { voce: 'Currency', valore: 'Jordanian dinar (JOD), effectively pegged to the dollar (1 USD ≈ 0.709 JOD). In summer 2026 €1 was worth about 0.81 JOD, so 1 JOD ≈ €1.23. Recheck the rate before you leave.', fonti: ['eur-jod'] },
         { voce: 'Cards', valore: 'Visa, Mastercard, Amex and Diners accepted in hotels, restaurants and large shops. In the souks you need cash. Avoid street money changers.', fonti: ['vj-fatti'] },
         { voce: 'Cash', valore: 'Always keep some on you: Wadi Rum tented camps, Bedouins, tips and small purchases are paid this way. ATMs in the cities, rare in rural areas.' },
         { voce: 'Alcohol', valore: 'Sold only in specialised shops: I stocked up in Madaba before going south. Drinking in the street is forbidden; bars, hotels and private homes are allowed.', fonti: ['fcdo'] },
@@ -602,7 +602,7 @@ export const guidaGiordania: Guida = {
       { voce: 'Souvenirs' },
     ],
     nota: 'The figures are the ones I noted on the trip or the official rates of October 2026. You fill in the empty rows: the cost of the DMC and the hotels is not written in my documents.',
-    cambio: 'Reference exchange rate: 1 JOD ≈ 1.23 € (summer 2026). For 10 JOD count 12-13 €.',
+    cambio: 'Reference exchange rate: 1 JOD ≈ €1.23 (summer 2026). For 10 JOD count €12-13.',
     cambioFonti: ['eur-jod'],
   },
   valigia: [

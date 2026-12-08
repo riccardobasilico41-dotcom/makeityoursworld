@@ -47,7 +47,7 @@ export const fontiCostaRica: FonteGuida[] = [
 ]
 
 export const cambioCostaRica =
-  'Reference exchange rate: 1 € = 1.0856 USD (ECB, 2 Dec 2026) and 1 USD = 444 CRC (1 Dec 2026), so 1 € ≈ 482 colones. 10,000 CRC is about 21 €, 50 USD about 46 €.'
+  'Reference exchange rate: €1 = 1.0856 USD (ECB, 2 Dec 2026) and 1 USD = 444 CRC (1 Dec 2026), so €1 ≈ 482 colones. 10,000 CRC is about €21, 50 USD about €46.'
 
 export const ingressoCostaRica: RigaTabella[] = [
   { voce: 'Passport', valore: 'At least 90 days\' remaining validity from entry, in good condition: torn or stained documents, or ones with missing pages, are often refused. The diary suggests six months, to be on the safe side.', fonti: ['vs-cri'] },
@@ -192,7 +192,7 @@ export const guidaCostaRicaItinerario: Guida = {
       titolo: 'San José',
       paginaSito: '/destinazioni/costa-rica/san-jose',
       racconto:
-        'We arrived in dribs and drabs, each on our own flight, and on the first day we had nothing planned: Uber from the airport to the centre, about 14 dollars. San José is only worth a stop on the way through: the Mercado Central is nice, good for a first traditional lunch too, and so is the National Museum, the history one. The first dinner at Jardín de Lolita, among the food trucks, to get everyone together; then the boozy ice creams at Booze and Scoops and the evening at La Concha, in the La California neighbourhood.',
+        'We arrived in dribs and drabs, each on our own flight, and on the first day we had nothing planned: Uber from the airport to the centre, about $14. San José is only worth a stop on the way through: the Mercado Central is nice, good for a first traditional lunch too, and so is the National Museum, the history one. The first dinner at Jardín de Lolita, among the food trucks, to get everyone together; then the boozy ice creams at Booze and Scoops and the evening at La Concha, in the La California neighbourhood.',
       tratte: [
         { da: 'Juan Santamaría Airport (SJO)', a: 'Barrio Escalante', km: 22, minuti: 26, mezzo: 'Uber', nelMioViaggio: 'half an hour to an hour, about $14' },
       ],
@@ -456,7 +456,7 @@ export const guidaCostaRicaItinerario: Guida = {
     {
       titolo: 'Money',
       righe: [
-        { voce: 'Currency', valore: 'Costa Rican colón (CRC). The US dollar circulates alongside the colón and activities are almost always paid in dollars. On 2 December 2026, 1 € was worth about 482 colones (the diary says 600: an old rate).', fonti: ['cambio-usd', 'cambio-crc'] },
+        { voce: 'Currency', valore: 'Costa Rican colón (CRC). The US dollar circulates alongside the colón and activities are almost always paid in dollars. On 2 December 2026, €1 was worth about 482 colones (the diary says 600: an old rate).', fonti: ['cambio-usd', 'cambio-crc'] },
         { voce: 'Exchange', valore: 'Banks (Banco Nacional, Banco de Costa Rica) change euros but at a poor rate: better to bring dollars from Italy, withdraw cash or use cards. Never change money in the street: fake notes.', fonti: ['vs-cri'] },
         { voce: 'Cards', valore: 'Accepted almost everywhere in tourist areas, often with fees. Viaggiare Sicuri reports a rise in card cloning: withdraw from ATMs inside banks.', fonti: ['vs-cri'] },
         { voce: 'Cash', valore: 'Needed for local guides, tuk tuks, bikes, SIM cards and small purchases.' },
@@ -573,7 +573,7 @@ export const guidaCostaRicaItinerario: Guida = {
       { voce: 'SIM 5 GB', costo: 'about $5' },
       { voce: 'Tips for guides and driver', costo: '$5-10 per tour, about $25 for the driver' },
       { voce: 'Hotels, 12 nights' },
-      { voce: 'Total extra activities', costo: 'about 250 € each', nota: 'estimate from the trip' },
+      { voce: 'Total extra activities', costo: 'about €250 each', nota: 'estimate from the trip' },
     ],
     nota: 'The figures are those paid and recorded on the trip or published by the official bodies; activities are expensive and almost always paid in dollars.',
     cambio: cambioCostaRica,

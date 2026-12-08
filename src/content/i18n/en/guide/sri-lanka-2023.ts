@@ -60,7 +60,7 @@ export const guidaSriLanka: Guida = {
       titolo: 'Arrival in Negombo',
       paginaSito: '/destinazioni/sri-lanka/negombo',
       racconto:
-        'Michael, the DMC\'s trusted driver, took me from Colombo airport to Negombo for about 6,000 LKR per car. A quick, cheap lunch at SeaJoy, afternoon at the hotel. The welcome dinner, not included, I had at Jude: good fish and seafood, about 12 € per person, slow service and Italian music in the background. The next day, early risers can stop by the fish market.',
+        'Michael, the DMC\'s trusted driver, took me from Colombo airport to Negombo for about 6,000 LKR per car. A quick, cheap lunch at SeaJoy, afternoon at the hotel. The welcome dinner, not included, I had at Jude: good fish and seafood, about €12 per person, slow service and Italian music in the background. The next day, early risers can stop by the fish market.',
       tratte: [{ da: 'Bandaranaike Airport (CMB)', a: 'Negombo', km: 11, minuti: 15 }],
       luoghi: [
         {
@@ -82,7 +82,7 @@ export const guidaSriLanka: Guida = {
       mangiare: [
         {
           nome: 'Jude Restaurant',
-          cosa: 'Fish dinner, about 12 € per person',
+          cosa: 'Fish dinner, about €12 per person',
           indirizzo: 'Beach Road, Negombo 11540',
           telefono: '+94 77 714 5823',
           gps: [7.245936, 79.841848],
@@ -99,7 +99,7 @@ export const guidaSriLanka: Guida = {
         },
       ],
       dormire: 'Regal Réseau Hotel & Spa, Negombo (details above).',
-      costiNoti: ['Airport-Negombo transfer with a driver: about 6,000 LKR per car', 'Dinner at Jude: about 12 € per person'],
+      costiNoti: ['Airport-Negombo transfer with a driver: about 6,000 LKR per car', 'Dinner at Jude: about €12 per person'],
     },
     {
       numero: 2,
@@ -136,7 +136,7 @@ export const guidaSriLanka: Guida = {
       ],
       mangiare: [],
       dormire: 'Miridiya Lake Resort, Anuradhapura. Average reviews, but it seems to have improved under the new management; a few complaints about the showers and damp in the bathrooms.',
-      costiNoti: ['Guide in Anuradhapura: about 6,500 LKR (19 €) plus the tip', 'Hotel buffet: about 2,200 LKR plus drinks'],
+      costiNoti: ['Guide in Anuradhapura: about 6,500 LKR (€19) plus the tip', 'Hotel buffet: about 2,200 LKR plus drinks'],
     },
     {
       numero: 3,
@@ -244,7 +244,7 @@ export const guidaSriLanka: Guida = {
         },
       ],
       dormire: 'Tropical Life Resort & Spa, Dambulla, second night.',
-      costiNoti: ['Sigiriya: between 10,000 LKR and 30 USD per person in 2023', 'Bicycle in Polonnaruwa: 1,000 LKR (about 2.5 €)', 'Guide in Polonnaruwa (Indu): 6,000 LKR plus the tip'],
+      costiNoti: ['Sigiriya: between 10,000 LKR and 30 USD per person in 2023', 'Bicycle in Polonnaruwa: 1,000 LKR (about €2.5)', 'Guide in Polonnaruwa (Indu): 6,000 LKR plus the tip'],
     },
     {
       numero: 5,
@@ -446,7 +446,7 @@ export const guidaSriLanka: Guida = {
       ],
       dormire: '88th Hotel, Ella (details above).',
       nota: 'The UK Foreign Office points out that there have been fatal accidents among people leaning out of open doors and windows: take your photos from the train step only when the train is stopped.',
-      costiNoti: ['Flying Ravana zip line: about 20 €'],
+      costiNoti: ['Flying Ravana zip line: about €20'],
     },
     {
       numero: 9,
@@ -478,7 +478,7 @@ export const guidaSriLanka: Guida = {
       ],
       mangiare: [],
       dormire: 'Sapphire Seas Beachfront Hotel, Hikkaduwa (details above).',
-      costiNoti: ['Jeep in Yala: 12,000-16,000 LKR, plus entry (27-30 € per person in 2023) and tip', 'Pizza in Mirissa: about 4,000 LKR'],
+      costiNoti: ['Jeep in Yala: 12,000-16,000 LKR, plus entry (€27-30 per person in 2023) and tip', 'Pizza in Mirissa: about 4,000 LKR'],
     },
     {
       numero: 10,
@@ -599,7 +599,7 @@ export const guidaSriLanka: Guida = {
       { situazione: 'You want the highland train', scelta: 'Book only on the official website, well ahead, and get to Nanu Oya by car: the line from Kandy had not reopened yet in September 2026' },
       { situazione: 'Short trips in town and to and from the airport', scelta: 'Uber or PickMe, with the price fixed by the app' },
     ],
-    esito: 'At the end-of-October 2026 exchange rate the 200 USD of tickets come to about 180 €, safari jeeps excluded. The cost of the driver is not in my documents: ask the DMC.',
+    esito: 'At the end-of-October 2026 exchange rate the 200 USD of tickets come to about €180, safari jeeps excluded. The cost of the driver is not in my documents: ask the DMC.',
     fonti: ['vs', 'tariffe-tuktuk', 'tariffe-mysl', 'dalada-faq', 'holidaytuktuk', 'treno-settembre', 'uber', 'pickme', 'usd-lkr', 'eur-lkr'],
   },
   primaDiPartire: [
@@ -607,7 +607,7 @@ export const guidaSriLanka: Guida = {
       titolo: 'Documents and entry',
       righe: [
         { voce: 'Passport', valore: 'Valid for at least 6 months from entry, with at least two consecutive blank pages.', fonti: ['vs'] },
-        { voce: 'ETA (visa)', valore: 'Compulsory, but since 25 May 2026 free for Italian passport holders: 30 days, double entry. Apply before you leave, only on the official portal eta.gov.lk. If a website asks you for money, it is not the right one. In 2023 I paid about 70 € for it.', fonti: ['immigrazione', 'vs'] },
+        { voce: 'ETA (visa)', valore: 'Compulsory, but since 25 May 2026 free for Italian passport holders: 30 days, double entry. Apply before you leave, only on the official portal eta.gov.lk. If a website asks you for money, it is not the right one. In 2023 I paid about €70 for it.', fonti: ['immigrazione', 'vs'] },
         { voce: 'Confirmation', valore: 'Sometimes the approval does not arrive by email, and that does not mean a refusal: check the status on eta.gov.lk («Check status» page).', fonti: ['vs'] },
         { voce: 'More than 30 days', valore: 'You apply for an extension and pay the visa fee.', fonti: ['immigrazione'] },
         { voce: 'Customs', valore: 'Amounts over 10,000 USD must be declared. Importing cigarettes and tobacco is forbidden, and so is exporting antiques more than 50 years old.', fonti: ['vs'] },
@@ -617,7 +617,7 @@ export const guidaSriLanka: Guida = {
     {
       titolo: 'Money',
       righe: [
-        { voce: 'Currency', valore: 'Sri Lankan rupee (LKR). On 30 October 2026: 1 € = 372.72 LKR, 1 USD = 332.65 LKR. Ten thousand rupees are about 27 €.', fonti: ['eur-lkr', 'usd-lkr'] },
+        { voce: 'Currency', valore: 'Sri Lankan rupee (LKR). On 30 October 2026: €1 = 372.72 LKR, 1 USD = 332.65 LKR. Ten thousand rupees are about €27.', fonti: ['eur-lkr', 'usd-lkr'] },
         { voce: 'Cards', valore: 'They work mostly in tourist facilities. In rural areas ATMs and electronic payments are rare. The UK Foreign Office reports card fraud: withdraw from ATMs inside banks or hotels.', fonti: ['vs', 'fcdo-sicurezza'] },
         { voce: 'Cash', valore: 'Guides, jeeps, tuk tuks, local restaurants and tips are paid in rupees. Euro and dollar cash is accepted, but it is hard to get hold of locally.', fonti: ['vs'] },
         { voce: 'Fees in dollars', valore: 'The Central Cultural Fund lists prices in USD and charges them in rupees at the day\'s exchange rate.', fonti: ['tariffe-tuktuk'] },
@@ -738,9 +738,9 @@ export const guidaSriLanka: Guida = {
     righe: [
       { voce: 'Return flights Italy-Colombo' },
       { voce: 'DMC: van with driver, hotels, activities' },
-      { voce: 'ETA', costo: 'free', nota: 'for Italian passports since 25 May 2026; in 2023 I paid about 70 €' },
-      { voce: 'Shared kitty at the start', costo: '250 € each', nota: 'recommended, enough even with the extra activities' },
-      { voce: 'Spending during the trip', costo: 'about 200 € each', nota: 'food, drinks, water, souvenirs, massages' },
+      { voce: 'ETA', costo: 'free', nota: 'for Italian passports since 25 May 2026; in 2023 I paid about €70' },
+      { voce: 'Shared kitty at the start', costo: '€250 each', nota: 'recommended, enough even with the extra activities' },
+      { voce: 'Spending during the trip', costo: 'about €200 each', nota: 'food, drinks, water, souvenirs, massages' },
       { voce: 'Airport transfers there and back', costo: '6,000 + 5,000 LKR', nota: 'per car' },
       { voce: 'Guide in Anuradhapura', costo: '6,500 LKR', nota: 'plus the tip' },
       { voce: 'Anuradhapura sacred area', costo: '30 USD' },
@@ -756,14 +756,14 @@ export const guidaSriLanka: Guida = {
       { voce: 'Rafting in Kitulgala', costo: 'about 20 USD', nota: 'if not in the package' },
       { voce: 'Activities in Nuwara Eliya', costo: '5,000-8,000 LKR' },
       { voce: 'Nanu Oya-Ella train, 2nd class', costo: '300 LKR' },
-      { voce: 'Flying Ravana zip line', costo: 'about 20 €' },
+      { voce: 'Flying Ravana zip line', costo: 'about €20' },
       { voce: 'Jeep in Yala', costo: '12,000-16,000 LKR', nota: 'per jeep, plus entry and tip' },
       { voce: 'Dialog SIM', costo: '1,399-2,450 LKR' },
       { voce: 'Tips' },
       { voce: 'Souvenirs and spices' },
     ],
     nota: 'The figures are the ones I noted on the trip or the October 2026 fees; many entry fees come from unofficial sources. You fill in the empty rows: the cost of the DMC and the flights is not written in my documents.',
-    cambio: 'Exchange rate of 30 October 2026: 1 € = 372.72 LKR and 1 USD = 332.65 LKR. For 10,000 LKR count about 27 €, for 30 USD about 27 €.',
+    cambio: 'Exchange rate of 30 October 2026: €1 = 372.72 LKR and 1 USD = 332.65 LKR. For 10,000 LKR count about €27, for 30 USD about €27.',
     cambioFonti: ['eur-lkr', 'usd-lkr'],
   },
   valigia: [
