@@ -293,7 +293,7 @@ export function NavPrincipale({ menu }: { menu: Menu }) {
           </button>
           {/* sotto i 420 px il selettore non sta nell'header: lo si trova qui */}
           <div className="pt-4 min-[420px]:hidden">
-            <SelettoreLingua />
+            <SelettoreLingua apriVerso="sinistra" />
           </div>
         </nav>
       </div>

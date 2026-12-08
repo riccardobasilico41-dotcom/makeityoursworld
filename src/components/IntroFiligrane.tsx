@@ -1,22 +1,25 @@
 'use client'
 
 import { useEffect, useState, useSyncExternalStore } from 'react'
+import { usePathname } from 'next/navigation'
 import { Marchio } from '@/components/Marchio'
+import { canonico } from '@/lib/i18n/percorsi'
 
 /*
  * Apertura del sito ispirata a Franco Maria Ricci: una griglia di riquadri con le filigrane
  * dei Paesi che si alternano, e al centro il marchio.
  *
- * Arriva già nell'HTML del server, quindi è la prima cosa che si vede: copre il sito mentre
- * carica e sfuma appena la pagina è pronta (al massimo ~3,5 s). Uno script in
- * linea, eseguito prima che il browser disegni, la nasconde subito se è già stata vista nella
- * sessione o con «riduci movimento», così il sito non lampeggia. `?intro=colore|bn` la forza.
+ * Solo nella Home e solo se la visita comincia dalla Home: chi arriva da Google su un viaggio
+ * entra subito nella pagina (audit UX P1). Arriva già nell'HTML del server, resta ~0,7 s e
+ * sfuma in 0,3 s, senza aspettare l'evento `load`: in tutto circa un secondo, poi il video.
+ * Uno script in linea, eseguito prima che il browser disegni, la nasconde subito se è già
+ * stata vista nella sessione o con «riduci movimento», così il sito non lampeggia.
+ * `?intro=colore|bn` la forza (sempre e solo in Home).
  */
 
-// nessuna attesa minima: l'apertura copre solo il caricamento vero e sparisce appena la pagina è pronta
-const MINIMO = 0
-const MASSIMO = 3500
-const SFUMATURA = 500
+/** Millisecondi sullo schermo, contati da quando è arrivato l'HTML; poi la sfumatura. */
+const DURATA = 700
+const SFUMATURA = 300
 const CELLE = 160 // abbastanza per coprire uno schermo grande; quelle in più restano fuori vista
 
 const FILTRI = {
@@ -54,7 +57,10 @@ function stile(immagini: string[]) {
 }
 
 export function IntroFiligrane({ immagini, variante = 'colore' }: { immagini: string[]; variante?: 'colore' | 'bn' }) {
-  const [stato, setStato] = useState<'visibile' | 'esce' | 'nascosta'>('visibile')
+  // la pagina d'ingresso decide una volta sola: fuori dalla Home l'apertura non c'è, né ora né dopo
+  const pathname = usePathname() ?? '/'
+  const [stato, setStato] = useState<'visibile' | 'esce' | 'nascosta'>(() => (canonico(pathname).percorso === '/' ? 'visibile' : 'nascosta'))
+  const inHome = stato !== 'nascosta'
   // variante forzata con ?intro=colore|bn: letta dall'URL nel browser (sul server e nell'idratazione vale la prop)
   const forzataUrl = useSyncExternalStore(nessunaIscrizione, () => daSaltare().variante, () => null)
   const scelta = forzataUrl ?? variante
@@ -62,6 +68,13 @@ export function IntroFiligrane({ immagini, variante = 'colore' }: { immagini: st
   const [celle, setCelle] = useState(() => Array.from({ length: CELLE }, (_, k) => (k * 7) % immagini.length))
 
   useEffect(() => {
+    if (!inHome) {
+      // ingresso da un'altra pagina: l'apertura conta come vista, tornando in Home non compare
+      try {
+        sessionStorage.setItem('intro-vista', '1')
+      } catch {}
+      return
+    }
     const { salta } = daSaltare()
     if (salta) {
       // lo script in linea l'ha già nascosta prima del primo disegno: qui si toglie solo dal DOM,
@@ -81,35 +94,21 @@ export function IntroFiligrane({ immagini, variante = 'colore' }: { immagini: st
       })
     }, 140)
 
-    // esce quando la pagina ha finito di caricare, ma non prima del minimo e mai oltre il massimo;
-    // i tempi contano da quando è arrivato l'HTML, cioè da quando l'apertura è sullo schermo
+    // esce dopo DURATA ms da quando è arrivato l'HTML (cioè da quando è sullo schermo), senza
+    // aspettare il caricamento di immagini e video
     const nav = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined
     const inizio = nav?.responseStart ?? 0
-    const trascorso = () => performance.now() - inizio
-    let fatto = false
-    const esci = () => {
-      if (fatto) return
-      fatto = true
-      setStato('esce')
-    }
-    let attesa: ReturnType<typeof setTimeout> | undefined
-    const quandoPronta = () => {
-      attesa = setTimeout(esci, Math.max(0, MINIMO - trascorso()))
-    }
-    if (document.readyState === 'complete') quandoPronta()
-    else addEventListener('load', quandoPronta, { once: true })
-    const limite = setTimeout(esci, Math.max(0, MASSIMO - trascorso()))
+    const esci = () => setStato((s) => (s === 'visibile' ? 'esce' : s))
+    const limite = setTimeout(esci, Math.max(0, DURATA - (performance.now() - inizio)))
     const tasto = (e: KeyboardEvent) => e.key === 'Escape' && esci()
     addEventListener('keydown', tasto)
 
     return () => {
       clearInterval(giro)
       clearTimeout(limite)
-      clearTimeout(attesa)
-      removeEventListener('load', quandoPronta)
       removeEventListener('keydown', tasto)
     }
-  }, [immagini.length])
+  }, [immagini.length, inHome])
 
   // ferma il giro delle filigrane appena inizia la sfumatura, poi toglie tutto
   useEffect(() => {

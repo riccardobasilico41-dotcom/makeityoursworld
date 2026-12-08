@@ -7,6 +7,7 @@ import { NavPrincipale, type GruppoMenu, type Menu } from './NavPrincipale'
 import { Ricerca } from './Ricerca'
 import { SalvatiContatore } from './SalvatiContatore'
 import { SelettoreLingua } from './SelettoreLingua'
+import { Testata } from './Testata'
 import { linguaCorrente } from '@/lib/i18n/server'
 import { LOCALE, type Lingua } from '@/lib/i18n/config'
 
@@ -69,9 +70,10 @@ const T = {
 
 
 /* Testata: marchio a macchina da scrivere a sinistra, a destra il menu
- * (Viaggi, Destinazioni con aree e Paesi, Meraviglie, Chi sono), poi «Cerca» e il cuore dei salvati,
- * filo nero sotto. Non sticky:
- * StickyTableOfContents porta l'orientamento nelle pagine lunghe. */
+ * (Viaggi, Destinazioni con aree e Paesi, Meraviglie, Chi sono), la bandierina della lingua,
+ * «Cerca» e il cuore dei salvati, filo sotto. Non sticky nelle pagine interne:
+ * StickyTableOfContents porta l'orientamento nelle pagine lunghe. Nella Home è fissa e
+ * trasparente sopra il video finché non si scorre (Testata.tsx). */
 export async function Header() {
   const lingua = await linguaCorrente()
   const t = T[lingua]
@@ -105,7 +107,7 @@ export async function Header() {
   }
 
   return (
-    <header className="relative z-40 border-b border-ink/15 bg-cream">
+    <Testata>
       {/* primo elemento della pagina: compare solo col Tab e porta a <main id="contenuto"> */}
       <a href="#contenuto" className="salta-al-contenuto">
         {t.salta}
@@ -121,6 +123,6 @@ export async function Header() {
           <SalvatiContatore />
         </div>
       </div>
-    </header>
+    </Testata>
   )
 }

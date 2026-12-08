@@ -6,6 +6,7 @@ import { SectionHeading } from '@/components/ui/SectionHeading'
 import { SIZES } from '@/lib/schede'
 import { Reveal } from '@/components/Reveal'
 import { CinematicHero } from '@/components/signature/CinematicHero'
+import { ScopertaHome } from '@/components/ScopertaHome'
 import { VoltoDelProgetto } from '@/components/signature/VoltoDelProgetto'
 import { MappaMondoSezione } from '@/components/MappaMondoSezione'
 import { ViaggiTop, TOP } from '@/components/ViaggiTop'
@@ -68,18 +69,6 @@ export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata({ title: SITO[lingua].tagline, description: SITO[lingua].description, path: '/', lingua })
 }
 
-// Rotta decorativa dell'apertura cinematica: solo nomi, nessuna coordinata —
-// è sfondo (aria-hidden), non un percorso reale da leggere, quindi resta
-// dichiaratamente schematico. Cinque Paesi reali dell'archivio, un continente
-// diverso ciascuno, scelti per varietà visiva.
-const ROTTA_DECORATIVA = [
-  { nome: 'Norvegia' },
-  { nome: 'Marocco' },
-  { nome: 'Giordania' },
-  { nome: 'Giappone' },
-  { nome: 'Messico' },
-]
-
 // Viaggi che possono andare «in evidenza» in Home, uno al giorno a rotazione. Erano anche
 // la selezione di VisualArchive, tolta dalla Home perché 5 viaggi su 8 erano già nella fila
 // ViaggiTop: qui restano solo quelli che la fila non mostra (vedi `viaggioDelGiorno`), così
@@ -114,8 +103,9 @@ function viaggioDelGiorno(viaggi: Viaggio[], lingua: Lingua): Viaggio | undefine
   return lista[giorno % lista.length]
 }
 
-/* Ordine della Home (audit UX P1): apertura con il cercaviaggi (che ha anche le quattro porte:
- * viaggi, destinazioni, mappa, meraviglie, e il «Quando andare») → viaggi top → porte per
+/* Ordine della Home (audit UX P1): apertura con il video, il titolo e una sola ricerca →
+ * numeri dell'archivio e «Da dove cominciare» (durata, mese, interessi e le quattro porte:
+ * viaggi, destinazioni, mappa, meraviglie) → viaggi top → porte per
  * area → mappa del mondo → un viaggio in evidenza in una schermata → meraviglie → chi
  * scrive → una sola chiusura. Niente sezioni che ripetono gli stessi viaggi: l'archivio
  * orizzontale (VisualArchive) è uscito perché ridondante con ViaggiTop. */
@@ -134,11 +124,10 @@ export default async function HomePage() {
   return (
     <>
       <JsonLd data={autoreJsonLd(lingua)} />
-      <CinematicHero
-        tagline={SITO[lingua].tagline}
-        subtext={t.sottotitolo}
-        routeTappe={ROTTA_DECORATIVA}
-      />
+      <CinematicHero subtext={t.sottotitolo} nViaggi={viaggi.length} />
+
+      {/* subito sotto l'apertura: i numeri dell'archivio e i filtri (durata, mese, interessi) */}
+      <ScopertaHome lingua={lingua} />
 
       {/* subito dopo l'apertura: la fila dei viaggi top («Da qui si parte») */}
       <ViaggiTop lingua={lingua} />
