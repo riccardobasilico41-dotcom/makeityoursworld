@@ -1,6 +1,16 @@
 import type { Guida } from '@/content/guide/types'
 import { guidaBorneo } from './borneo-itinerario'
+import { guidaBulgariaBanskoRila } from './bulgaria-bansko-rila'
 import { guidaCanada } from './canada-itinerario'
+import { guidaCinaPaesaggi } from './cina-paesaggi'
+import { guidaClassicJapan } from './classic-japan'
+import { guidaCroazia } from './croazia-itinerario'
+import { guidaFilippineItinerario } from './filippine-itinerario'
+import { guidaLapponiaSvedeseAbisko } from './lapponia-svedese-abisko'
+import { guidaMontenegroItinerario } from './montenegro-itinerario'
+import { guidaTransilvaniaExpress } from './transilvania-express'
+import { guidaTromso } from './tromso'
+import { guidaTurchiaItinerario } from './turchia-itinerario'
 import { guidaCinaClassica } from './cina-classica'
 import { guidaCorea } from './corea-del-sud-itinerario'
 import { guidaCostaRicaItinerario } from './costa-rica-itinerario'
@@ -53,4 +63,14 @@ export const guide: Record<string, Guida> = {
   'borneo-itinerario': guidaBorneo,
   'corea-del-sud-itinerario': guidaCorea,
   'canada-itinerario': guidaCanada,
+  'lapponia-svedese-abisko': guidaLapponiaSvedeseAbisko,
+  tromso: guidaTromso,
+  'transilvania-express': guidaTransilvaniaExpress,
+  'bulgaria-bansko-rila': guidaBulgariaBanskoRila,
+  'turchia-itinerario': guidaTurchiaItinerario,
+  'croazia-itinerario': guidaCroazia,
+  'montenegro-itinerario': guidaMontenegroItinerario,
+  'filippine-itinerario': guidaFilippineItinerario,
+  'cina-paesaggi': guidaCinaPaesaggi,
+  'classic-japan': guidaClassicJapan,
 }

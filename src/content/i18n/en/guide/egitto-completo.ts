@@ -66,7 +66,7 @@ export const guidaEgittoCompleto: Guida = {
       ],
       mangiare: [],
       dormire: 'Giza, nights 1-3. Indicative range from my article: guesthouse with a terrace overlooking the pyramids 30-50 €, boutique hotel near the GEM 70-120 €, Marriott Mena House for luxury.',
-      costiNoti: ['Visa on arrival: 30 $'],
+      costiNoti: ['Visa on arrival: $30'],
     },
     {
       numero: 2,
@@ -87,7 +87,7 @@ export const guidaEgittoCompleto: Guida = {
         },
         {
           nome: 'Grand Egyptian Museum (GEM)',
-          biglietto: '1,830 EGP (about 35 $) from 1 November 2026, only with online booking for a time slot',
+          biglietto: '1,830 EGP (about $35) from 1 November 2026, only with online booking for a time slot',
           gps: [29.99458, 31.11907],
           fonti: ['articolo', 'osm'],
         },
@@ -115,7 +115,7 @@ export const guidaEgittoCompleto: Guida = {
       ],
       mangiare: [],
       dormire: 'Giza.',
-      costiNoti: ['Driver for the day: 30-50 $ per vehicle'],
+      costiNoti: ['Driver for the day: $30-50 per vehicle'],
       nota: 'Lunch is at one of the country restaurants on the road to Saqqara.',
     },
     {
@@ -159,7 +159,7 @@ export const guidaEgittoCompleto: Guida = {
       ],
       mangiare: [],
       dormire: 'Marsa Matruh, hotel on the seafront (40-80 € in the range from my article).',
-      costiNoti: ['Car with driver Cairo-Siwa and back: 250-400 $ in all'],
+      costiNoti: ['Car with driver Cairo-Siwa and back: $250-400 in all'],
       nota: 'Viaggiare Sicuri recommends not travelling by road at night: that is why the journey is split over two days, always in daylight.',
     },
     {
@@ -204,7 +204,7 @@ export const guidaEgittoCompleto: Guida = {
       luoghi: [],
       mangiare: [],
       dormire: 'Siwa or a tented camp in the desert.',
-      costiNoti: ['Half day: 20-35 $ per person, permit included', 'Night in the desert: 50-90 $ per person with dinner and breakfast'],
+      costiNoti: ['Half day: $20-35 per person, permit included', 'Night in the desert: $50-90 per person with dinner and breakfast'],
       nota: 'Viaggiare Sicuri advises against excursions outside the tourist areas and in the areas near the Libyan border: go into the desert only with licensed operators and in daylight. In winter, at night it gets close to 0 °C.',
     },
     {
@@ -237,7 +237,7 @@ export const guidaEgittoCompleto: Guida = {
       mangiare: [],
       dormire: 'Aswan, nights 10-11: Nubian guesthouses on Elephantine Island 25-45 €, hotels on the Corniche 60-110 €, Old Cataract for luxury.',
       costiNoti: ['Flight Cairo-Aswan: 70-140 €', 'Felucca: 300-600 EGP an hour per boat, to be agreed beforehand'],
-      nota: 'Alternative to flying: Abela Trains sleeper train with berths from Giza or Cairo Upper Egypt (Bashtil), 13-14 hours, 110-125 $ per person in a double, dinner and breakfast included (abelatrains.com).',
+      nota: 'Alternative to flying: Abela Trains sleeper train with berths from Giza or Cairo Upper Egypt (Bashtil), 13-14 hours, $110-125 per person in a double, dinner and breakfast included (abelatrains.com).',
     },
     {
       numero: 11,
@@ -251,7 +251,7 @@ export const guidaEgittoCompleto: Guida = {
       ],
       mangiare: [],
       dormire: 'Aswan.',
-      costiNoti: ['Shared minivan: 20-35 $ per person', 'Private car: 100-150 $ per vehicle'],
+      costiNoti: ['Shared minivan: $20-35 per person', 'Private car: $100-150 per vehicle'],
       nota: 'Packed breakfast from the hotel: there is only one rest stop along the road. If you do not want seven hours on the road, take the 45-minute EgyptAir flight.',
     },
     {
@@ -268,7 +268,7 @@ export const guidaEgittoCompleto: Guida = {
       ],
       mangiare: [],
       dormire: 'Dahabiya (I do not know its name), moored in Aswan.',
-      costiNoti: ['Dahabiya: 250-500 $ per person per night', 'Classic ship Aswan-Luxor, 3 nights: 400-1,000 $ per person'],
+      costiNoti: ['Dahabiya: $250-500 per person per night', 'Classic ship Aswan-Luxor, 3 nights: $400-1,000 per person'],
       nota: 'Before booking, ask what is included: entrance fees, guide, drinks, tips. Last-minute offers from touts at the port often hide old boats or exclude entrance fees.',
     },
     {
@@ -316,7 +316,7 @@ export const guidaEgittoCompleto: Guida = {
       ],
       mangiare: [],
       dormire: 'Luxor, West Bank, nights 15-17: guesthouses among the fields 25-40 €, small hotels with a pool 50-90 €, Al Moudira for luxury.',
-      costiNoti: ['Car with driver for the West Bank: 25-40 $'],
+      costiNoti: ['Car with driver for the West Bank: $25-40'],
     },
     {
       numero: 16,
@@ -333,7 +333,7 @@ export const guidaEgittoCompleto: Guida = {
       ],
       mangiare: [],
       dormire: 'Luxor, West Bank.',
-      costiNoti: ['Hot-air balloon: 50-100 $ per person'],
+      costiNoti: ['Hot-air balloon: $50-100 per person'],
       nota: 'In strong wind balloon flights are cancelled: book it for the first available day. Choose a reputable company, not the cheapest.',
     },
     {
@@ -353,7 +353,7 @@ export const guidaEgittoCompleto: Guida = {
       ],
       mangiare: [],
       dormire: 'Luxor, West Bank.',
-      costiNoti: ['Car with driver for both: 80-120 $'],
+      costiNoti: ['Car with driver for both: $80-120'],
       nota: 'The road goes through checkpoints: keep your passport with you.',
     },
     {
@@ -369,7 +369,7 @@ export const guidaEgittoCompleto: Guida = {
       luoghi: [],
       mangiare: [],
       dormire: 'Marsa Alam, nights 18-20: resort with a reef and in-house diving 70-130 €; for divers, eco-lodges such as Wadi Lahami.',
-      costiNoti: ['Private car Luxor-Marsa Alam: 100-150 $ per vehicle'],
+      costiNoti: ['Private car Luxor-Marsa Alam: $100-150 per vehicle'],
       nota: 'At the dive centre bring your certification, logbook, dive insurance and a medical certificate if required. Packages of 6-10 dives cost less than single dives.',
     },
     {
@@ -384,7 +384,7 @@ export const guidaEgittoCompleto: Guida = {
       ],
       mangiare: [],
       dormire: 'Marsa Alam.',
-      costiNoti: ['Single dive: 35-55 $', '10-dive package: 300-400 $', 'Full equipment: 20-30 $ a day', 'Nitrox: surcharge per dive'],
+      costiNoti: ['Single dive: $35-55', '10-dive package: $300-400', 'Full equipment: $20-30 a day', 'Nitrox: surcharge per dive'],
     },
     {
       numero: 20,
@@ -397,7 +397,7 @@ export const guidaEgittoCompleto: Guida = {
       luoghi: [],
       mangiare: [],
       dormire: 'Marsa Alam.',
-      costiNoti: ['Dolphin House with lunch: 40-60 $'],
+      costiNoti: ['Dolphin House with lunch: $40-60'],
       nota: 'You need at least 18-24 hours between the last dive and the flight. Before diving, ask the dive centre where the nearest hyperbaric chamber is: Viaggiare Sicuri recommends it.',
     },
     {
@@ -424,10 +424,10 @@ export const guidaEgittoCompleto: Guida = {
       titolo: 'Documents, entry and permits',
       righe: [
         { voce: 'ID document', valore: 'Passport with at least 6 months\' validity on arrival. For Italian citizens travelling as tourists, the electronic identity card (CIE) valid for travel abroad is also accepted, with more than 6 months remaining and two passport photos, but with checkpoints, Siwa and the cruise the passport is much more practical. A CIE extended with the paper slip (cedolino) and the ATe form are not accepted.', fonti: ['vs', 'articolo'] },
-        { voce: 'Visa', valore: 'On arrival at the airport, 30 $ since 1 March 2026 (Viaggiare Sicuri still says 25 $), or an e-visa on the official portal visa2egypt.gov.eg. Watch out for sites that imitate it.', fonti: ['vs', 'articolo'] },
+        { voce: 'Visa', valore: 'On arrival at the airport, $30 since 1 March 2026 (Viaggiare Sicuri still says $25), or an e-visa on the official portal visa2egypt.gov.eg. Watch out for sites that imitate it.', fonti: ['vs', 'articolo'] },
         { voce: 'Checkpoints', valore: 'On the road to Siwa, to Abu Simbel and in Upper Egypt there are checkpoints that record passports: always keep yours to hand.', fonti: ['articolo'] },
         { voce: 'Great Sand Sea', valore: 'To go out into the dunes and the areas towards the Libyan border you need a permit, obtained through a licensed local operator, usually within 24 hours: you hand over your passport the evening before.', fonti: ['articolo', 'vs'] },
-        { voce: 'Customs', valore: 'At most 1 bottle of spirits and 1 carton of cigarettes (another 3 can be bought within 24 hours at authorised duty-free shops). Foreign currency unrestricted below 10,000 $; at most 5,000 EGP.', fonti: ['vs'] },
+        { voce: 'Customs', valore: 'At most 1 bottle of spirits and 1 carton of cigarettes (another 3 can be bought within 24 hours at authorised duty-free shops). Foreign currency unrestricted below $10,000; at most 5,000 EGP.', fonti: ['vs'] },
         { voce: 'Drones', valore: 'Only with authorisation from the Ministry of Defence: without it, they are confiscated.', fonti: ['vs'] },
         { voce: 'Insurance', valore: 'Recommended, with medical expenses and repatriation; divers also need specific dive insurance (such as DAN).', fonti: ['vs', 'articolo'] },
       ],
@@ -437,9 +437,9 @@ export const guidaEgittoCompleto: Guida = {
       righe: [
         { voce: 'Currency', valore: 'Egyptian pound (EGP), about 58-62 EGP to the euro in October 2026: 600 EGP is about 10 €. Cruises, drivers and diving are often priced in dollars or euros.', fonti: ['articolo'] },
         { voce: 'Tickets', valore: 'The ticket offices at state-run sites accept cards only; tickets can also be bought on egymonuments.com. Students with an ISIC card pay half.', fonti: ['articolo', 'egymon'] },
-        { voce: 'Luxor Pass', valore: 'Standard about 130 $ (without Seti I and Nefertari), premium about 250 $ (with the two tombs). Sold only in Cairo or Luxor, with your passport and two photos, in cash in dollars or euros. Worth it only if you stay many days in Luxor and want the paid tombs.', fonti: ['articolo'] },
+        { voce: 'Luxor Pass', valore: 'Standard about $130 (without Seti I and Nefertari), premium about $250 (with the two tombs). Sold only in Cairo or Luxor, with your passport and two photos, in cash in dollars or euros. Worth it only if you stay many days in Luxor and want the paid tombs.', fonti: ['articolo'] },
         { voce: 'Cash', valore: 'Small notes for taxis, tips, toilets and markets: the change is often «not available». In Siwa you need cash for your whole stay.', fonti: ['articolo'] },
-        { voce: 'Tips', valore: 'Roughly 10-20 EGP for toilets and small services, 50-100 EGP a day for the driver, 100-200 EGP a day for a guide, 15-25 $ per person for the cruise crew (envelope at reception at the end), 5-10 % of the cost for diving.', fonti: ['articolo'] },
+        { voce: 'Tips', valore: 'Roughly 10-20 EGP for toilets and small services, 50-100 EGP a day for the driver, 100-200 EGP a day for a guide, $15-25 per person for the cruise crew (envelope at reception at the end), 5-10 % of the cost for diving.', fonti: ['articolo'] },
       ],
     },
     {
@@ -454,7 +454,7 @@ export const guidaEgittoCompleto: Guida = {
     {
       titolo: 'Cruise and diving',
       righe: [
-        { voce: 'Ship or dahabiya', valore: 'I did the dahabiya. The classic ship (60-150 cabins, group guide often included) is the easiest to fit in and costs less. The sailing dahabiya (6-12 cabins, 4-5 nights) moors where the ships do not stop, but costs about double: 250-500 $ per person per night.', fonti: ['articolo'] },
+        { voce: 'Ship or dahabiya', valore: 'I did the dahabiya. The classic ship (60-150 cabins, group guide often included) is the easiest to fit in and costs less. The sailing dahabiya (6-12 cabins, 4-5 nights) moors where the ships do not stop, but costs about double: $250-500 per person per night.', fonti: ['articolo'] },
         { voce: 'Certifications', valore: 'With the Open Water (18 metres) you can do Abu Dabbab, the shore reefs and many boat trips. For Elphinstone and the southern liveaboards you normally need the Advanced; for Brothers and Daedalus also at least 50 logged dives.', fonti: ['articolo'] },
         { voce: 'Marine park rules', valore: 'Gloves forbidden, no touching the coral and no feeding the fish; at some sites time limits and no night dives.', fonti: ['articolo'] },
         { voce: 'Before flying', valore: 'At least 18-24 hours between the last dive and the flight: the itinerary leaves the last afternoon free.', fonti: ['articolo'] },
@@ -557,11 +557,11 @@ export const guidaEgittoCompleto: Guida = {
   budget: {
     righe: [
       { voce: 'International flights' },
-      { voce: 'Visa', costo: '30 $' },
+      { voce: 'Visa', costo: '$30' },
       { voce: 'Site tickets', costo: '180-240 €', nota: 'plus 55-60 € with Seti I and the inside of Khufu\'s pyramid; Nefertari extra, if open' },
       { voce: 'Flight Cairo-Aswan', costo: '70-140 €' },
       { voce: 'Drivers and transfers', costo: '300-450 €', nota: 'per person, for two' },
-      { voce: 'Nile cruise, 3 nights', costo: '400-1,000 $', nota: 'classic ship; the dahabiya costs 250-500 $ per person per night' },
+      { voce: 'Nile cruise, 3 nights', costo: '$400-1,000', nota: 'classic ship; the dahabiya costs $250-500 per person per night' },
       { voce: 'Siwa and desert excursion', costo: '60-150 €' },
       { voce: 'Accommodation outside the cruise', costo: '40-100 €', nota: 'per room per night' },
       { voce: 'Diving', costo: '300-450 €', nota: '6-8 dives with equipment' },
@@ -576,7 +576,7 @@ export const guidaEgittoCompleto: Guida = {
   valigia: [
     {
       gruppo: 'Documents and money',
-      voci: ['Passport with 6 months\' validity', '30 $ in cash for the visa', 'GEM ticket booked', 'Photocopy of your passport', 'Health and dive insurance', 'Certification card and logbook', 'Credit card', 'Cash for Siwa and small notes'],
+      voci: ['Passport with 6 months\' validity', '$30 in cash for the visa', 'GEM ticket booked', 'Photocopy of your passport', 'Health and dive insurance', 'Certification card and logbook', 'Credit card', 'Cash for Siwa and small notes'],
     },
     {
       gruppo: 'Clothes',
@@ -658,7 +658,7 @@ export const guidaEgittoCompleto: Guida = {
     'Prices for Tutankhamun, Seti I and the inside of Khufu\'s pyramid: they are not on the online ticket office, figures from 2026 guidebooks',
     'Tomb of Nefertari: open or closed in 2026 depending on the source, no official price',
     'Luxor Pass: prices from guidebooks, not from a ministry source',
-    'Cost of the e-visa (25 or 30 $, sources disagree)',
+    'Cost of the e-visa (25 or $30, sources disagree)',
     'Prices of the Bibliotheca Alexandrina, Deir el-Medina and Shali: not on the online ticket office',
     'Times and costs of the Great Sand Sea permit',
     'Site opening hours other than the Giza opening time',
