@@ -31,6 +31,16 @@ import { guidaPeru } from './peru-itinerario'
 import { guidaSriLanka } from './sri-lanka-2023'
 import { guidaSumatraMentawai } from './sumatra-mentawai'
 import { guidaThailandia } from './thailandia'
+import { guidaBaliNusaKomodo } from './bali-nusa-komodo'
+import { guidaBaliSulawesiRajaAmpat } from './bali-sulawesi-raja-ampat'
+import { guidaIndonesia } from './indonesia-itinerario'
+import { guidaIndonesiaIsolaPerIsola } from './indonesia-isola-per-isola'
+import { guidaIndiaSudTajMahal } from './india-sud-taj-mahal'
+import { guidaIndiaRajasthan10Giorni } from './india-rajasthan-10-giorni'
+import { guidaMessicoYucatanCompleto } from './messico-yucatan-completo'
+import { guidaMessicoDiaDeLosMuertos } from './messico-dia-de-los-muertos'
+import { guidaMessicoCdmxBajaCalifornia } from './messico-cdmx-baja-california'
+import { guidaMaldive } from './maldive-guida'
 
 /**
  * Guide PDF tradotte in inglese: slug del viaggio (italiano, canonico) → guida.
@@ -38,7 +48,9 @@ import { guidaThailandia } from './thailandia'
  * src/content/guide/lingue.ts). Procedura: docs/guide-tradotte.md.
  * indonesia-comune.ts non è una guida: sono le sezioni Paese condivise da
  * giava-bali-gili e sumatra-mentawai. borneo-itinerario importa le sezioni Paese
- * dalla traduzione di malesia-singapore.
+ * dalla traduzione di malesia-singapore. indonesia-itinerario prende le sezioni Paese
+ * da indonesia-comune; bali-nusa-komodo, bali-sulawesi-raja-ampat e
+ * indonesia-isola-per-isola le prendono dalla traduzione di indonesia-itinerario.
  */
 export const guide: Record<string, Guida> = {
   'lofoten-estate-2025': guidaLofotenEstate2025,
@@ -73,4 +85,14 @@ export const guide: Record<string, Guida> = {
   'filippine-itinerario': guidaFilippineItinerario,
   'cina-paesaggi': guidaCinaPaesaggi,
   'classic-japan': guidaClassicJapan,
+  'bali-nusa-komodo': guidaBaliNusaKomodo,
+  'bali-sulawesi-raja-ampat': guidaBaliSulawesiRajaAmpat,
+  'indonesia-itinerario': guidaIndonesia,
+  'indonesia-isola-per-isola': guidaIndonesiaIsolaPerIsola,
+  'india-sud-taj-mahal': guidaIndiaSudTajMahal,
+  'india-rajasthan-10-giorni': guidaIndiaRajasthan10Giorni,
+  'messico-yucatan-completo': guidaMessicoYucatanCompleto,
+  'messico-dia-de-los-muertos': guidaMessicoDiaDeLosMuertos,
+  'messico-cdmx-baja-california': guidaMessicoCdmxBajaCalifornia,
+  'maldive-guida': guidaMaldive,
 }

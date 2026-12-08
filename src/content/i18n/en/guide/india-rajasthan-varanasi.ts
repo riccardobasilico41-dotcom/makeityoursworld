@@ -52,16 +52,16 @@ export const fontiIndia: FonteGuida[] = [
 
 /** Exchange rate used in both guides. */
 export const cambioIndia =
-  'Reference exchange rate: 1 € = 100.95 INR and 1 € = 1.0856 USD (ECB, 2 Dec 2026). For 1,000 rupees count about 9.90 €; a 25 USD e-Visa is about 23 €.'
+  'Reference exchange rate: 1 € = 100.95 INR and 1 € = 1.0856 USD (ECB, 2 Dec 2026). For 1,000 rupees count about 9.90 €; a $25 e-Visa is about 23 €.'
 
 export const ingressoIndia: RigaTabella[] = [
   { voce: 'Passport', valore: 'At least six months\' remaining validity from the date of the e-Visa application, with two blank pages.', fonti: ['vs'] },
   { voce: 'Visa', valore: 'Required. For tourism you apply for the e-Tourist Visa only on the official portal indianvisaonline.gov.in, at least four days before arrival (better two or three weeks). It is valid for entry by air through designated airports, including Delhi, Jaipur and Varanasi; you can leave through any authorised border crossing.', fonti: ['vs', 'evisa'] },
-  { voce: 'e-Visa fees for Italian citizens', valore: '30 days: 25 USD (10 USD if you enter between April and June). One year: 40 USD. Five years: 200 USD. The bank fee for the online payment comes on top. Websites asking 70-150 USD are private intermediaries.', fonti: ['evisa-tariffe'] },
+  { voce: 'e-Visa fees for Italian citizens', valore: '30 days: $25 ($10 if you enter between April and June). One year: $40. Five years: $200. The bank fee for the online payment comes on top. Websites asking $70-150 are private intermediaries.', fonti: ['evisa-tariffe'] },
   { voce: 'e-Arrival Card', valore: 'Compulsory for all foreigners, free, to be filled in online within 72 hours before arrival and shown at immigration. It does not replace the visa.', fonti: ['vs', 'earrival'] },
   { voce: 'At the border', valore: 'They may ask for your return ticket and proof of sufficient funds for your stay. Keep the booking of your first hotel printed or on your phone.', fonti: ['vs'] },
   { voce: 'Banned on entry', valore: 'Satellite phones and devices or satellite GPS units (confiscation and arrest), drones without a permit, e-cigarettes even for personal use (up to one year in prison).', fonti: ['vs'] },
-  { voce: 'Cash', valore: 'Rupees cannot be brought into or taken out of the country: you withdraw them on arrival. Over 5,000 USD in cash must be declared at customs.', fonti: ['vs'] },
+  { voce: 'Cash', valore: 'Rupees cannot be brought into or taken out of the country: you withdraw them on arrival. Over $5,000 in cash must be declared at customs.', fonti: ['vs'] },
   { voce: 'Antiques', valore: 'Exporting objects more than a hundred years old and products from protected animals (ivory, skins, shahtoosh shawls) is forbidden.', fonti: ['vs'] },
   { voce: 'Dove Siamo nel Mondo', valore: 'For Italian travellers: register your trip on the Farnesina website or with the Viaggiare Sicuri app before you leave.', fonti: ['vs', 'dsnm'] },
   { voce: 'Insurance', valore: 'A health policy with medical expenses and air repatriation: Viaggiare Sicuri strongly recommends it.', fonti: ['vs'] },
@@ -757,7 +757,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
   budget: {
     righe: [
       { voce: 'Flight Italy-Delhi', costo: '450-900 €', nota: 'return, indicative' },
-      { voce: '30-day e-Tourist Visa', costo: '25 USD', nota: 'about 23 €, plus the bank fee' },
+      { voce: '30-day e-Tourist Visa', costo: '$25', nota: 'about 23 €, plus the bank fee' },
       { voce: 'Delhi-Varanasi night train, 2A', costo: '1,000-3,000 rupees', nota: 'indicative; a bit more on 12Go' },
       { voce: 'Varanasi-Agra night train, 3A', costo: '1,000-3,000 rupees', nota: 'indicative' },
       { voce: 'Driver Agra-Udaipur, 12 days', costo: '2,800-4,000 rupees a day', nota: 'about 28-40 € a day; tolls and tip to be agreed' },
