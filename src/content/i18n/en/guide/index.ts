@@ -41,6 +41,16 @@ import { guidaMessicoYucatanCompleto } from './messico-yucatan-completo'
 import { guidaMessicoDiaDeLosMuertos } from './messico-dia-de-los-muertos'
 import { guidaMessicoCdmxBajaCalifornia } from './messico-cdmx-baja-california'
 import { guidaMaldive } from './maldive-guida'
+import { guidaLondraCotswolds } from './londra-cotswolds'
+import { guidaScoziaHighlandsDistillerie } from './scozia-highlands-distillerie'
+import { guidaIrlandaDueIrlande } from './irlanda-due-irlande'
+import { guidaManchesterLiverpoolPremierLeague } from './manchester-liverpool-premier-league'
+import { guidaBrightonSevenSisters } from './brighton-seven-sisters'
+import { guidaCapitaliNordiche } from './capitali-nordiche'
+import { guidaCapitaliBaltiche } from './capitali-baltiche'
+import { guidaEgittoMare } from './egitto-mare-luxor-cairo'
+import { guidaMaroccoCittaImperiali } from './marocco-citta-imperiali'
+import { guidaThailandiaNord } from './thailandia-nord'
 
 /**
  * Guide PDF tradotte in inglese: slug del viaggio (italiano, canonico) → guida.
@@ -51,6 +61,10 @@ import { guidaMaldive } from './maldive-guida'
  * dalla traduzione di malesia-singapore. indonesia-itinerario prende le sezioni Paese
  * da indonesia-comune; bali-nusa-komodo, bali-sulawesi-raja-ampat e
  * indonesia-isola-per-isola le prendono dalla traduzione di indonesia-itinerario.
+ * Le guide britanniche (scozia, irlanda, manchester, brighton) prendono le sezioni
+ * Regno Unito dalla traduzione di londra-cotswolds; egitto-mare-luxor-cairo riusa
+ * parti di egitto-completo, marocco-citta-imperiali di marocco-itinerario,
+ * thailandia-nord di thailandia.
  */
 export const guide: Record<string, Guida> = {
   'lofoten-estate-2025': guidaLofotenEstate2025,
@@ -95,4 +109,14 @@ export const guide: Record<string, Guida> = {
   'messico-dia-de-los-muertos': guidaMessicoDiaDeLosMuertos,
   'messico-cdmx-baja-california': guidaMessicoCdmxBajaCalifornia,
   'maldive-guida': guidaMaldive,
+  'londra-cotswolds': guidaLondraCotswolds,
+  'scozia-highlands-distillerie': guidaScoziaHighlandsDistillerie,
+  'irlanda-due-irlande': guidaIrlandaDueIrlande,
+  'manchester-liverpool-premier-league': guidaManchesterLiverpoolPremierLeague,
+  'brighton-seven-sisters': guidaBrightonSevenSisters,
+  'capitali-nordiche': guidaCapitaliNordiche,
+  'capitali-baltiche': guidaCapitaliBaltiche,
+  'egitto-mare-luxor-cairo': guidaEgittoMare,
+  'marocco-citta-imperiali': guidaMaroccoCittaImperiali,
+  'thailandia-nord': guidaThailandiaNord,
 }

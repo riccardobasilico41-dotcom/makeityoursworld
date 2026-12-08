@@ -275,7 +275,7 @@ export const guidaNewYork: Guida = {
     {
       titolo: 'Money',
       righe: [
-        { voce: 'Currency', valore: 'US dollar (USD). At the end of October 2026, 1 € ≈ $1.12.', fonti: ['bce'] },
+        { voce: 'Currency', valore: 'US dollar (USD). At the end of October 2026, €1 ≈ $1.12.', fonti: ['bce'] },
         { voce: 'Cards', valore: 'Accepted almost everywhere; many places do not take cash. Still, keep a few dollars for tips and kiosks.' },
         { voce: 'Taxes and tips', valore: 'Displayed prices exclude tax. At restaurants and bars a tip is expected, 15-20%.' },
       ],
@@ -398,8 +398,8 @@ export const guidaNewYork: Guida = {
       { voce: 'Meals and tips' },
       { voce: 'eSIM' },
     ],
-    nota: 'On the trip I spent around 200 € per person, 250-280 € to do almost everything, excluding flight and hotel. The empty lines are yours to fill in.',
-    cambio: 'Reference exchange rate: 1 € ≈ $1.12 (ECB, 30 Oct 2026).',
+    nota: 'On the trip I spent around €200 per person, €250-280 to do almost everything, excluding flight and hotel. The empty lines are yours to fill in.',
+    cambio: 'Reference exchange rate: €1 ≈ $1.12 (ECB, 30 Oct 2026).',
     cambioFonti: ['bce'],
   },
   valigia: [

@@ -33,7 +33,7 @@ export const fontiMessico: FonteGuida[] = [
 
 /** Exchange rate used in both guides. */
 export const cambioMessico =
-  'Reference exchange rate: 1 € = 21.29 MXN and 1 USD = 19.61 MXN (ECB, 2 Dec 2026). 100 MXN is about 4.70 €.'
+  'Reference exchange rate: €1 = 21.29 MXN and 1 USD = 19.61 MXN (ECB, 2 Dec 2026). 100 MXN is about €4.70.'
 
 export const ingressoMessico: RigaTabella[] = [
   { voce: 'Passport', valore: 'At least six months\' remaining validity on the day you arrive. For tourism Italian citizens need no visa for up to 180 days; the border officer decides how many days you get.', fonti: ['vs'] },
@@ -63,7 +63,7 @@ export const sicurezzaMessico: RigaTabella[] = [
 ]
 
 export const praticoMessico: RigaTabella[] = [
-  { voce: 'Currency', valore: 'Mexican peso (MXN). On 2 December 2026, 1 € was worth 21.29 MXN.', fonti: ['vs', 'cambio'] },
+  { voce: 'Currency', valore: 'Mexican peso (MXN). On 2 December 2026, €1 was worth 21.29 MXN.', fonti: ['vs', 'cambio'] },
   { voce: 'Withdrawals', valore: 'Use ATMs inside banks or shopping centres; street exchange desks pass fake notes and isolated ATMs may have skimmers.' },
   { voce: 'Dialling codes', valore: 'From Italy 0052; from Mexico to Italy 0039.', fonti: ['vs'] },
   { voce: 'Power', valore: '127 V, type A and B sockets (flat pins): Italian travellers need an adapter.' },

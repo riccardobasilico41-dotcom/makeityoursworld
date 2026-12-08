@@ -265,7 +265,7 @@ export const guidaMaldive: Guida = {
     {
       titolo: 'Money and taxes',
       righe: [
-        { voce: 'Currency', valore: 'Rufiyaa (MVR), pegged to the dollar: about 15.4 MVR to $1. On 2 Dec 2026 1 € = $1.0856, so 100 MVR is about 6 €.', fonti: ['bce', 'mma'] },
+        { voce: 'Currency', valore: 'Rufiyaa (MVR), pegged to the dollar: about 15.4 MVR to $1. On 2 Dec 2026 €1 = $1.0856, so 100 MVR is about €6.', fonti: ['bce', 'mma'] },
         { voce: 'Dollars', valore: 'Accepted everywhere in tourism, only notes in good condition and printed from 2013. On local islands you also need rufiyaa for ferries, cafés and shops.', fonti: ['vs'] },
         { voce: 'Cards', valore: 'Visa and Mastercard in resorts, in hotels in Malé and Hulhumalé and in many guesthouses, often with a 3-5% fee. ATMs in Malé, Hulhumalé, Maafushi and on the large islands; on the small ones often none.', fonti: ['vs'] },
         { voce: 'Green tax', valore: '$6 per person per night in guesthouses on inhabited islands with up to 50 rooms; $12 in resorts, larger hotels and safari boats. Children under 2 exempt.', fonti: ['mira-green'] },
@@ -382,7 +382,7 @@ export const guidaMaldive: Guida = {
   ],
   budget: {
     righe: [
-      { voce: 'Return flights Italy-Malé', costo: '600-1,200 €', nota: 'with one stopover' },
+      { voce: 'Return flights Italy-Malé', costo: '€600-1,200', nota: 'with one stopover' },
       { voce: 'Speedboat Velana-Dhigurah', costo: '$50-70', nota: 'per person each way' },
       { voce: 'Guesthouse in Dhigurah, 4 nights', costo: '$60-150', nota: 'per night for a double, plus taxes' },
       { voce: 'Guesthouse green tax', costo: '$6', nota: 'per person per night' },
@@ -399,8 +399,8 @@ export const guidaMaldive: Guida = {
       { voce: 'Tourist SIM' },
       { voce: 'Tips and meals outside your board plan' },
     ],
-    nota: 'Indicative 2026 prices per person from the trip and the site\'s pages, not from official price lists. With a local island and a resort, reckon on an average of 200-400 € a day, flights excluded; local islands only, 80-150 €.',
-    cambio: 'Reference exchange rate: 1 € = $1.0856 (ECB, 2 Dec 2026); $1 ≈ 15.4 MVR. For $100 reckon on about 92 €.',
+    nota: 'Indicative 2026 prices per person from the trip and the site\'s pages, not from official price lists. With a local island and a resort, reckon on an average of €200-400 a day, flights excluded; local islands only, €80-150.',
+    cambio: 'Reference exchange rate: €1 = $1.0856 (ECB, 2 Dec 2026); $1 ≈ 15.4 MVR. For $100 reckon on about €92.',
     cambioFonti: ['bce', 'mma'],
   },
   valigia: [

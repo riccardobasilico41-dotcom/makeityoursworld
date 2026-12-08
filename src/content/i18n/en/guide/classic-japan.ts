@@ -53,7 +53,7 @@ const primaDiPartirePaese: SezioneTesto[] = gp.primaDiPartire
           ...sez,
           righe: sez.righe.map((r) => {
             if (r.voce === 'Exchange rate')
-              return { voce: 'Exchange rate', valore: 'On 2 December 2026 the ECB gave 1 € = 175.17 yen: 1,000 yen is about 5.70 €, 10,000 yen about 57 €.', fonti: ['bce-dic'] }
+              return { voce: 'Exchange rate', valore: 'On 2 December 2026 the ECB gave €1 = 175.17 yen: 1,000 yen is about €5.70, 10,000 yen about €57.', fonti: ['bce-dic'] }
             if (r.voce === 'At restaurants')
               return {
                 voce: 'Prices and the bill',
@@ -679,7 +679,7 @@ const base: Omit<Guida, 'fonti'> = {
   budget: {
     righe: [
       { voce: 'Return flights Italy-Japan', nota: '3,000 yen departure tax usually already included' },
-      { voce: '14-day JR Pass', costo: '80,000 yen', nota: 'about 457 €; 84,000 from an agency' },
+      { voce: '14-day JR Pass', costo: '80,000 yen', nota: 'about €457; 84,000 from an agency' },
       { voce: 'Special Nozomi tickets (optional)', nota: 'Hiroshima-Tokyo 6,500 yen' },
       { voce: 'Hakone Freepass 2 days from Shinjuku', costo: '7,100 yen', nota: 'Romancecar extra' },
       { voce: 'Bus Nakatsugawa-Magome', nota: 'about 800 yen, not checked' },
@@ -696,7 +696,7 @@ const base: Omit<Guida, 'fonti'> = {
     ],
     nota:
       "The figures are official fares consulted in December 2026, except where the note says otherwise. The trip has no recorded costs: fill in the empty rows yourself.",
-    cambio: 'ECB reference rate of 2 December 2026: 1 € = 175.17 yen. For 1,000 yen count about 5.70 €.',
+    cambio: 'ECB reference rate of 2 December 2026: €1 = 175.17 yen. For 1,000 yen count about €5.70.',
     cambioFonti: ['bce-dic'],
   },
   valigia: [

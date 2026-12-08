@@ -17,7 +17,7 @@ import { indonesiaComune as id } from './indonesia-comune'
  * Check of 2 December 2026:
  * - Official Mentawai Fast timetable in force since 11 April 2026 (image on the operator's website).
  * - Mentawai Tribe packages, rules and contacts on their website.
- * - Exchange rate: ECB, 2 Dec 2026 (1 € = 19,988.12 IDR).
+ * - Exchange rate: ECB, 2 Dec 2026 (€1 = 19,988.12 IDR).
  *
  * Road distances: OSRM on OpenStreetMap, free-flowing traffic (optimistic on these roads).
  * Ferries: straight-line distance, official timetables. Coordinates: OpenStreetMap (Overpass);
@@ -103,7 +103,7 @@ export const guidaSumatraMentawai: Guida = {
       dormire: 'Bukittinggi, near the Jam Gadang, four nights. The trip does not name a place to stay.',
       nota: 'If the flight arrives in the afternoon, set off straight away and avoid the bends in the dark. At weekends the road is slower.',
       costiNoti: [
-        'Private car airport-Bukittinggi: about 500,000 IDR, about 25 € (rough figure)',
+        'Private car airport-Bukittinggi: about 500,000 IDR, about €25 (rough figure)',
         'DAMRI bus plus local bus: about 65,000 IDR, with more time and more changes (rough figure)',
       ],
     },
@@ -134,7 +134,7 @@ export const guidaSumatraMentawai: Guida = {
       ],
       mangiare: [],
       dormire: 'Bukittinggi. If you want more peace you can sleep in a homestay inside the valley.',
-      costiNoti: ['Car with driver from Mentawai Tribe: 75 € a day for up to 4 people, 90 € for up to 9'],
+      costiNoti: ['Car with driver from Mentawai Tribe: €75 a day for up to 4 people, €90 for up to 9'],
     },
     {
       numero: 3,
@@ -218,7 +218,7 @@ export const guidaSumatraMentawai: Guida = {
       ],
       mangiare: [],
       dormire: 'Padang, near the port. When booking, ask about luggage storage for the days on the islands.',
-      costiNoti: ['Mentawai Fast: about 300,000-400,000 IDR one way, about 15-20 € (unofficial sources, 2024-2026)'],
+      costiNoti: ['Mentawai Fast: about 300,000-400,000 IDR one way, about €15-20 (unofficial sources, 2024-2026)'],
       nota: 'To bring: cash for all the days on the islands, repellent, dry bag, power bank, rain jacket, shoes that can end up in the mud. Jewellery and expensive watches stay at the hotel.',
     },
     {
@@ -249,7 +249,7 @@ export const guidaSumatraMentawai: Guida = {
       mangiare: [],
       dormire: 'In the uma of the host family, on a mat with a mosquito net. No electricity.',
       nota: 'Phone, documents and money in the dry bag as soon as you get off the ferry: in the canoe and on the logs you will definitely get wet. In the dry season the river can be too low for the canoe, and then you walk more.',
-      costiNoti: ['Mentawai Tribe packages: from 200 € (3 days) to 550 € (8 days) per person, «from» prices for small groups'],
+      costiNoti: ['Mentawai Tribe packages: from €200 (3 days) to €550 (8 days) per person, «from» prices for small groups'],
     },
     {
       numero: 7,
@@ -294,8 +294,8 @@ export const guidaSumatraMentawai: Guida = {
       mangiare: [],
       dormire: 'Sipora, homestay or surf camp, four nights. The trip gives no names.',
       costiNoti: [
-        'Mentawai Tribe Siberut + Sipora package, 6 days and 5 nights: from 480 € per person',
-        'Private boat between the islands: about 1,500,000-3,000,000 IDR a day, about 75-150 € (rough figure)',
+        'Mentawai Tribe Siberut + Sipora package, 6 days and 5 nights: from €480 per person',
+        'Private boat between the islands: about 1,500,000-3,000,000 IDR a day, about €75-150 (rough figure)',
       ],
     },
     {
@@ -311,8 +311,8 @@ export const guidaSumatraMentawai: Guida = {
       dormire: 'Sipora.',
       nota: 'Coral cuts: even a small scratch must be cleaned and disinfected straight away, in the tropics it gets infected fast.',
       costiNoti: [
-        'Surf lessons and rental: about 500,000-1,000,000 IDR a day, about 25-50 € (indonesia.travel)',
-        'Homestay: about 700,000-1,500,000 IDR a night (35-75 €); resorts from about 4,000,000 IDR (200 €)',
+        'Surf lessons and rental: about 500,000-1,000,000 IDR a day, about €25-50 (indonesia.travel)',
+        'Homestay: about 700,000-1,500,000 IDR a night (€35-75); resorts from about 4,000,000 IDR (€200)',
       ],
     },
     {
@@ -449,7 +449,7 @@ export const guidaSumatraMentawai: Guida = {
         { voce: 'Time zone', valore: 'Sumatra and the Mentawai are on WIB, UTC+7: 6 hours ahead of Italy when Italy is on standard time, 5 when it is on summer time. Indonesia does not change its clocks.', fonti: ['vs-id'] },
         prese,
         { voce: 'Dialling code', valore: '+62. Padang 0751.', fonti: ['mf'] },
-        { voce: 'Currency', valore: 'Indonesian rupiah (IDR). ECB rate of 2 December 2026: 1 € = 19,988 IDR, so 100,000 IDR is about 5 €. Be careful not to mix up the 10,000 and 100,000 notes.', fonti: ['bce', 'vs-id'] },
+        { voce: 'Currency', valore: 'Indonesian rupiah (IDR). ECB rate of 2 December 2026: €1 = 19,988 IDR, so 100,000 IDR is about €5. Be careful not to mix up the 10,000 and 100,000 notes.', fonti: ['bce', 'vs-id'] },
         { voce: 'Cash', valore: 'Outside Sumatra\'s cities cards are of little use. Leave Padang with cash for all the days on the islands, accommodation and boats included.' },
         { voce: 'SIM', valore: 'You register it with your passport, at the airport. Telkomsel has the best coverage on remote islands. In the Siberut jungle there is no reliable signal.' },
       ],
@@ -458,7 +458,7 @@ export const guidaSumatraMentawai: Guida = {
       titolo: 'Getting around',
       righe: [
         { voce: 'From the airport', valore: 'Minangkabau Ekspres train to Padang and Pulau Air station, near the port, in about 40 minutes for about 10,000 IDR, with few departures (timetable in the Access by KAI app). DAMRI bus about 25,000-30,000 IDR. Grab and Gojek from the pick-up area, about 100,000-150,000 IDR to the centre.', fonti: ['kai'] },
-        { voce: 'Car with driver', valore: 'The simplest option for day trips from Bukittinggi. Mentawai Tribe offers it at 75 € a day for up to 4 people and 90 € for up to 9.', fonti: ['mt-trasporti'] },
+        { voce: 'Car with driver', valore: 'The simplest option for day trips from Bukittinggi. Mentawai Tribe offers it at €75 a day for up to 4 people and €90 for up to 9.', fonti: ['mt-trasporti'] },
         { voce: 'Ferries', valore: 'Mentawai Fast from the port at the mouth of the Batang Arau. Boats only sail with the go-ahead of the Syahbandar, the port authority: with a red flag or a notice to mariners nobody leaves.', fonti: ['mf-orari', 'mt-trasporti'] },
         { voce: 'Boats', valore: 'Safety standards are often inadequate: check life jackets and lifeboats and avoid crossings after sunset.', fonti: ['vs-id'] },
         { voce: 'Flights to the Mentawai', valore: 'The Mentawai airport (RKI) replaced Rokot in 2023, but there are no confirmed regular flights: better not to count on them.', fonti: ['jbh'] },
@@ -493,7 +493,7 @@ export const guidaSumatraMentawai: Guida = {
     {
       titolo: 'Variations',
       righe: [
-        { voce: 'Jungle only', valore: 'Mentawai Tribe offers uma stays from 3 days (from 200 €) to 8 days (from 550 €). With 8 days you drop Sipora.', fonti: ['mt'] },
+        { voce: 'Jungle only', valore: 'Mentawai Tribe offers uma stays from 3 days (from €200) to 8 days (from €550). With 8 days you drop Sipora.', fonti: ['mt'] },
         { voce: 'More surf', valore: 'The operator\'s 10-day package combines the uma and a surf camp in the Playgrounds area, in the north.', fonti: ['mt-10'] },
         { voce: 'Northern Sumatra', valore: 'Bukit Lawang and Lake Toba are in the north, near Medan: you can only add them with a Medan-Padang flight of about an hour. With the Mentawai ferries, it is not worth it in 14 days.', fonti: ['bl-sumatra'] },
       ],
@@ -557,22 +557,22 @@ export const guidaSumatraMentawai: Guida = {
     righe: [
       { voce: 'Flights Italy-Padang', nota: 'via Jakarta, Kuala Lumpur or Bali' },
       { voce: 'Flight to Padang from Jakarta or Bali', costo: '130-200 USD return', nota: 'indonesia.travel' },
-      { voce: 'e-VOA', costo: '500,000 IDR', nota: 'about 25 €' },
-      { voce: 'Car airport-Bukittinggi', costo: 'about 500,000 IDR', nota: 'about 25 €, rough figure' },
-      { voce: 'Car with driver for day trips (2 days)', costo: '75-90 € a day', nota: 'Mentawai Tribe rate' },
+      { voce: 'e-VOA', costo: '500,000 IDR', nota: 'about €25' },
+      { voce: 'Car airport-Bukittinggi', costo: 'about 500,000 IDR', nota: 'about €25, rough figure' },
+      { voce: 'Car with driver for day trips (2 days)', costo: '€75-90 a day', nota: 'Mentawai Tribe rate' },
       { voce: 'Entry to Harau, Puncak Lawang, Panorama', costo: '10,000-25,000 IDR each', nota: 'rough figure' },
-      { voce: 'Mentawai Fast, two legs', costo: '300,000-400,000 IDR one way', nota: 'about 15-20 €, unofficial price' },
-      { voce: 'Siberut stay with Mentawai Tribe', costo: 'from 200 € (3 days) to 550 € (8 days)', nota: 'Siberut + Sipora in 6 days from 480 €' },
-      { voce: 'Private boat between the islands', costo: '1,500,000-3,000,000 IDR a day', nota: 'about 75-150 €' },
+      { voce: 'Mentawai Fast, two legs', costo: '300,000-400,000 IDR one way', nota: 'about €15-20, unofficial price' },
+      { voce: 'Siberut stay with Mentawai Tribe', costo: 'from €200 (3 days) to €550 (8 days)', nota: 'Siberut + Sipora in 6 days from €480' },
+      { voce: 'Private boat between the islands', costo: '1,500,000-3,000,000 IDR a day', nota: 'about €75-150' },
       { voce: 'Accommodation on Sipora (4 nights)', costo: '700,000-1,500,000 IDR a night', nota: 'homestay; resorts from 4,000,000 IDR' },
-      { voce: 'Surf lessons and rental', costo: '500,000-1,000,000 IDR a day', nota: 'about 25-50 €' },
+      { voce: 'Surf lessons and rental', costo: '500,000-1,000,000 IDR a day', nota: 'about €25-50' },
       { voce: 'Surf tax', nota: 'ask your accommodation for the amount' },
       { voce: 'Hotels in Bukittinggi and Padang (6 nights)' },
       { voce: 'Meals', nota: 'a few euros in warungs and with nasi padang' },
       { voce: 'Insurance with evacuation' },
     ],
     nota: 'Rough prices from the November 2026 research and the operators\' websites: the trip does not record the prices paid. You fill in the empty rows.',
-    cambio: 'ECB rate of 2 December 2026: 1 € = 19,988 IDR. 100,000 IDR is about 5 €, 1,000,000 about 50 €.',
+    cambio: 'ECB rate of 2 December 2026: €1 = 19,988 IDR. 100,000 IDR is about €5, 1,000,000 about €50.',
     cambioFonti: ['bce'],
   },
   valigia: [

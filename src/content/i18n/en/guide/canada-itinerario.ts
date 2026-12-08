@@ -77,7 +77,7 @@ export const guidaCanada: Guida = {
       luoghi: [
         { nome: 'Niagara City Cruises, Voyage to the Falls', web: 'niagaracitycruises.com', nota: 'Season from spring to autumn (in 2026 it opened on 1 May). Official prices and dates to be checked on the website.', fonti: ['ncc'] },
         { nome: 'Journey Behind the Falls (Table Rock)', indirizzo: '6650 Niagara Parkway, Niagara Falls ON', biglietto: 'Adults 33.00, children aged 3-12 21.50, under 2 free', web: 'niagaraparks.com', gps: [43.07944, -79.07899], fonti: ['jbtf', 'osm'] },
-        { nome: 'Niagara Helicopters', orari: 'Every day from 09:00 to sunset, with good visibility; no booking', telefono: '+1 905 357 5672', web: 'niagarahelicopters.com', nota: 'Flight of about 9 minutes. I spent around 200 dollars each, roughly.', fonti: ['heli'] },
+        { nome: 'Niagara Helicopters', orari: 'Every day from 09:00 to sunset, with good visibility; no booking', telefono: '+1 905 357 5672', web: 'niagarahelicopters.com', nota: 'Flight of about 9 minutes. I spent around $200 each, roughly.', fonti: ['heli'] },
         { nome: 'Niagara-on-the-Lake', gps: [43.25561, -79.07233], nota: '19th-century town and icewine wineries.', fonti: ['osm'] },
       ],
       mangiare: [],

@@ -86,7 +86,7 @@ export const guidaPeruDueSettimane: Guida = {
         {
           nome: 'Airport Express Lima',
           orari: 'From the airport every hour from 07:00 to 22:00, to Miraflores; luggage included',
-          biglietto: 'From 15 soles (about 4 dollars); buy online or at the desk after baggage claim',
+          biglietto: 'From 15 soles (about $4); buy online or at the desk after baggage claim',
           telefono: 'WhatsApp +51 967 761 111',
           web: 'airportexpresslima.com',
           nota: 'To get back to the airport the company recommends leaving at least 4 hours before a domestic flight and 6 before an international one.',
@@ -117,7 +117,7 @@ export const guidaPeruDueSettimane: Guida = {
       mangiare: [],
       dormire: 'Arequipa, historic centre around the square. Name not noted.',
       nota: 'This is the evening to book the two-day Colca tour, comparing prices and reviews from several agencies.',
-      costiNoti: ['Santa Catalina: 50 soles for foreign adults (about 13 €)'],
+      costiNoti: ['Santa Catalina: 50 soles for foreign adults (about €13)'],
     },
     {
       numero: 4,
@@ -168,7 +168,7 @@ export const guidaPeruDueSettimane: Guida = {
       mangiare: [],
       dormire: 'Amantaní in a family home (day 7), then Puno (day 8).',
       nota: 'A small useful gift for the household, such as fruit, rice or exercise books for the children, is always welcome. Entry fees to the islands and the totora boat are paid in cash: ask whether they are included. A torch for coming down from Pachatata. The bus to Cusco leaves around 7: have an early dinner.',
-      costiNoti: ['Two-day tour with boat, meals and a night with a family: about 65-120 dollars depending on the operator'],
+      costiNoti: ['Two-day tour with boat, meals and a night with a family: about $65-120 depending on the operator'],
     },
     {
       numero: 9,
@@ -185,7 +185,7 @@ export const guidaPeruDueSettimane: Guida = {
       luoghi: [luogo(10, 'Abra La Raya'), luogo(10, 'Parque Arqueológico de Raqchi'), luogo(10, 'Andahuaylillas')],
       mangiare: [],
       dormire: 'Cusco, historic centre or San Blas, two nights. San Blas is nicer but it is all uphill: with luggage, get the taxi to drop you at the door.',
-      costiNoti: ['Puno-Cusco tourist bus: about 45-60 dollars with lunch, to be booked the day before (figure from the trip)'],
+      costiNoti: ['Puno-Cusco tourist bus: about $45-60 with lunch, to be booked the day before (figure from the trip)'],
       nota: 'Entrance fees along the way are often paid separately: keep a few tens of soles in cash.',
     },
     {
@@ -199,7 +199,7 @@ export const guidaPeruDueSettimane: Guida = {
       mangiare: g(4).mangiare,
       dormire: 'Cusco, second night.',
       nota: 'Give no money to street money changers: they hand out counterfeit notes. If you want to add Rainbow Mountain or Humantay Lake (I did both), book the tour today and fit it in between this day and the next: coming from Puno you are already acclimatised.',
-      costiNoti: ['Full Cusco Boleto Turístico: 130 soles (about 34 €), valid for 10 days'],
+      costiNoti: ['Full Cusco Boleto Turístico: 130 soles (about €34), valid for 10 days'],
     },
     {
       numero: 11,
@@ -234,7 +234,7 @@ export const guidaPeruDueSettimane: Guida = {
       luoghi: [luogo(6, 'Parque Arqueológico de Ollantaytambo'), ...g(8).luoghi],
       mangiare: [],
       dormire: 'Aguas Calientes, one night. Name not noted.',
-      costiNoti: ['Train: 70-500 dollars one way depending on the class (figures from the website)'],
+      costiNoti: ['Train: $70-500 one way depending on the class (figures from the website)'],
       nota: 'On the train, a small backpack: the rest stays at your hotel in Cusco or in the station left-luggage room. Tickets for the bus to the citadel are bought in town the evening before.',
     },
     {
@@ -248,8 +248,8 @@ export const guidaPeruDueSettimane: Guida = {
       mangiare: [],
       dormire: 'Cusco, historic centre or San Blas.',
       costiNoti: [
-        'Entry: 163 soles for foreign adults (about 43 €), i.e. 152 plus 11 for the SERNANP fee from 1 May 2026; about 211 with Huayna Picchu or Montaña',
-        'Shuttle bus: about 24 dollars return (figure from the trip)',
+        'Entry: 163 soles for foreign adults (about €43), i.e. 152 plus 11 for the SERNANP fee from 1 May 2026; about 211 with Huayna Picchu or Montaña',
+        'Shuttle bus: about $24 return (figure from the trip)',
       ],
       nota: 'In 2025 the bus service changed operator: check price and point of sale again on the spot. You cannot go in with tripods, drones or large bags, and you cannot eat inside.',
     },
@@ -295,7 +295,7 @@ export const guidaPeruDueSettimane: Guida = {
             ...s,
             righe: s.righe.map((r) =>
               r.voce === 'Currency'
-                ? { voce: 'Currency', valore: 'Sol (PEN). The ECB does not publish the sol: crossing the ECB euro-dollar rate of 2 December 2026 (1.0856) with the dollar-sol rate of the same day (about 3.48), 1 € is worth about 3.78 soles. 100 soles is about 26 €.', fonti: ['bce-usd', 'fx-usd-pen'] }
+                ? { voce: 'Currency', valore: 'Sol (PEN). The ECB does not publish the sol: crossing the ECB euro-dollar rate of 2 December 2026 (1.0856) with the dollar-sol rate of the same day (about 3.48), €1 is worth about 3.78 soles. 100 soles is about €26.', fonti: ['bce-usd', 'fx-usd-pen'] }
                 : r,
             ),
           }
@@ -316,7 +316,7 @@ export const guidaPeruDueSettimane: Guida = {
     {
       titolo: 'If you have 3-4 more days',
       righe: [
-        { voce: 'Amazon', valore: 'After Machu Picchu, a Cusco-Puerto Maldonado flight, a boat to a lodge in the Tambopata reserve, three days with the canopy walkway, Lake Sandoval and dawn at the collpa. Lodge roughly 300-600 dollars for 3 nights all inclusive, plus the SERNANP entry fee. Yellow fever vaccine recommended.', fonti: ['sernanp-tambopata', 'vs'] },
+        { voce: 'Amazon', valore: 'After Machu Picchu, a Cusco-Puerto Maldonado flight, a boat to a lodge in the Tambopata reserve, three days with the canopy walkway, Lake Sandoval and dawn at the collpa. Lodge roughly $300-600 for 3 nights all inclusive, plus the SERNANP entry fee. Yellow fever vaccine recommended.', fonti: ['sernanp-tambopata', 'vs'] },
         { voce: 'Huaraz', valore: 'From Lima, the night bus to Huaraz (about 8 hours, main companies), an easy day, Laguna Churup and Laguna 69, which since February 2026 can only be done with SERNANP-authorised agencies. Huascarán Park: 60 soles for 2-3 days.', fonti: ['cds-lima-huaraz', 'gestion-l69', 'sernanp-huascaran'] },
       ],
     },
@@ -343,15 +343,15 @@ export const guidaPeruDueSettimane: Guida = {
       { voce: 'Colca tourist ticket', costo: 'about 70 soles', nota: 'figure from the trip' },
       { voce: 'Museo Santuarios Andinos', costo: 'about 20-30 soles', nota: 'figure from the trip' },
       { voce: 'Arequipa-Puno bus' },
-      { voce: 'Titicaca tour with a night on Amantaní', costo: '65-120 dollars', nota: 'depending on the operator' },
+      { voce: 'Titicaca tour with a night on Amantaní', costo: '$65-120', nota: 'depending on the operator' },
       { voce: 'Sillustani', costo: '15 soles' },
-      { voce: 'Puno-Cusco tourist bus', costo: 'about 45-60 dollars', nota: 'with lunch, entrance fees extra' },
+      { voce: 'Puno-Cusco tourist bus', costo: 'about $45-60', nota: 'with lunch, entrance fees extra' },
       { voce: 'Raqchi', costo: '20 soles' },
       { voce: 'Full Cusco Boleto Turístico', costo: '130 soles' },
       { voce: 'Maras salt pans', costo: 'about 10-20 soles' },
       { voce: 'Car with driver in the Sacred Valley', nota: 'price to be agreed' },
-      { voce: 'Train to Machu Picchu', costo: '70-500 dollars one way', nota: 'depending on the class' },
-      { voce: 'Machu Picchu shuttle bus', costo: 'about 24 dollars return' },
+      { voce: 'Train to Machu Picchu', costo: '$70-500 one way', nota: 'depending on the class' },
+      { voce: 'Machu Picchu shuttle bus', costo: 'about $24 return' },
       { voce: 'Machu Picchu, citadel', costo: '163 soles', nota: 'about 211 with Huayna Picchu or Montaña' },
       { voce: 'Museo Larco', costo: '50 soles', nota: 'online discount' },
       { voce: 'Hotels (13 nights)' },
@@ -359,7 +359,7 @@ export const guidaPeruDueSettimane: Guida = {
       { voce: 'SIM, tips and souvenirs (Assunta in Cusco)' },
     ],
     nota: 'The figures are the official fees found between October and December 2026 or those given in the trip, marked as such. You fill in the empty rows: my notes do not have the prices of flights, accommodation and agencies.',
-    cambio: 'Exchange rate of 2 December 2026: 1 € ≈ 3.78 soles (ECB euro-dollar 1.0856 times dollar-sol 3.48). 100 soles is about 26 €; the 163 for Machu Picchu about 43 €.',
+    cambio: 'Exchange rate of 2 December 2026: €1 ≈ 3.78 soles (ECB euro-dollar 1.0856 times dollar-sol 3.48). 100 soles is about €26; the 163 for Machu Picchu about €43.',
     cambioFonti: ['bce-usd', 'fx-usd-pen'],
   },
   pagineSito: [

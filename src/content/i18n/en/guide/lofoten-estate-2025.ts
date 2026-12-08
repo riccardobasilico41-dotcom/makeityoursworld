@@ -47,7 +47,7 @@ export const saluteNorvegia: RigaTabella[] = [
 ]
 
 export const soldiNorvegia: RigaTabella[] = [
-  { voce: 'Currency', valore: 'Norwegian krone (NOK). On 2 December 2026, 1 € was worth 10.68 NOK: 100 NOK is about 9.40 €.', fonti: ['bce', 'vs-no'] },
+  { voce: 'Currency', valore: 'Norwegian krone (NOK). On 2 December 2026, €1 was worth 10.68 NOK: 100 NOK is about €9.40.', fonti: ['bce', 'vs-no'] },
   { voce: 'Cards', valore: 'An almost cashless country: you pay by card even for a coffee or the ferry. Visa and Mastercard accepted everywhere.', fonti: ['vs-no'] },
   { voce: 'Cash', valore: 'A few hundred kroner for the small places along the road that only take cash or Norwegian apps (Vipps).' },
   { voce: 'Alcohol', valore: 'Supermarkets only sell drinks up to 4.7%, with limited hours; wine and spirits only at the state-run Vinmonopolet shops. Drinking alcohol outdoors is generally forbidden.', fonti: ['vs-no'] },
@@ -65,7 +65,7 @@ export const telefonoNorvegia: RigaTabella[] = [
 export const guidaNorvegia: RigaTabella[] = [
   { voce: 'Driving licence', valore: 'An Italian licence is enough.', fonti: ['vs-no'] },
   { voce: 'Drink-driving', valore: 'Limit 0.2 per mille: in practice zero. Arrest, licence withdrawal and very heavy fines.', fonti: ['vs-no'] },
-  { voce: 'Speed', valore: 'Usually 30-50 km/h in towns, 60-80 outside, 80-100 on main roads. Frequent checks and fines up to about 1,000 €.', fonti: ['vs-no'] },
+  { voce: 'Speed', valore: 'Usually 30-50 km/h in towns, 60-80 outside, 80-100 on main roads. Frequent checks and fines up to about €1,000.', fonti: ['vs-no'] },
   { voce: 'Rules', valore: 'Dipped headlights on during the day too. Holding a phone is forbidden. Watch out for moose and reindeer signs: if you hit an animal, report it on 175.', fonti: ['vs-no'] },
   { voce: 'Diesel', valore: 'Do not fill up at the farm-diesel pumps: frequent checks and very high fines.', fonti: ['vs-no'] },
   { voce: 'Tolls', valore: 'Roads, tunnels and ferries are paid through AutoPASS: rental cars have the tag and the rental company charges the passages afterwards, often with a fee. Ask about it at pick-up.' },
@@ -478,20 +478,20 @@ export const guidaLofotenEstate2025: Guida = {
     righe: [
       { voce: 'Return flight Italy-Oslo' },
       { voce: 'Flights Oslo-Bodø and Bodø-Oslo' },
-      { voce: 'Flytoget, three journeys', costo: '3 × 276 NOK', nota: 'about 78 €' },
+      { voce: 'Flytoget, three journeys', costo: '3 × 276 NOK', nota: 'about €78' },
       { voce: 'Rental car from Bodø, 6 days, and petrol' },
-      { voce: 'Bognes-Lødingen ferry', costo: '187 NOK for the car', nota: 'about 17.50 €' },
-      { voce: 'Moskenes-Bodø ferry', costo: '605 + 250 NOK', nota: 'car and booking, about 80 €' },
+      { voce: 'Bognes-Lødingen ferry', costo: '187 NOK for the car', nota: 'about €17.50' },
+      { voce: 'Moskenes-Bodø ferry', costo: '605 + 250 NOK', nota: 'car and booking, about €80' },
       { voce: 'Reine-Vindstad boat' },
-      { voce: 'Trollfjord by RIB', costo: '1,195 NOK per person', nota: 'about 112 €' },
+      { voce: 'Trollfjord by RIB', costo: '1,195 NOK per person', nota: 'about €112' },
       { voce: 'Lofotr Viking Museum', costo: 'about 250 NOK', nota: 'high season, on my trip' },
       { voce: 'Fishing Village Museum in Å', costo: '125 NOK', nota: 'autumn 2026 rate' },
       { voce: 'Parking in Reine', costo: '200 NOK for 3 hours' },
       { voce: 'Accommodation, 7 nights', nota: 'Oslo, Svolvær, Nesland' },
-      { voce: 'Meals', costo: '500-600 € per person', nota: 'what we spent, cooking some evenings' },
+      { voce: 'Meals', costo: '€500-600 per person', nota: 'what we spent, cooking some evenings' },
     ],
     nota: 'Rates are the official ones from late 2026 or those from my July 2025 trip. Cooking in the rorbu brings the bill down a lot: Ramberg is the best place for groceries.',
-    cambio: 'Reference exchange rate: 1 € = 10.68 NOK (ECB, 2 Dec 2026). For 100 NOK count about 9.40 €.',
+    cambio: 'Reference exchange rate: €1 = 10.68 NOK (ECB, 2 Dec 2026). For 100 NOK count about €9.40.',
     cambioFonti: ['bce'],
   },
   valigia: [

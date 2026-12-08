@@ -412,7 +412,7 @@ export const guidaCinaClassica: Guida = {
         { voce: 'Hong Kong and Macao', valore: 'Real borders, with passport control on entry and exit. Every re-entry into mainland China starts a new 30-day period.' },
         { voce: 'Customs', valore: 'From 15 September 2026 stricter checks are possible, including on electronic devices. Over 5,000 USD it is best to declare it.', fonti: ['vs'] },
         { voce: 'Drones', valore: 'Strongly discouraged. Since 1 May 2026 you cannot enter or transit Beijing with a drone.', fonti: ['vs'] },
-        { voce: 'Insurance', valore: 'Recommended, with medical expenses and repatriation: for foreigners a hospital stay in Beijing can cost up to 500 € a day.', fonti: ['vs'] },
+        { voce: 'Insurance', valore: 'Recommended, with medical expenses and repatriation: for foreigners a hospital stay in Beijing can cost up to €500 a day.', fonti: ['vs'] },
       ],
     },
     {
@@ -498,12 +498,12 @@ export const guidaCinaClassica: Guida = {
   budget: {
     righe: [
       { voce: 'Flights Italy-Beijing and Hong Kong-Italy' },
-      { voce: 'Train Beijing-Xi\'an', costo: '40-90 €', nota: 'rough figure per leg, from the diary' },
-      { voce: 'Train Xi\'an-Shanghai', costo: '40-90 €' },
+      { voce: 'Train Beijing-Xi\'an', costo: '€40-90', nota: 'rough figure per leg, from the diary' },
+      { voce: 'Train Xi\'an-Shanghai', costo: '€40-90' },
       { voce: 'Shanghai-Hong Kong', nota: 'flight or train' },
-      { voce: 'Hotels up to Shanghai', costo: '40-70 €', nota: 'per night, good standard' },
+      { voce: 'Hotels up to Shanghai', costo: '€40-70', nota: 'per night, good standard' },
       { voce: 'Hotels in Hong Kong', nota: 'the most expensive item of the trip' },
-      { voce: 'Meals in mainland China', costo: '4-10 €' },
+      { voce: 'Meals in mainland China', costo: '€4-10' },
       { voce: 'Forbidden City', costo: '60 CNY', nota: '40 CNY from November to March' },
       { voce: 'Simatai and Gubei Water Town', costo: '120-280 CNY', nota: '120 CNY Wall and cable car if you sleep in the village, 280 CNY the full evening package; plus transfer and hotel' },
       { voce: 'Terracotta Army' },

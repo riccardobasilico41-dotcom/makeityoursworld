@@ -251,7 +251,7 @@ export const guidaFlorida: Guida = {
     {
       titolo: 'Money',
       righe: [
-        { voce: 'Currency', valore: 'US dollar. At the end of October 2026, 1 € ≈ $1.12.', fonti: ['bce'] },
+        { voce: 'Currency', valore: 'US dollar. At the end of October 2026, €1 ≈ $1.12.', fonti: ['bce'] },
         { voce: 'Real costs', valore: 'Fast food $20, simple restaurant $35, proper restaurant from $50, plus 7% tax and an 18-20% tip. Check whether the tip is already on the bill.' },
         { voce: 'National parks', valore: 'Since 2026 non-residents pay $100 more per person at the Everglades; the America the Beautiful annual pass for foreigners costs $250.', fonti: ['nps-ever', 'nps-yose'] },
       ],
@@ -303,7 +303,7 @@ export const guidaFlorida: Guida = {
     righe: [
       { voce: 'Flight Italy-Miami' },
       { voce: 'ESTA', costo: '$40.62' },
-      { voce: 'Shared trip kitty (activities and car)', costo: '270 €', nota: 'per person' },
+      { voce: 'Shared trip kitty (activities and car)', costo: '€270', nota: 'per person' },
       { voce: 'Sixt rental and fuel' },
       { voce: 'Tolls and Sixt fee' },
       { voce: 'Fort Zachary Taylor', costo: '$6 + $0.50', nota: 'per car + per person' },
@@ -317,7 +317,7 @@ export const guidaFlorida: Guida = {
       { voce: 'Personal spending for the rest of the trip', costo: '$900-1,000', nota: 'per person, on my trip' },
     ],
     nota: 'The figures are the official rates of November 2026 or the ones I noted on the trip. The empty lines are yours to fill in.',
-    cambio: 'Reference exchange rate: 1 € ≈ $1.12 (ECB, 30 Oct 2026).',
+    cambio: 'Reference exchange rate: €1 ≈ $1.12 (ECB, 30 Oct 2026).',
     cambioFonti: ['bce'],
   },
   valigia: [

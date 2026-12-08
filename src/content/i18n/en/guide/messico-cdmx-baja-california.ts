@@ -523,7 +523,7 @@ export const guidaMessicoCdmxBajaCalifornia: Guida = {
       { voce: 'Blue whale', costo: 'from 3,000 MXN' },
       { voce: 'Humpbacks at Cabo', costo: '$80-130', nota: 'shared boats' },
       { voce: 'Hotels, 15 nights', nota: 'in high season; Los Cabos is the most expensive stop' },
-      { voce: 'Daily spending per person', costo: '1,500-2,200 MXN budget · 3,000-4,500 mid-range · over 7,000 upmarket', nota: 'about 70-105 € · 140-210 € · over 330 €; shared double room, car split between two, flights excluded' },
+      { voce: 'Daily spending per person', costo: '1,500-2,200 MXN budget · 3,000-4,500 mid-range · over 7,000 upmarket', nota: 'about €70-105 · €140-210 · over €330; shared double room, car split between two, flights excluded' },
     ],
     nota: 'INAH and Casa Azul fees are the official 2026 ones; Balandra from the 2026 local press; the other figures are estimates from the trip programme, to be checked again. In Baja it is hard to go below the budget range because of the car and the boats.',
     cambio: cambioMessico,

@@ -875,7 +875,7 @@ export const guidaGiappone: Guida = {
     {
       titolo: 'Money',
       righe: [
-        { voce: 'Exchange rate', valore: "On 30 October 2026 the ECB gave 1 € = 175.68 yen (between 175.5 and 187 from July to October). My notes said 1 € = 160 yen: the yen is worth less today, which is an advantage for euro travellers.", fonti: ['bce'] },
+        { voce: 'Exchange rate', valore: "On 30 October 2026 the ECB gave €1 = 175.68 yen (between 175.5 and 187 from July to October). My notes said €1 = 160 yen: the yen is worth less today, which is an advantage for euro travellers.", fonti: ['bce'] },
         { voce: 'Cash and cards', valore: "The main credit cards are accepted, some debit and prepaid cards are not. Many small restaurants, temples and stalls want cash, and contactless is not available everywhere: bring the physical card.", fonti: ['vs'] },
         { voce: 'ATMs', valore: "The most convenient for foreign cards are the Seven Bank ones in 7-Eleven stores and the Japan Post Bank ones in post offices. Not all are open 24 hours.", fonti: ['jnto-soldi'] },
         { voce: 'Tax free', valore: "For purchases from 1 November 2026 you pay the VAT and get it back on departure: at least 5,000 yen per shop per day, passport at the till, customs check within 90 days, before check-in, with all the goods. If a single item is missing the whole receipt is void. The refund is made by the shop (bank transfer, card, app or cash).", fonti: ['taxfree', 'taxfree-faq'] },
@@ -1040,8 +1040,8 @@ export const guidaGiappone: Guida = {
       { voce: 'eSIM or pocket wifi' },
       { voce: 'Souvenirs', nota: 'tax free from 5,000 yen per shop' },
     ],
-    nota: "The figures are the official fares of October 2026 or those noted on the trip. In my article I had estimated 600-750 € on the ground for twelve days, excluding flights and trains. Fill in the empty rows yourself: the cost of hotels and dinners is not written down in my documents.",
-    cambio: 'ECB reference rate of 30 October 2026: 1 € = 175.68 yen. For 1,000 yen count about 5.70 €.',
+    nota: "The figures are the official fares of October 2026 or those noted on the trip. In my article I had estimated €600-750 on the ground for twelve days, excluding flights and trains. Fill in the empty rows yourself: the cost of hotels and dinners is not written down in my documents.",
+    cambio: 'ECB reference rate of 30 October 2026: €1 = 175.68 yen. For 1,000 yen count about €5.70.',
     cambioFonti: ['bce'],
   },
   valigia: [

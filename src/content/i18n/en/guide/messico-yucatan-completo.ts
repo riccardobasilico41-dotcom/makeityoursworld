@@ -509,7 +509,7 @@ export const guidaMessicoYucatanCompleto: Guida = {
       { voce: 'Boat and kayak at Bacalar', nota: 'to be agreed at the pier' },
       { voce: 'Becal sombrero', costo: 'about 800 MXN', nota: 'on my trip' },
       { voce: 'Hotels, 15 nights', nota: 'the interior costs much less than the Riviera Maya' },
-      { voce: 'All site admissions', costo: 'about 3,900 MXN per person', nota: 'about 185 €, with Balam Ku and Becán; Kohunlich and parking excluded' },
+      { voce: 'All site admissions', costo: 'about 3,900 MXN per person', nota: 'about €185, with Balam Ku and Becán; Kohunlich and parking excluded' },
     ],
     nota: 'Site fees are the official 2026 rates for foreigners; the Tren Maya, car hire and accommodation show their price only at the time of booking.',
     cambio: cambioMessico,
