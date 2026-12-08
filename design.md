@@ -24,6 +24,9 @@ Token in `:root` di `globals.css`, esposti a Tailwind con `@theme inline` (`bg-c
 | `stone` | `#3B3833` | testo secondario |
 | `rosso` / `rosso-dark` | `#B3261E` / `#8E1D17` | unico accento: occhielli, CTA, ombre, icone della riga meta |
 
+`sabbia` (`#E3D3B8`): solo la seconda riga, in corsivo, del titolo dell'apertura della Home, sullo
+scuro.
+
 Colori di servizio, anche loro token (niente esadecimali nei componenti):
 `carta` (apertura con le filigrane), `pergamena` (mappa disegnata delle meraviglie), `mappa`,
 `mappa-riga`, `mappa-griglia` (mappe del mondo e del Paese), `mese-5` … `mese-2` con i loro
@@ -42,6 +45,10 @@ Self-hosted in `src/app/fonts` con `next/font/local`.
   tracking -0.03em, sempre in tondo (anche `italic` resta dritto).
 - **Schibsted Grotesk** (400-700) per il testo: `font-sans`.
 - **Courier Prime** (`font-typewriter`) solo per i dettagli «da diario».
+- **Serif editoriale** (`--font-serif-editoriale`: Iowan Old Style, Palatino, Georgia; caratteri di
+  sistema, nessun file da scaricare): **solo** nell'apertura della Home, per il titolo (`titolo-hero`,
+  seconda riga `titolo-hero-corsivo` in corsivo e sabbia) e per i numeri della striscia sotto
+  (`numero-editoriale`). È l'unica eccezione voluta ai titoli in Bricolage.
 
 Due misure di titolo in tutto il sito:
 
@@ -139,7 +146,19 @@ nell'intestazione sia nel JSON-LD `BreadcrumbList`.
 ## Pagine
 
 - Apertura delle pagine interne: `PageHeader` (`src/components/ui/PageHeader.tsx`). La Home apre
-  con `CinematicHero`.
+  con `CinematicHero`: il video «Runaway» a tutta larghezza (90 % della finestra su schermi
+  orizzontali; sul telefono 16:9 sotto la testata), titolo serif, una riga di testo, una sola
+  ricerca (`HeroFinder`) e due link sobri (archivio e quiz); pausa discreta in basso a destra. Il
+  poster è l'LCP; con «riduci movimento» resta fermo il poster. Subito sotto, `ScopertaHome`: la
+  striscia con i numeri dell'archivio (letti dai dati: itinerari, Paesi raccontati, giornate, guide
+  PDF; mai «Paesi visitati») e «Da dove cominciare» con durata, mese e interessi.
+- **Testata** (`Testata.tsx`): sticky; scorrendo in giù si nasconde, risalendo torna compatta, solo
+  con `transform` (niente CLS). Nella Home è fissa e trasparente sopra il video finché la pagina è
+  in cima (`.testata-home[data-trasparente]` inverte i colori della sola barra).
+- **Lingua**: la bandierina della lingua corrente (`Bandiera.tsx`, SVG 3:2 ad angoli vivi) apre un
+  piccolo menu con le altre due (`SelettoreLingua.tsx`, `role="menu"`, frecce, Esc).
+- L'apertura con le filigrane (`IntroFiligrane`) compare solo se la visita comincia dalla Home, per
+  circa un secondo.
 - **Ben**, la mascotte: `src/components/ben/` e `docs/BEN.md`.
 
 ---

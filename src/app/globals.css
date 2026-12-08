@@ -15,6 +15,10 @@
   --color-rosso-dark: oklch(42% 0.15 27);     /* #8E1D17 */
   --color-stone: oklch(33% 0.012 70);         /* #3B3833, più scuro per leggere sopra le filigrane */
   --color-ink: oklch(19% 0.006 60);           /* #161412 */
+  --color-sabbia: oklch(86% 0.045 75);        /* #E3D3B8 sabbia: la riga in corsivo del titolo dell'apertura, sullo scuro */
+
+  /* Serif editoriale, solo per il titolo e i numeri dell'apertura della Home: caratteri di sistema. */
+  --font-serif-editoriale: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", P052, "URW Palladio L", Georgia, serif;
 
   /* Colori di servizio, fuori dalla palette principale ma fissi: niente più esadecimali sparsi. */
   --color-carta: #fbf8f2;        /* fondo dell'apertura con le filigrane */
@@ -48,6 +52,7 @@
   --color-rosso-dark: var(--color-rosso-dark);
   --color-stone: var(--color-stone);
   --color-ink: var(--color-ink);
+  --color-sabbia: var(--color-sabbia);
   --color-carta: var(--color-carta);
   --color-pergamena: var(--color-pergamena);
   --color-mappa: var(--color-mappa);
@@ -156,7 +161,8 @@ html[data-marchio='visto'] .marchio-lettera {
   .hotel-schede ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* Apertura con le filigrane: se il JavaScript tarda o non parte, sparisce comunque da sola. */
+/* Apertura con le filigrane: se il JavaScript tarda o non parte, sparisce comunque da sola,
+ * entro un secondo come il JavaScript (IntroFiligrane.tsx): 0,7 s ferma e 0,3 s di sfumatura. */
 @keyframes intro-via {
   to {
     opacity: 0;
@@ -165,7 +171,7 @@ html[data-marchio='visto'] .marchio-lettera {
   }
 }
 .intro-filigrane {
-  animation: intro-via 0.5s ease-out 4s forwards;
+  animation: intro-via 0.3s ease-out 0.7s forwards;
 }
 
 /* ── P2 · accessibilità e design system ─────────────────────────────────────── */
@@ -468,4 +474,92 @@ html[data-marchio='visto'] .marchio-lettera {
     opacity: 1;
     transform: none;
   }
+}
+
+/* ---------------------------------------------------------------------------------------------
+ * Apertura della Home (CinematicHero) e testata trasparente sopra il video (Testata.tsx).
+ * ------------------------------------------------------------------------------------------- */
+
+/* Titolo dell'apertura: l'unico serif del sito, per dare all'apertura il tono di una rivista.
+ * Caratteri di sistema (Iowan Old Style su Mac e iPhone, Palatino su Windows, Georgia altrove):
+ * nessun file da scaricare, quindi nessun ritardo dell'LCP né salto al cambio di carattere.
+ * La prima riga in tondo, la seconda in corsivo e in sabbia: il contrasto sta tutto lì. */
+.titolo-hero {
+  font-family: var(--font-serif-editoriale);
+  font-size: clamp(2.6rem, 1.5rem + 4.6vw, 6.5rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+  text-shadow: 0 1px 28px rgb(0 0 0 / 0.35);
+}
+.titolo-hero-corsivo {
+  font-style: italic;
+  color: var(--color-sabbia);
+}
+
+/* Numeri della striscia sotto l'apertura: stesso serif del titolo, in piccolo. */
+.numero-editoriale {
+  font-family: var(--font-serif-editoriale);
+  font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.25rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* Veli dell'apertura: sul telefono il video sfuma nel fondo scuro sotto. Su schermi orizzontali:
+ * un velo leggero in alto per la testata, un'ellisse scura dietro titolo e testo, una sfumatura
+ * dal basso per ricerca e link. Misurati su tutti i fotogrammi del video (un campione ogni 2 s,
+ * fino al cielo col sole di taglio): titolo ≥ 3:1 e testo ≥ 4,5:1 anche sui più chiari. La metà
+ * destra e la parte alta del fotogramma restano quasi piene. */
+.velo-hero {
+  background-image: linear-gradient(to top, var(--color-ink), transparent 40%);
+}
+@media (orientation: landscape) and (width >= 48rem) {
+  .velo-hero {
+    background-image:
+      linear-gradient(to bottom, oklch(19% 0.006 60 / 0.6), transparent 18%),
+      radial-gradient(ellipse 80% 70% at 24% 64%, oklch(19% 0.006 60 / 0.78), oklch(19% 0.006 60 / 0.7) 52%, oklch(19% 0.006 60 / 0.26) 84%, transparent),
+      linear-gradient(to top, oklch(19% 0.006 60 / 0.9), oklch(19% 0.006 60 / 0.5) 30%, transparent 58%);
+  }
+}
+
+/* Testata (Testata.tsx): crema con filo sotto. Scorrendo in giù si nasconde, risalendo torna
+ * compatta (12 px in meno: la parte alta esce dallo schermo e la barra si ricentra). Solo
+ * `transform`, così nessun elemento della pagina si sposta. */
+.testata {
+  background-color: var(--color-cream);
+  border-color: color-mix(in oklch, var(--color-ink) 15%, transparent);
+  transition: transform var(--dur-long) var(--ease-out), background-color 300ms linear, border-color 300ms linear;
+}
+.testata > div {
+  transition: transform var(--dur-long) var(--ease-out);
+}
+.testata[data-stato='nascosta'] {
+  transform: translateY(-100%);
+}
+.testata[data-stato='compatta'] {
+  transform: translateY(-0.75rem);
+}
+.testata[data-stato='compatta'] > div {
+  transform: translateY(0.375rem);
+}
+/* In cima alla pagina è trasparente sopra il video: dentro la sola barra i colori si invertono
+ * (testo crema, rosso più chiaro per passaggio e focus). Tendine, menu mobile, finestra di ricerca
+ * e menu delle lingue hanno il loro fondo crema e tornano ai colori di sempre. Con il menu mobile
+ * aperto la testata torna piena. */
+.testata-home[data-trasparente='true']:not(:has(#menu-mobile:not([hidden]))) {
+  background-color: transparent;
+  border-color: transparent;
+  --color-ink: oklch(95.2% 0.017 80);
+  --color-stone: oklch(95.2% 0.017 80 / 0.85);
+  --color-cream: oklch(19% 0.006 60);
+  --color-rosso: oklch(76% 0.13 32);
+}
+.testata-home :is(dialog, #menu-mobile, #menu-destinazioni, #menu-meraviglie, .menu-lingue, .salta-al-contenuto) {
+  --color-ink: oklch(19% 0.006 60);
+  --color-stone: oklch(33% 0.012 70);
+  --color-cream: oklch(95.2% 0.017 80);
+  --color-rosso: oklch(50.5% 0.18 27);
 }

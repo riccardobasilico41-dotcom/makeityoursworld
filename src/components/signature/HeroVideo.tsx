@@ -80,9 +80,9 @@ export function HeroVideo({
     video.addEventListener('timeupdate', saltaTitolo)
 
     function dallInizio() {
-      if (!video) return
+      // con «riduci movimento» resta il poster: niente salto a un fotogramma, niente avvio
+      if (!video || fermo) return
       video.currentTime = partenza
-      if (fermo) return
       video.play().then(() => setInPausa(false)).catch(() => setInPausa(true))
     }
 
@@ -100,7 +100,7 @@ export function HeroVideo({
       : dopoIlCaricamento(() => {
           avviato = true
           if (vista.visibile()) dallInizio()
-          else video.currentTime = partenza
+          else if (!fermo) video.currentTime = partenza
         })
     window.addEventListener('pageshow', alRitorno)
     return () => {
@@ -146,7 +146,8 @@ export function HeroVideo({
         type="button"
         onClick={alterna}
         aria-label={inPausa ? t.riparti : t.pausa}
-        className="absolute right-3 top-3 z-20 inline-flex size-11 items-center justify-center bg-ink/75 text-cream transition-colors duration-150 hover:bg-rosso focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream landscape:lg:bottom-6 landscape:lg:right-6 landscape:lg:top-auto"
+        // discreto, in basso a destra: filo crema sottile su un velo scuro, si riempie al passaggio
+        className="absolute bottom-3 right-3 z-20 inline-flex size-11 items-center justify-center border border-cream/60 bg-ink/45 text-cream transition-colors duration-150 hover:border-cream hover:bg-cream hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream motion-reduce:transition-none landscape:md:bottom-8 landscape:md:right-8 landscape:xl:bottom-10 landscape:xl:right-10"
       >
         {inPausa ? <Play size={16} aria-hidden="true" /> : <Pause size={16} aria-hidden="true" />}
       </button>
