@@ -24,11 +24,11 @@ export const guidaFlorida: Guida = {
   intro: [
     'I toured Florida with friends in September 2024, right after New York, in ten days and almost 1,800 km, with a Sixt car picked up on the second day and returned in Miami. The route is a loop: down to Key West, up through the Everglades to Naples, the Gulf Coast, Orlando, the Space Center and back to Miami Beach.',
     'Here you will find the legs with kilometres, the addresses, opening hours and tickets of the places, tolls explained properly and the numbers to keep in your pocket. Some figures in the story on the website have changed: here you will find the updated ones.',
-    'I rechecked everything in November 2026. Since 2026 national parks charge foreign visitors 100 $ more: it is the change that weighs most on the budget.',
+    'I rechecked everything in November 2026. Since 2026 national parks charge foreign visitors $100 more: it is the change that weighs most on the budget.',
   ],
   cosaInPiu: [
     'Every leg with kilometres and driving times, every place with address, opening hours, price and a QR code for Google Maps',
-    'Corrected 2026 prices: Kennedy Space Center 77 $, Hemingway Home 19 $, surcharge for foreigners in the Everglades',
+    'Corrected 2026 prices: Kennedy Space Center $77, Hemingway Home $19, surcharge for foreigners in the Everglades',
     'Tolls and car rental: how Toll-By-Plate and SunPass work with a Sixt car',
     'Consulate General of Italy in Miami with its emergency number, hospitals all along the route',
     'Budget, packing list for hot, humid weather, practical English phrasebook',
@@ -52,7 +52,7 @@ export const guidaFlorida: Guida = {
       paginaSito: '/destinazioni/florida/miami',
       racconto:
         'From the airport to the hotel it is a quarter of an hour by shuttle or Uber. In the afternoon the welcome meeting, in the evening Little Havana for Cuban food, then Cubaocho or Lincoln Road in Miami Beach.',
-      tratte: [{ da: 'MIA Airport', a: 'Miami Beach', km: 24, minuti: 30, mezzo: 'Uber, Lyft or shuttle', nelMioViaggio: '30-40 $ by Uber' }],
+      tratte: [{ da: 'MIA Airport', a: 'Miami Beach', km: 24, minuti: 30, mezzo: 'Uber, Lyft or shuttle', nelMioViaggio: '$30-40 by Uber' }],
       luoghi: [
         { nome: 'Little Havana, Calle Ocho', indirizzo: 'SW 8th St, Miami', gps: [25.76549, -80.21937], nota: 'Ten minutes by Uber from Downtown.', fonti: ['osm'] },
       ],
@@ -74,7 +74,7 @@ export const guidaFlorida: Guida = {
         { nome: 'Sixt, Miami International Airport', indirizzo: '3900 NW 25th St, Rental Car Center, Miami FL 33142', orari: 'Open 24 hours', web: 'sixt.com', nota: 'Minimum age 21, credit card in the driver\'s name. An Italian driving licence is valid for tourists.', fonti: ['sixt'] },
         { nome: 'Seven Mile Bridge', indirizzo: 'Overseas Highway (US-1), Marathon', gps: [24.6948, -81.18412], fonti: ['osm'] },
         { nome: 'Turtle Hospital', indirizzo: '2396 Overseas Hwy, Marathon (MM 48.5)', telefono: '+1 305 743 2552', web: 'turtlehospital.org', gps: [24.70977, -81.10172], nota: 'Guided tours by reservation. 2026 price not verified.', fonti: ['turtle', 'osm'] },
-        { nome: 'Fort Zachary Taylor Historic State Park', indirizzo: 'Truman Annex, Key West', orari: 'From 08:00 until sunset; the fort closes at 17:00', biglietto: '6 $ per car plus 0.50 $ per person; on foot or by bike 2.50 $', gps: [24.54775, -81.81041], fonti: ['ftz', 'osm'] },
+        { nome: 'Fort Zachary Taylor Historic State Park', indirizzo: 'Truman Annex, Key West', orari: 'From 08:00 until sunset; the fort closes at 17:00', biglietto: '$6 per car plus $0.50 per person; on foot or by bike $2.50', gps: [24.54775, -81.81041], fonti: ['ftz', 'osm'] },
         { nome: 'Mallory Square', indirizzo: 'Mallory Square, Key West', gps: [24.55919, -81.80675], nota: 'Sunset with street performers. Free parking in the streets around Truman Ave.', fonti: ['osm'] },
       ],
       mangiare: [
@@ -95,10 +95,10 @@ export const guidaFlorida: Guida = {
         { da: 'Bahia Honda', a: 'Marathon', km: 17, minuti: 16 },
       ],
       luoghi: [
-        { nome: 'Ernest Hemingway Home & Museum', indirizzo: '907 Whitehead St, Key West', orari: 'Daily 09:00-17:00; guided tours every 15 minutes from 09:15', biglietto: 'Adults 19 $, children 6-12 7 $; +3% by card. At the gate only, no reservations', telefono: '+1 305 294 1136', web: 'hemingwayhome.com', gps: [24.5512, -81.80061], fonti: ['hemingway', 'osm'] },
+        { nome: 'Ernest Hemingway Home & Museum', indirizzo: '907 Whitehead St, Key West', orari: 'Daily 09:00-17:00; guided tours every 15 minutes from 09:15', biglietto: 'Adults $19, children 6-12 $7; +3% by card. At the gate only, no reservations', telefono: '+1 305 294 1136', web: 'hemingwayhome.com', gps: [24.5512, -81.80061], fonti: ['hemingway', 'osm'] },
         { nome: 'Key West Butterfly & Nature Conservatory', indirizzo: '1316 Duval St', orari: '09:00-17:00, last entry 16:30', telefono: '+1 305 296 2988', web: 'keywestbutterfly.com', nota: '2026 price not verified.', fonti: ['butterfly'] },
         { nome: 'Mel Fisher Maritime Museum', indirizzo: '200 Greene St, Key West', orari: '10:00-16:00, every day of the year', web: 'melfisher.org', nota: 'In my plan it was listed as closed on Mondays: the website now says it is always open.', fonti: ['melfisher'] },
-        { nome: 'Bahia Honda State Park', indirizzo: 'Overseas Hwy, MM 37, Big Pine Key', orari: 'From 08:00 until sunset', biglietto: '8 $ per car (2-8 people) plus 0.50 $ per person', web: 'floridastateparks.org', gps: [24.66473, -81.26152], nota: 'For snorkelling on the reef, book the afternoon tour and arrive by noon.', fonti: ['bahia', 'osm'] },
+        { nome: 'Bahia Honda State Park', indirizzo: 'Overseas Hwy, MM 37, Big Pine Key', orari: 'From 08:00 until sunset', biglietto: '$8 per car (2-8 people) plus $0.50 per person', web: 'floridastateparks.org', gps: [24.66473, -81.26152], nota: 'For snorkelling on the reef, book the afternoon tour and arrive by noon.', fonti: ['bahia', 'osm'] },
       ],
       mangiare: [
         { nome: 'Sunset Grille & Raw Bar', cosa: 'Sunset in Marathon', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] },
@@ -120,8 +120,8 @@ export const guidaFlorida: Guida = {
       ],
       luoghi: [
         { nome: 'Everglades Alligator Farm (airboat)', indirizzo: '40351 SW 192nd Ave, Homestead FL 33034', orari: '09:00-17:30; airboats every hour at :20, from 09:20 to 17:20', telefono: '+1 305 247 2628', gps: [25.39335, -80.49981], nota: 'With the GoCity Pass you go to the desk in the shop; arrive before 15:00.', fonti: ['gator', 'osm'] },
-        { nome: 'Everglades National Park, Shark Valley entrance', indirizzo: 'Shark Valley Loop Rd, Miami FL 33194', biglietto: '35 $ per car for 7 days, plus 100 $ per person for non-residents aged 16 and over (from 1 Jan 2026). Card only', web: 'nps.gov/ever', gps: [25.75694, -80.76538], fonti: ['nps-ever', 'osm'] },
-        { nome: 'Shark Valley Tram Tours', indirizzo: 'Shark Valley Visitor Center', orari: 'Until 18 Dec: departures 09:30, 11:00, 12:30, 14:00 (plus 16:00 at weekends); from 20 Dec to 30 Apr every hour 09:00-16:00', biglietto: 'Adults 36 $, over 62 27 $, children 3-12 19 $', telefono: '+1 305 221 8455', web: 'sharkvalleytramtours.com', nota: 'About two hours. In high season the parking lot closes when full.', fonti: ['tram'] },
+        { nome: 'Everglades National Park, Shark Valley entrance', indirizzo: 'Shark Valley Loop Rd, Miami FL 33194', biglietto: '$35 per car for 7 days, plus $100 per person for non-residents aged 16 and over (from 1 Jan 2026). Card only', web: 'nps.gov/ever', gps: [25.75694, -80.76538], fonti: ['nps-ever', 'osm'] },
+        { nome: 'Shark Valley Tram Tours', indirizzo: 'Shark Valley Visitor Center', orari: 'Until 18 Dec: departures 09:30, 11:00, 12:30, 14:00 (plus 16:00 at weekends); from 20 Dec to 30 Apr every hour 09:00-16:00', biglietto: 'Adults $36, over 62 $27, children 3-12 $19', telefono: '+1 305 221 8455', web: 'sharkvalleytramtours.com', nota: 'About two hours. In high season the parking lot closes when full.', fonti: ['tram'] },
         { nome: 'Naples Pier', indirizzo: '25 12th Ave S, Naples', gps: [26.13155, -81.80773], nota: 'Watch out for parking reserved for store customers.', fonti: ['osm'] },
       ],
       mangiare: [
@@ -158,10 +158,10 @@ export const guidaFlorida: Guida = {
       tratte: [],
       senzaStrada: 'From the Kissimmee area to Universal or Disney it is 20-30 minutes by car. Parking is paid: consider the shuttle if your accommodation offers one.',
       luoghi: [
-        { nome: 'Universal Orlando Resort', indirizzo: '1000 Universal Studios Plaza, Orlando', gps: [28.47725, -81.46971], biglietto: '1 day, 1 park from about 119 $ + tax; Park-to-Park from about 174 $; Epic Universe from 139 $. Prices vary by date', nota: 'Parking about 25-26 $ (not confirmed by an official source). There is also the fifth park, Epic Universe.', fonti: ['universal', 'osm'] },
-        { nome: 'Walt Disney World', biglietto: '1 day from about 119 $ to 209 $ on peak days; parking 35 $', nota: 'Four parks; you need a reservation for the date.', fonti: ['disney'] },
+        { nome: 'Universal Orlando Resort', indirizzo: '1000 Universal Studios Plaza, Orlando', gps: [28.47725, -81.46971], biglietto: '1 day, 1 park from about $119 + tax; Park-to-Park from about $174; Epic Universe from $139. Prices vary by date', nota: 'Parking about $25-26 (not confirmed by an official source). There is also the fifth park, Epic Universe.', fonti: ['universal', 'osm'] },
+        { nome: 'Walt Disney World', biglietto: '1 day from about $119 to $209 on peak days; parking $35', nota: 'Four parks; you need a reservation for the date.', fonti: ['disney'] },
       ],
-      mangiare: [{ nome: 'Mango\'s Tropical Café Orlando', cosa: 'Dinner with a show, set menu at 39 $ plus tax when I was there', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] }],
+      mangiare: [{ nome: 'Mango\'s Tropical Café Orlando', cosa: 'Dinner with a show, set menu at $39 plus tax when I was there', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] }],
       dormire: 'Rental villa in Kissimmee.',
     },
     {
@@ -175,7 +175,7 @@ export const guidaFlorida: Guida = {
         { da: 'Kennedy Space Center', a: 'Miami Beach (Turnpike)', km: 347, minuti: 257, nelMioViaggio: 'about 3 hours and a quarter' },
       ],
       luoghi: [
-        { nome: 'Kennedy Space Center Visitor Complex', indirizzo: 'Space Commerce Way, Merritt Island FL 32953', orari: '09:00-17:00', biglietto: 'Adults 77 $, children 3-11 67 $; parking extra', telefono: '+1 855 433 4210', web: 'kennedyspacecenter.com', gps: [28.52428, -80.68186], nota: 'In November 2026 the website said online tickets were temporarily unavailable: you buy them at the gate. Check whether there is a launch that day.', fonti: ['ksc', 'osm'] },
+        { nome: 'Kennedy Space Center Visitor Complex', indirizzo: 'Space Commerce Way, Merritt Island FL 32953', orari: '09:00-17:00', biglietto: 'Adults $77, children 3-11 $67; parking extra', telefono: '+1 855 433 4210', web: 'kennedyspacecenter.com', gps: [28.52428, -80.68186], nota: 'In November 2026 the website said online tickets were temporarily unavailable: you buy them at the gate. Check whether there is a launch that day.', fonti: ['ksc', 'osm'] },
         { nome: 'Cocoa Beach', gps: [28.31841, -80.6095], nota: 'Lunch half an hour from the Space Center.', fonti: ['osm'] },
       ],
       mangiare: [{ nome: 'Keke\'s Breakfast Cafe', cosa: 'Breakfast before setting off', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] }],
@@ -189,9 +189,9 @@ export const guidaFlorida: Guida = {
       racconto:
         'Car returned on time, the morning at the beach in South Beach. I recommend the Art Deco Welcome Center walking tour, an hour and a half among the historic hotels. In the afternoon the Thriller speedboat with the GoCity Pass, in the evening Downtown.',
       tratte: [],
-      senzaStrada: 'No car: on foot, by bike or by Uber (about 15 $ between Mid Beach and South Beach).',
+      senzaStrada: 'No car: on foot, by bike or by Uber (about $15 between Mid Beach and South Beach).',
       luoghi: [
-        { nome: 'Thriller Miami Speedboat', indirizzo: 'Bayside Marketplace, 401 Biscayne Blvd, Miami', orari: 'First ride at 10:00, last between 17:00 and 19:45 depending on the season', biglietto: 'Up to 52 $ without a pass; included in the GoCity Pass', nota: 'Show up 45 minutes early, waiver required. Cancelled in thunderstorms.', fonti: ['thriller'] },
+        { nome: 'Thriller Miami Speedboat', indirizzo: 'Bayside Marketplace, 401 Biscayne Blvd, Miami', orari: 'First ride at 10:00, last between 17:00 and 19:45 depending on the season', biglietto: 'Up to $52 without a pass; included in the GoCity Pass', nota: 'Show up 45 minutes early, waiver required. Cancelled in thunderstorms.', fonti: ['thriller'] },
       ],
       mangiare: [
         { nome: 'Fratelli la Bufala', cosa: 'Pizza', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] },
@@ -199,7 +199,7 @@ export const guidaFlorida: Guida = {
         { nome: 'Fat Ronnie\'s', cosa: 'Burgers', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] },
       ],
       dormire: 'Generator Miami.',
-      nota: 'Parking in Mid Beach: on the street 3 $ an hour, in garages about 2 $ an hour (prices from my trip).',
+      nota: 'Parking in Mid Beach: on the street $3 an hour, in garages about $2 an hour (prices from my trip).',
     },
     {
       numero: 9,
@@ -211,7 +211,7 @@ export const guidaFlorida: Guida = {
       luoghi: [
         { nome: 'Wynwood Walls', indirizzo: '2520 NW 2nd Ave, Miami', gps: [25.80114, -80.19966], fonti: ['osm'] },
         { nome: 'Domino Park (Máximo Gómez Park)', indirizzo: 'SW 8th St and SW 15th Ave, Little Havana', gps: [25.76549, -80.21937], fonti: ['osm'] },
-        { nome: 'Vizcaya Museum & Gardens', indirizzo: '3251 S Miami Ave, Miami FL 33129', orari: '09:30-16:30, closed on Tuesdays', biglietto: 'Adults 25 $ during restoration (32 $ full price); children 6-12 10 $', telefono: '+1 305 250 9133', web: 'vizcaya.org', gps: [25.7447, -80.21158], fonti: ['vizcaya', 'osm'] },
+        { nome: 'Vizcaya Museum & Gardens', indirizzo: '3251 S Miami Ave, Miami FL 33129', orari: '09:30-16:30, closed on Tuesdays', biglietto: 'Adults $25 during restoration ($32 full price); children 6-12 $10', telefono: '+1 305 250 9133', web: 'vizcaya.org', gps: [25.7447, -80.21158], fonti: ['vizcaya', 'osm'] },
       ],
       mangiare: [
         { nome: 'Zak the Baker', cosa: 'Breakfast in Wynwood', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] },
@@ -241,7 +241,7 @@ export const guidaFlorida: Guida = {
     {
       titolo: 'Documents and car',
       righe: [
-        { voce: 'ESTA', valore: 'Required for Italian citizens. 40.62 $ from 16 October 2026, valid for 2 years or until the passport expires. Only on esta.cbp.dhs.gov.', fonti: ['esta'] },
+        { voce: 'ESTA', valore: 'Required for Italian citizens. $40.62 from 16 October 2026, valid for 2 years or until the passport expires. Only on esta.cbp.dhs.gov.', fonti: ['esta'] },
         { voce: 'Driving licence', valore: 'An Italian licence is fine for driving as a tourist; bring your passport to the pickup too.' },
         { voce: 'Rental', valore: 'Sixt at the MIA Rental Car Center, open 24 hours. You need a credit card in the driver\'s name.', fonti: ['sixt'] },
         { voce: 'Tolls', valore: 'The Turnpike and many Miami roads are cashless: the toll is billed by licence plate (Toll-By-Plate) or through the rental company\'s toll program. Sixt adds a fee for each day of use, capped per rental. Express lanes accept SunPass only.', fonti: ['pedaggi', 'sixt-pedaggi'] },
@@ -251,9 +251,9 @@ export const guidaFlorida: Guida = {
     {
       titolo: 'Money',
       righe: [
-        { voce: 'Currency', valore: 'US dollar. At the end of October 2026, 1 € ≈ 1.12 $.', fonti: ['bce'] },
-        { voce: 'Real costs', valore: 'Fast food 20 $, simple restaurant 35 $, proper restaurant from 50 $, plus 7% tax and an 18-20% tip. Check whether the tip is already on the bill.' },
-        { voce: 'National parks', valore: 'Since 2026 non-residents pay 100 $ more per person at the Everglades; the America the Beautiful annual pass for foreigners costs 250 $.', fonti: ['nps-ever', 'nps-yose'] },
+        { voce: 'Currency', valore: 'US dollar. At the end of October 2026, 1 € ≈ $1.12.', fonti: ['bce'] },
+        { voce: 'Real costs', valore: 'Fast food $20, simple restaurant $35, proper restaurant from $50, plus 7% tax and an 18-20% tip. Check whether the tip is already on the bill.' },
+        { voce: 'National parks', valore: 'Since 2026 non-residents pay $100 more per person at the Everglades; the America the Beautiful annual pass for foreigners costs $250.', fonti: ['nps-ever', 'nps-yose'] },
       ],
     },
     {
@@ -302,22 +302,22 @@ export const guidaFlorida: Guida = {
   budget: {
     righe: [
       { voce: 'Flight Italy-Miami' },
-      { voce: 'ESTA', costo: '40.62 $' },
+      { voce: 'ESTA', costo: '$40.62' },
       { voce: 'Shared trip kitty (activities and car)', costo: '270 €', nota: 'per person' },
       { voce: 'Sixt rental and fuel' },
       { voce: 'Tolls and Sixt fee' },
-      { voce: 'Fort Zachary Taylor', costo: '6 $ + 0.50 $', nota: 'per car + per person' },
-      { voce: 'Hemingway Home', costo: '19 $' },
-      { voce: 'Bahia Honda', costo: '8 $ + 0.50 $', nota: 'per car + per person' },
-      { voce: 'Everglades, entry + foreigner surcharge', costo: '35 $ + 100 $', nota: 'car + per person' },
-      { voce: 'Shark Valley tram', costo: '36 $' },
-      { voce: 'Universal theme park, 1 day', costo: 'from 119 $ + tax' },
-      { voce: 'Kennedy Space Center', costo: '77 $' },
-      { voce: 'Vizcaya', costo: '25 $' },
-      { voce: 'Personal spending for the rest of the trip', costo: '900-1,000 $', nota: 'per person, on my trip' },
+      { voce: 'Fort Zachary Taylor', costo: '$6 + $0.50', nota: 'per car + per person' },
+      { voce: 'Hemingway Home', costo: '$19' },
+      { voce: 'Bahia Honda', costo: '$8 + $0.50', nota: 'per car + per person' },
+      { voce: 'Everglades, entry + foreigner surcharge', costo: '$35 + $100', nota: 'car + per person' },
+      { voce: 'Shark Valley tram', costo: '$36' },
+      { voce: 'Universal theme park, 1 day', costo: 'from $119 + tax' },
+      { voce: 'Kennedy Space Center', costo: '$77' },
+      { voce: 'Vizcaya', costo: '$25' },
+      { voce: 'Personal spending for the rest of the trip', costo: '$900-1,000', nota: 'per person, on my trip' },
     ],
     nota: 'The figures are the official rates of November 2026 or the ones I noted on the trip. The empty lines are yours to fill in.',
-    cambio: 'Reference exchange rate: 1 € ≈ 1.12 $ (ECB, 30 Oct 2026).',
+    cambio: 'Reference exchange rate: 1 € ≈ $1.12 (ECB, 30 Oct 2026).',
     cambioFonti: ['bce'],
   },
   valigia: [
@@ -384,7 +384,7 @@ export const guidaFlorida: Guida = {
     'Prices of Turtle Hospital, Butterfly Conservatory, Mel Fisher, Dalí Museum, Ringling and Edison & Ford',
     'Amount of the Sixt toll fee in Florida and phone number of Sixt MIA',
     'Official airboat price without a pass and bike rental at Shark Valley',
-    'Universal parking (25 or 26 $)',
+    'Universal parking (25 or $26)',
     'Names of the hotels in Key West and Marathon and of the villa in Orlando: not noted in my documents and I do not remember them',
   ],
   fonti: [
