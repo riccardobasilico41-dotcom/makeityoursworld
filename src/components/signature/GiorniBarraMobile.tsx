@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useId, useRef, useState } from 'react'
-import { ChevronDown, Map as MapIcon, X } from 'lucide-react'
+import { ChevronDown, FileDown, Map as MapIcon, X } from 'lucide-react'
 import { RouteLine } from './RouteLine'
 import { MiniMappaRotta } from './rotta-client'
 import { useAncoraAttiva } from './useAncoraAttiva'
@@ -65,6 +65,7 @@ export function GiorniBarraMobile({
   tappeGiorni,
   paeseSlug,
   rottaSlug,
+  pdf,
 }: {
   giorni: VoceGiorno[]
   sezioni: VoceSezione[]
@@ -75,6 +76,11 @@ export function GiorniBarraMobile({
   paeseSlug: string
   /** slug del viaggio, se ha la mappa vera della rotta (src/lib/mappa-rotta.ts): al posto della linea astratta */
   rottaSlug?: string
+  /**
+   * Guida PDF del viaggio: un quadrato con l'icona nella barra, così si scarica da qualunque punto
+   * della pagina senza tornare in cima. `etichetta` è il nome accessibile completo (lingua e peso).
+   */
+  pdf?: { href: string; lingua: Lingua; etichetta: string }
 }) {
   const lingua = useLingua()
   const t = T[lingua]
@@ -147,6 +153,20 @@ export function GiorniBarraMobile({
             className={`shrink-0 text-rosso transition-transform duration-150 motion-reduce:transition-none ${aperto === 'indice' ? 'rotate-180' : ''}`}
           />
         </button>
+        {pdf && (
+          <a
+            href={pdf.href}
+            download
+            type="application/pdf"
+            hrefLang={pdf.lingua}
+            aria-label={pdf.etichetta}
+            title={pdf.etichetta}
+            className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center border-2 border-ink bg-white px-2 text-rosso"
+          >
+            <FileDown size={18} aria-hidden />
+            <span aria-hidden className="ml-1 text-xs font-bold text-ink">PDF</span>
+          </a>
+        )}
         {haMappa && (
           <button
             type="button"

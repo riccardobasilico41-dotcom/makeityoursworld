@@ -1,6 +1,6 @@
 'use client'
 
-import { forwardRef } from 'react'
+import { forwardRef, useState } from 'react'
 import Link from '@/components/ui/Link'
 import { linkDestinazione } from '@/lib/link-destinazione'
 import Image from 'next/image'
@@ -17,6 +17,7 @@ import type { Lingua } from '@/lib/i18n/config'
 import { prenota } from '@/lib/affiliazioni'
 import { hotelCitato, type HotelNoto } from '@/lib/hotel-noti'
 import { RigaPartner, TESTI_PARTNER } from '@/components/LinkPartner'
+import { LightboxFoto, type FotoLightbox } from './LightboxFoto'
 
 /**
  * Giorni che parlano di un'attività che di solito si fa con un tour (safari, whale watching,
@@ -35,6 +36,7 @@ const T = {
     costiNoti: 'Costi noti',
     scopri: 'Scopri la destinazione',
     inPratica: 'In pratica',
+    ingrandisci: (d: string) => `Ingrandisci la foto: ${d}`,
   },
   en: {
     ritmo: { leggero: 'Easy pace', medio: 'Moderate pace', intenso: 'Intense pace' },
@@ -43,6 +45,7 @@ const T = {
     costiNoti: 'Known costs',
     scopri: 'Discover the destination',
     inPratica: 'In practice',
+    ingrandisci: (d: string) => `Enlarge the photo: ${d}`,
   },
   es: {
     ritmo: { leggero: 'Ritmo suave', medio: 'Ritmo medio', intenso: 'Ritmo intenso' },
@@ -51,8 +54,9 @@ const T = {
     costiNoti: 'Costes conocidos',
     scopri: 'Descubre el destino',
     inPratica: 'En la práctica',
+    ingrandisci: (d: string) => `Ampliar la foto: ${d}`,
   },
-} satisfies Record<Lingua, { ritmo: Record<IntensitaGiorno, string> } & Record<string, string | Record<string, string>>>
+} satisfies Record<Lingua, { ritmo: Record<IntensitaGiorno, string>; ingrandisci: (d: string) => string } & Record<string, unknown>>
 
 const INTENSITA_CLASSES: Record<IntensitaGiorno, string> = {
   leggero: 'bg-alpine/10 text-alpine',
@@ -70,11 +74,38 @@ const INTENSITA_CLASSES: Record<IntensitaGiorno, string> = {
  */
 export const DayTimelineSignature = forwardRef<
   HTMLOListElement,
-  { giorni: ViaggioGiorno[]; meta: GiornoMeta[]; paeseSlug: string; unitaLabel?: string; hotel?: HotelNoto[] }
->(function DayTimelineSignature({ giorni, meta, paeseSlug, unitaLabel = 'Giorno', hotel = [] }, ref) {
+  {
+    giorni: ViaggioGiorno[]
+    meta: GiornoMeta[]
+    paeseSlug: string
+    unitaLabel?: string
+    hotel?: HotelNoto[]
+    /** Crediti delle foto dei giorni non scattate nel viaggio, per titolo del giorno (didascalia del lightbox). */
+    crediti?: Record<string, { autore: string; licenza: string }>
+  }
+>(function DayTimelineSignature({ giorni, meta, paeseSlug, unitaLabel = 'Giorno', hotel = [], crediti = {} }, ref) {
   const lingua = useLingua()
   const t = T[lingua]
+  const unitaVista = etichetta(unitaLabel, lingua)
+  // le foto dei giorni, in ordine, per il lightbox (frecce e swipe passano da un giorno all'altro)
+  const foto: (FotoLightbox & { titoloGiorno: string })[] = giorni.flatMap((giorno, i) => {
+    const info = meta.find((m) => m.titoloGiorno === giorno.titolo)
+    if (!info?.immagine) return []
+    const luogo = partiGiorno(giorno.titolo).luogo
+    const giornoN = `${unitaVista} ${numeroGiorno(giorno.titolo, i)}`
+    return [{
+      titoloGiorno: giorno.titolo,
+      src: info.immagine,
+      alt: info.imageAlt ?? (luogo || giorno.titolo),
+      // «Giorno 3 · Kamakura»; senza luogo nel titolo («Giorno 0») il giorno e, se c'è, la descrizione della foto
+      didascalia: luogo ? `${giornoN} · ${luogo}` : [giornoN, info.imageAlt].filter(Boolean).join(' · '),
+      credito: crediti[giorno.titolo],
+    }]
+  })
+  const [aperta, setAperta] = useState<number | null>(null)
   return (
+    <>
+    <LightboxFoto foto={foto} indice={aperta} onCambia={setAperta} />
     <ol ref={ref} className="space-y-16 sm:space-y-24">
       {giorni.map((giorno, i) => {
         const info = meta.find((m) => m.titoloGiorno === giorno.titolo)
@@ -196,7 +227,14 @@ export const DayTimelineSignature = forwardRef<
                     Sempre impilata sotto, mai in una colonna affiancata (con tre livelli di grid
                     annidati la soglia `lg:` si calcolava sullo schermo e le colonne si sovrapponevano). */}
                 {info?.immagine ? (
-                  <div className="relative mt-6 aspect-[4/3] w-full overflow-hidden rounded-none sm:aspect-[16/10]">
+                  // la foto si apre a schermo intero (LightboxFoto): stessa misura di prima, niente salti
+                  <button
+                    type="button"
+                    onClick={() => setAperta(foto.findIndex((f) => f.titoloGiorno === giorno.titolo))}
+                    aria-label={t.ingrandisci(foto.find((f) => f.titoloGiorno === giorno.titolo)?.didascalia ?? titolo)}
+                    aria-haspopup="dialog"
+                    className="scheda-foto relative mt-6 block aspect-[4/3] w-full cursor-zoom-in overflow-hidden rounded-none sm:aspect-[16/10]"
+                  >
                     <Image
                       src={info.immagine}
                       alt={info.imageAlt ?? titolo}
@@ -204,7 +242,7 @@ export const DayTimelineSignature = forwardRef<
                       sizes="(min-width: 1280px) 34rem, (min-width: 640px) 70vw, 100vw"
                       className="object-cover"
                     />
-                  </div>
+                  </button>
                 ) : (
                   <FieldDossier
                     size="sm"
@@ -220,5 +258,6 @@ export const DayTimelineSignature = forwardRef<
         )
       })}
     </ol>
+    </>
   )
 })

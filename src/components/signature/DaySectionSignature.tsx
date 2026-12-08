@@ -34,6 +34,7 @@ export function DaySectionSignature({
   tappeGiorni = [],
   rottaSlug,
   hotel = [],
+  crediti,
 }: {
   giorni: ViaggioGiorno[]
   meta: GiornoMeta[]
@@ -47,6 +48,8 @@ export function DaySectionSignature({
   rottaSlug?: string
   /** Hotel con il nome noto (src/lib/hotel-noti.ts): accanto al pernottamento compare «Prenota». */
   hotel?: HotelNoto[]
+  /** Crediti delle foto dei giorni, per titolo del giorno (didascalia del lightbox). */
+  crediti?: Record<string, { autore: string; licenza: string }>
 }) {
   const lingua = useLingua()
   const containerRef = useRef<HTMLOListElement>(null)
@@ -57,7 +60,7 @@ export function DaySectionSignature({
 
   return (
     <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_14rem] xl:gap-10">
-      <DayTimelineSignature ref={containerRef} giorni={giorni} meta={meta} paeseSlug={paeseSlug} unitaLabel={unitaLabel} hotel={hotel} />
+      <DayTimelineSignature ref={containerRef} giorni={giorni} meta={meta} paeseSlug={paeseSlug} unitaLabel={unitaLabel} hotel={hotel} crediti={crediti} />
       <div className="hidden xl:sticky xl:top-6 xl:block xl:self-start">
         {/* stesso giorno attivo dell'indice laterale e della barra mobile (useAncoraAttiva) */}
         <p className="font-mono text-xs text-stone" aria-hidden="true">

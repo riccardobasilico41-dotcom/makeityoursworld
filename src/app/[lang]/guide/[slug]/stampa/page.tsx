@@ -2,14 +2,18 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { guide } from '@/content/guide'
+import { guidaPerLingua } from '@/content/guide/lingue'
 import type { ContattoGuida, GiornoGuida, Gps, Guida, LuogoGuida } from '@/content/guide/types'
-import { copertineViaggi } from '@/content/viaggi-copertine'
+import { copertina as copertinaViaggio } from '@/lib/i18n/contenuti'
+import { isLingua, type Lingua } from '@/lib/i18n/config'
+import { localizza } from '@/lib/i18n/percorsi'
 import { creditiCopertine } from '@/content/viaggi-copertine-crediti'
 import { creditiGiornoFoto } from '@/content/viaggi-giorno-foto-crediti'
 import { getTripMeta } from '@/lib/geo'
 import { qrPath } from '@/lib/qr'
 import { siteConfig } from '@/lib/site-config'
 import { stileStampa } from './stile'
+import { TESTI_STAMPA, type TestiStampa } from './testi'
 
 export const dynamicParams = false
 
@@ -23,12 +27,17 @@ export function generateStaticParams() {
   return SOLO_LOCALE ? [] : Object.keys(guide).map((slug) => ({ slug }))
 }
 
+/** Guida nella lingua della pagina (/guide/…, /it/guide/…, /es/guide/…) o, se manca la traduzione, in italiano. */
+function guidaDellaPagina(slug: string, lang: string) {
+  return guidaPerLingua(slug, isLingua(lang) ? lang : 'it')
+}
+
 export async function generateMetadata({ params }: PageProps<'/[lang]/guide/[slug]/stampa'>): Promise<Metadata> {
-  const { slug } = await params
-  const g = guide[slug]
-  if (!g) return {}
+  const { slug, lang } = await params
+  const trovata = guidaDellaPagina(slug, lang)
+  if (!trovata) return {}
   return {
-    title: `${g.titolo}, la guida da stampare`,
+    title: TESTI_STAMPA[trovata.lingua].titoloPagina(trovata.guida.titolo),
     robots: { index: false, follow: false },
   }
 }
@@ -57,18 +66,12 @@ function Fonti({ ids, indice }: { ids: string[]; indice: Map<string, number> }) 
   return <sup className="fonti">[{n.join(', ')}]</sup>
 }
 
-const ETICHETTA_STATO: Record<ContattoGuida['stato'], string> = {
-  usato: 'Nel mio viaggio',
-  ufficiale: 'Ufficiale',
-  'non-provato': 'Non provato personalmente',
-}
-
-function Contatto({ c, indice }: { c: ContattoGuida; indice: Map<string, number> }) {
+function Contatto({ c, indice, t }: { c: ContattoGuida; indice: Map<string, number>; t: TestiStampa }) {
   return (
     <div className="contatto">
       <div className="contatto-testo">
         <p className="contatto-nome">
-          {c.nome} <span className={`stato stato-${c.stato}`}>{ETICHETTA_STATO[c.stato]}</span>
+          {c.nome} <span className={`stato stato-${c.stato}`}>{t.stato[c.stato]}</span>
           <Fonti ids={c.fonti} indice={indice} />
         </p>
         <p className="contatto-cosa">{c.cosa}</p>
@@ -88,7 +91,7 @@ function Contatto({ c, indice }: { c: ContattoGuida; indice: Map<string, number>
   )
 }
 
-function Luogo({ l, indice, nomePass }: { l: LuogoGuida; indice: Map<string, number>; nomePass?: string }) {
+function Luogo({ l, indice, nomePass, t }: { l: LuogoGuida; indice: Map<string, number>; nomePass?: string; t: TestiStampa }) {
   return (
     <div className="luogo">
       <div className="luogo-testo">
@@ -97,12 +100,12 @@ function Luogo({ l, indice, nomePass }: { l: LuogoGuida; indice: Map<string, num
           <Fonti ids={l.fonti} indice={indice} />
         </p>
         <dl>
-          {l.indirizzo && (<><dt>Dove</dt><dd>{l.indirizzo}</dd></>)}
-          {l.orari && (<><dt>Orari</dt><dd>{l.orari}</dd></>)}
-          {l.biglietto && (<><dt>Biglietto</dt><dd>{l.biglietto}</dd></>)}
-          {l.pass && (<><dt>{nomePass ?? 'Pass'}</dt><dd>{l.pass}</dd></>)}
-          {l.telefono && (<><dt>Contatti</dt><dd>{l.telefono}{l.web ? ` · ${l.web}` : ''}</dd></>)}
-          {!l.telefono && l.web && (<><dt>Sito</dt><dd>{l.web}</dd></>)}
+          {l.indirizzo && (<><dt>{t.luogo.dove}</dt><dd>{l.indirizzo}</dd></>)}
+          {l.orari && (<><dt>{t.luogo.orari}</dt><dd>{l.orari}</dd></>)}
+          {l.biglietto && (<><dt>{t.luogo.biglietto}</dt><dd>{l.biglietto}</dd></>)}
+          {l.pass && (<><dt>{nomePass ?? t.luogo.pass}</dt><dd>{l.pass}</dd></>)}
+          {l.telefono && (<><dt>{t.luogo.contatti}</dt><dd>{l.telefono}{l.web ? ` · ${l.web}` : ''}</dd></>)}
+          {!l.telefono && l.web && (<><dt>{t.luogo.sito}</dt><dd>{l.web}</dd></>)}
           {l.gps && (<><dt>GPS</dt><dd>{l.gps[0]}, {l.gps[1]} <span className="url">{mapsCorto(l.gps)}</span></dd></>)}
         </dl>
         {l.nota && <p className="avviso">{l.nota}</p>}
@@ -133,7 +136,7 @@ function proiezione(punti: Gps[]): Proiezione {
   return { px: ([lat, lng]) => [ox + (lng - ln0) * cos * s, oy + (la1 - lat) * s], w: W, h: H, kmPx: s / 111 }
 }
 
-function Mappa({ g }: { g: Guida }) {
+function Mappa({ g, aria }: { g: Guida; aria: string }) {
   const { tappe, mappa } = g
   const acque = mappa.acque ?? []
   const { px, w, h, kmPx } = proiezione([...tappe.map((t) => t.gps), ...acque.flatMap((a) => a.punti)])
@@ -146,7 +149,7 @@ function Mappa({ g }: { g: Guida }) {
   const km = mappa.scalaKm ?? 50
   const kmLen = km * kmPx
   return (
-    <svg viewBox={`0 0 ${w} ${h}`} className="mappa" role="img" aria-label="Mappa schematica del percorso">
+    <svg viewBox={`0 0 ${w} ${h}`} className="mappa" role="img" aria-label={aria}>
       {acque.map((a) => (<polygon key={a.nome} points={poly(a.punti)} fill="#cfdde3" />))}
       {acque.map((a) => {
         const [x, y] = px(a.etichetta)
@@ -182,24 +185,33 @@ function Mappa({ g }: { g: Guida }) {
   )
 }
 
-// La guida da stampare esiste solo in italiano: dati e testi restano in italiano in ogni lingua.
-const etichettaGiorno = (d: GiornoGuida) => (d.fino ? `Giorni ${d.numero}-${d.fino}` : `Giorno ${d.numero}`)
+// Dati ed etichette sempre nella stessa lingua: quella della traduzione se c'è, altrimenti l'italiano.
+const etichettaGiorno = (d: GiornoGuida, t: TestiStampa) => (d.fino ? t.giorni(d.numero, d.fino) : t.giorno(d.numero))
 
 /* ---------- Pagina ---------- */
 
 export default async function GuidaStampa({ params, searchParams }: PageProps<'/[lang]/guide/[slug]/stampa'>) {
   if (SOLO_LOCALE) notFound()
-  const { slug } = await params
+  const { slug, lang } = await params
   const { parte: p } = await searchParams
   const parte = typeof p === 'string' ? p : undefined
-  const g: Guida | undefined = guide[slug]
-  if (!g) notFound()
+  const trovata = guidaDellaPagina(slug, lang)
+  if (!trovata) notFound()
+  const g: Guida = trovata.guida
+  const lingua: Lingua = trovata.lingua
+  const t = TESTI_STAMPA[lingua]
+  const num = (n: number) => n.toLocaleString(t.numeri)
+  // QR e indirizzi verso le pagine del sito nella lingua della guida (/trips/…, /it/viaggi/…, /es/viajes/…)
+  const urlSito = (percorso: string) => siteConfig.url + localizza(percorso, lingua)
 
   const indice = new Map(g.fonti.map((f, i) => [f.id, i + 1]))
-  const copertina = copertineViaggi[g.tripSlug]
+  const copertina = copertinaViaggio(g.tripSlug, lingua)
   const creditoCopertina = creditiCopertine[g.tripSlug]
-  const meta = getTripMeta(g.tripSlug, 'it')
-  const crediti = creditiGiornoFoto[g.tripSlug] ?? {}
+  const meta = getTripMeta(g.tripSlug, lingua)
+  const creditiIt = creditiGiornoFoto[g.tripSlug] ?? {}
+  // i crediti sono per titolo italiano del giorno: nelle traduzioni si ritrovano per posizione
+  const giorniIt = getTripMeta(g.tripSlug, 'it')?.giorni ?? []
+  const creditoDi = (i: number) => creditiIt[meta?.giorni[i]?.titoloGiorno ?? ''] ?? creditiIt[giorniIt[i]?.titoloGiorno ?? '']
   const totali = g.pass?.calcolo?.reduce(
     (a, r) => ({ senza: a.senza + r.senzaPass, con: a.con + r.conPass }),
     { senza: 0, con: 0 },
@@ -209,8 +221,8 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
   const kmTotali = g.giorni.flatMap((d) => d.tratte).reduce((a, t) => a + t.km, 0)
 
   return (
-    <div className="guida">
-      <style dangerouslySetInnerHTML={{ __html: stileStampa({ paese: g.paese, marchio: siteConfig.brandName, autore: g.autore, verificatoAl: g.verificatoAl, parte }) }} />
+    <div className="guida" lang={lingua}>
+      <style dangerouslySetInnerHTML={{ __html: stileStampa({ paese: g.paese, marchio: siteConfig.brandName, firma: t.di(g.autore), verificato: t.verificato(g.verificatoAl), parte }) }} />
 
       {/* Copertina */}
       {parte !== 'interno' && (<section className="copertina">
@@ -219,11 +231,11 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
         <div className="copertina-testo">
           <p className="marchio">make it yours.world</p>
           <div>
-            <p className="occhiello">Guida pratica · {giorniTotali} giorni</p>
+            <p className="occhiello">{t.guidaPratica(giorniTotali)}</p>
             <h1>{g.titolo}</h1>
             <p className="copertina-sotto">{g.sottotitolo}</p>
-            <p className="firma">di {g.autore}</p>
-            <p className="verificato">Prezzi, orari e regole verificati a {g.verificatoAl}</p>
+            <p className="firma">{t.di(g.autore)}</p>
+            <p className="verificato">{t.verificati(g.verificatoAl)}</p>
           </div>
         </div>
       </section>)}
@@ -231,45 +243,45 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
       {parte !== 'copertina' && (<>
       {/* Introduzione e indice */}
       <section className="pagina">
-        <p className="occhiello rosso">Prima di cominciare</p>
-        <h2>Come usare questa guida</h2>
+        <p className="occhiello rosso">{t.primaDiCominciare}</p>
+        <h2>{t.comeUsare}</h2>
         {g.intro.map((p, i) => (<p key={i} className="testo">{p}</p>))}
-        <h3>Cosa c&apos;è qui e non sul sito</h3>
+        <h3>{t.cosaInPiu}</h3>
         <ul className="puntini">
           {g.cosaInPiu.map((c) => (<li key={c}>{c}</li>))}
         </ul>
-        <h3 className="a-capo">Indice</h3>
+        <h3 className="a-capo">{t.indice}</h3>
         <ol className="indice">
-          <li>Il percorso in una pagina</li>
+          <li>{t.ilPercorso}</li>
           {g.pass && <li>{g.pass.titolo}</li>}
-          <li>Prima di partire</li>
-          {g.giorni.map((d) => (<li key={d.numero}>{etichettaGiorno(d)} · {d.titolo}</li>))}
-          <li>Emergenze</li>
-          <li>Contatti utili</li>
-          <li>Budget</li>
-          <li>Valigia</li>
-          <li>Frasario</li>
-          {g.pagineSito && <li>Sul sito</li>}
-          <li>Fonti e crediti</li>
+          <li>{t.primaDiPartire}</li>
+          {g.giorni.map((d) => (<li key={d.numero}>{etichettaGiorno(d, t)} · {d.titolo}</li>))}
+          <li>{t.emergenze}</li>
+          <li>{t.contattiUtili}</li>
+          <li>{t.budget}</li>
+          <li>{t.valigia}</li>
+          <li>{t.frasario}</li>
+          {g.pagineSito && <li>{t.sulSito}</li>}
+          <li>{t.fontiCrediti}</li>
         </ol>
-        <h3>Come leggere le schede</h3>
+        <h3>{t.comeLeggere}</h3>
         <div className="legenda">
-          <p><strong>QR</strong> Inquadralo con la fotocamera: apre il punto esatto su Google Maps. Sotto c&apos;è anche l&apos;indirizzo breve da digitare.</p>
-          <p><strong>[3]</strong> I numeri tra parentesi quadre rimandano alle fonti in fondo alla guida.</p>
-          <p><span className="stato stato-usato">Nel mio viaggio</span> posto che era nel mio programma · <span className="stato stato-non-provato">Non provato personalmente</span> nome preso da un registro ufficiale, senza esperienza diretta.</p>
+          <p><strong>QR</strong> {t.legendaQr}</p>
+          <p><strong>[3]</strong> {t.legendaFonti}</p>
+          <p><span className="stato stato-usato">{t.stato.usato}</span> {t.legendaUsato} · <span className="stato stato-non-provato">{t.stato['non-provato']}</span> {t.legendaNonProvato}</p>
         </div>
       </section>
 
       {/* Mappa */}
       <section className="pagina">
-        <p className="occhiello rosso">Mappa offline</p>
-        <h2>Il percorso in una pagina</h2>
+        <p className="occhiello rosso">{t.mappaOffline}</p>
+        <h2>{t.ilPercorso}</h2>
         <div className="mappa-griglia">
-          <Mappa g={g} />
+          <Mappa g={g} aria={t.mappaAria} />
           <div className="mappa-legenda">
             <p className="piccolo">{g.mappa.legenda}</p>
             <table className="tabella stretta">
-              <thead><tr><th>G</th><th>Tratta</th><th>km</th><th>tempo</th></tr></thead>
+              <thead><tr><th>{t.colG}</th><th>{t.colTratta}</th><th>{t.colKm}</th><th>{t.colTempo}</th></tr></thead>
               <tbody>
                 {g.giorni.flatMap((d) =>
                   d.tratte.map((t, i) => (
@@ -281,7 +293,7 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
                     </tr>
                   )),
                 )}
-                <tr className="totale"><td></td><td>Totale su strada</td><td className="num">{kmTotali}</td><td></td></tr>
+                <tr className="totale"><td></td><td>{t.totaleStrada}</td><td className="num">{kmTotali}</td><td></td></tr>
               </tbody>
             </table>
             <p className="piccolo">{g.mappa.notaTempi}{g.mappa.notaTempiFonti && <Fonti ids={g.mappa.notaTempiFonti} indice={indice} />}</p>
@@ -292,22 +304,22 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
       {/* Pass o decisione principale */}
       {g.pass && (
         <section className="pagina">
-          <p className="occhiello rosso">{g.pass.occhiello ?? 'La prima decisione'}</p>
+          <p className="occhiello rosso">{g.pass.occhiello ?? t.primaDecisione}</p>
           <h2>{g.pass.titolo}</h2>
           <p className="testo">{g.pass.regola}<Fonti ids={g.pass.fonti} indice={indice} /></p>
           <table className="tabella">
-            <thead><tr><th>Se…</th><th>allora</th></tr></thead>
+            <thead><tr><th>{t.seAllora[0]}</th><th>{t.seAllora[1]}</th></tr></thead>
             <tbody>
               {g.pass.scenari.map((s) => (<tr key={s.situazione}><td>{s.situazione}</td><td className="forte">{s.scelta}</td></tr>))}
             </tbody>
           </table>
           {g.pass.calcolo && totali && (<>
-            <h3>{g.pass.calcoloTitolo ?? 'Il conto su questo itinerario'}</h3>
+            <h3>{g.pass.calcoloTitolo ?? t.contoItinerario}</h3>
             <table className="tabella">
-              <thead><tr><th>Voce</th><th className="num">senza pass</th><th className="num">con pass</th></tr></thead>
+              <thead><tr><th>{t.colVoce}</th><th className="num">{t.senzaPass}</th><th className="num">{t.conPass}</th></tr></thead>
               <tbody>
-                {g.pass.calcolo.map((r) => (<tr key={r.voce}><td>{r.voce}</td><td className="num">{r.senzaPass ? r.senzaPass.toLocaleString('it-IT') : '—'}</td><td className="num">{r.conPass ? r.conPass.toLocaleString('it-IT') : '—'}</td></tr>))}
-                <tr className="totale"><td>Totale</td><td className="num">{totali.senza.toLocaleString('it-IT')}</td><td className="num">{totali.con.toLocaleString('it-IT')}</td></tr>
+                {g.pass.calcolo.map((r) => (<tr key={r.voce}><td>{r.voce}</td><td className="num">{r.senzaPass ? num(r.senzaPass) : '—'}</td><td className="num">{r.conPass ? num(r.conPass) : '—'}</td></tr>))}
+                <tr className="totale"><td>{t.totale}</td><td className="num">{num(totali.senza)}</td><td className="num">{num(totali.con)}</td></tr>
               </tbody>
             </table>
           </>)}
@@ -317,8 +329,8 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
 
       {/* Prima di partire */}
       <section className="pagina">
-        <p className="occhiello rosso">Da fare a casa</p>
-        <h2>Prima di partire</h2>
+        <p className="occhiello rosso">{t.daFareACasa}</p>
+        <h2>{t.primaDiPartire}</h2>
         {g.primaDiPartire.map((s) => (
           <div key={s.titolo} className="blocco">
             <h3>{s.titolo}</h3>
@@ -336,68 +348,68 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
       {/* Giorni */}
       {g.giorni.map((d) => {
         const gm = meta?.giorni[d.numero - 1]
-        const credito = gm ? crediti[gm.titoloGiorno] : undefined
+        const credito = gm ? creditoDi(d.numero - 1) : undefined
         return (
           <section key={d.numero} className="pagina giorno">
             <div className="giorno-testa">
               <span className="giorno-num">{d.numero}{d.fino ? <span className="giorno-fino">-{d.fino}</span> : null}</span>
               <div className="giorno-titolo">
-                <p className="occhiello rosso">{etichettaGiorno(d)}</p>
+                <p className="occhiello rosso">{etichettaGiorno(d, t)}</p>
                 <h2>{d.titolo}</h2>
               </div>
               {d.paginaSito && (
                 <div className="giorno-sito">
-                  <Qr testo={siteConfig.url + d.paginaSito} mm={12} />
-                  <p>sul sito</p>
+                  <Qr testo={urlSito(d.paginaSito)} mm={12} />
+                  <p>{t.sulSitoQr}</p>
                 </div>
               )}
             </div>
             {gm?.immagine && (
               <figure className="giorno-foto">
                 <img src={gm.immagine} alt={gm.imageAlt ?? ''} />
-                {credito && <figcaption>Foto: {credito.autore}, {credito.licenza}</figcaption>}
+                {credito && <figcaption>{t.foto(credito.autore, credito.licenza)}</figcaption>}
               </figure>
             )}
             <p className="testo racconto">{d.racconto}</p>
-            <h3>La strada</h3>
-            {d.tratte.length === 0 && <p className="testo">{d.senzaStrada ?? 'Nessuno spostamento lungo in questa giornata.'}</p>}
+            <h3>{t.laStrada}</h3>
+            {d.tratte.length === 0 && <p className="testo">{d.senzaStrada ?? t.nessunoSpostamento}</p>}
             {d.tratte.length > 0 && <table className="tabella stretta">
               <tbody>
-                {d.tratte.map((t) => (
-                  <tr key={t.da + t.a}>
-                    <td>{t.da} → {t.a}</td>
-                    <td className="num">{t.km} km</td>
-                    <td className="num">{ore(t.minuti)}</td>
-                    <td className="piccolo">{[t.mezzo, t.nelMioViaggio ? `io: ${t.nelMioViaggio}` : ''].filter(Boolean).join(' · ')}</td>
+                {d.tratte.map((tr) => (
+                  <tr key={tr.da + tr.a}>
+                    <td>{tr.da} → {tr.a}</td>
+                    <td className="num">{tr.km} km</td>
+                    <td className="num">{ore(tr.minuti)}</td>
+                    <td className="piccolo">{[tr.mezzo, tr.nelMioViaggio ? t.io(tr.nelMioViaggio) : ''].filter(Boolean).join(' · ')}</td>
                   </tr>
                 ))}
               </tbody>
             </table>}
-            {d.luoghi.length > 0 && <h3>I posti</h3>}
-            {d.luoghi.map((l) => (<Luogo key={l.nome} l={l} indice={indice} nomePass={g.pass?.nome} />))}
-            {d.mangiare.length > 0 && <h3>Mangiare e bere</h3>}
-            {d.mangiare.map((c) => (<Contatto key={c.nome} c={c} indice={indice} />))}
+            {d.luoghi.length > 0 && <h3>{t.iPosti}</h3>}
+            {d.luoghi.map((l) => (<Luogo key={l.nome} l={l} indice={indice} nomePass={g.pass?.nome} t={t} />))}
+            {d.mangiare.length > 0 && <h3>{t.mangiareBere}</h3>}
+            {d.mangiare.map((c) => (<Contatto key={c.nome} c={c} indice={indice} t={t} />))}
             <div className="riquadri">
               <div className="riquadro">
-                <p className="riquadro-titolo">Dormire</p>
+                <p className="riquadro-titolo">{t.dormire}</p>
                 <p>{d.dormire}</p>
               </div>
               {d.costiNoti && (
                 <div className="riquadro">
-                  <p className="riquadro-titolo">Spese annotate</p>
+                  <p className="riquadro-titolo">{t.speseAnnotate}</p>
                   {d.costiNoti.map((c) => (<p key={c}>{c}</p>))}
                 </div>
               )}
             </div>
-            {d.nota && <p className="nota"><strong>Nota pratica.</strong> {d.nota}</p>}
+            {d.nota && <p className="nota"><strong>{t.notaPratica}</strong> {d.nota}</p>}
           </section>
         )
       })}
 
       {/* Emergenze */}
       <section className="pagina">
-        <p className="occhiello rosso">Da tenere a portata di mano</p>
-        <h2>Emergenze</h2>
+        <p className="occhiello rosso">{t.aPortataDiMano}</p>
+        <h2>{t.emergenze}</h2>
         <table className="tabella righe numeri">
           <tbody>
             {g.emergenze.numeri.map((r) => (
@@ -405,9 +417,9 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
             ))}
           </tbody>
         </table>
-        <h3>Ambasciata d&apos;Italia</h3>
-        {g.emergenze.ambasciata.map((c) => (<Contatto key={c.nome} c={c} indice={indice} />))}
-        <h3>Ospedali lungo il percorso</h3>
+        <h3>{t.ambasciata}</h3>
+        {g.emergenze.ambasciata.map((c) => (<Contatto key={c.nome} c={c} indice={indice} t={t} />))}
+        <h3>{t.ospedali}</h3>
         <table className="tabella">
           <tbody>
             {g.emergenze.ospedali.map((o) => (
@@ -422,24 +434,24 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
 
       {/* Contatti */}
       <section className="pagina">
-        <p className="occhiello rosso">Rubrica</p>
-        <h2>Contatti utili</h2>
+        <p className="occhiello rosso">{t.rubrica}</p>
+        <h2>{t.contattiUtili}</h2>
         {g.contatti.map((gr) => (
           <div key={gr.gruppo} className="blocco">
             <h3>{gr.gruppo}</h3>
             {gr.nota && <p className="piccolo">{gr.nota}{gr.notaFonti && <Fonti ids={gr.notaFonti} indice={indice} />}</p>}
-            {gr.voci.map((c) => (<Contatto key={c.nome} c={c} indice={indice} />))}
+            {gr.voci.map((c) => (<Contatto key={c.nome} c={c} indice={indice} t={t} />))}
           </div>
         ))}
       </section>
 
       {/* Budget */}
       <section className="pagina">
-        <p className="occhiello rosso">Da compilare</p>
-        <h2>Budget</h2>
+        <p className="occhiello rosso">{t.daCompilare}</p>
+        <h2>{t.budget}</h2>
         <p className="piccolo">{g.budget.nota}</p>
         <table className="tabella budget">
-          <thead><tr><th>Voce</th><th>Costo noto</th><th>Previsto</th><th>Speso</th></tr></thead>
+          <thead><tr><th>{t.colVoce}</th><th>{t.colCostoNoto}</th><th>{t.colPrevisto}</th><th>{t.colSpeso}</th></tr></thead>
           <tbody>
             {g.budget.righe.map((r) => (
               <tr key={r.voce}>
@@ -449,7 +461,7 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
                 <td className="vuoto"></td>
               </tr>
             ))}
-            <tr className="totale"><td>Totale</td><td></td><td className="vuoto"></td><td className="vuoto"></td></tr>
+            <tr className="totale"><td>{t.totale}</td><td></td><td className="vuoto"></td><td className="vuoto"></td></tr>
           </tbody>
         </table>
         {g.budget.cambio && <p className="piccolo">{g.budget.cambio}{g.budget.cambioFonti && <Fonti ids={g.budget.cambioFonti} indice={indice} />}</p>}
@@ -457,8 +469,8 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
 
       {/* Valigia */}
       <section className="pagina">
-        <p className="occhiello rosso">Da spuntare</p>
-        <h2>Valigia</h2>
+        <p className="occhiello rosso">{t.daSpuntare}</p>
+        <h2>{t.valigia}</h2>
         <div className="colonne">
           {g.valigia.map((gr) => (
             <div key={gr.gruppo} className="blocco">
@@ -474,7 +486,7 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
       {/* Frasario */}
       <section className="pagina">
         <p className="occhiello rosso">{g.lingua.nome}</p>
-        <h2>Frasario</h2>
+        <h2>{t.frasario}</h2>
         <p className="piccolo">{g.lingua.pronuncia}</p>
         <div className="colonne">
           {g.frasario.map((gr) => (
@@ -490,7 +502,7 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
             </div>
           ))}
           <div className="blocco">
-            <h3>Numeri</h3>
+            <h3>{t.numeriFrasario}</h3>
             <table className="tabella frasi">
               <tbody>
                 {g.numeri.map((f) => (<tr key={f.it}><td className="num">{f.it}</td><td className="ar">{f.loc}{f.scritto && <span className="scritto"> {f.scritto}</span>}</td></tr>))}
@@ -503,15 +515,15 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
       {/* Pagine del sito */}
       {g.pagineSito && (
         <section className="pagina">
-          <p className="occhiello rosso">Per approfondire</p>
-          <h2>Sul sito</h2>
-          <p className="piccolo">Inquadra il QR: apre la pagina del sito con foto, racconto completo e aggiornamenti.</p>
+          <p className="occhiello rosso">{t.perApprofondire}</p>
+          <h2>{t.sulSito}</h2>
+          <p className="piccolo">{t.sulSitoNota}</p>
           <div className="qr-griglia">
             {g.pagineSito.map((ps) => (
               <div key={ps.path} className="qr-voce">
-                <Qr testo={siteConfig.url + ps.path} mm={20} />
+                <Qr testo={urlSito(ps.path)} mm={20} />
                 <p className="forte">{ps.titolo}</p>
-                <p className="url">{siteConfig.url.replace(/^https?:\/\//, '')}{ps.path}</p>
+                <p className="url">{urlSito(ps.path).replace(/^https?:\/\//, '')}</p>
               </div>
             ))}
           </div>
@@ -520,27 +532,27 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
 
       {/* Fonti */}
       <section className="pagina fonti-pagina">
-        <p className="occhiello rosso">Appendice</p>
-        <h2>Fonti e crediti</h2>
+        <p className="occhiello rosso">{t.appendice}</p>
+        <h2>{t.fontiCrediti}</h2>
         <p className="piccolo">{g.consultate}</p>
         <ol className="elenco-fonti">
           {g.fonti.map((f) => (<li key={f.id}>{f.titolo} · <span className="url">{f.url.replace(/^https?:\/\/(www\.)?/, '')}</span></li>))}
         </ol>
-        <h3>Cosa non sono riuscito a verificare</h3>
+        <h3>{t.nonVerificato}</h3>
         <ul className="puntini piccolo">
           {g.nonVerificato.map((n) => (<li key={n}>{n}</li>))}
         </ul>
-        <h3>Foto</h3>
+        <h3>{t.fotoTitolo}</h3>
         <p className="piccolo">
-          {creditoCopertina ? `Copertina: ${creditoCopertina.autore}, ${creditoCopertina.licenza}. ` : ''}
+          {creditoCopertina ? t.copertina(creditoCopertina.autore, creditoCopertina.licenza) : ''}
           {meta?.giorni.map((gm, i) => {
-            const c = crediti[gm.titoloGiorno]
+            const c = creditoDi(i)
             const n = gm.titoloGiorno.match(/(?:Giorno|Day|D[ií]a)\s+(\d+)/i)?.[1] ?? String(i + 1)
-            return c ? `Giorno ${n}: ${c.autore}, ${c.licenza}. ` : ''
+            return c ? t.fotoGiorno(n, c.autore, c.licenza) : ''
           })}
         </p>
         <p className="piccolo colophon">
-          {siteConfig.brandName} · {siteConfig.url.replace(/^https?:\/\//, '')}/viaggi/{g.tripSlug} · Guida per uso personale. I contatti di terzi sono riportati a titolo informativo: nessun accordo commerciale con i posti citati.
+          {siteConfig.brandName} · {urlSito(`/viaggi/${g.tripSlug}`).replace(/^https?:\/\//, '')} · {t.colophon}
         </p>
       </section>
       </>)}

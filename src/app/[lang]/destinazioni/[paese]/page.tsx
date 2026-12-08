@@ -467,7 +467,7 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
               <PracticalInfo
                 className="mt-10 sm:grid-cols-3"
                 items={[
-                  { label: t.quandoAndare, href: `/viaggi/${paese.tripPrincipaleSlug}#scheda-riassuntiva`, value: t.periodoStagionalita },
+                  { label: t.quandoAndare, href: `/viaggi/${paese.tripPrincipaleSlug}#in-breve`, value: t.periodoStagionalita },
                   { label: t.comeSpostarsi, href: `/viaggi/${paese.tripPrincipaleSlug}#scheda-riassuntiva`, value: t.trasportiPrincipali },
                   { label: t.budget, href: `/viaggi/${paese.tripPrincipaleSlug}#budget`, value: t.vociSpesa },
                   { label: t.documenti, href: `/viaggi/${paese.tripPrincipaleSlug}#itinerario-giorno-per-giorno`, value: t.passaportoVisto },

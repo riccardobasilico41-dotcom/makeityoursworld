@@ -1,45 +1,47 @@
 import { FileDown } from 'lucide-react'
-import guide from '@/content/guide-pdf.json'
+import { pdfGuida, pesoPdf, type PdfGuida } from '@/lib/guide-pdf'
 import { linguaCorrente } from '@/lib/i18n/server'
 import type { Lingua } from '@/lib/i18n/config'
 
-/**
- * Lingua dei PDF: tools/guida-pdf.cjs stampa sempre /it/guide/<slug>/stampa, quindi oggi
- * esistono solo in italiano. Nelle pagine en/es il pulsante lo dice, mai «tradotto».
- */
-const LINGUA_PDF: Lingua = 'it'
-
 const T = {
-  it: { scarica: 'Scarica la guida PDF', lingua: { it: 'PDF', en: 'PDF in inglese', es: 'PDF in spagnolo' } },
-  en: { scarica: 'Download the PDF guide', lingua: { it: 'PDF in Italian', en: 'PDF', es: 'PDF in Spanish' } },
-  es: { scarica: 'Descargar la guía en PDF', lingua: { it: 'PDF en italiano', en: 'PDF en inglés', es: 'PDF' } },
-} satisfies Record<Lingua, { scarica: string; lingua: Record<Lingua, string> }>
+  it: { scarica: 'Scarica la guida PDF', breve: 'Guida PDF', inLingua: { it: '', en: '(in inglese)', es: '(in spagnolo)' } },
+  en: { scarica: 'Download the PDF guide', breve: 'PDF guide', inLingua: { it: '(in Italian)', en: '', es: '(in Spanish)' } },
+  es: { scarica: 'Descargar la guía en PDF', breve: 'Guía en PDF', inLingua: { it: '(en italiano)', en: '(en inglés)', es: '' } },
+} satisfies Record<Lingua, { scarica: string; breve: string; inLingua: Record<Lingua, string> }>
+
+/** Testi del pulsante: etichetta, nota sulla lingua del file se è diversa da quella della pagina, peso. */
+export function testiPdf(pdf: PdfGuida, lingua: Lingua) {
+  const t = T[lingua]
+  const nota = pdf.lingua !== lingua ? t.inLingua[pdf.lingua] : ''
+  const peso = pesoPdf(pdf.byte, lingua)
+  return { scarica: t.scarica, breve: t.breve, nota, peso, completo: [t.scarica, nota, `PDF, ${peso}`].filter(Boolean).join(' ') }
+}
 
 /**
  * Pulsante per scaricare la guida PDF del viaggio (A5, da stampare o tenere sul telefono).
- * Compare solo se il viaggio è in src/content/guide-pdf.json (slug → byte), che
- * tools/guida-pdf.cjs aggiorna insieme a public/guide-pdf/<slug>.pdf (coerenza file ↔ elenco:
- * `node tools/controlla-guide-pdf.mjs`). Niente lettura del
- * disco qui: altrimenti Vercel copia tutti i PDF dentro le funzioni e la pubblicazione fallisce.
+ * Compare solo se il viaggio ha un PDF in uno dei registri di src/lib/guide-pdf.ts: nella lingua
+ * della pagina se c'è, altrimenti l'italiano, con la nota «(in italiano)».
+ * - `pieno` (predefinito): bottone rosso, in fondo alla pagina.
+ * - `riquadro`: bottone dentro «In breve», a tutta larghezza su mobile.
  */
-export async function ScaricaGuida({ slug }: { slug: string }) {
+export async function ScaricaGuida({ slug, variante = 'pieno' }: { slug: string; variante?: 'pieno' | 'riquadro' }) {
   const lingua = await linguaCorrente()
-  const byte = (guide as Record<string, number>)[slug]
-  if (!byte) return null
-  const t = T[lingua]
-  const mb = (byte / 1_000_000).toFixed(1)
+  const pdf = pdfGuida(slug, lingua)
+  if (!pdf) return null
+  const t = testiPdf(pdf, lingua)
   return (
     <a
-      href={`/guide-pdf/${slug}.pdf`}
+      href={pdf.href}
       download
       type="application/pdf"
-      hrefLang={LINGUA_PDF}
-      className="btn btn-primario"
+      hrefLang={pdf.lingua}
+      className={`btn btn-primario flex-wrap gap-y-0 ${variante === 'riquadro' ? 'w-full sm:w-auto' : ''}`}
     >
       <FileDown size={17} aria-hidden />
       {t.scarica}
-      <span className="text-xs font-normal text-cream">
-        {t.lingua[LINGUA_PDF]} · {lingua === 'en' ? mb : mb.replace('.', ',')} MB
+      <span className="whitespace-nowrap text-xs font-normal text-cream">
+        {t.nota ? `${t.nota} · ` : ''}
+        {t.peso}
       </span>
     </a>
   )

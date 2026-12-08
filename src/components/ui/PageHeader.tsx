@@ -53,6 +53,8 @@ export async function PageHeader({
   actions,
   media,
   pieno,
+  riquadro,
+  compatto,
 }: {
   crumbs?: Crumb[]
   eyebrow?: ReactNode
@@ -66,6 +68,13 @@ export async function PageHeader({
   media?: Media
   /** Foto a tutta larghezza con il testo sopra, in chiaro (pagine di Paesi e destinazioni). */
   pieno?: boolean
+  /** Blocco dopo l'introduzione e prima dei dati (l'«In breve» delle pagine viaggio). */
+  riquadro?: ReactNode
+  /**
+   * Testata alta quanto il suo testo, senza l'altezza minima a tutto schermo e il vuoto sopra il titolo:
+   * per le pagine con un `riquadro` che deve stare in vista senza scorrere su desktop.
+   */
+  compatto?: boolean
   /** Non più mostrato sotto la foto: i crediti sono raccolti in /crediti-fotografici. */
   credito?: Credito
   luogo?: string
@@ -78,7 +87,7 @@ export async function PageHeader({
         <span key={`${c.label}-${i}`} className="inline-flex items-center gap-1.5">
           {i > 0 && <span aria-hidden="true">/</span>}
           {c.href ? (
-            <Link href={c.href} className={`underline-offset-2 hover:underline ${chiaro ? 'hover:text-cream' : 'hover:text-rosso'}`}>
+            <Link href={c.href} className={`py-1 underline-offset-2 hover:underline ${chiaro ? 'hover:text-cream' : 'hover:text-rosso'}`}>
               {c.label}
             </Link>
           ) : (
@@ -107,6 +116,7 @@ export async function PageHeader({
         )}
       </h1>
       {lead && <div className={`mt-6 max-w-[52ch] text-lg leading-relaxed ${chiaro ? 'text-cream' : 'text-stone'}`}>{lead}</div>}
+      {riquadro && <div className="mt-8">{riquadro}</div>}
       {meta && <div className={`mt-8 border-t pt-6 ${chiaro ? 'border-cream/25 text-cream' : 'border-ink/15'}`}>{meta}</div>}
       {actions && <div className="mt-8 flex flex-wrap items-center gap-6">{actions}</div>}
     </div>
@@ -144,10 +154,10 @@ export async function PageHeader({
 
   // Testo su fondo chiaro con la foto accanto (viaggi, meraviglie, guide): briciole in alto, testo in basso.
   return (
-    <section className="grid border-b-2 border-ink lg:min-h-[min(46rem,calc(100dvh-4rem))] lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
-      <div className="flex flex-col px-6 pb-12 pt-8 sm:px-8 sm:pt-10 lg:px-12 lg:pb-14">
+    <section className={`grid border-b-2 border-ink lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] ${compatto ? '' : 'lg:min-h-[min(46rem,calc(100dvh-4rem))]'}`}>
+      <div className={`flex flex-col px-6 pb-12 pt-8 sm:px-8 sm:pt-10 lg:px-12 ${compatto ? 'lg:pb-10' : 'lg:pb-14'}`}>
         {briciole}
-        <div className={`lg:mt-auto ${briciole ? 'mt-8 lg:pt-12' : ''}`}>{corpo}</div>
+        <div className={`lg:mt-auto ${briciole ? (compatto ? 'mt-6 lg:pt-6' : 'mt-8 lg:pt-12') : ''}`}>{corpo}</div>
       </div>
       <figure className="relative m-0 flex flex-col">
         <div className="relative aspect-[4/3] w-full overflow-hidden bg-cream-dark lg:aspect-auto lg:flex-1">

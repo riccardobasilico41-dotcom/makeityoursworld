@@ -6,6 +6,7 @@ import type { ListaAttrezzatura } from '@/content/attrezzatura'
 import { linguaCorrente } from '@/lib/i18n/server'
 import { etichetta } from '@/lib/i18n/etichette'
 import type { Lingua } from '@/lib/i18n/config'
+import type { ReactNode } from 'react'
 
 const T = {
   it: {
@@ -155,6 +156,7 @@ export async function OrganizzaViaggio({
   asia,
   cina,
   lista,
+  guida,
 }: {
   /** Luoghi dove dormire e cosa prenotare, nell'ordine del viaggio. */
   tappe: string[]
@@ -162,6 +164,8 @@ export async function OrganizzaViaggio({
   asia: boolean
   cina: boolean
   lista?: ListaAttrezzatura
+  /** Pulsante della guida PDF del viaggio (ScaricaGuida), in fondo al blocco. */
+  guida?: ReactNode
 }) {
   const lingua = await linguaCorrente()
   const t = T[lingua]
@@ -210,6 +214,7 @@ export async function OrganizzaViaggio({
           </div>
         )}
       </dl>
+      {guida && <div className="mt-4">{guida}</div>}
       <AvvisoAffiliati link={tutti} lingua={lingua} className="mt-2 border-t border-ink/10 pt-3" />
     </section>
   )

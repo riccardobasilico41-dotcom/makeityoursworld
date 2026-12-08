@@ -60,6 +60,7 @@ const T = {
     pinEsperienza: (nome: string) => `Esperienza: ${nome}`,
     gruppo: (n: number, nomi: string) => `${n} luoghi vicini: ${nomi}. Avvicina la mappa`,
     tuttoPaese: 'Tutto il Paese',
+    tornaRotta: 'Torna alla rotta',
     tappa: 'Tappa del viaggio',
     fuoriPercorso: 'Altra destinazione',
     esperienza: 'Esperienza',
@@ -73,8 +74,8 @@ const T = {
     doveSiTrova: 'Dove si trova',
     tornaMappa: 'Torna a tutta la mappa',
     sullaMappa: (nome: string) => `${nome} sulla mappa`,
-    tocca: 'La linea tratteggiata segue le tappe del viaggio, nell’ordine. Tocca un punto per avvicinarti e aprire la scheda; i cerchi scuri con un numero raccolgono luoghi vicini.',
-    toccaSenzaLinea: 'Tocca un punto per avvicinarti e aprire la scheda; i cerchi scuri con un numero raccolgono luoghi vicini.',
+    tocca: 'La linea tratteggiata segue le tappe del viaggio, nell’ordine. Tocca un punto per avvicinarti e aprire la scheda; i cerchi scuri con «+3» raccolgono luoghi vicini.',
+    toccaSenzaLinea: 'Tocca un punto per avvicinarti e aprire la scheda; i cerchi scuri con «+3» raccolgono luoghi vicini.',
     altri: (n: number) => (n === 1 ? 'E un altro punto sulla mappa.' : `E altri ${n} punti sulla mappa.`),
     kmScala: 'km',
   },
@@ -89,6 +90,7 @@ const T = {
     pinEsperienza: (nome: string) => `Experience: ${nome}`,
     gruppo: (n: number, nomi: string) => `${n} places close together: ${nomi}. Zoom in`,
     tuttoPaese: 'Whole country',
+    tornaRotta: 'Back to the route',
     tappa: 'Trip stop',
     fuoriPercorso: 'Other destination',
     esperienza: 'Experience',
@@ -102,8 +104,8 @@ const T = {
     doveSiTrova: 'Where it is',
     tornaMappa: 'Back to the full map',
     sullaMappa: (nome: string) => `${nome} on the map`,
-    tocca: 'The dashed line follows the trip stops in order. Tap a point to zoom in and open its page; dark circles with a number gather places close together.',
-    toccaSenzaLinea: 'Tap a point to zoom in and open its page; dark circles with a number gather places close together.',
+    tocca: 'The dashed line follows the trip stops in order. Tap a point to zoom in and open its page; dark circles marked “+3” gather places close together.',
+    toccaSenzaLinea: 'Tap a point to zoom in and open its page; dark circles marked “+3” gather places close together.',
     altri: (n: number) => (n === 1 ? 'And one more point on the map.' : `And ${n} more points on the map.`),
     kmScala: 'km',
   },
@@ -118,6 +120,7 @@ const T = {
     pinEsperienza: (nome: string) => `Experiencia: ${nome}`,
     gruppo: (n: number, nomi: string) => `${n} lugares cercanos: ${nomi}. Acercar el mapa`,
     tuttoPaese: 'Todo el país',
+    tornaRotta: 'Volver a la ruta',
     tappa: 'Etapa del viaje',
     fuoriPercorso: 'Otro destino',
     esperienza: 'Experiencia',
@@ -131,8 +134,8 @@ const T = {
     doveSiTrova: 'Dónde está',
     tornaMappa: 'Volver a todo el mapa',
     sullaMappa: (nome: string) => `${nome} en el mapa`,
-    tocca: 'La línea discontinua sigue las etapas del viaje, en orden. Toca un punto para acercarte y abrir su ficha; los círculos oscuros con un número reúnen lugares cercanos.',
-    toccaSenzaLinea: 'Toca un punto para acercarte y abrir su ficha; los círculos oscuros con un número reúnen lugares cercanos.',
+    tocca: 'La línea discontinua sigue las etapas del viaje, en orden. Toca un punto para acercarte y abrir su ficha; los círculos oscuros con «+3» reúnen lugares cercanos.',
+    toccaSenzaLinea: 'Toca un punto para acercarte y abrir su ficha; los círculos oscuros con «+3» reúnen lugares cercanos.',
     altri: (n: number) => (n === 1 ? 'Y un punto más en el mapa.' : `Y ${n} puntos más en el mapa.`),
     kmScala: 'km',
   },
@@ -193,6 +196,7 @@ export function MappaAtlante({
   proiezione,
   filtri = true,
   elenco: conElenco = true,
+  inquadraRotta = false,
 }: {
   nomePaese: string
   mappa: DatiMappa
@@ -210,6 +214,12 @@ export function MappaAtlante({
   filtri?: boolean
   /** `false` toglie l'elenco dei luoghi nel pannello (la pagina viaggio ha già l'elenco delle tappe con i link) */
   elenco?: boolean
+  /**
+   * Parte inquadrata sull'area delle tappe invece che su tutto il Paese (pagina viaggio, «La rotta»).
+   * Il riquadro ha lo stesso rapporto della mappa, quindi l'altezza riservata non cambia (niente CLS);
+   * il pulsante «Tutto il Paese» allarga alla mappa intera e «torna» riporta qui.
+   */
+  inquadraRotta?: boolean
 }) {
   const lingua = useLingua()
   const t = T[lingua]
@@ -220,7 +230,24 @@ export function MappaAtlante({
   const geo = useGeometriaMappa(geometria, boxRef)
   const mappa = useMemo(() => (geo ? { ...mappaBase, path: geo.path } : mappaBase), [geo, mappaBase])
   const atlante = useMemo(() => (geo ? conContorni(atlanteBase, geo) : atlanteBase), [geo, atlanteBase])
-  const vbRef = useRef<VB>([0, 0, mappa.w, mappa.h])
+  // vista di partenza: tutta la mappa, oppure l'area della rotta (tappe e percorso) con un margine
+  const vistaIniziale = useMemo<VB>(() => {
+    const pts = [...tappe, ...sequenza]
+    if (!inquadraRotta || pts.length < 2) return [0, 0, mappa.w, mappa.h]
+    const xs = pts.map((q) => q.x), ys = pts.map((q) => q.y)
+    const rapp = mappa.h / mappa.w
+    // margine largo (×1,5) per etichette e anelli dei gruppi; mai sotto un quinto della mappa
+    let w = Math.max(mappa.w / 5, (Math.max(...xs) - Math.min(...xs)) * 1.5, ((Math.max(...ys) - Math.min(...ys)) * 1.5) / rapp)
+    if (w >= mappa.w * 0.8) return [0, 0, mappa.w, mappa.h]
+    const h = w * rapp
+    const cx = (Math.max(...xs) + Math.min(...xs)) / 2, cy = (Math.max(...ys) + Math.min(...ys)) / 2
+    const x = Math.min(Math.max(cx - w / 2, 0), mappa.w - w)
+    const y = Math.min(Math.max(cy - h / 2, 0), mappa.h - h)
+    w = Math.min(w, mappa.w)
+    return [x, y, w, w * rapp]
+  }, [inquadraRotta, tappe, sequenza, mappa.w, mappa.h])
+  const inquadrata = vistaIniziale[2] < mappa.w
+  const vbRef = useRef<VB>(vistaIniziale)
   const rafRef = useRef(0)
   const [filtro, setFiltro] = useState<Filtro>('tutto')
   const [selId, setSelId] = useState<string | null>(null)
@@ -456,8 +483,15 @@ export function MappaAtlante({
     [applica, kDi],
   )
 
+  /** Torna alla vista di partenza (il Paese intero, o l'area della rotta se `inquadraRotta`). */
   const tutto = useCallback(() => {
     setZoomato(false)
+    animaA(vistaIniziale)
+  }, [animaA, vistaIniziale])
+
+  /** Con la rotta inquadrata: allarga a tutto il Paese. */
+  const paeseIntero = useCallback(() => {
+    setZoomato(true)
     animaA([0, 0, mappa.w, mappa.h])
   }, [animaA, mappa.w, mappa.h])
 
@@ -471,7 +505,7 @@ export function MappaAtlante({
       const cx = (Math.max(...xs) + Math.min(...xs)) / 2, cy = (Math.max(...ys) + Math.min(...ys)) / 2
       const x = Math.min(Math.max(cx - w / 2, 0), mappa.w - w)
       const y = Math.min(Math.max(cy - h / 2, 0), mappa.h - h)
-      setZoomato(w < mappa.w)
+      setZoomato(true)
       animaA([x, y, w, h])
     },
     [animaA, mappa.w, mappa.h],
@@ -673,7 +707,7 @@ export function MappaAtlante({
           >
             <svg
               ref={svgRef}
-              viewBox={mappa.viewBox}
+              viewBox={inquadrata ? vistaIniziale.map((n) => n.toFixed(2)).join(' ') : mappa.viewBox}
               className="block h-auto max-h-[78vh] w-full"
               role="group"
               aria-label={t.mappaDi(nomePaese)}
@@ -946,12 +980,13 @@ export function MappaAtlante({
                       <circle cx={1.8} cy={1.8} r={12.5} fill="var(--color-rosso)" />
                       <circle r={12.5} fill="var(--color-ink)" stroke="var(--color-cream)" strokeWidth={1.8} className="group-focus-visible:stroke-rosso group-focus-visible:stroke-[4px]" />
                       <circle r={16} fill="none" stroke="var(--color-ink)" strokeWidth={1} strokeDasharray="2 2.4" />
-                      <text y={4.2} textAnchor="middle" className="pointer-events-none fill-cream font-sans text-[12px] font-bold tabular-nums">
-                        {membri.length}
+                      {/* «+3» e non «3»: un numero nudo si confondeva con i numeri d'ordine delle tappe */}
+                      <text y={4} textAnchor="middle" className="pointer-events-none fill-cream font-sans text-[11px] font-bold tabular-nums">
+                        +{membri.length}
                       </text>
                     </g>
                     <text data-etichetta="" x={DX} y={4} className="pointer-events-none fill-ink font-display text-[10.5px] font-semibold uppercase tracking-[0.12em]" style={stileEtichetta}>
-                      {capo ? `${capo.nome} +${membri.length - 1}` : ''}
+                      {capo ? capo.nome : ''}
                     </text>
                   </g>
                 )
@@ -985,13 +1020,13 @@ export function MappaAtlante({
             </div>
 
             <div className="absolute right-2 top-2 flex gap-2">
-              {zoomato && (
+              {(zoomato || inquadrata) && (
                 <button
                   type="button"
-                  onClick={tutto}
+                  onClick={zoomato ? tutto : paeseIntero}
                   className="min-h-11 rounded-none border-2 border-ink bg-cream px-3 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-ink hover:text-cream"
                 >
-                  {t.tuttoPaese}
+                  {zoomato && inquadrata ? t.tornaRotta : t.tuttoPaese}
                 </button>
               )}
             </div>
@@ -1046,8 +1081,8 @@ export function MappaAtlante({
               </li>
             )}
             <li className="inline-flex items-center gap-1.5">
-              <span className="inline-flex size-4 items-center justify-center rounded-full bg-ink text-[9px] font-bold text-cream shadow-[1px_1px_0_var(--color-rosso)]" aria-hidden>
-                3
+              <span className="inline-flex size-5 items-center justify-center rounded-full bg-ink text-[9px] font-bold text-cream shadow-[1px_1px_0_var(--color-rosso)]" aria-hidden>
+                +3
               </span>
               {t.luoghiVicini}
             </li>
@@ -1108,15 +1143,17 @@ export function MappaAtlante({
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-rosso">{t.sullaMappa(nomePaese)}</p>
               <p className="mt-3 text-base leading-relaxed text-stone">{percorso ? t.tocca : t.toccaSenzaLinea}</p>
               {conElenco && (<>
-              <ul className="mt-6 divide-y divide-alpine/10 border-y border-alpine/10">
+              {/* rotta di un viaggio (senza filtri): l'elenco qui solo su desktop, nella colonna accanto alla mappa;
+                  su mobile la pagina ha già le tappe in ordine sotto la mappa */}
+              <ul className={`mt-6 divide-y divide-alpine/10 border-y border-alpine/10 ${filtri ? '' : 'hidden lg:block'}`}>
                 {elenco
                   .filter((p) => visibile(p))
-                  .slice(0, 12)
+                  .slice(0, filtri ? 12 : undefined)
                   .map((p) => {
                     const n = nTappa.get(p.id)
                     return (
                       <li key={p.id}>
-                        <button type="button" onClick={() => scegli(p)} className="flex w-full items-center gap-3 py-2.5 text-left text-sm font-medium text-ink hover:text-rosso">
+                        <button type="button" onClick={() => scegli(p)} className="flex min-h-11 w-full items-center gap-3 py-2.5 text-left text-sm font-medium text-ink hover:text-rosso">
                           {n ? (
                             <span aria-hidden className="inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-rosso text-[10px] font-bold tabular-nums text-cream shadow-[1px_1px_0_var(--color-ink)]">
                               {n}
@@ -1132,7 +1169,7 @@ export function MappaAtlante({
                     )
                   })}
               </ul>
-              {punti.filter((p) => visibile(p)).length > 12 && <p className="mt-2 text-xs text-stone/85">{t.altri(punti.filter((p) => visibile(p)).length - 12)}</p>}
+              {filtri && punti.filter((p) => visibile(p)).length > 12 && <p className="mt-2 text-xs text-stone/85">{t.altri(punti.filter((p) => visibile(p)).length - 12)}</p>}
               </>)}
             </div>
           )}
