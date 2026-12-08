@@ -6,9 +6,9 @@ import { numeriSpagnolo } from './messico-beach-life'
  *
  * PDF guide «Costa Rica in two weeks». The story comes from
  * src/content/viaggi/12-costa-rica-itinerario.md (Rick's diary, days 1-13,
- * author's notes of 5/11/2026) and from src/content/viaggi-dati/costa-rica-360.ts.
+ * author's notes of 5 Nov 2026) and from src/content/viaggi-dati/costa-rica-360.ts.
  * Trip of November 2024 (roughly 16 to 28). Confirmed by the author on
- * 3/12/2026: rafting on the Pacuaré («beautiful»), kayaking at dawn in Tortuguero
+ * 3 Dec 2026: rafting on the Pacuaré («beautiful»), kayaking at dawn in Tortuguero
  * («beautiful»), Corcovado starting from Bahía Drake (Day 11); turtles and
  * whales not seen, because out of season. The birdwatching stays impersonal.
  * The phone numbers of guides and suppliers in the diary are not included.
@@ -19,8 +19,8 @@ import { numeriSpagnolo } from './messico-beach-life'
  * friends went to Panama, some overland and one by air.
  *
  * Main source for entry, health, safety and embassy: Viaggiare
- * Sicuri, Costa Rica country page (general revision 22/9/2026, in force on
- * 2/12/2026). Distances and times: OSRM on OpenStreetMap. Coordinates: OpenStreetMap,
+ * Sicuri, Costa Rica country page (general revision 22 Sep 2026, in force on
+ * 2 Dec 2026). Distances and times: OSRM on OpenStreetMap. Coordinates: OpenStreetMap,
  * already collected in the site's pages (src/content/destinazioni/costa-rica.ts).
  */
 
@@ -29,17 +29,17 @@ import { numeriSpagnolo } from './messico-beach-life'
 /* ------------------------------------------------------------------ */
 
 export const fontiCostaRica: FonteGuida[] = [
-  { id: 'vs-cri', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Costa Rica country page (revised 22/9/2026)', url: 'https://www.viaggiaresicuri.it/find-country/country/CRI' },
+  { id: 'vs-cri', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Costa Rica country page (revised 22 Sep 2026)', url: 'https://www.viaggiaresicuri.it/find-country/country/CRI' },
   { id: 'dsnm', titolo: 'Farnesina, Dove Siamo nel Mondo', url: 'https://www.dovesiamonelmondo.it/' },
   { id: 'sinac', titolo: 'SINAC, online sale of national park tickets', url: 'https://serviciosenlinea.sinac.go.cr/' },
   { id: 'ict-parchi', titolo: 'Visit Costa Rica (ICT), national park hours and fees', url: 'https://visitcostarica.com/blog/find-out-about-admission-feesand-hours-operation-costa-ricas-national-parks' },
   { id: 'ict-ma', titolo: 'Visit Costa Rica (ICT), Parque Nacional Manuel Antonio', url: 'https://www.visitcostarica.com/llms/attractions/manuel-antonio-national-park.md' },
-  { id: 'bcr-uscita', titolo: 'Delfino.cr, land exit tax at BCR (3/2025)', url: 'https://delfino.cr/2025/03/en-el-bcr-se-paga-el-impuesto-de-salida-terrestre-para-personas-y-se-gestiona-la-tarjeta-digital-de-circulacion-de-salida-de-vehiculos' },
-  { id: 'tico-uscita', titolo: 'Tico Times, exit tax at land borders (10/8/2026)', url: 'https://ticotimes.net/2026/08/10/costa-rica-land-border-exit-tax' },
+  { id: 'bcr-uscita', titolo: 'Delfino.cr, land exit tax at BCR (Mar 2025)', url: 'https://delfino.cr/2025/03/en-el-bcr-se-paga-el-impuesto-de-salida-terrestre-para-personas-y-se-gestiona-la-tarjeta-digital-de-circulacion-de-salida-de-vehiculos' },
+  { id: 'tico-uscita', titolo: 'Tico Times, exit tax at land borders (10 Aug 2026)', url: 'https://ticotimes.net/2026/08/10/costa-rica-land-border-exit-tax' },
   { id: 'govuk-cr', titolo: 'GOV.UK, Costa Rica: medical facilities', url: 'https://www.gov.uk/government/publications/list-of-medical-facilities-in-costa-rica/costa-rica-list-of-medical-facilities' },
   { id: 'ccss', titolo: 'CCSS, public hospitals of Costa Rica', url: 'https://www.ccss.sa.cr/hospitales' },
-  { id: 'cambio-usd', titolo: 'Frankfurter (ECB data), EUR/USD on 2/12/2026', url: 'https://api.frankfurter.dev/v1/2026-12-02?from=EUR&to=USD' },
-  { id: 'cambio-crc', titolo: 'ValutaFX, USD/CRC exchange rate (1/12/2026)', url: 'https://www.valutafx.com/history/usd-crc-2026-12-01' },
+  { id: 'cambio-usd', titolo: 'Frankfurter (ECB data), EUR/USD on 2 Dec 2026', url: 'https://api.frankfurter.dev/v1/2026-12-02?from=EUR&to=USD' },
+  { id: 'cambio-crc', titolo: 'ValutaFX, USD/CRC exchange rate (1 Dec 2026)', url: 'https://www.valutafx.com/history/usd-crc-2026-12-01' },
   { id: 'osm', titolo: 'OpenStreetMap (coordinates)', url: 'https://www.openstreetmap.org' },
   { id: 'osrm', titolo: 'OSRM on OpenStreetMap data (distances and times, free-flowing traffic)', url: 'https://router.project-osrm.org' },
   { id: 'balene-uvita', titolo: 'Rough Guides, whale watching in Uvita (humpback seasons)', url: 'https://www.roughguides.com/costa-rica/uvita-whale-watching/' },
@@ -47,7 +47,7 @@ export const fontiCostaRica: FonteGuida[] = [
 ]
 
 export const cambioCostaRica =
-  'Reference exchange rate: 1 € = 1.0856 USD (ECB, 2/12/2026) and 1 USD = 444 CRC (1/12/2026), so 1 € ≈ 482 colones. 10,000 CRC is about 21 €, 50 USD about 46 €.'
+  'Reference exchange rate: 1 € = 1.0856 USD (ECB, 2 Dec 2026) and 1 USD = 444 CRC (1 Dec 2026), so 1 € ≈ 482 colones. 10,000 CRC is about 21 €, 50 USD about 46 €.'
 
 export const ingressoCostaRica: RigaTabella[] = [
   { voce: 'Passport', valore: 'At least 90 days\' remaining validity from entry, in good condition: torn or stained documents, or ones with missing pages, are often refused. The diary suggests six months, to be on the safe side.', fonti: ['vs-cri'] },
@@ -507,7 +507,7 @@ export const guidaCostaRicaItinerario: Guida = {
         { voce: 'The final fork', valore: 'Option A: after Manuel Antonio, instead of going back to San José, carry on to Panama. From the Pacific the nearest crossing is Paso Canoas; the Caribbean one, Sixaola-Guabito, suits those finishing the loop on the Caribbean coast, because from Uvita to Puerto Viejo it is a long day on the road via San José. Option B: back to San José for the flight, as on days 12-13; from San José there are also flights to Panama City. I went back to San José; my friends went to Panama, some overland and one by air.' },
         { voce: 'Panama via Paso Canoas', valore: 'From Uvita about two hours by car along the Costanera and the Pan-American Highway; Costa Rican rental cars usually cannot cross the border. Land exit tax of 8 $ here too, then about an hour by bus to David, from where you go on to Boquete or fly to Panama City. In 2026 truckers\' blockades closed the crossing for days: check the news before you set off.' },
         { voce: 'Panama via Sixaola', valore: 'From the Cahuita coast take the bus to Sixaola (an hour to an hour and a half), pay the 8 $ land exit tax (online on the Banco de Costa Rica website or at the BCR kiosks at the border) and walk across the 2021 binational bridge. In Guabito you enter Panama, then bus or shared taxi to Almirante and water taxi to Bocas Town (about half an hour). Leave early: the offices close in the afternoon.', fonti: ['bcr-uscita', 'tico-uscita'] },
-        { voce: 'Panama, what you need', valore: 'Passport with at least 90 days\' validity, a ticket out of the country; Panama is one hour ahead (UTC-5). They may ask for proof of funds. On 16/11/2026 the Panamanian Ministry of Health declared a national malaria alert: repellent and long sleeves.', fonti: ['vs-pan'] },
+        { voce: 'Panama, what you need', valore: 'Passport with at least 90 days\' validity, a ticket out of the country; Panama is one hour ahead (UTC-5). They may ask for proof of funds. On 16 Nov 2026 the Panamanian Ministry of Health declared a national malaria alert: repellent and long sleeves.', fonti: ['vs-pan'] },
         { voce: 'Corcovado with an extra night', valore: 'On Day 11 Corcovado is done as a day trip from Uvita, and it is a long one. With an extra night you sleep in Bahía Drake or Puerto Jiménez; from the La Leona sector you can also enter on foot.', fonti: ['sinac'] },
         { voce: 'Pacuaré', valore: 'A one-day rafting trip on one of the best-known rivers in the country, about 112 $, to be arranged a week ahead; long if you are a beginner. We did it: beautiful.' },
       ],
@@ -628,6 +628,6 @@ export const guidaCostaRicaItinerario: Guida = {
   fonti: [
     ...fontiCostaRica,
     { id: 'jrc', titolo: 'Jaguar Rescue Center, visits for agencies and tour operators', url: 'https://jaguarrescue.foundation/en-us/ForTravelAgencyandTourOperator' },
-    { id: 'vs-pan', titolo: 'Viaggiare Sicuri, Panama country page (updated 25/11/2026)', url: 'https://www.viaggiaresicuri.it/find-country/country/PAN' },
+    { id: 'vs-pan', titolo: 'Viaggiare Sicuri, Panama country page (updated 25 Nov 2026)', url: 'https://www.viaggiaresicuri.it/find-country/country/PAN' },
   ],
 }

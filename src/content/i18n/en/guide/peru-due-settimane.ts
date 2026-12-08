@@ -12,8 +12,8 @@ import { guidaPeru as pe } from './peru-itinerario'
  * Rainbow Mountain and Humantay, the Amazon, Laguna 69).
  *
  * The country sections (entry, Machu Picchu, Boleto, safety, emergencies, phrasebook) and the places
- * already checked come from the Peru guide (checked on 30-31/10/2026; the Viaggiare Sicuri page
- * was still the one of 01/10/2026 on 2/12/2026). In addition, on 2/12/2026: official prices and
+ * already checked come from the Peru guide (checked on 30-31 Oct 2026; the Viaggiare Sicuri page
+ * was still the one of 1 Oct 2026 on 2 Dec 2026). In addition, on 2 Dec 2026: official prices and
  * opening hours of Santa Catalina, timetables and fares of the Airport Express Lima, exchange rate of the day.
  *
  * Road: OSRM on OpenStreetMap, free-flowing traffic. Flights, train and boat: straight line.
@@ -389,7 +389,7 @@ export const guidaPeruDueSettimane: Guida = {
     { id: 'santacatalina-prezzi', titolo: 'Santa Catalina Monastery, opening hours and prices', url: 'https://santacatalina.org.pe/horarios-y-precios' },
     { id: 'aelima', titolo: 'Airport Express Lima, official website', url: 'https://www.airportexpresslima.com/' },
     { id: 'aelima-orari', titolo: 'Airport Express Lima, timetables', url: 'https://www.airportexpresslima.com/timetables/' },
-    { id: 'bce-usd', titolo: 'European Central Bank, EUR/USD exchange rate of 2/12/2026 (1.0856)', url: 'https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A' },
-    { id: 'fx-usd-pen', titolo: 'Currency API (fawazahmed0), USD/PEN exchange rate of 2/12/2026', url: 'https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-02/v1/currencies/usd.json' },
+    { id: 'bce-usd', titolo: 'European Central Bank, EUR/USD exchange rate of 2 Dec 2026 (1.0856)', url: 'https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A' },
+    { id: 'fx-usd-pen', titolo: 'Currency API (fawazahmed0), USD/PEN exchange rate of 2 Dec 2026', url: 'https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-02/v1/currencies/usd.json' },
   ],
 }

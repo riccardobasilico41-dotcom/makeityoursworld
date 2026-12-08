@@ -5,10 +5,10 @@ import type { Guida } from '@/content/guide/types'
  *
  * PDF guide «Classic China». The story comes from src/content/viaggi/16-cina-classica.md
  * (15 days with friends, independently, high-speed trains).
- * Entry, emergencies, embassy and consulates, health: Viaggiare Sicuri (updated 08/10/2026).
- * Forbidden City: official Palace Museum website (consulted on 2/11/2026).
- * Simatai and Gubei Water Town (evening visit): TravelChinaGuide, updated 30/11/2026; the official site wtown.com
- * does not publish prices and opening hours in a readable form (consulted on 3/12/2026).
+ * Entry, emergencies, embassy and consulates, health: Viaggiare Sicuri (updated 8 Oct 2026).
+ * Forbidden City: official Palace Museum website (consulted on 2 Nov 2026).
+ * Simatai and Gubei Water Town (evening visit): TravelChinaGuide, updated 30 Nov 2026; the official site wtown.com
+ * does not publish prices and opening hours in a readable form (consulted on 3 Dec 2026).
  * Tickets and opening hours of the other sites have not been checked: the guide points to the official websites.
  *
  * Road distances: OSRM on OpenStreetMap. Trains, flights and ferries: straight-line distance,
@@ -605,10 +605,10 @@ export const guidaCinaClassica: Guida = {
     'Up-to-date euro-yuan exchange rate',
   ],
   fonti: [
-    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), China country page (updated 08/10/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/CHN.json' },
+    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), China country page (updated 8 Oct 2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/CHN.json' },
     { id: 'dpm', titolo: 'Palace Museum, visitor information', url: 'https://intl.dpm.org.cn/visit.html?l=en' },
     { id: 'prese-cn', titolo: 'WorldStandards, power sockets in China', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/china/' },
-    { id: 'tcg-simatai', titolo: 'TravelChinaGuide, Simatai at night: tickets and opening hours (updated 30/11/2026)', url: 'https://www.travelchinaguide.com/simatai-great-wall-at-night.htm' },
+    { id: 'tcg-simatai', titolo: 'TravelChinaGuide, Simatai at night: tickets and opening hours (updated 30 Nov 2026)', url: 'https://www.travelchinaguide.com/simatai-great-wall-at-night.htm' },
     { id: 'wtown', titolo: 'Gubei Water Town, official website', url: 'https://www.wtown.com/' },
     { id: 'osm', titolo: 'OpenStreetMap (coordinates)', url: 'https://www.openstreetmap.org' },
     { id: 'osrm', titolo: 'OSRM on OpenStreetMap data (distances and times, free-flowing traffic)', url: 'https://router.project-osrm.org' },

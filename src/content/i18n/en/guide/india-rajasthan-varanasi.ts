@@ -16,9 +16,9 @@ import type { ContattoGuida, FonteGuida, FraseGuida, Guida, RigaTabella, Sezione
  * The country parts (entry, e-Visa, money, health, IRCTC trains, safety,
  * temple etiquette, embassy, Hindi phrasebook) are exported below and
  * reused by the guide «India: Rajasthan in 10 days».
- * Main source: Viaggiare Sicuri, India country page (updated 25/6/2026, in force on
- * 2/12/2026); e-Visa fees from the official price list; entry fees from official
- * websites and the local press, checked on 2/12/2026.
+ * Main source: Viaggiare Sicuri, India country page (updated 25 Jun 2026, in force on
+ * 2 Dec 2026); e-Visa fees from the official price list; entry fees from official
+ * websites and the local press, checked on 2 Dec 2026.
  * Road distances: OSRM on OpenStreetMap data; realistic times from the trip
  * (free-flowing OSRM badly underestimates in India). Trains and flights: straight-line
  * distance. Coordinates: OpenStreetMap (Nominatim) and the destination page.
@@ -29,19 +29,19 @@ import type { ContattoGuida, FonteGuida, FraseGuida, Guida, RigaTabella, Sezione
 /* ------------------------------------------------------------------ */
 
 export const fontiIndia: FonteGuida[] = [
-  { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), India country page (updated 25/6/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/IND.json' },
+  { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), India country page (updated 25 Jun 2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/IND.json' },
   { id: 'dsnm', titolo: 'Farnesina (Italian Foreign Ministry), Dove Siamo nel Mondo', url: 'https://www.dovesiamonelmondo.it/' },
   { id: 'evisa', titolo: 'Government of India, official e-Visa portal', url: 'https://indianvisaonline.gov.in/evisa/tvoa.html' },
   { id: 'evisa-tariffe', titolo: 'Government of India, e-Tourist Visa fees by country (in USD)', url: 'https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf' },
   { id: 'earrival', titolo: 'Government of India, e-Arrival Card', url: 'https://indianvisaonline.gov.in/earrival/' },
-  { id: 'cambio', titolo: 'Frankfurter (ECB data), EUR/INR on 2/12/2026', url: 'https://api.frankfurter.dev/v1/2026-12-02?from=EUR&to=INR,USD' },
+  { id: 'cambio', titolo: 'Frankfurter (ECB data), EUR/INR on 2 Dec 2026', url: 'https://api.frankfurter.dev/v1/2026-12-02?from=EUR&to=INR,USD' },
   { id: 'cdc', titolo: 'CDC, travelers\' health: India', url: 'https://wwwnc.cdc.gov/travel/destinations/traveler/none/india' },
   { id: 'irctc', titolo: 'IRCTC, Indian train bookings', url: 'https://www.irctc.co.in/' },
   { id: 'ntes', titolo: 'Indian Railways, NTES (real-time timetables and delays)', url: 'https://enquiry.indianrail.gov.in/ntes/' },
-  { id: 'seat61', titolo: 'The Man in Seat 61, trains in India (updated 15/10/2026)', url: 'https://www.seat61.com/India.htm' },
+  { id: 'seat61', titolo: 'The Man in Seat 61, trains in India (updated 15 Oct 2026)', url: 'https://www.seat61.com/India.htm' },
   { id: 'taj', titolo: 'Taj Mahal, official website (hours, fees, prohibited items, Agra monuments)', url: 'https://www.tajmahal.gov.in/' },
   { id: 'asi-delhi', titolo: 'Delhi Tourism, Humayun\'s Tomb (ASI fees)', url: 'https://www.delhitourism.gov.in/tourist_place/humayun_tomb.html' },
-  { id: 'raj-2026', titolo: 'Pink City Post, new fees for Rajasthan monuments from 1/1/2026', url: 'https://www.pinkcitypost.com/visiting-jaipurs-heritage-sites-to-cost-more-from-jan-1-what-tourists-should-know/' },
+  { id: 'raj-2026', titolo: 'Pink City Post, new fees for Rajasthan monuments from 1 Jan 2026', url: 'https://www.pinkcitypost.com/visiting-jaipurs-heritage-sites-to-cost-more-from-jan-1-what-tourists-should-know/' },
   { id: 'mehrangarh', titolo: 'Mehrangarh, visiting and hours', url: 'https://www.mehrangarh.org/visit/' },
   { id: 'mehrangarh-museo', titolo: 'Mehrangarh Museum, tickets and audio guide', url: 'https://www.mehrangarh.org/visit/mehrangarh-museum/' },
   { id: 'cp-udaipur', titolo: 'City Palace Museum Udaipur, plan your visit', url: 'https://www.citypalacemuseum.org/planyourvisit' },
@@ -52,7 +52,7 @@ export const fontiIndia: FonteGuida[] = [
 
 /** Exchange rate used in both guides. */
 export const cambioIndia =
-  'Reference exchange rate: 1 € = 100.95 INR and 1 € = 1.0856 USD (ECB, 2/12/2026). For 1,000 rupees count about 9.90 €; a 25 USD e-Visa is about 23 €.'
+  'Reference exchange rate: 1 € = 100.95 INR and 1 € = 1.0856 USD (ECB, 2 Dec 2026). For 1,000 rupees count about 9.90 €; a 25 USD e-Visa is about 23 €.'
 
 export const ingressoIndia: RigaTabella[] = [
   { voce: 'Passport', valore: 'At least six months\' remaining validity from the date of the e-Visa application, with two blank pages.', fonti: ['vs'] },
@@ -814,7 +814,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
     { id: 'metro', titolo: 'Delhi Metro Rail Corporation, Airport Express', url: 'https://www.delhimetrorail.com/' },
     { id: '12go', titolo: '12Go, trains in India', url: 'https://12go.asia/en/travel/india' },
     { id: 'kashi', titolo: 'Shri Kashi Vishwanath Temple Trust', url: 'https://shrikashivishwanath.org/' },
-    { id: 'ranth-tariffe', titolo: 'Patrika, Ranthambore safaris 10% more expensive from 1/4/2026 (14/7/2026)', url: 'https://www.patrika.com/en/sawai-madhopur-news/ranthambore-tiger-safari-gets-costlier-with-10-fee-hike-20465999' },
+    { id: 'ranth-tariffe', titolo: 'Patrika, Ranthambore safaris 10% more expensive from 1 Apr 2026 (14 Jul 2026)', url: 'https://www.patrika.com/en/sawai-madhopur-news/ranthambore-tiger-safari-gets-costlier-with-10-fee-hike-20465999' },
     { id: 'ranth-portale', titolo: 'Rajasthan Forest Department, safari booking (FMDSS)', url: 'https://fmdss.forest.rajasthan.gov.in/' },
     { id: 'cp-jaipur', titolo: 'City Palace Jaipur, visit', url: 'https://citypalace.org/visit' },
     { id: 'jamavar', titolo: 'The Leela Palace Jaipur, Jamavar restaurant', url: 'https://www.theleela.com/the-leela-palace-jaipur/restaurants/jamavar' },

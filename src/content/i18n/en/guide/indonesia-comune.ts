@@ -11,11 +11,11 @@ import type { Guida } from '@/content/guide/types'
  * the guides look them up with .find() and .filter().
  *
  * Check of 2 December 2026:
- * - Entry, emergencies, embassy, safety, volcanoes and health: Viaggiare Sicuri, Indonesia country page (updated 16/10/2026).
- * - Bali tax: lovebali.baliprov.go.id. Exchange rate: ECB, 2/12/2026.
+ * - Entry, emergencies, embassy, safety, volcanoes and health: Viaggiare Sicuri, Indonesia country page (updated 16 Oct 2026).
+ * - Bali tax: lovebali.baliprov.go.id. Exchange rate: ECB, 2 Dec 2026.
  * - Parks: official Ijen website (AyoKeTamanNasional), ANTARA news and local press for Bromo, Rinjani,
  *   Komodo and Kelimutu (closures for fires and earthquake in 2026). Monkey Forest: official website.
- * - Hospitals: UK government list (updated 9/7/2026) and BIMC website.
+ * - Hospitals: UK government list (updated 9 Jul 2026) and BIMC website.
  * Prices marked «from the trip» are the ones Rick noted down and could not find on an official source.
  */
 
@@ -248,32 +248,32 @@ export const indonesiaComune: Pick<Guida, 'primaDiPartire' | 'emergenze' | 'cont
     { it: '100,000', loc: 'seratus ribu' },
   ],
   fonti: [
-    { id: 'vs-id', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Indonesia country page (updated 16/10/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/IDN.json' },
+    { id: 'vs-id', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Indonesia country page (updated 16 Oct 2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/IDN.json' },
     { id: 'evisa', titolo: 'Directorate General of Immigration, e-Visa', url: 'https://evisa.imigrasi.go.id' },
     { id: 'allindonesia', titolo: 'All Indonesia, arrival declaration', url: 'https://allindonesia.imigrasi.go.id' },
     { id: 'lovebali', titolo: 'Province of Bali, levy for foreign tourists', url: 'https://lovebali.baliprov.go.id' },
-    { id: 'bce', titolo: 'European Central Bank, reference exchange rates (2/12/2026)', url: 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml' },
+    { id: 'bce', titolo: 'European Central Bank, reference exchange rates (2 Dec 2026)', url: 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml' },
     { id: 'magma', titolo: 'MAGMA Indonesia, volcano reports', url: 'https://magma.esdm.go.id/v1/gunung-api/laporan' },
     { id: 'injourney', titolo: 'InJourney Destination, Borobudur and Prambanan tickets', url: 'https://ticket.injourneydestination.id/en/' },
     { id: 'kraton', titolo: 'Keraton Ngayogyakarta, tourism', url: 'https://tourism.kratonjogja.id/' },
     { id: 'tnbts', titolo: 'Bromo Tengger Semeru National Park, news and registration', url: 'https://bromotenggersemeru.org' },
     { id: 'bromo-tariffa', titolo: 'JawaPos, Bromo at Lebaran 2026: foreigners\' fee 255,000 IDR', url: 'https://jawapos.com/travelling/2603230001/libur-lebaran-2026-kuota-wisata-gunung-bromo-ditambah-1000-orang-per-hari' },
-    { id: 'bromo-incendio', titolo: 'Koran Jakarta (ANTARA), Bromo reopens after the fire (18/9/2026)', url: 'https://koran-jakarta.com/2026-09-18/bromo-kembali-dibuka-wisatawan-bisa-liburan-lagi-pascakebakaran' },
+    { id: 'bromo-incendio', titolo: 'Koran Jakarta (ANTARA), Bromo reopens after the fire (18 Sep 2026)', url: 'https://koran-jakarta.com/2026-09-18/bromo-kembali-dibuka-wisatawan-bisa-liburan-lagi-pascakebakaran' },
     { id: 'ijen', titolo: 'AyoKeTamanNasional, Kawah Ijen Nature Tourism Park', url: 'https://ayoketamannasional.kehutanan.go.id/en/taman-wisata-alam/kawah-ijen' },
     { id: 'ijen-tariffa', titolo: 'TIMES Indonesia, Kawah Ijen tickets', url: 'https://timesindonesia.co.id/wisata/515713/ingin-melihat-blue-fire-di-kawah-ijenini-harga-tiket-terbarunya' },
     { id: 'monkeyforest', titolo: 'Sacred Monkey Forest Sanctuary, visit', url: 'https://www.monkeyforestubud.com/visit/' },
     { id: 'templi-bali', titolo: 'Hey Bali, new 2026 prices for Tanah Lot and Ulun Danu Beratan', url: 'https://heybali.info/news/balis-iconic-temples-will-cost-more-to-enter-in-2026-as-tanah-lot-and-ulun-danu-beratan-raise-ticket-prices/' },
     { id: 'rinjani-tariffa', titolo: 'ANTARA, new Rinjani fees from 3 November 2025', url: 'https://jatim.antaranews.com/berita/996617/indonesia-announces-new-climbing-fees-for-mount-rinjani' },
-    { id: 'rinjani-2026', titolo: 'ANTARA, Rinjani reopens on a limited basis (1/9/2026)', url: 'https://jatim.antaranews.com/berita/1094923/rinjani-reopens-climbing-activities-on-limited-basis' },
+    { id: 'rinjani-2026', titolo: 'ANTARA, Rinjani reopens on a limited basis (1 Sep 2026)', url: 'https://jatim.antaranews.com/berita/1094923/rinjani-reopens-climbing-activities-on-limited-basis' },
     { id: 'rinjani-chiusura', titolo: 'CNN Indonesia, all Rinjani trails closed until April 2026', url: 'https://www.cnnindonesia.com/gaya-hidup/20251221190557-269-1309289/semua-jalur-pendakian-rinjani-ditutup-hingga-april-2026' },
     { id: 'komodo', titolo: 'Komodo National Park, official website', url: 'https://www.komodonationalpark.org' },
-    { id: 'komodo-tariffa', titolo: 'detikBali, the Komodo Park ticket will go up again (12/11/2026)', url: 'https://www.detik.com/bali/wisata/d-8749979/harga-tiket-masuk-tn-komodo-bakal-naik-lagi' },
-    { id: 'komodo-quota', titolo: 'ANTARA, quota of 1,000 visitors a day at Komodo (14/4/2026)', url: 'https://www.antaranews.com/berita/5525623/btnk-tetapkan-kuota-1000-wisatawan-per-hari-di-tn-komodo' },
-    { id: 'kelimutu-2026', titolo: 'afu.id, Kelimutu reopens after the Flores earthquake (25/8/2026)', url: 'https://afu.id/nusantara/wisata-danau-kelimutu-kembali-dibuka-setelah-gempa-flores' },
+    { id: 'komodo-tariffa', titolo: 'detikBali, the Komodo Park ticket will go up again (12 Nov 2026)', url: 'https://www.detik.com/bali/wisata/d-8749979/harga-tiket-masuk-tn-komodo-bakal-naik-lagi' },
+    { id: 'komodo-quota', titolo: 'ANTARA, quota of 1,000 visitors a day at Komodo (14 Apr 2026)', url: 'https://www.antaranews.com/berita/5525623/btnk-tetapkan-kuota-1000-wisatawan-per-hari-di-tn-komodo' },
+    { id: 'kelimutu-2026', titolo: 'afu.id, Kelimutu reopens after the Flores earthquake (25 Aug 2026)', url: 'https://afu.id/nusantara/wisata-danau-kelimutu-kembali-dibuka-setelah-gempa-flores' },
     { id: 'kai', titolo: 'PT Kereta Api Indonesia', url: 'https://www.kai.id' },
     { id: 'ferizy', titolo: 'Ferizy, ASDP ferry ticketing', url: 'https://ferizy.com' },
     { id: 'wale', titolo: 'Wale Adventure, tours on Sulawesi', url: 'https://wale-adventure.com' },
-    { id: 'ukgov-med', titolo: 'GOV.UK, list of medical facilities in Indonesia (updated 9/7/2026)', url: 'https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia' },
+    { id: 'ukgov-med', titolo: 'GOV.UK, list of medical facilities in Indonesia (updated 9 Jul 2026)', url: 'https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia' },
     { id: 'bimc', titolo: 'BIMC Hospital, contacts', url: 'https://bimcbali.com/contact-us/' },
     { id: 'prese-id', titolo: 'WorldStandards, power sockets in Indonesia', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/indonesia/' },
     { id: 'osm', titolo: 'OpenStreetMap (coordinates)', url: 'https://www.openstreetmap.org' },
