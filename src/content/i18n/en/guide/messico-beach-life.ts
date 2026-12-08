@@ -41,7 +41,7 @@ export const ingressoMessico: RigaTabella[] = [
   { voce: 'E-gates', valore: 'At Mexico City and Cancún airports, Italians with an electronic passport travelling for tourism only can use the automatic gates, which grant 180 days automatically.', fonti: ['vs'] },
   { voce: 'Entry slip', valore: 'At passport control you get a slip or receipt with the days granted: check it straight away and keep it until you leave. If you lose the form and the fee is not included in your ticket, the stated fine is 500 pesos.', fonti: ['vs'] },
   { voce: 'Non-resident fee', valore: 'There is an entry fee for foreigners, usually already included in an air ticket bought in Italy (item «UK»). If it is missing, you pay it at the airport when you leave.', fonti: ['vs', 'inm'] },
-  { voce: 'Customs', valore: 'E-cigarettes and refill liquids are banned. Duty-free allowance of 500 USD in goods for those arriving by air; cash over 10,000 USD must be declared. Medicines in their original packaging, ideally with the prescription.', fonti: ['vs'] },
+  { voce: 'Customs', valore: 'E-cigarettes and refill liquids are banned. Duty-free allowance of $500 in goods for those arriving by air; cash over $10,000 must be declared. Medicines in their original packaging, ideally with the prescription.', fonti: ['vs'] },
   { voce: 'Dove Siamo nel Mondo', valore: 'For Italian travellers: register your trip on the Farnesina website or with the Viaggiare Sicuri app before you leave.', fonti: ['vs', 'dsnm'] },
   { voce: 'Insurance', valore: 'Public hospitals do not treat foreigners and private clinics are very expensive: a health policy covering medical expenses and repatriation is essential.', fonti: ['vs'] },
 ]
@@ -197,7 +197,7 @@ export const guidaMessicoBeachLife: Guida = {
       ],
       luoghi: [
         { nome: 'Cancún International Airport (CUN)', gps: [21.0407, -86.88176], nota: 'On the way out, in the corridor of sellers, those offering a «transfer» are often selling timeshares: keep walking. The airport exchange rate is poor, a bank ATM is better. Uber at the airport is opposed by the taxi drivers.', fonti: ['osm'] },
-        { nome: 'ADO airport-downtown bus', gps: [21.16433, -86.82664], biglietto: 'About 140 MXN per person (2026)', web: 'ado.com.mx', nota: 'Tickets at the ADO desk in arrivals, by card, or online. It also goes to Playa del Carmen and Tulum. The official fixed-fare taxi to downtown costs about 30-35 USD, more to the Zona Hotelera.', fonti: ['ado', 'poresto-bus', 'osm'] },
+        { nome: 'ADO airport-downtown bus', gps: [21.16433, -86.82664], biglietto: 'About 140 MXN per person (2026)', web: 'ado.com.mx', nota: 'Tickets at the ADO desk in arrivals, by card, or online. It also goes to Playa del Carmen and Tulum. The official fixed-fare taxi to downtown costs about $30-35, more to the Zona Hotelera.', fonti: ['ado', 'poresto-bus', 'osm'] },
         { nome: 'Parque de las Palapas', indirizzo: 'Downtown Cancún, a few blocks from the ADO terminal', nota: 'In the evening, stalls selling marquesitas, elotes and tacos; local families gather here.', fonti: [] },
         { nome: 'Playa Marlín', indirizzo: 'Zona Hotelera, Boulevard Kukulcán', gps: [21.10387, -86.76283], nota: 'Free public beach; sunbeds and umbrellas for a fee. In summer sargassum may arrive.', fonti: ['osm'] },
         { nome: 'Playa Gaviota Azul', indirizzo: 'Zona Hotelera, Boulevard Kukulcán', gps: [21.13232, -86.74637], nota: 'Nearby there is a very touristy souvenir market.', fonti: ['osm'] },
@@ -390,7 +390,7 @@ export const guidaMessicoBeachLife: Guida = {
         { nome: 'Chiquilá-Holbox ferry', orari: 'On my trip every 30 minutes from 6:30 to 20:30', biglietto: 'About 330 MXN each way for adults (2026, unofficial fare)', nota: 'Two companies, 9 Hermanos and Holbox Express. No booking: get to the harbour 30-45 minutes early, especially in high season.', fonti: ['tyuc-ferry', 'ruptura-ferry'] },
         { nome: '3 Islas tour (Isla Pasión, flamingos, mangroves)', gps: [21.50159, -87.38835], nota: 'Flamingos, mangroves and birds in the late morning; paid on the spot, price not recorded.', fonti: ['osm'] },
         { nome: 'Punta Mosquito', gps: [21.54307, -87.35312], nota: 'A sand spit east of the village, reached on foot through the shallows at low tide; at sunset flamingos and herons. Bioluminescence on moonless nights, from May to September and especially between June and August; kayak or walking tours organised in the village. Repellent and water shoes.', fonti: ['osm'] },
-        { nome: 'Whale shark', biglietto: 'Between 180 and 200 USD per person (3,000-4,000 MXN in the trip programme), sometimes plus the park wristband', nota: 'Season from about mid-May to mid-September, peak in July and August; in 2025 the CONANP permits expired on 17 September. Departure at 7-8, back in the early afternoon; in the water in turns of two or three with the guide, no touching and no flash. Licensed operators only.', fonti: ['ruptura-squalo', 'ruptura-conanp'] },
+        { nome: 'Whale shark', biglietto: 'Between $180 and $200 per person (3,000-4,000 MXN in the trip programme), sometimes plus the park wristband', nota: 'Season from about mid-May to mid-September, peak in July and August; in 2025 the CONANP permits expired on 17 September. Departure at 7-8, back in the early afternoon; in the water in turns of two or three with the guide, no touching and no flash. Licensed operators only.', fonti: ['ruptura-squalo', 'ruptura-conanp'] },
       ],
       mangiare: [],
       dormire: 'Naj Casa Holbox, two nights: a boutique hotel on Calle Hernán Cortés, in the village, with an outdoor pool, a few minutes\' walk from the beach and the ferry pier. Island alternatives mentioned in the trip: Villas Palmar Holbox and Tribu Hostel (budget), Villas HM Paraíso del Mar and Hotel Siesta Holbox (mid-range), Casa Las Tortugas (upmarket).',
@@ -409,7 +409,7 @@ export const guidaMessicoBeachLife: Guida = {
       ],
       luoghi: [
         { nome: 'Coco Bongo Beach Party', indirizzo: 'Public beach in front of Coco Bongo, Zona Hotelera', nota: 'Afternoon party on the beach; ask about entry conditions.', fonti: [] },
-        { nome: 'Coco Bongo Cancún', indirizzo: 'Boulevard Kukulcán km 9.5, Zona Hotelera', web: 'cocobongo.com', gps: [21.1329, -86.74721], biglietto: 'With open bar roughly from 90 USD up, depending on the night', nota: 'A show-cum-nightclub with acrobats and live music, until dawn. ID required, no flip-flops or swimwear. Book on the official website.', fonti: ['osm'] },
+        { nome: 'Coco Bongo Cancún', indirizzo: 'Boulevard Kukulcán km 9.5, Zona Hotelera', web: 'cocobongo.com', gps: [21.1329, -86.74721], biglietto: 'With open bar roughly from $90 up, depending on the night', nota: 'A show-cum-nightclub with acrobats and live music, until dawn. ID required, no flip-flops or swimwear. Book on the official website.', fonti: ['osm'] },
       ],
       mangiare: [],
       dormire: 'Cancún or the flight home (not recorded). The Zona Hotelera has the best beaches but higher prices; Downtown costs much less.',
@@ -429,14 +429,14 @@ export const guidaMessicoBeachLife: Guida = {
       titolo: 'Documents and entry',
       righe: [
         ...ingressoMessico,
-        { voce: 'Visitax', valore: 'A Quintana Roo tax (Cancún, Tulum, Holbox, Mahahual) for every foreign tourist, children included, to be paid online only at visitax.gob.mx before you leave. In 2026 it is 2.5 UMA, a little under 300 MXN; Viaggiare Sicuri still gives 20.99 USD. Checks are sporadic, but it must be paid. Watch out for fake sites asking for 30-40 USD.', fonti: ['vs', 'visitax', 'rmn-visitax'] },
+        { voce: 'Visitax', valore: 'A Quintana Roo tax (Cancún, Tulum, Holbox, Mahahual) for every foreign tourist, children included, to be paid online only at visitax.gob.mx before you leave. In 2026 it is 2.5 UMA, a little under 300 MXN; Viaggiare Sicuri still gives $20.99. Checks are sporadic, but it must be paid. Watch out for fake sites asking for $30-40.', fonti: ['vs', 'visitax', 'rmn-visitax'] },
       ],
     },
     {
       titolo: 'Arriving in Cancún',
       righe: [
         { voce: 'ADO bus', valore: 'From the ADO desk in arrivals to the downtown terminal in 30-40 minutes, about 140 MXN; services until late evening, also to Playa del Carmen and Tulum.', fonti: ['ado', 'poresto-bus'] },
-        { voce: 'Taxi', valore: 'Official fixed-fare taxis and vans, about 30-35 USD to Downtown, more to the Zona Hotelera. Do not take Uber at the airport for granted.' },
+        { voce: 'Taxi', valore: 'Official fixed-fare taxis and vans, about $30-35 to Downtown, more to the Zona Hotelera. Do not take Uber at the airport for granted.' },
         { voce: 'Cash', valore: 'The airport exchange rate is poor: withdraw from a bank ATM.' },
       ],
     },
@@ -539,8 +539,8 @@ export const guidaMessicoBeachLife: Guida = {
       { voce: 'Becal sombrero', costo: 'from about 800 MXN' },
       { voce: 'Telcel SIM', costo: 'about 150 MXN plus 200 of credit' },
       { voce: 'Ferry to Holbox', costo: 'about 330 MXN each way' },
-      { voce: 'Whale shark', costo: '180-200 USD', nota: '3,000-4,000 MXN' },
-      { voce: 'Coco Bongo', costo: 'from about 90 USD', nota: 'with open bar' },
+      { voce: 'Whale shark', costo: '$180-200', nota: '3,000-4,000 MXN' },
+      { voce: 'Coco Bongo', costo: 'from about $90', nota: 'with open bar' },
       { voce: '3 Islas, Bacalar, snorkelling, second temazcal', nota: 'paid on the spot, prices not recorded' },
       { voce: 'Hotels, 12 nights' },
       { voce: 'Meals, bars and tips', nota: 'tips 10-15%' },
