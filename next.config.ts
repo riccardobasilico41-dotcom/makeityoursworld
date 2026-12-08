@@ -1,17 +1,30 @@
 import type { NextConfig } from "next";
 import guidePdf from "./src/content/guide-pdf.json";
+import guidePdfEn from "./src/content/guide-pdf-en.json";
+import guidePdfEs from "./src/content/guide-pdf-es.json";
+import slugEn from "./src/content/i18n/en/slug.json";
+import slugEs from "./src/content/i18n/es/slug.json";
 import { siteConfig } from "./src/lib/site-config";
 import { VECCHI_SLUG_GUIDE_PDF } from "./src/lib/vecchi-slug";
 
 const nextConfig: NextConfig = {
-  // Le guide PDF (public/guide-pdf/<slug>.pdf, in italiano) ripetono il testo della pagina del viaggio:
-  // l'header Link rel="canonical" dice a Google che l'originale è la pagina HTML, così il PDF non le
-  // ruba la posizione né conta come contenuto duplicato. Resta scaricabile e linkato come prima.
+  // Le guide PDF ripetono il testo della pagina del viaggio: l'header Link rel="canonical" dice a Google
+  // che l'originale è la pagina HTML, così il PDF non le ruba la posizione né conta come contenuto
+  // duplicato. Resta scaricabile e linkato come prima. Ogni PDF punta alla pagina nella sua lingua:
+  // public/guide-pdf/<slug>.pdf (italiano) → /it/viaggi/<slug>; le traduzioni in public/guide-pdf/en|es/
+  // (registri guide-pdf-en|es.json, src/lib/guide-pdf.ts) → /trips/<slug inglese>, /es/viajes/<slug spagnolo>.
   async headers() {
-    return Object.keys(guidePdf).map((slug) => ({
-      source: `/guide-pdf/${slug}.pdf`,
-      headers: [{ key: "Link", value: `<${siteConfig.url}/it/viaggi/${slug}>; rel="canonical"` }],
-    }));
+    const canonico = (source: string, pagina: string) => ({
+      source,
+      headers: [{ key: "Link", value: `<${siteConfig.url}${pagina}>; rel="canonical"` }],
+    });
+    const viaggiEn: Record<string, string> = slugEn.viaggi;
+    const viaggiEs: Record<string, string> = slugEs.viaggi;
+    return [
+      ...Object.keys(guidePdf).map((slug) => canonico(`/guide-pdf/${slug}.pdf`, `/it/viaggi/${slug}`)),
+      ...Object.keys(guidePdfEn).map((slug) => canonico(`/guide-pdf/en/${slug}.pdf`, `/trips/${viaggiEn[slug] ?? slug}`)),
+      ...Object.keys(guidePdfEs).map((slug) => canonico(`/guide-pdf/es/${slug}.pdf`, `/es/viajes/${viaggiEs[slug] ?? slug}`)),
+    ];
   },
   // Guide PDF rinominate (public/guide-pdf/ è fuori dal proxy): 308 dal vecchio nome al nuovo.
   async redirects() {

@@ -97,7 +97,9 @@ export function MappaRottaDifferita({ slug, w, h }: { slug: string; w: number; h
         sogliaLuogo={dati.sogliaLuogo}
         proiezione={dati.proiezione}
         filtri={false}
-        elenco={false}
+        // da lg l'elenco delle tappe sta nella colonna accanto alla mappa; la vista parte sull'area della rotta
+        elenco
+        inquadraRotta
       />
     )
   return (

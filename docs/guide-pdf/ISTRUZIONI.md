@@ -13,7 +13,7 @@ La guida deve dare PIÙ del sito: per ogni giorno indirizzi, orari, prezzi e con
 3. **Mai inventare** telefoni, email, prezzi, orari, nomi di operatori: un dato non verificato non si scrive, oppure diventa «conviene controllare su <sito ufficiale>».
 4. Le parti di Paese (ingresso, emergenze, ambasciata, frasario, prese) si possono riusare fra viaggi dello stesso Paese, copiandole: ogni guida sta in piedi da sola.
 5. Registra la guida nel file del tuo lotto `src/content/guide/lotti/<lotto>.ts` (chiave = slug). Non toccare `index.ts` né gli altri lotti.
-6. PDF: `node tools/guida-pdf.cjs <slug> "<Nome breve>"` (es. «Roma in 4 giorni»): finisce nella cartella «Make It Yours - Guide PDF» sulla SanDisk e in `public/guide-pdf/<slug>.pdf`.
+6. PDF: `node tools/guida-pdf.cjs <slug> "<Nome breve>"` (es. «Roma in 4 giorni»): finisce nella cartella «Make It Yours - Guide PDF» sulla SanDisk e in `public/guide-pdf/<slug>.pdf`. Le versioni in inglese e spagnolo: `docs/guide-tradotte.md` (quarto argomento `en`/`es`).
 7. Controlla il PDF: pagine (`pdfinfo` o `pdftoppm`), provino di almeno 4 pagine (`pdftoppm -r 40 -png` in una cartella temporanea), niente pagine vuote, testo tagliato o mappa illeggibile.
 
 ## Stile

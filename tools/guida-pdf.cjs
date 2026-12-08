@@ -1,7 +1,11 @@
 /*
  * Genera il PDF A5 di una guida dalla pagina di stampa locale (/guide/<slug>/stampa).
  *
- *   node tools/guida-pdf.cjs <slug> "<Nome per il file>" [porta]
+ *   node tools/guida-pdf.cjs <slug> "<Nome per il file>" [porta] [lingua]
+ *
+ * lingua: it (predefinita), en o es. Per en/es la pagina di stampa usa la traduzione in
+ * src/content/i18n/<lingua>/guide/<slug>.ts: se manca, lo script si ferma invece di stampare
+ * un PDF italiano col nome inglese. Procedura delle traduzioni: docs/guide-tradotte.md.
  *
  * Serve il dev server acceso (la pagina di stampa esiste solo in locale). Due passate,
  * copertina al vivo e interno con i margini (vedi stile.ts), poi l'unione (pdfunite o pdf-lib). Il PDF finisce in
@@ -39,21 +43,35 @@ async function unisci(parti, out) {
   fs.writeFileSync(out, await finale.save())
 }
 
-const [slug, nome, porta = '3000'] = process.argv.slice(2)
-if (!slug || !nome) {
-  console.error('Uso: node tools/guida-pdf.cjs <slug> "<Nome>" [porta]')
+const [slug, nome, porta = '3000', lingua = 'it'] = process.argv.slice(2)
+if (!slug || !nome || !['it', 'en', 'es'].includes(lingua)) {
+  console.error('Uso: node tools/guida-pdf.cjs <slug> "<Nome>" [porta] [it|en|es]')
   process.exit(1)
 }
+const radice = path.join(__dirname, '..')
+if (lingua !== 'it' && !fs.existsSync(path.join(radice, 'src', 'content', 'i18n', lingua, 'guide', `${slug}.ts`))) {
+  console.error(`Manca la traduzione: src/content/i18n/${lingua}/guide/${slug}.ts (vedi docs/guide-tradotte.md)`)
+  process.exit(1)
+}
+// Indirizzo della pagina di stampa: l'inglese non ha prefisso (/en/… fa un 308 verso /…)
+const PREFISSO = { it: '/it', en: '', es: '/es' }
+// Dove finisce il PDF del sito e quale registro lo elenca (src/lib/guide-pdf.ts)
+const PUBBLICA = lingua === 'it' ? path.join(radice, 'public', 'guide-pdf') : path.join(radice, 'public', 'guide-pdf', lingua)
+const REGISTRO = path.join(radice, 'src', 'content', lingua === 'it' ? 'guide-pdf.json' : `guide-pdf-${lingua}.json`)
 
 ;(async () => {
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `guida-${slug}-`))
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `guida-${slug}-${lingua}-`))
   const browser = await chromium.launch({ executablePath: CHROME })
   const page = await browser.newPage()
   // niente apertura a filigrane (montata nel layout): resta nascosta e non finisce nel PDF
   await page.addInitScript(() => { try { sessionStorage.setItem('intro-vista', '1') } catch {} })
   const parti = []
   for (const parte of ['copertina', 'interno']) {
-    await page.goto(`http://localhost:${porta}/it/guide/${slug}/stampa?parte=${parte}`, { waitUntil: 'load', timeout: 2400000 })
+    const risposta = await page.goto(`http://localhost:${porta}${PREFISSO[lingua]}/guide/${slug}/stampa?parte=${parte}`, { waitUntil: 'load', timeout: 2400000 })
+    if (!risposta || !risposta.ok()) throw new Error(`Pagina di stampa: HTTP ${risposta ? risposta.status() : '?'} (${page.url()})`)
+    // la pagina dichiara la lingua in cui è scritta la guida: deve essere quella chiesta
+    const linguaGuida = await page.getAttribute('.guida', 'lang')
+    if (linguaGuida !== lingua) throw new Error(`La pagina di stampa è in «${linguaGuida}», non in «${lingua}»: la traduzione è registrata in src/content/i18n/${lingua}/guide/index.ts?`)
     await page.evaluate(async () => {
       await document.fonts.ready
       // solo le immagini della guida: le miniature lazy dell'apertura nascosta non si caricano mai e bloccherebbero l'attesa
@@ -68,17 +86,16 @@ if (!slug || !nome) {
   // tutte le guide in una cartella sola sul disco esterno (se non è collegato, sulla Scrivania)
   const cartella = fs.existsSync('/Volumes/SanDisk 1TB') ? '/Volumes/SanDisk 1TB/Make It Yours - Guide PDF' : path.join(os.homedir(), 'Desktop', 'Make It Yours - Guide PDF')
   fs.mkdirSync(cartella, { recursive: true })
-  const out = path.join(cartella, `Make It Yours - ${nome} (guida).pdf`)
+  const suffisso = { it: '(guida)', en: '(guide, EN)', es: '(guía, ES)' }[lingua]
+  const out = path.join(cartella, `Make It Yours - ${nome} ${suffisso}.pdf`)
   await unisci(parti, out)
-  // copia per il sito (pulsante «Scarica la guida»): public/guide-pdf/<slug>.pdf
-  const pubblica = path.join(__dirname, '..', 'public', 'guide-pdf')
-  fs.mkdirSync(pubblica, { recursive: true })
-  fs.copyFileSync(out, path.join(pubblica, `${slug}.pdf`))
-  // elenco letto dal pulsante «Scarica la guida» (src/content/guide-pdf.json: slug → byte)
-  const elenco = path.join(__dirname, '..', 'src', 'content', 'guide-pdf.json')
-  const guide = fs.existsSync(elenco) ? JSON.parse(fs.readFileSync(elenco, 'utf8')) : {}
-  guide[slug] = fs.statSync(path.join(pubblica, `${slug}.pdf`)).size
-  fs.writeFileSync(elenco, JSON.stringify(Object.fromEntries(Object.entries(guide).sort()), null, 2) + '\n')
+  // copia per il sito (pulsante «Scarica la guida»): public/guide-pdf/<slug>.pdf, public/guide-pdf/<lingua>/<slug>.pdf
+  fs.mkdirSync(PUBBLICA, { recursive: true })
+  fs.copyFileSync(out, path.join(PUBBLICA, `${slug}.pdf`))
+  // registro letto dal pulsante (slug → byte): guide-pdf.json per l'italiano, guide-pdf-<lingua>.json per en/es
+  const guide = fs.existsSync(REGISTRO) ? JSON.parse(fs.readFileSync(REGISTRO, 'utf8')) : {}
+  guide[slug] = fs.statSync(path.join(PUBBLICA, `${slug}.pdf`)).size
+  fs.writeFileSync(REGISTRO, JSON.stringify(Object.fromEntries(Object.entries(guide).sort()), null, 2) + '\n')
   fs.rmSync(tmp, { recursive: true, force: true })
   console.log(out)
 })().catch((e) => {

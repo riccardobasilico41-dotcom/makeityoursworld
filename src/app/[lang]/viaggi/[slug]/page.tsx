@@ -19,7 +19,10 @@ import { TripSummary } from '@/components/TripSummary'
 import { ReelDalViaggio } from '@/components/ReelDalViaggio'
 import { reelsPerViaggio } from '@/content/reels'
 import { RiepilogoViaggio } from '@/components/RiepilogoViaggio'
-import { minutiDiLettura, PREFISSO_TAPPA } from '@/lib/riepilogo-viaggio'
+import { datiInBreve, minutiDiLettura, PREFISSO_TAPPA, type DatiInBreve } from '@/lib/riepilogo-viaggio'
+import { InBreve } from '@/components/InBreve'
+import { pdfGuida } from '@/lib/guide-pdf'
+import { testiPdf } from '@/components/ScaricaGuida'
 import { Clock, Compass, MapPinned, RotateCcw, Search, Sparkles, Users } from 'lucide-react'
 import { InfoPratiche } from '@/components/scheda/Blocchi'
 import { BudgetBreakdown } from '@/components/BudgetBreakdown'
@@ -34,6 +37,7 @@ import { PageHeader } from '@/components/ui/PageHeader'
 import { creditiCopertine } from '@/content/viaggi-copertine-crediti'
 import { creditiHeroVideo } from '@/content/viaggi-hero-video-crediti'
 import { DaySectionSignature } from '@/components/signature/DaySectionSignature'
+import { creditiGiornoFoto } from '@/content/viaggi-giorno-foto-crediti'
 import { RouteLine } from '@/components/signature/RouteLine'
 import { MappaRottaDifferita } from '@/components/signature/rotta-client'
 import Link from '@/components/ui/Link'
@@ -72,7 +76,7 @@ const T = {
     faqQuando: (p: string) => `Quando andare in ${p}?`,
     home: 'Home',
     viaggi: 'Viaggi',
-    inBreve: 'Il viaggio in breve',
+    inBreve: 'Perché questo viaggio',
     mappa: 'Mappa',
     itinerarioZone: 'Itinerario per zone',
     itinerarioGiorni: 'Itinerario giorno per giorno',
@@ -121,7 +125,7 @@ const T = {
     faqQuando: (p: string) => `When is the best time to go to ${p}?`,
     home: 'Home',
     viaggi: 'Trips',
-    inBreve: 'The trip in brief',
+    inBreve: 'Why this trip',
     mappa: 'Map',
     itinerarioZone: 'Itinerary by area',
     itinerarioGiorni: 'Day-by-day itinerary',
@@ -170,7 +174,7 @@ const T = {
     faqQuando: (p: string) => `¿Cuándo ir a ${p}?`,
     home: 'Inicio',
     viaggi: 'Viajes',
-    inBreve: 'El viaje en breve',
+    inBreve: 'Por qué este viaje',
     mappa: 'Mapa',
     itinerarioZone: 'Itinerario por zonas',
     itinerarioGiorni: 'Itinerario día a día',
@@ -279,7 +283,7 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
   const toc: TocItem[] = []
   if (meta && CAMPI_VIAGGIO_IN_BREVE.some((key) => meta.viaggioInBreve[key]))
     toc.push({ href: '#il-viaggio-in-breve', label: t.inBreve })
-  if (meta && meta.tappeMappa.length > 0) toc.push({ href: '#mappa', label: t.mappa })
+  if (meta && meta.tappeMappa.length > 0) toc.push({ href: '#mappa', label: t.laRotta }) // come il titolo: «Mappa» finiva accanto al pulsante «Mappa» della barra mobile
   if (viaggio.giorni.length > 0)
     toc.push({
       href: '#itinerario-giorno-per-giorno',
@@ -309,6 +313,10 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
   ]
 
   // il luogo del titolo («Rome in 4 days…» → Rome), altrimenti il Paese
+  // «In breve» in cima alla pagina: la sua frase di sintesi fa anche da description nel JSON-LD
+  // (prima era l'apertura tagliata a 200 caratteri con «…»)
+  const metaConPaesi = conPaesiDelleDestinazioni(meta)
+  const inBreve = datiInBreve(viaggio, metaConPaesi, lingua)
   const nomePaese = viaggio.titolo.match(/^(.+?)\s+(?:in|en)\s+\d/i)?.[1] ?? getPaese(meta.paeseSlug, lingua)?.nome ?? viaggio.titolo
 
   return (
@@ -318,7 +326,7 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
           articoloViaggioJsonLd(
             {
               titolo: viaggio.titolo,
-              descrizione: viaggio.descrizione,
+              descrizione: inBreve.sintesi || viaggio.descrizione,
               percorso: `/viaggi/${viaggio.slug}`,
               sezioni: viaggio.sezioni.map((s) => s.titolo),
               aggiornato: dateContenuto('viaggi', viaggio.slug)?.aggiornato,
@@ -331,9 +339,9 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
           viaggioTuristicoJsonLd(
             {
               titolo: viaggio.titolo,
-              descrizione: viaggio.descrizione,
+              descrizione: inBreve.sintesi || viaggio.descrizione,
               percorso: `/viaggi/${viaggio.slug}`,
-              tappe: conPaesiDelleDestinazioni(meta).tappeMappa.map((tp) => ({
+              tappe: metaConPaesi.tappeMappa.map((tp) => ({
                 nome: tp.nome.replace(PREFISSO_TAPPA, '').trim(),
                 percorso: linkDestinazione(tp.destinazioneSlug, tp.paeseSlug, meta.paeseSlug) ?? undefined,
               })),
@@ -359,7 +367,8 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
         lingua={lingua}
         viaggio={viaggio}
         // ogni tappa e giorno con il Paese della sua destinazione (viaggi multi-Paese)
-        meta={conPaesiDelleDestinazioni(meta)}
+        meta={metaConPaesi}
+        inBreve={inBreve}
         copertina={copertina}
         video={getHeroVideo(viaggio.slug)}
         editorial={editorial}
@@ -395,10 +404,12 @@ function SignatureViaggioContent({
   consigliSezione,
   altreSezioni,
   domande,
+  inBreve,
 }: {
   lingua: Lingua
   viaggio: Viaggio
   meta: TripMeta
+  inBreve: DatiInBreve
   copertina?: { immagine: string; imageAlt: string }
   video?: { src: string; poster: string }
   editorial: EditorialMeta
@@ -448,6 +459,18 @@ function SignatureViaggioContent({
   const iso = dateContenuto('viaggi', viaggio.slug)?.aggiornato
   const dataAggiornamento = iso ? { iso, testo: dataLeggibile(iso, lingua) } : null
   const mapsUrl = linkGoogleMaps(luoghiDellaRotta(viaggio.slug, lingua))
+  // guida PDF (nella lingua della pagina se c'è, altrimenti in italiano): anche nella barra sticky su mobile
+  const pdf = pdfGuida(viaggio.slug, lingua)
+  // crediti delle foto dei giorni (chiave: titolo italiano del giorno) riportati ai titoli della lingua,
+  // giorno per giorno nello stesso ordine: al client passa solo quello che serve a questo viaggio
+  const creditiViaggio = creditiGiornoFoto[viaggio.slug] ?? {}
+  const giorniIt = getTripMeta(viaggio.slug, 'it')?.giorni ?? []
+  const creditiFoto = Object.fromEntries(
+    meta.giorni.flatMap((g, i) => {
+      const c = creditiViaggio[g.titoloGiorno] ?? creditiViaggio[giorniIt[i]?.titoloGiorno ?? '']
+      return c ? [[g.titoloGiorno, { autore: c.autore, licenza: c.licenza }]] : []
+    }),
+  )
   const nTappa = new Map(rotta?.tappe.map((q) => [q.id, q.n]))
   const unica = rotta?.punti.length === 1 ? rotta.punti[0] : null
   // con un solo punto sulla mappa l'elenco riporta le tappe del viaggio (tutte nello stesso posto), senza numero
@@ -499,21 +522,24 @@ function SignatureViaggioContent({
             <FirmaBreve />
           </>
         }
+        compatto
+        riquadro={<InBreve dati={inBreve} lingua={lingua} slug={viaggio.slug} />}
         meta={
-          <p className="inline-flex items-center gap-2 text-sm text-stone">
+          // a capo per voci intere (flex-wrap): su mobile prima si spezzava in tre colonne strette («43 min di / lettura»)
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-sm text-stone">
             <Clock size={16} aria-hidden className="text-rosso" />
-            <span>
+            <span className="whitespace-nowrap">
               <span className="font-semibold text-ink">{minutiDiLettura(viaggio)} {t.min}</span> {t.diLettura}
             </span>
             {dataAggiornamento && (
-              <span>
+              <span className="whitespace-nowrap">
                 · {t.aggiornato} <time dateTime={dataAggiornamento.iso}>{dataAggiornamento.testo}</time>
               </span>
             )}
             {emailPubblica && (
               <a
                 href={`mailto:${emailPubblica}?subject=${encodeURIComponent(t.oggettoErrore(viaggio.titolo))}`}
-                className="underline decoration-rosso decoration-1 underline-offset-4 hover:text-rosso"
+                className="inline-flex min-h-6 items-center whitespace-nowrap underline decoration-rosso decoration-1 underline-offset-4 hover:text-rosso"
               >
                 · {t.segnala}
               </a>
@@ -533,13 +559,12 @@ function SignatureViaggioContent({
             <SalvaBottone
               elemento={{ tipo: 'viaggio', id: viaggio.slug, titolo: viaggio.titolo, href: `/viaggi/${viaggio.slug}`, immagine: copertina?.immagine, sottotitolo: viaggio.durataBreve }}
             />
-            <ScaricaGuida slug={viaggio.slug} />
           </>
         }
       />
 
-      {/* Durata, periodo, budget, ritmo, spostamenti, Paesi e area, tappe, tipo di viaggio, con chi:
-          prima erano sparsi tra la riga sotto il titolo e la «Scheda riassuntiva», ora stanno solo qui. */}
+      {/* Durata, periodo, tappe, budget, ritmo e per chi stanno nell'«In breve» dentro l'apertura;
+          qui le altre voci pratiche (aeroporto, spostamenti, Paesi e area, tipo di viaggio, con chi). */}
       <RiepilogoViaggio viaggio={viaggio} meta={meta} />
 
       {/* Indice: da lg una colonna laterale sticky (sezioni + giorni), sotto lg una barra sticky
@@ -559,6 +584,7 @@ function SignatureViaggioContent({
               tappeGiorni={tappeGiorni}
               paeseSlug={meta.paeseSlug}
               rottaSlug={rotta ? viaggio.slug : undefined}
+              pdf={pdf ? { href: pdf.href, lingua: pdf.lingua, etichetta: testiPdf(pdf, lingua).completo } : undefined}
             />
             {viaggio.apertura && (
               <p className="font-display text-xl italic leading-relaxed text-alpine sm:text-2xl lg:text-3xl">
@@ -623,8 +649,9 @@ function SignatureViaggioContent({
                       <MappaRottaDifferita slug={viaggio.slug} w={rotta.mappa.w} h={rotta.mappa.h} />
                     </div>
                     {/* alternativa testuale alla mappa: le tappe numerate, ognuna verso la sua scheda */}
-                    <h3 className="mt-8 text-xs font-semibold uppercase tracking-[0.18em] text-stone/85">{t.tappeInOrdine}</h3>
-                    <ol className="mt-3 flex flex-wrap gap-2">
+                    {/* da lg le tappe stanno nella colonna accanto alla mappa (MappaAtlante): qui solo sotto lg */}
+                    <h3 className="mt-8 text-xs font-semibold uppercase tracking-[0.18em] text-stone/85 lg:hidden">{t.tappeInOrdine}</h3>
+                    <ol className="mt-3 flex flex-wrap gap-2 lg:hidden">
                       {elencoTappe.map((q, i) => {
                         const corpo = (
                           <>
@@ -704,8 +731,15 @@ function SignatureViaggioContent({
                     tappeGiorni={tappeGiorni}
                     rottaSlug={rotta ? viaggio.slug : undefined}
                     hotel={hotel}
+                    crediti={creditiFoto}
                   />
                 </div>
+                {/* finiti i giorni, la guida da portare con sé (la stessa dell'«In breve» in cima) */}
+                {pdf && (
+                  <div className="mt-10">
+                    <ScaricaGuida slug={viaggio.slug} />
+                  </div>
+                )}
               </div>
             )}
 
@@ -778,6 +812,8 @@ function SignatureViaggioContent({
               asia={getContinente(viaggio.categorie) === 'Asia'}
               cina={viaggio.categorie.includes('Cina')}
               lista={listaPerViaggio(viaggio.slug, lingua)}
+              // la guida PDF anche qui, per chi arriva in fondo dopo aver letto tutto
+              guida={pdf ? <ScaricaGuida slug={viaggio.slug} /> : undefined}
             />
             <FirmaAutore />
             <ProssimaDestinazione slug={viaggio.slug} lingua={lingua} />

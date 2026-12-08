@@ -8,8 +8,10 @@
  * non permette una copertina al vivo con margini diversi dalle altre.
  * «copertina» = solo la copertina a margine zero; «interno» = il resto.
  */
-export function stileStampa(o: { paese: string; marchio: string; autore: string; verificatoAl: string; parte?: string }): string {
-  const { paese, marchio, autore, verificatoAl, parte } = o
+export function stileStampa(o: { paese: string; marchio: string; firma: string; verificato: string; parte?: string }): string {
+  // firma («di Rick») e verificato («Verificato a dicembre 2026») arrivano già nella lingua della guida (testi.ts)
+  const { paese, marchio, parte } = o
+  const [firma, verificato] = [o.firma, o.verificato].map((x) => x.replace(/"/g, '\\"'))
   if (parte === 'copertina') {
     return `@page { size: 148mm 210mm; margin: 0; }\n` + base() + `.copertina { margin: 0 !important; }`
   }
@@ -19,9 +21,9 @@ export function stileStampa(o: { paese: string; marchio: string; autore: string;
   size: 148mm 210mm;
   margin: 15mm 12mm 14mm 13mm;
   @top-left { content: "${intestazione}"; font: 600 6.5pt/1 "Helvetica Neue", Arial, sans-serif; color: #8a847b; letter-spacing: .06em; text-transform: uppercase; vertical-align: bottom; padding-bottom: 3mm; }
-  @top-right { content: "di ${autore}"; font: 600 6.5pt/1 "Helvetica Neue", Arial, sans-serif; color: #B3261E; letter-spacing: .06em; text-transform: uppercase; vertical-align: bottom; padding-bottom: 3mm; }
+  @top-right { content: "${firma}"; font: 600 6.5pt/1 "Helvetica Neue", Arial, sans-serif; color: #B3261E; letter-spacing: .06em; text-transform: uppercase; vertical-align: bottom; padding-bottom: 3mm; }
   @bottom-right { content: counter(page); font: 700 7.5pt/1 "Helvetica Neue", Arial, sans-serif; color: #161412; vertical-align: top; padding-top: 3mm; }
-  @bottom-left { content: "Verificato a ${verificatoAl}"; font: 400 6pt/1 "Helvetica Neue", Arial, sans-serif; color: #8a847b; vertical-align: top; padding-top: 3mm; }
+  @bottom-left { content: "${verificato}"; font: 400 6pt/1 "Helvetica Neue", Arial, sans-serif; color: #8a847b; vertical-align: top; padding-top: 3mm; }
 }
 @page :first { counter-increment: page 2; }
 @page copertina { @top-left { content: none } @top-right { content: none } @bottom-right { content: none } @bottom-left { content: none } }
