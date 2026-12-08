@@ -7,17 +7,17 @@ import { indonesiaComune as id } from './indonesia-comune'
  * PDF guide «Sumatra and the Mentawai». The story comes from src/content/viaggi/82-sumatra-mentawai.md
  * and src/content/viaggi-dati/sumatra-mentawai.ts. What is confirmed of Rick's trip is the stay
  * in the Siberut jungle with Mentawai Tribe (and his opinion of the places, conditions and beaches):
- * the first person stays only there. The trip was in August 2025 (Rick's answer, December 2026). The rest of the itinerary comes from the research of 4/11/2026
+ * the first person stays only there. The trip was in August 2025 (Rick's answer, December 2026). The rest of the itinerary comes from the research of 4 Nov 2026
  * (docs/indonesia/ricerca-mentawai.md) and is written impersonally.
  *
  * The country parts (entry, health, emergency numbers, embassy, phrasebook) come from the
- * Indonesia guide (Viaggiare Sicuri, page updated 16/10/2026, rechecked on 2/12/2026), through its
+ * Indonesia guide (Viaggiare Sicuri, page updated 16 Oct 2026, rechecked on 2 Dec 2026), through its
  * English translation in indonesia-comune.ts, without the rows that only concern Bali, Flores and Sulawesi.
  *
  * Check of 2 December 2026:
  * - Official Mentawai Fast timetable in force since 11 April 2026 (image on the operator's website).
  * - Mentawai Tribe packages, rules and contacts on their website.
- * - Exchange rate: ECB, 2/12/2026 (1 € = 19,988.12 IDR).
+ * - Exchange rate: ECB, 2 Dec 2026 (1 € = 19,988.12 IDR).
  *
  * Road distances: OSRM on OpenStreetMap, free-flowing traffic (optimistic on these roads).
  * Ferries: straight-line distance, official timetables. Coordinates: OpenStreetMap (Overpass);
@@ -621,20 +621,20 @@ export const guidaSumatraMentawai: Guida = {
   consultate: 'Checked on 2 December 2026. Ferry timetables, surf tax and prices change often: before paying, always check the official source.',
   fonti: [
     ...id.fonti.filter((f) => ['vs-id', 'evisa', 'allindonesia', 'magma', 'kai', 'ukgov-med', 'prese-id', 'osm', 'osrm'].includes(f.id)),
-    { id: 'bce', titolo: 'European Central Bank, EUR/IDR rate of 2/12/2026 (19,988.12)', url: 'https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A' },
+    { id: 'bce', titolo: 'European Central Bank, EUR/IDR rate of 2 Dec 2026 (19,988.12)', url: 'https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A' },
     { id: 'mf', titolo: 'Mentawai Fast, official website and contacts', url: 'https://mentawaifast.com/' },
-    { id: 'mf-orari', titolo: 'Mentawai Fast, daily timetable in force since 11/4/2026', url: 'https://mentawaifast.com/wp-content/uploads/2026/04/Design-Schedule-2026-Update-scaled.png' },
+    { id: 'mf-orari', titolo: 'Mentawai Fast, daily timetable in force since 11 Apr 2026', url: 'https://mentawaifast.com/wp-content/uploads/2026/04/Design-Schedule-2026-Update-scaled.png' },
     { id: 'mt', titolo: 'Mentawai Tribe, ethical tourism and packages', url: 'https://www.mentawaitribe.com/ethical' },
     { id: 'mt-10', titolo: 'Mentawai Tribe, 10-day programme (conditions, rules, insurance)', url: 'https://www.mentawaitribe.com/blog/curated-journey/a-10-day-curated-journey-tribal-immersion-mentawai-surf-experience' },
     { id: 'mt-trasporti', titolo: 'Mentawai Tribe, transport, Syahbandar and car with driver', url: 'https://www.mentawaitribe.com/transportasi' },
     { id: 'mt-contatti', titolo: 'Mentawai Tribe, contacts', url: 'https://www.mentawaitribe.com/contact' },
     { id: 'jbh', titolo: 'Journey Beyond Horizon, how to get to the Mentawai (updated October 2026)', url: 'https://journeybeyondhorizon.com/how-to-get-to-the-mentawai-islands/' },
-    { id: 'bl-sumatra', titolo: 'Bucketlistly, Sumatra in a month (updated 24/10/2026)', url: 'https://www.bucketlistly.blog/posts/sumatra-one-month-backpacking-itinerary' },
+    { id: 'bl-sumatra', titolo: 'Bucketlistly, Sumatra in a month (updated 24 Oct 2026)', url: 'https://www.bucketlistly.blog/posts/sumatra-one-month-backpacking-itinerary' },
     { id: 'idtravel', titolo: 'Indonesia.travel, guide to the Mentawai', url: 'https://www.indonesia.travel/gb/en/travel-ideas/marine/guide-to-planning-a-trip-to-the-mentawai-islands-indonesias-surf-paradise/' },
     { id: 'perfectwave', titolo: 'Perfect Wave, Mentawai surf guide', url: 'https://www.perfectwavetravel.com/mentawai-surf-guide/' },
     { id: 'surfertoday', titolo: 'Surfer Today, the Mentawai breaks', url: 'https://www.surfertoday.com/surfing/the-best-surf-spots-of-the-mentawai-islands' },
-    { id: 'rri-tassa', titolo: 'RRI, the Mentawai regency and the surf tax (12/5/2025)', url: 'https://rri.co.id/en/tourism/1511931/mentawai-islands-administration-to-take-direct-control-of-surfing-sites' },
-    { id: 'mongabay-1954', titolo: 'Mongabay, when Mentawai beliefs were banned (28/1/2018)', url: 'https://mongabay.co.id/2018/01/28/cerita-kala-kepercayaan-adat-orang-mentawai-dilarang-dan-pindah-paksa-dari-hutan-bagian-1/' },
+    { id: 'rri-tassa', titolo: 'RRI, the Mentawai regency and the surf tax (12 May 2025)', url: 'https://rri.co.id/en/tourism/1511931/mentawai-islands-administration-to-take-direct-control-of-surfing-sites' },
+    { id: 'mongabay-1954', titolo: 'Mongabay, when Mentawai beliefs were banned (28 Jan 2018)', url: 'https://mongabay.co.id/2018/01/28/cerita-kala-kepercayaan-adat-orang-mentawai-dilarang-dan-pindah-paksa-dari-hutan-bagian-1/' },
     { id: 'mongabay-primati', titolo: 'Mongabay, the primates of the Mentawai (May 2025)', url: 'https://news.mongabay.com/2025/05/indigenous-conservationists-lead-the-fight-to-save-mentawais-endangered-primates/' },
     { id: 'cdc', titolo: 'CDC, malaria in Indonesia', url: 'https://www.cdc.gov/malaria/travelers/country_table/i.html' },
     { id: 'soundoflove', titolo: 'The Sound of Love Mentawai, Max Mariola\'s project', url: 'https://soundoflovementawai.com' },

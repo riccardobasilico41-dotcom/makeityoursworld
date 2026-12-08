@@ -8,8 +8,8 @@ import type { ContattoGuida, FonteGuida, FraseGuida, Guida, RigaTabella } from '
  * from 6 to 13 July 2025: the first person is his.
  *
  * Documents, embassy, phone numbers, hospitals, prices and ferries checked on
- * the web on 2/12/2026 (Viaggiare Sicuri, official sites of museums and operators,
- * ferry price lists). ECB exchange rate of 2/12/2026.
+ * the web on 2 Dec 2026 (Viaggiare Sicuri, official sites of museums and operators,
+ * ferry price lists). ECB exchange rate of 2 Dec 2026.
  * Distances and times: OSRM on OpenStreetMap data, free-flowing traffic.
  * Coordinates: OpenStreetMap, taken from the site's pages where available.
  *
@@ -22,9 +22,9 @@ import type { ContattoGuida, FonteGuida, FraseGuida, Guida, RigaTabella } from '
 /* ------------------------------------------------------------------ */
 
 export const fontiNorvegia: FonteGuida[] = [
-  { id: 'vs-no', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Norway country page (updated 18/8/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/NOR.json' },
+  { id: 'vs-no', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Norway country page (updated 18 Aug 2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/NOR.json' },
   { id: 'amb-oslo', titolo: 'Embassy of Italy in Oslo', url: 'https://amboslo.esteri.it/it/' },
-  { id: 'bce', titolo: 'European Central Bank, reference exchange rates (2/12/2026)', url: 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml' },
+  { id: 'bce', titolo: 'European Central Bank, reference exchange rates (2 Dec 2026)', url: 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml' },
   { id: 'yr', titolo: 'Yr (Norwegian Meteorological Institute), forecasts', url: 'https://www.yr.no/' },
   { id: 'varsom', titolo: 'Varsom, avalanche bulletins and warnings', url: 'https://varsom.no/en/' },
   { id: 'osm', titolo: 'OpenStreetMap / Nominatim (coordinates)', url: 'https://nominatim.openstreetmap.org' },
@@ -491,7 +491,7 @@ export const guidaLofotenEstate2025: Guida = {
       { voce: 'Meals', costo: '500-600 € per person', nota: 'what we spent, cooking some evenings' },
     ],
     nota: 'Rates are the official ones from late 2026 or those from my July 2025 trip. Cooking in the rorbu brings the bill down a lot: Ramberg is the best place for groceries.',
-    cambio: 'Reference exchange rate: 1 € = 10.68 NOK (ECB, 2/12/2026). For 100 NOK count about 9.40 €.',
+    cambio: 'Reference exchange rate: 1 € = 10.68 NOK (ECB, 2 Dec 2026). For 100 NOK count about 9.40 €.',
     cambioFonti: ['bce'],
   },
   valigia: [

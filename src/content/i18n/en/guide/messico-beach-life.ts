@@ -10,9 +10,9 @@ import type { ContattoGuida, FonteGuida, FraseGuida, Guida, RigaTabella } from '
  *
  * The country sections (entry, health, safety, embassy, phrasebook) are
  * exported below and reused by the «Mexico, Día de los Muertos» guide.
- * Main source: Viaggiare Sicuri, Mexico country page (updated 27/5/2026, still
- * in force on 2/12/2026). Site prices, Visitax, exchange rate and transport
- * checked again on the web on 2/12/2026 and referenced in the sources at the end of the file.
+ * Main source: Viaggiare Sicuri, Mexico country page (updated 27 May 2026, still
+ * in force on 2 Dec 2026). Site prices, Visitax, exchange rate and transport
+ * checked again on the web on 2 Dec 2026 and referenced in the sources at the end of the file.
  * Distances and times: OSRM on OpenStreetMap data. Coordinates: OpenStreetMap
  * (Nominatim and Photon).
  */
@@ -22,18 +22,18 @@ import type { ContattoGuida, FonteGuida, FraseGuida, Guida, RigaTabella } from '
 /* ------------------------------------------------------------------ */
 
 export const fontiMessico: FonteGuida[] = [
-  { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Mexico country page (updated 27/5/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/MEX.json' },
+  { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Mexico country page (updated 27 May 2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/MEX.json' },
   { id: 'dsnm', titolo: 'Farnesina, Dove Siamo nel Mondo (trip registration for Italians)', url: 'https://www.dovesiamonelmondo.it/' },
   { id: 'inm', titolo: 'Instituto Nacional de Migración', url: 'https://www.gob.mx/inm' },
   { id: 'cenapred', titolo: 'CENAPRED, Popocatépetl alert level', url: 'https://www.gob.mx/cenapred' },
-  { id: 'cambio', titolo: 'Frankfurter (ECB data), EUR/MXN and USD/MXN on 2/12/2026', url: 'https://api.frankfurter.dev/v1/latest?from=EUR&to=MXN' },
+  { id: 'cambio', titolo: 'Frankfurter (ECB data), EUR/MXN and USD/MXN on 2 Dec 2026', url: 'https://api.frankfurter.dev/v1/latest?from=EUR&to=MXN' },
   { id: 'osm', titolo: 'OpenStreetMap (coordinates, via Nominatim and Photon)', url: 'https://www.openstreetmap.org' },
   { id: 'osrm', titolo: 'OSRM on OpenStreetMap data (distances and times, free-flowing traffic)', url: 'https://router.project-osrm.org' },
 ]
 
 /** Exchange rate used in both guides. */
 export const cambioMessico =
-  'Reference exchange rate: 1 € = 21.29 MXN and 1 USD = 19.61 MXN (ECB, 2/12/2026). 100 MXN is about 4.70 €.'
+  'Reference exchange rate: 1 € = 21.29 MXN and 1 USD = 19.61 MXN (ECB, 2 Dec 2026). 100 MXN is about 4.70 €.'
 
 export const ingressoMessico: RigaTabella[] = [
   { voce: 'Passport', valore: 'At least six months\' remaining validity on the day you arrive. For tourism Italian citizens need no visa for up to 180 days; the border officer decides how many days you get.', fonti: ['vs'] },
@@ -603,16 +603,16 @@ export const guidaMessicoBeachLife: Guida = {
   ],
   fonti: [
     ...fontiMessico,
-    { id: 'visitax', titolo: 'Por Esto, Visitax at 2.5 UMA (31/12/2025)', url: 'https://www.poresto.com/quintana-roo/cancun/2025/12/31/extranjeros-reprochan-presunto-cobro-abusivo-en-impuestos-del-visitax-en-cancun.amp.html' },
-    { id: 'rmn-visitax', titolo: 'Riviera Maya News, Visitax 2026 unchanged at 2.5 UMA (3/12/2025)', url: 'https://www.rivieramayanews.mx/quintana-roo-government-aims-for-super-record-visitax-revenue-in-2026-without-increasing-tourist-fee' },
-    { id: 'poresto-2026', titolo: 'Por Esto, 2026 fees for Chichén Itzá, Uxmal and Ek Balam (7/1/2026)', url: 'https://www.poresto.com/yucatan/2026/1/7/acceso-a-zonas-arqueologicas-de-yucatan-sube-en-2026-cuanto-cuesta-entrar-a-chichen-itza-uxmal-y-ek-balam.html' },
-    { id: 'dy-chichen', titolo: 'Diario de Yucatán, single ticket at Chichén Itzá from 27/3/2026', url: 'https://www.yucatan.com.mx/yucatan/2026/03/24/eliminan-el-doble-pago-para-entrar-a-chichen-itza-aplicaran-boleto-unico.html' },
+    { id: 'visitax', titolo: 'Por Esto, Visitax at 2.5 UMA (31 Dec 2025)', url: 'https://www.poresto.com/quintana-roo/cancun/2025/12/31/extranjeros-reprochan-presunto-cobro-abusivo-en-impuestos-del-visitax-en-cancun.amp.html' },
+    { id: 'rmn-visitax', titolo: 'Riviera Maya News, Visitax 2026 unchanged at 2.5 UMA (3 Dec 2025)', url: 'https://www.rivieramayanews.mx/quintana-roo-government-aims-for-super-record-visitax-revenue-in-2026-without-increasing-tourist-fee' },
+    { id: 'poresto-2026', titolo: 'Por Esto, 2026 fees for Chichén Itzá, Uxmal and Ek Balam (7 Jan 2026)', url: 'https://www.poresto.com/yucatan/2026/1/7/acceso-a-zonas-arqueologicas-de-yucatan-sube-en-2026-cuanto-cuesta-entrar-a-chichen-itza-uxmal-y-ek-balam.html' },
+    { id: 'dy-chichen', titolo: 'Diario de Yucatán, single ticket at Chichén Itzá from 27 Mar 2026', url: 'https://www.yucatan.com.mx/yucatan/2026/03/24/eliminan-el-doble-pago-para-entrar-a-chichen-itza-aplicaran-boleto-unico.html' },
     { id: 'inah-chichen', titolo: 'INAH, Lugares: Chichén Itzá archaeological zone', url: 'https://lugares.inah.gob.mx/es/node/4335' },
-    { id: 'poresto-tulum', titolo: 'Por Esto, Parque del Jaguar and Tulum archaeological zone, fees (20/7/2026)', url: 'https://www.poresto.com/quintana-roo/riviera-maya/2026/7/20/parque-del-jaguar-en-tulum-cuanto-cuesta-ahora-una-visita-completa-para-nacionales-y-extranjeros.html' },
+    { id: 'poresto-tulum', titolo: 'Por Esto, Parque del Jaguar and Tulum archaeological zone, fees (20 Jul 2026)', url: 'https://www.poresto.com/quintana-roo/riviera-maya/2026/7/20/parque-del-jaguar-en-tulum-cuanto-cuesta-ahora-una-visita-completa-para-nacionales-y-extranjeros.html' },
     { id: 'inah-tulum', titolo: 'INAH, bulletin 81/2025: hours of Tulum and the Parque del Jaguar', url: 'https://inah.gob.mx/images/boletines/2025/81/Boletin%2081.pdf' },
-    { id: 'poresto-bus', titolo: 'Por Esto, cheap transport in Cancún, ADO bus from the airport (4/3/2026)', url: 'https://www.poresto.com/quintana-roo/cancun/2026/3/4/cuales-son-las-mejores-opciones-de-transporte-economico-si-vistas-cancun-en-spring-break.html' },
+    { id: 'poresto-bus', titolo: 'Por Esto, cheap transport in Cancún, ADO bus from the airport (4 Mar 2026)', url: 'https://www.poresto.com/quintana-roo/cancun/2026/3/4/cuales-son-las-mejores-opciones-de-transporte-economico-si-vistas-cancun-en-spring-break.html' },
     { id: 'tyuc-ferry', titolo: 'Travel Yucatán, ferry to Holbox', url: 'https://travelyucatan.com/holbox-ferry/' },
-    { id: 'ruptura-ferry', titolo: 'Ruptura360, ferries to Holbox (12/2023)', url: 'https://ruptura360.mx/periodismo-de-servicio/ferry-a-holbox-precios/' },
+    { id: 'ruptura-ferry', titolo: 'Ruptura360, ferries to Holbox (Dec 2023)', url: 'https://ruptura360.mx/periodismo-de-servicio/ferry-a-holbox-precios/' },
     { id: 'ruptura-squalo', titolo: 'Ruptura360, whale shark season on Holbox', url: 'https://ruptura360.mx/el-estado/temporada-del-tiburon-ballena-en-holbox/' },
     { id: 'ruptura-conanp', titolo: 'Ruptura360, end of the CONANP permits in Chiquilá and Holbox', url: 'https://ruptura360.mx/el-estado/avistamiento-del-tiburon-ballena/' },
     { id: 'ado', titolo: 'ADO, buses', url: 'https://www.ado.com.mx/' },

@@ -15,22 +15,22 @@ import type { FonteGuida, Guida } from '@/content/guide/types'
  * and the tow truck.
  *
  * Period: late July-early August 2023 (confirmed by the author in December 2026).
- * The eruption Rick saw is the Litli-Hrútur one, active from 10/7 to 5/8/2023.
+ * The eruption Rick saw is the Litli-Hrútur one, active from 10 Jul to 5 Aug 2023.
  *
- * Country sources: Viaggiare Sicuri, Iceland country page (updated 19/8/2026). Prices
- * and transport rechecked on the web on 2/12/2026. Distances and times: OSRM on
+ * Country sources: Viaggiare Sicuri, Iceland country page (updated 19 Aug 2026). Prices
+ * and transport rechecked on the web on 2 Dec 2026. Distances and times: OSRM on
  * OpenStreetMap; coordinates: OpenStreetMap (Nominatim).
  */
 
 const fonti: FonteGuida[] = [
-  { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Iceland country page (updated 19/8/2026)', url: 'https://www.viaggiaresicuri.it/find-country/country/ISL' },
+  { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Iceland country page (updated 19 Aug 2026)', url: 'https://www.viaggiaresicuri.it/find-country/country/ISL' },
   { id: 'dsnm', titolo: 'Farnesina (Italian Foreign Ministry), Dove Siamo nel Mondo', url: 'https://www.dovesiamonelmondo.it/' },
-  { id: 'cambio', titolo: 'Frankfurter (ECB data), EUR/ISK on 2/12/2026', url: 'https://api.frankfurter.dev/v1/2026-12-02?from=EUR&to=ISK' },
+  { id: 'cambio', titolo: 'Frankfurter (ECB data), EUR/ISK on 2 Dec 2026', url: 'https://api.frankfurter.dev/v1/2026-12-02?from=EUR&to=ISK' },
   { id: 'osm', titolo: 'OpenStreetMap (coordinates, via Nominatim)', url: 'https://www.openstreetmap.org' },
   { id: 'osrm', titolo: 'OSRM on OpenStreetMap data (distances and times, free-flowing traffic)', url: 'https://router.project-osrm.org' },
   { id: 'safetravel', titolo: 'SafeTravel Iceland (alerts, travel plan)', url: 'https://safetravel.is' },
   { id: 'vedur', titolo: 'Icelandic Met Office, ground uplift and magma accumulation beneath Svartsengi', url: 'https://en.vedur.is/about-imo/news/ground-uplift-and-magma-accumulation-continue-beneath-svartsengi' },
-  { id: 'icelandia-vulcano', titolo: 'Icelandia, status of the eruptions (updated 2/11/2026)', url: 'https://icelandia.com/inspiration/iceland-volcano-eruption-latest-updates' },
+  { id: 'icelandia-vulcano', titolo: 'Icelandia, status of the eruptions (updated 2 Nov 2026)', url: 'https://icelandia.com/inspiration/iceland-volcano-eruption-latest-updates' },
   { id: 'flybus', titolo: 'Flybus, official website', url: 'https://www.flybus.is' },
   { id: 'straeto55', titolo: 'Strætó, route 55 to Keflavík Airport', url: 'https://www.straeto.is/en/route-planner/bus-kefairport' },
   { id: 'km-fee', titolo: 'Island.is, kilometre fee and daily fee for rental cars', url: 'https://island.is/en/daily-fee-for-rental-cars' },
@@ -345,7 +345,7 @@ export const guidaIslanda2023: Guida = {
     {
       titolo: 'Car and roads',
       righe: [
-        { voce: 'Kilometre fee', valore: 'Since 1 January 2026 there is a kilometre fee: 6.95 ISK per km for cars up to 3.5 tonnes. For rental cars the law provides, as an alternative, a daily fee of 1,390 ISK for each started rental day: almost all rental companies use this and pass it on to the customer with a small commission (Blue Car Rental: 1,550 ISK a day until 31/12/2026, increase announced for 2027). Look for it in the contract.', fonti: ['km-fee', 'bluecar'] },
+        { voce: 'Kilometre fee', valore: 'Since 1 January 2026 there is a kilometre fee: 6.95 ISK per km for cars up to 3.5 tonnes. For rental cars the law provides, as an alternative, a daily fee of 1,390 ISK for each started rental day: almost all rental companies use this and pass it on to the customer with a small commission (Blue Car Rental: 1,550 ISK a day until 31 Dec 2026, increase announced for 2027). Look for it in the contract.', fonti: ['km-fee', 'bluecar'] },
         { voce: 'Rules', valore: 'Dipped headlights always on, seat belts in the back too, warning triangle compulsory. Drink-driving punished with heavy fines and licence withdrawal.', fonti: ['vs'] },
         { voce: 'Roads', valore: 'Gravel stretches even along the Ring Road, few guardrails, single-lane bridges. F roads only with a 4x4 and only in summer. Conditions on vegagerdin.is; weather on vedur.is.', fonti: ['vs', 'vegagerdin'] },
         { voce: 'Wind', valore: 'Open car doors holding them with both hands: gusts rip them off, and basic insurance does not cover the damage.' },
@@ -448,7 +448,7 @@ export const guidaIslanda2023: Guida = {
       { voce: 'Tow truck without roadside assistance', nota: 'on my trip, «a ton of money»: better to have cover in the rental' },
     ],
     nota: 'No total was worked out on the trip. The figures are published 2026 rates or the ones noted on my trip. You pay for almost everything by card.',
-    cambio: 'Reference exchange rate: 1 € = 137.00 ISK (ECB, 2/12/2026). For 1,000 ISK count about 7.30 €.',
+    cambio: 'Reference exchange rate: 1 € = 137.00 ISK (ECB, 2 Dec 2026). For 1,000 ISK count about 7.30 €.',
     cambioFonti: ['cambio'],
   },
   valigia: [

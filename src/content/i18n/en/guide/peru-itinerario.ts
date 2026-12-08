@@ -5,7 +5,7 @@ import type { Guida } from '@/content/guide/types'
  *
  * PDF guide «Peru». The story comes from the trip
  * src/content/viaggi/50-peru-itinerario.md (three trips: 2018, 2021, 2024, laid out in 31 days);
- * opening hours, prices, contacts, distances and coordinates were checked on the web on 30-31/10/2026 and
+ * opening hours, prices, contacts, distances and coordinates were checked on the web on 30-31 Oct 2026 and
  * point to the sources at the end of the file (`fonti` field, by id).
  *
  * Road: OSRM router on OpenStreetMap data, free-flowing traffic.
@@ -1181,8 +1181,8 @@ export const guidaPeru: Guida = {
     { id: 'cosituc-tariffe', titolo: 'COSITUC, Cusco Boleto Turístico fees', url: 'http://cosituccusco.pe/tarifario/' },
     { id: 'cosituc', titolo: 'COSITUC, circuits and sites of the Boleto', url: 'http://cosituccusco.pe/' },
     { id: 'tusne', titolo: 'Ministry of Culture, TUSNE 2025 (RM 000451-2024-MC, fee annex), DDC Cusco', url: 'https://www.culturacusco.gob.pe/dmdocuments/transparencia/2026/upp/e%20TUSNE-resolucion-ministerial-000451-2024-mc-anexo-tusne-2025.pdf' },
-    { id: 'andina-regole-2026', titolo: 'Andina, new rules for Machu Picchu and the Red de Caminos Inka (RM 333 and 334-2026-MC, 12/09/2026)', url: 'https://andina.pe/agencia/noticia-conoce-todos-los-cambios-para-las-visitas-turisticas-a-machu-picchu-y-red-caminos-inca-1091445.aspx' },
-    { id: 'andina-mp-2026', titolo: 'Andina, Machu Picchu 2026: bookings, circuits, in-person sales (25/12/2025)', url: 'https://andina.pe/agencia/noticia-iras-a-machu-picchu-2026-ten-cuenta-estas-medidas-para-una-optima-visita-1056293.aspx' },
+    { id: 'andina-regole-2026', titolo: 'Andina, new rules for Machu Picchu and the Red de Caminos Inka (RM 333 and 334-2026-MC, 12 Sep 2026)', url: 'https://andina.pe/agencia/noticia-conoce-todos-los-cambios-para-las-visitas-turisticas-a-machu-picchu-y-red-caminos-inca-1091445.aspx' },
+    { id: 'andina-mp-2026', titolo: 'Andina, Machu Picchu 2026: bookings, circuits, in-person sales (25 Dec 2025)', url: 'https://andina.pe/agencia/noticia-iras-a-machu-picchu-2026-ten-cuenta-estas-medidas-para-una-optima-visita-1056293.aspx' },
     { id: 'andina-2026-en', titolo: 'Andina, Machu Picchu 2026: promotional fares and places (RM 284 and 285-2025-MC)', url: 'https://andina.pe/ingles/noticia-planning-to-visit-machu-picchu-in-2026-check-out-new-ticket-rates-and-visitor-limits-1050546.aspx' },
     { id: 'eltiempo-sernanp', titolo: 'El Tiempo, SERNANP conservation fee from May 2026', url: 'https://eltiempo.pe/nacional/machu-picchu-aplicara-nueva-tarifa-de-conservacion-desde-mayo-de-2026/' },
     { id: 'perurail-orari', titolo: 'PeruRail, timetables and frequencies', url: 'https://www.perurail.com/es/horarios-y-frecuencias/' },
@@ -1191,27 +1191,27 @@ export const guidaPeru: Guida = {
     { id: 'incarail', titolo: 'Inca Rail, official website', url: 'https://incarail.com/' },
     { id: 'cds-lima-huaraz', titolo: 'Cruz del Sur, Lima-Huaraz', url: 'https://www.cruzdelsur.com.pe/pasajes/lima-a-huaraz/' },
     { id: 'cds-huaraz-lima', titolo: 'Cruz del Sur, Huaraz-Lima', url: 'https://www.cruzdelsur.com.pe/pasajes/huaraz-a-lima/' },
-    { id: 'cds-pasajes', titolo: 'Cruz del Sur, routes and prices (checked on 09/09/2026)', url: 'https://www.cruzdelsur.com.pe/pasajes/' },
+    { id: 'cds-pasajes', titolo: 'Cruz del Sur, routes and prices (checked on 9 Sep 2026)', url: 'https://www.cruzdelsur.com.pe/pasajes/' },
     { id: 'kayak-lim-cuz', titolo: 'Kayak, Lima-Cusco flights (average duration)', url: 'https://www.en.kayak.de/flight-routes/Lima-J-Chavez-Intl-LIM/Cusco-Velazco-Astete-CUZ' },
     { id: 'cleartrip-aqp-lim', titolo: 'Cleartrip, Arequipa-Lima flights (typical duration)', url: 'https://www.cleartrip.sa/flight-schedule/arequipa-lima-flights.html' },
     { id: 'edreams-lim-pem', titolo: 'eDreams, Lima-Puerto Maldonado flights (average duration)', url: 'https://www.edreams.com.ar/vuelos/lima-puerto-maldonado/LIM/PEM' },
     { id: 'sernanp', titolo: 'SERNANP, visit the protected natural areas', url: 'https://visitaareasnaturales.sernanp.gob.pe/' },
     { id: 'sernanp-huascaran', titolo: 'SERNANP, Parque Nacional Huascarán', url: 'https://visitaareasnaturales.sernanp.gob.pe/anps/parque-nacional-huascaran/' },
     { id: 'sernanp-tambopata', titolo: 'SERNANP, Reserva Nacional Tambopata', url: 'https://visitaareasnaturales.sernanp.gob.pe/anps/reserva-nacional-tambopata/' },
-    { id: 'gestion-l69', titolo: 'Gestión, Laguna 69 and Nevado Pisco only with authorised agencies (27/01/2026)', url: 'https://gestion.pe/peru/parque-nacional-huascaran-dos-atractivos-solo-podran-ser-visitados-con-agencias-autorizadas-noticia/' },
-    { id: 'elperuano-operatori', titolo: 'El Peruano, SERNANP formalises 12 operators in Huascarán Park (25/02/2026)', url: 'https://elperuano.pe/noticia/289942-parque-nacional-huascaran-sernanp-formaliza-a-12-nuevos-operadores-turisticos' },
+    { id: 'gestion-l69', titolo: 'Gestión, Laguna 69 and Nevado Pisco only with authorised agencies (27 Jan 2026)', url: 'https://gestion.pe/peru/parque-nacional-huascaran-dos-atractivos-solo-podran-ser-visitados-con-agencias-autorizadas-noticia/' },
+    { id: 'elperuano-operatori', titolo: 'El Peruano, SERNANP formalises 12 operators in Huascarán Park (25 Feb 2026)', url: 'https://elperuano.pe/noticia/289942-parque-nacional-huascaran-sernanp-formaliza-a-12-nuevos-operadores-turisticos' },
     { id: 'huayhuash', titolo: 'Huayhuash.com, emergency contacts in Huaraz (unofficial)', url: 'https://huayhuash.com/emergency_public_contacts.html' },
-    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Peru country page (updated 01/10/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/PER.json' },
-    { id: 'fcdo', titolo: 'UK Foreign Office, Peru travel advice (updated 09/10/2026)', url: 'https://www.gov.uk/foreign-travel-advice/peru' },
+    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Peru country page (updated 1 Oct 2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/PER.json' },
+    { id: 'fcdo', titolo: 'UK Foreign Office, Peru travel advice (updated 9 Oct 2026)', url: 'https://www.gov.uk/foreign-travel-advice/peru' },
     { id: 'fcdo-sicurezza', titolo: 'UK Foreign Office, Peru: safety and security', url: 'https://www.gov.uk/foreign-travel-advice/peru/safety-and-security' },
     { id: 'fcdo-ingresso', titolo: 'UK Foreign Office, Peru: entry requirements', url: 'https://www.gov.uk/foreign-travel-advice/peru/entry-requirements' },
     { id: 'fcdo-aiuto', titolo: 'UK Foreign Office, Peru: getting help', url: 'https://www.gov.uk/foreign-travel-advice/peru/getting-help' },
-    { id: 'uk-medici', titolo: 'UK Government, list of medical facilities in Peru (updated 22/10/2024)', url: 'https://www.gov.uk/government/publications/peru-list-of-lawyers/list-of-medical-facilities-in-peru' },
+    { id: 'uk-medici', titolo: 'UK Government, list of medical facilities in Peru (updated 22 Oct 2024)', url: 'https://www.gov.uk/government/publications/peru-list-of-lawyers/list-of-medical-facilities-in-peru' },
     { id: 'amb', titolo: 'Embassy of Italy in Lima', url: 'https://amblima.esteri.it/it/' },
     { id: 'peru-travel', titolo: 'PROMPERÚ, Peru.travel (iPerú contacts)', url: 'https://www.peru.travel/it' },
     { id: 'larco', titolo: 'Museo Larco, visit', url: 'https://www.museolarco.org/visitanos/' },
     { id: 'santacatalina', titolo: 'Santa Catalina Monastery, Arequipa', url: 'https://santacatalina.org.pe/' },
-    { id: 'eur-pen', titolo: 'ValutaFX, EUR/PEN exchange rate (29/10/2026)', url: 'https://www.valutafx.com/history/eur-pen-2026-10-29' },
+    { id: 'eur-pen', titolo: 'ValutaFX, EUR/PEN exchange rate (29 Oct 2026)', url: 'https://www.valutafx.com/history/eur-pen-2026-10-29' },
     { id: 'osm', titolo: 'OpenStreetMap / Nominatim (coordinates)', url: 'https://nominatim.openstreetmap.org' },
     { id: 'osrm', titolo: 'OSRM on OpenStreetMap data (distances and times, free-flowing traffic)', url: 'https://router.project-osrm.org' },
   ],
