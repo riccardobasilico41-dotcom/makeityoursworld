@@ -37,7 +37,7 @@ const T = {
     durata: 'Durata',
     stile: 'Tipologia',
     quando: 'Quando andare',
-    mese: 'Quando ci sono andato',
+    mese: 'Il mese del mio viaggio',
     meseNota: 'Il mese in cui l’ho fatto io, non il periodo migliore: c’è solo per alcuni viaggi.',
     altri: 'Altri filtri',
     tutte: 'Tutte',
@@ -72,7 +72,7 @@ const T = {
     durata: 'Length',
     stile: 'Type',
     quando: 'When to go',
-    mese: 'When I went',
+    mese: 'The month of my trip',
     meseNota: 'The month I actually went, not the best time to go: only some trips have it.',
     altri: 'More filters',
     tutte: 'All',
@@ -106,7 +106,7 @@ const T = {
     durata: 'Duración',
     stile: 'Tipo',
     quando: 'Cuándo ir',
-    mese: 'Cuándo fui yo',
+    mese: 'El mes de mi viaje',
     meseNota: 'El mes en que lo hice yo, no la mejor época: solo lo tienen algunos viajes.',
     altri: 'Más filtros',
     tutte: 'Todas',
@@ -145,7 +145,7 @@ type Filtri = Record<ChiaveFiltro, string>
 
 // campi del modulo: anello rosso proprio (il filo globale resterebbe sotto il bordo nero)
 const FOCUS_CAMPO = 'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-2'
-const SELECT = `min-h-11 w-full rounded-none border-2 border-ink bg-white px-3 text-sm text-ink ${FOCUS_CAMPO}`
+const SELECT = `min-h-11 w-full rounded-none border-2 border-ink bg-white px-3 text-sm text-ink disabled:cursor-not-allowed disabled:border-ink/30 disabled:text-stone ${FOCUS_CAMPO}`
 const ETICHETTA = 'mb-1.5 block text-xs font-semibold uppercase tracking-wider text-stone'
 
 const maiuscola = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
@@ -159,7 +159,7 @@ const PANNELLO_VUOTO: Record<ChiavePannello, ''> = { area: '', paese: '', durata
 
 /**
  * Catalogo dell'archivio /viaggi (Travel Finder): ricerca, area, Paese, durata e «Quando
- * andare» sempre in vista; tipologia e «Quando ci sono andato» in «Altri filtri» (sul telefono
+ * andare» sempre in vista; tipologia e «Il mese del mio viaggio» in «Altri filtri» (sul telefono
  * tutto nel pannello). Filtri combinabili e scritti nell'URL (contratto in
  * src/lib/viaggi-filtri-stato.ts), conteggi accanto a ogni opzione, filtri applicati
  * rimovibili uno per uno, ordinamento per durata, «Indietro» del browser che li ripercorre.
@@ -572,7 +572,7 @@ function Campo({ id, label, children }: { id: string; label: string; children: R
 }
 
 /**
- * I campi `quali` (area, Paese, durata, quando andare, tipologia, quando ci sono andato), con
+ * I campi `quali` (area, Paese, durata, quando andare, tipologia, il mese del mio viaggio), con
  * quanti viaggi resterebbero scegliendo ciascuna opzione.
  */
 function Controlli({
@@ -595,11 +595,29 @@ function Controlli({
   const id = useId()
   const nomeMese = (m: string) => maiuscola(NOMI_MESI[lingua][Number(m) - 1])
   const paesiArea = paesi.filter((p) => !filtri.area || p.area === filtri.area || p.slug === filtri.paese)
-  const opzione = (valore: string, testo: string, n: number, selezionato: boolean) => (
-    <option key={valore} value={valore} disabled={n === 0 && !selezionato}>
-      {testo} ({n})
-    </option>
-  )
+  // Opzioni con il conteggio: a zero sono spente; nei Paesi (lista lunga) a zero spariscono proprio.
+  // Se nessuna opzione darebbe risultati (ricerca senza esiti) si spegne tutto il campo.
+  type Scelta = { valore: string; testo: string; n: number }
+  const opzioni = (lista: Scelta[], scelto: string, nascondiZero = false) =>
+    lista
+      .filter((o) => !nascondiZero || o.n > 0 || o.valore === scelto)
+      .map((o) => (
+        <option key={o.valore} value={o.valore} disabled={o.n === 0 && o.valore !== scelto}>
+          {o.testo} ({o.n})
+        </option>
+      ))
+  const spento = (lista: Scelta[], scelto: string) => !scelto && lista.every((o) => o.n === 0)
+
+  const scelteArea: Scelta[] = AREE.map((a) => {
+    // stesso conto del cambio d'area: il Paese fuori dall'area verrebbe tolto
+    const paeseResta = !filtri.paese || paesi.find((p) => p.slug === filtri.paese)?.area === a.slug
+    return { valore: a.slug, testo: a.nome[lingua], n: conta({ ...filtri, area: a.slug, paese: paeseResta ? filtri.paese : '' }) }
+  })
+  const sceltePaese: Scelta[] = paesiArea.map((p) => ({ valore: p.slug, testo: etichettaPaese(p), n: conta({ ...filtri, paese: p.slug }) }))
+  const scelteDurata: Scelta[] = FASCE_DURATA.map((f) => ({ valore: f.id, testo: t.fasce[f.id], n: conta({ ...filtri, durata: f.id }) }))
+  const scelteQuando: Scelta[] = MESI.map((m) => ({ valore: m, testo: nomeMese(m), n: conta({ ...filtri, quando: m }) }))
+  const scelteStile: Scelta[] = STILI_NOTI.map((st) => ({ valore: st, testo: maiuscola(etichetta(st, lingua)), n: conta({ ...filtri, stile: st }) }))
+  const scelteMese: Scelta[] = MESI.map((m) => ({ valore: m, testo: nomeMese(m), n: conta({ ...filtri, mese: m }) }))
 
   const campi: Record<ChiavePannello, ReactNode> = {
     area: (
@@ -613,47 +631,67 @@ function Controlli({
             // il Paese scelto resta solo se sta nella nuova area
             aggiorna(paese && area && paese.area !== area ? { area, paese: '' } : { area })
           }}
+          disabled={spento(scelteArea, filtri.area)}
           className={SELECT}
         >
           <option value="">{t.tutte}</option>
-          {AREE.map((a) => {
-            // stesso conto del cambio d'area: il Paese fuori dall'area verrebbe tolto
-            const paeseResta = !filtri.paese || paesi.find((p) => p.slug === filtri.paese)?.area === a.slug
-            const n = conta({ ...filtri, area: a.slug, paese: paeseResta ? filtri.paese : '' })
-            return opzione(a.slug, a.nome[lingua], n, filtri.area === a.slug)
-          })}
+          {opzioni(scelteArea, filtri.area)}
         </select>
       </Campo>
     ),
     paese: (
       <Campo key="paese" id={`${id}-paese`} label={t.paese}>
-        <select id={`${id}-paese`} value={filtri.paese} onChange={(e) => aggiorna({ paese: e.target.value })} className={SELECT}>
+        <select
+          id={`${id}-paese`}
+          value={filtri.paese}
+          onChange={(e) => aggiorna({ paese: e.target.value })}
+          disabled={spento(sceltePaese, filtri.paese)}
+          className={SELECT}
+        >
           <option value="">{t.tutti}</option>
-          {paesiArea.map((p) => opzione(p.slug, etichettaPaese(p), conta({ ...filtri, paese: p.slug }), filtri.paese === p.slug))}
+          {opzioni(sceltePaese, filtri.paese, true)}
         </select>
       </Campo>
     ),
     durata: (
       <Campo key="durata" id={`${id}-durata`} label={t.durata}>
-        <select id={`${id}-durata`} value={filtri.durata} onChange={(e) => aggiorna({ durata: e.target.value })} className={SELECT}>
+        <select
+          id={`${id}-durata`}
+          value={filtri.durata}
+          onChange={(e) => aggiorna({ durata: e.target.value })}
+          disabled={spento(scelteDurata, filtri.durata)}
+          className={SELECT}
+        >
           <option value="">{t.tutte}</option>
-          {FASCE_DURATA.map((f) => opzione(f.id, t.fasce[f.id], conta({ ...filtri, durata: f.id }), filtri.durata === f.id))}
+          {opzioni(scelteDurata, filtri.durata)}
         </select>
       </Campo>
     ),
     quando: (
       <Campo key="quando" id={`${id}-quando`} label={t.quando}>
-        <select id={`${id}-quando`} value={filtri.quando} onChange={(e) => aggiorna({ quando: e.target.value })} className={SELECT}>
+        <select
+          id={`${id}-quando`}
+          value={filtri.quando}
+          onChange={(e) => aggiorna({ quando: e.target.value })}
+          disabled={spento(scelteQuando, filtri.quando)}
+          className={SELECT}
+        >
           <option value="">{t.tutti}</option>
-          {MESI.map((m) => opzione(m, nomeMese(m), conta({ ...filtri, quando: m }), filtri.quando === m))}
+          {opzioni(scelteQuando, filtri.quando)}
         </select>
       </Campo>
     ),
     stile: (
       <Campo key="stile" id={`${id}-stile`} label={t.stile}>
-        <select id={`${id}-stile`} value={filtri.stile} onChange={(e) => aggiorna({ stile: e.target.value })} className={SELECT}>
+        <select
+          id={`${id}-stile`}
+          value={filtri.stile}
+          onChange={(e) => aggiorna({ stile: e.target.value })}
+          disabled={spento(scelteStile, filtri.stile)}
+          className={SELECT}
+        >
           <option value="">{t.tutte}</option>
-          {STILI_NOTI.map((s) => opzione(s, maiuscola(etichetta(s, lingua)), conta({ ...filtri, stile: s }), filtri.stile === s))}
+          {opzioni(scelteStile, filtri.stile)}
         </select>
       </Campo>
     ),
@@ -664,10 +702,11 @@ function Controlli({
           value={filtri.mese}
           onChange={(e) => aggiorna({ mese: e.target.value })}
           aria-describedby={`${id}-mese-nota`}
+          disabled={spento(scelteMese, filtri.mese)}
           className={SELECT}
         >
           <option value="">{t.tutti}</option>
-          {MESI.map((m) => opzione(m, nomeMese(m), conta({ ...filtri, mese: m }), filtri.mese === m))}
+          {opzioni(scelteMese, filtri.mese)}
         </select>
         <p id={`${id}-mese-nota`} className="mt-1 text-xs leading-snug text-stone">
           {t.meseNota}

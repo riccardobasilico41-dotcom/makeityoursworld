@@ -15,17 +15,29 @@ const T = {
  * «Torna su» in basso a destra, per tutte le pagine lunghe: compare dopo circa
  * uno schermo e mezzo di scroll. 48 px, angoli vivi, bordo nero come i bottoni
  * del sito. Con prefers-reduced-motion il ritorno è istantaneo e il bottone
- * appare senza dissolvenza. Nessun altro elemento fisso occupa quell'angolo.
+ * appare senza dissolvenza. Nessun altro elemento fisso occupa quell'angolo; quando arriva il
+ * footer il bottone si toglie, così non copre i link legali.
  */
 export function TornaSu() {
   const t = T[useLingua()]
-  const [visibile, setVisibile] = useState(false)
+  const [scorso, setScorso] = useState(false)
+  // sul telefono il bottone copriva i link legali del footer: quando il footer è in vista sparisce
+  const [footerInVista, setFooterInVista] = useState(false)
+  const visibile = scorso && !footerInVista
+
+  useEffect(() => {
+    const footer = document.querySelector('footer')
+    if (!footer || !('IntersectionObserver' in window)) return
+    const osservatore = new IntersectionObserver(([voce]) => setFooterInVista(voce.isIntersecting))
+    osservatore.observe(footer)
+    return () => osservatore.disconnect()
+  }, [])
 
   useEffect(() => {
     let frame = 0
     const controlla = () => {
       frame = 0
-      setVisibile(window.scrollY > window.innerHeight * 1.5)
+      setScorso(window.scrollY > window.innerHeight * 1.5)
     }
     const onScroll = () => {
       if (!frame) frame = requestAnimationFrame(controlla)

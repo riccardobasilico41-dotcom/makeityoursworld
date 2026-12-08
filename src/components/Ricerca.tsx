@@ -4,13 +4,15 @@ import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from 
 import Image from 'next/image'
 import Link from '@/components/ui/Link'
 import { usePathname, useRouter } from 'next/navigation'
-import { Compass, Landmark, MapPin, Search, Sparkles, Route, X, type LucideIcon } from 'lucide-react'
+import { ArrowRight, Compass, Landmark, Lightbulb, MapPin, Search, Sparkles, Route, X, type LucideIcon } from 'lucide-react'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
 import { localizza } from '@/lib/i18n/percorsi'
 import type { Lingua } from '@/lib/i18n/config'
-import { gruppi as gruppiPerLingua, cerca, preparaIndice, type TipoVoce, type VoceIndice } from '@/lib/ricerca'
+import { gruppi as gruppiPerLingua, cerca, preparaIndice, type IndicePreparato, type TipoVoce, type VoceIndice } from '@/lib/ricerca'
+import { RicercaVuota } from '@/components/RicercaVuota'
+import { caricaVoci } from '@/lib/indice-client'
 
-type Indice = ReturnType<typeof preparaIndice>
+type Indice = IndicePreparato
 
 const T = {
   it: {
@@ -18,15 +20,15 @@ const T = {
     titleBottone: 'Cerca nel sito ( / oppure Ctrl+K )',
     cerca: 'Cerca',
     ariaDialog: 'Cerca nel sito',
-    ariaInput: 'Cerca viaggi, Paesi, destinazioni, esperienze e meraviglie',
+    ariaInput: 'Cerca viaggi, Paesi, destinazioni, consigli, esperienze e meraviglie',
     placeholder: 'Cerca un Paese, una città, un viaggio…',
     chiudi: 'Chiudi la ricerca',
     risultati: (n: number) => `${n} risultati`,
     nessunoPer: (q: string) => `Nessun risultato per "${q}"`,
     errore: 'Non riesco a caricare la ricerca. Riprova fra poco.',
     carico: "Carico l'indice…",
-    istruzioni: 'Scrivi il nome di un Paese, di una città, di un viaggio o di una meraviglia. Frecce per scegliere, Invio per aprire.',
-    nessuno: 'Nessun risultato per',
+    istruzioni: 'Scrivi un Paese, una città, un viaggio o una domanda («visto India», «aurora boreale»). Frecce per scegliere, Invio per aprire.',
+    tutti: (q: string) => `Tutti i risultati per «${q}»`,
     listaRisultati: 'Risultati',
   },
   en: {
@@ -34,15 +36,15 @@ const T = {
     titleBottone: 'Search the site ( / or Ctrl+K )',
     cerca: 'Search',
     ariaDialog: 'Search the site',
-    ariaInput: 'Search trips, countries, destinations, experiences and wonders',
+    ariaInput: 'Search trips, countries, destinations, travel tips, experiences and wonders',
     placeholder: 'Search a country, a city, a trip…',
     chiudi: 'Close search',
     risultati: (n: number) => `${n} results`,
     nessunoPer: (q: string) => `No results for "${q}"`,
     errore: "I can't load the search. Try again in a moment.",
     carico: 'Loading the index…',
-    istruzioni: 'Type the name of a country, a city, a trip or a wonder. Arrow keys to choose, Enter to open.',
-    nessuno: 'No results for',
+    istruzioni: 'Type a country, a city, a trip or a question (“India visa”, “northern lights”). Arrow keys to choose, Enter to open.',
+    tutti: (q: string) => `All results for “${q}”`,
     listaRisultati: 'Results',
   },
   es: {
@@ -50,39 +52,36 @@ const T = {
     titleBottone: 'Buscar en el sitio ( / o Ctrl+K )',
     cerca: 'Buscar',
     ariaDialog: 'Buscar en el sitio',
-    ariaInput: 'Buscar viajes, países, destinos, experiencias y maravillas',
+    ariaInput: 'Buscar viajes, países, destinos, consejos, experiencias y maravillas',
     placeholder: 'Busca un país, una ciudad, un viaje…',
     chiudi: 'Cerrar la búsqueda',
     risultati: (n: number) => `${n} resultados`,
     nessunoPer: (q: string) => `Ningún resultado para "${q}"`,
     errore: 'No puedo cargar la búsqueda. Inténtalo de nuevo en un momento.',
     carico: 'Cargando el índice…',
-    istruzioni: 'Escribe el nombre de un país, una ciudad, un viaje o una maravilla. Flechas para elegir, Intro para abrir.',
-    nessuno: 'Ningún resultado para',
+    istruzioni: 'Escribe un país, una ciudad, un viaje o una pregunta («visado India», «aurora boreal»). Flechas para elegir, Intro para abrir.',
+    tutti: (q: string) => `Todos los resultados para «${q}»`,
     listaRisultati: 'Resultados',
   },
 } satisfies Record<Lingua, Record<string, string | ((a: never) => string)>>
 
-// L'indice si scarica una volta sola, alla prima apertura.
-const promesseIndice: Partial<Record<Lingua, Promise<Indice>>> = {}
+// L'indice si scarica una volta sola, alla prima apertura, e si prepara una volta per lingua.
+const preparati: Partial<Record<Lingua, Promise<Indice>>> = {}
 function caricaIndice(lingua: Lingua): Promise<Indice> {
-  promesseIndice[lingua] ??= fetch(localizza('/cerca.json', lingua))
-    .then((r) => {
-      if (!r.ok) throw new Error(String(r.status))
-      return r.json() as Promise<VoceIndice[]>
-    })
+  preparati[lingua] ??= caricaVoci(lingua)
     .then(preparaIndice)
     .catch((e) => {
-      delete promesseIndice[lingua]
+      delete preparati[lingua]
       throw e
     })
-  return promesseIndice[lingua]!
+  return preparati[lingua]!
 }
 
 const ICONE: Record<TipoVoce, LucideIcon> = {
   paese: Compass,
   destinazione: MapPin,
   viaggio: Route,
+  consiglio: Lightbulb,
   esperienza: Sparkles,
   meraviglia: Landmark,
 }
@@ -327,9 +326,15 @@ export function Ricerca() {
                 {t.istruzioni}
               </p>
             ) : !totale ? (
-              <p className="px-5 py-8 text-stone">
-                {t.nessuno} <span className="font-semibold text-ink">&ldquo;{q}&rdquo;</span>
-              </p>
+              <RicercaVuota
+                q={q}
+                chiudi={chiudi}
+                scegli={(p) => {
+                  setQuery(p)
+                  setAttivo(0)
+                  inputRef.current?.focus()
+                }}
+              />
             ) : null}
 
             <div id={idLista} role="listbox" aria-label={t.listaRisultati} hidden={!totale} className="pb-3">
@@ -382,6 +387,18 @@ export function Ricerca() {
                 )
               })}
             </div>
+            {totale > 0 && (
+              <p className="border-t border-ink/15 px-5 py-3">
+                <Link
+                  href={`/cerca?q=${encodeURIComponent(q)}`}
+                  onClick={chiudi}
+                  className="group inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-rosso"
+                >
+                  {t.tutti(q)}
+                  <ArrowRight size={15} aria-hidden="true" className="transition-transform duration-150 group-hover:translate-x-0.5" />
+                </Link>
+              </p>
+            )}
           </div>
         </div>
       </dialog>

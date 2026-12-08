@@ -144,12 +144,16 @@ export function punteggio(v: ViaggioQuiz, r: Risposte): Risultato {
     } else punti -= 3
   }
 
+  // Il budget pesa quasi quanto la durata: con «basso» un Paese caro (o anche solo medio) in cima
+  // sembrava un errore. Con «alto» un Paese economico resta in gara, si può spendere poco anche avendo di più.
   if (r.budget) {
     const d = Math.abs(BUDGET.indexOf(v.costo) - BUDGET.indexOf(r.budget))
     if (d === 0) {
-      punti += 1.5
+      punti += r.budget === 'medio' ? 1.5 : 3
       if (r.budget !== 'medio') motivi.push({ tipo: 'budget', budget: r.budget })
-    } else if (d === 2) punti -= 2
+    } else if (r.budget === 'basso') punti -= d === 1 ? 2 : 5
+    else if (r.budget === 'alto') punti -= d === 1 ? 0.5 : 1.5
+    else punti -= 0.5
   }
 
   if (r.con && r.con !== 'solo' && v.compagnia.includes(r.con)) {

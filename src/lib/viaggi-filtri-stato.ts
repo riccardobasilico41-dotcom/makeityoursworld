@@ -8,7 +8,7 @@ import { AREE } from './aree'
  * Contratto URL (lo usano anche i link dalla home, dalle pagine Paese e area):
  *   /viaggi?q=<testo>&area=<slug area>&paese=<slug paese>&durata=<fascia>&quando=<1-12>&stile=<stile>&mese=<1-12>
  * `quando` = «Quando andare», sui mesi consigliati (TripMeta.mesiConsigliati);
- * `mese` = «Quando ci sono andato», sui mesi reali del viaggio (mesiDaPeriodo).
+ * `mese` = «Il mese del mio viaggio» (prima «Quando ci sono andato»), sui mesi reali del viaggio (mesiDaPeriodo).
  * Un solo valore per parametro; parametri e valori sconosciuti vengono ignorati.
  * `ordine` (durata-asc | durata-desc) è facoltativo e non fa parte dei filtri.
  */
