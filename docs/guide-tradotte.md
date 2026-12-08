@@ -71,6 +71,7 @@ Serve il dev server acceso (la pagina di stampa esiste solo in sviluppo) e gli s
 ```sh
 PATH=$HOME/.local/node/bin:$PATH npx next dev -p 3400
 node tools/guida-pdf.cjs <slug> "<Nome per il file>" 3400 en   # oppure es
+~/.local/pdf-tools/py/bin/python tools/comprimi-guide.py --lingua en   # comprime e aggiorna guide-pdf-en.json
 node tools/controlla-guide-pdf.mjs
 ```
 
