@@ -61,6 +61,16 @@ import { guidaArabiaSaudita } from './arabia-saudita-itinerario'
 import { guidaStopoverGolfo } from './stopover-golfo'
 import { guidaPragaWeekend } from './praga-weekend'
 import { guidaViennaWeekend } from './vienna-weekend'
+import { guidaParigi } from './parigi-5-giorni'
+import { guidaNormandiaBretagna } from './normandia-bretagna'
+import { guidaCastelliLoira } from './castelli-loira'
+import { guidaBordeaux } from './bordeaux-e-vigneti'
+import { guidaRotteDeiViniFrancia } from './rotte-dei-vini-francia'
+import { guidaProvenzaCamargue } from './provenza-camargue'
+import { guidaCostaAzzurra } from './costa-azzurra'
+import { guidaAndalusia } from './andalusia-itinerario'
+import { guidaLisbona } from './lisbona-weekend'
+import { guidaAmsterdamWeekend } from './amsterdam-weekend'
 
 /**
  * Guide PDF tradotte in inglese: slug del viaggio (italiano, canonico) → guida.
@@ -139,4 +149,14 @@ export const guide: Record<string, Guida> = {
   'stopover-golfo': guidaStopoverGolfo,
   'praga-weekend': guidaPragaWeekend,
   'vienna-weekend': guidaViennaWeekend,
+  'parigi-5-giorni': guidaParigi,
+  'normandia-bretagna': guidaNormandiaBretagna,
+  'castelli-loira': guidaCastelliLoira,
+  'bordeaux-e-vigneti': guidaBordeaux,
+  'rotte-dei-vini-francia': guidaRotteDeiViniFrancia,
+  'provenza-camargue': guidaProvenzaCamargue,
+  'costa-azzurra': guidaCostaAzzurra,
+  'andalusia-itinerario': guidaAndalusia,
+  'lisbona-weekend': guidaLisbona,
+  'amsterdam-weekend': guidaAmsterdamWeekend,
 }
