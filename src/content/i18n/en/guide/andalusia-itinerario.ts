@@ -1,0 +1,482 @@
+import type { Guida } from '@/content/guide/types'
+
+/**
+ * PDF guide «Andalusia in 9 days», English translation of
+ * src/content/guide/andalusia-itinerario.ts. The story comes from
+ * src/content/viaggi/64-andalusia-itinerario.md; opening hours, prices and contacts
+ * checked on the web on 2 Nov 2026 (sources at the end, by id).
+ *
+ * Distances and times: OSRM router on OpenStreetMap data, no traffic.
+ * Coordinates: OpenStreetMap (Nominatim).
+ */
+
+export const guidaAndalusia: Guida = {
+  slug: 'andalusia-itinerario',
+  tripSlug: 'andalusia-itinerario',
+  paese: 'Spain',
+  titolo: 'Andalusia',
+  sottotitolo: 'Seville, Córdoba, Granada and Ronda in nine days, by train and then by car, with opening hours, tickets and addresses to do it again.',
+  autore: 'Rick',
+  verificatoAl: 'November 2026',
+  intro: [
+    'Nine days in Andalusia with friends: Seville, Córdoba and Granada by train and bus, then a hire car from Granada for Ronda and the pueblos blancos, dropped off in Málaga.',
+    'The story is on the website. Here you will find the 2026 opening hours and prices of the monuments, addresses, coordinates, the kilometres of each leg and the numbers you need if something goes wrong.',
+    'I double-checked everything in November 2026 on the monuments\' official websites. Book the Alhambra as soon as you have your dates: it is the one thing that can ruin the trip.',
+  ],
+  cosaInPiu: [
+    'A page for each day with 2026 opening hours, tickets, addresses and GPS coordinates',
+    'Kilometres and times of the Seville-Córdoba-Granada-Ronda-Málaga legs',
+    'How to buy Alhambra tickets and what to know about the Nasrid Palaces time slot',
+    'Emergency numbers, the Italian consulates in charge, compulsory registration at accommodation',
+    'Packing list, a budget to fill in and a Spanish phrasebook',
+  ],
+  tappe: [
+    { nome: 'Seville', gps: [37.38592, -5.99314], giorno: 'Days 1-2', etichetta: 'sinistra' },
+    { nome: 'Córdoba', gps: [37.87903, -4.77945], giorno: 'Days 3-4', etichetta: 'destra' },
+    { nome: 'Granada', gps: [37.17605, -3.58811], giorno: 'Days 4-6', etichetta: 'destra' },
+    { nome: 'Setenil', gps: [36.86218, -5.1787], giorno: 'Day 8', etichetta: 'sopra' },
+    { nome: 'Ronda', gps: [36.74071, -5.16588], giorno: 'Days 7-9', etichetta: 'sinistra' },
+    { nome: 'Málaga airport', gps: [36.67854, -4.49996], giorno: 'Day 9', etichetta: 'destra' },
+  ],
+  giorni: [
+    {
+      numero: 1,
+      titolo: 'Arrival in Seville: the Cathedral and the Giralda',
+      paginaSito: '/destinazioni/spagna/siviglia',
+      racconto:
+        'We landed at San Pablo and made our way into the centre. In the afternoon the Cathedral, with Columbus\'s tomb, and the climb up the Giralda, which goes up ramps rather than stairs. In the evening a stroll through the Barrio de Santa Cruz.',
+      tratte: [{ da: 'Seville airport (SVQ)', a: 'Cathedral', km: 11, minuti: 20 }],
+      luoghi: [
+        {
+          nome: 'Cathedral and Giralda',
+          indirizzo: 'Avenida de la Constitución s/n, 41001 Sevilla',
+          orari: 'Mon-Sat 10:45-18:00 (ticket office until 17:00); Sunday 14:30-19:00 (ticket office until 18:00). May change because of services',
+          biglietto: '€13 online, €14 at the ticket office (2026 prices); includes the Church of El Salvador',
+          telefono: '+34 954 214 971',
+          web: 'catedraldesevilla.es',
+          gps: [37.38592, -5.99314],
+          nota: 'The visit takes about 75 minutes.',
+          fonti: ['catedral', 'osm'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Seville, Barrio de Santa Cruz or Triana (name of the accommodation not noted down).',
+      costiNoti: ['Cathedral and Giralda: €13 online'],
+      nota: 'Viaggiare Sicuri reports pickpocketing at Plaza de España, in Santa Cruz and in the car parks near the Cathedral.',
+    },
+    {
+      numero: 2,
+      titolo: 'Real Alcázar, Triana and flamenco',
+      paginaSito: '/esperienze/spagna/flamenco-triana',
+      racconto:
+        'In the morning the Real Alcázar, with its patios, gardens and the Hall of the Ambassadors. In the afternoon we crossed the Guadalquivir to Triana: first tapas at the Mercado, then the backstreets. In the evening flamenco in a small tablao, with no amplification.',
+      tratte: [],
+      senzaStrada: 'All on foot: from the Alcázar to the Mercado de Triana is just over a kilometre, Isabel II bridge included.',
+      luoghi: [
+        {
+          nome: 'Real Alcázar of Seville',
+          indirizzo: 'Patio de Banderas s/n, 41004 Sevilla',
+          orari: 'October-March 09:30-17:00; April-September 09:30-19:00. Ticket office at the Patio de Banderas from 09:00, cards only',
+          biglietto: '€15.50; reduced €8; free for under-13s with an adult (a ticket is still required)',
+          telefono: '+34 854 760 426',
+          web: 'alcazarsevilla.org',
+          gps: [37.38321, -5.99018],
+          fonti: ['alcazar', 'alcazar-visita', 'osm'],
+        },
+        {
+          nome: 'Mercado de Triana',
+          indirizzo: 'Plaza del Altozano, Triana',
+          gps: [37.38575, -6.00355],
+          nota: 'Stall opening hours not checked.',
+          fonti: ['osm'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Same accommodation in Seville.',
+      costiNoti: ['Real Alcázar: €15.50'],
+    },
+    {
+      numero: 3,
+      titolo: 'Córdoba: the Mezquita',
+      paginaSito: '/destinazioni/spagna/cordoba',
+      racconto:
+        'AVE train to Córdoba, about 45 minutes. The whole afternoon went to the Mezquita-Catedral: the columns, the two-coloured arches, the Mihrab and the Renaissance chapel in the middle. In the evening the Judería, around the Calleja de las Flores.',
+      tratte: [{ da: 'Sevilla Santa Justa', a: 'Córdoba', km: 140, minuti: 97, mezzo: 'AVE train', nelMioViaggio: 'about 45 minutes by AVE' }],
+      luoghi: [
+        {
+          nome: 'Mezquita-Catedral',
+          indirizzo: 'Calle Cardenal Herrero 1, 14003 Córdoba',
+          biglietto: 'General admission €15',
+          telefono: '+34 957 470 512',
+          web: 'mezquita-catedraldecordoba.es',
+          gps: [37.87903, -4.77945],
+          nota: 'The website publishes opening hours day by day with a dedicated tool: check them for your date (on 2 Nov 2026, for example, 10:00-17:00).',
+          fonti: ['mezquita', 'mezquita-orari', 'osm'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Córdoba, Judería (name of the accommodation not noted down).',
+      costiNoti: ['Mezquita: €15'],
+      nota: 'Viaggiare Sicuri also flags the Judería and the Mezquita for pickpocketing.',
+    },
+    {
+      numero: 4,
+      titolo: 'Córdoba and transfer to Granada',
+      racconto:
+        'In the morning the Alcázar de los Reyes Cristianos and the Roman Bridge, with the classic view of the Mezquita from the other bank. In the early afternoon a bus to Granada, and in the evening a first walk around the Cathedral.',
+      tratte: [{ da: 'Córdoba', a: 'Granada, bus station', km: 162, minuti: 126, mezzo: 'bus or train', nelMioViaggio: '2-3 hours' }],
+      luoghi: [
+        {
+          nome: 'Alcázar de los Reyes Cristianos',
+          indirizzo: 'Calle Puerta Sevilla, Córdoba',
+          web: 'alcazardelosreyescristianos.cordoba.es',
+          gps: [37.87523, -4.78306],
+          nota: 'Opening hours and price not checked: the official website could not be reached.',
+          fonti: ['osm'],
+        },
+        {
+          nome: 'Roman Bridge',
+          indirizzo: 'In front of the Puerta del Puente',
+          gps: [37.87665, -4.77796],
+          nota: 'Free, always open. The view of the Mezquita is from the south bank, towards the Torre de la Calahorra.',
+          fonti: ['osm'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Granada, Albaicín or the centre near the Cathedral (name not noted down).',
+      nota: 'If your trip falls in May, Córdoba\'s Patios are open to the public: worth an extra day.',
+    },
+    {
+      numero: 5,
+      titolo: 'Granada: the Alhambra and the Generalife',
+      paginaSito: '/esperienze/spagna/alhambra-visita',
+      racconto:
+        'Almost a whole day at the Alhambra: the Nasrid Palaces with the Patio de los Leones, which can only be visited in the time slot printed on the ticket, the Alcazaba and the gardens of the Generalife.',
+      tratte: [],
+      senzaStrada: 'From the centre you walk up to the Alhambra along the Cuesta de Gomérez (20-30 minutes) or take the city minibuses.',
+      luoghi: [
+        {
+          nome: 'Alhambra and Generalife',
+          indirizzo: 'Calle Real de la Alhambra s/n, 18009 Granada',
+          orari: '1 April-14 October 08:30-20:00; 15 October-31 March 08:30-18:00. Closed 25 December and 1 January',
+          biglietto: 'General daytime visit €22.27 plus online fee; gardens only €12.73',
+          telefono: 'Visitors: +34 958 027 971',
+          web: 'alhambra-patronato.es',
+          gps: [37.17605, -3.58811],
+          nota: 'The Nasrid Palaces time printed on the ticket is binding: if you miss it, you do not get in. Buy only from the official website.',
+          fonti: ['alhambra-orari', 'alhambra', 'osm'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Same accommodation in Granada.',
+      costiNoti: ['Alhambra general admission: €22.27 plus fee'],
+    },
+    {
+      numero: 6,
+      titolo: 'Granada: Albaicín and Sacromonte',
+      paginaSito: '/esperienze/spagna/zambra-sacromonte',
+      racconto:
+        'In the morning we got lost in the Albaicín all the way up to the Mirador de San Nicolás, with the Alhambra in front and the Sierra Nevada behind. In the afternoon we climbed to Sacromonte, the cave-house quarter, and in the evening a zambra in one of the cuevas.',
+      tratte: [],
+      senzaStrada: 'On foot, uphill all the way. For the Albaicín there are also city minibuses from Plaza Nueva.',
+      luoghi: [
+        {
+          nome: 'Mirador de San Nicolás',
+          indirizzo: 'Plaza Mirador de San Nicolás, Albaicín',
+          gps: [37.18104, -3.59266],
+          nota: 'At sunset it is packed: get there early. Watch your bags and phones.',
+          fonti: ['osm'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Same accommodation in Granada.',
+      nota: 'In Granada a free tapa comes with every drink: three or four bars are enough for dinner.',
+    },
+    {
+      numero: 7,
+      titolo: 'From Granada to Ronda',
+      paginaSito: '/destinazioni/spagna/ronda-pueblos-blancos',
+      racconto:
+        'We picked up the car in Granada and drove to Ronda through the Serranía. In the afternoon a first look at the Puente Nuevo, more than a hundred metres above the Tajo gorge, and part of the way down towards the Mirador de Aldehuela to see it from below.',
+      tratte: [{ da: 'Granada', a: 'Ronda', km: 179, minuti: 158, nelMioViaggio: '2.5-3 hours' }],
+      luoghi: [
+        {
+          nome: 'Puente Nuevo',
+          indirizzo: 'Calle Armiñán, Ronda',
+          gps: [36.74071, -5.16588],
+          nota: 'You can cross the bridge freely.',
+          fonti: ['osm'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Ronda, old town near the Puente Nuevo (name not noted down).',
+    },
+    {
+      numero: 8,
+      titolo: 'Ronda and the pueblos blancos',
+      racconto:
+        'In the morning the Plaza de Toros, one of the oldest bullrings in Spain, and the Baños Árabes. In the afternoon we drove to Setenil de las Bodegas, with its houses under the rock, and stopped at a winery in the Ronda area.',
+      tratte: [
+        { da: 'Ronda', a: 'Setenil de las Bodegas', km: 19, minuti: 31 },
+        { da: 'Setenil de las Bodegas', a: 'Ronda', km: 19, minuti: 29 },
+      ],
+      luoghi: [
+        {
+          nome: 'Plaza de Toros and museum (Real Maestranza)',
+          indirizzo: 'Calle Virgen de la Paz 15, 29400 Ronda',
+          orari: 'November-February 10:00-18:00; March and October 10:00-19:00; April-September 10:00-20:00',
+          biglietto: '€10; with audio guide €12',
+          telefono: 'Ticket office +34 952 874 132 · office +34 952 871 539',
+          web: 'rmcr.org',
+          gps: [36.74192, -5.16736],
+          nota: 'In late 2026 there are consolidation works: check before you go.',
+          fonti: ['rmcr', 'rmcr-visita', 'osm'],
+        },
+        {
+          nome: 'Baños Árabes',
+          indirizzo: 'Camino Baños Árabes, Ronda',
+          gps: [36.73899, -5.16271],
+          nota: 'Opening hours and price not checked.',
+          fonti: ['osm'],
+        },
+        {
+          nome: 'Setenil de las Bodegas',
+          indirizzo: 'Province of Cádiz',
+          gps: [36.86218, -5.1787],
+          nota: 'Park outside the centre: the streets under the rock are narrow.',
+          fonti: ['osm'],
+        },
+      ],
+      mangiare: [],
+      dormire: 'Same accommodation in Ronda.',
+      costiNoti: ['Plaza de Toros: €10'],
+    },
+    {
+      numero: 9,
+      titolo: 'Ronda and home from Málaga',
+      racconto:
+        'The last morning free in La Ciudad, the Moorish quarter on the other side of the bridge. Then an hour and a half by car to Málaga, car drop-off and flight.',
+      tratte: [{ da: 'Ronda', a: 'Málaga airport (AGP)', km: 98, minuti: 105, nelMioViaggio: 'about 1.5 hours' }],
+      luoghi: [],
+      mangiare: [],
+      dormire: 'No overnight stay.',
+      nota: 'Leave some margin: the A-357 and the A-7 towards the airport fill up on Fridays and Sundays.',
+    },
+  ],
+  mappa: {
+    percorso: ['Seville', 'Córdoba', 'Granada', 'Ronda', 'Setenil', 'Ronda'],
+    ritorno: ['Ronda', 'Málaga'],
+    legenda: 'Solid line: the loop from Seville to Ronda. Dashed line: the final transfer to Málaga.',
+    notaTempi: 'Driving times without traffic (OSRM on OpenStreetMap). By AVE, Seville-Córdoba takes about 45 minutes.',
+    notaTempiFonti: ['osrm'],
+    scalaKm: 50,
+  },
+  primaDiPartire: [
+    {
+      titolo: 'Documents and entry',
+      righe: [
+        { voce: 'Document', valore: 'For Italian citizens: a valid electronic ID card (CIE) or passport. Spain is in the EU and Schengen: no visa.', fonti: ['vs'] },
+        { voce: 'Registration', valore: 'Since 2 Dec 2024 accommodation and car hire companies must record guests\' details (Real Decreto 933/2021): at check-in you will be asked for more information than usual.', fonti: ['vs'] },
+        { voce: 'Health', valore: 'Bring your European Health Insurance Card (EHIC, the Italian TEAM). Viaggiare Sicuri still recommends insurance covering medical expenses and repatriation.', fonti: ['vs'] },
+      ],
+    },
+    {
+      titolo: 'Bookings',
+      righe: [
+        { voce: 'Alhambra', valore: 'Only on the official website, as soon as you have your dates. In high season and at Easter it sells out weeks ahead. Keep your ID with you: the Nasrid Palaces time is binding.', fonti: ['alhambra-orari'] },
+        { voce: 'Real Alcázar', valore: 'Online or at the Patio de Banderas ticket office, which takes cards only.', fonti: ['alcazar-visita'] },
+        { voce: 'Trains', valore: 'AVE and regional trains on renfe.com. Between Córdoba and Granada the bus is often more practical.' },
+        { voce: 'Car', valore: 'Hire one only from Granada onwards: in the three big cities it is of little use and parking costs money.' },
+      ],
+    },
+    {
+      titolo: 'Climate, money, power',
+      righe: [
+        { voce: 'When', valore: 'March-May and September-early November. From June to August Seville and Córdoba often go above 36 °C: Córdoba reached 47.6 °C in 2021.' },
+        { voce: 'Currency', valore: 'Euro. Cards almost everywhere; keep some coins for tapas bars.' },
+        { voce: 'Power', valore: '230 V, type C and F sockets, which take two-pin plugs as in Italy; the Italian three-pin plug (pins in a row) needs an adapter.', fonti: ['prese'] },
+      ],
+    },
+    {
+      titolo: 'Safety',
+      righe: [
+        { voce: 'Pickpocketing', valore: 'Seville (Plaza de España, Santa Cruz, car parks near the Cathedral) and Córdoba (Judería, Mezquita). Originals in the safe, a copy with you.', fonti: ['vs'] },
+        { voce: 'Car', valore: 'Frequent breathalyser checks, especially at weekends. Leave nothing in view in the parked car.', fonti: ['vs'] },
+        { voce: 'Fires', valore: 'In summer the risk is high: no fires in the woods, follow the AEMET warnings.', fonti: ['vs'] },
+      ],
+    },
+  ],
+  emergenze: {
+    numeri: [
+      { voce: 'Emergencies (single number, operators also speak Italian)', valore: '112', fonti: ['vs'] },
+      { voce: 'Italian Consulate General in Madrid, emergency on-call number', valore: '+34 629 842 287', fonti: ['vs'] },
+    ],
+    ambasciata: [
+      {
+        nome: 'Consulate General of Italy in Madrid',
+        cosa: 'In charge of Andalusia. Information Mon-Thu 12:00-13:00 on +34 646 437 890',
+        indirizzo: 'Calle Agustín de Betancourt 3, 28003 Madrid',
+        telefono: '+34 91 210 6912 · info.madrid@esteri.it',
+        web: 'consmadrid.esteri.it',
+        stato: 'ufficiale',
+        fonti: ['vs', 'rete-madrid'],
+      },
+      {
+        nome: 'Honorary Consulate of Italy in Seville',
+        cosa: 'Also in charge of Córdoba. By appointment only',
+        indirizzo: 'Calle Fabiola 10, 41004 Sevilla',
+        telefono: '+34 954 226 964 · siviglia.onorario@esteri.it',
+        stato: 'ufficiale',
+        fonti: ['rete-madrid'],
+      },
+      {
+        nome: 'Honorary Consulate of Italy in Málaga',
+        cosa: 'Also in charge of Granada and Ronda',
+        indirizzo: 'Calle Cuarteles 27, 1st floor, 29002 Málaga',
+        telefono: 'malaga.onorario@esteri.it',
+        stato: 'ufficiale',
+        avviso: 'Phone number not published.',
+        fonti: ['rete-madrid'],
+      },
+      {
+        nome: 'Embassy of Italy in Madrid',
+        cosa: 'Switchboard',
+        indirizzo: 'Calle Lagasca 98, 28006 Madrid',
+        telefono: '+34 91 423 3300',
+        web: 'ambmadrid.esteri.it',
+        stato: 'ufficiale',
+        fonti: ['vs'],
+      },
+    ],
+    ospedali: [
+      { nome: 'Hospital Universitario Virgen del Rocío', cosa: 'Seville, public', stato: 'ufficiale', avviso: 'Phone number not checked: in an emergency call 112.', fonti: [] },
+      { nome: 'Hospital Universitario Reina Sofía', cosa: 'Córdoba, public', stato: 'ufficiale', avviso: 'Phone number not checked: in an emergency call 112.', fonti: [] },
+      { nome: 'Hospital Universitario Virgen de las Nieves', cosa: 'Granada, public', stato: 'ufficiale', avviso: 'Phone number not checked: in an emergency call 112.', fonti: [] },
+    ],
+  },
+  contatti: [
+    {
+      gruppo: 'Monuments and transport',
+      voci: [
+        { nome: 'Patronato de la Alhambra', cosa: 'Tickets and information', web: 'alhambra-patronato.es', telefono: '+34 958 027 971', stato: 'ufficiale', fonti: ['alhambra'] },
+        { nome: 'Real Alcázar of Seville', cosa: 'Tickets', web: 'alcazarsevilla.org', telefono: '+34 854 760 426', stato: 'ufficiale', fonti: ['alcazar'] },
+        { nome: 'Mezquita-Catedral of Córdoba', cosa: 'Tickets and opening hours of the day', web: 'mezquita-catedraldecordoba.es', telefono: '+34 957 470 512', stato: 'ufficiale', fonti: ['mezquita'] },
+        { nome: 'Renfe', cosa: 'AVE and regional trains', web: 'renfe.com', stato: 'ufficiale', fonti: [] },
+      ],
+    },
+  ],
+  budget: {
+    righe: [
+      { voce: 'Flights Italy-Seville and Málaga-Italy' },
+      { voce: 'Accommodation, 8 nights' },
+      { voce: 'AVE Seville-Córdoba' },
+      { voce: 'Bus Córdoba-Granada' },
+      { voce: 'Hire car Granada-Málaga, 3 days', nota: 'plus fuel and parking' },
+      { voce: 'Cathedral and Giralda', costo: '€13' },
+      { voce: 'Real Alcázar', costo: '€15.50' },
+      { voce: 'Mezquita', costo: '€15' },
+      { voce: 'Alhambra', costo: '€22.27', nota: 'plus fee' },
+      { voce: 'Plaza de Toros in Ronda', costo: '€10' },
+      { voce: 'Flamenco in Triana and zambra in Sacromonte' },
+      { voce: 'Tapas and dinners' },
+    ],
+    nota: 'The figures are official 2026 prices. Accommodation, flamenco and meals are for you to fill in: they are not in my notes.',
+  },
+  valigia: [
+    { gruppo: 'Documents', voci: ['ID card or passport', 'European Health Insurance Card (EHIC)', 'Driving licence for the hire car', 'Alhambra tickets (same name as on your ID)', 'Credit card', 'This guide, printed'] },
+    { gruppo: 'Clothes', voci: ['Comfortable shoes for climbs and cobbles', 'A layer for the evening, in spring too', 'Hat and sunglasses', 'Covered shoulders for the Cathedral and the Mezquita'] },
+    { gruppo: 'Day pack', voci: ['Water bottle', 'Sun cream', 'Power bank', 'Offline maps for the Serranía'] },
+  ],
+  lingua: {
+    nome: 'Spanish (Castilian)',
+    pronuncia: 'It is read almost as it is written, with pure vowels. «j», and «g» before e/i, are aspirated, like a breathy h; in Andalusia «z», and «c» before e/i, often sound like an «s».',
+  },
+  frasario: [
+    {
+      gruppo: 'Greetings and courtesy',
+      frasi: [
+        { it: 'Good morning', loc: 'buenos días' },
+        { it: 'Good afternoon · Good evening', loc: 'buenas tardes · buenas noches' },
+        { it: 'Thank you', loc: 'gracias' },
+        { it: 'Please', loc: 'por favor' },
+        { it: 'Excuse me', loc: 'perdone' },
+        { it: 'Do you speak English?', loc: '¿habla inglés?' },
+        { it: 'I don\'t understand', loc: 'no entiendo' },
+      ],
+    },
+    {
+      gruppo: 'Getting around and shopping',
+      frasi: [
+        { it: 'Where is…?', loc: '¿dónde está…?' },
+        { it: 'The bus station', loc: 'la estación de autobuses' },
+        { it: 'How much is it?', loc: '¿cuánto cuesta?' },
+        { it: 'The toilet', loc: 'el baño, los aseos' },
+        { it: 'Fill it up, please', loc: 'lleno, por favor' },
+      ],
+    },
+    {
+      gruppo: 'At the table',
+      frasi: [
+        { it: 'A table for four', loc: 'una mesa para cuatro' },
+        { it: 'A small draught beer', loc: 'una caña' },
+        { it: 'A glass of red wine', loc: 'un tinto' },
+        { it: 'The bill, please', loc: 'la cuenta, por favor' },
+      ],
+    },
+    {
+      gruppo: 'Emergencies',
+      frasi: [
+        { it: 'Help!', loc: '¡socorro!' },
+        { it: 'I need a doctor', loc: 'necesito un médico' },
+        { it: 'Hospital · Pharmacy', loc: 'hospital · farmacia' },
+        { it: 'They have stolen my…', loc: 'me han robado…' },
+      ],
+    },
+  ],
+  numeri: [
+    { it: '1', loc: 'uno' },
+    { it: '2', loc: 'dos' },
+    { it: '3', loc: 'tres' },
+    { it: '4', loc: 'cuatro' },
+    { it: '5', loc: 'cinco' },
+    { it: '6', loc: 'seis' },
+    { it: '7', loc: 'siete' },
+    { it: '8', loc: 'ocho' },
+    { it: '9', loc: 'nueve' },
+    { it: '10', loc: 'diez' },
+    { it: '20', loc: 'veinte' },
+    { it: '100', loc: 'cien' },
+  ],
+  pagineSito: [
+    { titolo: 'The trip: Andalusia', path: '/viaggi/andalusia-itinerario' },
+    { titolo: 'Spain, the country page', path: '/destinazioni/spagna' },
+    { titolo: 'Seville', path: '/destinazioni/spagna/siviglia' },
+    { titolo: 'Granada', path: '/destinazioni/spagna/granada' },
+    { titolo: 'Visiting the Alhambra', path: '/esperienze/spagna/alhambra-visita' },
+    { titolo: 'Ronda and the pueblos blancos', path: '/destinazioni/spagna/ronda-pueblos-blancos' },
+  ],
+  nonVerificato: [
+    'Opening hours and prices of the Alcázar de los Reyes Cristianos and of the Baños Árabes in Ronda',
+    'Seasonal opening hours of the Mezquita (the website gives them day by day)',
+    'Phone numbers of the hospitals in Seville, Córdoba and Granada (websites unreachable during the check)',
+    'Prices of the AVE, the Córdoba-Granada bus and car hire',
+    'Names of accommodation, tablaos and restaurants: not noted down in my records',
+  ],
+  consultate: 'Consulted on 2 Nov 2026. Prices and opening hours change: before paying, always check the official source.',
+  fonti: [
+    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), Spain country page', url: 'https://www.viaggiaresicuri.it/schede_paese/ESP.json' },
+    { id: 'rete-madrid', titolo: 'Consulate General of Italy in Madrid, consular network', url: 'https://consmadrid.esteri.it/it/chi-siamo/la-rete-consolare/' },
+    { id: 'catedral', titolo: 'Seville Cathedral, opening hours and prices', url: 'https://www.catedraldesevilla.es/horarios-y-tarifas/' },
+    { id: 'alcazar', titolo: 'Real Alcázar of Seville', url: 'https://www.alcazarsevilla.org/' },
+    { id: 'alcazar-visita', titolo: 'Real Alcázar, plan your visit', url: 'https://alcazarsevilla.org/prepara-la-visita/' },
+    { id: 'mezquita', titolo: 'Mezquita-Catedral of Córdoba', url: 'https://mezquita-catedraldecordoba.es/' },
+    { id: 'mezquita-orari', titolo: 'Mezquita-Catedral, tickets and opening hours', url: 'https://mezquita-catedraldecordoba.es/organiza-la-visita/entradas-y-horarios/' },
+    { id: 'alhambra', titolo: 'Patronato de la Alhambra y Generalife', url: 'https://www.alhambra-patronato.es/' },
+    { id: 'alhambra-orari', titolo: 'Alhambra, opening hours and prices', url: 'https://www.alhambra-patronato.es/visitar/horarios-y-tarifas' },
+    { id: 'rmcr', titolo: 'Real Maestranza de Caballería de Ronda', url: 'https://www.rmcr.org/' },
+    { id: 'rmcr-visita', titolo: 'Real Maestranza, visiting the bullring and museum', url: 'https://www.rmcr.org/visita-plaza-museo/' },
+    { id: 'prese', titolo: 'WorldStandards, plugs and sockets in Spain', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/spain/' },
+    { id: 'osm', titolo: 'OpenStreetMap / Nominatim (coordinates)', url: 'https://nominatim.openstreetmap.org' },
+    { id: 'osrm', titolo: 'OSRM on OpenStreetMap data (distances and times)', url: 'https://router.project-osrm.org' },
+  ],
+}
