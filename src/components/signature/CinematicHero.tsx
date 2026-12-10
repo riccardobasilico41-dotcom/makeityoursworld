@@ -10,7 +10,7 @@ const T = {
   },
   en: {
     label: 'Runaway: a video montage of our trips around the world',
-    titolo: ['The world is yours.', 'Go make it yours.'],
+    titolo: ['The world awaits.', 'Go make it yours.'],
   },
   es: {
     label: 'Runaway: montaje de vídeo de nuestros viajes por el mundo',
