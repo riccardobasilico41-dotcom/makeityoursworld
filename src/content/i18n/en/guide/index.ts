@@ -71,6 +71,16 @@ import { guidaCostaAzzurra } from './costa-azzurra'
 import { guidaAndalusia } from './andalusia-itinerario'
 import { guidaLisbona } from './lisbona-weekend'
 import { guidaAmsterdamWeekend } from './amsterdam-weekend'
+import { guidaBaleari } from './baleari-itinerario'
+import { guidaCanarie } from './canarie-itinerario'
+import { guidaSpagnaNordItinerario } from './spagna-nord-itinerario'
+import { guidaBerlinoWeekend } from './berlino-weekend'
+import { guidaBudapestWeekend } from './budapest-weekend'
+import { guidaCracoviaWeekend } from './cracovia-weekend'
+import { guidaSvizzeraAlpiVan } from './svizzera-alpi-van'
+import { guidaTourDuMontBlanc } from './tour-du-mont-blanc'
+import { guidaSettimanaBiancaFrancia } from './settimana-bianca-francia'
+import { guidaDolomitiRoadtrip } from './dolomiti-roadtrip'
 
 /**
  * Guide PDF tradotte in inglese: slug del viaggio (italiano, canonico) → guida.
@@ -84,7 +94,8 @@ import { guidaAmsterdamWeekend } from './amsterdam-weekend'
  * Le guide britanniche (scozia, irlanda, manchester, brighton) prendono le sezioni
  * Regno Unito dalla traduzione di londra-cotswolds; egitto-mare-luxor-cairo riusa
  * parti di egitto-completo, marocco-citta-imperiali di marocco-itinerario,
- * thailandia-nord di thailandia.
+ * thailandia-nord di thailandia. tour-du-mont-blanc e settimana-bianca-francia prendono
+ * le sezioni Francia da francia-comune.
  */
 export const guide: Record<string, Guida> = {
   'lofoten-estate-2025': guidaLofotenEstate2025,
@@ -159,4 +170,14 @@ export const guide: Record<string, Guida> = {
   'andalusia-itinerario': guidaAndalusia,
   'lisbona-weekend': guidaLisbona,
   'amsterdam-weekend': guidaAmsterdamWeekend,
+  'baleari-itinerario': guidaBaleari,
+  'canarie-itinerario': guidaCanarie,
+  'spagna-nord-itinerario': guidaSpagnaNordItinerario,
+  'berlino-weekend': guidaBerlinoWeekend,
+  'budapest-weekend': guidaBudapestWeekend,
+  'cracovia-weekend': guidaCracoviaWeekend,
+  'svizzera-alpi-van': guidaSvizzeraAlpiVan,
+  'tour-du-mont-blanc': guidaTourDuMontBlanc,
+  'settimana-bianca-francia': guidaSettimanaBiancaFrancia,
+  'dolomiti-roadtrip': guidaDolomitiRoadtrip,
 }
