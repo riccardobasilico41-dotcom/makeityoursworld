@@ -39,7 +39,7 @@ export const guidaNapoli3Giorni: Guida = {
     'The Circumvesuviana to Herculaneum and Pompeii with the minutes from the EAV timetable and the last train in the evening',
     'The Napoli Artecard 3-day sums on the stops of this itinerary',
     'The Vesuvius rules: online ticket with a time slot, last-minute tickets, opening hours month by month',
-    'Emergency numbers, emergency departments in the city, packing list and a glossary of acronyms and signs',
+    'Emergency numbers, A&E (emergency departments) in the city, packing list and a glossary of acronyms and signs',
   ],
   tappe: [
     { nome: 'Capodichino airport', gps: [40.884, 14.28455], giorno: 'arrival', etichetta: 'destra' },
@@ -474,7 +474,7 @@ export const guidaNapoli3Giorni: Guida = {
     {
       gruppo: 'Health and pharmacies',
       frasi: [
-        { it: 'Pronto soccorso', loc: 'Hospital emergency department, open 24 hours; colour code at triage' },
+        { it: 'Pronto soccorso', loc: 'Hospital A&E, open 24 hours; colour code at triage' },
         { it: 'Guardia medica', loc: 'Out-of-hours doctor for nights and public holidays, not for emergencies' },
         { it: 'Farmacia di turno', loc: 'The pharmacy open at night or on public holidays: the list is on the door of every pharmacy' },
       ],

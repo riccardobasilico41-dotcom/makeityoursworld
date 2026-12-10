@@ -49,7 +49,7 @@ const fonti: FonteGuida[] = [
   { id: 'hallgrims', titolo: 'Hallgrímskirkja', url: 'https://hallgrimskirkja.is' },
   { id: 'piscine', titolo: 'Reykjavík, municipal swimming pool fees', url: 'https://reykjavik.is/en/swimming-pools/fees' },
   { id: 'kolaportid', titolo: 'Kolaportið', url: 'https://kolaportid.is' },
-  { id: 'lsh', titolo: 'Landspítali, Fossvogur emergency department', url: 'https://island.is/en/o/landspitali/er-in-fossvogur' },
+  { id: 'lsh', titolo: 'Landspítali, Fossvogur A&E', url: 'https://island.is/en/o/landspitali/er-in-fossvogur' },
   { id: 'sak', titolo: 'Sjúkrahúsið á Akureyri', url: 'https://www.sak.is' },
   { id: 'vegagerdin', titolo: 'Vegagerðin, road conditions', url: 'https://www.vegagerdin.is/en' },
 ]
@@ -403,7 +403,7 @@ export const guidaIslanda2023: Guida = {
       { nome: 'Embassy of Italy in Oslo', cosa: 'Responsible for Iceland, where there is no Italian embassy', indirizzo: 'Inkognitogata 7, 0258 Oslo, Norway', telefono: '+47 23 08 49 00 · emergencies +47 92 42 42 70 · ambasciata.oslo@esteri.it', web: 'amboslo.esteri.it', stato: 'ufficiale', fonti: ['vs'] },
     ],
     ospedali: [
-      { nome: 'Landspítali, Fossvogur emergency department', cosa: 'Reykjavík, university hospital: the country\'s main emergency department', indirizzo: 'Áland 6, 108 Reykjavík', telefono: '+354 543 2000 (emergency department) · +354 543 1000 (switchboard)', stato: 'ufficiale', fonti: ['lsh'] },
+      { nome: 'Landspítali, Fossvogur A&E (emergency department)', cosa: 'Reykjavík, university hospital: the country\'s main A&E', indirizzo: 'Áland 6, 108 Reykjavík', telefono: '+354 543 2000 (A&E) · +354 543 1000 (switchboard)', stato: 'ufficiale', fonti: ['lsh'] },
       { nome: 'Sjúkrahúsið á Akureyri', cosa: 'The hospital of the north, the closest to Mývatn, Húsavík and Ásbyrgi', indirizzo: 'Eyrarlandsvegur, 600 Akureyri', telefono: '+354 463 0100', web: 'sak.is', stato: 'ufficiale', avviso: 'Address and number from secondary sources: double-check them.', fonti: ['sak'] },
     ],
   },

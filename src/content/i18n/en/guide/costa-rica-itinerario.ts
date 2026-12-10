@@ -137,7 +137,7 @@ export const frasiCentroAmerica: { gruppo: string; frasi: FraseGuida[] }[] = [
     frasi: [
       { it: 'Help!', loc: '¡ayuda!' },
       { it: 'I need a doctor', loc: 'necesito un médico' },
-      { it: 'Hospital · Emergency room', loc: 'hospital · emergencias' },
+      { it: 'Hospital · A&E', loc: 'hospital · emergencias' },
       { it: 'Police', loc: 'policía' },
       { it: 'Someone stole my…', loc: 'me robaron…' },
       { it: 'I am allergic to…', loc: 'soy alérgico a…' },
@@ -524,10 +524,10 @@ export const guidaCostaRicaItinerario: Guida = {
       { nome: 'Embassy of Italy in Panama', cosa: 'For the Sixaola-Bocas del Toro variation', indirizzo: 'P.H. Plaza 58, offices 601-603, Calle 58 Este and Avenida Ricardo Arango, Obarrio, Ciudad de Panamá', telefono: '+507 225 8948 · on call +507 6942 7852', web: 'ambpanama.esteri.it', stato: 'ufficiale', fonti: ['vs-pan'] },
     ],
     ospedali: [
-      { nome: 'Hospital Clínica Bíblica', cosa: 'San José, private, 24-hour emergency room', indirizzo: 'Avenida 14, between Calle Central and Calle 1, San José', telefono: '+506 2522 1000', web: 'clinicabiblica.com', stato: 'ufficiale', fonti: ['govuk-cr'] },
+      { nome: 'Hospital Clínica Bíblica', cosa: 'San José, private, 24-hour A&E (emergency department)', indirizzo: 'Avenida 14, between Calle Central and Calle 1, San José', telefono: '+506 2522 1000', web: 'clinicabiblica.com', stato: 'ufficiale', fonti: ['govuk-cr'] },
       { nome: 'Hospital CIMA', cosa: 'San José-Escazú, private', indirizzo: 'Autopista Próspero Fernández (Ruta 27), Escazú', telefono: '+506 2208 1000', stato: 'ufficiale', fonti: ['govuk-cr'] },
       { nome: 'Hospital Metropolitano', cosa: 'San José, private, branches throughout the country', indirizzo: 'Calle 14, Avenida 8, 300 m south of Parque La Merced, San José', telefono: '+506 2521 9595', stato: 'ufficiale', fonti: ['govuk-cr'] },
-      { nome: 'Hospital Dr. Tony Facio Castro', cosa: 'Limón, public (CCSS): the nearest to Puerto Viejo, Cahuita and Tortuguero', stato: 'ufficiale', avviso: 'Public emergency room; foreigners pay. Phone number not verified.', fonti: ['ccss'] },
+      { nome: 'Hospital Dr. Tony Facio Castro', cosa: 'Limón, public (CCSS): the nearest to Puerto Viejo, Cahuita and Tortuguero', stato: 'ufficiale', avviso: 'Public A&E; foreigners pay. Phone number not verified.', fonti: ['ccss'] },
       { nome: 'Hospital Dr. Max Terán Valls', cosa: 'Quepos, public (CCSS): for Manuel Antonio and Uvita', stato: 'ufficiale', avviso: 'Phone number not verified.', fonti: ['ccss'] },
     ],
   },

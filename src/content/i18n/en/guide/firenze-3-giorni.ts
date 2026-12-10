@@ -316,7 +316,7 @@ export const guidaFirenze3Giorni: Guida = {
         cosa: 'Public hospital right in the centre, near the Duomo',
         indirizzo: 'Piazza Santa Maria Nuova 1',
         stato: 'ufficiale',
-        avviso: 'The address is that of the ASL headquarters, in the same complex; switchboard and A&E not checked.',
+        avviso: 'The address is that of the ASL headquarters, in the same complex; switchboard and A&E (emergency department) not checked.',
         fonti: ['uslcentro'],
       },
       {
@@ -419,7 +419,7 @@ export const guidaFirenze3Giorni: Guida = {
     {
       gruppo: 'Health and pharmacies',
       frasi: [
-        { it: 'Pronto soccorso', loc: 'Hospital emergency department (A&E), open 24 hours' },
+        { it: 'Pronto soccorso', loc: 'Hospital A&E, open 24 hours' },
         { it: 'Guardia medica', loc: 'Doctor for nights and public holidays, not for emergencies' },
         { it: 'Farmacia di turno', loc: 'The pharmacy open at night or on public holidays: the list is on the door of every pharmacy' },
       ],

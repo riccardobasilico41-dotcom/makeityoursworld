@@ -323,7 +323,7 @@ export const guidaCostaAzzurra: Guida = {
     numeri: numeriFrancia,
     ambasciata: [consolati.nizza, ambasciataParigi],
     ospedali: [
-      { nome: 'Centre hospitalier d\'Antibes Juan-les-Pins (La Fontonne)', cosa: '24-hour A&E', indirizzo: '107 avenue de Nice, 06600 Antibes', telefono: '+33 4 97 24 77 77 (switchboard)', gps: [43.6006, 7.12159], stato: 'ufficiale', avviso: 'Another directory gives +33 4 97 24 78 90.', fonti: ['ch-antibes', 'ban'] },
+      { nome: 'Centre hospitalier d\'Antibes Juan-les-Pins (La Fontonne)', cosa: '24-hour A&E (emergency department)', indirizzo: '107 avenue de Nice, 06600 Antibes', telefono: '+33 4 97 24 77 77 (switchboard)', gps: [43.6006, 7.12159], stato: 'ufficiale', avviso: 'Another directory gives +33 4 97 24 78 90.', fonti: ['ch-antibes', 'ban'] },
       { nome: 'CHU de Nice, Hôpital Pasteur', cosa: 'University hospital, 24-hour A&E', indirizzo: '30 avenue de la Voie Romaine, 06001 Nice', telefono: '+33 4 92 03 77 77 (switchboard)', gps: [43.72364, 7.28169], stato: 'ufficiale', fonti: ['chu-nice', 'ban'] },
     ],
   },

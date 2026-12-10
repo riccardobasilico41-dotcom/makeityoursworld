@@ -544,7 +544,7 @@ export const guidaProvenzaCamargue: Guida = {
     numeri: numeriFrancia,
     ambasciata: [consolatoMarsiglia, sportelloTolosa, ambasciataParigi],
     ospedali: [
-      { nome: 'Centre hospitalier Henri Duffaut', cosa: 'Avignon hospital, 24-hour A&E', indirizzo: '305 rue Raoul Follereau, 84000 Avignon', telefono: '+33 4 32 75 33 33 (switchboard)', gps: [43.92022, 4.80518], stato: 'ufficiale', fonti: ['sante-ospedali', 'ban'] },
+      { nome: 'Centre hospitalier Henri Duffaut', cosa: 'Avignon hospital, 24-hour A&E (emergency department)', indirizzo: '305 rue Raoul Follereau, 84000 Avignon', telefono: '+33 4 32 75 33 33 (switchboard)', gps: [43.92022, 4.80518], stato: 'ufficiale', fonti: ['sante-ospedali', 'ban'] },
       { nome: 'Centre hospitalier Joseph Imbert', cosa: 'Arles hospital, the closest to the Camargue', indirizzo: 'Quartier Fourchon, 13200 Arles', telefono: '+33 4 90 49 29 29 (switchboard)', gps: [43.65914, 4.63725], stato: 'ufficiale', fonti: ['sante-ospedali', 'ban'] },
       { nome: 'Centre hospitalier de Digne-les-Bains', cosa: 'The most reliable for the Verdon (the A&E in Manosque often has regulated access)', indirizzo: 'Quartier Saint-Christophe, 04000 Digne-les-Bains', telefono: '+33 4 92 30 15 15 (switchboard)', gps: [44.07632, 6.1874], stato: 'ufficiale', fonti: ['sante-ospedali', 'ban'] },
       { nome: 'AP-HM, Hôpital de la Timone', cosa: 'Adult A&E in Marseille', indirizzo: '264 rue Saint-Pierre, 13005 Marseille', telefono: '+33 4 91 38 00 00 (switchboard)', gps: [43.29158, 5.40322], stato: 'ufficiale', fonti: ['sante-ospedali', 'ban'] },

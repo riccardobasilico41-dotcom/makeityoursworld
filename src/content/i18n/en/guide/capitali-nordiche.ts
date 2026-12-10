@@ -34,7 +34,7 @@ export const guidaCapitaliNordiche: Guida = {
   verificatoAl: 'December 2026',
   intro: [
     'Three capitals in nine days, three days each, with friends. Copenhagen is explored by bike and by boat along the canals, Stockholm sits on fourteen islands with the archipelago on its doorstep, Oslo looks out on the fjord. Between one and the next, a train or a one-hour flight.',
-    'Three countries, three languages and three different crowns, none of them the euro. They are also three of the most expensive cities in Europe: here you will find the official 2026 admission prices, the airport transfers, the emergency numbers and what to do before turning up at an emergency department, which in Denmark and Sweden works differently from Italy.',
+    'Three countries, three languages and three different crowns, none of them the euro. They are also three of the most expensive cities in Europe: here you will find the official 2026 admission prices, the airport transfers, the emergency numbers and what to do before turning up at an A&E (emergency department), which in Denmark and Sweden works differently from Italy.',
     'I rechecked everything on 2 Dec 2026. Two changes since the trip: Oslo\'s new Viking museum will not open before 2028, and the direct Copenhagen-Stockholm trains were suspended for long periods in 2026. Before booking, always check the official websites.',
   ],
   cosaInPiu: [
@@ -49,7 +49,7 @@ export const guidaCapitaliNordiche: Guida = {
   tappe: [
     { nome: 'Copenhagen', gps: [55.67991, 12.59029], giorno: 'Days 1-3', etichetta: 'sotto' },
     { nome: 'Stockholm', gps: [59.325, 18.07056], giorno: 'Days 3-6', etichetta: 'destra' },
-    { nome: 'Stockholm archipelago', gps: [59.38778, 18.73581], giorno: 'Day 6', etichetta: 'sotto' },
+    { nome: 'The Stockholm archipelago', gps: [59.38778, 18.73581], giorno: 'Day 6', etichetta: 'sotto' },
     { nome: 'Oslo', gps: [59.9075, 10.7522], giorno: 'Days 6-9', etichetta: 'sinistra' },
   ],
   giorni: [
@@ -228,8 +228,8 @@ export const guidaCapitaliNordiche: Guida = {
       righe: [
         { voce: 'Health card', valore: 'The European Health Insurance Card (EHIC, TEAM in Italy) is valid in all three countries, Norway included. You pay the local patient charges, higher than in Italy.' },
         { voce: 'Insurance', valore: 'A policy covering medical expenses and medical repatriation is recommended.', fonti: ['vs-dk'] },
-        { voce: 'Copenhagen: 1813', valore: 'Before going to an emergency department, call 1813 first (+45 1813 from an Italian phone): they tell you where to go and how long the wait is. Without the call you are still treated, but you wait longer. If life is in danger, 112.', fonti: ['1813'] },
-        { voce: 'Stockholm: 1177', valore: 'The 1177 healthcare number directs you to the right facility; hospital emergency departments are for serious cases and waits can be long.', fonti: ['1177', 'vs-se'] },
+        { voce: 'Copenhagen: 1813', valore: 'Before going to an A&E, call 1813 first (+45 1813 from an Italian phone): they tell you where to go and how long the wait is. Without the call you are still treated, but you wait longer. If life is in danger, 112.', fonti: ['1813'] },
+        { voce: 'Stockholm: 1177', valore: 'The 1177 healthcare number directs you to the right facility; hospital A&E departments are for serious cases and waits can be long.', fonti: ['1177', 'vs-se'] },
         { voce: 'Oslo: 116 117', valore: 'For non-urgent cases call 116 117 or go to the Legevakt; for emergencies 113.', fonti: ['legevakt', 'vs-no'] },
         { voce: 'Medicines', valore: 'In Sweden and Norway many medicines are sold only with a local prescription: bring your own supply.', fonti: ['vs-se', 'vs-no'] },
         { voce: 'Vaccines', valore: 'None required.', fonti: ['vs-dk'] },
@@ -298,8 +298,8 @@ export const guidaCapitaliNordiche: Guida = {
       { nome: 'Embassy of Italy in Oslo', cosa: 'Mobile for out-of-hours emergencies +47 92 42 42 70', indirizzo: 'Inkognitogata 7, 0258 Oslo', telefono: '+47 23 08 49 00 · ambasciata.oslo@esteri.it', web: 'amboslo.esteri.it', stato: 'ufficiale', fonti: ['vs-no'] },
     ],
     ospedali: [
-      { nome: 'Rigshospitalet', cosa: 'Copenhagen, university hospital; before going to the emergency department call 1813', indirizzo: 'Blegdamsvej 9, 2100 København Ø', stato: 'ufficiale', avviso: 'Known address of the hospital, not rechecked on its website. 1813 sends you to the emergency department with the shortest wait, not necessarily this one.', fonti: ['1813'] },
-      { nome: 'Södersjukhuset', cosa: 'Stockholm, adult emergency department; call 1177 first if it is not an emergency', indirizzo: 'Sjukhusbacken 10, 118 83 Stockholm', stato: 'ufficiale', avviso: 'Address not rechecked on the hospital\'s website.', fonti: ['1177'] },
+      { nome: 'Rigshospitalet', cosa: 'Copenhagen, university hospital; before going to the A&E call 1813', indirizzo: 'Blegdamsvej 9, 2100 København Ø', stato: 'ufficiale', avviso: 'Known address of the hospital, not rechecked on its website. 1813 sends you to the A&E with the shortest wait, not necessarily this one.', fonti: ['1813'] },
+      { nome: 'Södersjukhuset', cosa: 'Stockholm, adult A&E; call 1177 first if it is not an emergency', indirizzo: 'Sjukhusbacken 10, 118 83 Stockholm', stato: 'ufficiale', avviso: 'Address not rechecked on the hospital\'s website.', fonti: ['1177'] },
       { nome: 'Oslo Legevakt', cosa: 'Oslo, municipal out-of-hours medical service open 24 hours, public holidays included; it has moved from its historic site in Storgata', indirizzo: 'Trondheimsveien 233 (Aker sykehus), Oslo', telefono: '116 117 · +47 23 48 72 00', web: 'oslo.kommune.no', stato: 'ufficiale', fonti: ['legevakt'] },
     ],
   },
@@ -424,7 +424,7 @@ export const guidaCapitaliNordiche: Guida = {
     'Which museums the 2026 Oslo Pass includes (Fram, Kon-Tiki, MUNCH): the list is in the official app',
     'Prices of the archipelago trips and the Oslofjord cruises: only those noted on the trip',
     'Opening hours and prices of the Astrup Fearnley and Stockholm\'s Royal Palace: from the site\'s pages, not rechecked',
-    'Addresses of the Rigshospitalet and Södersjukhuset emergency departments: known, not rechecked on the hospitals\' websites',
+    'Addresses of the Rigshospitalet and Södersjukhuset A&E departments: known, not rechecked on the hospitals\' websites',
     'Trip dates, hotels and restaurants used: not noted',
   ],
   consultate: 'Consulted on 2 Dec 2026. Prices, seasons and train timetables change often: before paying, always check the official source.',
@@ -451,7 +451,7 @@ export const guidaCapitaliNordiche: Guida = {
     { id: 'vichinghi', titolo: 'Museum of the Viking Age, opening postponed to 2028', url: 'https://www.vikingtidsmuseet.no/english/' },
     { id: 'flytoget', titolo: 'Flytoget, tickets', url: 'https://flytoget.no/en/tickets/' },
     { id: 'oslopass', titolo: 'Visit Oslo, Oslo Pass prices', url: 'https://www.visitoslo.com/en/activities-and-attractions/oslo-pass/prices/' },
-    { id: 'legevakt', titolo: 'City of Oslo, emergency room (Legevakten)', url: 'https://www.oslo.kommune.no/english/healthcare/emergency-room' },
+    { id: 'legevakt', titolo: 'City of Oslo, A&E (Legevakten)', url: 'https://www.oslo.kommune.no/english/healthcare/emergency-room' },
     { id: 'osm', titolo: 'OpenStreetMap (coordinates)', url: 'https://www.openstreetmap.org' },
     { id: 'osrm', titolo: 'OSRM on OpenStreetMap data (road distances)', url: 'https://router.project-osrm.org' },
   ],

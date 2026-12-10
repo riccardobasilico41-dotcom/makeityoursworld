@@ -37,7 +37,7 @@ export const guidaVenezia3Giorni: Guida = {
     'The 2027 calendar of the access fee, already published by the City Council',
     'The vaporetto sums for this trip: single tickets or a 3-day pass',
     'Something few people know: the St Mark\'s Basilica ticket also gets you into Torcello, the Madonna dell\'Orto and about thirty churches for six months',
-    'Useful numbers, emergency department, trains, airport and a glossary of Venetian signs and words',
+    'Useful numbers, A&E (emergency department), trains, airport and a glossary of Venetian signs and words',
     'Budget with the official prices and a packing list, with boots for the acqua alta',
   ],
   tappe: [
@@ -305,7 +305,7 @@ export const guidaVenezia3Giorni: Guida = {
     ospedali: [
       {
         nome: 'Ospedale Civile SS. Giovanni e Paolo (ULSS 3 Serenissima)',
-        cosa: 'Public hospital in the historic centre, with an emergency department',
+        cosa: 'Public hospital in the historic centre, with an A&E',
         indirizzo: 'Campo SS. Giovanni e Paolo, Castello (entrance through the Scuola Grande di San Marco)',
         web: 'aulss3.veneto.it',
         gps: [45.44036, 12.34347],
@@ -431,7 +431,7 @@ export const guidaVenezia3Giorni: Guida = {
       frasi: [
         { it: 'Sirene', loc: 'Sirens: they warn that acqua alta is coming; the Tide Centre explains the signals' },
         { it: 'Passerelle', loc: 'The raised walkways on the main routes, not on all of them' },
-        { it: 'Pronto soccorso', loc: 'Emergency department, at the Ospedale Civile in Castello' },
+        { it: 'Pronto soccorso', loc: 'A&E, at the Ospedale Civile in Castello' },
         { it: 'Guardia medica', loc: 'Out-of-hours doctor at night and on public holidays for non-urgent cases' },
         { it: 'Farmacia di turno', loc: 'The pharmacy open at night and on public holidays: the list is posted in pharmacy windows' },
       ],

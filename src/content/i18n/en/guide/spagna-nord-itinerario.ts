@@ -372,7 +372,7 @@ export const guidaSpagnaNordItinerario: Guida = {
       frasi: [
         { it: 'Help!', loc: '¡socorro!' },
         { it: 'I need a doctor', loc: 'necesito un médico' },
-        { it: 'Hospital · A&E · Pharmacy', loc: 'hospital · urgencias · farmacia' },
+        { it: 'Hospital · A&E (emergency department) · Pharmacy', loc: 'hospital · urgencias · farmacia' },
         { it: 'They have stolen my…', loc: 'me han robado…' },
       ],
     },

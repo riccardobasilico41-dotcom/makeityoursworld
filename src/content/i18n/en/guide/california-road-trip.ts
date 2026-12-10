@@ -308,7 +308,7 @@ export const guidaCalifornia: Guida = {
     ospedali: [
       { nome: 'Zuckerberg San Francisco General Hospital', cosa: 'San Francisco, trauma centre', indirizzo: '1001 Potrero Ave, San Francisco CA 94110', telefono: '+1 628 206 8000', stato: 'ufficiale', fonti: ['zsfg'] },
       { nome: 'Kaweah Health Medical Center', cosa: 'Visalia, the closest to Sequoia', telefono: '+1 559 624 2000', stato: 'ufficiale', avviso: 'Address not verified.', fonti: ['kaweah'] },
-      { nome: 'Southern Inyo Hospital', cosa: 'Lone Pine, west side of Death Valley; 24-hour emergency room', indirizzo: '501 E Locust St, Lone Pine CA 93545', telefono: '+1 760 876 5501', stato: 'ufficiale', fonti: ['sihd'] },
+      { nome: 'Southern Inyo Hospital', cosa: 'Lone Pine, west side of Death Valley; 24-hour A&E (emergency department)', indirizzo: '501 E Locust St, Lone Pine CA 93545', telefono: '+1 760 876 5501', stato: 'ufficiale', fonti: ['sihd'] },
       { nome: 'Desert Regional Medical Center', cosa: 'Palm Springs, trauma centre', indirizzo: '1150 N Indian Canyon Dr, Palm Springs', stato: 'ufficiale', avviso: 'Phone number not verified.', fonti: ['desert'] },
       { nome: 'Cedars-Sinai Medical Center', cosa: 'Los Angeles, trauma centre', indirizzo: '8700 Beverly Blvd, Los Angeles', stato: 'ufficiale', avviso: 'Phone number not verified.', fonti: ['cedars'] },
       { nome: 'Community Hospital of the Monterey Peninsula', cosa: 'Monterey', indirizzo: '23625 Holman Hwy, Monterey', stato: 'ufficiale', avviso: 'Phone number not verified.', fonti: ['chomp'] },

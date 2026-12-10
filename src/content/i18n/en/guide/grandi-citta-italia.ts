@@ -660,7 +660,7 @@ export const guidaGrandiCittaItalia: Guida = {
     {
       gruppo: 'Health',
       frasi: [
-        { it: 'Pronto soccorso', loc: 'Hospital emergency department, open 24 hours' },
+        { it: 'Pronto soccorso', loc: 'Hospital A&E (emergency department), open 24 hours' },
         { it: 'Guardia medica', loc: 'Out-of-hours doctor at night and on public holidays, not for emergencies' },
         { it: 'Farmacia di turno', loc: 'The pharmacy open at night or on public holidays: the list is posted on the door of every pharmacy' },
       ],
@@ -701,7 +701,7 @@ export const guidaGrandiCittaItalia: Guida = {
     'Price and winter hours of the St Peter\'s dome',
     'Summer closing times at Pompeii and Circumvesuviana journey times',
     'Whether 112 is already active as the single number in Tuscany, Veneto and Campania (it works anyway: the Carabinieri answer)',
-    'Address and switchboard of the Venice hospital and of the Santo Spirito emergency department',
+    'Address and switchboard of the Venice hospital and of the Santo Spirito A&E',
     'Names of the accommodation and pizzerias: the article does not give them. The Testaccio trattorie and the bacari are recommendations, not places from the trip',
     'Perseus opening hours and closing day of All\'Arco and Al Mercà: the sources disagree',
   ],

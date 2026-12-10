@@ -58,7 +58,7 @@ export const guidaManchesterLiverpoolPremierLeague: Guida = {
     "How to buy tickets for United, City, Liverpool and Everton: membership, ticket exchange, hospitality",
     "Old Trafford and Anfield tours, free museums, the Beatles Story and the Mersey cruise with 2026 prices",
     "The extension without a car: train to Edale, Windermere boats, bus 555 to Keswick",
-    "Italian Consulate in Manchester with its emergency number, hospitals with emergency departments city by city",
+    "Italian Consulate in Manchester with its emergency number, hospitals with A&E (emergency departments) city by city",
     "ETA at £20, budget in pounds with the ECB exchange rate of 2 Dec 2026, packing list and phrasebook",
   ],
   tappe: [
@@ -296,10 +296,10 @@ export const guidaManchesterLiverpoolPremierLeague: Guida = {
       ambasciataUK[1],
     ],
     ospedali: [
-      { nome: 'Manchester Royal Infirmary', cosa: 'Manchester, emergency department open 24 hours', indirizzo: 'Oxford Road, Manchester M13 9WL', telefono: '+44 161 276 1234 (switchboard)', stato: 'ufficiale', fonti: ['mri'] },
-      { nome: 'Royal Liverpool University Hospital', cosa: 'Liverpool, the largest emergency department in Merseyside', indirizzo: 'Prescot Street, Liverpool L7 8XP', telefono: '+44 151 706 2000 (switchboard)', stato: 'ufficiale', fonti: ['rluh'] },
-      { nome: 'Royal Lancaster Infirmary', cosa: 'Nearest emergency department to Windermere and Ambleside', indirizzo: 'Ashton Road, Lancaster LA1 4RP', stato: 'ufficiale', avviso: 'For an emergency in the Lake District call 999: the ambulance chooses the hospital.', fonti: ['rli'] },
-      { nome: 'Cumberland Infirmary', cosa: 'Carlisle, emergency department for the Keswick area', indirizzo: 'Newtown Road, Carlisle CA2 7HY', telefono: '+44 1228 523444 (ask for A&E)', stato: 'ufficiale', fonti: ['cic'] },
+      { nome: 'Manchester Royal Infirmary', cosa: 'Manchester, A&E open 24 hours', indirizzo: 'Oxford Road, Manchester M13 9WL', telefono: '+44 161 276 1234 (switchboard)', stato: 'ufficiale', fonti: ['mri'] },
+      { nome: 'Royal Liverpool University Hospital', cosa: 'Liverpool, the largest A&E in Merseyside', indirizzo: 'Prescot Street, Liverpool L7 8XP', telefono: '+44 151 706 2000 (switchboard)', stato: 'ufficiale', fonti: ['rluh'] },
+      { nome: 'Royal Lancaster Infirmary', cosa: 'Nearest A&E to Windermere and Ambleside', indirizzo: 'Ashton Road, Lancaster LA1 4RP', stato: 'ufficiale', avviso: 'For an emergency in the Lake District call 999: the ambulance chooses the hospital.', fonti: ['rli'] },
+      { nome: 'Cumberland Infirmary', cosa: 'Carlisle, A&E for the Keswick area', indirizzo: 'Newtown Road, Carlisle CA2 7HY', telefono: '+44 1228 523444 (ask for A&E)', stato: 'ufficiale', fonti: ['cic'] },
     ],
   },
   contatti: [

@@ -386,7 +386,7 @@ export const guidaAmsterdamWeekend: Guida = {
     ospedali: [
       {
         nome: 'OLVG, Oost location',
-        cosa: 'Hospital with A&E (entrance from Ruyschstraat), the closest to the centre',
+        cosa: 'Hospital with A&E (emergency department; entrance from Ruyschstraat), the closest to the centre',
         indirizzo: 'Oosterpark 9, 1091 AC Amsterdam',
         telefono: '+31 20 599 9111',
         web: 'olvg.nl',

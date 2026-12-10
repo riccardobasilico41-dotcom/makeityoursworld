@@ -281,12 +281,12 @@ export const guidaFlorida: Guida = {
       { nome: 'Embassy of Italy in Washington', cosa: 'Switchboard and emergency mobile', indirizzo: '3000 Whitehaven St NW, Washington DC 20008', telefono: '+1 202 612 4400 · emergencies +1 202 257 3753', stato: 'ufficiale', fonti: ['vs'] },
     ],
     ospedali: [
-      { nome: 'Mount Sinai Medical Center', cosa: 'Miami Beach, 24-hour emergency room', indirizzo: '4302 Alton Rd, Miami Beach', telefono: '+1 305 674 2121', stato: 'ufficiale', fonti: ['sinai-miami'] },
+      { nome: 'Mount Sinai Medical Center', cosa: 'Miami Beach, 24-hour A&E (emergency department)', indirizzo: '4302 Alton Rd, Miami Beach', telefono: '+1 305 674 2121', stato: 'ufficiale', fonti: ['sinai-miami'] },
       { nome: 'Lower Keys Medical Center', cosa: 'Key West', indirizzo: '5900 College Rd, Key West FL 33040', telefono: '+1 305 294 5531', stato: 'ufficiale', fonti: ['lkmc'] },
       { nome: 'Fishermen\'s Community Hospital', cosa: 'Marathon', indirizzo: '3301 Overseas Hwy, Marathon FL 33050', telefono: '+1 305 743 5533', stato: 'ufficiale', fonti: ['fishermen'] },
       { nome: 'NCH Baker Hospital Downtown', cosa: 'Naples', indirizzo: '350 7th St N, Naples FL 34102', telefono: '+1 239 624 5000', stato: 'ufficiale', avviso: 'Another source gives +1 239 436 5000.', fonti: ['nch'] },
       { nome: 'AdventHealth Orlando', cosa: 'Orlando', indirizzo: '601 E Rollins St, Orlando FL 32803', telefono: '+1 407 303 5600', stato: 'ufficiale', fonti: ['advent'] },
-      { nome: 'Health First Cape Canaveral Hospital', cosa: 'Cocoa Beach, 24-hour emergency room', indirizzo: '701 W Cocoa Beach Causeway, Cocoa Beach', telefono: '+1 321 799 7111', stato: 'ufficiale', fonti: ['hf'] },
+      { nome: 'Health First Cape Canaveral Hospital', cosa: 'Cocoa Beach, 24-hour A&E', indirizzo: '701 W Cocoa Beach Causeway, Cocoa Beach', telefono: '+1 321 799 7111', stato: 'ufficiale', fonti: ['hf'] },
     ],
   },
   contatti: [

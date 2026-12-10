@@ -386,7 +386,7 @@ export const guidaBaliSulawesiRajaAmpat: Guida = {
     ambasciata: id.emergenze.ambasciata,
     ospedali: [
       ...id.emergenze.ospedali.filter((o) => o.nome.startsWith('BIMC')),
-      { nome: 'RSUP Prof. Dr. R. D. Kandou', cosa: 'Manado, the main public referral hospital of northern Sulawesi', indirizzo: 'Jl. Raya Tanawangko No. 56, Malalayang, Manado', telefono: '+62 431 838203', web: 'rsupkandou.com', stato: 'ufficiale', avviso: 'Number from the Ministry of Health profile; other sources give 0431 834203. No direct emergency department number found.', fonti: ['kandou'] },
+      { nome: 'RSUP Prof. Dr. R. D. Kandou', cosa: 'Manado, the main public referral hospital of northern Sulawesi', indirizzo: 'Jl. Raya Tanawangko No. 56, Malalayang, Manado', telefono: '+62 431 838203', web: 'rsupkandou.com', stato: 'ufficiale', avviso: 'Number from the Ministry of Health profile; other sources give 0431 834203. No direct A&E number found.', fonti: ['kandou'] },
       { nome: 'RSUD Sele Be Solu', cosa: 'Sorong, public hospital (class C)', indirizzo: 'Jl. Selebesolu II No. 1, Km 12, Klawalu, Kota Sorong', telefono: '+62 951 335955', stato: 'ufficiale', avviso: 'Basic facility: for serious cases you are evacuated.', fonti: ['sorong-rs'] },
     ],
   },
@@ -461,7 +461,7 @@ export const guidaBaliSulawesiRajaAmpat: Guida = {
     'Direct Denpasar-Manado: running only in some periods, no official schedule found',
     'Entry to Tangkoko (about 100,000 IDR) and Bunaken (about 150,000 IDR): figures from the site\'s pages, no official 2026 fee found',
     'Prices of Uluwatu temple, the Kecak and Tegalalang: only from the trip',
-    'Direct number of the Manado emergency department: not found',
+    'Direct number of the Manado A&E: not found',
     'Coordinates of Sorong, Waisai and Denpasar airport on the map: approximate, because the geocoding services were not responding on the day of the check. The coordinates of Raja Ampat and northern Sulawesi are those from the site\'s pages',
     'Contacts for Villa Jacques, Pande Wirta, Paparisa, Tanjung Mefiyai and Soul Scuba Divers: the trip gives none',
   ],

@@ -869,7 +869,7 @@ export const guidaGiappone: Guida = {
         { voce: 'Departure tax', valore: "3,000 yen per person from 1 July 2026 (previously 1,000). It is usually already included in the air ticket.", fonti: ['tassa-partenza'] },
         { voce: 'Medicines', valore: "No paperwork for up to a month's supply of prescription medicines. Some common medicines are banned: decongestants with pseudoephedrine, Vicks inhalers, some painkillers with codeine. Anyone who needs them must first apply to the Ministry of Health for an Import Confirmation.", fonti: ['mhlw', 'fcdo-salute', 'vs'] },
         { voce: 'Food in your luggage', valore: 'Meat and cured meats are banned: no Italian pork products are allowed in at present. Fresh fruit is banned too.', fonti: ['vs'] },
-        { voce: 'Insurance', valore: 'Recommended, with medical expenses and repatriation: treatment, including A&E, has to be paid for and is very expensive.', fonti: ['vs'] },
+        { voce: 'Insurance', valore: 'Recommended, with medical expenses and repatriation: treatment, including A&E (emergency department), has to be paid for and is very expensive.', fonti: ['vs'] },
       ],
     },
     {

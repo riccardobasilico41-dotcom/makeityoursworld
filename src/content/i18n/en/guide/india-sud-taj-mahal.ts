@@ -559,10 +559,10 @@ export const guidaIndiaSudTajMahal: Guida = {
     ospedali: [
       { nome: 'Max Super Speciality Hospital, Saket', cosa: 'Delhi, private. Emergencies and ambulance: +91 11 4055 4055', indirizzo: '2 Press Enclave Road, Saket, New Delhi 110017', telefono: '+91 11 7121 2121', stato: 'ufficiale', fonti: ['vs-in'] },
       { nome: 'Indraprastha Apollo Hospital', cosa: 'Delhi, private. Emergencies: 1066', indirizzo: 'Sarita Vihar, Mathura Road, New Delhi 110076', telefono: '+91 11 7179 1090', stato: 'ufficiale', fonti: ['vs-in'] },
-      { nome: 'Apollo Hospitals, Greams Road', cosa: 'Chennai, private, 24-hour emergency department. Emergencies: 1066', indirizzo: '21 Greams Lane, off Greams Road, Thousand Lights, Chennai 600006', telefono: '1860 500 1066', web: 'apollohospitals.com', stato: 'ufficiale', fonti: ['apollo-chennai'] },
+      { nome: 'Apollo Hospitals, Greams Road', cosa: 'Chennai, private, 24-hour A&E (emergency department). Emergencies: 1066', indirizzo: '21 Greams Lane, off Greams Road, Thousand Lights, Chennai 600006', telefono: '1860 500 1066', web: 'apollohospitals.com', stato: 'ufficiale', fonti: ['apollo-chennai'] },
       { nome: 'Meenakshi Mission Hospital', cosa: 'Madurai, private', indirizzo: 'Lake Area, Melur Road, Madurai 625107', telefono: '+91 452 426 3000', web: 'mmhrc.in', stato: 'ufficiale', avviso: 'Number from unofficial directories, double-check it on the hospital\'s website.', fonti: ['mmhrc'] },
-      { nome: 'Aster Medcity', cosa: 'Kochi, private, 24-hour emergency department', indirizzo: 'Kuttisahib Road, Cheranalloor, Kochi 682027', telefono: '+91 484 669 9999', stato: 'ufficiale', avviso: 'Number from unofficial directories.', fonti: ['aster'] },
-      { nome: 'Manipal Hospital, Old Airport Road', cosa: 'Bangalore, private, 24-hour emergency department. Ambulances: +91 80 2222 1111', indirizzo: '98 HAL Old Airport Road, Kodihalli, Bengaluru 560017', telefono: '1800 102 5555', web: 'manipalhospitals.com/oldairportroad', stato: 'ufficiale', fonti: ['manipal'] },
+      { nome: 'Aster Medcity', cosa: 'Kochi, private, 24-hour A&E', indirizzo: 'Kuttisahib Road, Cheranalloor, Kochi 682027', telefono: '+91 484 669 9999', stato: 'ufficiale', avviso: 'Number from unofficial directories.', fonti: ['aster'] },
+      { nome: 'Manipal Hospital, Old Airport Road', cosa: 'Bangalore, private, 24-hour A&E. Ambulances: +91 80 2222 1111', indirizzo: '98 HAL Old Airport Road, Kodihalli, Bengaluru 560017', telefono: '1800 102 5555', web: 'manipalhospitals.com/oldairportroad', stato: 'ufficiale', fonti: ['manipal'] },
     ],
   },
   contatti: [

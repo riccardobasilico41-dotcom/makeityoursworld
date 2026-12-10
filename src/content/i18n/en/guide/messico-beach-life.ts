@@ -121,7 +121,7 @@ export const frasiBaseMessico: { gruppo: string; frasi: FraseGuida[] }[] = [
     frasi: [
       { it: 'Help!', loc: '¡ayuda!' },
       { it: 'I need a doctor', loc: 'necesito un médico' },
-      { it: 'Hospital · Emergency room', loc: 'hospital · urgencias' },
+      { it: 'Hospital · A&E (emergency department)', loc: 'hospital · urgencias' },
       { it: 'Police', loc: 'policía' },
       { it: 'Someone stole my…', loc: 'me robaron…' },
     ],

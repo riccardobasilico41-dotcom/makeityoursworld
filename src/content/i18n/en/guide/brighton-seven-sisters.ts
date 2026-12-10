@@ -6,7 +6,7 @@ import {
   linguaInglese,
   numeriEmergenzaUK,
   numeriInglese,
-  primaDiPartireUK,
+  primaDiPartireUKConAE,
 } from './londra-cotswolds'
 
 /**
@@ -141,7 +141,7 @@ export const guidaBrightonSevenSisters: Guida = {
     scalaKm: 20,
   },
   primaDiPartire: [
-    ...primaDiPartireUK,
+    ...primaDiPartireUKConAE,
     {
       titolo: 'Trains and buses on this trip',
       righe: [

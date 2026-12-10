@@ -37,7 +37,7 @@ export const guidaCostieraEIsole: Guida = {
     'The ferry and hydrofoil companies route by route, with their official phone numbers, and the 24-hour COSTIERASITA bus ticket',
     'Circumvesuviana Naples-Sorrento with the minutes from the EAV timetable',
     'Blue Grotto, Monte Solaro chairlift, Aragonese Castle, La Mortella: opening hours month by month and opening days',
-    'Emergency departments on the Amalfi Coast, Capri, Ischia and Procida, out-of-hours doctors on the islands, Coast Guard 1530',
+    'A&E (emergency departments) on the Amalfi Coast, Capri, Ischia and Procida, out-of-hours doctors on the islands, Coast Guard 1530',
     'Packing list and a glossary of acronyms and signs at ports, on trails and at spas',
   ],
   tappe: [
@@ -463,21 +463,21 @@ export const guidaCostieraEIsole: Guida = {
       { voce: 'Ambulance · Police · Fire brigade', valore: '118 · 113 · 115' },
       { voce: 'Coast Guard, emergencies at sea', valore: '1530', fonti: ['guardiacostiera'] },
       { voce: 'EAV (Circumvesuviana), emergencies', valore: '800 181313', fonti: ['eav-contatti'] },
-      { voce: 'Costa d\'Amalfi emergency department', valore: '089 83095801', fonti: ['ruggi-costa'] },
+      { voce: 'Costa d\'Amalfi A&E', valore: '089 83095801', fonti: ['ruggi-costa'] },
     ],
     ambasciata: ambasciataItalia,
     ospedali: [
       {
         nome: 'Ospedale Costa d\'Amalfi (AOU Ruggi di Salerno)',
-        cosa: 'Emergency department of the Amalfi Coast',
-        telefono: 'Emergency department 089 83095801 · AOU switchboard 089 671111',
+        cosa: 'A&E of the Amalfi Coast',
+        telefono: 'A&E 089 83095801 · AOU switchboard 089 671111',
         stato: 'ufficiale',
         avviso: 'Address not given on the official page: search for «Ospedale Costa d\'Amalfi» on Maps.',
         fonti: ['ruggi-costa'],
       },
       {
         nome: 'Ospedale Capilupi di Capri (ASL Napoli 1 Centro)',
-        cosa: 'Hospital with an emergency department',
+        cosa: 'Hospital with an A&E',
         indirizzo: 'Piazzale Anacapri 3, Capri',
         telefono: 'ASL switchboard 081 254 11 11',
         stato: 'ufficiale',
@@ -485,7 +485,7 @@ export const guidaCostieraEIsole: Guida = {
       },
       {
         nome: 'Ospedale Anna Rizzoli (ASL Napoli 2 Nord)',
-        cosa: 'Ischia hospital, 24-hour emergency department',
+        cosa: 'Ischia hospital, 24-hour A&E',
         indirizzo: 'Via Fundera 2, Lacco Ameno',
         telefono: '081 18845294',
         stato: 'ufficiale',
@@ -493,7 +493,7 @@ export const guidaCostieraEIsole: Guida = {
       },
       {
         nome: 'Presidio ospedaliero di Procida (ASL Napoli 2 Nord)',
-        cosa: '24-hour emergency department',
+        cosa: '24-hour A&E',
         indirizzo: 'Via Alcide De Gasperi, Procida',
         telefono: '081 8100533',
         stato: 'ufficiale',
@@ -627,7 +627,7 @@ export const guidaCostieraEIsole: Guida = {
     {
       gruppo: 'Health and sea',
       frasi: [
-        { it: 'Pronto soccorso', loc: 'Hospital emergency department, open 24 hours' },
+        { it: 'Pronto soccorso', loc: 'Hospital A&E, open 24 hours' },
         { it: 'Guardia medica', loc: 'Out-of-hours doctor for nights and holidays, not for emergencies' },
         { it: '1530', loc: 'Coast Guard: for anyone who needs help at sea' },
         { it: 'Bandiera rossa', loc: 'Red flag: swimming not advised or forbidden on that stretch' },
@@ -639,7 +639,7 @@ export const guidaCostieraEIsole: Guida = {
     { it: '118', loc: 'Ambulance' },
     { it: '1530', loc: 'Coast Guard' },
     { it: '113 · 115', loc: 'Police · Fire brigade' },
-    { it: '089 83095801', loc: 'Costa d\'Amalfi emergency department' },
+    { it: '089 83095801', loc: 'Costa d\'Amalfi A&E' },
     { it: '081 18845294', loc: 'Rizzoli hospital, Ischia' },
     { it: '081 8100533', loc: 'Procida hospital' },
     { it: '081 254 11 11', loc: 'ASL Napoli 1 Centro (Capri hospital)' },

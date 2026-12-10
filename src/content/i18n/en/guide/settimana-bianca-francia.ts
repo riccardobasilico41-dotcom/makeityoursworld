@@ -284,7 +284,7 @@ export const guidaSettimanaBiancaFrancia: Guida = {
     ospedali: [
       {
         nome: "Centre hospitalier Albertville-Moûtiers",
-        cosa: 'A&E in Albertville and Moûtiers, the closest to the Three Valleys',
+        cosa: 'A&E (emergency department) in Albertville and Moûtiers, the closest to the Three Valleys',
         indirizzo: '253 rue Pierre de Coubertin, 73200 Albertville',
         telefono: '+33 4 79 89 55 55 (switchboard)',
         gps: [45.66896, 6.36912],

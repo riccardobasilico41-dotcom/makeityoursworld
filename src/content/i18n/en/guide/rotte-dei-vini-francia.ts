@@ -337,7 +337,7 @@ export const guidaRotteDeiViniFrancia: Guida = {
     ospedali: [
       {
         nome: 'Hôpitaux Civils de Colmar, Hôpital Louis Pasteur',
-        cosa: '24-hour A&E',
+        cosa: '24-hour A&E (emergency department)',
         indirizzo: '39 avenue de la Liberté, 68000 Colmar',
         telefono: '+33 3 89 12 40 00 (switchboard)',
         web: 'ch-colmar.fr',

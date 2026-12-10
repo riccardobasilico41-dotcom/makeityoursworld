@@ -232,7 +232,7 @@ export const guidaParigi: Guida = {
     numeri: numeriFrancia,
     ambasciata: [consolati.parigi, { ...ambasciataParigi, gps: [48.85445, 2.32176] }],
     ospedali: [
-      { nome: 'Paris public hospitals (AP-HP)', cosa: 'Emergency departments all over the city; for an emergency call 15, who will direct you', web: 'aphp.fr', stato: 'ufficiale', avviso: 'Addresses and phone numbers of the individual emergency departments not checked: the AP-HP website blocks automated reading.', fonti: ['sp-urgences'] },
+      { nome: 'Paris public hospitals (AP-HP)', cosa: 'A&E (emergency departments) all over the city; for an emergency call 15, who will direct you', web: 'aphp.fr', stato: 'ufficiale', avviso: 'Addresses and phone numbers of the individual A&E departments not checked: the AP-HP website blocks automated reading.', fonti: ['sp-urgences'] },
     ],
   },
   contatti: [
@@ -282,7 +282,7 @@ export const guidaParigi: Guida = {
     '2026 ticket prices for Versailles and exact winter opening hours',
     'Visiting hours of Notre-Dame and Père-Lachaise, opening hours of the Sainte-Chapelle',
     '2026 metro and RER ticket prices',
-    'Addresses and phone numbers of the AP-HP emergency departments',
+    'Addresses and phone numbers of the AP-HP A&E departments',
     'Names of the accommodation and bistros: not noted down',
   ],
   consultate: 'Consulted on 2 Nov 2026. Before paying, always check the official website.',

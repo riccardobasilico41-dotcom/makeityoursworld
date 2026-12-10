@@ -294,7 +294,7 @@ export const guidaSvizzeraAlpiVan: Guida = {
       { nome: 'Embassy of Italy in Bern', cosa: 'Switchboard', indirizzo: 'Elfenstrasse 14, 3006 Bern', telefono: '+41 31 350 07 77 · ambasciata.berna@esteri.it', web: 'ambberna.esteri.it', stato: 'ufficiale', fonti: ['vs-che'] },
     ],
     ospedali: [
-      { nome: 'Spital Interlaken (Spitäler fmi)', cosa: 'Interlaken and the Jungfrau valleys, emergency department', indirizzo: 'Weissenaustrasse 27, 3800 Unterseen', telefono: '+41 33 826 26 26', stato: 'ufficiale', avviso: 'Number from health directories, not from the hospital website.', fonti: ['spital-interlaken'] },
+      { nome: 'Spital Interlaken (Spitäler fmi)', cosa: 'Interlaken and the Jungfrau valleys, A&E (emergency department)', indirizzo: 'Weissenaustrasse 27, 3800 Unterseen', telefono: '+41 33 826 26 26', stato: 'ufficiale', avviso: 'Number from health directories, not from the hospital website.', fonti: ['spital-interlaken'] },
       { nome: 'Spital Wallis, Spital Visp', cosa: 'Upper Valais: Zermatt, Täsch, Goms valley', indirizzo: 'Pflanzettastrasse 8, 3930 Visp', telefono: '+41 27 604 33 33', stato: 'ufficiale', avviso: 'Number from health directories; for emergencies 144.', fonti: ['spital-visp'] },
     ],
   },

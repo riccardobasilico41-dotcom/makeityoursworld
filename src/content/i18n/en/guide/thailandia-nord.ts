@@ -388,10 +388,12 @@ export const guidaThailandiaNord: Guida = {
       },
     ],
     ospedali: [
-      { nome: 'Chiang Mai Ram Hospital', cosa: 'Chiang Mai, private, 24-hour emergency department', indirizzo: '8 Boon Rueangrit Road, Sriphum, Mueang Chiang Mai 50200', telefono: '+66 52 004 699', gps: [18.79511, 98.97766], stato: 'ufficiale', avviso: 'Number from the Australian embassy list; other lists give the switchboard +66 53 920 300.', fonti: ['ospedali-aus', 'osm'] },
-      { nome: 'Bangkok Hospital Chiang Mai', cosa: 'Chiang Mai, private, trauma centre and 24-hour emergency department', indirizzo: '88/8-9 Moo 6, Nong Pa Khrang, Mueang Chiang Mai', telefono: '+66 52 089 888 · 1719 from a Thai phone', web: 'bangkokhospital.com/en/chiangmai', gps: [18.78849, 99.0262], stato: 'ufficiale', fonti: ['bh-cm', 'osm'] },
+      { nome: 'Chiang Mai Ram Hospital', cosa: 'Chiang Mai, private, 24-hour A&E (emergency department)', indirizzo: '8 Boon Rueangrit Road, Sriphum, Mueang Chiang Mai 50200', telefono: '+66 52 004 699', gps: [18.79511, 98.97766], stato: 'ufficiale', avviso: 'Number from the Australian embassy list; other lists give the switchboard +66 53 920 300.', fonti: ['ospedali-aus', 'osm'] },
+      { nome: 'Bangkok Hospital Chiang Mai', cosa: 'Chiang Mai, private, trauma centre and 24-hour A&E', indirizzo: '88/8-9 Moo 6, Nong Pa Khrang, Mueang Chiang Mai', telefono: '+66 52 089 888 · 1719 from a Thai phone', web: 'bangkokhospital.com/en/chiangmai', gps: [18.78849, 99.0262], stato: 'ufficiale', fonti: ['bh-cm', 'osm'] },
       { nome: 'Overbrook Hospital', cosa: 'Chiang Rai, private, in the centre', indirizzo: '17 Singhaklai Road, Wiang, Mueang Chiang Rai 57000', telefono: '+66 53 910 100', gps: [19.91192, 99.82873], stato: 'ufficiale', avviso: 'Unofficial local source; another number given is +66 53 711 366.', fonti: ['overbrook', 'osm'] },
-      ...guidaThailandia.emergenze.ospedali.filter((o) => o.nome.startsWith('Bumrungrad')),
+      ...guidaThailandia.emergenze.ospedali
+        .filter((o) => o.nome.startsWith('Bumrungrad'))
+        .map((o) => ({ ...o, cosa: o.cosa.replace('A&E (emergency department)', 'A&E') })),
     ],
   },
   contatti: [

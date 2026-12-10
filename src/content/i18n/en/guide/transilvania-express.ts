@@ -394,7 +394,7 @@ export const guidaTransilvaniaExpress: Guida = {
       frasi: [
         { it: "Help!", loc: "ajutòr!", scritto: "Ajutor!" },
         { it: "I need a doctor", loc: "am nevòie de un mèdic", scritto: "Am nevoie de un medic" },
-        { it: "Hospital · A&E", loc: "spitàl · urgèntse", scritto: "Spital · Urgențe" },
+        { it: "Hospital · A&E (emergency department)", loc: "spitàl · urgèntse", scritto: "Spital · Urgențe" },
         { it: "Police", loc: "polìtsia", scritto: "Poliția" },
         { it: "I've had an accident", loc: "am avùt un accidènt", scritto: "Am avut un accident" },
       ],

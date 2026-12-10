@@ -334,7 +334,7 @@ export const guidaMontenegroItinerario: Guida = {
       { nome: 'Embassy, emergency mobile', cosa: 'Serious emergencies only, outside office hours', telefono: '+382 69 337 777', stato: 'ufficiale', fonti: ['vs-mne'] },
     ],
     ospedali: [
-      { nome: 'Klinički centar Crne Gore (KCCG)', cosa: 'Podgorica, the country\'s main public hospital; emergency department (Urgentni centar) +382 20 412 267', indirizzo: 'Ljubljanska bb, 81000 Podgorica', telefono: '+382 20 412 412', web: 'kccg.me', stato: 'ufficiale', fonti: ['mzv-cz'] },
+      { nome: 'Klinički centar Crne Gore (KCCG)', cosa: 'Podgorica, the country\'s main public hospital; A&E (emergency department, Urgentni centar) +382 20 412 267', indirizzo: 'Ljubljanska bb, 81000 Podgorica', telefono: '+382 20 412 412', web: 'kccg.me', stato: 'ufficiale', fonti: ['mzv-cz'] },
       { nome: 'Kotor General Hospital', cosa: 'Kotor and the bay; turned into the Kliničko-bolnički centar Kotor', indirizzo: 'Škaljari bb, Kotor', stato: 'ufficiale', avviso: 'Address from insurance company lists; phone number not found on an official source: in an emergency call 124 or 112.', fonti: ['generali-mne'] },
       { nome: 'Hospital Dr Medtim', cosa: 'Podgorica, private', indirizzo: 'Oktobarske revolucije 127, Podgorica', telefono: '+382 69 130 130', stato: 'non-provato', fonti: ['ukgov-mne'] },
       { nome: 'Codra Hospital', cosa: 'Podgorica, private', indirizzo: 'Radosava Burića, Podgorica', telefono: '+382 69 300 300', stato: 'non-provato', fonti: ['ukgov-mne'] },

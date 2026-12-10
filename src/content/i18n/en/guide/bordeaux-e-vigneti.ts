@@ -228,7 +228,7 @@ export const guidaBordeaux: Guida = {
     ospedali: [
       {
         nome: 'CHU de Bordeaux, Hôpital Pellegrin',
-        cosa: 'University hospital, adult emergency department',
+        cosa: 'University hospital, adult A&E (emergency department)',
         indirizzo: 'Place Amélie Raba-Léon, 33000 Bordeaux',
         telefono: '+33 5 56 79 56 79 (switchboard)',
         web: 'chu-bordeaux.fr',
