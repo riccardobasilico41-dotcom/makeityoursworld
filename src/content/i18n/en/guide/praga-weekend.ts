@@ -241,8 +241,8 @@ export const guidaPragaWeekend: Guida = {
     },
   ],
   mappa: {
-    percorso: ['Airport', 'Square', 'Bridge', 'Castle', 'Josefov', 'Vyšehrad'],
-    ritorno: ['Vyšehrad', 'Airport'],
+    percorso: ['PRG', 'Old Town Square', 'Charles Bridge', 'Prague Castle', 'Josefov', 'Vyšehrad'],
+    ritorno: ['Vyšehrad', 'PRG'],
     legenda: 'Points of the days. Solid line: the order of the stops. Dashed line: back to the airport.',
     notaTempi: 'Distances and times estimated by car with no traffic (OSRM on OpenStreetMap). In the centre you go on foot; for metro, tram and bus, use the times given for each leg.',
     notaTempiFonti: ['osrm', 'pid-aeroporto'],

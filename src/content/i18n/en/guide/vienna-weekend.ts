@@ -268,8 +268,8 @@ export const guidaViennaWeekend: Guida = {
     },
   ],
   mappa: {
-    percorso: ['Airport', 'Stephansdom', 'Hofburg', 'Naschmarkt', 'Schönbrunn', 'Belvedere', 'Prater'],
-    ritorno: ['Prater', 'Airport'],
+    percorso: ['VIE', 'Stephansdom', 'Hofburg', 'Naschmarkt', 'Schönbrunn', 'Belvedere', 'Prater'],
+    ritorno: ['Prater', 'VIE'],
     legenda: 'Points of the days. Solid line: the order of the stops. Dashed line: back to the airport.',
     notaTempi: 'Road distances calculated with OSRM on OpenStreetMap. Times are those on foot or by the public transport given for each leg, estimated; from the airport the first time is by car with no traffic.',
     notaTempiFonti: ['osrm', 'cat-bus'],

@@ -21,7 +21,7 @@ export const guidaSvizzeraAlpiVan: Guida = {
   tripSlug: 'svizzera-alpi-van',
   paese: 'Svizzera',
   titolo: 'Svizzera in van',
-  sottotitolo: "Le Alpi Bernesi da Interlaken al Cervino in sette zone, da combinare in un weekend lungo o in una settimana. Vignetta, dogana, dove dormire in regola, pass e prezzi 2026.",
+  sottotitolo: "L'Oberland bernese e il Vallese, da Interlaken al Cervino, in sette zone, da combinare in un weekend lungo o in una settimana. Vignetta, dogana, dove dormire in regola, pass e prezzi 2026.",
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [

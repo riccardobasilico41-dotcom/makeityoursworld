@@ -1,0 +1,483 @@
+import type { Guida } from '@/content/guide/types'
+import { ambasciataItalia, fontiItalia, regoleItalia } from './italia-comune'
+
+/**
+ * English translation of src/content/guide/firenze-3-giorni.ts.
+ *
+ * PDF guide «Florence in 3 days». The story comes from the trip
+ * src/content/viaggi/29-firenze-3-giorni.md (and from viaggi-dati/firenze-3-giorni.ts);
+ * opening hours, prices and contacts were checked on the official websites on 2 Nov 2026 and
+ * point to the sources at the end of the file (`fonti` field, by id).
+ *
+ * The Duomo complex website (duomo.firenze.it) blocks automatic reading: Duomo prices and
+ * opening hours are not printed, there is only a pointer to the website.
+ * Florence is explored on foot: the only journey in the table is airport-station.
+ * Coordinates: OpenStreetMap (Nominatim); road distances: OSRM.
+ *
+ * Notes on the translation: the glossary keeps the Italian words seen on signs and tickets
+ * (`it`) with their meaning in English (`loc`). For readers from abroad the embassy card,
+ * the last «Before you go» section and the last three sources come from ./italia-comune.
+ */
+
+export const guidaFirenze3Giorni: Guida = {
+  slug: 'firenze-3-giorni',
+  tripSlug: 'firenze-3-giorni',
+  paese: 'Italy',
+  titolo: 'Florence in 3 days',
+  sottotitolo: 'The Duomo complex, the Uffizi and the Oltrarno, the David and the Bargello. Three days on foot, one big museum a day.',
+  autore: 'Rick',
+  verificatoAl: 'November 2026',
+  intro: [
+    'I have explored Florence several times over the years, with friends and entirely on foot: the centre is small and every stop is ten minutes from the next. Three days, one big museum a day: the Duomo complex, the Uffizi with the Oltrarno, the Accademia with the Medici Chapels and an afternoon to choose between the Bargello, Santa Croce and Palazzo Vecchio.',
+    'The real work is done beforehand: you can only climb the dome with a booked time slot, the Uffizi and the Accademia without a booking mean hours of queuing, and many museums close on Mondays. Here you will find the official ticket channels, the prices, the closing days and an idea of which day to put where.',
+    'I double-checked prices and opening hours in November 2026 on the official websites, listed at the end. I could not read the Duomo website: for the dome, the Baptistery and the bell tower, look at duomo.firenze.it before buying.',
+  ],
+  cosaInPiu: [
+    'For each day addresses, opening hours, tickets, GPS coordinates and a QR code that opens the spot in Google Maps',
+    'The closing days of every museum in one table, to fit the plan together before you leave',
+    'Firenzecard and combined tickets: the official prices to do the sums',
+    'Trains, the tram from the airport, ZTL',
+    'Emergency numbers, hospitals, a glossary of acronyms and signs, budget, packing list',
+  ],
+  tappe: [
+    { nome: 'Santa Maria Novella', gps: [43.77757, 11.24742], giorno: 'arrival', etichetta: 'sinistra' },
+    { nome: 'Duomo', gps: [43.7731, 11.25657], giorno: 'Day 1', etichetta: 'destra' },
+    { nome: 'Signoria and Uffizi', gps: [43.76831, 11.2558], giorno: 'Day 1 · Day 2', etichetta: 'destra' },
+    { nome: 'Ponte Vecchio', gps: [43.76803, 11.25316], giorno: 'Day 2', etichetta: 'sinistra' },
+    { nome: 'Santo Spirito', gps: [43.76674, 11.24772], giorno: 'Day 2', etichetta: 'sinistra' },
+    { nome: 'Brancacci Chapel', gps: [43.76775, 11.24366], giorno: 'Day 2', etichetta: 'sinistra' },
+    { nome: 'San Miniato', gps: [43.75943, 11.26514], giorno: 'Day 2', etichetta: 'destra' },
+    { nome: 'Accademia', gps: [43.77692, 11.25876], giorno: 'Day 3', etichetta: 'destra' },
+    { nome: 'San Lorenzo and Medici Chapels', gps: [43.77502, 11.25337], giorno: 'Day 3', etichetta: 'sinistra' },
+    { nome: 'Bargello', gps: [43.77038, 11.25826], giorno: 'Day 3', etichetta: 'destra' },
+    { nome: 'Sant\'Ambrogio', gps: [43.77048, 11.26678], giorno: 'Day 3', etichetta: 'destra' },
+  ],
+  giorni: [
+    {
+      numero: 1,
+      titolo: 'The Duomo complex and the centre',
+      paginaSito: '/esperienze/italia/cupola-brunelleschi',
+      racconto:
+        'The first day was all for the Duomo, because the ticket is combined and it is best to use it in one go. You start with the dome in the booked slot: 463 steps, the walkway a metre from the frescoes of the Last Judgement, the lantern. Then the Baptistery, with the mosaics in its dome that hardly anyone looks at, and the bell tower (Campanile) if your legs hold up. In the afternoon the Museo dell\'Opera del Duomo, with the original Gates of Paradise and the Bandini Pietà. We finished in Piazza della Signoria, under the Loggia dei Lanzi.',
+      tratte: [
+        { da: 'Florence airport', a: 'Firenze Santa Maria Novella', km: 7, minuti: 20, mezzo: 'T2 tram (20 min stated; km by road)' },
+      ],
+      luoghi: [
+        {
+          nome: 'Duomo complex: dome, Baptistery, bell tower, Santa Reparata, Museo dell\'Opera',
+          indirizzo: 'Piazza del Duomo',
+          biglietto: 'Cathedral free. Dome, Baptistery, bell tower, crypt and Museum are in one combined ticket valid for a number of days: options and prices on duomo.firenze.it.',
+          web: 'duomo.firenze.it',
+          gps: [43.7731, 11.25657],
+          nota: 'You can only climb the dome with the booked time slot: 463 steps, no lift, no way out halfway, and the last stretch runs between the two shells in a narrow two-way corridor. The bell tower has 414 steps on an easier staircase. The complex has its own calendar, with closures for services.',
+          fonti: ['osm'],
+        },
+        {
+          nome: 'Museo dell\'Opera del Duomo',
+          indirizzo: 'Piazza del Duomo, behind the apse',
+          gps: [43.77333, 11.25799],
+          nota: 'Included in the combined ticket. Here are Ghiberti\'s original Gates of Paradise (the ones on the Baptistery are copies) and Michelangelo\'s Bandini Pietà.',
+          fonti: ['osm'],
+        },
+        {
+          nome: 'Loggia dei Lanzi and Piazza della Signoria',
+          indirizzo: 'Piazza della Signoria',
+          biglietto: 'Free, always open',
+          gps: [43.76919, 11.25555],
+          nota: 'Cellini\'s Perseus and Giambologna\'s Rape of the Sabine Women. The David in the square is a copy.',
+          fonti: ['osm'],
+        },
+      ],
+      mangiare: [
+        { nome: 'Perseus', cosa: 'One of the incredible steaks of the trip, with the butcher\'s counter', indirizzo: 'Viale Don Giovanni Minzoni 10r, piazza della Libertà', telefono: '+39 055 588226', stato: 'usato', avviso: 'Lunch and dinner; best to book. The closing day varies according to the sources.', fonti: ['perseus'] },
+      ],
+      dormire: 'Oltrarno, in San Frediano I think: just across the river, ten minutes\' walk from the centre. The name of the place is not in my notes.',
+      nota: 'Book the dome before anything else: it is the only entry that really sells out. If you suffer from claustrophobia or have delicate knees, do only the Baptistery, the crypt and the museum.',
+    },
+    {
+      numero: 2,
+      titolo: 'Uffizi and Oltrarno',
+      paginaSito: '/destinazioni/italia/firenze',
+      racconto:
+        'In the morning the Uffizi with the time slot, deciding beforehand what to see: Botticelli, the Doni Tondo, Leonardo\'s Annunciation, the Caravaggios, the Venus of Urbino. Then the Ponte Vecchio and the Oltrarno, with the restoration and gilding workshops still open onto the street, Santo Spirito and the Brancacci Chapel with Masaccio. At sunset we went up to San Miniato al Monte instead of Piazzale Michelangelo: the same view and far fewer people. At 18:30 the monks sing vespers in Gregorian chant: I did not stay for them.',
+      tratte: [],
+      senzaStrada: 'All on foot. From the Ponte Vecchio to Santo Spirito it is a few minutes; for San Miniato you go up from San Niccolò, with a stretch of steps.',
+      luoghi: [
+        {
+          nome: 'Uffizi Gallery (Galleria degli Uffizi)',
+          indirizzo: 'Piazzale degli Uffizi (ticket offices under the portico)',
+          orari: 'Tue-Sun 08:15-18:30, last entry 17:30. Closed on Mondays, 1 Jan and 25 Dec. Free on the first Sunday of the month.',
+          biglietto: '€29 bought in advance, €25 bought on the day; reduced €2. With the Vasari Corridor €47 (€43 on the day), in the visitor\'s name and booking compulsory. PassePartout 5 days Uffizi + Pitti + Boboli €40.',
+          telefono: 'Freephone 800 615 615 · from abroad and from mobiles +39 055 0354135 (every day 08-19)',
+          web: 'tickets.uffizi.it (official platform)',
+          gps: [43.76831, 11.2558],
+          nota: 'Ticket in the visitor\'s name. There is work on new displays and some rooms may be closed: check the notices on the website.',
+          fonti: ['uffizi-orari', 'uffizi-biglietti', 'osm'],
+        },
+        {
+          nome: 'Ponte Vecchio',
+          gps: [43.76803, 11.25316],
+          nota: 'The only bridge that survived the German retreat of 1944. The Vasari Corridor runs over it.',
+          fonti: ['osm'],
+        },
+        {
+          nome: 'Brancacci Chapel (Santa Maria del Carmine)',
+          indirizzo: 'Piazza del Carmine 14',
+          orari: 'Mon and Wed-Sat 10:00-17:00, Sunday 13:00-17:00, closed on Tuesdays. The ticket office closes 45 minutes before.',
+          biglietto: '€15, reduced €10 (ages 18-25 and university students), free under 18',
+          telefono: 'MUS.E info and bookings: +39 055 0541450',
+          web: 'bigliettimusei.comune.fi.it (booking recommended)',
+          gps: [43.76775, 11.24366],
+          fonti: ['brancacci', 'osm'],
+        },
+        {
+          nome: 'Palazzo Pitti and Boboli Gardens (afternoon alternative)',
+          indirizzo: 'Piazza dei Pitti',
+          biglietto: 'Pitti €19 in advance (€16 on the day); Boboli €13 (€10); combined Pitti + Boboli €25 (€22)',
+          web: 'tickets.uffizi.it',
+          gps: [43.76528, 11.25026],
+          nota: 'They are huge: if you choose them, skip the rest of the afternoon. Opening hours of Pitti and Boboli not checked, look them up on uffizi.it.',
+          fonti: ['uffizi-biglietti', 'osm'],
+        },
+        {
+          nome: 'Basilica of San Miniato al Monte',
+          indirizzo: 'Via delle Porte Sante, above Piazzale Michelangelo',
+          orari: 'Mon-Sat 09:30-13:00 and 15:30-19:00; Sunday 08:15-13:00 and 15:30-19:00. No visits during services.',
+          biglietto: 'Free, no booking',
+          web: 'sanminiatoalmonte.it',
+          gps: [43.75943, 11.26514],
+          nota: 'Every afternoon at 18:30 the monks sing vespers in Latin and Gregorian chant; the weekday mass at 18:00 and the Sunday mass at 17:30 are also in Gregorian chant.',
+          fonti: ['sanminiato', 'osm'],
+        },
+      ],
+      mangiare: [
+        { nome: 'Trattoria Omero', cosa: 'Steak in the hills, at Arcetri: well worth it', indirizzo: 'Via del Pian de\' Giullari 47, Arcetri', telefono: '+39 055 220053', web: 'ristoranteomero.it', stato: 'usato', avviso: 'Every day for lunch and dinner; book online or by phone.', fonti: ['omero'] },
+      ],
+      dormire: 'Same accommodation. The Oltrarno (Santo Spirito, San Frediano) is the best area to stay central but away from the crowds: in the evening Piazza Santo Spirito is the neighbourhood\'s living room.',
+      costiNoti: ['Uffizi bought in advance: €29', 'Brancacci Chapel: €15'],
+      nota: 'The Uffizi close on Mondays, the Brancacci on Tuesdays: day 2 cannot fall on a Monday, and if it falls on a Tuesday the Brancacci has to move to another afternoon.',
+    },
+    {
+      numero: 3,
+      titolo: 'The David, the Medici Chapels and the final choice',
+      paginaSito: '/destinazioni/italia/firenze',
+      racconto:
+        'In the morning the Accademia for the David, with a booking. The visit is short, but the Hall of the Prisoners, with Michelangelo\'s four unfinished slaves lined up towards the David\'s tribune, is worth the ticket as much as the statue. Then San Lorenzo, the New Sacristy of the Medici Chapels and the staircase of the Laurentian Library. The afternoon is your choice: the Bargello with Donatello\'s David, Santa Croce with its tombs and the Pazzi Chapel, or Palazzo Vecchio with the Arnolfo Tower. The last evening at the Sant\'Ambrogio market.',
+      tratte: [],
+      senzaStrada: 'All on foot: the Accademia, San Lorenzo and the Bargello are a few blocks apart; Santa Croce and Sant\'Ambrogio are to the east, ten minutes away.',
+      luoghi: [
+        {
+          nome: 'Galleria dell\'Accademia (David and Prisoners)',
+          indirizzo: 'Via Ricasoli 58/60',
+          orari: '08:15-18:50 (last entry 18:10). Closed on Mondays, 1 Jan and 25 Dec. Free on the first Sunday of the month, without booking.',
+          biglietto: '€20, reduced €2 (ages 18-25). 48-hour combined ticket Accademia + Bargello €26; 72-hour combined ticket with all the museums of the group €38.',
+          telefono: 'Firenze Musei (phone booking, €4): +39 055 294883',
+          web: 'galleriaaccademiafirenze.it (sold on B-Ticket, the official channel)',
+          gps: [43.77692, 11.25876],
+          nota: 'Booking is strongly recommended: without one, the wait can be long.',
+          fonti: ['accademia', 'bargello-cumulativi', 'osm'],
+        },
+        {
+          nome: 'Medici Chapels Museum (New Sacristy)',
+          indirizzo: 'Piazza Madonna degli Aldobrandini',
+          orari: 'Tue-Sun 08:15-18:50 (unified hours of the Bargello Museums since 15 Mar 2026)',
+          biglietto: '€11; included in the €38 72-hour combined ticket',
+          telefono: '+39 055 294883',
+          web: 'bargellomusei.it',
+          gps: [43.77502, 11.25337],
+          fonti: ['bargello-cumulativi', 'osm'],
+        },
+        {
+          nome: 'Laurentian Library (Biblioteca Medicea Laurenziana)',
+          indirizzo: 'Piazza di San Lorenzo 9',
+          gps: [43.77442, 11.25377],
+          nota: 'Michelangelo\'s vestibule and staircase. Opening hours and ticket not checked.',
+          fonti: ['osm'],
+        },
+        {
+          nome: 'Bargello National Museum (option)',
+          indirizzo: 'Via del Proconsolo',
+          orari: 'Tue-Sun 08:15-18:50',
+          biglietto: '€12; combined with the Accademia €26 (48 hours)',
+          telefono: '+39 055 294883',
+          web: 'bargellomusei.it',
+          gps: [43.77038, 11.25826],
+          nota: 'Donatello\'s bronze David and the two panels from the 1401 competition, Ghiberti and Brunelleschi side by side.',
+          fonti: ['bargello-cumulativi', 'osm'],
+        },
+        {
+          nome: 'Basilica of Santa Croce (option)',
+          indirizzo: 'Piazza Santa Croce 16',
+          orari: 'Mon-Sat 09:30-17:30; Sundays and holy days of obligation 14:00-17:30. Last entry 17:00. Closed on 25 Dec.',
+          biglietto: '€10 (+€1 online); free entry on the second Sunday of November and on other feast days',
+          telefono: '+39 055 2466105 · booking@santacroceopera.it',
+          web: 'santacroceopera.it',
+          gps: [43.76837, 11.26302],
+          fonti: ['santacroce', 'santacroce-contatti', 'osm'],
+        },
+        {
+          nome: 'Palazzo Vecchio and Arnolfo Tower (option)',
+          indirizzo: 'Piazza della Signoria',
+          orari: 'Museum every day 09:00-19:00, Thursday 09:00-14:00. Tower 09:00-17:00, Thursday 09:00-14:00. The ticket office closes an hour before.',
+          biglietto: 'Museum €18 (reduced €12); Tower and battlement walk €20 (reduced €13); free under 18',
+          telefono: '+39 055 0541450',
+          web: 'bigliettimusei.comune.fi.it',
+          gps: [43.76914, 11.25614],
+          fonti: ['palazzovecchio', 'osm'],
+        },
+        {
+          nome: 'Sant\'Ambrogio Market',
+          indirizzo: 'Piazza Lorenzo Ghiberti',
+          gps: [43.77048, 11.26678],
+          nota: 'The locals\' market, smaller and less touristy than the Mercato Centrale in San Lorenzo (43.77658, 11.25321). Opening hours not checked.',
+          fonti: ['osm'],
+        },
+      ],
+      mangiare: [
+        { nome: 'Trattoria Mario', cosa: 'Steak in the centre, at shared tables behind the Mercato Centrale, a stone\'s throw from San Lorenzo', indirizzo: 'Via Rosina 2r, San Lorenzo', telefono: '055 218550', stato: 'usato', avviso: 'Lunch only, Monday to Saturday. No bookings, cash: you queue.', fonti: ['mario'] },
+      ],
+      dormire: 'Last night in the same accommodation, or head home from Santa Maria Novella.',
+      costiNoti: ['Accademia: €20', 'Medici Chapels: €11', 'Bargello €12 or Santa Croce €10 or Palazzo Vecchio €18'],
+      nota: 'The Accademia, the Medici Chapels and the Bargello close on Mondays. If you do the Accademia and the Bargello, the €26 combined ticket costs less than the two tickets (€32); adding the Medici Chapels, the €38 combined ticket beats the single ones (€43).',
+    },
+  ],
+  mappa: {
+    percorso: ['Santa Maria Novella', 'Duomo', 'Signoria', 'Ponte Vecchio', 'Santo Spirito', 'Brancacci', 'San Miniato', 'Accademia', 'San Lorenzo', 'Bargello', 'Sant\'Ambrogio'],
+    legenda: 'Line: the order of the stops over the three days, all on foot. The airport is off the map, to the north-west. Diagram not to scale.',
+    notaTempi: 'T2 tram: time stated by the operator; km by road (OSRM on OpenStreetMap).',
+    notaTempiFonti: ['tramvia', 'osrm'],
+    scalaKm: 0.5,
+  },
+  primaDiPartire: [
+    {
+      titolo: 'Bookings to make at home',
+      righe: [
+        { voce: 'Brunelleschi\'s dome', valore: 'Only with a booked time slot, within the Duomo combined ticket. In high season the slots sell out days in advance: duomo.firenze.it.' },
+        { voce: 'Uffizi', valore: 'On tickets.uffizi.it or on the freephone number 800 615 615. Bought in advance they cost €29, on the day €25 but with the queue.', fonti: ['uffizi-biglietti'] },
+        { voce: 'Accademia', valore: 'Booking strongly recommended, on B-Ticket or at +39 055 294883.', fonti: ['accademia'] },
+        { voce: 'Brancacci Chapel', valore: 'Limited access, booking recommended on bigliettimusei.comune.fi.it.', fonti: ['brancacci'] },
+        { voce: 'Closing days', valore: 'Monday: Uffizi, Accademia, Medici Chapels, Bargello. Tuesday: Brancacci Chapel. Thursday afternoon: Palazzo Vecchio. The Duomo has closures for services.', fonti: ['uffizi-orari', 'accademia', 'bargello-cumulativi', 'brancacci', 'palazzovecchio'] },
+        { voce: 'First Sunday of the month', valore: 'The Uffizi, Pitti, Boboli and the Accademia are free, so they are packed; at the Accademia you cannot book that day.', fonti: ['uffizi-biglietti', 'accademia'] },
+      ],
+    },
+    {
+      titolo: 'Firenzecard and combined tickets',
+      righe: [
+        { voce: 'Firenzecard', valore: '€85, 72 hours from first use, one entry per museum in the network, exhibitions and bookings included. Restart €28 to extend an expired card.', fonti: ['firenzecard'] },
+        { voce: 'The sums', valore: 'The single tickets of this plan (Uffizi 29, Accademia 20, Medici Chapels 11, Brancacci 15, Palazzo Vecchio 18) add up to €93, Duomo excluded. Before buying it, check on firenzecard.it that every museum you care about is in the network.', fonti: ['uffizi-biglietti', 'accademia', 'bargello-cumulativi', 'brancacci', 'palazzovecchio'] },
+        { voce: 'Accademia and Bargello combined ticket', valore: '€26 for 48 hours (Accademia + Bargello); €38 for 72 hours (also Medici Chapels, Orsanmichele, Palazzo Davanzati).', fonti: ['bargello-cumulativi'] },
+        { voce: 'Uffizi PassePartout', valore: '€40 for 5 days: Uffizi, Palazzo Pitti and Boboli; €58 with the Vasari Corridor.', fonti: ['uffizi-biglietti'] },
+      ],
+    },
+    {
+      titolo: 'Trains, public transport and ZTL',
+      righe: [
+        { voce: 'Train', valore: 'Santa Maria Novella is in the centre, a quarter of an hour\'s walk from the Duomo. Trenitalia 892021, Italo 892020.', fonti: ['trenitalia-contatti', 'italo-contatti'] },
+        { voce: 'From the airport', valore: 'T2 tram from the airport to the city in 20 minutes.', fonti: ['tramvia'] },
+        { voce: 'From Pisa', valore: 'Pisa airport is the low-cost alternative, about an hour away by train.' },
+        { voce: 'City buses', valore: 'Autolinee Toscane city ticket: €2; book of 10 tickets €18.20; by SMS €2.40.', fonti: ['at-bus'] },
+        { voce: 'ZTL', valore: 'The centre is a ZTL with active electronic gates, and the fines reach your home months later. Do not drive in even to unload your luggage without having sorted out the procedure with your accommodation.' },
+        { voce: 'Car parks', valore: 'The Firenze Parcheggi car parks have entrances and exits outside the ZTL gates.', fonti: ['parcheggi'] },
+        { voce: 'Strikes', valore: 'Museums stop too: check scioperi.mit.gov.it and the museums\' notices.' },
+      ],
+    },
+    {
+      titolo: 'Season and food',
+      righe: [
+        { voce: 'When', valore: 'April-May and October-November. Summer is hot and saturated, August best avoided; winter is cold and damp but much less crowded.' },
+        { voce: 'Steak (bistecca)', valore: 'At least three fingers thick, rare, sold by weight. Well done, it is no longer that dish.' },
+        { voce: 'Bread', valore: 'Tuscan bread is made without salt: it is meant for cured meats and tasty soups.' },
+        { voce: 'Wine', valore: 'Chianti Classico is the one with the black rooster, the historic area between Florence and Siena. Wineries can be visited by appointment.' },
+      ],
+    },
+    regoleItalia,
+  ],
+  emergenze: {
+    numeri: [
+      { voce: 'Emergencies, single number 112', valore: '112. Where the single number (NUE) is active it routes calls to police, Carabinieri, fire brigade and ambulance; where it is not, the Carabinieri answer and 113, 115 and 118 still work.', fonti: ['nue'] },
+      { voce: 'Ambulance · Police · Fire brigade', valore: '118 · 113 · 115', fonti: ['nue'] },
+      { voce: 'Uffizi, Pitti, Boboli: tickets', valore: '800 615 615 · +39 055 0354135', fonti: ['uffizi-biglietti'] },
+      { voce: 'Accademia, Bargello, Medici Chapels: bookings', valore: '+39 055 294883', fonti: ['accademia'] },
+      { voce: 'Civic museums (Palazzo Vecchio, Brancacci)', valore: '+39 055 0541450', fonti: ['palazzovecchio'] },
+      { voce: 'Trenitalia, call centre', valore: '892021 (charged)', fonti: ['trenitalia-contatti'] },
+    ],
+    ambasciata: ambasciataItalia,
+    ospedali: [
+      {
+        nome: 'Azienda ospedaliero-universitaria Careggi',
+        cosa: 'Florence\'s large public hospital, north of the centre',
+        indirizzo: 'Largo Brambilla 3, 50134 Firenze',
+        telefono: 'Switchboard +39 055 794111',
+        stato: 'ufficiale',
+        fonti: ['careggi'],
+      },
+      {
+        nome: 'Ospedale Santa Maria Nuova (ASL Toscana Centro)',
+        cosa: 'Public hospital right in the centre, near the Duomo',
+        indirizzo: 'Piazza Santa Maria Nuova 1',
+        stato: 'ufficiale',
+        avviso: 'The address is that of the ASL headquarters, in the same complex; switchboard and A&E not checked.',
+        fonti: ['uslcentro'],
+      },
+      {
+        nome: 'Out-of-hours doctor (guardia medica)',
+        cosa: 'Medical cover for nights and public holidays',
+        stato: 'ufficiale',
+        avviso: 'Number and location for tourists not checked: see the «Guardia Medica» and «Italiani all\'estero e stranieri» sections on the ASL Toscana Centro website.',
+        fonti: ['uslcentro'],
+      },
+    ],
+  },
+  contatti: [
+    {
+      gruppo: 'Trains and transport',
+      voci: [
+        { nome: 'Trenitalia', cosa: 'High-speed and regional trains. 24-hour call centre, charged; from abroad +39 06 68475475', telefono: '892021', web: 'trenitalia.com', stato: 'ufficiale', fonti: ['trenitalia-contatti'] },
+        { nome: 'Italo', cosa: 'High-speed trains. 892020 pre-sale assistance (charged); Pronto Italo with no booking fees', telefono: '892020 · 06 0708', web: 'italotreno.com', stato: 'ufficiale', fonti: ['italo-contatti'] },
+        { nome: 'Tramvia di Firenze', cosa: 'T2 line airport-city', web: 'gestramvia.com', stato: 'ufficiale', fonti: ['tramvia'] },
+        { nome: 'Autolinee Toscane', cosa: 'City and regional buses', web: 'at-bus.it', stato: 'ufficiale', fonti: ['at-bus'] },
+        { nome: 'Firenze Parcheggi', cosa: 'Car parks with access outside the ZTL, real-time spaces', web: 'firenzeparcheggi.it', stato: 'ufficiale', fonti: ['parcheggi'] },
+      ],
+    },
+    {
+      gruppo: 'Museums and official bookings',
+      nota: 'Buy from these channels: resellers add commissions, and Uffizi tickets are in the visitor\'s name.',
+      voci: [
+        { nome: 'Opera di Santa Maria del Fiore', cosa: 'Dome, Baptistery, bell tower, Santa Reparata, Museo dell\'Opera', web: 'duomo.firenze.it', stato: 'ufficiale', avviso: 'Website cannot be read automatically: check prices and opening hours there.', fonti: [] },
+        { nome: 'Gallerie degli Uffizi', cosa: 'Uffizi, Palazzo Pitti, Boboli', telefono: '800 615 615 · +39 055 0354135', web: 'tickets.uffizi.it', stato: 'ufficiale', fonti: ['uffizi-biglietti'] },
+        { nome: 'Galleria dell\'Accademia e Musei del Bargello', cosa: 'Accademia, Bargello, Medici Chapels, Orsanmichele, Davanzati', telefono: '+39 055 294883', web: 'galleriaaccademiafirenze.it · bargellomusei.it', stato: 'ufficiale', fonti: ['accademia', 'bargello-cumulativi'] },
+        { nome: 'MUS.E, civic museums', cosa: 'Palazzo Vecchio, Brancacci Chapel', telefono: '+39 055 0541450', web: 'bigliettimusei.comune.fi.it', stato: 'ufficiale', fonti: ['palazzovecchio', 'brancacci'] },
+        { nome: 'Opera di Santa Croce', cosa: 'Basilica and Pazzi Chapel', telefono: '+39 055 2466105', web: 'santacroceopera.it', stato: 'ufficiale', fonti: ['santacroce-contatti'] },
+        { nome: 'Firenzecard', cosa: 'The city\'s official museum pass', web: 'firenzecard.it', stato: 'ufficiale', fonti: ['firenzecard'] },
+      ],
+    },
+  ],
+  budget: {
+    righe: [
+      { voce: 'Train to Florence' },
+      { voce: 'Duomo combined ticket', nota: 'price on duomo.firenze.it' },
+      { voce: 'Uffizi', costo: '€29', nota: 'bought in advance' },
+      { voce: 'Brancacci Chapel', costo: '€15' },
+      { voce: 'Palazzo Pitti + Boboli (alternative)', costo: '€25' },
+      { voce: 'Accademia', costo: '€20', nota: 'combined with the Bargello €26' },
+      { voce: 'Medici Chapels', costo: '€11' },
+      { voce: 'Day 3 afternoon', costo: '€10-18', nota: 'Santa Croce 10, Bargello 12, Palazzo Vecchio 18' },
+      { voce: 'Firenzecard (if worth it)', costo: '€85' },
+      { voce: 'City bus', costo: '€2', nota: 'per ride' },
+      { voce: 'Accommodation (2-3 nights)' },
+      { voce: 'Tourist tax' },
+      { voce: 'Steak, lampredotto (tripe sandwich), dinners' },
+    ],
+    nota: 'The figures are the official full prices of November 2026, per person. Between 18 and 25 many state museums cost €2. The empty rows are for you to fill in: in my notes accommodation and dinners have no price.',
+  },
+  valigia: [
+    {
+      gruppo: 'Documents and bookings',
+      voci: ['ID document (Uffizi and Corridor tickets are in your name)', 'Dome time slot and tickets on your phone', 'Credit card', 'This guide, printed'],
+    },
+    {
+      gruppo: 'Clothes',
+      voci: ['Comfortable shoes with a good grip, for the 463 steps', 'Shoulders and knees covered for churches', 'Warm layer for the damp winter', 'Small umbrella'],
+    },
+    {
+      gruppo: 'Daypack',
+      voci: ['Small backpack (large backpacks are not allowed in the dome)', 'Water bottle', 'Power bank', 'Offline map of the centre'],
+    },
+  ],
+  lingua: {
+    nome: 'Italian words on signs and tickets',
+    pronuncia: 'These are the Italian words and acronyms you meet on signs, tickets and in museums on this trip: gates, tickets, museums, health. Each one comes with its meaning.',
+  },
+  frasario: [
+    {
+      gruppo: 'Roads and ZTL',
+      frasi: [
+        { it: 'Varco attivo', loc: 'The ZTL camera is recording: without a permit you may not drive in, and the fine is sent to your home', nota: '«Varco non attivo» = you may drive through' },
+        { it: 'ZTL', loc: 'Limited traffic zone: in the centre only residents and authorised vehicles' },
+        { it: 'Parcheggio scambiatore', loc: 'Park-and-ride car park outside the centre, linked to tram or bus' },
+      ],
+    },
+    {
+      gruppo: 'Trains and public transport',
+      frasi: [
+        { it: 'SMN', loc: 'Firenze Santa Maria Novella, the main station' },
+        { it: 'T2', loc: 'The tram line to the airport' },
+        { it: 'Convalida', loc: 'Validate the ticket in the machine on board or before boarding' },
+        { it: 'Regionale', loc: 'Local train (to Pisa, Siena, Lucca): a ticket without a seat must be validated in the machine before boarding' },
+      ],
+    },
+    {
+      gruppo: 'Museums and bookings',
+      frasi: [
+        { it: 'Fascia oraria / slot', loc: 'The entry time printed on the ticket: you can only go in at that time' },
+        { it: 'Cumulativo', loc: 'A single ticket for several sites, valid for a set number of hours or days' },
+        { it: 'Biglietto nominativo', loc: 'Valid only for the person named on it: you need your ID' },
+        { it: 'Ridotto 18-25', loc: '€2 ticket for EU citizens up to their 25th birthday at state museums' },
+        { it: '#domenicalmuseo', loc: 'First Sunday of the month, state museums free' },
+      ],
+    },
+    {
+      gruppo: 'Health and pharmacies',
+      frasi: [
+        { it: 'Pronto soccorso', loc: 'Hospital emergency department (A&E), open 24 hours' },
+        { it: 'Guardia medica', loc: 'Doctor for nights and public holidays, not for emergencies' },
+        { it: 'Farmacia di turno', loc: 'The pharmacy open at night or on public holidays: the list is on the door of every pharmacy' },
+      ],
+    },
+  ],
+  numeri: [
+    { it: '112', loc: 'Emergencies, single number' },
+    { it: '118', loc: 'Ambulance' },
+    { it: '113', loc: 'Police' },
+    { it: '115', loc: 'Fire brigade' },
+    { it: '800 615 615', loc: 'Uffizi, Pitti, Boboli (freephone)' },
+    { it: '+39 055 294883', loc: 'Accademia, Bargello, Medici Chapels' },
+    { it: '+39 055 0541450', loc: 'Palazzo Vecchio, Brancacci Chapel' },
+    { it: '+39 055 794111', loc: 'Careggi hospital, switchboard' },
+    { it: '892021', loc: 'Trenitalia' },
+    { it: '892020', loc: 'Italo' },
+  ],
+  pagineSito: [
+    { titolo: 'The trip on the website', path: '/viaggi/firenze-3-giorni' },
+    { titolo: 'Italy, country page', path: '/destinazioni/italia' },
+    { titolo: 'Florence', path: '/destinazioni/italia/firenze' },
+    { titolo: 'Climbing Brunelleschi\'s dome', path: '/esperienze/italia/cupola-brunelleschi' },
+  ],
+  consultate: 'Consulted on 2 Nov 2026. Prices and opening hours change: before paying, always check the official source.',
+  nonVerificato: [
+    'Prices, ticket options and opening hours of the Duomo complex (dome, Baptistery, bell tower, Museo dell\'Opera): the official website blocks automatic reading',
+    'Museums included in the Firenzecard',
+    'Opening hours of Palazzo Pitti, Boboli, the Laurentian Library and the markets',
+    'Hours of the Florence ZTL gates and amount of the tourist tax',
+    'Whether in 2026 112 is already the active single number in Tuscany (it works anyway: the Carabinieri answer)',
+    'Switchboard of Santa Maria Nuova and out-of-hours doctor for tourists',
+    'Price of the tram and journey time of the train from Pisa',
+    'Name of the accommodation: the article does not give it',
+  ],
+  fonti: [
+    { id: 'uffizi-orari', titolo: 'Gallerie degli Uffizi, the Uffizi: opening hours', url: 'https://www.uffizi.it/gli-uffizi' },
+    { id: 'uffizi-biglietti', titolo: 'Gallerie degli Uffizi, tickets', url: 'https://www.uffizi.it/biglietti' },
+    { id: 'accademia', titolo: 'Galleria dell\'Accademia di Firenze, visit (opening hours and prices)', url: 'https://www.galleriaaccademiafirenze.it/visita/' },
+    { id: 'bargello-cumulativi', titolo: 'Musei del Bargello, combined tickets and unified opening hours from 15 Mar 2026', url: 'https://bargellomusei.it/dal-15-marzo-2026-nei-nostri-musei-biglietti-cumulativi-e-orari-unificati/' },
+    { id: 'brancacci', titolo: 'MUS.E, Brancacci Chapel', url: 'https://www.musefirenze.it/musei/cappella-brancacci/' },
+    { id: 'palazzovecchio', titolo: 'MUS.E, Palazzo Vecchio Museum', url: 'https://www.musefirenze.it/musei/museo-di-palazzo-vecchio/' },
+    { id: 'sanminiato', titolo: 'Abbazia di San Miniato al Monte, opening hours and contacts', url: 'https://sanminiatoalmonte.it/contatti/' },
+    { id: 'santacroce', titolo: 'Opera di Santa Croce, plan your visit', url: 'https://www.santacroceopera.it/organizza-la-visita/' },
+    { id: 'santacroce-contatti', titolo: 'Opera di Santa Croce, contacts', url: 'https://www.santacroceopera.it/' },
+    { id: 'firenzecard', titolo: 'Firenzecard, the official museum pass', url: 'https://www.firenzecard.it/' },
+    { id: 'tramvia', titolo: 'Tramvia di Firenze, T2 line city-airport', url: 'https://www.gestramvia.com/' },
+    { id: 'at-bus', titolo: 'Autolinee Toscane, tickets', url: 'https://www.at-bus.it/it/biglietti' },
+    { id: 'parcheggi', titolo: 'Firenze Parcheggi', url: 'https://www.firenzeparcheggi.it/' },
+    { id: 'trenitalia-contatti', titolo: 'Trenitalia, how to contact us', url: 'https://www.trenitalia.com/it/informazioni/come-contattarci.html' },
+    { id: 'italo-contatti', titolo: 'Italo, contacts', url: 'https://www.italotreno.com/it/contatti' },
+    { id: 'nue', titolo: 'Single European emergency number 112', url: 'https://www.112.gov.it/' },
+    { id: 'careggi', titolo: 'AOU Careggi', url: 'http://www.aou-careggi.toscana.it/internet/' },
+    { id: 'uslcentro', titolo: 'Azienda USL Toscana Centro', url: 'https://www.uslcentro.toscana.it/' },
+    { id: 'mario', titolo: 'Dissapore, Trattoria Mario in Florence', url: 'https://www.dissapore.com/ristoranti/trattoria-mario-a-firenze-recensione-nei-paradossi-piu-inconfessabili-della-fiorentinita/' },
+    { id: 'perseus', titolo: 'Scatti di Gusto, bistecca alla fiorentina in Florence (Perseus)', url: 'https://www.scattidigusto.it/bistecca-alla-fiorentina-migliori-firenze' },
+    { id: 'omero', titolo: 'Trattoria Omero, official website', url: 'https://www.ristoranteomero.it/' },
+    { id: 'osm', titolo: 'OpenStreetMap / Nominatim (coordinates)', url: 'https://nominatim.openstreetmap.org' },
+    { id: 'osrm', titolo: 'OSRM on OpenStreetMap data (distances and times, free-flowing traffic)', url: 'https://router.project-osrm.org' },
+    ...fontiItalia,
+  ],
+}
