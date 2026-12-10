@@ -12,6 +12,7 @@ export function SectionHeading({
   id,
   laterale,
   className = '',
+  scuro = false,
 }: {
   eyebrow?: ReactNode
   title: ReactNode
@@ -20,15 +21,17 @@ export function SectionHeading({
   id?: string
   laterale?: ReactNode
   className?: string
+  /** Su fondo scuro: titolo crema, occhiello sabbia, descrizione crema attenuata. */
+  scuro?: boolean
 }) {
   const h2 = (
-    <h2 id={id} className="titolo-sezione text-balance text-alpine">
+    <h2 id={id} className={`titolo-sezione text-balance ${scuro ? 'text-cream' : 'text-alpine'}`}>
       {title}
     </h2>
   )
   return (
     <div className={`${align === 'center' ? 'mx-auto max-w-2xl text-center' : ''} ${className}`}>
-      {eyebrow && <p className="occhiello mb-3">{eyebrow}</p>}
+      {eyebrow && <p className={`occhiello mb-3 ${scuro ? '!text-sabbia' : ''}`}>{eyebrow}</p>}
       {laterale ? (
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           {h2}
@@ -37,7 +40,7 @@ export function SectionHeading({
       ) : (
         h2
       )}
-      {description && <div className={`mt-4 max-w-2xl text-base leading-relaxed text-stone ${align === 'center' ? 'mx-auto' : ''}`}>{description}</div>}
+      {description && <div className={`mt-4 max-w-2xl text-base leading-relaxed ${scuro ? 'text-cream/75' : 'text-stone'} ${align === 'center' ? 'mx-auto' : ''}`}>{description}</div>}
     </div>
   )
 }

@@ -54,7 +54,7 @@ export function Galleria({ foto }: { foto: FotoGalleria[] }) {
             <button
               type="button"
               onClick={() => setAperta(i)}
-              className="scheda-foto group block aspect-[4/3] h-full w-full"
+              className="scheda-foto group block aspect-[4/3] h-full w-full [&_img]:filter-none"
               aria-label={t.apri(f.alt)}
             >
               <Image

@@ -55,6 +55,7 @@ export async function PageHeader({
   pieno,
   riquadro,
   compatto,
+  grande,
 }: {
   crumbs?: Crumb[]
   eyebrow?: ReactNode
@@ -75,6 +76,11 @@ export async function PageHeader({
    * per le pagine con un `riquadro` che deve stare in vista senza scorrere su desktop.
    */
   compatto?: boolean
+  /**
+   * Con `pieno`: l'apertura grande come quella della Home (quasi tutto schermo, titolo `titolo-hero`,
+   * velo concentrato in basso a sinistra così la foto resta viva). Per le pagine Paese.
+   */
+  grande?: boolean
   /** Non più mostrato sotto la foto: i crediti sono raccolti in /crediti-fotografici. */
   credito?: Credito
   luogo?: string
@@ -109,7 +115,7 @@ export async function PageHeader({
           {badge}
         </div>
       )}
-      <h1 className={`font-display text-balance ${scalaTitolo(testoDi(title).length)} ${chiaro ? 'text-cream [text-shadow:0_2px_24px_rgb(0_0_0/0.35)]' : 'text-ink'}`}>
+      <h1 className={`${grande && chiaro ? 'titolo-hero max-w-[14ch]' : `font-display text-balance ${scalaTitolo(testoDi(title).length)}`} ${chiaro ? 'text-cream [text-shadow:0_2px_24px_rgb(0_0_0/0.35)]' : 'text-ink'}`}>
         {title}
         {titleNote && (
           <span className={`mt-3 block max-w-[46ch] font-sans text-lg font-normal leading-snug tracking-normal text-pretty sm:text-xl ${chiaro ? 'text-cream' : 'text-stone'}`}>{titleNote}</span>
@@ -140,6 +146,21 @@ export async function PageHeader({
   if (chiaro) {
     // Foto a tutta larghezza: briciole sempre in alto, alla stessa altezza in ogni pagina della famiglia
     // (Paese, destinazione, esperienza, area, 404); il testo sta in basso a sinistra sulla sfumatura scura.
+    if (grande) {
+      return (
+        <section className="relative isolate flex min-h-[min(90svh,56rem)] flex-col overflow-hidden border-b-2 border-ink bg-ink [text-shadow:0_1px_14px_rgb(0_0_0/0.5)]">
+          <div className="absolute inset-0 -z-10">
+            <HeaderMedia media={media} sizes="100vw" />
+            {/* velo in basso e a sinistra, dove sta il testo (≥ 4,5:1); in alto a destra la foto resta piena */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 via-45% to-black/5" />
+            <div className="absolute inset-y-0 left-0 w-3/4 bg-gradient-to-r from-black/50 to-transparent" />
+            <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/45 to-transparent" />
+          </div>
+          {briciole && <div className="mx-auto w-full max-w-[84rem] px-6 pt-8 sm:px-8 sm:pt-10 lg:px-12">{briciole}</div>}
+          <div className="mx-auto mt-auto w-full max-w-[84rem] px-6 pb-12 pt-24 sm:px-8 sm:pb-16 sm:pt-32 lg:px-12">{corpo}</div>
+        </section>
+      )
+    }
     return (
       <section className="relative isolate flex min-h-[min(78vh,44rem)] flex-col overflow-hidden border-b-2 border-ink bg-alpine [text-shadow:0_1px_14px_rgb(0_0_0/0.5)]">
         <div className="absolute inset-0 -z-10">

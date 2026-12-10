@@ -92,6 +92,7 @@ export async function CountryHero({
         }
         media={media}
         pieno
+        grande
         credito={credito}
         meta={meta}
       />

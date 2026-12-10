@@ -233,7 +233,7 @@ export const DayTimelineSignature = forwardRef<
                     onClick={() => setAperta(foto.findIndex((f) => f.titoloGiorno === giorno.titolo))}
                     aria-label={t.ingrandisci(foto.find((f) => f.titoloGiorno === giorno.titolo)?.didascalia ?? titolo)}
                     aria-haspopup="dialog"
-                    className="scheda-foto relative mt-6 block aspect-[4/3] w-full cursor-zoom-in overflow-hidden rounded-none sm:aspect-[16/10]"
+                    className="scheda-foto relative mt-6 block aspect-[4/3] [&_img]:filter-none w-full cursor-zoom-in overflow-hidden rounded-none sm:aspect-[16/10]"
                   >
                     <Image
                       src={info.immagine}

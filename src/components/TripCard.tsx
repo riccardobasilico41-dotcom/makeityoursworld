@@ -49,9 +49,6 @@ function IconaContinente({ continente, ...props }: { continente: string } & Luci
   return <Icona {...props} />
 }
 
-// variante «top» (fila della Home): l'altezza della foto cambia un poco da scheda a scheda
-const ALTEZZE = ['h-64', 'h-56', 'h-72', 'h-60']
-
 /** Solo i campi che servono alla scheda: li prepara `riduciPerScheda` (src/lib/viaggio-scheda.ts) sul server. */
 export type ViaggioScheda = Pick<
   Viaggio,
@@ -93,7 +90,6 @@ export function TripCard({
   subito = false,
   sizes = SIZES.griglia3,
   testo,
-  indice = 0,
 }: {
   viaggio: ViaggioScheda
   variante?: 'elenco' | 'confronto' | 'top'
@@ -127,7 +123,7 @@ export function TripCard({
       className={`group relative flex h-full w-full flex-col overflow-hidden ${evidenza ? 'scheda scheda-link bg-white' : 'scheda-lista'}`}
     >
       <div
-        className={`scheda-foto flex shrink-0 items-end p-5 sm:p-6 ${top ? ALTEZZE[indice % ALTEZZE.length] : 'aspect-[4/3]'} ${
+        className={`scheda-foto flex shrink-0 items-end p-5 sm:p-6 aspect-[4/3] ${
           evidenza ? 'border-b-2 border-ink' : ''
         } ${copertina ? '' : `bg-gradient-to-br ${GRADIENTS[continente] ?? 'from-alpine to-alpine-dark'}`}`}
       >

@@ -182,15 +182,15 @@ export default async function HomePage() {
 
       {/* una sola chiusura: prima c'erano due CTA in fila («tutti i viaggi» e «per Paese»);
           la porta per Paese ora è la sezione delle aree, qui resta l'archivio completo */}
-      <section className="border-t border-alpine/10 sezione">
+      <section className="bg-ink text-cream sezione">
         <Container>
           <Reveal>
-            <div className="flex flex-col items-start gap-6 scheda bg-white p-6 sm:flex-row sm:items-center sm:justify-between sm:p-10">
+            <div className="flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between">
               <div>
-                <p className="max-w-md font-display text-3xl font-medium leading-tight text-balance text-alpine sm:text-4xl">
+                <p className="max-w-xl font-display text-3xl font-extrabold leading-[1.02] tracking-[-0.03em] text-balance text-cream sm:text-5xl">
                   {t.prossimo}
                 </p>
-                <p className="mt-3 max-w-md text-sm leading-relaxed text-stone">{t.archivio(viaggi.length)}</p>
+                <p className="mt-3 max-w-md text-sm leading-relaxed text-cream/75">{t.archivio(viaggi.length)}</p>
               </div>
               <Link
                 href="/viaggi"

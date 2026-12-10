@@ -45,10 +45,10 @@ export function EsploraAree({ lingua }: { lingua: Lingua }) {
   }))
 
   return (
-    <section aria-labelledby="aree-titolo" className="border-t border-alpine/10 sezione">
+    <section aria-labelledby="aree-titolo" className="bg-ink text-cream sezione">
       <Container>
         <Reveal>
-          <SectionHeading id="aree-titolo" eyebrow={t.eyebrow} title={t.titolo} />
+          <SectionHeading id="aree-titolo" eyebrow={t.eyebrow} title={t.titolo} scuro />
         </Reveal>
         <ul className="mt-8 grid grid-cols-2 gap-5 lg:grid-cols-5">
           {aree.map(({ area, nPaesi, nViaggi }, i) => (
@@ -56,7 +56,7 @@ export function EsploraAree({ lingua }: { lingua: Lingua }) {
             <li key={area.slug} className={`flex ${i === aree.length - 1 ? 'col-span-2 lg:col-span-1' : ''}`}>
               <Link
                 href={`/aree/${area.slug}`}
-                className="scheda scheda-link group flex h-full min-h-11 w-full flex-col overflow-hidden bg-white"
+                className="scheda scheda-link group flex h-full min-h-11 w-full flex-col overflow-hidden border-cream bg-white"
               >
                 <div className="scheda-foto aspect-[16/9] w-full shrink-0 border-b-2 border-ink lg:aspect-[4/3]">
                   <Image

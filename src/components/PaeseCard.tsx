@@ -22,7 +22,7 @@ export function PaeseCard({
 }) {
   return (
     <Link href={`/destinazioni/${paese.slug}`} className="scheda-lista group flex h-full w-full flex-col overflow-hidden">
-      <div className="scheda-foto aspect-[16/10] shrink-0">
+      <div className="scheda-foto aspect-[4/3] shrink-0">
         {paese.heroImage && <Image src={paese.heroImage} alt={paese.heroImageAlt ?? ''} fill sizes={sizes} className="object-cover" />}
       </div>
       <div className="flex flex-1 flex-col gap-3 p-5 sm:p-6">

@@ -359,11 +359,16 @@ html[data-marchio='visto'] .marchio-lettera {
 /* Foto in testa alle schede: contenitore con proporzione fissa (la decide la scheda: 4/3 per gli
  * elenchi, 16/10 per i Paesi), fondo scuro mentre la foto arriva. Al passaggio sulla scheda (`group`)
  * la foto si avvicina appena (3 %), sempre con la stessa durata; mai con «riduci movimento». */
+/* Foto delle schede: stesso trattamento per tutte, così una griglia sembra un insieme unico.
+ * Le copertine vengono da macchine e luci diverse: una correzione leggera e uguale per tutte
+ * (un filo più luminose e contrastate, colori appena più caldi) le avvicina senza snaturarle. */
 @utility scheda-foto {
   position: relative;
   overflow: hidden;
   background-color: var(--color-alpine-dark);
   & img {
+    object-position: center 45%;
+    filter: brightness(1.05) contrast(1.06) saturate(1.08) sepia(0.06);
     transition: transform 500ms var(--ease-out);
   }
 }

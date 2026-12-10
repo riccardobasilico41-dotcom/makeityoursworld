@@ -118,7 +118,7 @@ export default async function AmazzoniaPage() {
             {t.porte.voci.map((p) => (
               <li key={p.id} id={p.id} className="scheda-riquadro flex scroll-mt-24 flex-col overflow-hidden bg-cream">
                 {p.immagine ? (
-                  <div className="scheda-foto aspect-[16/10] shrink-0">
+                  <div className="scheda-foto aspect-[4/3] shrink-0">
                     <Image src={p.immagine} alt={p.imageAlt ?? p.nome} fill sizes={SIZES.griglia3} className="object-cover" />
                   </div>
                 ) : (
