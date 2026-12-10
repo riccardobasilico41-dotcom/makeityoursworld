@@ -785,10 +785,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'comparison',
   },
   'classic-japan': {
-    seoTitle: "Classic Japan itinerary 17 days: Alps, Takayama, Shirakawa-go",
+    seoTitle: "Classic Japan in 17 days: Alpine Route, Takayama, Shirakawa-go",
     seoDescription:
-      "Tokyo, Hakone, the Nakasendo, Kamikochi, Takayama, Shirakawa-go, Kanazawa, Kyoto, Mount Koya and Miyajima in 17 days, with the JR Pass, buses to book and variants.",
-    socialTitle: "Classic Japan plus the interior: the Nakasendo, Shirakawa-go and a night in a temple",
+      "Tokyo, Hakone, the Nakasendo, the Tateyama Kurobe Alpine Route, Kamikochi, Takayama, Shirakawa-go, Kanazawa, Kyoto, Mount Koya and Osaka in 17 days, with trains, buses and variants.",
+    socialTitle: "Classic Japan plus the interior: the Nakasendo, the Alpine Route, Shirakawa-go and a night in a temple",
     editorialHook:
       "Between Magome and Tsumago you walk eight kilometers of the old samurai road, and your bags travel on their own.",
     editorialHookType: 'hidden-side',

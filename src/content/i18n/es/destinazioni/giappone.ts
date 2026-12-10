@@ -1171,7 +1171,7 @@ export const destinazioniGiappone: Destinazione[] = [
       { domanda: "¿Se puede visitar el castillo de Hiroshima?", risposta: "Solo desde fuera: la torre reconstruida está cerrada desde marzo de 2026 por el deterioro del hormigón. El parque y los edificios del Ninomaru siguen abiertos y son gratuitos." },
     ],
     esperienzeSlugs: ['torii-miyajima'],
-    tripSlugs: ['giappone-itinerario', 'classic-japan'],
+    tripSlugs: ['giappone-itinerario'],
     imageAlt: 'El torii de Miyajima a contraluz al atardecer, con las montañas y las nubes doradas',
     immagine: '/images/giappone/miyajima-torii-tramonto-riccardo.jpg',
   },
@@ -1930,7 +1930,7 @@ export const destinazioniGiappone: Destinazione[] = [
     giorniConsigliati: '1-2 días',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Pasé por aquí en la ruta Classic Japan: la tarde en Matsumoto después del Nakasendō y al día siguiente el autobús a Kamikochi, antes de bajar hacia Takayama.",
+      "Pasé por aquí en la ruta Classic Japan: la tarde en Matsumoto después del Nakasendō y, unos días después, Kamikochi en el día desde Takayama.",
     introduzione: "Matsumoto, con uno de los castillos originales de Japón, es la puerta de entrada a Kamikochi, un valle a unos 1.500 metros en los Alpes japoneses cerrado a los coches privados.",
     percheAndarci: "Kamikochi es la forma más sencilla de ver de cerca los Alpes japoneses, por senderos llanos a lo largo del río Azusa con las cumbres del Hotaka delante.",
     cosaVedere: ["El castillo de Matsumoto", "El estanque de Taisho", "El puente Kappa y la vista del Hotaka", "El santuario y el estanque de Myojin"],

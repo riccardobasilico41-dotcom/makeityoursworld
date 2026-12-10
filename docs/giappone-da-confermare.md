@@ -15,6 +15,8 @@ Segna quelle che hai fatto, e se ricordi anno, stagione, dove hai dormito.
 - [ ] Magome e Tsumago, il Nakasendō a piedi
 - [ ] Matsumoto e il castello
 - [ ] Kamikochi (Alpi giapponesi)
+- [ ] Tateyama Kurobe Alpine Route, da Shinano-Ōmachi a Toyama (aggiunta il 10/12/2026 al posto di Hiroshima e Miyajima: da confermare se Rick l'ha fatta; nel testo è solo in voce di guida)
+- [ ] Toyama (notte dopo la Alpine Route) o notte a Murodō
 - [ ] Hirayu Onsen o Okuhida Onsen
 - [ ] Takayama (mercati del mattino, Sanmachi, manzo di Hida)
 - [ ] Shirakawa-go (in giornata o con notte in casa gasshō? d'estate o sotto la neve?)
@@ -22,7 +24,7 @@ Segna quelle che hai fatto, e se ricordi anno, stagione, dove hai dormito.
 - [ ] Kōya-san con notte in shukubō
 - [ ] Nikko (proposto solo come variante da 21 giorni)
 - [ ] Kawaguchiko / Fuji (già nel viaggio dei sakura)
-- [ ] Himeji (già nel viaggio dei sakura, proposto come variante)
+- [ ] Himeji (già nel viaggio dei sakura, ora mezza giornata facoltativa il giorno 16)
 - [ ] Altro che ricordi e non è in lista: ______________________
 
 Domande:

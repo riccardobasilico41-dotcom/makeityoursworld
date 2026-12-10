@@ -792,10 +792,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'comparison',
   },
   'classic-japan': {
-    seoTitle: "Japón clásico en 17 días: itinerario con Alpes, Takayama y Shirakawa-go",
+    seoTitle: "Japón clásico en 17 días: Alpine Route, Takayama y Shirakawa-go",
     seoDescription:
-      "Tokio, Hakone, el Nakasendō, Kamikochi, Takayama, Shirakawa-go, Kanazawa, Kioto, Kōya-san y Miyajima en 17 días, con JR Pass, autobuses que reservar y variantes.",
-    socialTitle: "El Japón clásico y el interior: Nakasendō, Shirakawa-go y una noche en un templo",
+      "Tokio, Hakone, el Nakasendō, la Tateyama Kurobe Alpine Route, Kamikochi, Takayama, Shirakawa-go, Kanazawa, Kioto, Kōya-san y Osaka en 17 días, con trenes, autobuses y variantes.",
+    socialTitle: "El Japón clásico y el interior: Nakasendō, Alpine Route, Shirakawa-go y una noche en un templo",
     editorialHook:
       "Entre Magome y Tsumago se caminan ocho kilómetros del antiguo camino de los samuráis, y el equipaje llega solo.",
     editorialHookType: 'hidden-side',
