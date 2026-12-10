@@ -18,7 +18,6 @@
   --color-sabbia: oklch(86% 0.045 75);        /* #E3D3B8 sabbia: la riga in corsivo del titolo dell'apertura, sullo scuro */
 
   /* Serif editoriale, solo per il titolo e i numeri dell'apertura della Home: caratteri di sistema. */
-  --font-serif-editoriale: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", P052, "URW Palladio L", Georgia, serif;
 
   /* Colori di servizio, fuori dalla palette principale ma fissi: niente più esadecimali sparsi. */
   --color-carta: #fbf8f2;        /* fondo dell'apertura con le filigrane */
@@ -480,31 +479,28 @@ html[data-marchio='visto'] .marchio-lettera {
  * Apertura della Home (CinematicHero) e testata trasparente sopra il video (Testata.tsx).
  * ------------------------------------------------------------------------------------------- */
 
-/* Titolo dell'apertura: l'unico serif del sito, per dare all'apertura il tono di una rivista.
- * Caratteri di sistema (Iowan Old Style su Mac e iPhone, Palatino su Windows, Georgia altrove):
- * nessun file da scaricare, quindi nessun ritardo dell'LCP né salto al cambio di carattere.
- * La prima riga in tondo, la seconda in corsivo e in sabbia: il contrasto sta tutto lì. */
+/* Titolo dell'apertura: lo stesso carattere dei titoli del sito (Bricolage), solo più grande.
+ * Niente serif né corsivo: due righe dritte e compatte; la seconda cambia solo colore (sabbia). */
 .titolo-hero {
-  font-family: var(--font-serif-editoriale);
-  font-size: clamp(2.6rem, 1.5rem + 4.6vw, 6.5rem);
-  font-weight: 400;
-  line-height: 1;
-  letter-spacing: -0.015em;
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 1.4rem + 4.8vw, 6.75rem);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
   text-wrap: balance;
   text-shadow: 0 1px 28px rgb(0 0 0 / 0.35);
 }
 .titolo-hero-corsivo {
-  font-style: italic;
   color: var(--color-sabbia);
 }
 
-/* Numeri della striscia sotto l'apertura: stesso serif del titolo, in piccolo. */
+/* Numeri della striscia sotto l'apertura: stesso carattere del titolo, in piccolo. */
 .numero-editoriale {
-  font-family: var(--font-serif-editoriale);
+  font-family: var(--font-display);
   font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.25rem);
-  font-weight: 400;
+  font-weight: 750;
   line-height: 1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
   font-variant-numeric: lining-nums tabular-nums;
 }
 

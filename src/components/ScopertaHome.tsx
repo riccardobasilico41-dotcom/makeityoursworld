@@ -4,7 +4,8 @@ import { Container } from '@/components/ui/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { contaPaesi, getAllPaesi } from '@/lib/geo'
 import { getAllViaggi } from '@/lib/viaggi'
-import { MESI_BREVI, NOMI_MESI } from '@/lib/viaggi-filtri-stato'
+import { MESI_BREVI, NOMI_MESI, fasciaDi, giorniDaDurata, stiliDaCategorie } from '@/lib/viaggi-filtri-stato'
+import { mesiConsigliatiDelViaggio } from '@/lib/viaggi-filtri'
 import { LOCALE, type Lingua } from '@/lib/i18n/config'
 import guide from '@/content/guide-pdf.json'
 
@@ -20,12 +21,14 @@ const T = {
     paesi: 'Paesi raccontati',
     giornate: 'giornate di viaggio raccontate',
     guide: 'guide PDF da scaricare',
-    titolo: 'Da dove cominciare',
-    descrizione: 'Parti dal tempo che hai, dal mese in cui puoi partire o da quello che ti piace fare.',
+    titolo: 'Trova il tuo viaggio',
+    descrizione: 'Scegli una cosa sola: il tempo che hai, il mese in cui parti o quello che ti piace fare. Il numero dice quanti viaggi trovi.',
+    viaggi: (n: number) => (n === 1 ? '1 viaggio' : `${n} viaggi`),
     quanto: 'Quanto tempo hai',
     durate: { weekend: 'Weekend', '4-7': '4-7 giorni', '8-14': '8-14 giorni', '15+': 'Più di 2 settimane' },
     quando: 'Quando parti',
     quandoMese: (m: string) => `Viaggi consigliati a ${m}`,
+    notaMesi: 'Conta i viaggi che consigliamo in quel mese, non quando li abbiamo fatti.',
     interessi: 'Cosa ti piace',
     stili: { mare: 'Mare', gastronomia: 'Gastronomia', montagna: 'Montagna', trekking: 'Trekking', archeologia: 'Archeologia' },
     porte: 'Oppure sfoglia',
@@ -40,12 +43,14 @@ const T = {
     paesi: 'countries covered',
     giornate: 'travel days written up',
     guide: 'PDF guides to download',
-    titolo: 'Where to start',
-    descrizione: 'Start from the time you have, the month you can leave or what you like doing.',
+    titolo: 'Find your trip',
+    descrizione: 'Pick just one thing: the time you have, the month you leave or what you enjoy. The number tells you how many trips match.',
+    viaggi: (n: number) => (n === 1 ? '1 trip' : `${n} trips`),
     quanto: 'How much time you have',
     durate: { weekend: 'Weekend', '4-7': '4–7 days', '8-14': '8–14 days', '15+': 'Over 2 weeks' },
     quando: 'When you leave',
     quandoMese: (m: string) => `Trips best done in ${m}`,
+    notaMesi: 'Counts the trips we recommend for that month, not when we did them.',
     interessi: 'What you enjoy',
     stili: { mare: 'Beach', gastronomia: 'Food', montagna: 'Mountains', trekking: 'Trekking', archeologia: 'Archaeology' },
     porte: 'Or browse',
@@ -60,12 +65,14 @@ const T = {
     paesi: 'países en el archivo',
     giornate: 'días de viaje relatados',
     guide: 'guías PDF para descargar',
-    titolo: 'Por dónde empezar',
-    descrizione: 'Empieza por el tiempo que tienes, el mes en que puedes salir o lo que te gusta hacer.',
+    titolo: 'Encuentra tu viaje',
+    descrizione: 'Elige una sola cosa: el tiempo que tienes, el mes en que sales o lo que te gusta hacer. El número indica cuántos viajes hay.',
+    viaggi: (n: number) => (n === 1 ? '1 viaje' : `${n} viajes`),
     quanto: 'Cuánto tiempo tienes',
     durate: { weekend: 'Fin de semana', '4-7': '4-7 días', '8-14': '8-14 días', '15+': 'Más de 2 semanas' },
     quando: 'Cuándo sales',
     quandoMese: (m: string) => `Viajes recomendados en ${m}`,
+    notaMesi: 'Cuenta los viajes que recomendamos para ese mes, no cuándo los hicimos.',
     interessi: 'Qué te gusta',
     stili: { mare: 'Mar', gastronomia: 'Gastronomía', montagna: 'Montaña', trekking: 'Trekking', archeologia: 'Arqueología' },
     porte: 'O explora',
@@ -84,10 +91,12 @@ const T = {
     guide: string
     titolo: string
     descrizione: string
+    viaggi: (n: number) => string
     quanto: string
     durate: Record<(typeof DURATE)[number], string>
     quando: string
     quandoMese: (m: string) => string
+    notaMesi: string
     interessi: string
     stili: Record<(typeof STILI)[number], string>
     porte: string
@@ -111,7 +120,47 @@ function numeri(lingua: Lingua) {
   }
 }
 
-const GRUPPO = 'border-t-2 border-ink pt-4'
+/** Quanti viaggi trova ogni scelta: stessi criteri dei filtri di /viaggi (dati italiani, uguali in ogni lingua). */
+function conteggi() {
+  const viaggi = getAllViaggi('it')
+  const durate = Object.fromEntries(DURATE.map((d) => [d, 0])) as Record<(typeof DURATE)[number], number>
+  const stili = Object.fromEntries(STILI.map((s) => [s, 0])) as Record<(typeof STILI)[number], number>
+  const mesi = MESI.map(() => 0)
+  for (const v of viaggi) {
+    const f = fasciaDi(giorniDaDurata(v.durata))
+    if (f) durate[f]++
+    const st = stiliDaCategorie(v.categorie, v.tags)
+    for (const s of STILI) if (st.includes(s)) stili[s]++
+    for (const m of mesiConsigliatiDelViaggio(v.slug)) mesi[m - 1]++
+  }
+  return { durate, stili, mesi }
+}
+
+function Intestazione({ n, testo }: { n: number; testo: string }) {
+  return (
+    <h3 className="flex items-baseline gap-3">
+      <span aria-hidden className="numero-editoriale !text-2xl text-rosso">{n}</span>
+      <span className="titolo-scheda text-ink">{testo}</span>
+    </h3>
+  )
+}
+
+/** Una scelta del riquadro: nome a sinistra, quanti viaggi a destra. */
+function Scelta({ href, nome, conta, titolo }: { href: string; nome: string; conta: number; titolo: string }) {
+  return (
+    <Link
+      href={href}
+      className="group flex min-h-12 w-full items-center justify-between gap-3 border border-ink/20 bg-white/60 px-3.5 text-sm font-semibold text-ink transition-colors hover:border-ink hover:bg-ink hover:text-cream"
+    >
+      <span className="whitespace-nowrap">{nome}</span>
+      <span className="text-xs font-medium tabular-nums text-stone group-hover:text-cream/75" title={titolo}>
+        {conta}
+      </span>
+    </Link>
+  )
+}
+
+const GRUPPO = 'scheda flex flex-col bg-cream p-5 sm:p-6'
 /** Fili della striscia: 2 × 2 sul telefono, una riga da lg in su. */
 const CELLA = [
   'pr-4 sm:pr-8',
@@ -129,6 +178,7 @@ export function ScopertaHome({ lingua }: { lingua: Lingua }) {
   const t = T[lingua]
   const n = numeri(lingua)
   const fmt = new Intl.NumberFormat(LOCALE[lingua].html)
+  const c = conteggi()
   const voci = [
     { valore: n.itinerari, etichetta: t.itinerari },
     { valore: n.paesi, etichetta: t.paesi },
@@ -155,45 +205,43 @@ export function ScopertaHome({ lingua }: { lingua: Lingua }) {
         <Container largo>
           <SectionHeading id="scoperta-titolo" title={t.titolo} description={t.descrizione} />
 
-          <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_1.35fr_1fr] lg:gap-8">
+          <div className="mt-10 grid gap-6 lg:grid-cols-[1fr_1.4fr_1fr] lg:gap-8">
             <div className={GRUPPO}>
-              <h3 className="occhiello">{t.quanto}</h3>
-              <ul className="mt-4 flex flex-wrap gap-2">
+              <Intestazione n={1} testo={t.quanto} />
+              <ul className="mt-5 grid grid-cols-2 gap-2 lg:grid-cols-1">
                 {DURATE.map((d) => (
-                  <li key={d}>
-                    <Link href={`/viaggi?durata=${encodeURIComponent(d)}`} className="chip">
-                      {t.durate[d]}
-                    </Link>
+                  <li key={d} className="flex">
+                    <Scelta href={`/viaggi?durata=${encodeURIComponent(d)}`} nome={t.durate[d]} conta={c.durate[d]} titolo={t.viaggi(c.durate[d])} />
                   </li>
                 ))}
               </ul>
             </div>
 
             <div className={GRUPPO}>
-              <h3 className="occhiello">{t.quando}</h3>
-              <ul className="mt-4 grid grid-cols-4 gap-2 sm:grid-cols-6">
+              <Intestazione n={2} testo={t.quando} />
+              <ul className="mt-5 grid grid-cols-4 gap-2 sm:grid-cols-6 lg:grid-cols-4 xl:grid-cols-6">
                 {MESI.map((m) => (
                   <li key={m} className="flex">
                     <Link
                       href={`/viaggi?quando=${m}`}
-                      aria-label={t.quandoMese(NOMI_MESI[lingua][m - 1])}
-                      className="chip w-full justify-center"
+                      aria-label={`${t.quandoMese(NOMI_MESI[lingua][m - 1])}: ${t.viaggi(c.mesi[m - 1])}`}
+                      className="group flex min-h-14 w-full flex-col items-center justify-center border border-ink/20 bg-white/60 py-1.5 transition-colors hover:border-ink hover:bg-ink hover:text-cream"
                     >
-                      {MESI_BREVI[lingua][m - 1]}
+                      <span className="text-sm font-semibold">{MESI_BREVI[lingua][m - 1]}</span>
+                      <span className="text-xs tabular-nums text-stone group-hover:text-cream/75">{c.mesi[m - 1]}</span>
                     </Link>
                   </li>
                 ))}
               </ul>
+              <p className="mt-auto pt-5 text-sm leading-snug text-stone">{t.notaMesi}</p>
             </div>
 
             <div className={GRUPPO}>
-              <h3 className="occhiello">{t.interessi}</h3>
-              <ul className="mt-4 flex flex-wrap gap-2">
+              <Intestazione n={3} testo={t.interessi} />
+              <ul className="mt-5 grid grid-cols-2 gap-2 lg:grid-cols-1">
                 {STILI.map((s) => (
-                  <li key={s}>
-                    <Link href={`/viaggi?stile=${encodeURIComponent(s)}`} className="chip">
-                      {t.stili[s]}
-                    </Link>
+                  <li key={s} className="flex">
+                    <Scelta href={`/viaggi?stile=${encodeURIComponent(s)}`} nome={t.stili[s]} conta={c.stili[s]} titolo={t.viaggi(c.stili[s])} />
                   </li>
                 ))}
               </ul>
