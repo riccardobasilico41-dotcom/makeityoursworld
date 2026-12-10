@@ -333,7 +333,7 @@ export const guidaCanarie: Guida = {
     {
       gruppo: 'At the table',
       frasi: [
-        { it: 'Potatoes with sauce', loc: 'papas arrugadas con mojo' },
+        { it: 'Wrinkled potatoes with mojo sauce', loc: 'papas arrugadas con mojo', nota: 'small salt-crusted potatoes with red or green mojo' },
         { it: 'The bill, please', loc: 'la cuenta, por favor' },
         { it: 'Still water', loc: 'agua sin gas' },
       ],

@@ -38,7 +38,7 @@ export const guidaSpagnaNordItinerario: Guida = {
     'Budget, packing list, a Spanish phrasebook with the Basque and Galician words on the signs',
   ],
   tappe: [
-    { nome: 'Bilbao airport', gps: [43.3011, -2.9106], giorno: 'Day 1', etichetta: 'sopra' },
+    { nome: 'BIO airport', gps: [43.3011, -2.9106], giorno: 'Day 1', etichetta: 'sopra' },
     { nome: 'San Sebastián', gps: [43.32333, -1.985], giorno: 'Days 1-2', etichetta: 'destra' },
     { nome: 'Zumaia', gps: [43.299, -2.259], giorno: 'Day 3', etichetta: 'sotto' },
     { nome: 'Bilbao', gps: [43.25722, -2.9237], giorno: 'Days 3-4', etichetta: 'sotto' },

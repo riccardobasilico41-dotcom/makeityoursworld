@@ -81,6 +81,16 @@ import { guidaSvizzeraAlpiVan } from './svizzera-alpi-van'
 import { guidaTourDuMontBlanc } from './tour-du-mont-blanc'
 import { guidaSettimanaBiancaFrancia } from './settimana-bianca-francia'
 import { guidaDolomitiRoadtrip } from './dolomiti-roadtrip'
+import { guidaRoma4Giorni } from './roma-4-giorni'
+import { guidaFirenze3Giorni } from './firenze-3-giorni'
+import { guidaVenezia3Giorni } from './venezia-3-giorni'
+import { guidaMilanoEILaghi } from './milano-e-i-laghi'
+import { guidaNapoli3Giorni } from './napoli-3-giorni'
+import { guidaTorino2Giorni } from './torino-2-giorni'
+import { guidaGrandiCittaItalia } from './grandi-citta-italia'
+import { guidaCostieraEIsole } from './costiera-e-isole'
+import { guidaSardegnaDueAnime } from './sardegna-due-anime'
+import { guidaSettimanaBianca } from './settimana-bianca'
 
 /**
  * Guide PDF tradotte in inglese: slug del viaggio (italiano, canonico) → guida.
@@ -180,4 +190,14 @@ export const guide: Record<string, Guida> = {
   'tour-du-mont-blanc': guidaTourDuMontBlanc,
   'settimana-bianca-francia': guidaSettimanaBiancaFrancia,
   'dolomiti-roadtrip': guidaDolomitiRoadtrip,
+  'roma-4-giorni': guidaRoma4Giorni,
+  'firenze-3-giorni': guidaFirenze3Giorni,
+  'venezia-3-giorni': guidaVenezia3Giorni,
+  'milano-e-i-laghi': guidaMilanoEILaghi,
+  'napoli-3-giorni': guidaNapoli3Giorni,
+  'torino-2-giorni': guidaTorino2Giorni,
+  'grandi-citta-italia': guidaGrandiCittaItalia,
+  'costiera-e-isole': guidaCostieraEIsole,
+  'sardegna-due-anime': guidaSardegnaDueAnime,
+  'settimana-bianca': guidaSettimanaBianca,
 }

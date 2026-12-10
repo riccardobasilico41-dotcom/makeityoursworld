@@ -24,7 +24,7 @@ export const guidaSvizzeraAlpiVan: Guida = {
   tripSlug: 'svizzera-alpi-van',
   paese: 'Switzerland',
   titolo: 'Switzerland by campervan',
-  sottotitolo: 'The Bernese Oberland from Interlaken to the Matterhorn in seven zones, to combine into a long weekend or a week. Vignette, customs, where to sleep legally, passes and 2026 prices.',
+  sottotitolo: 'The Bernese Oberland and the Valais, from Interlaken to the Matterhorn, in seven zones, to combine into a long weekend or a week. Vignette, customs, where to sleep legally, passes and 2026 prices.',
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
