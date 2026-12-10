@@ -13,6 +13,7 @@ import { ViaggiTop, TOP } from '@/components/ViaggiTop'
 import { FeaturedJourney } from '@/components/signature/FeaturedJourney'
 import { EsploraAree } from '@/components/EsploraAree'
 import { QuestoMese } from '@/components/QuestoMese'
+import { CymiHome } from '@/components/CymiHome'
 import { getAllViaggi, type Viaggio } from '@/lib/viaggi'
 import { getAllMeraviglie } from '@/lib/meraviglie'
 import { getTripMeta } from '@/lib/geo'
@@ -177,6 +178,8 @@ export default async function HomePage() {
           </div>
         </Container>
       </section>
+
+      <CymiHome lingua={lingua} />
 
       <VoltoDelProgetto />
 

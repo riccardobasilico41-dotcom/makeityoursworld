@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/lavoriamo-insieme', priority: 0.5, changeFrequency: 'monthly' as const },
     { path: '/chi-sono', priority: 0.6, changeFrequency: 'monthly' as const },
     { path: '/amazzonia', priority: 0.8, changeFrequency: 'monthly' as const },
+    { path: '/red-bull-can-you-make-it', priority: 0.6, changeFrequency: 'yearly' as const },
     ...AREE.map((a) => ({ path: `/aree/${a.slug}`, priority: 0.8, changeFrequency: 'monthly' as const })),
     { path: '/come-lavoro', priority: 0.5, changeFrequency: 'yearly' as const },
     ...getAllMeraviglie('it').map((m) => ({
