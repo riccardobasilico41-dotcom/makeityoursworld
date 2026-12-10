@@ -399,7 +399,7 @@ export const guidaViennaWeekend: Guida = {
       },
     ],
     ospedali: [
-      { nome: 'AKH Wien (Allgemeines Krankenhaus)', cosa: 'University hospital, 24-hour A&E (main building, level 6D)', indirizzo: 'Währinger Gürtel 18-20, 1090 Wien', telefono: '+43 1 404 00-0', gps: [48.2203, 16.3473], stato: 'ufficiale', avviso: 'Details read from search excerpts of the akhwien.at website.', fonti: ['akh'] },
+      { nome: 'AKH Wien (Allgemeines Krankenhaus)', cosa: 'University hospital, 24-hour A&E (emergency department; main building, level 6D)', indirizzo: 'Währinger Gürtel 18-20, 1090 Wien', telefono: '+43 1 404 00-0', gps: [48.2203, 16.3473], stato: 'ufficiale', avviso: 'Details read from search excerpts of the akhwien.at website.', fonti: ['akh'] },
       { nome: 'Klinik Landstraße', cosa: 'Public hospital with a central A&E, close to the centre (U3 Rochusgasse)', indirizzo: 'Juchgasse 25, 1030 Wien', telefono: '+43 1 71165-0', stato: 'ufficiale', fonti: ['landstrasse'] },
     ],
   },

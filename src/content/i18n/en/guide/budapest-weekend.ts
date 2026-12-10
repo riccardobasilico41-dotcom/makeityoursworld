@@ -513,7 +513,7 @@ export const guidaBudapestWeekend: Guida = {
     'List of admissions included in the Budapest Card',
     'Official opening hours of Szimpla Kert and winter departures of the Legenda cruises',
     'Taxi fare per kilometre (from the press: 1,300 HUF base fare, 521 HUF per km, 130 HUF per minute)',
-    'Address of FirstMed and A&E departments of other public hospitals (Uzsoki, Szent János)',
+    'Address of FirstMed and A&E (emergency departments) of other public hospitals (Uzsoki, Szent János)',
     'Official dates of the Vörösmarty Square Christmas market',
     'Names of the accommodation, restaurants and cruise on the trip: not noted down in my records',
   ],

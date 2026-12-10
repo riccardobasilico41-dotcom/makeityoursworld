@@ -389,7 +389,7 @@ export const guidaPragaWeekend: Guida = {
     ospedali: [
       {
         nome: 'Motol University Hospital (Fakultní nemocnice v Motole)',
-        cosa: 'Department for foreign patients without Czech insurance; adult A&E Mon-Fri 19:00-06:30, Saturdays, Sundays and public holidays 24 hours',
+        cosa: 'Department for foreign patients without Czech insurance; adult A&E (emergency department) Mon-Fri 19:00-06:30, Saturdays, Sundays and public holidays 24 hours',
         indirizzo: 'V Úvalu 84, 150 06 Praha 5',
         telefono: '+420 224 438 590 · foreigners +420 224 433 681',
         web: 'fnmotol.cz',

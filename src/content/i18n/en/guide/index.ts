@@ -91,6 +91,11 @@ import { guidaGrandiCittaItalia } from './grandi-citta-italia'
 import { guidaCostieraEIsole } from './costiera-e-isole'
 import { guidaSardegnaDueAnime } from './sardegna-due-anime'
 import { guidaSettimanaBianca } from './settimana-bianca'
+import { guidaSiciliaItinerario } from './sicilia-itinerario'
+import { guidaSiciliaCompleta } from './sicilia-completa'
+import { guidaIsoleSiciliane } from './isole-siciliane'
+import { guidaEolieInVela } from './eolie-in-vela'
+import { guidaRotteDeiVini } from './rotte-dei-vini-itinerario'
 
 /**
  * Guide PDF tradotte in inglese: slug del viaggio (italiano, canonico) → guida.
@@ -200,4 +205,9 @@ export const guide: Record<string, Guida> = {
   'costiera-e-isole': guidaCostieraEIsole,
   'sardegna-due-anime': guidaSardegnaDueAnime,
   'settimana-bianca': guidaSettimanaBianca,
+  'sicilia-itinerario': guidaSiciliaItinerario,
+  'sicilia-completa': guidaSiciliaCompleta,
+  'isole-siciliane': guidaIsoleSiciliane,
+  'eolie-in-vela': guidaEolieInVela,
+  'rotte-dei-vini-itinerario': guidaRotteDeiVini,
 }

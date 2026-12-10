@@ -332,7 +332,7 @@ export const guidaCanarie: Guida = {
     {
       gruppo: 'A tavola',
       frasi: [
-        { it: 'Patate con salsa', loc: 'papas arrugadas con mojo' },
+        { it: 'Patate con la buccia rugosa e salsa mojo', loc: 'papas arrugadas con mojo', nota: 'patate piccole lessate in acqua salata, con mojo rosso o verde' },
         { it: 'Il conto, per favore', loc: 'la cuenta, por favor' },
         { it: 'Acqua naturale', loc: 'agua sin gas' },
       ],

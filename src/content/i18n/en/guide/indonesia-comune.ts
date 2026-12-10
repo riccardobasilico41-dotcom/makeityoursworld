@@ -129,7 +129,7 @@ export const indonesiaComune: Pick<Guida, 'primaDiPartire' | 'emergenze' | 'cont
     ospedali: [
       { nome: 'Medistra Hospital', cosa: 'Jakarta, private', indirizzo: 'Jl. Jend. Gatot Subroto Kav. 59, Jakarta 12950', telefono: '+62 21 521 0200', stato: 'ufficiale', fonti: ['ukgov-med'] },
       { nome: 'RSUP Dr Sardjito', cosa: 'Yogyakarta, public hospital', indirizzo: 'Jalan Kesehatan No. 1, Sekip, Sinduadi, Yogyakarta', telefono: '+62 274 631 190 · +62 274 587 333', stato: 'ufficiale', fonti: ['ukgov-med'] },
-      { nome: 'BIMC Hospital Kuta', cosa: 'Bali, private, 24-hour emergency department', indirizzo: 'Jl. Bypass Ngurah Rai No. 100X, Kuta 80361', telefono: '+62 361 761 263', web: 'bimcbali.com', stato: 'ufficiale', fonti: ['ukgov-med', 'bimc'] },
+      { nome: 'BIMC Hospital Kuta', cosa: 'Bali, private, 24-hour A&E (emergency department)', indirizzo: 'Jl. Bypass Ngurah Rai No. 100X, Kuta 80361', telefono: '+62 361 761 263', web: 'bimcbali.com', stato: 'ufficiale', fonti: ['ukgov-med', 'bimc'] },
       { nome: 'BIMC Hospital Ubud', cosa: 'Bali, the closest to the Ubud base', indirizzo: 'Jl. Raya Sanggingan No. 21, Kedewatan, Ubud 80561', telefono: '+62 361 2091 030', web: 'bimcbali.com', stato: 'ufficiale', fonti: ['bimc'] },
       { nome: 'West Nusa Tenggara Provincial Hospital', cosa: 'Mataram, Lombok, public', indirizzo: 'Jl. Prabu Rangkasari, Dasan Cermen, Mataram 84371', telefono: '+62 370 750 2424', stato: 'ufficiale', fonti: ['ukgov-med'] },
     ],

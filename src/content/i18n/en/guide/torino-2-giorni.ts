@@ -35,7 +35,7 @@ export const guidaTorino2Giorni: Guida = {
     'Closing days cross-checked: Royal Museums on Wednesdays, the Mole and Palazzo Madama on Tuesdays, the Egyptian Museum only in the morning on Mondays',
     'Timetables and fares of the Sassi-Superga rack tramway and of the basilica tickets',
     'Caselle airport by train or bus, with prices and frequencies',
-    'Useful numbers, emergency department, glossary of acronyms and signs',
+    'Useful numbers, A&E (emergency department), glossary of acronyms and signs',
     'Budget with official fares and a packing list',
   ],
   tappe: [
@@ -233,7 +233,7 @@ export const guidaTorino2Giorni: Guida = {
     ospedali: [
       {
         nome: 'Ospedale Molinette (A.O.U. Città della Salute e della Scienza)',
-        cosa: "Turin's large public hospital, with an emergency department",
+        cosa: "Turin's large public hospital, with an A&E",
         indirizzo: 'Corso Bramante 88',
         web: 'cittadellasalute.to.it',
         gps: [45.03947, 7.67441],
@@ -337,7 +337,7 @@ export const guidaTorino2Giorni: Guida = {
     {
       gruppo: 'Health',
       frasi: [
-        { it: 'Pronto soccorso', loc: 'Hospital emergency department' },
+        { it: 'Pronto soccorso', loc: 'Hospital A&E' },
         { it: 'Guardia medica', loc: 'Out-of-hours doctor at night and on public holidays, for non-urgent cases' },
         { it: 'Farmacia di turno', loc: 'The pharmacy on duty at night and on public holidays' },
       ],

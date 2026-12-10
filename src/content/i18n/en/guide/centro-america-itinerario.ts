@@ -564,7 +564,7 @@ export const guidaCentroAmericaItinerario: Guida = {
       { nome: 'La Loma Luz Adventist Hospital', cosa: 'Santa Elena-San Ignacio, Belize', indirizzo: 'George Price Highway, Mile 67, Santa Elena (Cayo)', telefono: '+501 824 2087', stato: 'ufficiale', fonti: ['govuk-bz'] },
       { nome: 'Belize Medical Associates', cosa: 'Belize City, private', indirizzo: '5791 St Thomas Street, Kings Park, Belize City', telefono: '+501 223 0302', web: 'belizemedical.com', stato: 'ufficiale', fonti: ['govuk-bz'] },
       { nome: 'San Pedro Polyclinic II', cosa: 'Ambergris Caye', indirizzo: 'Manta Ray Street, San Pedro', telefono: '+501 226 2536', stato: 'ufficiale', fonti: ['govuk-bz'] },
-      { nome: 'Hospital Punta Pacífica', cosa: 'Panama City, private', indirizzo: 'Boulevard Punta Pacífica and Vía Punta Darién, San Francisco, Ciudad de Panamá', telefono: '+507 204 8000 · emergency room +507 204 8184', stato: 'ufficiale', fonti: ['govuk-pa'] },
+      { nome: 'Hospital Punta Pacífica', cosa: 'Panama City, private', indirizzo: 'Boulevard Punta Pacífica and Vía Punta Darién, San Francisco, Ciudad de Panamá', telefono: '+507 204 8000 · A&E (emergency department) +507 204 8184', stato: 'ufficiale', fonti: ['govuk-pa'] },
       { nome: 'Hospital Chiriquí', cosa: 'David, private (for Boquete)', indirizzo: 'Avenida 3a and Calle Central, David', telefono: '+507 774 0128', stato: 'ufficiale', fonti: ['govuk-pa'] },
     ],
   },

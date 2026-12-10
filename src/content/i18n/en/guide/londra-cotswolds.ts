@@ -55,7 +55,7 @@ export const primaDiPartireUK: SezioneTesto[] = [
       { voce: 'Insurance', valore: 'Recommended for the whole stay: the EHIC does not cover medical repatriation or private clinics.', fonti: ['vs'] },
       { voce: 'Medicines', valore: 'Some medicines that are common in Italy need a prescription in the United Kingdom. If you carry medicines with controlled substances, bring a doctor\'s certificate translated into English.', fonti: ['vs'] },
       { voce: 'Vaccines', valore: 'None required.', fonti: ['vs'] },
-      { voce: 'Minor problems', valore: 'Call 111 (NHS), which directs you to the right service; A&E (the emergency department) is for serious cases.', fonti: ['vs'] },
+      { voce: 'Minor problems', valore: 'Call 111 (NHS), which directs you to the right service; A&E is for serious cases.', fonti: ['vs'] },
     ],
   },
   {
@@ -99,6 +99,12 @@ export const primaDiPartireUK: SezioneTesto[] = [
     ],
   },
 ]
+
+/** Same sections for guides where this is the first mention of A&E (Scotland, Brighton). */
+export const primaDiPartireUKConAE: SezioneTesto[] = primaDiPartireUK.map((s) => ({
+  ...s,
+  righe: s.righe.map((r) => ({ ...r, valore: r.valore.replace('A&E is for', 'A&E (emergency department) is for') })),
+}))
 
 export const numeriEmergenzaUK: RigaTabella[] = [
   { voce: 'Police, ambulance, fire brigade, coastguard', valore: '999 (112 also works)', fonti: ['vs'] },
@@ -222,7 +228,7 @@ export const guidaLondraCotswolds: Guida = {
     'ETA at £20 from 8 Apr 2026, passport, EHIC (TEAM) and insurance for Italian citizens',
     'The Underground with contactless: daily cap, Heathrow by Piccadilly or Elizabeth line',
     'Car hire from Oxford to Bath, driving on the left, the Congestion Charge to avoid',
-    'Italian Consulate General in London with its on-call line, hospitals with A&E town by town',
+    'Italian Consulate General in London with its on-call line, hospitals with A&E (emergency department) town by town',
     'Budget in pounds at the ECB rate of 2 Dec 2026, packing list and British phrasebook',
   ],
   tappe: [
@@ -468,7 +474,7 @@ export const guidaLondraCotswolds: Guida = {
     { id: 'romanbaths', titolo: 'The Roman Baths', url: 'https://www.romanbaths.co.uk/' },
     { id: 'bathabbey', titolo: 'Bath Abbey', url: 'https://www.bathabbey.org/' },
     { id: 'no1', titolo: 'No. 1 Royal Crescent', url: 'https://no1royalcrescent.org.uk/' },
-    { id: 'jr', titolo: 'Oxford University Hospitals, emergency department', url: 'https://ouh.nhs.uk/services/departments/acute-emergency/emergency-department' },
+    { id: 'jr', titolo: 'Oxford University Hospitals, A&E', url: 'https://ouh.nhs.uk/services/departments/acute-emergency/emergency-department' },
     { id: 'cheltenham', titolo: 'Gloucestershire Hospitals, A&E Cheltenham', url: 'https://www.gloshospitals.nhs.uk/your-visit/our-wards/ande-cheltenham/' },
     { id: 'ruh', titolo: 'Royal United Hospitals Bath, Emergency Department', url: 'https://ruh.nhs.uk/patients/emergency/contact_us.asp' },
   ],

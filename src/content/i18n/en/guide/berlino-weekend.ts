@@ -390,7 +390,7 @@ export const guidaBerlinoWeekend: Guida = {
     ospedali: [
       {
         nome: 'Charité, Campus Mitte',
-        cosa: 'Public university hospital, A&E in the Notfallzentrum (Rudolf-Nissen-Haus)',
+        cosa: 'Public university hospital, A&E (emergency department) in the Notfallzentrum (Rudolf-Nissen-Haus)',
         indirizzo: 'Charitéplatz 1, 10117 Berlin',
         telefono: '+49 30 45050 (switchboard)',
         web: 'charite.de',

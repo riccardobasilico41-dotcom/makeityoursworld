@@ -274,9 +274,9 @@ export const guidaCapitaliBaltiche: Guida = {
       { nome: 'Embassy of Italy in Tallinn', cosa: 'Out-of-hours on-call mobile +372 516 5723', indirizzo: 'Vene 2, 15075 Tallinn', telefono: '+372 627 6160 · consolare.tallinn@esteri.it', web: 'ambtallinn.esteri.it', stato: 'ufficiale', fonti: ['vs-ee'] },
     ],
     ospedali: [
-      { nome: 'Santaros klinikos university hospital', cosa: 'Vilnius, the large university hospital with an emergency department', indirizzo: 'Santariškių g. 2, Vilnius', stato: 'ufficiale', avviso: 'Known address, not rechecked on the hospital\'s website.', fonti: [] },
-      { nome: 'Pauls Stradiņš university hospital', cosa: 'Riga, emergency department', indirizzo: 'Pilsoņu iela 13, Riga', stato: 'ufficiale', avviso: 'Known address, not rechecked. The Italian Embassy in Riga publishes a list of facilities on its website.', fonti: ['vs-lv'] },
-      { nome: 'North Estonia Medical Centre (PERH)', cosa: 'Tallinn, emergency department', indirizzo: 'J. Sütiste tee 19, Tallinn', stato: 'ufficiale', avviso: 'Known address, not rechecked on the hospital\'s website.', fonti: [] },
+      { nome: 'Santaros klinikos university hospital', cosa: 'Vilnius, the large university hospital with an A&E (emergency department)', indirizzo: 'Santariškių g. 2, Vilnius', stato: 'ufficiale', avviso: 'Known address, not rechecked on the hospital\'s website.', fonti: [] },
+      { nome: 'Pauls Stradiņš university hospital', cosa: 'Riga, A&E', indirizzo: 'Pilsoņu iela 13, Riga', stato: 'ufficiale', avviso: 'Known address, not rechecked. The Italian Embassy in Riga publishes a list of facilities on its website.', fonti: ['vs-lv'] },
+      { nome: 'North Estonia Medical Centre (PERH)', cosa: 'Tallinn, A&E', indirizzo: 'J. Sütiste tee 19, Tallinn', stato: 'ufficiale', avviso: 'Known address, not rechecked on the hospital\'s website.', fonti: [] },
     ],
   },
   contatti: [
@@ -390,7 +390,7 @@ export const guidaCapitaliBaltiche: Guida = {
     'St Peter\'s tower in Riga (€9), train to Jūrmala (€1.43-1.50): only from tourist sources',
     'Prices of the Palace of the Grand Dukes, the House of the Blackheads, the Art Nouveau Museum, Tallinn town hall and the Kumu: from the site\'s pages updated to 2026, not rechecked',
     'Vilnius-Trakai train: price and timetable not found, to be checked on the LTG Link app',
-    'Addresses of the emergency departments in Vilnius, Riga and Tallinn: known, not rechecked on the hospitals\' websites',
+    'Addresses of the A&E departments in Vilnius, Riga and Tallinn: known, not rechecked on the hospitals\' websites',
     'Dates of the trip, hotels and restaurants used: not noted',
   ],
   consultate: 'Consulted on 2 Dec 2026. Bus prices and timetables change often: before paying, always check the official source.',

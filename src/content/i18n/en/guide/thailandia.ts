@@ -380,7 +380,7 @@ export const guidaThailandia: Guida = {
     },
   ],
   mappa: {
-    percorso: ['Bangkok', 'Damnoen', 'Maeklong', 'Hua Hin', 'Sam Roi', 'Kui Buri', 'Chumphon', 'Khao Sok', 'Cheow Lan', 'Krabi', 'Koh Phi', 'Krabi'],
+    percorso: ['Bangkok', 'Damnoen', 'Maeklong', 'Hua Hin', 'Sam Roi', 'Kui Buri', 'Chumphon', 'Khao Sok', 'Cheow Lan', 'Krabi ·', 'Koh Phi', 'Krabi ·'],
     ritorno: ['Krabi Airport', 'Bangkok'],
     legenda: 'Solid line: the loop by van, boat and ferry from Bangkok to Koh Phi Phi. Dashed line: the return flight from Krabi to Bangkok.',
     notaTempi: 'Road times estimated without traffic (OSRM on OpenStreetMap). On my trip they were longer, because of stops and Bangkok traffic. Ferry and flight are straight-line distances, with the time given by the operators.',
@@ -487,8 +487,8 @@ export const guidaThailandia: Guida = {
       },
     ],
     ospedali: [
-      { nome: 'Bumrungrad International Hospital', cosa: 'Bangkok, private, 24-hour emergency department', indirizzo: '33 Sukhumvit Soi 3, Wattana, Bangkok 10110', telefono: '+66 2 066 8888', web: 'bumrungrad.com', stato: 'ufficiale', fonti: ['bumrungrad'] },
-      { nome: 'Bangkok Hospital Hua Hin', cosa: 'Hua Hin, private. Emergency department: +66 32 616 888', indirizzo: '888 Petchkasem Road, Hua Hin, Prachuap Khiri Khan 77110', telefono: '+66 32 616 800', web: 'bangkokhospital.com/huahin', stato: 'ufficiale', fonti: ['bh-huahin'] },
+      { nome: 'Bumrungrad International Hospital', cosa: 'Bangkok, private, 24-hour A&E (emergency department)', indirizzo: '33 Sukhumvit Soi 3, Wattana, Bangkok 10110', telefono: '+66 2 066 8888', web: 'bumrungrad.com', stato: 'ufficiale', fonti: ['bumrungrad'] },
+      { nome: 'Bangkok Hospital Hua Hin', cosa: 'Hua Hin, private. A&E: +66 32 616 888', indirizzo: '888 Petchkasem Road, Hua Hin, Prachuap Khiri Khan 77110', telefono: '+66 32 616 800', web: 'bangkokhospital.com/huahin', stato: 'ufficiale', fonti: ['bh-huahin'] },
       { nome: 'Krabi Nakharin International Hospital', cosa: 'Krabi, private', indirizzo: '1 Phisanphop Road, Pak Nam, Mueang Krabi', telefono: '+66 75 626 555', stato: 'ufficiale', avviso: 'Details from insurers\' lists; another source describes a different location in town.', fonti: ['krabi-hosp'] },
     ],
   },

@@ -163,7 +163,7 @@ export const ospedaliDelhi: ContattoGuida[] = [
 
 export const ospedaliRajasthan: ContattoGuida[] = [
   { nome: 'Fortis Escorts Hospital, Jaipur', cosa: 'Jaipur, private hospital open 24 hours', indirizzo: 'Jawahar Lal Nehru Marg, Malviya Nagar, Jaipur 302017', telefono: '+91 141 254 7000 · emergencies +91 141 254 7009', web: 'fortishealthcare.com', gps: [26.84662, 75.80353], stato: 'ufficiale', fonti: ['fortis-jaipur', 'osm'] },
-  { nome: 'AIIMS Jodhpur', cosa: 'Jodhpur, public university hospital with an emergency department', indirizzo: 'Basni Industrial Area, Phase II, Jodhpur', web: 'aiimsjodhpur.edu.in', gps: [26.23994, 73.00679], stato: 'ufficiale', avviso: 'Emergency department phone number not verified: in an emergency call 112.', fonti: ['aiims-jodhpur', 'osm'] },
+  { nome: 'AIIMS Jodhpur', cosa: 'Jodhpur, public university hospital with an A&E (emergency department)', indirizzo: 'Basni Industrial Area, Phase II, Jodhpur', web: 'aiimsjodhpur.edu.in', gps: [26.23994, 73.00679], stato: 'ufficiale', avviso: 'A&E phone number not verified: in an emergency call 112.', fonti: ['aiims-jodhpur', 'osm'] },
   { nome: 'GBH American Hospital, Udaipur', cosa: 'Udaipur, private hospital', indirizzo: '101 Kothi Bagh, Bhatt Ji Ki Bari, Meera Girls College Road, Udaipur 313001', telefono: '+91 294 353 5000', gps: [24.59155, 73.69639], stato: 'non-provato', avviso: 'Number from healthcare directories, not from the hospital\'s website: double-check it.', fonti: ['gbh', 'osm'] },
 ]
 
@@ -805,7 +805,7 @@ export const guidaIndiaRajasthanVaranasi: Guida = {
     'Seasonal flights from Jaisalmer: airlines, days and the airport\'s opening dates',
     '«Jaipur Heritage Palace»: no official website found under this name; the closest match to the description (breakfast in the sister property) is Pearl Palace Heritage',
     'Address and contacts of 1135 AD, and of Jamavar beyond The Leela website',
-    'AIIMS Jodhpur emergency department phone number; no verified hospital in Jaisalmer, Pushkar, Agra and Sawai Madhopur',
+    'AIIMS Jodhpur A&E phone number; no verified hospital in Jaisalmer, Pushkar, Agra and Sawai Madhopur',
     'Bank fee on the e-Visa payment (sources say 2.5-3%)',
   ],
   fonti: [

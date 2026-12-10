@@ -648,7 +648,7 @@ export const guidaOkinawaEstate: Guida = {
     { id: 'jma-baiu', titolo: 'Japan Meteorological Agency, rainy season', url: 'https://www.data.jma.go.jp/cpd/baiu/kako_baiu01.html' },
     { id: 'jma-tifoni', titolo: 'Japan Meteorological Agency, typhoon averages 1991-2020', url: 'https://www.data.jma.go.jp/yoho/typhoon/statistics/average/average.html' },
     { id: 'okinawa-medico', titolo: 'Okinawa Prefecture, multilingual medical support centre', url: 'https://www.pref.okinawa.jp/site/bunka-sports/kankoshinko/ukeire/iryoutuyakukorusentar.html' },
-    { id: 'oist-ospedali', titolo: 'OIST, list of emergency departments in Okinawa', url: 'https://groups.oist.jp/node/6247' },
+    { id: 'oist-ospedali', titolo: 'OIST, list of A&E departments in Okinawa', url: 'https://groups.oist.jp/node/6247' },
     { id: 'yaeyama-ospedale', titolo: 'Okinawa Prefectural Yaeyama Hospital', url: 'https://yaeyamaweb.hosp.pref.okinawa.jp/en/' },
     { id: 'bce', titolo: 'ECB, EUR/JPY reference rate (2 Dec 2026)', url: 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-jpy.en.html' },
     { id: 'osrm', titolo: 'OSRM, road routes on OpenStreetMap', url: 'https://project-osrm.org' },

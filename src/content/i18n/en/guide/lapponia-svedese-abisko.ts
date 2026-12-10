@@ -215,7 +215,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
     {
       titolo: 'Health and insurance',
       righe: [
-        { voce: 'EHIC (TEAM)', valore: 'With the European Health Insurance Card you receive the necessary public healthcare. Long waits in A&E.', fonti: ['vs'] },
+        { voce: 'EHIC (TEAM)', valore: 'With the European Health Insurance Card you receive the necessary public healthcare. Long waits in A&E (emergency department).', fonti: ['vs'] },
         { voce: 'Insurance', valore: 'Viaggiare Sicuri recommends a policy covering medical expenses and repatriation. In the north, rescue services cover great distances: check that it covers snowmobiles and snow activities.', fonti: ['vs'] },
         { voce: 'Vaccinations', valore: 'None compulsory. For tick-borne encephalitis, talk to your doctor only if you are going to meadows and woods in summer.', fonti: ['vs'] },
         { voce: 'Medicines', valore: 'In Sweden many medicines are only sold with a prescription from a Swedish doctor: bring the ones you use from home.', fonti: ['vs'] },
@@ -299,8 +299,8 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       { nome: 'Honorary Vice Consulate of Italy in Luleå', cosa: 'The nearest Italian office to Kiruna and Abisko; by appointment only', indirizzo: 'Stormvägen 293, 976 34 Luleå', telefono: '+46 70 370 50 35 · lulea.onorario@esteri.it', stato: 'ufficiale', fonti: ['vs'] },
     ],
     ospedali: [
-      { nome: 'Kiruna sjukhus, emergency department', cosa: 'Kiruna public hospital, also the nearest to Abisko', indirizzo: 'Thulegatan 29, 981 31 Kiruna', web: '1177.se', stato: 'ufficiale', avviso: 'No direct number published: for non-serious cases call 1177 first.', fonti: ['1177-kiruna'] },
-      { nome: 'Capio S:t Görans sjukhus, emergency department', cosa: 'Stockholm, the emergency department closest to the centre (adults; no children, gynaecology or ENT)', indirizzo: 'Sankt Göransgatan 139, Stockholm', telefono: '+46 8 5870 2800', web: '1177.se', stato: 'ufficiale', fonti: ['1177-sg'] },
+      { nome: 'Kiruna sjukhus, A&E', cosa: 'Kiruna public hospital, also the nearest to Abisko', indirizzo: 'Thulegatan 29, 981 31 Kiruna', web: '1177.se', stato: 'ufficiale', avviso: 'No direct number published: for non-serious cases call 1177 first.', fonti: ['1177-kiruna'] },
+      { nome: 'Capio S:t Görans sjukhus, A&E', cosa: 'Stockholm, the A&E closest to the centre (adults; no children, gynaecology or ENT)', indirizzo: 'Sankt Göransgatan 139, Stockholm', telefono: '+46 8 5870 2800', web: '1177.se', stato: 'ufficiale', fonti: ['1177-sg'] },
     ],
   },
   contatti: [
@@ -403,7 +403,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
         { it: 'Help!', loc: 'yèlp!', scritto: 'hjälp!' },
         { it: 'I need a doctor', loc: 'ja be-hö-ver en lè-ka-re', scritto: 'jag behöver en läkare' },
         { it: 'Hospital', loc: 'scuk-hus', scritto: 'sjukhus' },
-        { it: 'Emergency department', loc: 'a-kù-ten', scritto: 'akuten' },
+        { it: 'A&E', loc: 'a-kù-ten', scritto: 'akuten' },
         { it: 'Police', loc: 'po-li-sen', scritto: 'polisen' },
       ],
     },

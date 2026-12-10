@@ -361,8 +361,8 @@ export const guidaMaldive: Guida = {
       },
     ],
     ospedali: [
-      { nome: 'Indira Gandhi Memorial Hospital (IGMH)', cosa: 'Malé, the largest public hospital, emergency department', indirizzo: 'Kanbaa Aisa Rani Higun, Malé', gps: [4.17335, 73.50148], stato: 'ufficiale', avviso: 'Very crowded, used almost only by Maldivians. Phone number not verified.', fonti: ['vs', 'photon'] },
-      { nome: 'ADK Hospital', cosa: 'Malé, private hospital with emergency department, also used by tourists', indirizzo: 'Sosun Magu, Malé', gps: [4.17492, 73.51529], stato: 'ufficiale', avviso: 'Phone number not verified.', fonti: ['vs', 'photon'] },
+      { nome: 'Indira Gandhi Memorial Hospital (IGMH)', cosa: 'Malé, the largest public hospital, A&E (emergency department)', indirizzo: 'Kanbaa Aisa Rani Higun, Malé', gps: [4.17335, 73.50148], stato: 'ufficiale', avviso: 'Very crowded, used almost only by Maldivians. Phone number not verified.', fonti: ['vs', 'photon'] },
+      { nome: 'ADK Hospital', cosa: 'Malé, private hospital with A&E, also used by tourists', indirizzo: 'Sosun Magu, Malé', gps: [4.17492, 73.51529], stato: 'ufficiale', avviso: 'Phone number not verified.', fonti: ['vs', 'photon'] },
       { nome: 'South Ari and resorts', cosa: 'No facility with a verified number', stato: 'ufficiale', avviso: 'Local islands usually have a basic health centre; ask your guesthouse. For serious cases you go to Malé.', fonti: [] },
     ],
   },

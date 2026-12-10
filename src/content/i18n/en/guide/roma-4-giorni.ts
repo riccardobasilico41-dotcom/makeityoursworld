@@ -35,7 +35,7 @@ export const guidaRoma4Giorni: Guida = {
     'For each day addresses, winter and summer opening hours, tickets, GPS coordinates and a QR code that opens the spot in Google Maps',
     'The bookings to make at home, in order of urgency, with the official ticket websites and the closing days of each museum',
     'ZTL, trains from the airport, ATAC tickets with prices and validity',
-    'Emergency numbers, A&E departments near the stops, a glossary of acronyms and signs',
+    'Emergency numbers, A&E (emergency departments) near the stops, a glossary of acronyms and signs',
     'Budget sheet with the official prices, packing list, map to print',
   ],
   tappe: [
@@ -478,7 +478,7 @@ export const guidaRoma4Giorni: Guida = {
     {
       gruppo: 'Health and pharmacies',
       frasi: [
-        { it: 'Pronto soccorso', loc: 'Hospital emergency department (A&E), open 24 hours; colour code at triage' },
+        { it: 'Pronto soccorso', loc: 'Hospital A&E, open 24 hours; colour code at triage' },
         { it: 'Guardia medica', loc: 'Out-of-hours doctor for nights and public holidays, not for emergencies' },
         { it: 'Farmacia di turno', loc: 'The pharmacy open at night or on public holidays: the list is on the door of every pharmacy' },
         { it: 'Nasone', loc: 'Cast-iron public drinking fountain, drinking water' },

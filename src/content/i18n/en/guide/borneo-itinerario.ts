@@ -333,5 +333,8 @@ export const guidaBorneo: Guida = {
     'Names and contacts of hotels, lodges, resorts and dive centres: they are not in the diary',
     'Hospitals in Sabah (Viaggiare Sicuri does not list any)',
   ],
-  fonti: ms.fonti.filter((f) => f.id !== 'vs-sg' && f.id !== 'prese-sg'),
+  fonti: ms.fonti
+    .filter((f) => f.id !== 'vs-sg' && f.id !== 'prese-sg')
+    // here the Gleneagles source is the first mention of A&E
+    .map((f) => (f.id === 'gleneagles' ? { ...f, titolo: f.titolo.replace('A&E', 'A&E (emergency department)') } : f)),
 }

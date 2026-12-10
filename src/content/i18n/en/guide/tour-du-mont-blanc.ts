@@ -302,7 +302,7 @@ export const guidaTourDuMontBlanc: Guida = {
       { nome: 'Embassy of Italy in Bern, consular section', cosa: 'Switzerland', indirizzo: 'Willadingweg 23, 3006 Bern', telefono: '+41 31 390 10 10 · emergencies +41 79 670 79 31 · berna.consolare@esteri.it', web: 'ambberna.esteri.it', stato: 'ufficiale', fonti: ['vs-che'] },
     ],
     ospedali: [
-      { nome: 'Hôpitaux du Mont-Blanc, Chamonix site', cosa: 'Chamonix; in high season the A&E may be open only by day (8-20), otherwise Sallanches', indirizzo: '509 route des Pèlerins, 74400 Chamonix-Mont-Blanc', telefono: '+33 4 50 53 84 00', gps: [45.91407, 6.86241], stato: 'ufficiale', avviso: 'A&E opening hours vary: call first, or dial 15.', fonti: ['hop-chamonix'] },
+      { nome: 'Hôpitaux du Mont-Blanc, Chamonix site', cosa: 'Chamonix; in high season the A&E (emergency department) may be open only by day (8-20), otherwise Sallanches', indirizzo: '509 route des Pèlerins, 74400 Chamonix-Mont-Blanc', telefono: '+33 4 50 53 84 00', gps: [45.91407, 6.86241], stato: 'ufficiale', avviso: 'A&E opening hours vary: call first, or dial 15.', fonti: ['hop-chamonix'] },
       { nome: 'Ospedale regionale Umberto Parini', cosa: 'Aosta, A&E for the Italian side', indirizzo: 'Viale Ginevra 3, 11100 Aosta', telefono: '+39 0165 5431 (switchboard)', stato: 'ufficiale', fonti: ['ausl-vda'] },
       { nome: 'Hôpital du Valais, Hôpital de Martigny', cosa: 'Martigny; A&E every day 7-19, at night 144', indirizzo: 'Avenue de la Fusion 27, 1920 Martigny', telefono: '+41 27 603 90 00', stato: 'ufficiale', avviso: 'Phone number from an unofficial directory; A&E hours from the Canton.', fonti: ['vs-urgences', 'martigny-h'] },
     ],

@@ -35,7 +35,7 @@ export const guidaMilanoEILaghi: Guida = {
     'A card for each day with addresses, opening hours, tickets, GPS coordinates and a QR code that opens the spot on Google Maps',
     'Metro and trains: ATM fares with a contactless card, Malpensa Express, airports',
     'The day on Lake Como without a car, with villas, winter boat timetables and contacts',
-    'Useful numbers, emergency departments in Milan and on the lake, glossary of acronyms and signs',
+    'Useful numbers, A&E (emergency departments) in Milan and on the lake, glossary of acronyms and signs',
     'Budget with official fares and a packing list',
   ],
   tappe: [
@@ -312,7 +312,7 @@ export const guidaMilanoEILaghi: Guida = {
         web: 'asst-lecco.it',
         gps: [45.85212, 9.41492],
         stato: 'ufficiale',
-        avviso: 'That the emergency department is here is my deduction from the ASST website: in an emergency call 112.',
+        avviso: 'That the A&E is here is my deduction from the ASST website: in an emergency call 112.',
         fonti: ['asst-lecco', 'asst-bellano', 'osm'],
       },
       {
@@ -423,7 +423,7 @@ export const guidaMilanoEILaghi: Guida = {
       frasi: [
         { it: 'Prenotazione obbligatoria', loc: 'Booking required: without it you cannot get in. At the Last Supper this applies to children too' },
         { it: 'Biglietto nominativo', loc: 'Named ticket: bring ID, the name must match' },
-        { it: 'Pronto soccorso', loc: 'Hospital emergency department' },
+        { it: 'Pronto soccorso', loc: 'Hospital A&E' },
         { it: 'Guardia medica', loc: 'Out-of-hours doctor at night and on public holidays, for non-urgent cases' },
       ],
     },

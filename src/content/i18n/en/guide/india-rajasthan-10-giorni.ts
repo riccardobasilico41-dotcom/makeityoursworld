@@ -383,7 +383,7 @@ export const guidaIndiaRajasthan10Giorni: Guida = {
     'Price of the City Palace in Udaipur (400-700 rupees)',
     'Fares and hours of the Airport Express metro and of Delhi\'s prepaid taxis',
     '«Jaipur Heritage Palace»: no official website found under this name; the closest match to the description is Pearl Palace Heritage',
-    'AIIMS Jodhpur emergency department phone number; no verified hospital in Agra',
+    'AIIMS Jodhpur A&E phone number; no verified hospital in Agra',
     'Bank fee on the e-Visa payment (sources say 2.5-3%)',
   ],
   fonti: [

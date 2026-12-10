@@ -274,7 +274,7 @@ export const guidaSettimanaBianca: Guida = {
       righe: [
         { voce: 'You pay for rescue', valore: 'In Trentino the helicopter costs a €36.15 charge if the call-out is justified; €750 if you are unhurt but stuck and do not go to hospital; an unjustified call-out is paid in full, €98-140 per minute of flight. South Tyrol and Veneto have their own rules.', fonti: ['elisoccorso-tn'] },
         { voce: 'CAI membership (Italian Alpine Club)', valore: 'Includes accident insurance with mountain rescue for members; renewal expires on 31 March.', fonti: ['cai-assicurazioni'] },
-        { voce: 'Health card (Italian residents)', valore: 'For Italian residents: you are in Italy, so the emergency department and the out-of-hours doctor (guardia medica) work with your tessera sanitaria.' },
+        { voce: 'Health card (Italian residents)', valore: 'For Italian residents: you are in Italy, so the A&E (emergency department) and the out-of-hours doctor (guardia medica) work with your tessera sanitaria.' },
         { voce: 'Tourist medical clinics', valore: 'In Val di Fassa there is the tourist medical clinic in Canazei (access by calling the operations centre).', fonti: ['asuit-canazei'] },
       ],
     },
@@ -309,10 +309,10 @@ export const guidaSettimanaBianca: Guida = {
     ],
     ambasciata: ambasciataItalia,
     ospedali: [
-      { nome: 'Ospedale di Brunico', cosa: 'Emergency department, the closest to Alta Badia', indirizzo: 'Via Ospedale 11, Brunico', telefono: '+39 0474 581 111', stato: 'ufficiale', fonti: ['asdaa'] },
+      { nome: 'Ospedale di Brunico', cosa: 'A&E, the closest to Alta Badia', indirizzo: 'Via Ospedale 11, Brunico', telefono: '+39 0474 581 111', stato: 'ufficiale', fonti: ['asdaa'] },
       { nome: 'Ospedale di Bressanone', cosa: 'For Val Gardena', indirizzo: 'Via Dante 51, Bressanone', telefono: '+39 0472 812 111', stato: 'ufficiale', fonti: ['asdaa'] },
       { nome: 'Ospedale di Bolzano', cosa: 'Main hospital of South Tyrol', indirizzo: 'Via Lorenz Böhler 5, Bolzano', telefono: '+39 0471 438 111', stato: 'ufficiale', fonti: ['asdaa'] },
-      { nome: 'Ospedale di Agordo', cosa: 'ULSS 1 Dolomiti, emergency department: Arabba side', indirizzo: 'Via Fontana 36, Agordo (BL)', telefono: '0437 645111', stato: 'ufficiale', fonti: ['ulss1-agordo'] },
+      { nome: 'Ospedale di Agordo', cosa: 'ULSS 1 Dolomiti, A&E: Arabba side', indirizzo: 'Via Fontana 36, Agordo (BL)', telefono: '0437 645111', stato: 'ufficiale', fonti: ['ulss1-agordo'] },
       { nome: 'Tourist medical clinic, Canazei', cosa: 'Medical assistance for tourists in Val di Fassa', indirizzo: 'Streda de Cercenà 18, c/o municipal clinic, Canazei', stato: 'ufficiale', avviso: 'Access by calling the integrated operations centre; periods and hours to be checked on the health authority website.', fonti: ['asuit-canazei'] },
     ],
   },
@@ -409,7 +409,7 @@ export const guidaSettimanaBianca: Guida = {
       gruppo: 'Health and rescue',
       frasi: [
         { it: 'Pistenrettung · Bergrettung', loc: 'Piste rescue · mountain rescue' },
-        { it: 'Erste Hilfe · Notaufnahme', loc: 'Emergency department' },
+        { it: 'Erste Hilfe · Notaufnahme', loc: 'A&E' },
         { it: 'Apotheke', loc: 'Pharmacy' },
         { it: 'Guardia medica · 116117', loc: 'Doctor for non-urgent problems' },
       ],

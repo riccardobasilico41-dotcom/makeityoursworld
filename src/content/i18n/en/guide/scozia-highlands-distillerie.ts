@@ -6,7 +6,7 @@ import {
   linguaInglese,
   numeriEmergenzaUK,
   numeriInglese,
-  primaDiPartireUK,
+  primaDiPartireUKConAE,
 } from './londra-cotswolds'
 
 /**
@@ -33,7 +33,7 @@ import {
  * driving (rows 0, 1 and 4): Scotland has its own «Roads and car» section.
  * By position, so it does not depend on the wording of the translation.
  */
-const primaDiPartireScozia: SezioneTesto[] = primaDiPartireUK.map((s, i) =>
+const primaDiPartireScozia: SezioneTesto[] = primaDiPartireUKConAE.map((s, i) =>
   i === 3 ? { ...s, righe: s.righe.filter((_, j) => j !== 0 && j !== 1 && j !== 4) } : s,
 )
 
@@ -389,11 +389,11 @@ export const guidaScoziaHighlandsDistillerie: Guida = {
       ambasciataUK[1],
     ],
     ospedali: [
-      { nome: 'Royal Infirmary of Edinburgh', cosa: 'Edinburgh, emergency department open 24 hours (age 16 and over)', indirizzo: '51 Little France Crescent, Old Dalkeith Road, Edinburgh EH16 4SA', telefono: '+44 131 536 1000 (NHS Lothian switchboard)', stato: 'ufficiale', fonti: ['rie'] },
-      { nome: 'Lorn and Islands Hospital', cosa: 'Oban, emergency department', indirizzo: 'Glengallan Road, Oban PA34 4HH', stato: 'ufficiale', avviso: 'Address and emergency department hours to be reconfirmed.', fonti: ['nhs-highland'] },
-      { nome: 'Belford Hospital', cosa: 'Fort William, emergency department and minor injuries unit', indirizzo: 'Belford Road, Fort William PH33 6BS', stato: 'ufficiale', fonti: ['nhs-highland'] },
-      { nome: 'Broadford Hospital', cosa: 'Isle of Skye, emergency department', indirizzo: 'High Road, Broadford, Isle of Skye IV49 9AA', stato: 'ufficiale', fonti: ['nhs-highland'] },
-      { nome: 'Raigmore Hospital', cosa: 'Inverness, the only general hospital in the Highlands, with an emergency department', indirizzo: 'Old Perth Road, Inverness IV2 3UJ', stato: 'ufficiale', fonti: ['raigmore'] },
+      { nome: 'Royal Infirmary of Edinburgh', cosa: 'Edinburgh, A&E open 24 hours (age 16 and over)', indirizzo: '51 Little France Crescent, Old Dalkeith Road, Edinburgh EH16 4SA', telefono: '+44 131 536 1000 (NHS Lothian switchboard)', stato: 'ufficiale', fonti: ['rie'] },
+      { nome: 'Lorn and Islands Hospital', cosa: 'Oban, A&E', indirizzo: 'Glengallan Road, Oban PA34 4HH', stato: 'ufficiale', avviso: 'Address and A&E hours to be reconfirmed.', fonti: ['nhs-highland'] },
+      { nome: 'Belford Hospital', cosa: 'Fort William, A&E and minor injuries unit', indirizzo: 'Belford Road, Fort William PH33 6BS', stato: 'ufficiale', fonti: ['nhs-highland'] },
+      { nome: 'Broadford Hospital', cosa: 'Isle of Skye, A&E', indirizzo: 'High Road, Broadford, Isle of Skye IV49 9AA', stato: 'ufficiale', fonti: ['nhs-highland'] },
+      { nome: 'Raigmore Hospital', cosa: 'Inverness, the only general hospital in the Highlands, with an A&E', indirizzo: 'Old Perth Road, Inverness IV2 3UJ', stato: 'ufficiale', fonti: ['raigmore'] },
     ],
   },
   contatti: [

@@ -349,7 +349,7 @@ export const guidaCracoviaWeekend: Guida = {
     ],
     ospedali: [
       {
-        nome: 'University Hospital in Kraków (Szpital Uniwersytecki), A&E',
+        nome: 'University Hospital in Kraków (Szpital Uniwersytecki), A&E (emergency department)',
         cosa: 'SOR (A&E), building F; information switchboard 7-18 on +48 12 400 10 00',
         indirizzo: 'ul. Jakubowskiego 2, 30-688 Kraków',
         telefono: '+48 12 400 17 50',
