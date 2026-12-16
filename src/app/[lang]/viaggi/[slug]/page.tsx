@@ -49,7 +49,12 @@ import { Container } from '@/components/ui/Container'
 import { colorePaese, testaTitolo } from '@/lib/colori-etichette'
 import { getAllViaggi, getViaggioBySlug, type Viaggio } from '@/lib/viaggi'
 import { emailPubblica, giscusAttivo, siteConfig } from '@/lib/site-config'
-import { getPaese, getTripMeta } from '@/lib/geo'
+import { getEsperienzeDelViaggio, getPaese, getTripMeta } from '@/lib/geo'
+import { ExperienceCard } from '@/components/ExperienceCard'
+import { TimbroViaggio } from '@/components/signature/TimbroViaggio'
+import { coordinateDestinazioni } from '@/content/mappe/coordinate'
+import { SIZES } from '@/lib/schede'
+import type { Esperienza } from '@/lib/types'
 import type { ViaggioInBreve, TripMeta } from '@/lib/types'
 import { getContinente, slugify } from '@/lib/utils'
 import { JsonLd } from '@/components/JsonLd'
@@ -80,6 +85,9 @@ const T = {
     mappa: 'Mappa',
     itinerarioZone: 'Itinerario per zone',
     itinerarioGiorni: 'Itinerario giorno per giorno',
+    esperienze: 'Cosa fare lungo il viaggio',
+    esperienzeLead: 'Le esperienze sul percorso, ognuna con la sua scheda: costi, durata, come prenotare.',
+    altreEsperienze: (n: number) => `Altre ${n} esperienze`,
     cosaVedere: 'Cosa vedere e fare',
     doveDormire: 'Dove dormire',
     doveMangiare: 'Dove mangiare',
@@ -129,6 +137,9 @@ const T = {
     mappa: 'Map',
     itinerarioZone: 'Itinerary by area',
     itinerarioGiorni: 'Day-by-day itinerary',
+    esperienze: 'Things to do along the way',
+    esperienzeLead: 'The experiences on the route, each with its own page: cost, duration, how to book.',
+    altreEsperienze: (n: number) => `${n} more experiences`,
     cosaVedere: 'What to see and do',
     doveDormire: 'Where to sleep',
     doveMangiare: 'Where to eat',
@@ -178,6 +189,9 @@ const T = {
     mappa: 'Mapa',
     itinerarioZone: 'Itinerario por zonas',
     itinerarioGiorni: 'Itinerario día a día',
+    esperienze: 'Qué hacer durante el viaje',
+    esperienzeLead: 'Las experiencias del recorrido, cada una con su ficha: precio, duración, cómo reservar.',
+    altreEsperienze: (n: number) => `Otras ${n} experiencias`,
     cosaVedere: 'Qué ver y hacer',
     doveDormire: 'Dónde dormir',
     doveMangiare: 'Dónde comer',
@@ -217,7 +231,7 @@ const T = {
     guideCollegate: 'Guías nacidas de este viaje',
     guida: 'Guía',
   },
-} satisfies Record<Lingua, Record<string, string | ((p: string) => string)>>
+} satisfies Record<Lingua, Record<string, string | ((p: string) => string) | ((n: number) => string)>>
 
 // slug fuori dall'elenco: nessuna rotta, quindi la 404 vera di global-not-found.tsx (già nell'HTML)
 export const dynamicParams = false
@@ -289,6 +303,8 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
       href: '#itinerario-giorno-per-giorno',
       label: meta?.unitaGiorniLabel ? t.itinerarioZone : t.itinerarioGiorni,
     })
+  const esperienze = getEsperienzeDelViaggio(viaggio.slug, lingua)
+  if (esperienze.length > 0) toc.push({ href: '#esperienze-del-viaggio', label: t.esperienze })
   if (cosaVedereSezione) toc.push({ href: `#${slugify(cosaVedereSezione.titolo)}`, label: t.cosaVedere })
   if (viaggio.doveDormito) toc.push({ href: '#dove-dormire', label: t.doveDormire })
   if (viaggio.doveMangiato) toc.push({ href: '#dove-mangiare', label: t.doveMangiare })
@@ -361,7 +377,7 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
           ),
         ].filter((d) => d !== null)}
       />
-      <ScrollProgress className="fixed inset-x-0 top-0 z-[60] h-0.5 bg-rosso motion-reduce:hidden" />
+      <ScrollProgress className="fixed inset-x-0 top-0 z-[60] h-0.5 bg-rosso motion-reduce:hidden max-lg:hidden" />
 
       <SignatureViaggioContent
         lingua={lingua}
@@ -377,6 +393,7 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
         cosaVedereSezione={cosaVedereSezione}
         consigliSezione={consigliSezione}
         altreSezioni={altreSezioni}
+        esperienze={esperienze}
         domande={domande}
       />
     </>
@@ -403,6 +420,7 @@ function SignatureViaggioContent({
   cosaVedereSezione,
   consigliSezione,
   altreSezioni,
+  esperienze,
   domande,
   inBreve,
 }: {
@@ -418,6 +436,7 @@ function SignatureViaggioContent({
   cosaVedereSezione?: SezioneViaggio
   consigliSezione?: SezioneViaggio
   altreSezioni: SezioneViaggio[]
+  esperienze: Esperienza[]
   domande: Domanda[]
 }) {
   const t = T[lingua]
@@ -429,6 +448,7 @@ function SignatureViaggioContent({
     '#scheda-pratica',
     '#mappa',
     '#itinerario-giorno-per-giorno',
+    '#esperienze-del-viaggio',
     cosaVedereSezione ? `#${slugify(cosaVedereSezione.titolo)}` : '',
     '#dove-dormire',
     '#dove-mangiare',
@@ -554,6 +574,29 @@ function SignatureViaggioContent({
               : undefined
         }
         credito={video ? creditiHeroVideo[viaggio.slug] : copertina ? creditiCopertine[viaggio.slug] : undefined}
+        timbro={(() => {
+          // la prima tappa della mappa: nome e coordinate (a mano nei viaggi-dati o della destinazione)
+          const prima = meta.tappeMappa[0]
+          const paesePrima = prima?.paeseSlug ?? meta.paeseSlug
+          const c: [number, number] | undefined =
+            prima && typeof prima.lat === 'number' && typeof prima.lng === 'number'
+              ? [prima.lat, prima.lng]
+              : prima?.destinazioneSlug
+                ? coordinateDestinazioni[`${paesePrima}/${prima.destinazioneSlug}`]
+                : undefined
+          const nomePaeseTimbro = getPaese(meta.paeseSlug, lingua)?.nome
+          if (!nomePaeseTimbro) return undefined
+          return (
+            <TimbroViaggio
+              paese={nomePaeseTimbro}
+              partenza={prima?.nome.replace(PREFISSO_TAPPA, '').trim().split(/[,(]/)[0].trim()}
+              lat={c?.[0]}
+              lng={c?.[1]}
+              quando={/\d{4}/.test(viaggio.periodoBreve) ? viaggio.periodoBreve : undefined}
+              lingua={lingua}
+            />
+          )
+        })()}
         actions={
           <>
             <SalvaBottone
@@ -638,7 +681,7 @@ function SignatureViaggioContent({
               {t.verifica}
             </p>
             {meta.tappeMappa.length > 0 && (
-              <div id="mappa" className="scroll-mt-24">
+              <div id="mappa" className="entrata scroll-mt-24">
                 <h2 className="titolo-sezione text-alpine">{t.laRotta}</h2>
                 <p className="mt-2 max-w-xl text-sm leading-relaxed text-stone">
                   {unica ? t.rottaLeadUnica(unica.nome) : rotta ? t.rottaLeadMappa : t.rottaLead}
@@ -717,7 +760,7 @@ function SignatureViaggioContent({
             )}
 
             {viaggio.giorni.length > 0 && (
-              <div id="itinerario-giorno-per-giorno" className="scroll-mt-24">
+              <div id="itinerario-giorno-per-giorno" className="entrata scroll-mt-24">
                 <h2 className="titolo-sezione text-alpine">
                   {meta.unitaGiorniLabel ? t.itinerarioZone : t.itinerarioGiorni}
                 </h2>
@@ -739,6 +782,34 @@ function SignatureViaggioContent({
                   <div className="mt-10">
                     <ScaricaGuida slug={viaggio.slug} />
                   </div>
+                )}
+              </div>
+            )}
+
+            {esperienze.length > 0 && (
+              <div id="esperienze-del-viaggio" className="entrata scroll-mt-24">
+                <h2 className="titolo-sezione text-alpine">{t.esperienze}</h2>
+                <p className="mt-2 max-w-xl text-sm leading-relaxed text-stone">{t.esperienzeLead}</p>
+                <ul className="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+                  {esperienze.slice(0, 6).map((e) => (
+                    <li key={`${e.paeseSlug}/${e.slug}`} className="flex">
+                      <ExperienceCard esperienza={e} paeseSlug={e.paeseSlug} sizes={SIZES.griglia3} />
+                    </li>
+                  ))}
+                </ul>
+                {esperienze.length > 6 && (
+                  <details className="group mt-5">
+                    <summary className="btn btn-secondario w-fit cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                      {t.altreEsperienze(esperienze.length - 6)}
+                    </summary>
+                    <ul className="mt-5 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+                      {esperienze.slice(6).map((e) => (
+                        <li key={`${e.paeseSlug}/${e.slug}`} className="flex">
+                          <ExperienceCard esperienza={e} paeseSlug={e.paeseSlug} sizes={SIZES.griglia3} />
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
                 )}
               </div>
             )}
@@ -771,7 +842,7 @@ function SignatureViaggioContent({
               )}
             </div>
 
-            <div id="budget" className="scroll-mt-24">
+            <div id="budget" className="entrata scroll-mt-24">
               <h2 className="titolo-sezione text-alpine">{t.budget}</h2>
               <p className="mt-2 text-sm text-stone">
                 {t.budgetNota}

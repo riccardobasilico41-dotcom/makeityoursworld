@@ -1,3 +1,4 @@
+import type React from 'react'
 import { CalendarDays, Clock, Gauge, Heart, MapPinned, Wallet, type LucideIcon } from 'lucide-react'
 import { richNodes } from '@/components/ui/Rich'
 import { ScaricaGuida } from '@/components/ScaricaGuida'
@@ -14,6 +15,10 @@ const T = {
     budget: 'Budget indicativo',
     ritmo: 'Ritmo',
     perChi: 'Per chi è',
+    nGiorni: 'giorni',
+    nTappe: 'tappe',
+    nBudget: 'euro a persona',
+    nMesi: 'periodo migliore',
   },
   en: {
     titolo: 'At a glance',
@@ -24,6 +29,10 @@ const T = {
     budget: 'Estimated budget',
     ritmo: 'Pace',
     perChi: 'Who it suits',
+    nGiorni: 'days',
+    nTappe: 'stops',
+    nBudget: 'euros per person',
+    nMesi: 'best time',
   },
   es: {
     titolo: 'En resumen',
@@ -34,6 +43,10 @@ const T = {
     budget: 'Presupuesto orientativo',
     ritmo: 'Ritmo',
     perChi: 'Para quién es',
+    nGiorni: 'días',
+    nTappe: 'paradas',
+    nBudget: 'euros por persona',
+    nMesi: 'mejor época',
   },
 } satisfies Record<Lingua, Record<string, string>>
 
@@ -71,6 +84,7 @@ export function InBreve({ dati, lingua, slug }: { dati: DatiInBreve; lingua: Lin
           <ScaricaGuida slug={slug} variante="riquadro" />
         </div>
       </div>
+      <NumeriChiave dati={dati} lingua={lingua} />
       <p className="mt-3 text-base leading-relaxed text-ink text-pretty">{dati.sintesi}</p>
       {voci.length > 0 && (
         <dl className="mt-4 grid gap-x-6 gap-y-3 border-t border-ink/15 pt-4 sm:grid-cols-2">
@@ -86,5 +100,37 @@ export function InBreve({ dati, lingua, slug }: { dati: DatiInBreve; lingua: Lin
         </dl>
       )}
     </section>
+  )
+}
+
+/**
+ * I numeri che servono a decidere, grandi e con il carattere dei titoli: giorni, tappe, budget e
+ * mesi migliori, presi dagli stessi dati dell'«In breve». Una voce senza dato non compare.
+ */
+function NumeriChiave({ dati, lingua }: { dati: DatiInBreve; lingua: Lingua }) {
+  const t = T[lingua]
+  const giorni = dati.durata?.match(/(\d+)\s*(?:giorni|days|días|dias)/i)?.[1]
+  // «2.300-3.500 €», «da 1.200 €», «€1,500–2,000»: la prima cifra o fascia in euro
+  const euro = dati.budget?.match(/(\d[\d.,]*(?:\s*[-–]\s*\d[\d.,]*)?)\s*€|€\s*(\d[\d.,]*(?:\s*[-–]\s*\d[\d.,]*)?)/)
+  const budget = euro ? (euro[1] ?? euro[2]).replace(/\s*[-–]\s*/, '–') : undefined
+  const voci = [
+    giorni && { valore: giorni, label: t.nGiorni },
+    dati.numeroTappe > 1 && { valore: String(dati.numeroTappe), label: t.nTappe },
+    budget && { valore: budget, label: t.nBudget, piccolo: budget.length > 5 },
+    dati.mesiMigliori && dati.mesiMigliori.length <= 14 && { valore: dati.mesiMigliori, label: t.nMesi, piccolo: true },
+  ].filter(Boolean) as { valore: string; label: string; piccolo?: boolean }[]
+  if (voci.length < 2) return null
+  return (
+    <dl
+      className="mt-4 grid border-y-2 border-ink [grid-template-columns:repeat(var(--n),minmax(0,1fr))] max-sm:[grid-template-columns:repeat(var(--nm),auto)]"
+      style={{ '--n': voci.length, '--nm': Math.min(voci.length, 3) } as React.CSSProperties}
+    >
+      {voci.map((v, i) => (
+        <div key={v.label} className={`flex min-w-0 flex-col justify-end py-3 ${i > 0 ? 'border-l border-ink/15 pl-3' : ''} ${voci.length === 4 && i === 3 ? 'max-sm:col-span-3 max-sm:border-l-0 max-sm:border-t max-sm:pl-0' : ''}`}>
+          <dd className={`font-display font-extrabold leading-none tracking-tight text-rosso tabular-nums ${v.piccolo ? 'text-lg leading-tight [overflow-wrap:anywhere] lg:text-2xl' : 'whitespace-nowrap text-4xl sm:text-5xl'}`}>{v.valore}</dd>
+          <dt className="order-first mb-1.5 text-[11px] font-semibold uppercase leading-tight tracking-wider text-stone/85">{v.label}</dt>
+        </div>
+      ))}
+    </dl>
   )
 }

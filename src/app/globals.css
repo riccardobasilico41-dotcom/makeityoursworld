@@ -373,8 +373,34 @@ html[data-marchio='visto'] .marchio-lettera {
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .group:hover .scheda-foto img {
-    transform: scale(1.03);
+  .group:hover .scheda-foto img,
+  .group:focus-visible .scheda-foto img {
+    transform: scale(1.05);
+  }
+}
+
+/* Entrata morbida mentre si scorre: le sezioni della Home e i blocchi della pagina viaggio salgono
+ * di poco e si accendono quando entrano nello schermo. Solo CSS (animation-timeline: view()), solo
+ * dove il browser lo sa fare e per chi non ha chiesto meno movimento: altrove restano ferme e visibili. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    main .sezione > *,
+    .entrata {
+      animation: entrata-sezione linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+@keyframes entrata-sezione {
+  from {
+    opacity: 0.001;
+    translate: 0 1.75rem;
+  }
+  /* «none» e non «0 0»: a fine corsa l'elemento non deve restare un contenitore per i figli `fixed` */
+  to {
+    opacity: 1;
+    translate: none;
   }
 }
 

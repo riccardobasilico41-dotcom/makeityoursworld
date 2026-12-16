@@ -57,6 +57,13 @@ export function ViaggiTop({ lingua }: { lingua: Lingua }) {
   const ruotate = ruotaDelGiorno(schede)
   const vetrina = ruotate.slice(0, IN_VETRINA)
   const altri = ruotate.slice(IN_VETRINA)
+  // due viaggi nello stesso Paese («Indonesia», «Indonesia»): il chip usa la testa del titolo
+  // («Giava, Bali e Gili», «Sumatra e Mentawai»), senza la durata e quello che segue i due punti
+  const ripetuti = new Set(altri.map((v) => v.luogo).filter((l, i, a) => l && a.indexOf(l) !== i))
+  const nomeChip = (v: (typeof altri)[number]) =>
+    v.luogo && !ripetuti.has(v.luogo)
+      ? v.luogo
+      : v.titolo.split(':')[0].replace(/\s+(?:in|en)\s+(?:\d+|una?|due|tre|two|three|dos|tres|un)\b.*$/i, '').trim()
 
   return (
     <section aria-labelledby="top-titolo" className="border-t border-alpine/10 sezione">
@@ -107,7 +114,7 @@ export function ViaggiTop({ lingua }: { lingua: Lingua }) {
               {altri.map((v) => (
                 <li key={v.slug}>
                   <Link href={`/viaggi/${v.slug}`} className="chip" title={v.titolo}>
-                    {v.luogo ?? v.titolo}
+                    {nomeChip(v)}
                   </Link>
                 </li>
               ))}

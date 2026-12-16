@@ -16,6 +16,7 @@ const T = {
     inQuestaPagina: 'In questa pagina',
     di: (n: number, tot: number, u: string) => `${u} ${n} di ${tot}`,
     sezioni: 'Sezioni',
+    indiceBreve: 'Indice',
     mappa: 'Mappa',
     chiudiMappa: 'Chiudi la mappa',
     tappaDelGiorno: 'Tappa del giorno',
@@ -27,6 +28,7 @@ const T = {
     inQuestaPagina: 'On this page',
     di: (n: number, tot: number, u: string) => `${u} ${n} of ${tot}`,
     sezioni: 'Sections',
+    indiceBreve: 'Index',
     mappa: 'Map',
     chiudiMappa: 'Close the map',
     tappaDelGiorno: "Today's stop",
@@ -38,6 +40,7 @@ const T = {
     inQuestaPagina: 'En esta página',
     di: (n: number, tot: number, u: string) => `${u} ${n} de ${tot}`,
     sezioni: 'Secciones',
+    indiceBreve: 'Índice',
     mappa: 'Mapa',
     chiudiMappa: 'Cerrar el mapa',
     tappaDelGiorno: 'Parada del día',
@@ -112,6 +115,38 @@ export function GiorniBarraMobile({
     }
   }, [aperto])
 
+  // quanto della pagina è stato letto: una linea rossa sul bordo basso della barra
+  const lineaRef = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    let raf = 0
+    const aggiorna = () => {
+      raf = 0
+      const tot = document.documentElement.scrollHeight - window.innerHeight
+      const q = tot > 0 ? Math.min(1, Math.max(0, window.scrollY / tot)) : 0
+      if (lineaRef.current) lineaRef.current.style.transform = `scaleX(${q})`
+    }
+    const su = () => {
+      if (!raf) raf = requestAnimationFrame(aggiorna)
+    }
+    aggiorna()
+    window.addEventListener('scroll', su, { passive: true })
+    window.addEventListener('resize', su)
+    return () => {
+      window.removeEventListener('scroll', su)
+      window.removeEventListener('resize', su)
+      if (raf) cancelAnimationFrame(raf)
+    }
+  }, [])
+
+  // la fila dei capitoli scorre da sola fino a quello che si sta leggendo
+  const capitoliRef = useRef<HTMLUListElement>(null)
+  useEffect(() => {
+    const fila = capitoliRef.current
+    const voce = sezione >= 0 ? (fila?.children[sezione] as HTMLElement | undefined) : undefined
+    if (!fila || !voce) return
+    fila.scrollTo({ left: voce.offsetLeft - 24, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+  }, [sezione])
+
   // all'apertura, il giorno corrente è già in vista nell'elenco
   useEffect(() => {
     if (aperto !== 'indice' || giorno < 0) return
@@ -122,11 +157,8 @@ export function GiorniBarraMobile({
   if (giorni.length === 0 && sezioni.length === 0) return null
 
   const corrente = giorno >= 0 ? giorni[giorno] : undefined
-  const etichettaBarra = corrente
-    ? t.di(giorno + 1, giorni.length, unita)
-    : sezione >= 0
-      ? sezioni[sezione].label
-      : t.inQuestaPagina
+  // il capitolo si legge già nella fila sotto: qui il giorno che si legge, altrimenti «Indice»
+  const etichettaBarra = corrente ? t.di(giorno + 1, giorni.length, unita) : t.indiceBreve
   const haMappa = tappe.length > 0
 
   return (
@@ -183,6 +215,31 @@ export function GiorniBarraMobile({
           </button>
         )}
       </nav>
+      {/* i capitoli a portata di pollice: si scorrono di lato, quello che si legge è pieno */}
+      {sezioni.length > 1 && (
+        <ul
+          ref={capitoliRef}
+          aria-label={t.sezioni}
+          className="flex gap-1.5 overflow-x-auto pb-2 pl-[max(1.5rem,env(safe-area-inset-left))] pr-6 [scrollbar-width:none] sm:px-8 [&::-webkit-scrollbar]:hidden"
+        >
+          {sezioni.map((s, i) => (
+            <li key={s.href} className="shrink-0">
+              <a
+                href={s.href}
+                aria-current={i === sezione ? 'location' : undefined}
+                className={`inline-flex min-h-9 items-center whitespace-nowrap border px-2.5 text-xs font-semibold transition-colors ${
+                  i === sezione ? 'border-ink bg-ink text-cream' : 'border-ink/20 bg-white/60 text-ink'
+                }`}
+              >
+                {s.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+      <div aria-hidden className="absolute inset-x-0 -bottom-0.5 h-0.5 overflow-hidden">
+        <div ref={lineaRef} className="h-full origin-left bg-rosso" style={{ transform: 'scaleX(0)' }} />
+      </div>
 
       {aperto && (
         <div

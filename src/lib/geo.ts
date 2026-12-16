@@ -519,6 +519,16 @@ export function getViaggiByDestinazione(destinazione: Destinazione, lingua: Ling
 }
 
 /** Viaggi (dal parser markdown) collegati a un'esperienza. */
+/** Le esperienze che toccano un viaggio (il suo slug in `tripSlugs`): prima quelle con il giudizio di Rick, poi quelle con la foto. */
+export function getEsperienzeDelViaggio(tripSlug: string, lingua: Lingua): Esperienza[] {
+  const peso = (e: Esperienza) => (e.giudizio !== 'da-verificare' ? 0 : 2) + (e.immagine ? 0 : 1)
+  return registro(lingua)
+    .esperienze.filter((e) => e.tripSlugs.includes(tripSlug))
+    .map((e, i) => ({ e, i }))
+    .sort((x, y) => peso(x.e) - peso(y.e) || x.i - y.i)
+    .map(({ e }) => e)
+}
+
 export function getViaggiByEsperienza(esperienza: Esperienza, lingua: Lingua): Viaggio[] {
   return esperienza.tripSlugs
     .map((slug) => getViaggioBySlug(slug, lingua))

@@ -309,6 +309,10 @@ export type DatiInBreve = DatiRiepilogo & {
   tappeInOrdine?: string
   /** Frase di sintesi autosufficiente: durata, percorso, periodo e budget (per la pagina, Google e le risposte AI). */
   sintesi: string
+  /** Quante tappe ha la mappa (per i numeri grandi in cima all'«In breve»). */
+  numeroTappe: number
+  /** Il mese o i mesi migliori in breve («apr-giu»), se noti. */
+  mesiMigliori?: string
 }
 
 /**
@@ -357,5 +361,5 @@ export function datiInBreve(viaggio: Viaggio, meta: TripMeta, lingua: Lingua): D
     .map((s) => s.trim().replace(/[.;:,]+$/, ''))
     .filter(Boolean)
     .map((s) => `${maiuscola(s)}${s.endsWith('…') ? '' : '.'}`)
-  return { ...d, tappeInOrdine, sintesi: frasi.join(' ') }
+  return { ...d, tappeInOrdine, sintesi: frasi.join(' '), numeroTappe: nomi.length, mesiMigliori: mesiMigliori ?? undefined }
 }

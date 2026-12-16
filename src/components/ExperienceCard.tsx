@@ -24,7 +24,8 @@ export async function ExperienceCard({
   const lingua = await linguaCorrente()
   return (
     <Link href={`/esperienze/${paeseSlug}/${esperienza.slug}`} className="scheda-lista group flex h-full w-full flex-col overflow-hidden">
-      <div className={`scheda-foto aspect-[4/3] shrink-0 ${esperienza.immagine ? '' : 'bg-gradient-to-br from-alpine to-alpine-dark'}`}>
+      {/* senza foto, su telefono (una colonna) basta una fascia: in griglia resta 4:3 per allineare le schede */}
+      <div className={`scheda-foto shrink-0 ${esperienza.immagine ? 'aspect-[4/3]' : 'aspect-[5/1] bg-gradient-to-br from-alpine to-alpine-dark sm:aspect-[4/3]'}`}>
         {esperienza.immagine ? (
           <Image src={esperienza.immagine} alt={esperienza.imageAlt} fill sizes={sizes} className="object-cover" />
         ) : (

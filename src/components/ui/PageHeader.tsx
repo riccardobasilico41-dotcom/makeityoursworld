@@ -56,6 +56,7 @@ export async function PageHeader({
   riquadro,
   compatto,
   grande,
+  timbro,
 }: {
   crumbs?: Crumb[]
   eyebrow?: ReactNode
@@ -83,6 +84,8 @@ export async function PageHeader({
   grande?: boolean
   /** Non più mostrato sotto la foto: i crediti sono raccolti in /crediti-fotografici. */
   credito?: Credito
+  /** Elemento sopra l'angolo della foto (il timbro del viaggio); solo nella testata con la foto accanto. */
+  timbro?: ReactNode
   luogo?: string
 }) {
   const lingua = await linguaCorrente()
@@ -184,9 +187,11 @@ export async function PageHeader({
         {briciole}
         <div className={`lg:mt-auto ${briciole ? (compatto ? 'mt-6 lg:pt-6' : 'mt-8 lg:pt-12') : ''}`}>{corpo}</div>
       </div>
-      <figure className="relative m-0 flex flex-col">
-        <div className="relative aspect-[4/3] w-full overflow-hidden bg-cream-dark lg:aspect-auto lg:flex-1">
+      {/* sotto lg la foto apre la pagina (prima arrivava dopo titolo, sintesi e «In breve», a schermate di distanza) */}
+      <figure className="relative order-first m-0 flex flex-col border-b-2 border-ink lg:order-none lg:border-b-0">
+        <div className="relative aspect-[16/10] w-full overflow-hidden bg-cream-dark sm:aspect-[16/9] lg:aspect-auto lg:flex-1">
           <HeaderMedia media={media} />
+          {timbro}
         </div>
       </figure>
     </section>
