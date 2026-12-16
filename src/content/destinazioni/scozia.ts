@@ -296,7 +296,7 @@ export const destinazioniScozia: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['castello-di-edimburgo'],
     tripSlugs: ['scozia-highlands-distillerie'],
     imageAlt: 'Il Castello di Edimburgo sulla roccia, sopra il verde dei Princes Street Gardens',
     immagine: `${IMG}/giorno-02-castello.webp`,
@@ -815,7 +815,7 @@ export const destinazioniScozia: Destinazione[] = [
       },
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['glencoe-a-piedi'],
     tripSlugs: ['scozia-highlands-distillerie'],
     imageAlt: 'La valle di Glencoe sotto le Three Sisters, con le nuvole basse sulle cime',
     immagine: `${IMG}/glencoe-three-sisters.webp`,
@@ -1256,7 +1256,7 @@ export const destinazioniScozia: Destinazione[] = [
       },
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['jacobite-glenfinnan'],
     tripSlugs: ['scozia-highlands-distillerie'],
     imageAlt: 'Il treno a vapore Jacobite sul viadotto di Glenfinnan, con il fumo bianco e i boschi d\'autunno',
     immagine: `${IMG}/giorno-06-glenfinnan.webp`,
@@ -1521,7 +1521,7 @@ export const destinazioniScozia: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['old-man-of-storr'],
     tripSlugs: ['scozia-highlands-distillerie'],
     imageAlt: 'Le pareti e i pinnacoli verdi del Quiraing, sull\'Isola di Skye',
     immagine: `${IMG}/giorno-07-quiraing.webp`,
@@ -2033,7 +2033,7 @@ export const destinazioniScozia: Destinazione[] = [
       'Bambini sotto gli 8 anni non ammessi ai tour di molte distillerie.',
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['distillerie-whisky-speyside'],
     tripSlugs: ['scozia-highlands-distillerie'],
     imageAlt: 'Il whisky versato nei bicchieri da degustazione alla distilleria Glenfiddich di Dufftown',
     immagine: `${IMG}/giorno-10-glenfiddich.webp`,

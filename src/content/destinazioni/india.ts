@@ -346,7 +346,7 @@ export const destinazioniIndia: Destinazione[] = [
         risposta: "Sì, con il Gatimaan Express o il Vande Bharat in circa 2 ore, tranne il venerdì, quando il Taj è chiuso. Dormire una notte ad Agra permette però di vederlo all'alba."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['old-delhi-cibo-di-strada', 'treni-notturni-in-cuccetta'],
     tripSlugs: ['india-rajasthan-10-giorni', 'india-rajasthan-varanasi', 'india-sud-taj-mahal'],
     imageAlt: 'La Tomba di Humayun a Delhi, in arenaria rossa e marmo bianco, al centro dei giardini moghul',
     immagine: '/images/india/delhi-tomba-di-humayun.jpg',
@@ -642,7 +642,7 @@ export const destinazioniIndia: Destinazione[] = [
         risposta: "Cibo, treppiedi, droni, tabacco e oggetti come coltelli restano fuori; borse grandi e zaini allungano i controlli. Acqua e copriscarpe sono dati con il biglietto per stranieri."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['taj-mahal-alba-e-tramonto'],
     tripSlugs: ['india-rajasthan-10-giorni', 'india-rajasthan-varanasi', 'india-sud-taj-mahal'],
     imageAlt: 'Il Taj Mahal simmetrico all\'alba, con la vasca d\'acqua e i cipressi del giardino, Agra',
     immagine: '/images/india/agra-taj-mahal-alba-riccardo.jpg',
@@ -954,7 +954,7 @@ export const destinazioniIndia: Destinazione[] = [
         risposta: "Si può, ma le associazioni per il benessere animale lo sconsigliano. La rampa a piedi richiede una ventina di minuti, oppure si sale in jeep."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['cene-da-maharaja-jaipur', 'stampa-a-blocchi-jaipur'],
     tripSlugs: ['india-rajasthan-10-giorni', 'india-rajasthan-varanasi'],
     imageAlt: 'La facciata rosa dell\'Hawa Mahal di Jaipur, con le finestre a grata e le persiane verdi',
     immagine: '/images/india/jaipur-hawa-mahal-facciata-riccardo.jpg',
@@ -1170,7 +1170,7 @@ export const destinazioniIndia: Destinazione[] = [
         risposta: "Da ottobre a giugno. Le zone centrali 1-5 chiudono dal 1° luglio al 30 settembre; tra marzo e giugno fa caldo ma gli animali si concentrano vicino all'acqua.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['safari-tigri-ranthambore'],
     tripSlugs: ['india-rajasthan-varanasi'],
     imageAlt: 'Una tigre sdraiata in una pozza d\'acqua tra l\'erba secca di Ranthambore',
     immagine: '/images/india/ranthambore-tigre-pozza-riccardo.jpg',
@@ -1654,7 +1654,7 @@ export const destinazioniIndia: Destinazione[] = [
         risposta: "Sono diverse: Jodhpur è la città del grande forte, Jaisalmer quella del forte abitato e del deserto. Sono a circa 5 ore d'auto l'una dall'altra, e chi ha almeno dieci giorni in Rajasthan di solito le fa entrambe.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['zipline-mehrangarh-jodhpur'],
     tripSlugs: ['india-rajasthan-10-giorni', 'india-rajasthan-varanasi'],
     imageAlt: 'Il Forte di Mehrangarh sulla sua rupe sopra la città vecchia di Jodhpur',
     immagine: '/images/viaggi/india-rajasthan-varanasi/giorno-11-jodhpur.jpg',
@@ -1929,7 +1929,7 @@ export const destinazioniIndia: Destinazione[] = [
         risposta: "Le dune turistiche sono lontane dal confine, ma il Foreign Office britannico sconsiglia ogni viaggio entro 10 chilometri dalla frontiera. Controllare Viaggiare Sicuri prima di partire e non spingersi verso ovest oltre le zone dei campi.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['notte-nel-deserto-khuri'],
     tripSlugs: ['india-rajasthan-varanasi'],
     imageAlt: 'Le mura e i bastioni in arenaria dorata del Forte di Jaisalmer',
     immagine: '/images/viaggi/india-rajasthan-varanasi/giorno-13-jaisalmer.jpg',
@@ -2206,7 +2206,7 @@ export const destinazioniIndia: Destinazione[] = [
         risposta: "I non giainisti entrano di solito da mezzogiorno, dopo le preghiere del mattino. Niente oggetti in pelle e spalle e gambe coperte."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['barca-lago-pichola-udaipur'],
     tripSlugs: ['india-rajasthan-10-giorni', 'india-rajasthan-varanasi'],
     imageAlt: 'Il City Palace di Udaipur sulla riva del lago Pichola',
     immagine: '/images/viaggi/india-rajasthan-10-giorni/giorno-10-udaipur.jpg',
@@ -2523,7 +2523,7 @@ export const destinazioniIndia: Destinazione[] = [
         risposta: "Da ottobre a marzo; a novembre c'è Dev Deepawali, con i ghat coperti di lumini. A dicembre e gennaio la nebbia può fermare le barche all'alba; con il monsone i ghat bassi vanno sott'acqua."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['barca-alba-gange-varanasi', 'ganga-aarti-varanasi'],
     tripSlugs: ['india-rajasthan-varanasi'],
     imageAlt: 'Una barca a remi rossa scivola sul Gange davanti ai ghat e ai palazzi di Varanasi',
     immagine: '/images/india/varanasi-barca-rossa-gange-riccardo.jpg',
@@ -3347,7 +3347,7 @@ export const destinazioniIndia: Destinazione[] = [
         testo: "L'isola santa del tempio di Ramanathaswamy, con il corridoio colonnato più lungo dell'India, e la punta di Dhanushkodi verso lo Sri Lanka.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['cerimonia-notturna-meenakshi'],
     tripSlugs: ['india-sud-taj-mahal'],
     imageAlt: 'Una delle torri dipinte del tempio di Meenakshi a Madurai, coperta di statue colorate',
     immagine: '/images/viaggi/india-sud-taj-mahal/giorno-05-madurai.jpg',
@@ -3592,7 +3592,7 @@ export const destinazioniIndia: Destinazione[] = [
         testo: "La riserva di Periyar, con il giro in barca sul lago e i trekking nella foresta, e le piantagioni di spezie intorno. Meglio con una notte, sulla strada verso le backwaters.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['alba-kolukkumalai-munnar'],
     tripSlugs: ['india-sud-taj-mahal'],
     imageAlt: 'Le colline di Munnar coperte di piantagioni di tè, con file ordinate di cespugli verdi',
     immagine: '/images/india/munnar-piantagioni-te.jpg',
@@ -3865,7 +3865,7 @@ export const destinazioniIndia: Destinazione[] = [
         testo: "Il palazzo-museo con il grande affresco del Gajendra Moksham, da abbinare a Ambalappuzha sulla strada.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['houseboat-backwaters-alleppey'],
     tripSlugs: ['india-sud-taj-mahal'],
     imageAlt: 'Una houseboat di legno e bambù su un canale delle backwaters del Kerala tra le palme da cocco',
     immagine: '/images/viaggi/india-sud-taj-mahal/giorno-09-backwaters-alleppey.jpg',
@@ -4166,7 +4166,7 @@ export const destinazioniIndia: Destinazione[] = [
         testo: "Canoa sui canali, pranzo con il karimeen e rientro la sera; meglio ancora con una notte in houseboat.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['kathakali-fort-kochi'],
     tripSlugs: ['india-sud-taj-mahal'],
     imageAlt: 'Le reti da pesca cinesi sul lungomare di Fort Kochi al tramonto',
     immagine: '/images/india/fort-kochi-reti-cinesi.jpg',
@@ -4466,7 +4466,7 @@ export const destinazioniIndia: Destinazione[] = [
         testo: "I templi in grotta di Badami e quelli di Pattadakal, patrimonio UNESCO, sono più antichi di Hampi di quasi mille anni: è la gita lunga per chi ha tempo.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['coracle-hampi'],
     tripSlugs: ['india-sud-taj-mahal'],
     imageAlt: 'Il carro di pietra del tempio di Vittala a Hampi, tra colonne scolpite e massi di granito',
     immagine: '/images/india/hampi-carro-di-pietra.jpg',

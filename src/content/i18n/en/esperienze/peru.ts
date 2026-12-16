@@ -98,4 +98,128 @@ export const esperienzePeru: Esperienza[] = [
     imageAlt: 'A rowboat on Lake Titicaca with Amantaní island in the background, Peru',
     immagine: '/images/peru/homestay-amantani.jpg',
   },
+  {
+    slug: 'machu-picchu-alba',
+    paeseSlug: 'peru',
+    destinazioneSlug: 'machu-picchu',
+    nome: 'Machu Picchu on the first entry slot',
+    localita: 'Machu Picchu, from Aguas Calientes',
+    cosE:
+      'Entering the citadel with the first slot of the morning, going up from Aguas Calientes on the first shuttle or on foot along the stairway through the woods. The circuit assigned with your ticket is one-way: the high photo spots come at the start.',
+    percheFarla:
+      'For forty minutes or so the site is almost silent, before the groups from the train arrive. It is the tip that comes up in nearly every guide, and the morning light on the terraces is the softest of the day.',
+    durata: '2-3 hours on site, plus the way up',
+    periodo:
+      'all year; from June to August first-slot tickets sell out weeks or months ahead. In the rainy season dawn is often in the fog, which lifts during the morning',
+    costo:
+      'entry about 163 soles for foreign adults (basic circuit, 2026); shuttle about $24 round trip, under a new operator since 2025, so recheck the price locally',
+    comePrenotare:
+      'Only on tuboleto.cultura.pe, the Ministry of Culture portal: other sites are resellers with a markup. Buy shuttle tickets in town the evening before.',
+    cosaPortare: 'Passport (checked with the ticket), a warm layer for the wait at dawn, a light rain jacket. No tripods, drones or large bags.',
+    perChiEAdatta: 'Anyone; walking up from Aguas Calientes takes an hour and a half to two hours on steep steps.',
+    miaEsperienza:
+      'The moment I carry with me from Peru is Machu Picchu at dawn. Getting in among the first, with the citadel still almost empty, makes up for the alarm in the dark.',
+    giudizio: 'imperdibile',
+    alternative: [
+      'Combined ticket with Huayna Picchu or Machu Picchu Mountain',
+      'Arriving on foot on the Inca Trail, through the Sun Gate',
+    ],
+    tripSlugs: ['peru-due-settimane', 'peru-itinerario'],
+    imageAlt: 'The terraces of Machu Picchu in the first morning light, with Huayna Picchu in the background',
+  },
+  {
+    slug: 'monastero-santa-catalina',
+    paeseSlug: 'peru',
+    destinazioneSlug: 'arequipa-colca',
+    nome: 'Santa Catalina Monastery',
+    localita: 'Historic center of Arequipa',
+    cosE:
+      'A small walled city in the middle of Arequipa, founded in 1579 and closed to the world for almost four centuries: lanes painted blue and orange, courtyards, cells, kitchens with soot on the walls. Part of it is still home to nuns.',
+    percheFarla:
+      'It is the Arequipa visit that guides and travelers mention first. With one of the monastery\'s guides you understand how the cloistered nuns lived, many of them from wealthy families who brought servants along.',
+    durata: 'at least 2 hours',
+    periodo: 'all year, open daily from 9 am, with evening opening on some days; closed December 25. At opening time the courtyards are empty',
+    costo: '50 soles for foreign adults (2026); optional guide paid separately',
+    comePrenotare: 'Tickets at the entrance; hire the guide at the ticket office.',
+    cosaPortare: 'Hat and sunscreen: in Arequipa the sun is strong even in winter.',
+    perChiEAdatta: 'Anyone; it is also the right visit for a first day in Arequipa, with no effort at altitude.',
+    miaEsperienza: 'I didn\'t expect it to be so big, and it is the place in Arequipa that stayed with me most.',
+    giudizio: 'la-rifarei',
+    alternative: ['Museo Santuarios Andinos with the Juanita mummy, visited only with the museum\'s guide'],
+    tripSlugs: ['peru-due-settimane', 'peru-itinerario'],
+    imageAlt: 'A lane in the Santa Catalina Monastery in Arequipa with blue walls and pots of geraniums',
+  },
+  {
+    slug: 'cruz-del-condor-colca',
+    paeseSlug: 'peru',
+    destinazioneSlug: 'arequipa-colca',
+    nome: 'Colca Canyon and the Cruz del Cóndor',
+    localita: 'Colca Canyon, from Chivay or Cabanaconde',
+    cosE:
+      'Two days from Arequipa: the Patapampa pass above 15,700 feet (4,800 meters), the La Calera hot springs in Chivay, a night in the canyon and at dawn the Cruz del Cóndor, the lookout where Andean condors rise on the morning thermals. On the way back, the villages of Maca and Yanque with their colonial churches.',
+    percheFarla:
+      'Colca is among the deepest canyons in the world and appears in almost every southern Peru itinerary. Sleeping in the canyon rather than doing it as a day trip changes everything: you reach the Cruz del Cóndor at the right hour, without ten hours on a bus in one go.',
+    durata: '2 days, 1 night',
+    periodo: 'all year; condors are most active between 8 and 10 am, with no guarantee. Skies are clearest from June to September',
+    costo: 'Colca Tourist Ticket about 70 soles for foreigners, cash, checked along the road; La Calera hot springs extra',
+    comePrenotare: 'A two-day tour with transport and lodging, booked in Arequipa the evening before after comparing a few agencies; otherwise the public bus to Chivay.',
+    cosaPortare: 'Warm layers for dawn on the canyon rim, sunscreen, cash, water; coca tea or candies for the pass.',
+    perChiEAdatta: 'People who have already spent a couple of days in Arequipa: the pass is above 15,700 feet (4,800 meters).',
+    miaEsperienza:
+      'The condors aren\'t guaranteed and the lookout is packed. When it happens, though, watching them glide a few meters away is impressive, and it is worth the dawn alarm anyway.',
+    giudizio: 'la-rifarei',
+    alternative: [
+      'Two-day trek from Cabanaconde to the Sangalle oasis, with a climb back of about 3,600 feet (1,100 meters)',
+      'Day tour from Arequipa, cheaper but leaving at 3 am',
+    ],
+    tripSlugs: ['peru-due-settimane', 'peru-itinerario'],
+    imageAlt: 'An Andean condor gliding over Colca Canyon from the Cruz del Cóndor lookout',
+  },
+  {
+    slug: 'rainbow-mountain-vinicunca',
+    paeseSlug: 'peru',
+    destinazioneSlug: 'cusco',
+    nome: 'Rainbow Mountain (Vinicunca)',
+    localita: 'Vinicunca, about three hours by road southeast of Cusco',
+    cosE:
+      'Hills striped with red, yellow and green minerals above 16,400 feet (5,000 meters), reached on a day tour from Cusco: departure in the dark, breakfast on the way, then an hour and a half to two hours of walking up to the viewpoint, with horses available for much of the trail.',
+    percheFarla:
+      'It is the Cusco excursion most sold by platforms and agencies. The color bands are real, but altitude is the real issue: arriving acclimatized is the difference between a hard day and a lost one.',
+    durata: 'full day, leaving between 3:30 and 5 am and back in the afternoon',
+    periodo: 'all year; skies are clearest from May to September, and in the rainy season snow can cover the colors',
+    costo: 'community entry about 25 soles, cash, usually not included in the tour price; Red Valley and horses extra',
+    comePrenotare: 'With a Cusco agency the day before, comparing prices and reviews. Fit it in after a few days at altitude.',
+    cosaPortare: 'Warm layers, gloves, sunscreen, water, small bills.',
+    perChiEAdatta: 'People already acclimatized with no heart or breathing problems: the last stretch is above 16,400 feet (5,000 meters).',
+    miaEsperienza: 'I did both Rainbow Mountain and Humantay Lake, and added another colored mountain, Palcoyo I think.',
+    giudizio: 'da-verificare',
+    alternative: [
+      'Palccoyo, another rainbow mountain with a shorter climb and fewer people',
+      'Humantay Lake, at 13,800 feet (4,200 meters), calmer',
+    ],
+    tripSlugs: ['peru-due-settimane', 'peru-itinerario'],
+    imageAlt: 'The red, yellow and green stripes of Vinicunca Rainbow Mountain under a clear sky',
+  },
+  {
+    slug: 'laguna-humantay',
+    paeseSlug: 'peru',
+    destinazioneSlug: 'cusco',
+    nome: 'Humantay Lake',
+    localita: 'Soraypampa, above Mollepata, about three hours from Cusco',
+    cosE:
+      'A turquoise glacial lake at 13,800 feet (4,200 meters), at the foot of the Humantay glacier and Salkantay. From the Soraypampa parking area you walk up for an hour to an hour and a half on a steep trail, then spend some time on the shore before heading down.',
+    percheFarla:
+      'Cusco agencies offer it as a calmer alternative to Rainbow Mountain: slightly lower altitude and water whose color changes with the light.',
+    durata: 'full day from Cusco',
+    periodo: 'all year; skies are clearest from May to September. In July 2026 the Peruvian press reported avalanche risk around Soraypampa: ask your agency',
+    costo: 'community entry in cash, not included in the tour; figures quoted by operators range from 20 to 30 soles',
+    comePrenotare: 'With a Cusco agency the day before. It is also the first stop on the Salkantay trek.',
+    cosaPortare: 'Warm layers, sunscreen, water, cash.',
+    perChiEAdatta: 'People with a couple of days of acclimatization: the climb is short but steep.',
+    miaEsperienza: 'I did both Humantay Lake and Rainbow Mountain, along with a couple of lakes whose names I don\'t remember.',
+    giudizio: 'da-verificare',
+    alternative: ['Salkantay trek to Machu Picchu, which passes the lake on the first day'],
+    tripSlugs: ['peru-due-settimane', 'peru-itinerario'],
+    imageAlt: 'The turquoise water of Humantay Lake below the glacier, with travelers on the shore',
+  },
 ]

@@ -1,0 +1,77 @@
+import type { Esperienza } from '@/lib/types'
+
+// Schede costruite sul viaggio "Le due Irlande" (98), parte nella Repubblica.
+// La parte nel nord è in esperienze/irlanda-del-nord.ts (stesso viaggio, Paese diverso).
+// Ricerca del 16/12/2026: docs/esperienze-ricerca/d-europa.md. Nessun ricordo personale nel markdown.
+
+export const esperienzeIrlanda: Esperienza[] = [
+  {
+    slug: 'kilmainham-gaol',
+    paeseSlug: 'irlanda',
+    destinazioneSlug: 'dublino',
+    nome: 'Kilmainham Gaol, il carcere della storia irlandese',
+    titoloBreve: 'Kilmainham Gaol a Dublino',
+    localita: 'Dublino',
+    cosE: "La visita guidata al vecchio carcere di Dublino, dove furono rinchiusi i ribelli irlandesi dal Settecento alla guerra civile e dove nel 1916 furono fucilati i capi della Rivolta di Pasqua.",
+    percheFarla: "In un'ora si attraversa la storia che porta all'indipendenza e alla divisione dell'isola. È il punto di partenza giusto per un viaggio che finisce a Belfast.",
+    durata: '1 ora di visita guidata, più 30-45 minuti per il museo',
+    periodo: "tutto l'anno; chiuso dal 24 al 27 dicembre",
+    costo: 'circa 8 € per un adulto (2026)',
+    comePrenotare: "solo sul sito del museo o su heritageireland.ie: una parte dei biglietti esce 28 giorni prima a mezzanotte, altri la mattina stessa dalle 9:15. I biglietti dei rivenditori non sono validi",
+    cosaPortare: 'una giacca: dentro il carcere fa freddo',
+    perChiEAdatta: 'chi vuole capire la storia irlandese; non adatta ai bambini piccoli',
+    giudizio: 'da-verificare',
+    alternative: [
+      'Il Book of Kells e la Long Room al Trinity College, con biglietto a fascia oraria',
+      "L'EPIC, il museo dell'emigrazione irlandese sui docks",
+    ],
+    tripSlugs: ['irlanda-due-irlande'],
+    imageAlt: "Il braccio est di Kilmainham Gaol, con le celle su tre piani di ballatoi e il lucernario, Dublino",
+  },
+  {
+    slug: 'slea-head-drive',
+    paeseSlug: 'irlanda',
+    destinazioneSlug: 'ring-of-kerry-dingle',
+    nome: 'Lo Slea Head Drive nella penisola di Dingle',
+    titoloBreve: 'Slea Head Drive, Dingle',
+    localita: 'Penisola di Dingle, Kerry',
+    cosE: "L'anello in auto di circa 50 km che parte e torna a Dingle e gira la punta della penisola: spiagge, capanne di pietra ad alveare, l'oratorio di Gallarus e la vista sulle isole Blasket.",
+    percheFarla: "È più corto e meno trafficato del Ring of Kerry, e molti lo preferiscono. È la punta occidentale dell'Irlanda, in una zona dove si parla ancora gaelico.",
+    durata: '3-4 ore con le soste',
+    periodo: 'da aprile a ottobre; meglio in senso orario, come indicano i cartelli, per non incrociare i pullman',
+    costo: 'gratuito; alcune soste, come le capanne ad alveare, sono su terreni privati con un piccolo pedaggio in contanti',
+    comePrenotare: 'nessuna prenotazione',
+    cosaPortare: 'contanti per i pedaggi delle soste, giacca antivento',
+    perChiEAdatta: 'chiunque abbia l\'auto e voglia guidare piano',
+    giudizio: 'da-verificare',
+    alternative: [
+      'Il Ring of Kerry, 179 km, una giornata intera',
+      'Il traghetto per le Blasket da Dunquin, d\'estate, con il mare calmo',
+    ],
+    tripSlugs: ['irlanda-due-irlande'],
+    imageAlt: "La strada costiera dello Slea Head Drive sopra il mare, con le isole Blasket all'orizzonte",
+  },
+  {
+    slug: 'cliffs-of-moher',
+    paeseSlug: 'irlanda',
+    destinazioneSlug: 'cliffs-of-moher-burren',
+    nome: 'Le Cliffs of Moher e il sentiero costiero',
+    titoloBreve: 'Le Cliffs of Moher',
+    localita: 'Contea di Clare',
+    cosE: "Le scogliere che salgono fino a oltre 200 metri sull'Atlantico, con il centro visitatori scavato nella collina, la torre di O'Brien e il sentiero costiero che corre lungo il bordo.",
+    percheFarla: "Sono il paesaggio più visitato d'Irlanda. Allontanandosi a piedi dal centro visitatori, verso nord o verso sud, la folla si dirada in pochi minuti.",
+    durata: '2 ore al centro visitatori; mezza giornata con il sentiero',
+    periodo: 'tutto l\'anno; prima delle 11 o dopo le 16, quando c\'è meno gente e il biglietto costa meno',
+    costo: '15 € per un adulto alla cassa, parcheggio compreso; online costa meno, soprattutto fuori dalla fascia 11-16',
+    comePrenotare: 'sul sito cliffsofmoher.ie; il sentiero costiero è libero, ma alcuni tratti a sud possono essere chiusi',
+    cosaPortare: 'giacca impermeabile e scarpe con buona suola: il sentiero è fangoso',
+    perChiEAdatta: 'chiunque; dal bordo si sta lontani, soprattutto con il vento',
+    giudizio: 'da-verificare',
+    alternative: [
+      'Le scogliere viste dal mare, con i battelli da Doolin',
+      'Il Burren, il paesaggio di calcare a nord, con il dolmen di Poulnabrone',
+    ],
+    tripSlugs: ['irlanda-due-irlande'],
+    imageAlt: "Le Cliffs of Moher a picco sull'Atlantico, con la torre di O'Brien sul bordo",
+  },
+]

@@ -91,7 +91,7 @@ The arrival in the valley goes through **Tunnel View**, the viewpoint with El Ca
 **In practice:** San Francisco-Yosemite Valley 3.5-4 hours, heavy traffic leaving the Bay Area on Fridays · non-resident annual pass $250, covering entries and surcharges · shop at the supermarket before entering: inside the park everything costs much more · Yosemite entrances accept cards only.
 
 ### Day 5 — Yosemite Valley: the Mist Trail and the waterfalls
-We set off early, before 8 am, to find parking. The **Mist Trail** climbs along the Merced River to **Vernal Fall** and, for those with the legs, to **Nevada Fall**: between May and June the trail passes right under the spray, and you need a waterproof jacket and shoes that grip on wet rock. It's about 5 km round trip to Vernal, 11 to Nevada, with 600 metres of elevation gain.
+We set off early, before 8 am, to find parking. The **Mist Trail** climbs along the Merced River to **Vernal Fall** and, for those with the legs, to **Nevada Fall**: between May and June the trail passes right under the spray, and you need a waterproof jacket and shoes that grip on wet rock. According to the National Park Service it's about 3.9 km round trip and 300 metres of climb to the top of Vernal, 8.7 km and 610 metres to Nevada.
 
 In the afternoon we explored the valley meadows on foot or by bike, with **Yosemite Falls** and El Capitan, where with binoculars you can spot climbers on the walls. At sunset we went back to Tunnel View or to **Valley View**.
 

@@ -1771,7 +1771,7 @@ export const destinazioniMarocco: Destinazione[] = [
         risposta: "Primavera e autunno, con giornate miti e la valle di Akchour verde. D'inverno sulle montagne del Rif fa freddo e piove spesso; d'estate la medina si riempie di visitatori.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['chefchaouen-moschea-spagnola', 'akchour-cascate'],
     tripSlugs: ['marocco-citta-imperiali'],
     imageAlt: "I vicoli dipinti di blu della medina di Chefchaouen, nelle montagne del Rif, Marocco",
     immagine: '/images/marocco/chefchaouen.webp',
@@ -2057,7 +2057,7 @@ export const destinazioniMarocco: Destinazione[] = [
         risposta: "Le auto non entrano: il taxi lascia a una porta, di solito Bab Bou Jeloud o Bab Guissa, e il riad manda qualcuno per i bagagli. Conviene chiedere prima la porta più vicina.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['medina-fes-guida'],
     tripSlugs: ['marocco-citta-imperiali'],
     imageAlt: "I tetti della medina di Fès el-Bali visti dalle Tombe merinidi, con i minareti, Marocco",
     immagine: '/images/marocco/fes.webp',
@@ -2303,7 +2303,7 @@ export const destinazioniMarocco: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['volubilis-mosaici'],
     tripSlugs: ['marocco-citta-imperiali'],
     imageAlt: "L'Arco di Caracalla tra le rovine romane di Volubilis, vicino a Meknès, Marocco",
     immagine: '/images/marocco/meknes-volubilis.webp',
@@ -2582,7 +2582,7 @@ export const destinazioniMarocco: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['moschea-hassan-ii'],
     tripSlugs: ['marocco-citta-imperiali'],
     imageAlt: "La porta almohade di Bab Oudaya e le mura della Kasbah degli Oudaya a Rabat, Marocco",
     immagine: '/images/marocco/rabat.webp',

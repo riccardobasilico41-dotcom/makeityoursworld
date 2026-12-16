@@ -235,7 +235,7 @@ Sulla strada si passa davanti ai **Colossi di Memnone**, le due statue sedute di
 
 **In pratica**
 - Valle dei Re 750 EGP, Tutankhamon circa 700, Seti I circa 2.000
-- Nefertari: biglietto a parte e visita breve, ma nel 2026 la tomba risulta spesso chiusa; Valle delle Regine 220 EGP
+- Nefertari: biglietto a parte e visita breve, ma la tomba risulta chiusa da marzo 2024, senza data di riapertura: chiedi sul posto prima di contarci; Valle delle Regine 220 EGP
 - Auto con autista per la riva ovest: 25-40 $
 
 ### Giorno 16 — Mongolfiera, Medinet Habu e Deir el-Medina

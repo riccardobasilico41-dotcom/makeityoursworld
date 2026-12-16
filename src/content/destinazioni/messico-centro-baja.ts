@@ -340,7 +340,7 @@ export const destinazioniMessicoCentroBaja: Destinazione[] = [
         "risposta": "Nei quartieri turistici sì, con le attenzioni di una grande città: borseggi in metro e nella folla, niente taxi presi per strada, app o taxi de sitio la sera. Quartieri come Doctores, dove c'è l'Arena México, si raggiungono in auto."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['teotihuacan'],
     tripSlugs: ['messico-dia-de-los-muertos', 'messico-cdmx-baja-california'],
     imageAlt: 'Il Palacio de Bellas Artes nel centro storico di Città del Messico',
     immagine: '/images/viaggi/messico-cdmx-baja-california/giorno-01-citta-del-messico.jpg',
@@ -945,7 +945,7 @@ export const destinazioniMessicoCentroBaja: Destinazione[] = [
         "risposta": "Il mole negro, le tlayudas sulla brace, il quesillo, i chapulines, il tejate e la cioccolata in acqua. Il pasillo de humo del Mercato 20 de Noviembre è il pasto più semplice e più tipico."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['notte-panteon-xoxocotlan'],
     tripSlugs: ['messico-dia-de-los-muertos'],
     imageAlt: 'Un altare di cempasúchil illuminato dalle candele nella notte dei morti a Oaxaca',
     immagine: '/images/viaggi/messico-dia-de-los-muertos/giorno-08-oaxaca.jpg',
@@ -1190,7 +1190,7 @@ export const destinazioniMessicoCentroBaja: Destinazione[] = [
         risposta: "Un giorno basta per Tule, Teotitlán, Matatlán e Mitla; con due giorni si aggiungono Hierve el Agua, Yagul e i siti minori senza fretta.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['muerteada-san-agustin-etla', 'strada-del-mezcal-hierve-el-agua'],
     tripSlugs: ['messico-dia-de-los-muertos'],
     imageAlt: 'Le cascate pietrificate di Hierve el Agua sopra la valle',
     immagine: '/images/viaggi/messico-dia-de-los-muertos/giorno-11-valles-centrales-oaxaca.jpg',
@@ -1431,7 +1431,7 @@ export const destinazioniMessicoCentroBaja: Destinazione[] = [
         "risposta": "Con bus o van sulla nuova autostrada, circa 3-3 ore e mezza e 300-500 MXN, oppure in aereo via Città del Messico."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['bioluminescenza-manialtepec'],
     tripSlugs: ['messico-dia-de-los-muertos'],
     imageAlt: 'La baia di Puerto Escondido vista dall\'alto tra i cactus',
     immagine: '/images/viaggi/messico-dia-de-los-muertos/giorno-12-puerto-escondido.jpg',
@@ -1966,7 +1966,7 @@ export const destinazioniMessicoCentroBaja: Destinazione[] = [
         risposta: "Solo in barca, con un tour di giornata a Espíritu Santo da La Paz o da Pichilingue, indicativamente 2.500-3.500 MXN a persona. Con vento forte da nord le uscite si annullano.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['squalo-balena-la-paz', 'leoni-marini-los-islotes'],
     tripSlugs: ['messico-cdmx-baja-california'],
     imageAlt: 'Playa Balandra dall\'alto con l\'acqua bassa turchese, vicino a La Paz',
     immagine: '/images/viaggi/messico-cdmx-baja-california/giorno-07-la-paz-baja.jpg',
@@ -2185,7 +2185,7 @@ export const destinazioniMessicoCentroBaja: Destinazione[] = [
         risposta: "Sì: nei villaggi le carte funzionano poco e le cooperative chiedono pesos in contanti. Conviene prelevare a Ciudad Constitución.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['balene-grigie-bahia-magdalena'],
     tripSlugs: ['messico-cdmx-baja-california'],
     imageAlt: 'Una balena grigia che emerge in verticale dall\'acqua al largo della Baja California Sur',
     immagine: '/images/viaggi/messico-cdmx-baja-california/giorno-09-bahia-magdalena.jpg',
@@ -2432,7 +2432,7 @@ export const destinazioniMessicoCentroBaja: Destinazione[] = [
         risposta: "Sì, l'aeroporto di Loreto ha voli soprattutto dagli Stati Uniti e da Tijuana. Dall'Europa conviene volare a La Paz o San José del Cabo e salire in auto.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['balenottera-azzurra-loreto'],
     tripSlugs: ['messico-cdmx-baja-california'],
     imageAlt: 'La Misión de Nuestra Señora de Loreto in pietra tra le palme, nel centro del paese',
     immagine: '/images/messico/mision-de-loreto.jpg',

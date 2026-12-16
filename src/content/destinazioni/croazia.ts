@@ -499,7 +499,7 @@ export const destinazioniCroazia: Destinazione[] = [
         "risposta": "Sì, il parco è aperto tutto l'anno e da novembre a marzo il biglietto costa 10 €. Gli orari sono più corti e con neve o ghiaccio possono esserci percorsi chiusi: controllare gli avvisi sul sito del parco."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['laghi-di-plitvice'],
     tripSlugs: ['croazia-itinerario'],
     imageAlt: 'Una passerella di legno accanto a una cascata e all\'acqua turchese dei laghi di Plitvice',
     immagine: '/images/viaggi/croazia-itinerario/giorno-03-plitvice.jpg',
@@ -774,7 +774,7 @@ export const destinazioniCroazia: Destinazione[] = [
         "risposta": "Suona sempre, ma con un po' di onda o di vento il suono è più forte. Al tramonto conviene arrivare mezz'ora prima per un posto sui gradini."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['cascate-del-krka'],
     tripSlugs: ['croazia-itinerario'],
     imageAlt: 'Lo Skradinski buk nel Parco Nazionale del Krka',
     immagine: '/images/viaggi/croazia-itinerario/giorno-05-zara-krka-sebenico.jpg',
@@ -1093,7 +1093,7 @@ export const destinazioniCroazia: Destinazione[] = [
         "risposta": "No: nel centro storico girare in costume o a torso nudo e bere alcol per strada costa una multa di 150 €."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['palazzo-di-diocleziano'],
     tripSlugs: ['croazia-itinerario'],
     imageAlt: 'Le colonne e gli archi del Peristilio del palazzo di Diocleziano a Spalato',
     immagine: '/images/viaggi/croazia-itinerario/giorno-07-spalato.jpg',
@@ -1368,7 +1368,7 @@ export const destinazioniCroazia: Destinazione[] = [
         "risposta": "Sì, in città girare in costume, bere per strada o dormire in spiaggia viene multato, con sanzioni che arrivano a 500-700 €."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['isole-pakleni'],
     tripSlugs: ['croazia-itinerario'],
     imageAlt: 'La baia di Hvar e le isole Pakleni dalla fortezza spagnola',
     immagine: '/images/viaggi/croazia-itinerario/giorno-08-hvar.jpg',
@@ -1916,7 +1916,7 @@ export const destinazioniCroazia: Destinazione[] = [
         "risposta": "Sì, le Bocche di Cattaro sono a circa due ore di strada. Serve un documento valido per l'espatrio e, con l'auto a noleggio, il permesso del noleggiatore."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['mura-di-dubrovnik'],
     tripSlugs: ['croazia-itinerario'],
     imageAlt: 'Le mura e il porto vecchio di Dubrovnik sul mare',
     immagine: '/images/viaggi/croazia-itinerario/giorno-11-dubrovnik.jpg',

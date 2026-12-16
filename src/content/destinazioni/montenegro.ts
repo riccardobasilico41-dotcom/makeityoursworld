@@ -299,7 +299,7 @@ export const destinazioniMontenegro: Destinazione[] = [
         risposta: "Non è indispensabile: bus locali collegano Kotor, Perast, Tivat e Herceg Novi. Con l'auto però si fa il giro della baia con più libertà, si raggiungono Prčanj e Luštica e si sale al Lovćen."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['fortezza-di-san-giovanni-kotor', 'madonna-dello-scarpello-perast'],
     tripSlugs: ['montenegro-itinerario'],
     imageAlt: 'I tetti di tegole rosse della città vecchia di Kotor e le cupole della chiesa di San Nicola',
     immagine: '/images/viaggi/montenegro-itinerario/giorno-02-bocche-di-cattaro.jpg',
@@ -977,7 +977,7 @@ export const destinazioniMontenegro: Destinazione[] = [
         risposta: "Soprattutto i rossi vranac e kratošija della Crmnica, la zona di vigneti tra Virpazar e Godinje. Molte cantine familiari fanno degustazioni su prenotazione."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['lago-di-scutari-in-barca'],
     tripSlugs: ['montenegro-itinerario'],
     imageAlt: 'Il vecchio ponte in pietra di Rijeka Crnojevića sul fiume che scende al lago di Scutari',
     immagine: '/images/viaggi/montenegro-itinerario/giorno-06-lago-di-scutari.jpg',
@@ -1432,7 +1432,7 @@ export const destinazioniMontenegro: Destinazione[] = [
         risposta: "Le giornate sono miti, ma il paese è a circa 1.450 metri e la sera fa fresco anche ad agosto. Servono una felpa e una giacca impermeabile per i temporali."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['durmitor-lago-nero', 'rafting-sul-tara'],
     tripSlugs: ['montenegro-itinerario'],
     imageAlt: 'L\'altopiano di Žabljak visto dall\'alto, con le montagne del Durmitor all\'orizzonte',
     immagine: '/images/viaggi/montenegro-itinerario/giorno-08-durmitor-tara.jpg',

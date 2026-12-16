@@ -2858,7 +2858,7 @@ export const destinazioniItalia: Destinazione[] = [
         "risposta": "Il centro è dentro Area C, a pagamento con telecamere, e quasi tutta la città è in Area B con limiti per le auto più inquinanti. Conviene lasciare l'auto e usare metro e tram."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['cenacolo-leonardo', 'terrazze-duomo-milano', 'battelli-lago-di-como', 'isole-borromee', 'bergamo-alta'],
     tripSlugs: ['milano-e-i-laghi', 'grandi-citta-italia'],
     imageAlt: 'La facciata del Duomo di Milano vista dal fondo di Piazza del Duomo, con la gente e i piccioni sul selciato',
     immagine: '/images/italia/milano-nord.jpg',

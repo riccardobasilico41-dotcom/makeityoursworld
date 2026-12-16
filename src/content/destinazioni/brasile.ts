@@ -323,7 +323,7 @@ export const destinazioniBrasile: Destinazione[] = [
         "risposta": "Da maggio a ottobre, con l'inverno mite e secco. Da dicembre a marzo fa caldo e piove spesso nel pomeriggio; il Carnevale riempie la città e fa salire i prezzi."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['rio-corcovado-pao-de-acucar'],
     tripSlugs: ['brasile-itinerario'],
     imageAlt: 'Il Cristo Redentor sul Corcovado sopra la baia di Rio de Janeiro, con il Pão de Açúcar',
     immagine: '/images/viaggi/brasile-itinerario/giorno-02-rio-de-janeiro.jpg',
@@ -581,7 +581,7 @@ export const destinazioniBrasile: Destinazione[] = [
         "risposta": "Da marzo a maggio e da settembre a novembre il clima è buono e c'è meno gente. D'estate, da dicembre a febbraio, fa caldo, piove spesso nel pomeriggio e i prezzi salgono."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['ilha-grande-lopes-mendes'],
     tripSlugs: ['brasile-itinerario'],
     imageAlt: 'Le case coloniali bianche dalle porte colorate nel centro storico di Paraty',
     immagine: '/images/viaggi/brasile-itinerario/giorno-05-costa-verde.jpg',
@@ -827,7 +827,7 @@ export const destinazioniBrasile: Destinazione[] = [
         "risposta": "Tutto l'anno. Da dicembre a febbraio la portata è più forte ma fa caldo e c'è molta gente; tra aprile e giugno il clima è più mite."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['cascate-iguazu'],
     tripSlugs: ['brasile-itinerario'],
     imageAlt: 'Le passerelle del lato brasiliano davanti alle cascate di Iguazú',
     immagine: '/images/viaggi/brasile-itinerario/giorno-10-foz-do-iguacu.jpg',
@@ -1344,7 +1344,7 @@ export const destinazioniBrasile: Destinazione[] = [
         "risposta": "Da aprile a settembre, nella stagione secca, con sentieri praticabili; le cascate hanno ancora acqua fino a giugno-luglio."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['chapada-cachoeira-da-fumaca'],
     tripSlugs: ['brasile-itinerario'],
     imageAlt: 'Le mesas della Chapada Diamantina viste dall\'alto',
     immagine: '/images/viaggi/brasile-itinerario/giorno-16-chapada-diamantina.jpg',
@@ -1607,7 +1607,7 @@ export const destinazioniBrasile: Destinazione[] = [
         "risposta": "È raccomandato per tutto il Maranhão, da fare almeno 10 giorni prima della partenza."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['lencois-maranhenses-lagune'],
     tripSlugs: ['brasile-itinerario'],
     imageAlt: 'Lagune turchesi tra le dune bianche dei Lençóis Maranhenses',
     immagine: '/images/viaggi/brasile-itinerario/giorno-19-lencois-maranhenses.jpg',

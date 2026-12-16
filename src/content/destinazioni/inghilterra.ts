@@ -352,7 +352,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['torre-di-londra', 'abbazia-di-westminster'],
     tripSlugs: ['londra-cotswolds'],
     imageAlt: 'Il Big Ben e il Palazzo di Westminster all\'imbrunire, con le scie luminose del traffico sul ponte, Londra',
     immagine: `${IMG}/giorno-01-westminster.webp`,
@@ -634,7 +634,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['cotswolds-slaughters-a-piedi'],
     tripSlugs: ['londra-cotswolds'],
     imageAlt: 'I cottage di pietra color miele di Bibury, nelle Cotswolds',
     immagine: `${IMG}/giorno-06-bibury.webp`,
@@ -945,7 +945,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       "In molti college e allo Sheldonian si paga solo con carta.",
       "In centro non si parcheggia: chi ha l'auto usa i Park & Ride.",
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['bodleian-oxford'],
     tripSlugs: ['londra-cotswolds'],
     imageAlt: 'La Radcliffe Camera, la biblioteca circolare con la cupola, in Radcliffe Square a Oxford',
     immagine: `${IMG}/giorno-05-oxford.webp`,
@@ -1201,7 +1201,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['roman-baths-bath'],
     tripSlugs: ['londra-cotswolds'],
     imageAlt: 'La terrazza delle terme romane di Bath con le statue degli imperatori, e dietro la torre dell\'abbazia',
     immagine: `${IMG}/giorno-08-bath.webp`,
@@ -1513,7 +1513,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['partita-premier-league', 'tour-stadi-old-trafford-anfield'],
     tripSlugs: ['manchester-liverpool-premier-league'],
     imageAlt: 'Murales colorati e persone sedute fuori da un locale nel Northern Quarter di Manchester',
     immagine: '/images/viaggi/manchester-liverpool-premier-league/giorno-01-northern-quarter.jpg',
@@ -1831,7 +1831,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['beatles-liverpool'],
     tripSlugs: ['manchester-liverpool-premier-league'],
     imageAlt: 'I magazzini di mattoni rossi del Royal Albert Dock di Liverpool, riflessi nel bacino',
     immagine: '/images/viaggi/manchester-liverpool-premier-league/giorno-03-albert-dock.jpg',
@@ -2083,7 +2083,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['mam-tor-castleton'],
     tripSlugs: ['manchester-liverpool-premier-league'],
     imageAlt: 'Il crinale di Mam Tor nel Peak District, con il sentiero lastricato e le valli verdi ai lati',
     immagine: '/images/viaggi/manchester-liverpool-premier-league/giorno-05-mam-tor.jpg',
@@ -2363,7 +2363,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['catbells-derwentwater'],
     tripSlugs: ['manchester-liverpool-premier-league'],
     imageAlt: 'Il lago di Windermere con le barche ormeggiate e le colline del Lake District',
     immagine: '/images/viaggi/manchester-liverpool-premier-league/giorno-06-windermere.jpg',
@@ -2647,7 +2647,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['royal-pavilion-brighton'],
     tripSlugs: ['brighton-seven-sisters'],
     imageAlt: 'La India Gate e le cupole del Royal Pavilion di Brighton',
     immagine: '/images/viaggi/brighton-seven-sisters/giorno-02-royal-pavilion.jpg',
@@ -2872,7 +2872,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['seven-sisters-cuckmere-birling-gap'],
     tripSlugs: ['brighton-seven-sisters'],
     imageAlt: 'Le scogliere bianche delle Seven Sisters viste dalla spiaggia di ciottoli di Cuckmere Haven',
     immagine: '/images/viaggi/brighton-seven-sisters/giorno-03-seven-sisters.jpg',
@@ -3141,7 +3141,7 @@ export const destinazioniInghilterra: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['richmond-park-cervi'],
     tripSlugs: ['brighton-seven-sisters'],
     imageAlt: 'Un cervo rosso tra l\'erba alta di Richmond Park, a sud-ovest di Londra',
     immagine: '/images/viaggi/brighton-seven-sisters/giorno-01-richmond-park.jpg',

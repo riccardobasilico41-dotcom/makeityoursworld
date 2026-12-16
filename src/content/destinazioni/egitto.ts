@@ -361,7 +361,7 @@ export const destinazioniEgitto: Destinazione[] = [
         risposta: "Spalle e ginocchia coperte per tutti, foulard per le donne, scarpe da togliere all'ingresso. Si evita il venerdì a mezzogiorno e gli orari di preghiera.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['grand-egyptian-museum'],
     tripSlugs: ['egitto-mare-luxor-cairo', 'egitto-completo'],
     imageAlt: 'La moschea-madrasa del sultano Hassan e la moschea di al-Rifa\'i con i loro minareti, nel Cairo islamico',
     immagine: '/images/viaggi/egitto-mare-luxor-cairo/giorno-04-cairo.jpg',
@@ -696,7 +696,7 @@ export const destinazioniEgitto: Destinazione[] = [
         "risposta": "Sì: l'ingresso è a fascia oraria e si compra online. Il biglietto copre anche le sale di Tutankhamon e il museo delle barche di Cheope."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['piramidi-giza-all-apertura'],
     tripSlugs: ['egitto-mare-luxor-cairo', 'egitto-completo'],
     imageAlt: 'Le piramidi di Giza che si stagliano sul deserto in una giornata limpida',
     immagine: '/images/viaggi/egitto-mare-luxor-cairo/giorno-02-piramidi.jpg',
@@ -1043,7 +1043,7 @@ export const destinazioniEgitto: Destinazione[] = [
         "risposta": "Da maggio a settembre si superano spesso i 40 °C: si visita dall'alba alle 11 e si torna fuori la sera. Da ottobre ad aprile si gira tutto il giorno."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['mongolfiera-luxor', 'valle-dei-re'],
     tripSlugs: ['egitto-mare-luxor-cairo', 'egitto-completo'],
     imageAlt: 'Le colonne papiriformi della grande sala ipostila del tempio di Karnak, viste dal basso',
     immagine: '/images/viaggi/egitto-completo/giorno-14-luxor.jpg',
@@ -1362,7 +1362,7 @@ export const destinazioniEgitto: Destinazione[] = [
         "risposta": "Da maggio a settembre Assuan è tra i posti più caldi del Paese, spesso sopra i 40 °C: si visita all'alba e si esce di nuovo la sera. Il periodo migliore va da novembre a marzo."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['feluca-assuan-tramonto', 'abu-simbel-all-alba', 'dahabiya-sul-nilo'],
     tripSlugs: ['egitto-completo'],
     imageAlt: 'I templi di Abu Simbel con le statue colossali di Ramses II scolpite nella roccia',
     immagine: '/images/viaggi/egitto-completo/giorno-11-assuan-abu-simbel.jpg',
@@ -1597,7 +1597,7 @@ export const destinazioniEgitto: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['grande-mare-di-sabbia-siwa'],
     tripSlugs: ['egitto-completo'],
     imageAlt: 'Palme da dattero riflesse in una sorgente dell\'oasi di Siwa',
     immagine: '/images/viaggi/egitto-completo/giorno-07-siwa.jpg',
@@ -1886,7 +1886,7 @@ export const destinazioniEgitto: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['snorkeling-abu-dabbab', 'dolphin-house-samadai', 'wadi-el-gemal-sharm-el-luli', 'immersione-elphinstone'],
     tripSlugs: ['egitto-mare-luxor-cairo', 'egitto-completo'],
     imageAlt: 'Coralli a tavola e acqua turchese su una barriera corallina del Mar Rosso',
     immagine: '/images/viaggi/egitto-mare-luxor-cairo/giorno-09-mar-rosso.jpg',

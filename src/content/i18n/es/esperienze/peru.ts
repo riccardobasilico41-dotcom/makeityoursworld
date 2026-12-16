@@ -98,4 +98,128 @@ export const esperienzePeru: Esperienza[] = [
     imageAlt: "Una barca de remos en el lago Titicaca con la isla de Amantaní al fondo, Perú",
     immagine: '/images/peru/homestay-amantani.jpg',
   },
+  {
+    slug: 'machu-picchu-alba',
+    paeseSlug: 'peru',
+    destinazioneSlug: 'machu-picchu',
+    nome: 'Machu Picchu en el primer turno',
+    localita: 'Machu Picchu, desde Aguas Calientes',
+    cosE:
+      'La entrada a la ciudadela con el primer turno de la mañana, subiendo desde Aguas Calientes en el primer bus o a pie por la escalinata del bosque. El circuito asignado con el boleto es de sentido único: los puntos altos para las fotos están al principio.',
+    percheFarla:
+      'Durante unos cuarenta minutos el sitio está casi en silencio, antes de que lleguen los grupos del tren. Es el consejo que se repite en casi todas las guías, y la luz de la mañana sobre las terrazas es la más suave.',
+    durata: '2-3 horas de visita, más la subida',
+    periodo:
+      'todo el año; de junio a agosto los boletos del primer turno se agotan semanas o meses antes. En temporada de lluvias el amanecer suele estar en la niebla, que se levanta durante la mañana',
+    costo:
+      'entrada unos 163 soles para extranjeros adultos (circuito básico, 2026); bus unos 24 dólares ida y vuelta, con nueva gestión desde 2025 y precio a comprobar allí',
+    comePrenotare:
+      'Solo en tuboleto.cultura.pe, el portal del Ministerio de Cultura: los demás sitios son revendedores con recargo. Los boletos del bus se compran en el pueblo la noche antes.',
+    cosaPortare: 'Pasaporte (se controla con el boleto), una capa de abrigo para la espera al amanecer, impermeable ligero. Sin trípodes, drones ni bolsos grandes.',
+    perChiEAdatta: 'Cualquiera; la subida a pie desde Aguas Calientes lleva hora y media o dos horas por escalones empinados.',
+    miaEsperienza:
+      'El momento que me llevo de Perú es Machu Picchu al amanecer. Entrar entre los primeros, con la ciudadela todavía casi vacía, compensa el despertador a oscuras.',
+    giudizio: 'imperdibile',
+    alternative: [
+      'Boleto combinado con el Huayna Picchu o la Montaña Machu Picchu',
+      'Llegada a pie por el Camino Inca, entrando por la Puerta del Sol',
+    ],
+    tripSlugs: ['peru-due-settimane', 'peru-itinerario'],
+    imageAlt: 'Las terrazas de Machu Picchu con la primera luz de la mañana y el Huayna Picchu al fondo',
+  },
+  {
+    slug: 'monastero-santa-catalina',
+    paeseSlug: 'peru',
+    destinazioneSlug: 'arequipa-colca',
+    nome: 'El Monasterio de Santa Catalina',
+    localita: 'Centro histórico de Arequipa',
+    cosE:
+      'Una pequeña ciudad amurallada en el centro de Arequipa, fundada en 1579 y cerrada al mundo durante casi cuatro siglos: callejuelas pintadas de azul y naranja, patios, celdas, cocinas con hollín en las paredes. Una parte sigue habitada por las monjas.',
+    percheFarla:
+      'Es la visita de Arequipa que guías y viajeros citan primero. Con un guía del monasterio se entiende cómo vivían las monjas de clausura, muchas de familias ricas que llegaban con servidumbre.',
+    durata: 'al menos 2 horas',
+    periodo: 'todo el año, abierto a diario desde las 9, con horario nocturno algunos días; cerrado el 25 de diciembre. A la apertura los patios están vacíos',
+    costo: '50 soles para extranjeros adultos (2026); guía opcional, pagado aparte',
+    comePrenotare: 'Boleto en la entrada; el guía se contrata en la taquilla.',
+    cosaPortare: 'Sombrero y protector solar: en Arequipa el sol pega fuerte incluso en invierno.',
+    perChiEAdatta: 'Cualquiera; es también la visita adecuada para el primer día en Arequipa, sin esfuerzos en altura.',
+    miaEsperienza: 'No me esperaba que fuera tan grande, y es el lugar de Arequipa que más se me quedó grabado.',
+    giudizio: 'la-rifarei',
+    alternative: ['Museo Santuarios Andinos con la momia Juanita, que se visita solo con el guía del museo'],
+    tripSlugs: ['peru-due-settimane', 'peru-itinerario'],
+    imageAlt: 'Una callejuela del Monasterio de Santa Catalina en Arequipa con muros azules y macetas de geranios',
+  },
+  {
+    slug: 'cruz-del-condor-colca',
+    paeseSlug: 'peru',
+    destinazioneSlug: 'arequipa-colca',
+    nome: 'El Cañón del Colca y la Cruz del Cóndor',
+    localita: 'Cañón del Colca, desde Chivay o Cabanaconde',
+    cosE:
+      'Dos días desde Arequipa: el paso de Patapampa a más de 4.800 metros, las termas de La Calera en Chivay, la noche en el cañón y al amanecer la Cruz del Cóndor, el mirador donde los cóndores andinos se elevan con las corrientes térmicas de la mañana. A la vuelta, los pueblos de Maca y Yanque con sus iglesias coloniales.',
+    percheFarla:
+      'El Colca está entre los cañones más profundos del mundo y aparece en casi todos los itinerarios del sur del Perú. Dormir en el cañón en lugar de hacerlo en el día lo cambia todo: se llega a la Cruz del Cóndor a la hora buena, sin diez horas seguidas de bus.',
+    durata: '2 días, 1 noche',
+    periodo: 'todo el año; los cóndores están más activos entre las 8 y las 10, sin garantía. De junio a septiembre el cielo está más despejado',
+    costo: 'Boleto Turístico del Colca unos 70 soles para extranjeros, en efectivo, controlado en la carretera; termas de La Calera aparte',
+    comePrenotare: 'Tour de dos días con transporte y noche, a contratar en Arequipa la noche antes comparando varias agencias; si no, el bus de línea hasta Chivay.',
+    cosaPortare: 'Capas de abrigo para el amanecer en el borde del cañón, protector solar, efectivo, agua; mate o caramelos de coca para el paso.',
+    perChiEAdatta: 'Quien ya haya pasado un par de días en Arequipa: el paso supera los 4.800 metros.',
+    miaEsperienza:
+      'Los cóndores no están garantizados y el mirador está lleno de gente. Pero cuando pasa, verlos planear a pocos metros impresiona, y compensa de todos modos el madrugón.',
+    giudizio: 'la-rifarei',
+    alternative: [
+      'Trek de dos días desde Cabanaconde al oasis de Sangalle, con una subida de unos 1.100 metros',
+      'Tour de un día desde Arequipa, más barato pero con salida a las 3 de la mañana',
+    ],
+    tripSlugs: ['peru-due-settimane', 'peru-itinerario'],
+    imageAlt: 'Un cóndor andino planea sobre el Cañón del Colca desde el mirador de la Cruz del Cóndor',
+  },
+  {
+    slug: 'rainbow-mountain-vinicunca',
+    paeseSlug: 'peru',
+    destinazioneSlug: 'cusco',
+    nome: 'Montaña de Siete Colores (Vinicunca)',
+    localita: 'Vinicunca, a unas tres horas por carretera al sureste de Cusco',
+    cosE:
+      'Las colinas rayadas de minerales rojos, amarillos y verdes por encima de los 5.000 metros, con un tour de un día desde Cusco: salida de noche, desayuno en el camino y luego hora y media o dos horas de subida a pie hasta el mirador, con caballos disponibles en buena parte del recorrido.',
+    percheFarla:
+      'Es la excursión desde Cusco que más venden plataformas y agencias. Las franjas de color son reales, pero el tema de verdad es la altura: llegar aclimatado marca la diferencia entre un día duro y un día perdido.',
+    durata: 'día completo, con salida entre las 3:30 y las 5 y regreso por la tarde',
+    periodo: 'todo el año; de mayo a septiembre el cielo está más despejado, en temporada de lluvias la nieve puede tapar los colores',
+    costo: 'entrada de la comunidad unos 25 soles, en efectivo, normalmente fuera del precio del tour; Red Valley y caballos aparte',
+    comePrenotare: 'Con una agencia de Cusco el día antes, comparando precios y opiniones. Conviene hacerla después de unos días en altura.',
+    cosaPortare: 'Capas de abrigo, guantes, protector solar, agua, efectivo en billetes pequeños.',
+    perChiEAdatta: 'Quien ya esté aclimatado y no tenga problemas de corazón o de respiración: el último tramo está por encima de los 5.000 metros.',
+    miaEsperienza: 'Hice la Montaña de Siete Colores y la laguna Humantay, y añadí otra montaña de colores, creo que Palcoyo.',
+    giudizio: 'da-verificare',
+    alternative: [
+      'Palccoyo, otra montaña de colores con una subida más corta y menos gente',
+      'Laguna Humantay, a 4.200 metros, más tranquila',
+    ],
+    tripSlugs: ['peru-due-settimane', 'peru-itinerario'],
+    imageAlt: 'Las franjas rojas, amarillas y verdes de la Montaña de Siete Colores de Vinicunca bajo un cielo despejado',
+  },
+  {
+    slug: 'laguna-humantay',
+    paeseSlug: 'peru',
+    destinazioneSlug: 'cusco',
+    nome: 'La laguna Humantay',
+    localita: 'Soraypampa, sobre Mollepata, a unas tres horas de Cusco',
+    cosE:
+      'Un lago glaciar turquesa a 4.200 metros, al pie del nevado Humantay y del Salkantay. Desde el estacionamiento de Soraypampa se sube a pie entre una hora y hora y media por un sendero empinado, y luego se pasa un rato en la orilla antes de bajar.',
+    percheFarla:
+      'Las agencias de Cusco la ofrecen como alternativa más tranquila a la Montaña de Siete Colores: algo menos de altura y un color del agua que cambia con la luz.',
+    durata: 'día completo desde Cusco',
+    periodo: 'todo el año; de mayo a septiembre el cielo está más despejado. En julio de 2026 la prensa peruana señaló riesgo de avalanchas en la zona de Soraypampa: conviene preguntar a la agencia',
+    costo: 'entrada de la comunidad en efectivo, no incluida en el tour; las cifras de los operadores van de 20 a 30 soles',
+    comePrenotare: 'Con una agencia de Cusco el día antes. Es también la primera etapa del trek del Salkantay.',
+    cosaPortare: 'Capas de abrigo, protector solar, agua, efectivo.',
+    perChiEAdatta: 'Quien tenga ya un par de días de aclimatación: la subida es corta pero empinada.',
+    miaEsperienza: 'Hice la laguna Humantay y la Montaña de Siete Colores, junto con un par de lagunas cuyo nombre no recuerdo.',
+    giudizio: 'da-verificare',
+    alternative: ['Trek del Salkantay hasta Machu Picchu, que pasa por la laguna el primer día'],
+    tripSlugs: ['peru-due-settimane', 'peru-itinerario'],
+    imageAlt: 'El agua turquesa de la laguna Humantay bajo el glaciar, con viajeros en la orilla',
+  },
 ]

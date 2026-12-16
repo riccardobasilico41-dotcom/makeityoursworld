@@ -330,7 +330,7 @@ export const destinazioniPeru: Destinazione[] = [
         risposta: "Da maggio a settembre, la stagione secca, con giornate limpide e notti fredde. Intorno al 24 giugno, per l'Inti Raymi, la città è piena e gli alloggi vanno prenotati molto prima.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['rainbow-mountain-vinicunca', 'laguna-humantay'],
     tripSlugs: ['peru-itinerario', 'peru-due-settimane'],
     imageAlt: 'Una venditrice con il cappello solleva un vassoio di pannocchie davanti alla cattedrale di Cusco, in Plaza de Armas',
     immagine: '/images/peru/cusco-plaza-de-armas-venditrice-riccardo.jpg',
@@ -961,7 +961,7 @@ export const destinazioniPeru: Destinazione[] = [
         "risposta": "Sì, in 1 ora e 30-2 ore su una scalinata ripida nel bosco. Molti salgono con il primo bus navetta e scendono a piedi."
       }
     ],
-    esperienzeSlugs: ['huayna-picchu', 'cammino-inca'],
+    esperienzeSlugs: ['huayna-picchu', 'cammino-inca', 'machu-picchu-alba'],
     tripSlugs: ['peru-itinerario', 'peru-due-settimane'],
     imageAlt: 'Un lama solitario pascola sui terrazzamenti inca di Machu Picchu avvolti nella nebbia del mattino',
     immagine: '/images/peru/machu-picchu-lama-terrazze-riccardo.jpg',
@@ -2556,7 +2556,7 @@ export const destinazioniPeru: Destinazione[] = [
         "risposta": "Il sentiero da Cabanaconde è segnato e molti lo fanno da soli in stagione secca. La risalita è di circa 1.100 metri: si parte al buio con molta acqua."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['monastero-santa-catalina', 'cruz-del-condor-colca'],
     tripSlugs: ['peru-itinerario', 'peru-due-settimane'],
     imageAlt: 'La facciata illuminata della cattedrale di Arequipa di notte, con il campanile dorato sul cielo nero',
     immagine: '/images/peru/arequipa-cattedrale-notte-riccardo.jpg',

@@ -235,7 +235,7 @@ Por el camino se pasa delante de los **Colosos de Memnón**, las dos estatuas se
 
 **En la práctica**
 - Valle de los Reyes 750 EGP, Tutankamón unos 700, Seti I unos 2.000
-- Nefertari: entrada aparte y visita breve, pero en 2026 la tumba está a menudo cerrada; Valle de las Reinas 220 EGP
+- Nefertari: entrada aparte y visita breve, pero la tumba figura cerrada desde marzo de 2024, sin fecha de reapertura: pregunta allí antes de contar con ella; Valle de las Reinas 220 EGP
 - Coche con conductor para la orilla oeste: 25-40 $
 
 ### Día 16 — Globo, Medinet Habu y Deir el-Medina

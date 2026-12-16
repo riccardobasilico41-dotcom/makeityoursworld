@@ -271,7 +271,7 @@ export const destinazioniFilippine: Destinazione[] = [
         "risposta": "Da gennaio ad aprile il mare è più calmo. Tra luglio e ottobre molte uscite vengono annullate: chi va in quei mesi tiene almeno un giorno di margine."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['el-nido-tour-a-lagune'],
     tripSlugs: ['filippine-itinerario'],
     imageAlt: 'Falesie calcaree e acqua turchese nell\'arcipelago di Bacuit, El Nido',
     immagine: '/images/viaggi/filippine-itinerario/giorno-03-el-nido.jpg',
@@ -526,7 +526,7 @@ export const destinazioniFilippine: Destinazione[] = [
         "risposta": "A Coron town, vicino al porto da cui partono i tour e ai centri diving. I resort sulle isole sono più tranquilli ma più cari e lontani da tutto."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['coron-kayangan-twin-lagoon'],
     tripSlugs: ['filippine-itinerario'],
     imageAlt: 'Le scogliere calcaree dell\'isola di Coron che scendono nell\'acqua turchese',
     immagine: '/images/viaggi/filippine-itinerario/giorno-06-coron.jpg',
@@ -776,7 +776,7 @@ export const destinazioniFilippine: Destinazione[] = [
         "risposta": "Due giorni per sardine, Pescador e Kawasan; tre per aggiungere le immersioni o Osmeña Peak all'alba."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['sardine-moalboal', 'canyoning-kawasan'],
     tripSlugs: ['filippine-itinerario'],
     imageAlt: 'L\'isolotto di Pescador davanti a Moalboal, circondato dal reef',
     immagine: '/images/viaggi/filippine-itinerario/giorno-08-cebu-moalboal.jpg',
@@ -1028,7 +1028,7 @@ export const destinazioniFilippine: Destinazione[] = [
         "risposta": "A Panglao, ad Alona o nelle baie di Dumaluan e Doljo, per spiagge e barche. Tagbilaran serve solo per una notte vicino al porto."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['bohol-chocolate-hills-tarsi'],
     tripSlugs: ['filippine-itinerario'],
     imageAlt: 'Le Chocolate Hills di Bohol, colline coniche coperte d\'erba',
     immagine: '/images/viaggi/filippine-itinerario/giorno-11-bohol.jpg',
@@ -1273,7 +1273,7 @@ export const destinazioniFilippine: Destinazione[] = [
         "risposta": "Da aprile ad agosto il mare è più calmo. Le piogge più forti cadono da novembre a gennaio."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['siargao-isole-sugba'],
     tripSlugs: ['filippine-itinerario'],
     imageAlt: 'La passerella e la torre di legno sul reef di Cloud 9, lo spot di surf di Siargao',
     immagine: '/images/viaggi/filippine-itinerario/giorno-17-siargao.jpg',

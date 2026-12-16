@@ -970,7 +970,7 @@ export const destinazioniMaldive: Destinazione[] = [
         "risposta": "Squalo balena 60-120 $ a persona, mante e sandbank 70-130 $, sandbank con picnic 40-80 $. Si prenotano con la propria struttura: chiedere cosa è compreso."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['squalo-balena-ari-sud', 'mante-maldive', 'pesca-tramonto-dhoni', 'house-reef-resort'],
     tripSlugs: ['maldive-guida'],
     imageAlt: 'La spiaggia bianca di Dhigurah che scende nella laguna turchese di Ari Sud',
     immagine: '/images/maldive/dhigurah-spiaggia-riccardo.jpg',
@@ -1375,7 +1375,7 @@ export const destinazioniMaldive: Destinazione[] = [
         "risposta": "Almeno 24 ore. Va calcolato nel programma, perché da qui si riparte sempre in aereo."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['squali-tigre-fuvahmulah'],
     tripSlugs: ['maldive-guida'],
     imageAlt: 'Uno squalo tigre che nuota sul fondale sabbioso',
     immagine: '/images/maldive/squalo-tigre.jpg',

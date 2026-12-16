@@ -337,7 +337,7 @@ export const destinazioniTurchia: Destinazione[] = [
         risposta: "Con l'Istanbulkart ricaricabile, valida su tram T1, metro, funicolari, autobus e traghetti. Il tram T1 collega Sultanahmet, il Gran Bazar, Eminönü, Karaköy e Kabataş.",
       },
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['traghetto-bosforo-anadolu-kavagi'],
     tripSlugs: ['turchia-itinerario'],
     imageAlt: 'Santa Sofia vista da nord-ovest, con la grande cupola e i quattro minareti',
     immagine: '/images/viaggi/turchia-itinerario/giorno-02-istanbul.jpg',
@@ -648,7 +648,7 @@ export const destinazioniTurchia: Destinazione[] = [
         "risposta": "Con Göreme (20 €), Chiesa Oscura (6 €), Zelve-Paşabağ (12 €) e una città sotterranea (13 €) si arriva a 51 €; il pass, intorno ai 65 € per tre giorni, conviene solo se si aggiungono altri siti."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['mongolfiera-cappadocia'],
     tripSlugs: ['turchia-itinerario'],
     imageAlt: 'Mongolfiere sopra le valli di tufo del parco nazionale di Göreme, in Cappadocia',
     immagine: '/images/viaggi/turchia-itinerario/giorno-06-cappadocia.jpg',
@@ -894,7 +894,7 @@ export const destinazioniTurchia: Destinazione[] = [
         "risposta": "Il Museum Pass The Mediterranean, 90 € per 7 giorni, copre i siti statali delle province di Antalya, Mersin, Adana e Denizli, quindi anche Pamukkale e Laodicea. Conviene a chi prosegue verso la costa licia e Antalya."
       }
     ],
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['pamukkale-terrazze-e-piscina-antica'],
     tripSlugs: ['turchia-itinerario'],
     imageAlt: 'Le vasche di travertino bianco di Pamukkale piene d\'acqua azzurra',
     immagine: '/images/viaggi/turchia-itinerario/giorno-08-pamukkale.jpg',
@@ -1490,7 +1490,7 @@ export const destinazioniTurchia: Destinazione[] = [
       }
     ],
     // GUIDA-END
-    esperienzeSlugs: [],
+    esperienzeSlugs: ['parapendio-oludeniz', 'kekova-in-barca-o-kayak'],
     tripSlugs: ['turchia-itinerario'],
     imageAlt: 'Panorama di Kaş con il porto, le case bianche e il mare della costa licia',
     immagine: '/images/viaggi/turchia-itinerario/giorno-13-costa-licia.jpg',

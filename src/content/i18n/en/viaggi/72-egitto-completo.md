@@ -235,7 +235,7 @@ On the way you pass the **Colossi of Memnon**, the two seated statues of Amenhot
 
 **In practice**
 - Valley of the Kings 750 EGP, Tutankhamun about 700, Seti I about 2,000
-- Nefertari: separate ticket and short visit, but in 2026 the tomb is often closed; Valley of the Queens 220 EGP
+- Nefertari: separate ticket and short visit, but the tomb has been reported closed since March 2024, with no reopening date: ask locally before counting on it; Valley of the Queens 220 EGP
 - Car with driver for the west bank: $25-40
 
 ### Day 16 — Hot-air balloon, Medinet Habu and Deir el-Medina

@@ -91,7 +91,7 @@ La llegada al valle pasa por **Tunnel View**, el mirador con El Capitan a la izq
 **En la práctica:** San Francisco-Yosemite Valley 3,5-4 horas, tráfico denso al salir de la bahía los viernes · pase anual para no residentes 250 $, que cubre entradas y suplementos · compra en el supermercado antes de entrar: dentro del parque todo cuesta mucho más · en las entradas de Yosemite solo se paga con tarjeta.
 
 ### Día 5 — Yosemite Valley: el Mist Trail y las cascadas
-Salimos temprano, antes de las 8, para encontrar aparcamiento. El **Mist Trail** sube junto al río Merced hasta la **cascada Vernal** y, para quien tenga piernas, hasta la **cascada Nevada**: entre mayo y junio el sendero pasa justo bajo la nube de agua, y hacen falta chaqueta impermeable y calzado que agarre en la roca mojada. Son unos 5 km ida y vuelta hasta la Vernal, 11 hasta la Nevada, con 600 metros de desnivel.
+Salimos temprano, antes de las 8, para encontrar aparcamiento. El **Mist Trail** sube junto al río Merced hasta la **cascada Vernal** y, para quien tenga piernas, hasta la **cascada Nevada**: entre mayo y junio el sendero pasa justo bajo la nube de agua, y hacen falta chaqueta impermeable y calzado que agarre en la roca mojada. Según el National Park Service son unos 3,9 km ida y vuelta y 300 metros de desnivel hasta lo alto de la Vernal, 8,7 km y 610 metros hasta la Nevada.
 
 Por la tarde recorrimos a pie o en bicicleta las praderas del valle, con las **Yosemite Falls** y El Capitan, donde con prismáticos se ven los escaladores en las paredes. Al atardecer volvimos a Tunnel View o al **Valley View**.
 
