@@ -1,10 +1,10 @@
 'use client'
 
-import { forwardRef, useState } from 'react'
+import { forwardRef, useEffect, useState } from 'react'
 import Link from '@/components/ui/Link'
 import { linkDestinazione } from '@/lib/link-destinazione'
 import Image from 'next/image'
-import { Route, BedDouble, Coins, Gauge, ArrowUpRight, ClipboardList } from 'lucide-react'
+import { Route, BedDouble, Coins, Gauge, ArrowUpRight, ClipboardList, ChevronDown } from 'lucide-react'
 import { Prose } from '@/components/Prose'
 import { Reveal } from '@/components/Reveal'
 import { FieldDossier } from './FieldDossier'
@@ -37,6 +37,8 @@ const T = {
     scopri: 'Scopri la destinazione',
     inPratica: 'In pratica',
     ingrandisci: (d: string) => `Ingrandisci la foto: ${d}`,
+    leggi: 'Leggi il giorno',
+    apriTutti: 'Apri tutti i giorni',
   },
   en: {
     ritmo: { leggero: 'Easy pace', medio: 'Moderate pace', intenso: 'Intense pace' },
@@ -46,6 +48,8 @@ const T = {
     scopri: 'Discover the destination',
     inPratica: 'In practice',
     ingrandisci: (d: string) => `Enlarge the photo: ${d}`,
+    leggi: 'Read the day',
+    apriTutti: 'Open all days',
   },
   es: {
     ritmo: { leggero: 'Ritmo suave', medio: 'Ritmo medio', intenso: 'Ritmo intenso' },
@@ -55,6 +59,8 @@ const T = {
     scopri: 'Descubre el destino',
     inPratica: 'En la práctica',
     ingrandisci: (d: string) => `Ampliar la foto: ${d}`,
+    leggi: 'Leer el día',
+    apriTutti: 'Abrir todos los días',
   },
 } satisfies Record<Lingua, { ritmo: Record<IntensitaGiorno, string>; ingrandisci: (d: string) => string } & Record<string, unknown>>
 
@@ -103,10 +109,46 @@ export const DayTimelineSignature = forwardRef<
     }]
   })
   const [aperta, setAperta] = useState<number | null>(null)
+
+  // Fisarmonica: i primi due giorni aperti, gli altri chiusi su titolo, tratta e una riga di racconto.
+  // Il testo resta nella pagina (hidden="until-found": Google lo legge, «Trova» del browser lo apre);
+  // un link a un giorno (indice, barra, #giorno-n nell'indirizzo) lo apre da solo.
+  const [aperti, setAperti] = useState<Set<number>>(() => new Set([0, 1]))
+  const [tutti, setTutti] = useState(false)
+  const apri = (i: number) => setAperti((s) => (s.has(i) ? s : new Set(s).add(i)))
+  useEffect(() => {
+    const daIndirizzo = () => {
+      const i = giorni.findIndex((_, k) => `#${idGiorno(k)}` === window.location.hash)
+      if (i >= 0) apri(i)
+    }
+    daIndirizzo()
+    // i link interni cambiano l'hash; anche un clic sullo stesso giorno due volte lo riapre
+    const clic = (e: MouseEvent) => {
+      const a = (e.target as HTMLElement | null)?.closest?.('a[href^="#"]')
+      const i = a ? giorni.findIndex((_, k) => a.getAttribute('href') === `#${idGiorno(k)}`) : -1
+      if (i >= 0) apri(i)
+    }
+    window.addEventListener('hashchange', daIndirizzo)
+    document.addEventListener('click', clic, true)
+    return () => {
+      window.removeEventListener('hashchange', daIndirizzo)
+      document.removeEventListener('click', clic, true)
+    }
+  }, [giorni])
+  const chiusi = giorni.length > 3 && !tutti
+
   return (
     <>
     <LightboxFoto foto={foto} indice={aperta} onCambia={setAperta} />
-    <ol ref={ref} className="space-y-16 sm:space-y-24">
+    {chiusi && (
+      <div className="-mt-4 mb-8 flex justify-end">
+        <button type="button" onClick={() => setTutti(true)} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-rosso underline decoration-2 underline-offset-[5px] hover:text-rosso-dark">
+          {t.apriTutti} ({giorni.length})
+          <ChevronDown size={16} aria-hidden />
+        </button>
+      </div>
+    )}
+    <ol ref={ref} className="space-y-12 sm:space-y-16">
       {giorni.map((giorno, i) => {
         const info = meta.find((m) => m.titoloGiorno === giorno.titolo)
         const hrefDestinazione = linkDestinazione(info?.destinazioneSlug, info?.paeseSlug, paeseSlug)
@@ -120,6 +162,15 @@ export const DayTimelineSignature = forwardRef<
         const hotelDelGiorno = hotelCitato(info?.pernottamento, hotel)
         const tour = !RIENTRO.test(titolo) ? giorno.corpo.match(TOUR_TIPICO)?.[0] : undefined
         const luogoTour = titolo.split(/[,:(—–]/)[0].trim()
+        const aperto = !chiusi || aperti.has(i)
+        const corpoId = `${idGiorno(i)}-corpo`
+        // una riga di anticipo: la prima frase del racconto, senza markdown
+        const anticipo = (racconto ?? '')
+          .replace(/[*_`#>]|\[([^\]]*)\]\([^)]*\)/g, '$1')
+          .replace(/\s+/g, ' ')
+          .trim()
+          .split(/(?<=[.!?])\s/)[0]
+          ?.slice(0, 180)
 
         return (
           // <li> figlio diretto di <ol> (HTML valido); l'animazione sta dentro, sul contenuto.
@@ -148,6 +199,46 @@ export const DayTimelineSignature = forwardRef<
                 </p>
                 <h3 className="mt-1.5 font-display text-2xl font-medium leading-tight text-ink sm:text-3xl">{titolo}</h3>
 
+                {!aperto && (
+                  <div className="mt-4 flex gap-4 border-l-2 border-rosso/60 pl-4">
+                    <div className="min-w-0 flex-1">
+                      {info?.tratta && (
+                        <p className="flex items-start gap-1.5 text-sm text-ink">
+                          <Route size={15} aria-hidden className="mt-0.5 shrink-0 text-stone/60" />
+                          <span className="min-w-0">{info.tratta}</span>
+                        </p>
+                      )}
+                      {anticipo && <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-stone">{anticipo}</p>}
+                      <button
+                        type="button"
+                        onClick={() => apri(i)}
+                        aria-expanded={false}
+                        aria-controls={corpoId}
+                        className="mt-3 inline-flex min-h-11 items-center gap-1.5 border-2 border-ink bg-white px-3 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-cream"
+                      >
+                        {t.leggi} {numero}
+                        <ChevronDown size={16} aria-hidden className="text-rosso" />
+                      </button>
+                    </div>
+                    {info?.immagine && (
+                      <div className="scheda-foto relative aspect-square w-20 shrink-0 self-start [&_img]:filter-none sm:w-28">
+                        <Image src={info.immagine} alt="" fill sizes="7rem" className="object-cover" />
+                      </div>
+                    )}
+                  </div>
+                )}
+
+                <div
+                  id={corpoId}
+                  // il testo chiuso resta nel documento: «Trova nella pagina» lo trova e lo apre
+                  hidden={(aperto ? undefined : 'until-found') as unknown as boolean}
+                  ref={(el) => {
+                    if (!el) return
+                    const trovato = () => apri(i)
+                    el.addEventListener('beforematch', trovato)
+                    return () => el.removeEventListener('beforematch', trovato)
+                  }}
+                >
                 {/* tratta, notte, costi: dove si è e dove si dorme, prima del racconto */}
                 {info && (info.tratta || info.pernottamento || info.costiNoti) && (
                   <dl className="mt-4 grid gap-3 border-y-2 border-ink/10 py-4 text-sm sm:grid-cols-3">
@@ -252,6 +343,7 @@ export const DayTimelineSignature = forwardRef<
                     className="mt-6 h-28"
                   />
                 )}
+                </div>
               </div>
             </Reveal>
           </li>
