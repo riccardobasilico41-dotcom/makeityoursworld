@@ -11,6 +11,7 @@ export const consiglioMessicoOCostaRica: Consiglio = {
   },
   viaggi: [
     'messico-beach-life',
+    'messico-island-hopping',
     'messico-yucatan-completo',
     'messico-dia-de-los-muertos',
     'messico-cdmx-baja-california',

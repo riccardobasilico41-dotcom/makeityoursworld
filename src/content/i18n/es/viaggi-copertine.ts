@@ -389,4 +389,8 @@ export const copertineViaggi: Record<string, CopertinaViaggio> = {
     immagine: '/images/viaggi/messico-yucatan-completo/copertina-uxmal-indovino-riccardo.webp',
     imageAlt: "La escalinata empinadísima de la Pirámide del Adivino en Uxmal, contra el cielo",
   },
+  'messico-island-hopping': {
+    immagine: '/images/messico/holbox-riva-riccardo.jpg',
+    imageAlt: "El agua transparente en la orilla blanca de Holbox, con las palmeras y las palapas en el horizonte",
+  },
 }

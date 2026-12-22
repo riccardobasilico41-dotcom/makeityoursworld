@@ -251,6 +251,8 @@ export type TappaMappa = {
    */
   lat?: number
   lng?: number
+  /** Tappa visitata solo in giornata, senza alloggi (es. un'isola protetta): resta sulla mappa ma non genera il link hotel in «Organizza il viaggio». */
+  soloGiornata?: boolean
 }
 
 export type VoceBudget = {

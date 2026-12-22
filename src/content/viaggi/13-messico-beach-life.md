@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (itinerario giorno per giorno completo grazie al diario personale, arricchito con le info pratiche del Travel Diary/Vade Mecum ufficiali; aneddoti di apertura/chiusura scritti come bozza da rileggere e personalizzare; alloggi di Mahahual, Tulum e Holbox confermati da Rick a dicembre 2026)
 **Periodo del viaggio:** più viaggi in Messico, d'estate e d'inverno
 **Durata:** 13 giorni, 12 notti (il Giorno 0 è una notte extra pre-tour a Cancún)
-**Compagni di viaggio:** con amici, van privato con autista, supporto di una DMC locale in loco
+**Compagni di viaggio:** con amici, in gruppo, su un pullmino con autista e il supporto di una DMC locale; in un altro viaggio ho rifatto lo Yucatán in auto a noleggio con amici
 **Categoria:** Nord America · Messico · Yucatán · Riviera Maya · mare · cenote
 
 ---
@@ -53,7 +53,7 @@ In giornata siamo arrivati a Valladolid, all'hotel Waye. La sera sono uscito in 
 ### Giorno 3 — Valladolid → Mérida
 Partenza presto verso **Chichén Itzá**. Sono entrato in mattinata, con circa due ore per la visita completa. Il sito è aperto tutti i giorni dalle 8:00 alle 16:00, con ultimo ingresso alle 15:00 (orario INAH 2026); l'ingresso si paga con carta/Revolut alla cassa, e all'ufficio dietro l'ingresso c'è un timbro gratuito per il passaporto.
 
-Sosta a **Izamal** per la piramide e il convento, con una pausa all'OXXO vicino al convento per rifocillarmi. Nota pratica: Izamal è cara, meglio non perdere troppo tempo (né soldi) tra i souvenir, tanto il pranzo vero arriva più avanti.
+Sosta a **Izamal** per la piramide e il convento, con una pausa all'OXXO vicino al convento per rifocillarmi. Nota pratica: Izamal è cara, meglio non perdere troppo tempo (né soldi) tra i souvenir, tanto il pranzo vero arriva più avanti. Col senno di poi, Izamal si può anche saltare: quel tempo lo darei a Mérida, che è molto bella e ha tanto da fare intorno, tra cenote e rovine. Se si vuole una sosta a Valladolid, piuttosto valuterei la **distilleria di agave Mayapán** (visite guidate di circa mezz'ora con degustazione): fa un distillato d'agave che non può chiamarsi mezcal né tequila, perché lo Yucatán è fuori dalle zone di denominazione.
 
 Pranzo (tardi) al **cenote Ik Kil**, che chiude alle 17; anche qui si paga con carta/Revolut alla cassa. Siamo arrivati a Mérida prima di cena, all'hotel Ontico, e abbiamo cenato alla **Mezcalería**, un locale molto grande dove non serve prenotare. A Mérida ho usato anche il servizio lavanderia dell'hotel: comodo, a metà viaggio.
 
@@ -98,16 +98,16 @@ In serata, il secondo **Temazcal** del viaggio, un'esperienza che definirei «sp
 ### Giorno 8 — Tulum: giornata chill
 A Tulum abbiamo dormito in una villa. Giornata rilassata a **Caleta Tankah** (ingresso 300 MXN a persona, niente carte). All'inizio il mare non era invitante e stavo quasi per andarmene dopo pochi minuti, ma non c'è rimborso, nemmeno appena entrati. Poi è uscito il sole e la giornata è cambiata del tutto: il cenote dentro la caleta è molto carino. *Nota pratica: pensarci bene prima di entrare, perché il rimborso non c'è in nessun caso.*
 
-In zona ho fatto anche un bagno in un **cenote vicino a Dos Ojos**, nel sistema di grotte allagate di Sac Actun. È tutt'altro stile rispetto ai cenote a cielo aperto dello Yucatán: qui si scende dentro una vera grotta, con stalattiti e acqua limpidissima.
+In zona ho fatto anche un bagno in un **cenote vicino a Dos Ojos**, nel sistema di grotte allagate di Sac Actun. È tutt'altro stile rispetto ai cenote a cielo aperto dello Yucatán: qui si scende dentro una vera grotta, con stalattiti e acqua limpidissima. I cenote sono di tre tipi, aperti, semiaperti e chiusi, e vale la pena provarli tutti e tre; i chiusi, per me, sono i più belli. Quelli tra Tulum e Puerto Aventuras, come Dos Ojos e gli altri del sistema Sac Actun, sono tutti bellissimi. A Puerto Aventuras c'è anche **Río Secreto**, molto bello (il tour base è sugli 89 dollari), ma i cenote di questa zona costano circa un terzo e sono molto simili.
 
 Serata top allo **Straw Hat**, con giochi «hot» che hanno movimentato la serata (e creato più di una coppietta di viaggio).
 
 **In pratica:** Caleta Tankah circa 300 pesos a persona, solo contanti e senza rimborso · i cenote del sistema Sac Actun, come Dos Ojos, hanno ingressi a parte, spesso solo in contanti · torcia e maschera utili nelle grotte · Tulum si gira in bici o in taxi, a prezzo fissato prima.
 
 ### Giorno 9 — Tulum e Playa del Carmen
-In mattinata abbiamo visitato il **sito archeologico di Tulum**, sulla scogliera a picco sul Caribe. Pranzo e pomeriggio a **Playa Paraíso**, una delle spiagge più belle di tutto il viaggio: mi sono fermato da **El Paraíso Hotel Tulum** (il secondo beach club sulla destra entrando in spiaggia, con lettini a pagamento). Conviene arrivare all'apertura delle 8, prima del caldo e dei gruppi in arrivo da Cancún: il sito è piccolo, si visita in un'ora o poco più, e dal belvedere sopra la spiaggia si vede El Castillo a picco sul mare. Si entra dal Parque del Jaguar, con un biglietto per il parco e uno per la zona archeologica, e un trenino elettrico porta all'ingresso. Playa Paraíso è a pochi minuti più a sud, lungo la strada della costa.
+In mattinata abbiamo visitato il **sito archeologico di Tulum**, sulla scogliera a picco sul Caribe. Pranzo e pomeriggio a **Playa Paraíso**, una delle spiagge più belle di tutto il viaggio: mi sono fermato da **El Paraíso Hotel Tulum** (il secondo beach club sulla destra entrando in spiaggia, con lettini a pagamento). Le rovine sono molto belle, ma tra parco e zona archeologica il conto sale, e anche l'accesso a Playa Paraíso passa dal Parque del Jaguar, a pagamento: con il bel tempo ne vale la pena. Molti beach club sono cari e così così, quindi conviene scegliere bene dove mangiare. Conviene arrivare all'apertura delle 8, prima del caldo e dei gruppi in arrivo da Cancún: il sito è piccolo, si visita in un'ora o poco più, e dal belvedere sopra la spiaggia si vede El Castillo a picco sul mare. Si entra dal Parque del Jaguar, con un biglietto per il parco e uno per la zona archeologica, e un trenino elettrico porta all'ingresso. Playa Paraíso è a pochi minuti più a sud, lungo la strada della costa.
 
-La sera eravamo a **Playa del Carmen**, al **Clandestino**, dove alle ragazze del gruppo hanno offerto più di un drink. Playa del Carmen è a circa 45 minuti da Tulum, e la sera la vita si concentra sulla **Quinta Avenida**, la via pedonale parallela al mare, e nelle strade laterali verso la spiaggia. *Meglio tenere d'occhio il bicchiere e prendere taxi autorizzati per rientrare.*
+La sera eravamo a **Playa del Carmen**, al **Clandestino**, dove alle ragazze del gruppo hanno offerto più di un drink. Playa del Carmen è a circa 45 minuti da Tulum, e la sera la vita si concentra sulla **Quinta Avenida**, la via pedonale parallela al mare, e nelle strade laterali verso la spiaggia. *Meglio tenere d'occhio il bicchiere e prendere taxi autorizzati per rientrare.* Detto questo, Playa del Carmen di giorno per me non vale una tappa: ci passerei solo.
 
 **In pratica:** zona archeologica di Tulum circa 165 pesos per gli stranieri più circa 100 per il Parque del Jaguar dal 2026, aperta dalle 8 alle 17 con ultimo ingresso alle 15.30 · portare contanti, alla cassa le carte non sono sempre accettate · lettini dei beach club a pagamento o con consumazione minima · Tulum-Playa del Carmen circa 45 minuti.
 
@@ -146,13 +146,17 @@ In serata, **Coco Bongo**: uno di quei locali da fare almeno una volta, e un mod
 - **Il cenote vicino a Dos Ojos** (sistema Sac Actun), per chi vuole provare anche lo stile «grotta» oltre ai cenote a cielo aperto.
 - **La bioluminescenza a Punta Mosquito**, Holbox: un fenomeno naturale che vale la serata, zanzare comprese.
 - **Lo squalo balena a Holbox**: il momento clou di tutto il viaggio, da non perdere per nessun motivo.
-- **Chicca poco turistica:** oltre al pig beach, per chi ha qualche giorno in più sulla Riviera Maya restano ottime aggiunte una sosta a **Cozumel** (raggiungibile in giornata da Playa del Carmen, seconda barriera corallina più grande al mondo) o ad **Akumal**, per lo snorkeling guidato con le tartarughe direttamente dalla spiaggia.
+- **Le isole in giornata:** meritano **Isla Contoy**, che sembra il set di un reality su un'isola deserta, e **Cozumel**, con uno snorkeling carino ma niente di esagerato, a parte **El Cielo** ed **El Cielito**, bellissimi se c'è bel tempo. **Isla Mujeres**, per me, si può lasciare. Le gite in barca, quando le ho fatte io, costavano sui 100-150 dollari a persona, e le vendono anche i grandi hotel di Cancún. Oggi per Isla Contoy si parte da circa 140-180 dollari, più la tassa del parco: ci vanno solo gli operatori autorizzati, con un tetto di 200 visitatori al giorno, quindi va prenotata per tempo.
+- **Akumal**, per lo snorkeling con le tartarughe direttamente dalla spiaggia: bello, anche se non è niente di eccezionale ed è affollato.
+- **Uxmal**: tra le rovine maya che ho visto, sono quelle che mi sono piaciute di più.
+- **Calakmul**, se avete voglia e tempo: merita, ma è una deviazione lunga, nella foresta al confine con il Guatemala. È nel viaggio *Yucatán completo*.
 - Se il viaggio cade tra fine ottobre e inizio novembre, conviene informarsi sulle cerimonie tradizionali dell'**Hanal Pixán** (la variante maya del Día de los Muertos), che alcune comunità dello Yucatán vivono con altari e cena tipica.
 
 ## Consigli pratici / errori da non ripetere
 - **Cambiare o prelevare contanti in abbondanza fin dal primo giorno**: si evitano continui stop lungo il tragitto nei giorni con più tappe.
 - **Comprare la SIM Telcel al 7-Eleven vicino al terminal ADO di Cancún**: comodo e a due passi dall'hostel.
-- **A Izamal non perdere tempo (né soldi) tra i souvenir**: la città è cara, e il vero pranzo arriva più avanti.
+- **A Izamal non perdere tempo (né soldi) tra i souvenir**: la città è cara, e il vero pranzo arriva più avanti. Si può anche saltare, per dare più tempo a Mérida.
+- **Cancún costa cara**, soprattutto in zona hotelera, e i beach club di Tulum spesso non valgono quello che costano.
 - **Puntualità fondamentale nei giorni con più tappe** (in particolare il Giorno 5 verso il Temazcal e il Giorno 6 verso Balam Ku): un ritardo su una tappa fa saltare la successiva.
 - **Il Temazcal è una sauna lunga e al buio**, oltre che un rito: chi soffre di claustrofobia dovrebbe saperlo prima di partecipare.
 - **A Caleta Tankah non c'è rimborso in nessun caso**, nemmeno dopo pochi minuti: conviene pensarci bene prima di pagare l'ingresso.
@@ -200,9 +204,9 @@ Hotel boutique in paese, in calle Hernán Cortés, con piscina all'aperto, bar e
 *Alternative sull'isola:* economiche: Villas Palmar Holbox, Tribu Hostel · fascia media: Villas HM Paraíso del Mar, Hotel Siesta Holbox · lux: Casa Las Tortugas
 
 ## Dove abbiamo mangiato
-- **Cancún:** bancarelle e street food a Parque las Palapas, cena da a la Parrilla; il Giorno 12, entrata e drink al Coco Bongo Beach Party
-- **Valladolid:** cena libera nel centro storico, raggiungibile a piedi dall'hotel
-- **Mérida:** cena alla Mezcalería (locale grande, non serve prenotare), aperitivo/drink alla Negrita
+- **Cancún:** bancarelle e street food a Parque las Palapas, cena alla **Parrilla**, accanto al Coco Bongo; il Giorno 12, entrata e drink al Coco Bongo Beach Party. Dagli altri miei viaggi: a Cancún i prezzi sono alti, soprattutto in zona hotelera. Il mio preferito è **Navíos**, in zona hotelera: si cena sul molo e spesso c'è un coccodrillo che ti fissa dall'acqua. Alla Parrilla il cibo è normale, ma il posto è molto messicano, con i mariachi (che non sono dello Yucatán ma del nord del Messico; ma sei in Messico). Per i tacos, **El Socio Naiz**, in centro: tra i più buoni che ho mangiato in Messico, bel posto e prezzi alti. Alla **Taquería Coapenitos**, sempre in centro, i tacos sono ancora più buoni e il posto è più spartano, magari per pranzo.
+- **Valladolid:** cena libera nel centro storico, raggiungibile a piedi dall'hotel. Si mangia yucateco, come a Mérida: **Ix Cat Ik** fa cucina maya tipica ma turistica (a me dopo un po' aveva stufato); da **Conato 1910**, nonostante il nome, si mangia bene.
+- **Mérida:** cena alla Mezcalería (locale grande, non serve prenotare, con musica dal vivo: perfetta per il dopocena), aperitivo/drink alla Negrita. Una cena in una casona con il cortile coloniale è d'obbligo. In ordine di preferenza: **Yerba Santa**, **Casa T'HŌ**, **Micaela Mar & Leña**, **MUGY**, il museo-ristorante della cucina yucateca.
 - **Campeche/Temazcal Yax Ha:** cena inclusa direttamente al Temazcal, prima di arrivare a Campeche
 - **Uxmal:** pranzo tipico (carne cotta sottoterra) al ristorante Po' Pol Chac
 - **Tulum:** Caleta Tankah durante il giorno, Straw Hat in serata
@@ -248,5 +252,7 @@ Tra il Temazcal, lo squalo balena e la bioluminescenza di Punta Mosquito, il pod
 **Note di redazione (revisione 22/10/2026):** già in prima persona: revisione minima (nota «da aggiungere all'itinerario» resa testo per il lettore).
 
 **Note di redazione (revisione 22/10/2026):** tolti dal testo pubblico i promemoria «da completare/da confermare» (nomi di hotel e locali): vanno nel Quaderno dei ricordi.
+
+**Note di redazione (22/12/2026):** aggiunti gli appunti di Rick sul Messico (ristoranti di Cancún, Valladolid e Mérida; cenote, isole, Tulum, Akumal, Río Secreto, Izamal, Uxmal, Calakmul, distilleria Mayapán). Rick ha fatto lo Yucatán sia in pullmino con un gruppo sia in auto a noleggio con amici. Su Tulum ha detto che scriverà a parte.
 
 **Note di redazione (revisione 3/12/2026):** risposte di Rick. È stato in Messico più volte, d'estate e d'inverno: tolta l'ipotesi di fine ottobre (Hanal Pixán), che non torna con lo squalo balena (metà maggio-metà settembre). Alloggi: eco cabañas a Mahahual (nome non ricordato), una villa a Tulum (senza nome), Naj Casa Holbox a Holbox. Squalo balena: operatore non ricordato, ne hanno visti un paio. Tartarughe a Mahahual: 5-6, vicino alla spiaggia.

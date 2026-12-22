@@ -1,0 +1,208 @@
+import type { TripMeta } from '@/lib/types'
+
+// Overlay di metadati strutturati per "Messico island hopping: Holbox, Isla
+// Contoy e Cozumel, con Chichén Itzá e Tulum". Il testo narrativo resta nel
+// markdown (src/content/viaggi/101-messico-island-hopping.md).
+// `titoloGiorno` deve combaciare esattamente con le intestazioni
+// "### Giorno N — ..." del markdown.
+//
+// Proposta combinata: Holbox, Tulum, i cenote e Chichén Itzá riprendono i
+// ricordi già pubblicati di "Messico Beach Life"; Isla Contoy e Cozumel solo con
+// i giudizi di Rick. Pernottamenti 'consigliato' (zone suggerite), tranne Holbox
+// e Tulum dove Rick ha dormito. Coordinate di Isla Contoy e di San Miguel de
+// Cozumel da Wikipedia (verificate il 22/12/2026). Immagini: solo foto già nel sito.
+
+export const messicoIslandHoppingMeta: TripMeta = {
+  tripSlug: 'messico-island-hopping',
+  paeseSlug: 'messico',
+  provenienza: 'combined',
+  mesiConsigliati: [3, 4, 5, 6, 7, 8],
+  ritmo:
+    'Rilassato: tre o quattro notti per base, giornate di mare alternate alle uscite in barca. Si sveglia presto solo per Isla Contoy, lo squalo balena e le rovine di Chichén Itzá e Tulum, all\'apertura delle 8.',
+  trasporti:
+    'Senza auto: bus ADO di prima classe tra Cancún, Chiquilá, Valladolid, Tulum e Playa del Carmen; traghetti per Holbox (da Chiquilá) e Cozumel (da Playa del Carmen); tour organizzati per Isla Contoy, lo squalo balena e lo snorkeling a Cozumel; colectivos e taxi a Tulum.',
+  stile: ['mare', 'isole', 'snorkeling', 'cenote', 'natura', 'maya', 'nord america'],
+  adattoA: [
+    'chi vuole soprattutto mare e isole, senza guidare',
+    'chi fa snorkeling e vuole vedere lo squalo balena nella sua stagione',
+    'chi vuole Chichén Itzá e Tulum senza un giro lungo nell\'entroterra',
+    'chi viaggia in coppia o in piccolo gruppo con uno zaino morbido',
+  ],
+  puntiForti: [
+    'Lo squalo balena e la bioluminescenza di Holbox, nella stagione giusta',
+    'Isla Contoy, con al massimo 200 visitatori al giorno',
+    'El Cielo ed El Cielito a Cozumel con il bel tempo',
+    'Chichén Itzá all\'apertura con il cenote Ik Kil, le rovine di Tulum con Playa Paraíso e un cenote in grotta della zona di Dos Ojos',
+  ],
+  criticita: [
+    'Squalo balena solo da metà maggio a metà settembre, quando fa molto caldo e da giugno è stagione degli uragani',
+    'Con il vento le uscite in barca per Isla Contoy e Cozumel possono saltare',
+    'Le uscite in barca sono la voce di spesa più pesante',
+    'A Holbox i bancomat sono pochissimi: servono i contanti',
+    'Molti beach club di Tulum sono cari e così così',
+  ],
+  budgetTotale: undefined,
+  viaggioInBreve: {
+    conChiSonoPartito: 'itinerario pensato per viaggiare in autonomia, senza auto, con traghetti, bus ADO e qualche tour',
+    treEsperienzePiuBelle:
+      'Lo squalo balena di Holbox, la bioluminescenza a Punta Mosquito, il cenote in grotta vicino a Dos Ojos',
+  },
+  tappeMappa: [
+    { nome: 'Cancún', destinazioneSlug: 'cancun' },
+    { nome: 'Isla Contoy', lat: 21.50639, lng: -86.79833, soloGiornata: true },
+    { nome: 'Holbox', destinazioneSlug: 'holbox' },
+    { nome: 'Valladolid e Chichén Itzá', destinazioneSlug: 'valladolid' },
+    { nome: 'Tulum e i cenote di Dos Ojos', destinazioneSlug: 'tulum' },
+    { nome: 'Playa del Carmen', destinazioneSlug: 'playa-del-carmen', soloGiornata: true },
+    { nome: 'Cozumel', lat: 20.51044, lng: -86.94925 },
+    { nome: 'Cancún', destinazioneSlug: 'cancun' },
+  ],
+  giorni: [
+    {
+      titoloGiorno: 'Giorno 1 — Arrivo a Cancún',
+      tratta: 'Aeroporto di Cancún → centro, bus ADO o taxi autorizzato',
+      pernottamento: 'Cancún, centro vicino al terminal ADO o zona hotelera',
+      statoPernottamento: 'consigliato',
+      intensita: 'leggero',
+      destinazioneSlug: 'cancun',
+      immagine: '/images/viaggi/messico-yucatan-completo/giorno-01-cancun.webp',
+      imageAlt: 'La spiaggia bianca e il mare turchese di Cancún visti dal drone',
+    },
+    {
+      titoloGiorno: 'Giorno 2 — Isla Contoy, giornata in barca',
+      tratta: 'Cancún → Isla Contoy e ritorno, tour in barca con operatore autorizzato',
+      pernottamento: 'Cancún, centro o zona hotelera',
+      statoPernottamento: 'consigliato',
+      intensita: 'medio',
+      costiNoti: 'tour condiviso da circa 140-180 USD, più la quota del parco di 225 MXN (2026)',
+      destinazioneSlug: 'cancun',
+    },
+    {
+      titoloGiorno: 'Giorno 3 — Da Cancún a Holbox',
+      tratta: 'Cancún → Chiquilá in bus ADO, poi traghetto per Holbox',
+      pernottamento: 'Naj Casa Holbox',
+      statoPernottamento: 'provato',
+      intensita: 'medio',
+      costiNoti: 'traghetto Chiquilá-Holbox circa 330 MXN a tratta',
+      destinazioneSlug: 'holbox',
+      immagine: '/images/messico/holbox-riva-riccardo.jpg',
+      imageAlt: "L'acqua trasparente sulla riva bianca di Holbox, con le palme e le palapas all'orizzonte",
+    },
+    {
+      titoloGiorno: 'Giorno 4 — Holbox: lo squalo balena',
+      tratta: 'Holbox, escursione in barca in giornata',
+      pernottamento: 'Naj Casa Holbox',
+      statoPernottamento: 'provato',
+      intensita: 'medio',
+      destinazioneSlug: 'holbox',
+      immagine: '/images/messico/squalo-balena-nuoto-riccardo.jpg',
+      imageAlt: "Uno squalo balena intero nuota sotto i bagnanti nell'acqua verde di Holbox",
+    },
+    {
+      titoloGiorno: 'Giorno 5 — Holbox: le 3 Islas e la spiaggia',
+      tratta: 'Holbox, tour in barca di circa 3 ore',
+      pernottamento: 'Naj Casa Holbox',
+      statoPernottamento: 'provato',
+      intensita: 'leggero',
+      destinazioneSlug: 'holbox',
+      immagine: '/images/messico/holbox-pellicani-riccardo.jpg',
+      imageAlt: "Pellicani che galleggiano accanto alla barca nell'acqua verde del tour delle isole di Holbox",
+    },
+    {
+      titoloGiorno: 'Giorno 6 — Da Holbox a Valladolid',
+      tratta: 'Holbox → Chiquilá in traghetto → Valladolid, transfer o bus ADO via Cancún',
+      pernottamento: 'Valladolid, centro storico',
+      statoPernottamento: 'consigliato',
+      intensita: 'medio',
+      destinazioneSlug: 'valladolid',
+      immagine: '/images/viaggi/messico-beach-life/giorno-2-valladolid-cattedrale.jpg',
+      imageAlt: 'La Chiesa di San Gervasio sulla piazza principale di Valladolid, nello Yucatán',
+    },
+    {
+      titoloGiorno: 'Giorno 7 — Chichén Itzá all\'apertura e il cenote Ik Kil',
+      tratta: 'Valladolid → Chichén Itzá → cenote Ik Kil → Valladolid, colectivo, bus o taxi',
+      pernottamento: 'Valladolid, centro storico',
+      statoPernottamento: 'consigliato',
+      intensita: 'medio',
+      costiNoti: 'Chichén Itzá 697 MXN per gli stranieri (biglietto unico dal 27/3/2026), aperto 8-16 · Ik Kil 320 MXN pagati nel mio viaggio',
+      destinazioneSlug: 'valladolid',
+      immagine: '/images/messico/chichen-itza-castillo-riccardo.jpg',
+      imageAlt: 'El Castillo, la piramide di Kukulcán a Chichén Itzá, di tre quarti sotto le nuvole bianche dello Yucatán',
+    },
+    {
+      titoloGiorno: 'Giorno 8 — Da Valladolid a Tulum, il pomeriggio al mare',
+      tratta: 'Valladolid → Tulum, bus ADO (un\'ora avanti in Quintana Roo)',
+      pernottamento: 'Una villa a Tulum',
+      statoPernottamento: 'provato',
+      intensita: 'leggero',
+      costiNoti: 'Caleta Tankah 300 MXN, solo contanti, senza rimborso',
+      destinazioneSlug: 'tulum',
+      immagine: '/images/viaggi/messico-beach-life/giorno-8-tulum-rovine.jpg',
+      imageAlt: 'Le rovine Maya di Tulum su una scogliera a picco sulla spiaggia bianca e il mare turchese',
+    },
+    {
+      titoloGiorno: 'Giorno 9 — Le rovine di Tulum e Playa Paraíso',
+      tratta: 'Tulum, Parque del Jaguar e Playa Paraíso',
+      pernottamento: 'Una villa a Tulum',
+      statoPernottamento: 'provato',
+      intensita: 'medio',
+      costiNoti: '165 MXN tra parco nazionale e zona archeologica, più 100 MXN di Parque del Jaguar per gli stranieri (2026)',
+      destinazioneSlug: 'tulum',
+    },
+    {
+      titoloGiorno: 'Giorno 10 — Un cenote chiuso nella zona di Dos Ojos',
+      tratta: 'Tulum → cenote del sistema Sac Actun (e Akumal, se si vuole), colectivo o taxi',
+      pernottamento: 'Una villa a Tulum',
+      statoPernottamento: 'provato',
+      intensita: 'leggero',
+      destinazioneSlug: 'tulum',
+      immagine: '/images/messico/cenote-dos-ojos-gruppo.jpg',
+      imageAlt: "Un gruppo in muta su una passerella di legno dentro un cenote in grotta vicino a Dos Ojos, tra stalattiti e acqua turchese",
+    },
+    {
+      titoloGiorno: 'Giorno 11 — Da Tulum a Cozumel, passando per Playa del Carmen',
+      tratta: 'Tulum → Playa del Carmen in bus ADO, poi traghetto per Cozumel',
+      pernottamento: 'Cozumel, San Miguel',
+      statoPernottamento: 'consigliato',
+      intensita: 'leggero',
+      costiNoti: 'traghetto Ultramar circa 320 MXN a tratta più la tassa municipale, Xcaret Xailing circa 16 USD (ottobre 2026)',
+      destinazioneSlug: 'playa-del-carmen',
+      immagine: '/images/viaggi/messico-beach-life/giorno-9-playa-del-carmen.jpg',
+      imageAlt: 'La spiaggia di Playa del Carmen con lettini, ombrelloni e il molo sullo sfondo',
+    },
+    {
+      titoloGiorno: 'Giorno 12 — Cozumel: lo snorkeling di El Cielo ed El Cielito',
+      tratta: 'Cozumel, uscita in barca di mezza giornata',
+      pernottamento: 'Cozumel, San Miguel',
+      statoPernottamento: 'consigliato',
+      intensita: 'leggero',
+    },
+    {
+      titoloGiorno: 'Giorno 13 — Da Cozumel a Cancún',
+      tratta: 'Cozumel → Playa del Carmen in traghetto, poi bus ADO per Cancún',
+      pernottamento: 'Cancún, centro o zona hotelera',
+      statoPernottamento: 'consigliato',
+      intensita: 'leggero',
+      destinazioneSlug: 'cancun',
+      immagine: '/images/viaggi/messico-beach-life/giorno-1-cancun-spiaggia.jpg',
+      imageAlt: 'La spiaggia di Cancún con sabbia bianca, mare turchese e lo skyline degli hotel sullo sfondo',
+    },
+    {
+      titoloGiorno: 'Giorno 14 — Rientro',
+      tratta: 'Cancún → aeroporto, bus ADO o taxi',
+      intensita: 'leggero',
+      destinazioneSlug: 'cancun',
+      immagine: '/images/messico/finger-aereo-rientro-riccardo.jpg',
+      imageAlt: "Zaino in spalla lungo il finger bianco verso l'aereo, l'ultimo giorno del viaggio in Messico",
+    },
+  ],
+  budget: [
+    { etichetta: 'Voli intercontinentali', valore: undefined },
+    { etichetta: 'Isla Contoy', valore: 'da circa 140-180 USD a persona per il tour condiviso, più 225 MXN di quota del parco (2026)' },
+    { etichetta: 'Ingressi a terra', valore: 'Chichén Itzá 697 MXN; Tulum 165 MXN più 100 MXN di Parque del Jaguar, per gli stranieri (2026)' },
+    { etichetta: 'Traghetti', valore: 'Chiquilá-Holbox circa 330 MXN a tratta; Playa del Carmen-Cozumel circa 320 MXN (Ultramar) o 16 USD (Xcaret Xailing) a tratta' },
+    { etichetta: 'Visitax del Quintana Roo', valore: 'circa 285 MXN a persona (2,5 UMA), solo online' },
+    { etichetta: 'Squalo balena e snorkeling a Cozumel', valore: undefined },
+    { etichetta: 'Alloggi', valore: undefined },
+  ],
+}

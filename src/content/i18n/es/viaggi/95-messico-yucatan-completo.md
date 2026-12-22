@@ -3,13 +3,13 @@
 **Stato bozza:** 🟡 en elaboración (ruta que combina varios viajes reales de Rick; información práctica verificada en octubre-noviembre de 2026, a comprobar antes de salir; recuerdos en primera persona solo los que da Rick, ninguno inventado)
 **Periodo del viaggio:**
 **Durata:** 16 días, 15 noches
-**Compagni di viaggio:** itinerario pensado para viajar por libre, en pareja o en grupo pequeño, con un coche de alquiler recogido y devuelto en Cancún; como alternativa Tren Maya y autobuses ADO entre ciudades, con tours locales para Calakmul y las cascadas
+**Compagni di viaggio:** Yucatán lo he recorrido de dos maneras, en coche de alquiler con amigos y en furgoneta con un grupo; este itinerario está pensado para viajar por libre, en pareja o en grupo pequeño, con un coche de alquiler recogido y devuelto en Cancún; como alternativa Tren Maya y autobuses ADO entre ciudades, con tours locales para Calakmul y las cascadas
 **Categoria:** Nord America · Messico · Yucatán · Campeche · Chiapas · Quintana Roo · maya · archeologia · cenote · roadtrip · cultura
 
 ---
 
 ## Apertura personale
-Yucatán lo crucé en el viaje *México Beach Life*: Ek Balam, Chichén Itzá, Izamal, Mérida, Uxmal, Campeche y Bacalar vienen de ahí. Aquí añado Palenque y Calakmul, para cerrar la vuelta hacia Chiapas y la selva.
+Yucatán lo he recorrido de dos maneras: en coche de alquiler con amigos, y en furgoneta con un grupo en el viaje *México Beach Life*. Ek Balam, Chichén Itzá, Izamal, Mérida, Uxmal, Campeche y Bacalar vienen de ahí. Aquí añado Palenque y Calakmul, para cerrar la vuelta hacia Chiapas y la selva.
 
 Es la ruta para quien quiere las ciudades mayas más que las playas. Se sale de Cancún, se cruza el Yucatán colonial hasta Mérida, se baja al Golfo en Campeche, se entra en Chiapas para Palenque y se vuelve hacia el Caribe pasando por Calakmul, en la selva junto a la frontera con Guatemala. La última noche es en la laguna de Bacalar.
 
@@ -40,7 +40,7 @@ La primera noche basta un paseo y la comida callejera del Parque de las Palapas,
 ### Día 2 — Ek Balam, el cenote Xcanché y Valladolid
 Desde Cancún se va hacia el interior. La primera parada es **Ek Balam**, un sitio maya más pequeño y mucho menos concurrido que Chichén Itzá, con una gran acrópolis y estucos muy bien conservados. Yo lo visité con un guía y luego fui al **cenote Xcanché**, muy cerca: se baja por una escalera en la roca hasta el agua. Junto al cenote comí empanadas hechas al momento en una palapa.
 
-Por la tarde se llega a **Valladolid**, una ciudad colonial tranquila. Por la noche se pasea alrededor de la plaza principal. En el centro está también el cenote Zací.
+Por la tarde se llega a **Valladolid**, una ciudad colonial tranquila. Por la noche se pasea alrededor de la plaza principal. En el centro está también el cenote Zací. En Valladolid se come yucateco, como en Mérida: en **Conato 1910** se come bien; **Ix Cat Ik** hace cocina maya típica pero turística, que a mí al cabo de un tiempo me había cansado. Cerca de Valladolid está también la **destilería de agave Mayapán**, bonita de visitar (visitas guiadas de una media hora con degustación): hace un destilado de agave que no puede llamarse mezcal ni tequila, porque Yucatán queda fuera de las zonas de denominación de origen.
 
 **En la práctica**
 - Ek Balam: 210 MXN de entrada INAH más 481 MXN de cuota estatal CULTUR para extranjeros, o sea 691 MXN, más 100 MXN de estacionamiento para el ejido. Si se puede subir a la acrópolis depende de las normas del momento: pregúntalo en taquilla.
@@ -48,7 +48,7 @@ Por la tarde se llega a **Valladolid**, una ciudad colonial tranquila. Por la no
 ### Día 3 — Chichén Itzá a la apertura e Izamal, hacia Mérida
 Se entra en **Chichén Itzá** a las 8, antes de los autobuses desde Cancún y del calor. Yo he estado cuatro veces; en la visita del viaje *México Beach Life* me quedé unas dos horas. Pagué con tarjeta en taquilla y, en la oficina detrás de la entrada, me hice poner el sello gratuito en el pasaporte. Para la visita recomiendo a **Alejandro**, un guía nacido a veinte minutos del sitio, que habla español e inglés: el contacto está en la ficha de Valladolid.
 
-Después de comer se va a **Izamal**, la ciudad amarilla, con el gran convento franciscano construido sobre una pirámide maya. Aconsejo no perder tiempo ni dinero entre los souvenirs, porque el pueblo es caro. Quien quiera un baño por el camino puede parar en el **cenote Ik Kil**, cerca de Chichén Itzá. Por la noche se llega a Mérida.
+Después de comer se va a **Izamal**, la ciudad amarilla, con el gran convento franciscano construido sobre una pirámide maya. Aconsejo no perder tiempo ni dinero entre los souvenirs, porque el pueblo es caro. A decir verdad, para mí Izamal se puede saltar: esas horas se las daría a Mérida, que es muy bonita y tiene mucho que hacer alrededor, entre cenotes y ruinas. Quien tenga tiempo la mañana del día anterior puede cambiarla por la destilería Mayapán, en Valladolid. Quien quiera un baño por el camino puede parar en el **cenote Ik Kil**, cerca de Chichén Itzá. Por la noche se llega a Mérida.
 
 **En la práctica**
 - Chichén Itzá: desde 2026 un boleto único incluye la cuota INAH y la cuota estatal, en la misma taquilla. Abre todos los días de 8 a 16, último acceso a las 15.
@@ -56,7 +56,7 @@ Después de comer se va a **Izamal**, la ciudad amarilla, con el gran convento f
 ### Día 4 — Mérida: el centro, el mercado y el Paseo de Montejo
 **Mérida** es la capital de Yucatán y la base para los dos días siguientes. Por la mañana se recorre el centro a pie: la **Plaza Grande** con la catedral del siglo XVI, el Palacio de Gobierno con los murales de Fernando Castro Pacheco sobre la historia de Yucatán, con entrada libre, y luego el **mercado municipal**, con fruta, especias y artesanía. Conviene moverse temprano, porque hacia mediodía el calor en la ciudad es pesado, y pasar las horas centrales en un patio a la sombra o en el hotel. En el mercado también se comen los platos yucatecos más clásicos, como la cochinita pibil y los panuchos.
 
-Por la tarde se pasea por el **Paseo de Montejo**, el bulevar de los palacios de la época dorada del henequén, cuando la fibra del agave hizo ricos a los dueños de las haciendas. *El domingo por la mañana el paseo se cierra a los coches y se llena de bicicletas, mientras en la Plaza Grande hay mercadillo y música.* Por la noche fui a La Negrita, que cierra hacia las 22, y luego a la Mezcalería, un local grande donde no hace falta reservar.
+Por la tarde se pasea por el **Paseo de Montejo**, el bulevar de los palacios de la época dorada del henequén, cuando la fibra del agave hizo ricos a los dueños de las haciendas. *El domingo por la mañana el paseo se cierra a los coches y se llena de bicicletas, mientras en la Plaza Grande hay mercadillo y música.* Para cenar, en Mérida es obligatoria una casona con patio colonial. Por orden de preferencia: **Yerba Santa**, **Casa T'HŌ**, **Micaela Mar & Leña**, **MUGY**. Por la noche fui a La Negrita, que cierra hacia las 22, y luego a la Mezcalería (La Fundación Mezcalería), un local grande con música en vivo donde no hace falta reservar: perfecta para después de cenar.
 
 **En la práctica:** Palacio de Gobierno con entrada libre · en el mercado, cuidado con quien se ofrece a acompañarte a las tiendas · en el centro uno se mueve a pie o con apps de transporte, el coche se deja en el hotel o en aparcamientos vigilados.
 
@@ -70,7 +70,7 @@ Conviene salir temprano, cuando la luz es mejor y el viento más flojo. Si un la
 ### Día 6 — Uxmal
 Desde Mérida se baja hacia el sur, por la Federal 261, hasta **Uxmal**, la gran ciudad puuc, con la Pirámide del Adivino y el Cuadrángulo de las Monjas. El estilo puuc se reconoce por las fachadas: la parte baja lisa, la alta llena de mosaicos de piedra y máscaras del dios de la lluvia. A la pirámide no se sube, pero desde la terraza del Palacio del Gobernador se ve todo el sitio, con la selva baja alrededor. Se llega a la apertura, a las 8: Uxmal cierra antes que otros sitios y por la tarde el calor es fuerte.
 
-Yo lo visité con un guía y luego comí en **Po' Pol Chac**, con carne cocinada bajo tierra. *Los guías autorizados se contratan en la taquilla, con la credencial del INAH, no con quien se acerca en el aparcamiento.* Se duerme en los alrededores de Uxmal o en Santa Elena, para estar ya en la Ruta Puuc a la mañana siguiente.
+De todas las ruinas mayas que he visto, son las que más me gustaron. Yo lo visité con un guía y luego comí en **Po' Pol Chac**, con carne cocinada bajo tierra. *Los guías autorizados se contratan en la taquilla, con la credencial del INAH, no con quien se acerca en el aparcamiento.* Se duerme en los alrededores de Uxmal o en Santa Elena, para estar ya en la Ruta Puuc a la mañana siguiente.
 
 **En la práctica**
 - Uxmal: 105 MXN de entrada INAH más 461 MXN de cuota estatal CULTUR para extranjeros, es decir 566 MXN (2026). Abierto todos los días de 8 a 16, última entrada a las 15.
@@ -125,7 +125,7 @@ Se vuelve hacia Escárcega y se sigue al este por la Federal 186 hasta **Xpujil*
 **En la práctica:** Palenque-Xpujil unas 5-6 horas en coche · repostar en Escárcega · Balam Ku, Becán y Xpuhil con entradas INAH de unos 145-155 MXN cada una para extranjeros, cierre a las 17 con última entrada a las 16 · cenar temprano: en Xpujil los locales cierran pronto.
 
 ### Día 13 — Calakmul, en la Reserva de la Biosfera
-**Calakmul** fue una de las dos grandes potencias del mundo maya clásico, rival de Tikal. Hoy es un sitio inmenso sepultado en la selva de la Reserva de la Biosfera, patrimonio de la UNESCO tanto cultural como natural. Desde las pirámides más altas solo se ve selva hasta el horizonte. En los senderos se pueden encontrar monos, pavos ocelados y tucanes.
+**Calakmul** fue una de las dos grandes potencias del mundo maya clásico, rival de Tikal. Hoy es un sitio inmenso sepultado en la selva de la Reserva de la Biosfera, patrimonio de la UNESCO tanto cultural como natural. Desde las pirámides más altas solo se ve selva hasta el horizonte. En los senderos se pueden encontrar monos, pavos ocelados y tucanes. Para mí Calakmul merece la pena, si se tienen ganas y tiempo: desde Cancún o Mérida es un desvío largo, y por eso aquí queda en el camino de vuelta.
 
 Se llega por la Federal 186: en el entronque del kilómetro 95 se toma la carretera de la reserva, y el sitio está en el kilómetro 60. No consta transporte público hasta las ruinas: se va en coche o con un tour desde Xpujil. Se sale al amanecer, porque el último acceso es a las 16 y la carretera dentro de la reserva es larga y estrecha.
 
@@ -166,6 +166,9 @@ Aquí solo las zonas recomendadas. Dónde dormí yo lo encuentras en las fichas 
 - **Bacalar:** junto a la laguna.
 
 ## Dónde comer
+- **Cancún:** los precios son altos, sobre todo en la zona hotelera. Mi favorito es **Navíos**, en la zona hotelera: se cena en el muelle y a menudo hay un cocodrilo que te mira desde el agua. Para tacos, **El Socio Naiz**, en el centro (de los mejores que he comido en México, sitio bonito y precios altos), y la **Taquería Coapenitos**, también en el centro, todavía mejor y más sencilla, quizá para comer. En **La Parrilla**, junto al Coco Bongo, la comida es normal pero el sitio es muy mexicano, con mariachis.
+- **Valladolid:** **Conato 1910**; **Ix Cat Ik** para la cocina maya, típica pero turística.
+- **Mérida:** una cena en una casona con patio colonial: **Yerba Santa**, **Casa T'HŌ**, **Micaela Mar & Leña**, **MUGY**, por mi orden de preferencia. Después de cenar, la Mezcalería, con música en vivo.
 - **Yucatán:** cochinita pibil, poc chuc, sopa de lima, papadzules, panuchos y salbutes; en Valladolid la longaniza ahumada; en Mérida las marquesitas callejeras por la noche.
 - **Campeche:** pan de cazón, camarones al coco y coctel campechano.
 - **Chiapas:** café y chocolate de la región; en Palenque cocina sencilla en el pueblo.
@@ -177,6 +180,8 @@ Aquí solo las zonas recomendadas. Dónde dormí yo lo encuentras en las fichas 
 **Lineal con vuelo desde Villahermosa.** Se hace Cancún-Mérida-Campeche-Palenque y se sale en avión desde Villahermosa, en Tabasco, ahorrando la vuelta pero perdiendo Calakmul y Bacalar. El Foreign Office señala un aumento de los incidentes de seguridad en Tabasco y bloqueos ilegales frecuentes, y pide extrema prudencia: por eso aquí no es la propuesta principal.
 
 **Sin coche.** Tren Maya o ADO entre Cancún, Valladolid, Mérida, Campeche, Palenque y Bacalar; tours organizados para Celestún, la Ruta Puuc, Calakmul y, si los avisos lo permiten, las cascadas. Hacen falta algunos días más y se depende de los horarios.
+
+**Unos días en la costa.** Quien cierra la vuelta con el mar tiene las islas en el día: merecen la pena **Isla Contoy** y **Cozumel**, donde el snorkel es bonito pero nada exagerado, salvo **El Cielo** y **El Cielito** con buen tiempo; Isla Mujeres para mí se puede dejar. Las excursiones en barco costaban unos 100-150 dólares por persona cuando las hice; hoy Isla Contoy parte de unos 140-180, más la tasa del parque, solo con operadores autorizados y como máximo 200 visitantes al día. En **Akumal** se hace snorkel con tortugas, bonito pero con mucha gente. Para los cenotes cerrados, los más bonitos en mi opinión, la zona es la que va de Tulum a Puerto Aventuras (Dos Ojos y el sistema Sac Actun): **Río Secreto** es muy bonito (el tour básico ronda los 89 dólares), pero estos cuestan más o menos un tercio y son muy parecidos. Las ruinas de Tulum son bonitas pero caras, y Playa del Carmen para mí solo vale de paso.
 
 **Día de los Muertos.** Quien sale a finales de octubre encuentra el Hanal Pixán en Mérida y en los pueblos. Para las tres noches de muertos en Oaxaca está el otro viaje, *México, Día de los Muertos*.
 

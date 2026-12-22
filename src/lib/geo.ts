@@ -275,6 +275,7 @@ import { scoziaHighlandsDistillerieMeta } from '@/content/viaggi-dati/scozia-hig
 import { irlandaDueIrlandeMeta } from '@/content/viaggi-dati/irlanda-due-irlande'
 import { manchesterLiverpoolPremierLeagueMeta } from '@/content/viaggi-dati/manchester-liverpool-premier-league'
 import { brightonSevenSistersMeta } from '@/content/viaggi-dati/brighton-seven-sisters'
+import { messicoIslandHoppingMeta } from '@/content/viaggi-dati/messico-island-hopping'
 
 // Registro dei Paesi disponibili. Aggiungere un nuovo Paese = aggiungere una
 // riga qui più i relativi file in src/content/{paesi,destinazioni,esperienze}.
@@ -380,6 +381,7 @@ const TRIP_META: TripMeta[] = [
   irlandaDueIrlandeMeta,
   manchesterLiverpoolPremierLeagueMeta,
   brightonSevenSistersMeta,
+  messicoIslandHoppingMeta,
 ]
 
 // Le schede dati dei viaggi contengono appunti di lavoro ("(da confermare quale)",

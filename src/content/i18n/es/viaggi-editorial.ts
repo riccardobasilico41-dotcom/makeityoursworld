@@ -827,6 +827,15 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "La otra Tailandia, la que no tiene mar: el tren nocturno a Chiang Mai, los templos de artista de Chiang Rai, el Mekong en el Triángulo de Oro. Y una sección sobre cómo elegir un centro de elefantes, porque «no riding» por sí solo no basta.",
     editorialHookType: 'before-you-go',
   },
+  'messico-island-hopping': {
+    seoTitle: "México de isla en isla: Holbox, Isla Contoy y Cozumel",
+    seoDescription:
+      "14 días sin coche desde Cancún: Isla Contoy, Holbox con el tiburón ballena, Chichén Itzá con el cenote Ik Kil, Tulum, los cenotes de Dos Ojos y Cozumel.",
+    socialTitle: "Tres islas y dos bases en la Riviera: el México del mar en 14 días, sin coche",
+    editorialHook:
+      "En Isla Contoy desembarcan como máximo 200 personas al día, y solo con operadores autorizados: se reserva antes de salir, y con viento la excursión se cancela.",
+    editorialHookType: 'before-you-go',
+  },
   'messico-yucatan-completo': {
     seoTitle: "Yucatán en 16 días: Mérida, Palenque y Calakmul",
     seoDescription:

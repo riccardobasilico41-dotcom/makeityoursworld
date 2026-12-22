@@ -820,6 +820,15 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "The other Thailand, the one without the sea: the night train to Chiang Mai, Chiang Rai's artists' temples, the Mekong at the Golden Triangle. And a section on how to choose an elephant center, because \"no riding\" on its own isn't enough.",
     editorialHookType: 'before-you-go',
   },
+  'messico-island-hopping': {
+    seoTitle: "Mexico island hopping: Holbox, Isla Contoy and Cozumel",
+    seoDescription:
+      "14 days from Cancún without a car: Isla Contoy, Holbox and its whale sharks, Chichén Itzá with the Ik Kil cenote, Tulum, the Dos Ojos cenotes and Cozumel.",
+    socialTitle: "Three islands and two bases on the Riviera: Mexico's sea in 14 days, no car",
+    editorialHook:
+      "No more than 200 people a day land on Isla Contoy, and only with authorised operators: book before you go, and expect the trip to be cancelled in strong wind.",
+    editorialHookType: 'before-you-go',
+  },
   'messico-yucatan-completo': {
     seoTitle: "Yucatán itinerary 16 days: Mérida, Palenque, Calakmul",
     seoDescription:

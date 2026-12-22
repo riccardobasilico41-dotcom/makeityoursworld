@@ -878,7 +878,7 @@ function SignatureViaggioContent({
               </div>
             )}
             <OrganizzaViaggio
-              tappe={meta.tappeMappa.map((t) => t.nome.replace(PREFISSO_TAPPA, ''))}
+              tappe={meta.tappeMappa.filter((t) => !t.soloGiornata).map((t) => t.nome.replace(PREFISSO_TAPPA, ''))}
               paese={viaggio.categorie[1] ?? getContinente(viaggio.categorie)}
               asia={getContinente(viaggio.categorie) === 'Asia'}
               cina={viaggio.categorie.includes('Cina')}

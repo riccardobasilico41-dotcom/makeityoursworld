@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:** varios viajes a México, en verano y en invierno
 **Durata:** 13 días, 12 noches (el Día 0 es una noche extra antes del tour en Cancún)
-**Compagni di viaggio:** con amigos, furgoneta privada con conductor, apoyo de una DMC local sobre el terreno
+**Compagni di viaggio:** con amigos, en grupo, en una furgoneta con conductor y el apoyo de una DMC local; en otro viaje volví a recorrer Yucatán en coche de alquiler con amigos
 **Categoria:** Nord America · Messico · Yucatán · Riviera Maya · mare · cenote
 
 ---
@@ -53,7 +53,7 @@ A lo largo del día llegamos a Valladolid, al hotel Waye. Por la noche salí por
 ### Día 3 — Valladolid → Mérida
 Salida temprano hacia **Chichén Itzá**. Entré por la mañana, con unas dos horas para la visita completa. El sitio está abierto todos los días de 8:00 a 16:00, con última entrada a las 15:00 (horario del INAH, 2026); la entrada se paga con tarjeta/Revolut en la taquilla, y en la oficina detrás de la entrada hay un sello gratuito para el pasaporte.
 
-Parada en **Izamal** para la pirámide y el convento, con una pausa en el OXXO cerca del convento para reponer fuerzas. Nota práctica: Izamal es cara, mejor no perder demasiado tiempo (ni dinero) entre los souvenirs, que la comida de verdad llega más adelante.
+Parada en **Izamal** para la pirámide y el convento, con una pausa en el OXXO cerca del convento para reponer fuerzas. Nota práctica: Izamal es cara, mejor no perder demasiado tiempo (ni dinero) entre los souvenirs, que la comida de verdad llega más adelante. Visto ahora, Izamal se puede saltar: ese tiempo se lo daría a Mérida, que es muy bonita y tiene mucho que hacer alrededor, entre cenotes y ruinas. Para una parada cerca de Valladolid, valoraría más bien la **destilería de agave Mayapán** (visitas guiadas de una media hora con degustación): hace un destilado de agave que no puede llamarse mezcal ni tequila, porque Yucatán queda fuera de las zonas de denominación de origen.
 
 Comida (tarde) en el **cenote Ik Kil**, que cierra a las 17; también aquí se paga con tarjeta/Revolut en la taquilla. Llegamos a Mérida antes de la cena, al hotel Ontico, y cenamos en la **Mezcalería**, un local muy grande donde no hace falta reservar. En Mérida usé también el servicio de lavandería del hotel: cómodo, a mitad de viaje.
 
@@ -98,16 +98,16 @@ Por la noche, el segundo **Temazcal** del viaje, una experiencia que definiría 
 ### Día 8 — Tulum: día chill
 En Tulum dormimos en una villa. Jornada relajada en **Caleta Tankah** (entrada 300 MXN por persona, sin tarjetas). Al principio el mar no invitaba y casi me fui a los pocos minutos, pero no hay reembolso, ni siquiera nada más entrar. Luego salió el sol y el día cambió del todo: el cenote dentro de la caleta es muy bonito. *Nota práctica: pensárselo bien antes de entrar, porque no hay reembolso en ningún caso.*
 
-Por la zona me bañé también en un **cenote cerca de Dos Ojos**, en el sistema de cuevas inundadas de Sac Actun. Es un estilo totalmente distinto del de los cenotes a cielo abierto de Yucatán: aquí se baja a una cueva de verdad, con estalactitas y agua limpísima.
+Por la zona me bañé también en un **cenote cerca de Dos Ojos**, en el sistema de cuevas inundadas de Sac Actun. Es un estilo totalmente distinto del de los cenotes a cielo abierto de Yucatán: aquí se baja a una cueva de verdad, con estalactitas y agua limpísima. Los cenotes son de tres tipos, abiertos, semiabiertos y cerrados, y vale la pena probar los tres; para mí los cerrados son los más bonitos. Los que están entre Tulum y Puerto Aventuras, como Dos Ojos y los demás del sistema Sac Actun, son todos preciosos. En Puerto Aventuras está también **Río Secreto**, muy bonito (el tour básico ronda los 89 dólares), pero los cenotes de esta zona cuestan más o menos un tercio y son muy parecidos.
 
 Noche top en el **Straw Hat**, con juegos «hot» que animaron la velada (y crearon más de una parejita de viaje).
 
 **En la práctica:** Caleta Tankah unos 300 pesos por persona, solo efectivo y sin reembolso · los cenotes del sistema Sac Actun, como Dos Ojos, tienen entradas aparte, a menudo solo en efectivo · linterna y máscara útiles en las cuevas · Tulum se recorre en bici o en taxi, con el precio pactado antes.
 
 ### Día 9 — Tulum y Playa del Carmen
-Por la mañana visitamos el **sitio arqueológico de Tulum**, en el acantilado sobre el Caribe. Comida y tarde en **Playa Paraíso**, una de las playas más bonitas de todo el viaje: me paré en **El Paraíso Hotel Tulum** (el segundo beach club a la derecha al entrar en la playa, con tumbonas de pago). Conviene llegar a la apertura de las 8, antes del calor y de los grupos que vienen de Cancún: el sitio es pequeño, se visita en una hora o poco más, y desde el mirador sobre la playa se ve El Castillo sobre el acantilado. Se entra por el Parque del Jaguar, con una entrada para el parque y otra para la zona arqueológica, y un trenecito eléctrico lleva hasta el acceso. Playa Paraíso está a pocos minutos más al sur, por la carretera de la costa.
+Por la mañana visitamos el **sitio arqueológico de Tulum**, en el acantilado sobre el Caribe. Comida y tarde en **Playa Paraíso**, una de las playas más bonitas de todo el viaje: me paré en **El Paraíso Hotel Tulum** (el segundo beach club a la derecha al entrar en la playa, con tumbonas de pago). Las ruinas son muy bonitas, pero entre el parque y la zona arqueológica la cuenta sube, y el acceso a Playa Paraíso también pasa por el Parque del Jaguar, de pago: con buen tiempo vale la pena. Muchos beach clubs son caros y regulares, así que conviene elegir bien dónde comer. Conviene llegar a la apertura de las 8, antes del calor y de los grupos que vienen de Cancún: el sitio es pequeño, se visita en una hora o poco más, y desde el mirador sobre la playa se ve El Castillo sobre el acantilado. Se entra por el Parque del Jaguar, con una entrada para el parque y otra para la zona arqueológica, y un trenecito eléctrico lleva hasta el acceso. Playa Paraíso está a pocos minutos más al sur, por la carretera de la costa.
 
-Por la noche estábamos en **Playa del Carmen**, en el **Clandestino**, donde a las chicas del grupo les invitaron a más de una copa. Playa del Carmen está a unos 45 minutos de Tulum, y por la noche la vida se concentra en la **Quinta Avenida**, la calle peatonal paralela al mar, y en las calles laterales hacia la playa. *Mejor vigilar la bebida y volver en taxis autorizados.*
+Por la noche estábamos en **Playa del Carmen**, en el **Clandestino**, donde a las chicas del grupo les invitaron a más de una copa. Playa del Carmen está a unos 45 minutos de Tulum, y por la noche la vida se concentra en la **Quinta Avenida**, la calle peatonal paralela al mar, y en las calles laterales hacia la playa. *Mejor vigilar la bebida y volver en taxis autorizados.* Dicho esto, para mí Playa del Carmen de día no merece una parada: solo pasaría por ahí.
 
 **En la práctica:** zona arqueológica de Tulum unos 165 pesos para extranjeros más unos 100 por el Parque del Jaguar desde 2026, abierta de 8:00 a 17:00 con último acceso a las 15:30 · llevar efectivo, en taquilla no siempre aceptan tarjeta · tumbonas de los beach clubs de pago o con consumo mínimo · Tulum-Playa del Carmen unos 45 minutos.
 
@@ -146,13 +146,17 @@ Por la noche, **Coco Bongo**: uno de esos locales que hay que hacer al menos una
 - **El cenote cerca de Dos Ojos** (sistema Sac Actun), para quien quiera probar también el estilo «cueva» además de los cenotes a cielo abierto.
 - **La bioluminiscencia en Punta Mosquito**, Holbox: un fenómeno natural que merece la velada, mosquitos incluidos.
 - **El tiburón ballena en Holbox**: el momento estrella de todo el viaje, que no hay que perderse por nada del mundo.
-- **Joya poco turística:** además de la pig beach, para quien tenga unos días más en la Riviera Maya son excelentes añadidos una parada en **Cozumel** (que se alcanza en el día desde Playa del Carmen, segundo arrecife de coral más grande del mundo) o en **Akumal**, para el snorkel guiado con tortugas directamente desde la playa.
+- **Las islas en el día:** merecen la pena **Isla Contoy**, que parece el plató de un reality en una isla desierta, y **Cozumel**, con un snorkel bonito pero nada exagerado, salvo **El Cielo** y **El Cielito**, preciosos si hace buen tiempo. **Isla Mujeres**, para mí, se puede dejar. Cuando las hice, las excursiones en barco costaban unos 100-150 dólares por persona, y también las venden los grandes hoteles de Cancún. Hoy Isla Contoy parte de unos 140-180 dólares, más la tasa del parque: solo van operadores autorizados, con un tope de 200 visitantes al día, así que hay que reservar con antelación.
+- **Akumal**, para el snorkel con tortugas directamente desde la playa: bonito, aunque nada excepcional y con mucha gente.
+- **Uxmal**: de todas las ruinas mayas que he visto, son las que más me gustaron.
+- **Calakmul**, si tenéis ganas y tiempo: merece la pena, pero es un desvío largo, en la selva junto a la frontera con Guatemala. Está en el viaje *Yucatán completo*.
 - Si el viaje cae entre finales de octubre y principios de noviembre, conviene informarse sobre las ceremonias tradicionales del **Hanal Pixán** (la variante maya del Día de Muertos), que algunas comunidades de Yucatán viven con altares y cena típica.
 
 ## Consejos prácticos / errores que no repetir
 - **Cambiar o sacar efectivo en abundancia desde el primer día**: así se evitan paradas continuas por el camino en los días con más etapas.
 - **Comprar la SIM Telcel en el 7-Eleven cerca de la terminal ADO de Cancún**: cómodo y a dos pasos del hostel.
-- **En Izamal no perder tiempo (ni dinero) entre los souvenirs**: la ciudad es cara, y la comida de verdad llega más adelante.
+- **En Izamal no perder tiempo (ni dinero) entre los souvenirs**: la ciudad es cara, y la comida de verdad llega más adelante. También se puede saltar, para dar más tiempo a Mérida.
+- **Cancún es caro**, sobre todo en la zona hotelera, y los beach clubs de Tulum a menudo no valen lo que cuestan.
 - **Puntualidad fundamental en los días con más etapas** (en particular el Día 5 hacia el Temazcal y el Día 6 hacia Balam Ku): un retraso en una etapa hace saltar la siguiente.
 - **El Temazcal es una sauna larga y a oscuras**, además de un rito: quien sufra claustrofobia debería saberlo antes de participar.
 - **En Caleta Tankah no hay reembolso en ningún caso**, ni siquiera a los pocos minutos: conviene pensárselo bien antes de pagar la entrada.
@@ -200,9 +204,9 @@ Hotel boutique en el pueblo, en la calle Hernán Cortés, con piscina al aire li
 *Alternativas en la isla:* económicas: Villas Palmar Holbox, Tribu Hostel · gama media: Villas HM Paraíso del Mar, Hotel Siesta Holbox · lujo: Casa Las Tortugas
 
 ## Dove abbiamo mangiato
-- **Cancún:** puestos y comida callejera en Parque las Palapas, cena en a la Parrilla; el Día 12, entrada y bebidas en el Coco Bongo Beach Party
-- **Valladolid:** cena libre en el casco histórico, a la que se llega a pie desde el hotel
-- **Mérida:** cena en la Mezcalería (local grande, no hace falta reservar), aperitivo/copas en la Negrita
+- **Cancún:** puestos y comida callejera en Parque las Palapas, cena en **La Parrilla**, junto al Coco Bongo; el Día 12, entrada y bebidas en el Coco Bongo Beach Party. De mis otros viajes: en Cancún los precios son altos, sobre todo en la zona hotelera. Mi favorito es **Navíos**, en la zona hotelera: se cena en el muelle y a menudo hay un cocodrilo que te mira desde el agua. En La Parrilla la comida es normal, pero el sitio es muy mexicano, con mariachis (que no son de Yucatán sino del norte de México; pero estás en México). Para tacos, **El Socio Naiz**, en el centro: de los mejores que he comido en México, sitio bonito y precios altos. En la **Taquería Coapenitos**, también en el centro, los tacos son todavía mejores y el sitio más sencillo, quizá para comer.
+- **Valladolid:** cena libre en el casco histórico, a la que se llega a pie desde el hotel. Se come yucateco, como en Mérida: **Ix Cat Ik** hace cocina maya típica pero turística (a mí al cabo de un tiempo me había cansado); en **Conato 1910** se come bien.
+- **Mérida:** cena en la Mezcalería (La Fundación Mezcalería: local grande, no hace falta reservar, con música en vivo, perfecta para después de cenar), aperitivo/copas en la Negrita. Una cena en una casona con patio colonial es obligatoria. Por orden de preferencia: **Yerba Santa**, **Casa T'HŌ**, **Micaela Mar & Leña**, **MUGY**, el museo-restaurante de la cocina yucateca.
 - **Campeche/Temazcal Yax Ha:** cena incluida directamente en el Temazcal, antes de llegar a Campeche
 - **Uxmal:** comida típica (carne cocinada bajo tierra) en el restaurante Po' Pol Chac
 - **Tulum:** Caleta Tankah durante el día, Straw Hat por la noche

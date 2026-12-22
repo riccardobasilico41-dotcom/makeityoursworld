@@ -3,13 +3,13 @@
 **Stato bozza:** 🟡 in progress (a route combining several of Rick's real trips; practical information checked in October-November 2026, to recheck before departure; first-person memories only those given by Rick, none invented)
 **Periodo del viaggio:**
 **Durata:** 16 days, 15 nights
-**Compagni di viaggio:** an itinerary designed for independent travel, as a couple or small group, with a rental car picked up and returned in Cancún; alternatively Tren Maya and ADO buses between cities, with local tours for Calakmul and the waterfalls
+**Compagni di viaggio:** I've travelled the Yucatán in two ways, by rental car with friends and on a minibus with a group; this itinerary is designed for independent travel, as a couple or small group, with a rental car picked up and returned in Cancún; alternatively Tren Maya and ADO buses between cities, with local tours for Calakmul and the waterfalls
 **Categoria:** Nord America · Messico · Yucatán · Campeche · Chiapas · Quintana Roo · maya · archeologia · cenote · roadtrip · cultura
 
 ---
 
 ## Apertura personale
-I crossed the Yucatán on my *Mexico Beach Life* trip: Ek Balam, Chichén Itzá, Izamal, Mérida, Uxmal, Campeche and Bacalar come from there. Here I add Palenque and Calakmul, to close the loop towards Chiapas and the forest.
+I've travelled the Yucatán in two ways: by rental car with friends, and on a minibus with a group on my *Mexico Beach Life* trip. Ek Balam, Chichén Itzá, Izamal, Mérida, Uxmal, Campeche and Bacalar come from there. Here I add Palenque and Calakmul, to close the loop towards Chiapas and the forest.
 
 This is the route for people who want the Maya cities more than the beaches. You start in Cancún, cross colonial Yucatán to Mérida, drop down to the Gulf at Campeche, enter Chiapas for Palenque and head back towards the Caribbean via Calakmul, in the forest on the border with Guatemala. The last night is on the Bacalar lagoon.
 
@@ -40,7 +40,7 @@ The first evening a stroll and the street food of Parque las Palapas are enough,
 ### Day 2 — Ek Balam, the Xcanché cenote and Valladolid
 From Cancún you head inland. The first stop is **Ek Balam**, a Maya site smaller and much less crowded than Chichén Itzá, with a large acropolis and beautifully preserved stucco work. I visited it with a guide and then went to the **Xcanché cenote**, close by: you go down a staircase cut into the rock to the water. Next to the cenote I ate empanadas made on the spot in a palapa.
 
-In the afternoon you reach **Valladolid**, a quiet colonial town. In the evening you walk around the main square. In the centre there's also the Zací cenote.
+In the afternoon you reach **Valladolid**, a quiet colonial town. In the evening you walk around the main square. In the centre there's also the Zací cenote. In Valladolid the food is Yucatecan, as in Mérida: at **Conato 1910** you eat well; **Ix Cat Ik** does typical but touristy Maya cooking, which after a while I'd had enough of. Near Valladolid there's also the **Mayapán agave distillery**, nice to visit (guided visits of about half an hour with a tasting): it makes an agave spirit that can't be called mezcal or tequila, because Yucatán is outside the designation-of-origin areas.
 
 **In practice**
 - Ek Balam: 210 MXN INAH admission plus a 481 MXN CULTUR state fee for foreigners, so 691 MXN, plus 100 MXN parking for the ejido. Whether you can climb the acropolis depends on the current rules: ask at the ticket office.
@@ -48,7 +48,7 @@ In the afternoon you reach **Valladolid**, a quiet colonial town. In the evening
 ### Day 3 — Chichén Itzá at opening time and Izamal, towards Mérida
 You enter **Chichén Itzá** at 8 am, before the coaches from Cancún and the heat. I've been there four times; on the *Mexico Beach Life* visit I spent about two hours. I paid by card at the ticket office and, in the office behind the entrance, got the free stamp in my passport. For the visit I recommend **Alejandro**, a guide born twenty minutes from the site who speaks Spanish and English: his contact is on the Valladolid page.
 
-After lunch you go to **Izamal**, the yellow town, with the large Franciscan convent built on top of a Maya pyramid. My advice is not to waste time and money on souvenirs, because the town is expensive. If you want a swim along the way you can stop at the **Ik Kil cenote**, near Chichén Itzá: check the opening hours on site. In the evening you reach Mérida.
+After lunch you go to **Izamal**, the yellow town, with the large Franciscan convent built on top of a Maya pyramid. My advice is not to waste time and money on souvenirs, because the town is expensive. Truth be told, for me Izamal can be skipped: I'd give those hours to Mérida, which is beautiful and has plenty to do around it, between cenotes and ruins. If you have time on the morning of the day before, you can replace it with the Mayapán distillery in Valladolid. If you want a swim along the way you can stop at the **Ik Kil cenote**, near Chichén Itzá: check the opening hours on site. In the evening you reach Mérida.
 
 **In practice**
 - Chichén Itzá: since 2026 a single ticket covers the INAH fee and the state fee, at one ticket office. Open daily 8 am to 4 pm, last entry 3 pm.
@@ -56,7 +56,7 @@ After lunch you go to **Izamal**, the yellow town, with the large Franciscan con
 ### Day 4 — Mérida: the centre, the market and Paseo de Montejo
 **Mérida** is the capital of Yucatán and the base for the next two days. In the morning you explore the centre on foot: the **Plaza Grande** with its sixteenth-century cathedral, the Government Palace with Fernando Castro Pacheco's murals on the history of Yucatán, free to enter, then the **mercado municipal**, with fruit, spices and crafts. It's best to start early, because around midday the heat in town is heavy, and to spend the central hours in a shady courtyard or at the hotel. At the market you can also eat the classic Yucatecan dishes, such as cochinita pibil and panuchos.
 
-In the afternoon you walk along the **Paseo de Montejo**, the boulevard of mansions from the golden age of henequen, when agave fibre made the hacienda owners rich. *On Sunday mornings the boulevard is closed to cars and fills with bicycles, while the Plaza Grande has a market and music.* In the evening I went to La Negrita, which closes around 10 pm, and then to the Mezcalería, a large venue where you don't need to book.
+In the afternoon you walk along the **Paseo de Montejo**, the boulevard of mansions from the golden age of henequen, when agave fibre made the hacienda owners rich. *On Sunday mornings the boulevard is closed to cars and fills with bicycles, while the Plaza Grande has a market and music.* For dinner, a mansion with a colonial courtyard is a must in Mérida. In order of preference: **Yerba Santa**, **Casa T'HŌ**, **Micaela Mar & Leña**, **MUGY**. In the evening I went to La Negrita, which closes around 10 pm, and then to the Mezcalería (La Fundación Mezcalería), a large venue with live music where you don't need to book: perfect after dinner.
 
 **In practice:** Government Palace free to enter · at the market beware of people offering to take you to shops · in the centre you get around on foot or with ride apps, park the car at the hotel or in guarded car parks.
 
@@ -70,7 +70,7 @@ It's best to go early in the morning, when the light is better and the wind weak
 ### Day 6 — Uxmal
 From Mérida you head south on Federal Highway 261 to **Uxmal**, the great Puuc city, with the Pyramid of the Magician and the Nunnery Quadrangle. The Puuc style is recognisable from the façades: plain on the lower part, the upper part full of stone mosaics and masks of the rain god. The pyramid cannot be climbed, but from the terrace of the Governor's Palace you see the whole site, with the low forest around it. Arrive at opening time, 8 am: Uxmal closes earlier than other sites and the afternoon heat is strong.
 
-I visited it with a guide and then had lunch at **Po' Pol Chac**, with meat cooked underground. *Authorised guides are hired at the ticket office, with an INAH badge, not from people approaching you in the car park.* You sleep near Uxmal or in Santa Elena, so as to be already on the Puuc Route the next morning.
+Of all the Maya ruins I've seen, these are the ones I liked most. I visited it with a guide and then had lunch at **Po' Pol Chac**, with meat cooked underground. *Authorised guides are hired at the ticket office, with an INAH badge, not from people approaching you in the car park.* You sleep near Uxmal or in Santa Elena, so as to be already on the Puuc Route the next morning.
 
 **In practice**
 - Uxmal: 105 MXN INAH entry plus 461 MXN CULTUR state fee for foreigners, so 566 MXN. Open daily from 8 am to 4 pm, last entry at 3 pm.
@@ -125,7 +125,7 @@ You head back towards Escárcega and continue east on Federal Highway 186 to **X
 **In practice:** Palenque-Xpujil about 5-6 hours by car · fuel at Escárcega · Balam Ku, Becán and Xpuhil with INAH tickets of about 145-155 MXN each for foreigners, closing at 5 pm with last entry at 4 pm · eat early: places in Xpujil close early.
 
 ### Day 13 — Calakmul, in the Biosphere Reserve
-**Calakmul** was one of the two great powers of the Classic Maya world, rival of Tikal. Today it is a vast site buried in the forest of the Biosphere Reserve, a UNESCO World Heritage Site for both culture and nature. From the tallest pyramids you see only forest to the horizon. Along the trails you may meet monkeys, ocellated turkeys and toucans.
+**Calakmul** was one of the two great powers of the Classic Maya world, rival of Tikal. Today it is a vast site buried in the forest of the Biosphere Reserve, a UNESCO World Heritage Site for both culture and nature. From the tallest pyramids you see only forest to the horizon. Along the trails you may meet monkeys, ocellated turkeys and toucans. For me Calakmul is worth it, if you have the energy and the time: from Cancún or Mérida it's a long detour, which is why here it sits on the way back.
 
 You get there from Federal Highway 186: at the km 95 junction you take the reserve road, and the site is at km 60. There doesn't appear to be public transport to the ruins: you go by car or on a tour from Xpujil. Leave at dawn, because last entry is at 4 pm and the road inside the reserve is long and narrow.
 
@@ -166,6 +166,9 @@ Just the suggested areas here. Where I slept is on the destination pages.
 - **Bacalar:** on the lagoon front.
 
 ## Where to eat
+- **Cancún:** prices are high, especially in the hotel zone. My favourite is **Navíos**, in the hotel zone: you dine on a pier and there's often a crocodile staring at you from the water. For tacos, **El Socio Naiz**, downtown (among the best I've eaten in Mexico, a nice place with high prices), and **Taquería Coapenitos**, also downtown, even better and more basic, maybe for lunch. At **La Parrilla**, next to Coco Bongo, the food is ordinary but the place is very Mexican, with mariachis.
+- **Valladolid:** **Conato 1910**; **Ix Cat Ik** for Maya cooking, typical but touristy.
+- **Mérida:** a dinner in a mansion with a colonial courtyard: **Yerba Santa**, **Casa T'HŌ**, **Micaela Mar & Leña**, **MUGY**, in my order of preference. After dinner at the Mezcalería, with live music.
 - **Yucatán:** cochinita pibil, poc chuc, sopa de lima, papadzules, panuchos and salbutes; in Valladolid smoked longaniza; in Mérida street marquesitas in the evening.
 - **Campeche:** pan de cazón, camarones al coco and coctel campechano.
 - **Chiapas:** the region's coffee and chocolate; in Palenque simple food in town.
@@ -177,6 +180,8 @@ Just the suggested areas here. Where I slept is on the destination pages.
 **One-way with a flight from Villahermosa.** You do Cancún-Mérida-Campeche-Palenque and fly out of Villahermosa, in Tabasco, saving the return but losing Calakmul and Bacalar. The Foreign Office reports an increase in security incidents in Tabasco and frequent illegal roadblocks, urging extreme caution: that's why it isn't the main proposal here.
 
 **Without a car.** Tren Maya or ADO between Cancún, Valladolid, Mérida, Campeche, Palenque and Bacalar; organised tours for Celestún, the Puuc Route, Calakmul and, if the advice allows it, the waterfalls. It takes a few more days and you depend on timetables.
+
+**A few days on the coast.** If you end the loop by the sea, there are the day trips to the islands: **Isla Contoy** and **Cozumel** are worth it, where the snorkeling is nice but nothing extraordinary, except **El Cielo** and **El Cielito** in good weather; for me Isla Mujeres can be skipped. Boat trips cost around 100-150 dollars per person when I did them; today Isla Contoy starts at about 140-180, plus the park fee, only with authorised operators and at most 200 visitors a day. In **Akumal** you snorkel with turtles, nice but crowded. For closed cenotes, the best ones in my opinion, the area is between Tulum and Puerto Aventuras (Dos Ojos and the Sac Actun system): **Río Secreto** is very beautiful (the basic tour is around 89 dollars), but these cost about a third and are very similar. Tulum's ruins are beautiful but expensive, and for me Playa del Carmen is only worth passing through.
 
 **Día de los Muertos.** If you leave at the end of October you'll find Hanal Pixán in Mérida and the villages. For the three nights of the dead in Oaxaca there's the other trip, *Mexico, Día de los Muertos*.
 

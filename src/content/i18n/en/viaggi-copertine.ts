@@ -389,4 +389,8 @@ export const copertineViaggi: Record<string, CopertinaViaggio> = {
     immagine: '/images/viaggi/messico-yucatan-completo/copertina-uxmal-indovino-riccardo.webp',
     imageAlt: "The very steep stairway of the Pyramid of the Magician at Uxmal, against the sky",
   },
+  'messico-island-hopping': {
+    immagine: '/images/messico/holbox-riva-riccardo.jpg',
+    imageAlt: "Clear water on the white shore of Holbox, with palm trees and palapas on the horizon",
+  },
 }

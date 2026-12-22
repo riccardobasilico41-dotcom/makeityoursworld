@@ -4359,6 +4359,13 @@ export const creditiGiornoFoto: Record<string, Record<string, CreditoImmagine>> 
     "Giorno 11 — Chiang Rai: Tempio Blu e Baan Dam": { autore: 'Chainwit. (Wikimedia Commons)', licenza: 'CC BY-SA 4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Wat_Rong_Suea_Ten_(Blue_Temple,_Chiang_Rai)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99_(October_2021)_-_img_01.jpg' },
     "Giorno 12 — Il Triangolo d'oro: Sop Ruak, la Hall of Opium e Chiang Saen": { autore: 'CEphoto, Uwe Aranas (Wikimedia Commons)', licenza: 'CC BY-SA 3.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Sop-Ruak_Thailand_Golden-Triangle-03.jpg' },
   },
+  'messico-island-hopping': {
+    "Giorno 1 — Arrivo a Cancún": { autore: 'dronepicr (Wikimedia Commons)', licenza: 'CC BY 2.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_(22179809191).jpg' },
+    "Giorno 6 — Da Holbox a Valladolid": { autore: 'Adam Jones (Wikimedia Commons)', licenza: 'CC BY-SA 2.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Plaza_Scene_with_Iglesia_de_San_Gervasio_-_Valladolid_-_Yucatan_-_Mexico.jpg' },
+    "Giorno 8 — Da Valladolid a Tulum, il pomeriggio al mare": { autore: 'Erik Cleves Kristensen (Wikimedia Commons)', licenza: 'CC BY 2.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Maya_ruins_at_Tulum_2023_-_beach.jpg' },
+    "Giorno 11 — Da Tulum a Cozumel, passando per Playa del Carmen": { autore: 'Scott S Bateman (Wikimedia Commons)', licenza: 'CC BY-SA 4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Playa-del-carmen-beach.jpg' },
+    "Giorno 13 — Da Cozumel a Cancún": { autore: 'Matthew T Rader (Wikimedia Commons)', licenza: 'CC BY-SA 4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:A_beautiful_beach_in_Cancun,_Mexico.jpg' },
+  },
   'messico-yucatan-completo': {
     "Giorno 1 — Arrivo a Cancún": { autore: 'dronepicr (Wikimedia Commons)', licenza: 'CC BY 2.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_(22179809191).jpg' },
     "Giorno 2 — Ek Balam, il cenote Xcanché e Valladolid": { autore: 'Bernard DUPONT (Wikimedia Commons)', licenza: 'CC BY-SA 2.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:The_Acropolis_-_Ek_Balam_Yucatan_2020.jpg' },
