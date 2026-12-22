@@ -22,7 +22,7 @@ No rental car: you get around by ferry, ADO bus and a few tours. The only night 
 - **Time zone:** Quintana Roo (Cancún, Holbox, Tulum, Cozumel) is one hour ahead of Yucatán state (Valladolid, Chichén Itzá). It matters for opening times and buses on the Chichén Itzá day.
 - **Getting around:** first-class **ADO** buses between Cancún, Chiquilá (the port for Holbox), Valladolid, Tulum and Playa del Carmen; timetables and tickets on ado.com.mx or at the terminal. Ferries to Holbox and Cozumel. Organised tours for Isla Contoy and for snorkelling in Cozumel. In Tulum, colectivos and taxis with the price agreed first.
 - **Chiquilá-Holbox ferry:** two companies, 9 Hermanos and Holbox Express, about 330 pesos one way for an adult, 20-25 minutes' crossing, frequent sailings from about 6 am until 9-9.30 pm.
-- **Playa del Carmen-Cozumel ferry:** Ultramar and Xcaret Xailing, 35-45 minutes. Ultramar about 320 pesos one way plus a small municipal fee, Xcaret Xailing about 16 dollars (October 2026). The last ferries from Cozumel leave between 8 and 8.30 pm. There's no direct ferry from Cancún to Cozumel. A return ticket is only valid with the same company.
+- **Playa del Carmen-Cozumel ferry:** Ultramar and Xcaret Xailing, 35-45 minutes. Ultramar about 420 pesos one way plus a small municipal fee, Xcaret Xailing about 415 pesos (October 2026). The last ferries from Cozumel leave between 8 and 8.30 pm. There's no direct ferry from Cancún to Cozumel. A return ticket is only valid with the same company.
 - **Isla Contoy:** a national park, with no ferries. You can only go with authorised operators, up to 200 visitors a day, so book ahead. Park fee of 225 pesos per person in 2026, which operators often collect in cash at the pier.
 - **Safety:** the Riviera Maya isn't among the areas advised against, but government travel advice (e.g. GOV.UK) reports thefts in tourist centres. Authorised taxis at night, watch your drink in the bars of Playa del Carmen and Tulum.
 - **Health:** no compulsory vaccinations. Strong repellent for Holbox, especially in the evening at Punta Mosquito. Biodegradable sunscreen, or better a long-sleeved rash guard: in many cenotes and marine parks normal creams aren't allowed.
@@ -108,7 +108,7 @@ ADO bus from Tulum to **Playa del Carmen**, about 45 minutes, and then the ferry
 
 The afternoon is free: a walk on the seafront, a swim from one of the beaches south of town, and in the evening the sunset, which on the island you see over the sea towards the mainland. It's worth booking the next day's snorkelling trip here and asking how the sea is.
 
-**In practice:** ADO Tulum-Playa del Carmen about 45 minutes · ferry 35-45 minutes, Ultramar about 320 pesos one way plus the municipal fee, Xcaret Xailing about 16 dollars · return with the same company.
+**In practice:** ADO Tulum-Playa del Carmen about 45 minutes · ferry 35-45 minutes, Ultramar about 420 pesos one way plus the municipal fee, Xcaret Xailing about 415 pesos · return with the same company.
 
 ### Day 12 — Cozumel: snorkelling at El Cielo and El Cielito
 The snorkelling boat trip is done with an authorised operator of the **Arrecifes de Cozumel National Park**. In Cozumel the snorkelling is nice, nothing extreme, except **El Cielo** and **El Cielito**: in good weather they're the best. El Cielo is a white sandy bottom with shallow, clear water; trips usually combine it with a couple of spots on the reef.
@@ -179,7 +179,7 @@ Only the recommended areas here. Where I stayed is in the *Mexico Beach Life* tr
 The Riviera and the islands cost more than inland Yucatán: boat trips are the biggest item.
 - **Isla Contoy:** from about 140-180 dollars per person for the shared tour, plus the 225-peso park fee.
 - **Land admissions, per person, for foreigners:** Chichén Itzá 697 pesos, Tulum 165 plus 100 for the Parque del Jaguar.
-- **Ferries, one way:** Chiquilá-Holbox about 330 pesos; Playa del Carmen-Cozumel about 320 pesos with Ultramar or about 16 dollars with Xcaret Xailing.
+- **Ferries, one way:** Chiquilá-Holbox about 330 pesos; Playa del Carmen-Cozumel about 420 pesos with Ultramar or about 415 with Xcaret Xailing.
 - **Quintana Roo Visitax:** about 285 pesos per person.
 - **Whale shark, Cozumel snorkelling, accommodation:** prices vary a lot by season and operator; you see them when booking.
 

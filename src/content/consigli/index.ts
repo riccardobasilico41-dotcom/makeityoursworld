@@ -76,6 +76,7 @@ import { consiglioBerninaExpress } from './bernina-express-tirano-st-moritz'
 import { consiglioDomodossolaBerna } from './domodossola-berna-in-treno'
 import { consiglioDoveMangiareLima } from './dove-mangiare-a-lima'
 import { consiglioGiliTrawanganAirMeno } from './gili-trawangan-air-o-meno'
+import { consiglioIsoleCaraibiMessico } from './holbox-cozumel-isla-mujeres-o-contoy'
 
 /** Registro degli articoli «Consigli» (generato da tools/indice-consigli.mjs). */
 export const CONSIGLI: Consiglio[] = [
@@ -156,4 +157,5 @@ export const CONSIGLI: Consiglio[] = [
   consiglioDomodossolaBerna,
   consiglioDoveMangiareLima,
   consiglioGiliTrawanganAirMeno,
+  consiglioIsoleCaraibiMessico,
 ]

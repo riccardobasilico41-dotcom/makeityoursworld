@@ -22,7 +22,7 @@ Sin coche de alquiler: se va en ferri, autobús ADO y algún tour. La única noc
 - **Huso horario:** Quintana Roo (Cancún, Holbox, Tulum, Cozumel) va una hora por delante del estado de Yucatán (Valladolid, Chichén Itzá). Cuenta para los horarios de apertura y de los autobuses el día de Chichén Itzá.
 - **Cómo moverse:** autobuses **ADO** de primera clase entre Cancún, Chiquilá (el puerto para Holbox), Valladolid, Tulum y Playa del Carmen; horarios y billetes en ado.com.mx o en la terminal. Ferris a Holbox y Cozumel. Tours organizados para Isla Contoy y el snorkel en Cozumel. En Tulum, colectivos y taxis con el precio acordado antes.
 - **Ferri Chiquilá-Holbox:** dos compañías, 9 Hermanos y Holbox Express, unos 330 pesos por trayecto para un adulto, 20-25 minutos de travesía, salidas frecuentes desde las 6 aproximadamente hasta las 21-21.30.
-- **Ferri Playa del Carmen-Cozumel:** Ultramar y Xcaret Xailing, 35-45 minutos. Ultramar unos 320 pesos por trayecto más una pequeña tasa municipal, Xcaret Xailing unos 16 dólares (octubre de 2026). Los últimos ferris desde Cozumel salen entre las 20 y las 20.30. Desde Cancún no hay ferri directo a Cozumel. El billete de ida y vuelta solo vale con la misma compañía.
+- **Ferri Playa del Carmen-Cozumel:** Ultramar y Xcaret Xailing, 35-45 minutos. Ultramar unos 420 pesos por trayecto más una pequeña tasa municipal, Xcaret Xailing unos 415 pesos (octubre de 2026). Los últimos ferris desde Cozumel salen entre las 20 y las 20.30. Desde Cancún no hay ferri directo a Cozumel. El billete de ida y vuelta solo vale con la misma compañía.
 - **Isla Contoy:** parque nacional, sin ferris. Solo se va con los operadores autorizados, como máximo 200 visitantes al día, así que se reserva con tiempo. Cuota del parque de 225 pesos por persona en 2026, que los operadores suelen cobrar en efectivo en el muelle.
 - **Seguridad:** la Riviera Maya no está entre las zonas desaconsejadas, pero los avisos oficiales de viaje señalan robos en los centros turísticos. Taxis autorizados por la noche, ojo con la bebida en los bares de Playa del Carmen y Tulum.
 - **Salud:** ninguna vacuna obligatoria. Repelente fuerte para Holbox, sobre todo por la noche en Punta Mosquito. Protector solar biodegradable, o mejor una camiseta de baño de manga larga: en muchos cenotes y parques marinos las cremas normales no se permiten.
@@ -108,7 +108,7 @@ Autobús ADO de Tulum a **Playa del Carmen**, unos 45 minutos, y luego el ferri 
 
 La tarde es libre: una vuelta por el malecón, un baño en una de las playas al sur del pueblo, y por la noche la puesta de sol, que en la isla se ve sobre el mar hacia la costa. Conviene reservar aquí la salida de snorkel del día siguiente y preguntar cómo está el mar.
 
-**En la práctica:** ADO Tulum-Playa del Carmen unos 45 minutos · ferri 35-45 minutos, Ultramar unos 320 pesos por trayecto más la tasa municipal, Xcaret Xailing unos 16 dólares · ida y vuelta con la misma compañía.
+**En la práctica:** ADO Tulum-Playa del Carmen unos 45 minutos · ferri 35-45 minutos, Ultramar unos 420 pesos por trayecto más la tasa municipal, Xcaret Xailing unos 415 pesos · ida y vuelta con la misma compañía.
 
 ### Día 12 — Cozumel: el snorkel de El Cielo y El Cielito
 La salida en barco para hacer snorkel se hace con un operador autorizado del **Parque Nacional Arrecifes de Cozumel**. En Cozumel el snorkel es bonito, nada exagerado, salvo **El Cielo** y **El Cielito**: con buen tiempo son lo mejor. El Cielo es un fondo de arena blanca con agua baja y transparente; los tours suelen combinarlo con un par de puntos en el arrecife.
@@ -179,7 +179,7 @@ Aquí solo las zonas recomendadas. Dónde dormí yo está en el viaje *México B
 La Riviera y las islas cuestan más que el interior de Yucatán: las salidas en barco son la partida más pesada.
 - **Isla Contoy:** desde unos 140-180 dólares por persona en el tour compartido, más la cuota del parque de 225 pesos.
 - **Entradas en tierra, por persona, para extranjeros:** Chichén Itzá 697 pesos, Tulum 165 más 100 del Parque del Jaguar.
-- **Ferris, por trayecto:** Chiquilá-Holbox unos 330 pesos; Playa del Carmen-Cozumel unos 320 pesos con Ultramar o unos 16 dólares con Xcaret Xailing.
+- **Ferris, por trayecto:** Chiquilá-Holbox unos 330 pesos; Playa del Carmen-Cozumel unos 420 pesos con Ultramar o unos 415 con Xcaret Xailing.
 - **Visitax de Quintana Roo:** unos 285 pesos por persona.
 - **Tiburón ballena, snorkel en Cozumel, alojamiento:** los precios cambian mucho según la temporada y el operador; se ven al reservar.
 
