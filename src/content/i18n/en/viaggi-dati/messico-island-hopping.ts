@@ -62,6 +62,8 @@ export const messicoIslandHoppingMeta: TripMeta = {
       statoPernottamento: 'consigliato',
       intensita: 'medio',
       destinazioneSlug: 'cancun',
+      immagine: '/images/viaggi/messico-island-hopping/giorno-02-isla-contoy.webp',
+      imageAlt: 'The mangroves, inner lagoon and turquoise sea of Isla Contoy seen from above',
     },
     {
       titoloGiorno: 'Day 3 — From Cancún to Holbox',
@@ -134,6 +136,8 @@ export const messicoIslandHoppingMeta: TripMeta = {
       statoPernottamento: 'provato',
       intensita: 'medio',
       destinazioneSlug: 'tulum',
+      immagine: '/images/viaggi/messico-island-hopping/giorno-09-playa-paraiso.webp',
+      imageAlt: 'The white sand of Playa Paraíso in Tulum, with palms and a calm sea',
     },
     {
       titoloGiorno: 'Day 10 — A closed cenote in the Dos Ojos area',
@@ -162,6 +166,8 @@ export const messicoIslandHoppingMeta: TripMeta = {
       pernottamento: 'Cozumel, San Miguel',
       statoPernottamento: 'consigliato',
       intensita: 'leggero',
+      immagine: '/images/viaggi/messico-island-hopping/giorno-12-cozumel-arrecifes.webp',
+      imageAlt: 'Fish and corals on the seabed of the Arrecifes de Cozumel National Park',
     },
     {
       titoloGiorno: 'Day 13 — From Cozumel to Cancún',

@@ -4361,10 +4361,13 @@ export const creditiGiornoFoto: Record<string, Record<string, CreditoImmagine>> 
   },
   'messico-island-hopping': {
     "Giorno 1 — Arrivo a Cancún": { autore: 'dronepicr (Wikimedia Commons)', licenza: 'CC BY 2.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_(22179809191).jpg' },
+    "Giorno 2 — Isla Contoy, giornata in barca": { autore: 'Giorgio Galeotti (Wikimedia Commons)', licenza: 'CC BY 4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Isla_Contoy_-_Quintana_Roo,_Mexico_-_August_18,_2014_02.jpg' },
     "Giorno 6 — Da Holbox a Valladolid": { autore: 'Adam Jones (Wikimedia Commons)', licenza: 'CC BY-SA 2.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Plaza_Scene_with_Iglesia_de_San_Gervasio_-_Valladolid_-_Yucatan_-_Mexico.jpg' },
     "Giorno 8 — Da Valladolid a Tulum, il pomeriggio al mare": { autore: 'Erik Cleves Kristensen (Wikimedia Commons)', licenza: 'CC BY 2.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Maya_ruins_at_Tulum_2023_-_beach.jpg' },
     "Giorno 11 — Da Tulum a Cozumel, passando per Playa del Carmen": { autore: 'Scott S Bateman (Wikimedia Commons)', licenza: 'CC BY-SA 4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Playa-del-carmen-beach.jpg' },
     "Giorno 13 — Da Cozumel a Cancún": { autore: 'Matthew T Rader (Wikimedia Commons)', licenza: 'CC BY-SA 4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:A_beautiful_beach_in_Cancun,_Mexico.jpg' },
+    "Giorno 9 — Le rovine di Tulum e Playa Paraíso": { autore: 'Erik Cleves Kristensen (Wikimedia Commons)', licenza: 'CC BY 2.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Playa_Paraiso,_Tulum_QR_Oct_2023.jpg' },
+    "Giorno 12 — Cozumel: lo snorkeling di El Cielo ed El Cielito": { autore: 'Matthew T Rader (Wikimedia Commons)', licenza: 'CC BY-SA 4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Arrecifes_de_Cozumel_National_Park.jpg' },
   },
   'messico-yucatan-completo': {
     "Giorno 1 — Arrivo a Cancún": { autore: 'dronepicr (Wikimedia Commons)', licenza: 'CC BY 2.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_(22179809191).jpg' },

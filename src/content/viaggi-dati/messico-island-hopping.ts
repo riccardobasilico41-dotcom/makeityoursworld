@@ -76,6 +76,8 @@ export const messicoIslandHoppingMeta: TripMeta = {
       intensita: 'medio',
       costiNoti: 'tour condiviso da circa 140-180 USD, più la quota del parco di 225 MXN (2026)',
       destinazioneSlug: 'cancun',
+      immagine: '/images/viaggi/messico-island-hopping/giorno-02-isla-contoy.webp',
+      imageAlt: "Le mangrovie, la laguna interna e il mare turchese di Isla Contoy viste dall'alto",
     },
     {
       titoloGiorno: 'Giorno 3 — Da Cancún a Holbox',
@@ -148,6 +150,8 @@ export const messicoIslandHoppingMeta: TripMeta = {
       intensita: 'medio',
       costiNoti: '165 MXN tra parco nazionale e zona archeologica, più 100 MXN di Parque del Jaguar per gli stranieri (2026)',
       destinazioneSlug: 'tulum',
+      immagine: '/images/viaggi/messico-island-hopping/giorno-09-playa-paraiso.webp',
+      imageAlt: 'La sabbia bianca di Playa Paraíso a Tulum, con le palme e il mare calmo',
     },
     {
       titoloGiorno: 'Giorno 10 — Un cenote chiuso nella zona di Dos Ojos',
@@ -176,6 +180,8 @@ export const messicoIslandHoppingMeta: TripMeta = {
       pernottamento: 'Cozumel, San Miguel',
       statoPernottamento: 'consigliato',
       intensita: 'leggero',
+      immagine: '/images/viaggi/messico-island-hopping/giorno-12-cozumel-arrecifes.webp',
+      imageAlt: 'Pesci e coralli sul fondale del parco nazionale Arrecifes de Cozumel',
     },
     {
       titoloGiorno: 'Giorno 13 — Da Cozumel a Cancún',
