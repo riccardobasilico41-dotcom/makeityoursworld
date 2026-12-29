@@ -101,6 +101,7 @@ export default async function ConsiglioPage({ params }: { params: Promise<{ lang
         }
         meta={<p className="text-sm text-stone">{t.aggiornato} {data}</p>}
         media={{ tipo: 'foto', src: c.immagine, alt: c.imageAlt[lingua] }}
+        inAlto
       />
       <section className="sezione">
         <Container>

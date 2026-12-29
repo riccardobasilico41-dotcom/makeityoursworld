@@ -57,6 +57,7 @@ export async function PageHeader({
   compatto,
   grande,
   timbro,
+  inAlto,
 }: {
   crumbs?: Crumb[]
   eyebrow?: ReactNode
@@ -87,6 +88,11 @@ export async function PageHeader({
   /** Elemento sopra l'angolo della foto (il timbro del viaggio); solo nella testata con la foto accanto. */
   timbro?: ReactNode
   luogo?: string
+  /**
+   * Con la foto accanto: testo allineato in alto sotto le briciole invece che spinto in basso
+   * (articoli «Consigli», dove la foto è alta e il titolo restava a metà con un vuoto sopra).
+   */
+  inAlto?: boolean
 }) {
   const lingua = await linguaCorrente()
   const chiaro = pieno && !!media
@@ -185,7 +191,7 @@ export async function PageHeader({
     <section className={`grid border-b-2 border-ink lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] ${compatto ? '' : 'lg:min-h-[min(46rem,calc(100dvh-4rem))]'}`}>
       <div className={`flex flex-col px-6 pb-12 pt-8 sm:px-8 sm:pt-10 lg:px-12 ${compatto ? 'lg:pb-10' : 'lg:pb-14'}`}>
         {briciole}
-        <div className={`lg:mt-auto ${briciole ? (compatto ? 'mt-6 lg:pt-6' : 'mt-8 lg:pt-12') : ''}`}>{corpo}</div>
+        <div className={`${inAlto ? '' : 'lg:mt-auto'} ${briciole ? (compatto || inAlto ? 'mt-6 lg:pt-6' : 'mt-8 lg:pt-12') : ''}`}>{corpo}</div>
       </div>
       {/* sotto lg la foto apre la pagina (prima arrivava dopo titolo, sintesi e «In breve», a schermate di distanza) */}
       <figure className="relative order-first m-0 flex flex-col border-b-2 border-ink lg:order-none lg:border-b-0">

@@ -67,6 +67,17 @@ export function Prose({ children, className = '' }: { children: string; classNam
               return <Link href={canonico(href).percorso} {...resto}>{figli}</Link>
             return <a href={href} {...resto}>{figli}</a>
           },
+          // tabelle larghe (3+ colonne): su schermo stretto scorrono in orizzontale, con l'avviso «Scorri»
+          // sopra (testo da CSS secondo :lang, vedi .tabella-scorre in globals.css); da 640 px nessun cambiamento
+          table({ node: _n, ...resto }) {
+            return (
+              <div className="tabella-scorre">
+                <div className="tabella-scorre-area">
+                  <table {...resto} />
+                </div>
+              </div>
+            )
+          },
           p({ children: figli }) {
             const r = ricordoDa(figli)
             if (r) return <CardRicordo etichetta={r.etichetta} className="my-10">{r.corpo}</CardRicordo>

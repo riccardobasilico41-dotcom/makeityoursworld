@@ -82,6 +82,12 @@ import { consiglioDoveMangiareMerida } from './dove-mangiare-a-merida'
 import { consiglioDoveMangiareValladolid } from './dove-mangiare-a-valladolid'
 import { consiglioDoveMangiareTulum } from './dove-mangiare-a-tulum'
 import { consiglioQualiCenote } from './quali-cenote-scegliere'
+import { consiglioQuandoMessico } from './quando-andare-in-messico'
+import { consiglioCostoMessico } from './quanto-costa-un-viaggio-in-messico'
+import { consiglioQuandoIslanda } from './quando-andare-in-islanda'
+import { consiglioCostoIslanda } from './quanto-costa-un-viaggio-in-islanda'
+import { consiglioQuandoMarocco } from './quando-andare-in-marocco'
+import { consiglioCostoMarocco } from './quanto-costa-un-viaggio-in-marocco'
 
 /** Registro degli articoli «Consigli» (generato da tools/indice-consigli.mjs). */
 export const CONSIGLI: Consiglio[] = [
@@ -168,4 +174,10 @@ export const CONSIGLI: Consiglio[] = [
   consiglioDoveMangiareValladolid,
   consiglioDoveMangiareTulum,
   consiglioQualiCenote,
+  consiglioQuandoMessico,
+  consiglioCostoMessico,
+  consiglioQuandoIslanda,
+  consiglioCostoIslanda,
+  consiglioQuandoMarocco,
+  consiglioCostoMarocco,
 ]
