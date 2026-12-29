@@ -5,7 +5,6 @@ import { consiglioIslandaTenda } from './islanda-in-tenda'
 import { consiglioQuandoGiappone } from './quando-andare-in-giappone'
 import { consiglioCostoIndia } from './quanto-costa-un-viaggio-in-india'
 import { consiglioThailandiaMare } from './thailandia-quale-mare-quando'
-import { consiglioBangkokRooftopBar } from './bangkok-rooftop-bar'
 import { consiglioCittaDelMessicoDiSera } from './citta-del-messico-di-sera'
 import { consiglioDoveDormireBangkok } from './dove-dormire-a-bangkok'
 import { consiglioDoveDormireCittaDelMessico } from './dove-dormire-a-citta-del-messico'
@@ -72,22 +71,39 @@ import { consiglioMessicoOCostaRica } from './messico-o-costa-rica'
 import { consiglioPeruOBolivia } from './peru-o-bolivia'
 import { consiglioPortogalloOSpagnaNord } from './portogallo-o-spagna-del-nord'
 import { consiglioSriLankaOMaldive } from './sri-lanka-o-maldive'
+import { consiglioBangkokRooftopBar } from './bangkok-rooftop-bar'
 import { consiglioBerninaExpress } from './bernina-express-tirano-st-moritz'
 import { consiglioDomodossolaBerna } from './domodossola-berna-in-treno'
 import { consiglioDoveMangiareLima } from './dove-mangiare-a-lima'
 import { consiglioGiliTrawanganAirMeno } from './gili-trawangan-air-o-meno'
-import { consiglioIsoleCaraibiMessico } from './holbox-cozumel-isla-mujeres-o-contoy'
 import { consiglioDoveMangiareCancun } from './dove-mangiare-a-cancun'
 import { consiglioDoveMangiareMerida } from './dove-mangiare-a-merida'
-import { consiglioDoveMangiareValladolid } from './dove-mangiare-a-valladolid'
 import { consiglioDoveMangiareTulum } from './dove-mangiare-a-tulum'
+import { consiglioDoveMangiareValladolid } from './dove-mangiare-a-valladolid'
+import { consiglioIsoleCaraibiMessico } from './holbox-cozumel-isla-mujeres-o-contoy'
 import { consiglioQualiCenote } from './quali-cenote-scegliere'
-import { consiglioQuandoMessico } from './quando-andare-in-messico'
-import { consiglioCostoMessico } from './quanto-costa-un-viaggio-in-messico'
+import { consiglioQuandoBali } from './quando-andare-a-bali'
+import { consiglioQuandoCostaRica } from './quando-andare-in-costa-rica'
+import { consiglioQuandoGiordania } from './quando-andare-in-giordania'
+import { consiglioQuandoIndia } from './quando-andare-in-india'
 import { consiglioQuandoIslanda } from './quando-andare-in-islanda'
-import { consiglioCostoIslanda } from './quanto-costa-un-viaggio-in-islanda'
 import { consiglioQuandoMarocco } from './quando-andare-in-marocco'
+import { consiglioQuandoMessico } from './quando-andare-in-messico'
+import { consiglioQuandoNorvegia } from './quando-andare-in-norvegia'
+import { consiglioQuandoPeru } from './quando-andare-in-peru'
+import { consiglioQuandoSriLanka } from './quando-andare-in-sri-lanka'
+import { consiglioQuandoThailandia } from './quando-andare-in-thailandia'
+import { consiglioCostoBali } from './quanto-costa-un-viaggio-a-bali'
+import { consiglioCostoCostaRica } from './quanto-costa-un-viaggio-in-costa-rica'
+import { consiglioCostoGiappone } from './quanto-costa-un-viaggio-in-giappone'
+import { consiglioCostoGiordania } from './quanto-costa-un-viaggio-in-giordania'
+import { consiglioCostoIslanda } from './quanto-costa-un-viaggio-in-islanda'
 import { consiglioCostoMarocco } from './quanto-costa-un-viaggio-in-marocco'
+import { consiglioCostoMessico } from './quanto-costa-un-viaggio-in-messico'
+import { consiglioCostoNorvegia } from './quanto-costa-un-viaggio-in-norvegia'
+import { consiglioCostoPeru } from './quanto-costa-un-viaggio-in-peru'
+import { consiglioCostoSriLanka } from './quanto-costa-un-viaggio-in-sri-lanka'
+import { consiglioCostoThailandia } from './quanto-costa-un-viaggio-in-thailandia'
 
 /** Registro degli articoli «Consigli» (generato da tools/indice-consigli.mjs). */
 export const CONSIGLI: Consiglio[] = [
@@ -97,7 +113,6 @@ export const CONSIGLI: Consiglio[] = [
   consiglioQuandoGiappone,
   consiglioCostoIndia,
   consiglioThailandiaMare,
-  consiglioBangkokRooftopBar,
   consiglioCittaDelMessicoDiSera,
   consiglioDoveDormireBangkok,
   consiglioDoveDormireCittaDelMessico,
@@ -164,20 +179,37 @@ export const CONSIGLI: Consiglio[] = [
   consiglioPeruOBolivia,
   consiglioPortogalloOSpagnaNord,
   consiglioSriLankaOMaldive,
+  consiglioBangkokRooftopBar,
   consiglioBerninaExpress,
   consiglioDomodossolaBerna,
   consiglioDoveMangiareLima,
   consiglioGiliTrawanganAirMeno,
-  consiglioIsoleCaraibiMessico,
   consiglioDoveMangiareCancun,
   consiglioDoveMangiareMerida,
-  consiglioDoveMangiareValladolid,
   consiglioDoveMangiareTulum,
+  consiglioDoveMangiareValladolid,
+  consiglioIsoleCaraibiMessico,
   consiglioQualiCenote,
-  consiglioQuandoMessico,
-  consiglioCostoMessico,
+  consiglioQuandoBali,
+  consiglioQuandoCostaRica,
+  consiglioQuandoGiordania,
+  consiglioQuandoIndia,
   consiglioQuandoIslanda,
-  consiglioCostoIslanda,
   consiglioQuandoMarocco,
+  consiglioQuandoMessico,
+  consiglioQuandoNorvegia,
+  consiglioQuandoPeru,
+  consiglioQuandoSriLanka,
+  consiglioQuandoThailandia,
+  consiglioCostoBali,
+  consiglioCostoCostaRica,
+  consiglioCostoGiappone,
+  consiglioCostoGiordania,
+  consiglioCostoIslanda,
   consiglioCostoMarocco,
+  consiglioCostoMessico,
+  consiglioCostoNorvegia,
+  consiglioCostoPeru,
+  consiglioCostoSriLanka,
+  consiglioCostoThailandia,
 ]
