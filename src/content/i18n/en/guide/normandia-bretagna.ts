@@ -67,7 +67,7 @@ export const guidaNormandiaBretagna: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Rouen (name not noted down).',
+      dormire: 'Rouen.',
     },
     {
       numero: 2,
@@ -92,7 +92,7 @@ export const guidaNormandiaBretagna: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Bayeux, three nights (name not noted down).',
+      dormire: 'Bayeux, three nights.',
     },
     {
       numero: 3,
@@ -162,7 +162,7 @@ export const guidaNormandiaBretagna: Guida = {
         { nome: 'Vieux Bassin, Honfleur', indirizzo: 'Quai Sainte-Catherine, 14600 Honfleur', gps: [49.42045, 0.23259], fonti: ['ban'] },
       ],
       mangiare: [],
-      dormire: 'Near Mont-Saint-Michel (name not noted down).',
+      dormire: 'Near Mont-Saint-Michel.',
       nota: 'This is the longest day of driving: almost 380 km.',
     },
     {
@@ -186,7 +186,7 @@ export const guidaNormandiaBretagna: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'In the Mont-Saint-Michel bay (name not noted down).',
+      dormire: 'In the Mont-Saint-Michel bay.',
       nota: 'Check the spring tide calendar before you leave. Never cross the bay on foot on your own.',
     },
     {
@@ -203,7 +203,7 @@ export const guidaNormandiaBretagna: Guida = {
         { nome: 'Ramparts of Saint-Malo (intra-muros)', indirizzo: 'Porte Saint-Vincent, 35400 Saint-Malo', gps: [48.65059, -2.0232], nota: 'The walk round the walls is free.', fonti: ['ban'] },
       ],
       mangiare: [],
-      dormire: 'Saint-Malo (name not noted down).',
+      dormire: 'Saint-Malo.',
     },
     {
       numero: 8,
@@ -216,7 +216,7 @@ export const guidaNormandiaBretagna: Guida = {
       ],
       luoghi: [{ nome: 'Dinan, walled town', indirizzo: 'Dinan (Côtes-d\'Armor)', gps: [48.44657, -2.05392], fonti: ['ban'] }],
       mangiare: [],
-      dormire: 'Perros-Guirec area, two nights (name not noted down).',
+      dormire: 'Perros-Guirec area, two nights.',
     },
     {
       numero: 9,
@@ -238,7 +238,7 @@ export const guidaNormandiaBretagna: Guida = {
       tratte: [{ da: 'Ploumanac\'h', a: 'Crozon', km: 130, minuti: 139 }],
       luoghi: [{ nome: 'Crozon Peninsula', indirizzo: 'Crozon (Finistère)', gps: [48.23889, -4.46993], fonti: ['ban'] }],
       mangiare: [],
-      dormire: 'Crozon Peninsula (name not noted down).',
+      dormire: 'Crozon Peninsula.',
     },
     {
       numero: 11,
@@ -259,7 +259,7 @@ export const guidaNormandiaBretagna: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Carnac or Vannes (name not noted down).',
+      dormire: 'Carnac or Vannes.',
     },
     {
       numero: 12,

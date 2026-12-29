@@ -157,7 +157,7 @@ export const guidaCorea: Guida = {
       tratte: [{ da: 'Sokcho', a: 'Andong', km: 288, minuti: 238 }],
       luoghi: [],
       mangiare: [],
-      dormire: 'Hanok nel villaggio di Hahoe (nome non annotato).',
+      dormire: 'Hanok nel villaggio di Hahoe.',
     },
     {
       numero: 8,

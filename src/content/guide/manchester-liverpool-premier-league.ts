@@ -58,14 +58,14 @@ export const guidaManchesterLiverpoolPremierLeague: Guida = {
     "ETA a 20 £, budget in sterline con il cambio BCE del 2 dicembre 2026, valigia e frasario",
   ],
   tappe: [
-    { nome: 'Manchester', gps: [53.4808, -2.2426], giorno: 'G1-G2, G5', etichetta: 'destra' },
+    { nome: 'Manchester', gps: [53.4808, -2.2426], giorno: 'G1-G2, Est. 1', etichetta: 'destra' },
     { nome: 'Liverpool', gps: [53.4084, -2.9916], giorno: 'G3-G4', etichetta: 'sinistra' },
-    { nome: 'Edale', gps: [53.366, -1.816], giorno: 'G5', etichetta: 'sopra' },
-    { nome: 'Castleton', gps: [53.344, -1.775], giorno: 'G5', etichetta: 'destra' },
-    { nome: 'Windermere e Bowness', gps: [54.3583, -2.9361], giorno: 'G6', etichetta: 'destra' },
-    { nome: 'Ambleside', gps: [54.43, -2.963], giorno: 'G6', etichetta: 'destra' },
-    { nome: 'Grasmere', gps: [54.4585, -3.0236], giorno: 'G6-G7', etichetta: 'sinistra' },
-    { nome: 'Keswick', gps: [54.6013, -3.1349], giorno: 'G7', etichetta: 'sopra' },
+    { nome: 'Edale', gps: [53.366, -1.816], giorno: 'Est. 1', etichetta: 'sopra' },
+    { nome: 'Castleton', gps: [53.344, -1.775], giorno: 'Est. 1', etichetta: 'destra' },
+    { nome: 'Windermere e Bowness', gps: [54.3583, -2.9361], giorno: 'Est. 2', etichetta: 'destra' },
+    { nome: 'Ambleside', gps: [54.43, -2.963], giorno: 'Est. 2', etichetta: 'destra' },
+    { nome: 'Grasmere', gps: [54.4585, -3.0236], giorno: 'Est. 2-3', etichetta: 'sinistra' },
+    { nome: 'Keswick', gps: [54.6013, -3.1349], giorno: 'Est. 3', etichetta: 'sopra' },
   ],
   giorni: [
     {
@@ -156,7 +156,8 @@ export const guidaManchesterLiverpoolPremierLeague: Guida = {
     },
     {
       numero: 5,
-      titolo: 'Estensione: Peak District, da Edale a Castleton per Mam Tor',
+      estensione: 1,
+      titolo: 'Peak District, da Edale a Castleton per Mam Tor',
       paginaSito: '/destinazioni/inghilterra/peak-district',
       racconto:
         "Il treno della Hope Valley arriva a Edale in tre quarti d'ora circa. Edale è il villaggio in fondo alla valle dove comincia la Pennine Way. Da qui si sale su Mam Tor, la «collina che trema», e si cammina lungo il crinale con la valle di Edale da una parte e la Hope Valley dall'altra. Si scende a Castleton, il villaggio delle grotte: la Peak Cavern ha l'ingresso più grande del paese, la Speedwell Cavern si visita in barca in una miniera allagata. Per tornare si va a piedi alla stazione di Hope, o con il bus 272 per Hathersage e il treno.",
@@ -174,12 +175,13 @@ export const guidaManchesterLiverpoolPremierLeague: Guida = {
       ],
       mangiare: [],
       dormire: 'Di nuovo a Manchester centro. Chi resta trova pub con camere a Castleton e nella Hope Valley.',
-      nota: "Con nebbia e vento il crinale non è piacevole: guarda il meteo la sera prima. Il Giorno 5 si fa anche in giornata da Manchester, da solo.",
+      nota: "Con nebbia e vento il crinale non è piacevole: guarda il meteo la sera prima. L'Estensione 1 si fa anche in giornata da Manchester, da sola.",
       costiNoti: ['Peak Cavern 22,25 £ online', 'Speedwell Cavern 23,50 £ online'],
     },
     {
       numero: 6,
-      titolo: 'Estensione: Lake District, Windermere, Ambleside e Grasmere',
+      estensione: 2,
+      titolo: 'Lake District, Windermere, Ambleside e Grasmere',
       paginaSito: '/destinazioni/inghilterra/lake-district',
       racconto:
         "Da Manchester Piccadilly o dall'aeroporto i treni Northern arrivano diretti a Windermere in poco più di due ore. Si scende a Bowness, sul lago, e si prende il battello fino ad Ambleside, all'altro capo del lago più lungo d'Inghilterra. Da Ambleside il bus 599 o il 555 porta a Grasmere, il villaggio di William Wordsworth: la Dove Cottage, dove ha vissuto, il museo accanto e la tomba nel cimitero di St Oswald. Intorno al lago di Grasmere ci sono passeggiate facili, anche di un'ora.",
@@ -202,7 +204,8 @@ export const guidaManchesterLiverpoolPremierLeague: Guida = {
     },
     {
       numero: 7,
-      titolo: 'Estensione: Keswick, Derwentwater e Catbells, poi il rientro',
+      estensione: 3,
+      titolo: 'Keswick, Derwentwater e Catbells, poi il rientro',
       paginaSito: '/destinazioni/inghilterra/lake-district',
       racconto:
         "Il bus 555 porta da Grasmere a Keswick, sul lago di Derwentwater. Dal molo parte la Keswick Launch, il battello che fa il giro del lago: si scende a Hawes End e si sale su Catbells, la collina con la vista sul lago e sulle montagne. La salita è breve ma ripida, con un tratto finale sulle rocce. Tornati a Keswick, mezz'ora a piedi porta al Castlerigg Stone Circle, il cerchio di pietre preistorico tra le montagne. Nel pomeriggio il 555 riporta a Windermere, e da lì il treno va a Manchester e all'aeroporto.",
@@ -262,8 +265,8 @@ export const guidaManchesterLiverpoolPremierLeague: Guida = {
       titolo: 'Varianti',
       righe: [
         { voce: '3 giorni', valore: 'Un giorno e mezzo a Manchester e uno e mezzo a Liverpool, con la partita o il tour di un solo stadio.' },
-        { voce: 'Solo il Peak District', valore: 'Basta il Giorno 5, in giornata da Manchester. Con l\'auto si aggiungono Chatsworth e Bakewell.' },
-        { voce: 'Solo il Lake District', valore: 'I Giorni 6 e 7, con una notte in più per fare tutto con calma, o per Ullswater e Aira Force.' },
+        { voce: 'Solo il Peak District', valore: 'Basta l\'Estensione 1, in giornata da Manchester. Con l\'auto si aggiungono Chatsworth e Bakewell.' },
+        { voce: 'Solo il Lake District', valore: 'Le Estensioni 2 e 3, con una notte in più per fare tutto con calma, o per Ullswater e Aira Force.' },
         { voce: 'Con Londra', valore: 'Da Liverpool Lime Street i treni Avanti West Coast vanno diretti a Londra Euston, e da lì l\'itinerario Londra e le Cotswolds del sito.' },
       ],
     },

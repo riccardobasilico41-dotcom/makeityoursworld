@@ -54,6 +54,7 @@ export type TestiStampa = {
   daFareACasa: string
   giorno: (n: number) => string
   giorni: (da: number, a: number) => string
+  estensione: (n: number) => string
   sulSitoQr: string
   foto: (autore: string, licenza: string) => string
   laStrada: string
@@ -129,6 +130,7 @@ export const TESTI_STAMPA: Record<Lingua, TestiStampa> = {
     daFareACasa: 'Da fare a casa',
     giorno: (n) => `Giorno ${n}`,
     giorni: (da, a) => `Giorni ${da}-${a}`,
+    estensione: (n) => `Estensione ${n}`,
     sulSitoQr: 'sul sito',
     foto: (a, l) => `Foto: ${a}, ${l}`,
     laStrada: 'La strada',
@@ -202,6 +204,7 @@ export const TESTI_STAMPA: Record<Lingua, TestiStampa> = {
     daFareACasa: 'To do at home',
     giorno: (n) => `Day ${n}`,
     giorni: (da, a) => `Days ${da}-${a}`,
+    estensione: (n) => `Extension ${n}`,
     sulSitoQr: 'on the website',
     foto: (a, l) => `Photo: ${a}, ${l}`,
     laStrada: 'The road',
@@ -275,6 +278,7 @@ export const TESTI_STAMPA: Record<Lingua, TestiStampa> = {
     daFareACasa: 'Para hacer en casa',
     giorno: (n) => `Día ${n}`,
     giorni: (da, a) => `Días ${da}-${a}`,
+    estensione: (n) => `Extensión ${n}`,
     sulSitoQr: 'en la web',
     foto: (a, l) => `Foto: ${a}, ${l}`,
     laStrada: 'La carretera',

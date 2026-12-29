@@ -83,7 +83,7 @@ export const guidaCostieraEIsole: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Praiano, Minori or Salerno (accommodation not noted). In season, Praiano and Minori cost a fraction of Positano and Amalfi, on the same coast.',
+      dormire: 'Praiano, Minori or Salerno. In season, Praiano and Minori cost a fraction of Positano and Amalfi, on the same coast.',
       nota: 'From Naples you can also reach the coast by hydrofoil from Molo Beverello (Alilauro and NLG have sailings to Positano and Amalfi): Beverello is the hydrofoil port, Calata Porta di Massa the one for ferries carrying vehicles.',
     },
     {
@@ -238,7 +238,7 @@ export const guidaCostieraEIsole: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Capri, at least one night (accommodation not noted). It costs more, but in the evening the island is a different place.',
+      dormire: 'Capri, at least one night. It costs more, but in the evening the island is a different place.',
       nota: 'Capri as a day trip from Naples in high season is the mistake not to make: you arrive with the crowds and leave before the island empties.',
     },
     {
@@ -317,7 +317,7 @@ export const guidaCostieraEIsole: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Ischia, western side, Forio-Panza area (accommodation not noted): close to the spas, the sunsets and Sorgeto.',
+      dormire: 'Ischia, western side, Forio-Panza area: close to the spas, the sunsets and Sorgeto.',
       nota: 'The name of the thermal park is not noted in the trip: on the western side there are several, paid, with a day ticket.',
     },
     {

@@ -74,7 +74,7 @@ export const guidaTromso: Guida = {
         { nome: 'Fjellheisen, Storsteinen cable car', indirizzo: 'Solliveien 12, 9020 Tromsdalen', orari: 'Every day 9-24, one cabin every half hour (on the hour and half past)', biglietto: 'Return 645 NOK adults, 310 NOK ages 3-15; one way 415 NOK', web: 'fjellheisen.no', gps: [69.64096, 18.98724], nota: 'At the top, on Mount Storsteinen, a viewpoint over the city and the fjords. Up there it is much colder than in town.', fonti: ['fjellheisen', 'osm'] },
       ],
       mangiare: [],
-      dormire: 'In the centre, harbour and Storgata area (hotel name not noted): within walking distance of everything and of the meeting point for almost all excursions. A double room in a central hotel in high season is around €140-170 a night.',
+      dormire: 'In the centre, harbour and Storgata area: within walking distance of everything and of the meeting point for almost all excursions. A double room in a central hotel in high season is around €140-170 a night.',
       nota: 'Shoe microspikes: icy pavements are the city\'s first danger.',
       costiNoti: ['Fjellheisen 645 NOK return', 'Arctic Cathedral 90 NOK'],
     },

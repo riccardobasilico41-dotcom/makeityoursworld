@@ -186,7 +186,8 @@ function Mappa({ g, aria }: { g: Guida; aria: string }) {
 }
 
 // Dati ed etichette sempre nella stessa lingua: quella della traduzione se c'è, altrimenti l'italiano.
-const etichettaGiorno = (d: GiornoGuida, t: TestiStampa) => (d.fino ? t.giorni(d.numero, d.fino) : t.giorno(d.numero))
+const etichettaGiorno = (d: GiornoGuida, t: TestiStampa) =>
+  d.estensione ? t.estensione(d.estensione) : d.fino ? t.giorni(d.numero, d.fino) : t.giorno(d.numero)
 
 /* ---------- Pagina ---------- */
 
@@ -217,7 +218,7 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
     { senza: 0, con: 0 },
   )
   // Giorni del viaggio, non schede: una scheda può coprire più giorni (`fino`), es. California 9 schede = 19 giorni.
-  const giorniTotali = Math.max(...g.giorni.map((d) => d.fino ?? d.numero))
+  const giorniTotali = Math.max(...g.giorni.filter((d) => !d.estensione).map((d) => d.fino ?? d.numero))
   const kmTotali = g.giorni.flatMap((d) => d.tratte).reduce((a, t) => a + t.km, 0)
 
   return (
@@ -286,7 +287,7 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
                 {g.giorni.flatMap((d) =>
                   d.tratte.map((t, i) => (
                     <tr key={`${d.numero}-${i}`}>
-                      <td>{i === 0 ? d.numero : ''}</td>
+                      <td>{i === 0 ? (d.estensione ? `+${d.estensione}` : d.numero) : ''}</td>
                       <td>{t.da} → {t.a}{t.mezzo && <span className="piccolo"> · {t.mezzo}</span>}</td>
                       <td className="num">{t.km}</td>
                       <td className="num">{ore(t.minuti)}</td>
@@ -352,7 +353,7 @@ export default async function GuidaStampa({ params, searchParams }: PageProps<'/
         return (
           <section key={d.numero} className="pagina giorno">
             <div className="giorno-testa">
-              <span className="giorno-num">{d.numero}{d.fino ? <span className="giorno-fino">-{d.fino}</span> : null}</span>
+              <span className="giorno-num">{d.estensione ? `+${d.estensione}` : d.numero}{d.fino ? <span className="giorno-fino">-{d.fino}</span> : null}</span>
               <div className="giorno-titolo">
                 <p className="occhiello rosso">{etichettaGiorno(d, t)}</p>
                 <h2>{d.titolo}</h2>

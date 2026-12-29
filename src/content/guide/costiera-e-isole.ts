@@ -76,7 +76,7 @@ export const guidaCostieraEIsole: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Praiano, Minori o Salerno (alloggio non annotato). In stagione, Praiano e Minori costano una frazione di Positano e Amalfi, sulla stessa costa.',
+      dormire: 'Praiano, Minori o Salerno. In stagione, Praiano e Minori costano una frazione di Positano e Amalfi, sulla stessa costa.',
       nota: 'Da Napoli si arriva in Costiera anche in aliscafo dal Molo Beverello (Alilauro e NLG hanno corse per Positano e Amalfi): il Beverello è il porto degli aliscafi, Calata Porta di Massa quello dei traghetti con i veicoli.',
     },
     {
@@ -231,7 +231,7 @@ export const guidaCostieraEIsole: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Capri, almeno una notte (alloggio non annotato). Costa di più, ma la sera l\'isola è un\'altra.',
+      dormire: 'Capri, almeno una notte. Costa di più, ma la sera l\'isola è un\'altra.',
       nota: 'Capri in giornata da Napoli in alta stagione è l\'errore da non fare: si arriva con la folla e si riparte prima che l\'isola si svuoti.',
     },
     {
@@ -310,7 +310,7 @@ export const guidaCostieraEIsole: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Ischia, versante occidentale, zona Forio-Panza (alloggio non annotato): vicino a terme, tramonti e Sorgeto.',
+      dormire: 'Ischia, versante occidentale, zona Forio-Panza: vicino a terme, tramonti e Sorgeto.',
       nota: 'Il nome del parco termale non è annotato nel viaggio: sul versante occidentale ce ne sono diversi, a pagamento con ingresso a giornata.',
     },
     {

@@ -76,7 +76,7 @@ export const guidaIrlandaDueIrlande: Guida = {
         { nome: "Ha'penny Bridge", indirizzo: 'Sul Liffey, tra Temple Bar e Liffey Street', biglietto: 'Gratuito', gps: [53.34633, -6.26313], fonti: ['osm'] },
       ],
       mangiare: [],
-      dormire: "Due notti in centro, a piedi dal Trinity College. Nomi degli alloggi non annotati nel viaggio.",
+      dormire: "Due notti in centro, a piedi dal Trinity College.",
       nota: "Nei pub di Temple Bar la pinta costa di più: le sessioni di musica cominciano di solito dopo cena. Dublin Castle e la Chester Beatty restano chiusi fino a fine 2026 per la presidenza irlandese dell'UE.",
       costiNoti: ['Pullman espresso aeroporto-centro circa 8-10 € a tratta', 'Taxi circa 30-45 €', 'Kilmainham Gaol 8 €'],
     },

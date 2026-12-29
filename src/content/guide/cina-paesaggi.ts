@@ -93,7 +93,7 @@ export const guidaCinaPaesaggi: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Guesthouse nel borgo, affacciata sul fiume (nome non annotato).',
+      dormire: 'Guesthouse nel borgo, affacciata sul fiume.',
     },
     {
       numero: 4,
@@ -240,7 +240,7 @@ export const guidaCinaPaesaggi: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Guesthouse sul sentiero (nome non annotato).',
+      dormire: 'Guesthouse sul sentiero.',
     },
     {
       numero: 13,

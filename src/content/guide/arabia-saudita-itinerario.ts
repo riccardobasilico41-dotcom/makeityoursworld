@@ -52,7 +52,7 @@ export const guidaArabiaSaudita: Guida = {
         { nome: 'Fontana di Re Fahd, Corniche', gps: [21.51566, 39.14505], fonti: ['osm'] },
       ],
       mangiare: [],
-      dormire: 'Vicino ad Al-Balad per la parte storica, o sulla Corniche per il mare. La città è dispersa: la posizione conta. Nome dell\'hotel non annotato.',
+      dormire: 'Vicino ad Al-Balad per la parte storica, o sulla Corniche per il mare. La città è dispersa: la posizione conta.',
       nota: 'L\'alcol non esiste in nessun hotel e introdurlo è un reato grave: non portarne in valigia.',
     },
     {

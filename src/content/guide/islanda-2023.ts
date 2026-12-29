@@ -271,7 +271,7 @@ export const guidaIslanda2023: Guida = {
       mangiare: [
         { nome: 'Kaffi Duus', cosa: 'Di nuovo qui l\'ultima sera', indirizzo: 'Duusgata 10, Keflavík', gps: [64.00817, -22.55743], stato: 'usato', fonti: ['osm'] },
       ],
-      dormire: 'Hotel a Keflavík, vicino all\'aeroporto (nome non annotato). Chi preferisce l\'ultima sera in città: KEX Hostel e Loft HI Eco Hostel (economiche), Hlemmur Square (media), Canopy by Hilton e The Reykjavik EDITION (più curate) a Reykjavík, a circa 45 minuti dall\'aeroporto.',
+      dormire: 'Hotel a Keflavík, vicino all\'aeroporto. Chi preferisce l\'ultima sera in città: KEX Hostel e Loft HI Eco Hostel (economiche), Hlemmur Square (media), Canopy by Hilton e The Reykjavik EDITION (più curate) a Reykjavík, a circa 45 minuti dall\'aeroporto.',
       nota: 'Prima della riconsegna fai il pieno e fotografa l\'auto da ogni lato: le contestazioni sui danni sono il fastidio più comune.',
     },
     {

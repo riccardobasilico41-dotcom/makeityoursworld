@@ -56,6 +56,8 @@ export type GiornoGuida = {
   numero: number
   /** Ultimo giorno, se la scheda copre più giorni (es. un trek di 4 giorni). */
   fino?: number
+  /** Giorno facoltativo fuori dalla durata del viaggio: «Estensione N» invece di «Giorno N». */
+  estensione?: number
   titolo: string
   /** Pagina del sito collegata (es. '/destinazioni/giappone/kyoto'): diventa un QR nella scheda. */
   paginaSito?: string

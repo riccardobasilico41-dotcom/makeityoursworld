@@ -54,7 +54,7 @@ export const guidaArabiaSaudita: Guida = {
         { nome: 'King Fahd\'s Fountain, Corniche', gps: [21.51566, 39.14505], fonti: ['osm'] },
       ],
       mangiare: [],
-      dormire: 'Near Al-Balad for the historic part, or on the Corniche for the sea. The city is spread out: location matters. Hotel name not noted.',
+      dormire: 'Near Al-Balad for the historic part, or on the Corniche for the sea. The city is spread out: location matters.',
       nota: 'There is no alcohol in any hotel and bringing it in is a serious crime: do not pack any.',
     },
     {

@@ -136,7 +136,7 @@ export const guidaBorneo: Guida = {
       tratte: [{ da: 'Sandakan', a: 'Kinabatangan', km: 129, minuti: 122, nelMioViaggio: 'about 2 hours plus the boat' }],
       luoghi: [],
       mangiare: [],
-      dormire: 'Lodge on the Kinabatangan (name not noted).',
+      dormire: 'Lodge on the Kinabatangan.',
     },
     {
       numero: 7,

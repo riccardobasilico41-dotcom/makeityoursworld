@@ -82,7 +82,7 @@ export const guidaFlorida: Guida = {
         { nome: 'Blue Heaven', cosa: 'Key West, no reservations', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] },
         { nome: 'Green Parrot', cosa: 'Live music in the evening', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] },
       ],
-      dormire: 'Hotel in Key West (name not noted).',
+      dormire: 'Hotel in Key West.',
     },
     {
       numero: 3,
@@ -105,7 +105,7 @@ export const guidaFlorida: Guida = {
         { nome: 'Burdine\'s Waterfront', cosa: 'Beach bar in Marathon, closes early', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] },
         { nome: 'La Nina', cosa: 'Cheap Cuban food in Marathon', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] },
       ],
-      dormire: 'Hotel in Marathon (name not noted).',
+      dormire: 'Hotel in Marathon.',
     },
     {
       numero: 4,
@@ -147,7 +147,7 @@ export const guidaFlorida: Guida = {
         { nome: 'Lake Eola Park, Orlando', gps: [28.54397, -81.37043], fonti: ['osm'] },
       ],
       mangiare: [{ nome: 'Gringos Locos', cosa: 'Dinner in downtown Orlando', stato: 'usato', avviso: 'Contacts not verified.', fonti: [] }],
-      dormire: 'Private rental villa with a pool, Kissimmee-ChampionsGate area (name and address not noted). Two nights.',
+      dormire: 'Private rental villa with a pool, Kissimmee-ChampionsGate area. Two nights.',
     },
     {
       numero: 6,

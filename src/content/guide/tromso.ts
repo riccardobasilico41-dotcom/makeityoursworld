@@ -72,7 +72,7 @@ export const guidaTromso: Guida = {
         { nome: 'Fjellheisen, funivia del Storsteinen', indirizzo: 'Solliveien 12, 9020 Tromsdalen', orari: 'Tutti i giorni 9-24, una cabina ogni mezz\'ora (all\'ora e alla mezza)', biglietto: 'Andata e ritorno 645 NOK adulti, 310 NOK 3-15 anni; sola andata 415 NOK', web: 'fjellheisen.no', gps: [69.64096, 18.98724], nota: 'In cima, sul monte Storsteinen, belvedere su città e fiordi. Lassù fa molto più freddo che in città.', fonti: ['fjellheisen', 'osm'] },
       ],
       mangiare: [],
-      dormire: 'In centro, zona porto e Storgata (nome dell\'hotel non annotato): a piedi da tutto e dal ritrovo di quasi tutte le escursioni. Doppia in hotel centrale in alta stagione intorno ai 140-170 € a notte.',
+      dormire: 'In centro, zona porto e Storgata: a piedi da tutto e dal ritrovo di quasi tutte le escursioni. Doppia in hotel centrale in alta stagione intorno ai 140-170 € a notte.',
       nota: 'Ramponcini da scarpa: i marciapiedi ghiacciati sono il primo pericolo della città.',
       costiNoti: ['Fjellheisen 645 NOK andata e ritorno', 'Cattedrale Artica 90 NOK'],
     },
