@@ -33,7 +33,7 @@ export const baliSulawesiRajaAmpatMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
-    conChiSonoPartito: 'itinerary designed for independent travel, with Wale Adventure in North Sulawesi and the Raja Ampat homestays',
+    conChiSonoPartito: 'independently, with Wale Adventure in North Sulawesi and the Raja Ampat homestays',
     treEsperienzePiuBelle: 'The sea of Raja Ampat, the walls of Bunaken, the Kecak dance at Uluwatu',
     aChiLoConsiglio: 'To those with little time who love the sea; if you can, just one island besides Bali, chosen by the month',
   },

@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (a route combining several of Rick's real trips; practical information checked in October-November 2026, to recheck before departure; first-person memories only those given by Rick, none invented)
 **Periodo del viaggio:**
 **Durata:** 16 days, 15 nights
-**Compagni di viaggio:** I've travelled the Yucatán in two ways, by rental car with friends and on a minibus with a group; this itinerary is designed for independent travel, as a couple or small group, with a rental car picked up and returned in Cancún; alternatively Tren Maya and ADO buses between cities, with local tours for Calakmul and the waterfalls
+**Compagni di viaggio:** I've travelled the Yucatán in two ways, by rental car with friends and on a minibus with a group; for this loop, a rental car picked up and returned in Cancún; alternatively Tren Maya and ADO buses between cities, with local tours for Calakmul and the waterfalls
 **Categoria:** Nord America · Messico · Yucatán · Campeche · Chiapas · Quintana Roo · maya · archeologia · cenote · roadtrip · cultura
 
 ---

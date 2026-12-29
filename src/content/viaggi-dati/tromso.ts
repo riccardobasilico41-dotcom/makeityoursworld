@@ -36,7 +36,7 @@ export const tromsoMeta: TripMeta = {
     conChiSonoPartito: undefined,
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
-    cosaCambierei: undefined,
+    cosaCambierei: "Non rifarei la slitta con i cani: è stata bella, ma mi è sembrata un po' così così. Conta relativamente, perché con gli animali sono sensibile.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [{ nome: 'Tromsø', destinazioneSlug: 'tromso' }],

@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (proposta che combina più viaggi reali di Rick in Messico; informazioni pratiche verificate il 22 dicembre 2026 e da ricontrollare prima di partire; ricordi in prima persona solo quelli dati da Rick, nessuno inventato)
 **Periodo del viaggio:**
 **Durata:** 14 giorni, 13 notti
-**Compagni di viaggio:** in Messico sono stato più volte, in pullmino con un gruppo e in auto a noleggio con amici; questo itinerario è pensato per viaggiare in autonomia, in coppia o in piccolo gruppo, senza auto: traghetti, bus ADO, colectivos e qualche tour organizzato
+**Compagni di viaggio:** in Messico sono stato più volte, in pullmino con un gruppo e in auto a noleggio con amici; qui ho messo in fila le isole in un giro senza auto: traghetti, bus ADO, colectivos e qualche tour organizzato
 **Categoria:** Nord America · Messico · Quintana Roo · Yucatán · Riviera Maya · isole · mare · snorkeling · cenote · maya
 
 ---

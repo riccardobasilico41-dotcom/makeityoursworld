@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (itinerario costruito sul viaggio di Rick, fatto a luglio in auto, e completato con la ricerca: informazioni pratiche, orari e prezzi delle distillerie verificati a novembre 2026; foto di repertorio da Wikimedia Commons)
 **Periodo del viaggio:** luglio
 **Durata:** 12 giorni, 11 notti, più 4-5 giorni per la variante North Coast 500
-**Compagni di viaggio:** itinerario pensato per una coppia o un piccolo gruppo con auto a noleggio, e almeno una persona che guida e non beve
+**Compagni di viaggio:** in auto, che è il modo in cui l'ho girata io; tra le distillerie chi guida non beve, nemmeno l'assaggio
 **Categoria:** Europa · Scozia · Edimburgo · Highlands · Skye · Oban · Loch Ness · Speyside · distillerie · whisky · on the road · North Coast 500
 
 ---

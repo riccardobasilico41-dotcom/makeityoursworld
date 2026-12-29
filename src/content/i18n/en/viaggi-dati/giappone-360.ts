@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const giappone360Meta: TripMeta = {
   tripSlug: 'giappone-itinerario',
   paeseSlug: 'giappone',
+  compagnia: 'gruppo',
   ritmo: 'Very dense — a classic Tokyo-Kyoto-Hiroshima-Osaka-Nara-Tokyo loop in a little over a week and a half',
   trasporti: 'JR Pass activated from the fourth day (Shinkansen and local lines), PASMO/IC card for metro and buses, direct train to Mount Fuji',
   stile: ['sakura', 'cultura', 'cibo'],

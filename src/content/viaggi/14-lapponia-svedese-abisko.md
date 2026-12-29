@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (itinerario, prezzi, pernottamenti e aneddoti pronti — la chiusura è una bozza da rileggere; mancano ancora le foto)
 **Periodo del viaggio:** dal 30 dicembre 2025 al 5 gennaio 2026 (Capodanno)
 **Durata:** 7 giorni
-**Compagni di viaggio:** il mio giro, poi riproposto praticamente identico al mio amico Andrea, che lo ha rifatto in un secondo momento
+**Compagni di viaggio:** il mio giro, poi riproposto praticamente identico a un amico, che lo ha rifatto in un secondo momento
 **Categoria:** Europa · Svezia · Lapponia · aurora boreale · inverno estremo
 
 ---
@@ -12,7 +12,7 @@
 Volevo il Capodanno più diverso possibile da quelli passati fino ad allora: niente cenone, niente città affollate, solo buio, freddo vero e la possibilità concreta di vedere l'aurora boreale. La Lapponia svedese, tra Kiruna e Abisko, garantisce esattamente questo, al prezzo di un Capodanno decisamente più caro del solito, cosa che ho capito bene solo dopo, quando ho iniziato a informarmi su quanto sarebbe costato farlo in un periodo diverso.
 
 ## Scheda pratica
-- **Quando andare:** io sono partito a Capodanno (dal 30 dicembre 2025 al 5 gennaio 2026), il periodo peggiore per i prezzi. L'alternativa è nei consigli pratici più sotto.
+- **Quando andare:** da fine dicembre a marzo, nella stagione dell'aurora, con freddo secco e neve; febbraio-marzo è il periodo per spendere molto meno, con giornate più lunghe e l'aurora ancora frequente. Io sono partito a Capodanno (dal 30 dicembre 2025 al 5 gennaio 2026), il periodo peggiore per i prezzi: l'alternativa è nei consigli pratici più sotto.
 - **Documenti/visto:** nessuno, la Svezia è in area Schengen.
 - **Budget indicativo:** circa 1.500 € a testa per un budget base, 1.800 € per un livello più comodo, con voli, alloggi, trasporti interni, escursioni e pasti inclusi. Sono le cifre del preventivo dell'agenzia, non ancora confrontate con la spesa reale sul posto.
 - **Come mi sono mosso:** volo Milano-Stoccolma, volo interno Stoccolma-Kiruna, treno panoramico Kiruna-Abisko e ritorno, stesso volo interno e internazionale al rientro.

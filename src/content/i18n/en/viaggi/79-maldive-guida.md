@@ -16,6 +16,7 @@ The reason to come is still the sea: 26 atolls, about 1,200 islands, coral reefs
 It's a guide for people who love the sea more than luxury, for people who snorkel or dive and for people who want to see what life is like on the islands beyond the resort.
 
 ## Scheda pratica
+- **When to go:** December to April, the dry season with calm seas and clear water; August to October for the manta rays of Hanifaru.
 - **Documents:** electronic passport (with chip), mandatory since 2016; the authorities ask for 30 days of validity beyond your return, government travel advice recommends 6 months for layovers. Free 30-day tourist visa on arrival, extendable up to 90, with a return or onward ticket, confirmed accommodation booking and sufficient funds. In the 96 hours before arrival you must fill in the **IMUGA** declaration (Traveller Declaration) online, free, at imuga.immigration.gov.mv; for departure it has no longer been required since August 15, 2024.
 - **Customs bans:** it's forbidden to import alcohol, pork, drugs, pornographic material and non-Islamic religious objects meant for display. Since November 12, 2024, e-cigarettes are also banned, import and use included; tobacco is allowed up to 200 cigarettes, 25 cigars or 250 grams. Alcohol found in your luggage is seized at the airport. Penalties for drugs go up to life imprisonment even for small amounts.
 - **Currency:** Maldivian rufiyaa (MVR), about 15.4 to the dollar. The US dollar is accepted everywhere in the tourist circuit, but only bills in good condition and printed from 2013 onward; on the local islands it's worth having some rufiyaa too for ferries, cafés and shops.
@@ -131,7 +132,7 @@ A ten-day example designed for a first time: four nights on a local island in So
 ## Itinerario giorno per giorno
 
 ### Day 1 — Arrival in Malé and speedboat to Dhigurah
-Flights from Europe reach Velana with one stopover, often in the morning. After the checks I looked for the speedboat operator booked by the guesthouse at the arrivals desk. **Dhigurah**, in South Ari Atoll, is an hour and a half to two hours away across open sea. *In rough seas the crossing is felt: if you get seasick, sit towards the stern and take something before leaving.* It's also worth changing some cash or carrying small US dollar notes, handy on local islands for tips and excursions.
+Flights from Europe reach Velana with one stopover, often in the morning. After the checks we looked for the speedboat operator booked by the guesthouse at the arrivals desk. **Dhigurah**, in South Ari Atoll, is an hour and a half to two hours away across open sea. *In rough seas the crossing is felt: if you get seasick, sit towards the stern and take something before leaving.* It's also worth changing some cash or carrying small US dollar notes, handy on local islands for tips and excursions.
 
 We arrived for lunch, with time to settle in, have a first swim on the **bikini beach** (a long tongue of white sand at the tip of the island) and watch the sunset on the west side. The first afternoon is the right moment to agree the following days' excursions with the guesthouse, starting with the whale shark, which depends on the weather and should be set for the first suitable day. Dhigurah is long and narrow, covered on foot or by bike: no cars, village rhythms.
 

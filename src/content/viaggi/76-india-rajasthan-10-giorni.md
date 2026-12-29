@@ -1,9 +1,9 @@
 # India: il Rajasthan in 10 giorni, da Delhi al Taj Mahal fino ai laghi di Udaipur
 
 **Stato bozza:** 🟡 in lavorazione (luoghi visitati da Rick, rimessi in fila in un percorso pratico; informazioni pratiche verificate a ottobre-novembre 2026 e da ricontrollare prima di partire; ricordi in prima persona solo quelli dati da Rick, nessuno inventato)
-**Periodo del viaggio:**
+**Periodo del viaggio:** fine febbraio 2026, dentro il viaggio di 19 giorni
 **Durata:** 10 giorni, 9 notti
-**Compagni di viaggio:** itinerario pensato per viaggiare in autonomia, con treni veloci per i tratti Delhi-Agra e Jaipur-Jodhpur, auto con autista per le tappe senza ferrovia comoda e un volo interno per il rientro
+**Compagni di viaggio:** questi luoghi li ho girati in compagnia, in autonomia, nel viaggio di 19 giorni con i treni notturni e l'autista; questa versione corta usa treni veloci per i tratti Delhi-Agra e Jaipur-Jodhpur, auto con autista per le tappe senza ferrovia comoda e un volo interno per il rientro
 **Categoria:** Asia · India · Rajasthan · triangolo d'oro · forti e palazzi · cultura
 
 ---

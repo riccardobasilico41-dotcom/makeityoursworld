@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (luoghi visitati da Rick, rimessi in fila in un percorso pratico; informazioni pratiche verificate a ottobre-novembre 2026 e da ricontrollare prima di partire; ricordi in prima persona solo quelli dati da Rick, nessuno inventato)
 **Periodo del viaggio:**
 **Durata:** 17 giorni, 16 notti
-**Compagni di viaggio:** itinerario pensato per viaggiare in autonomia, in coppia o in piccolo gruppo, con il treno veloce Delhi-Agra, un volo per Chennai, auto con autista in Tamil Nadu e Kerala, una notte in houseboat e due treni notturni per Hampi
+**Compagni di viaggio:** in autonomia, con il treno veloce Delhi-Agra, un volo per Chennai, auto con autista in Tamil Nadu e Kerala, una notte in houseboat e due treni notturni per Hampi
 **Categoria:** Asia · India · Delhi · Agra · Taj Mahal · India del Sud · Tamil Nadu · Kerala · Karnataka · Hampi · backwaters · templi
 
 ---

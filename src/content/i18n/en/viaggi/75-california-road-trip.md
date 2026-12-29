@@ -18,6 +18,7 @@ It suits people who gladly drive for many hours, couples, friends and families w
 ## Scheda pratica
 
 ### When to go, month by month, and closed roads
+- **When to go:** September to mid-October for the full loop; otherwise April to June, with the Tioga Road usually opening between late May and June.
 - **November-March:** the best time for Death Valley and Joshua Tree, but Yosemite and Sequoia are snowed in: the **Tioga Road** (CA-120 east), the Glacier Point road beyond Badger Pass and the Kings Canyon road close, and on mountain roads chains may be mandatory even for rental cars. Rain on the coast and landslides at Big Sur.
 - **April-May:** Yosemite's waterfalls at their peak, desert still livable (30-38 °C in May in Death Valley), wildflowers. The Tioga Road usually opens between late May and June, depending on the snow.
 - **June:** everything is open; the desert starts to get extreme. On the coast there are gray morning skies (June Gloom).

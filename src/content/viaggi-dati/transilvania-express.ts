@@ -8,6 +8,7 @@ import type { TripMeta } from '@/lib/types'
 export const transilvaniaExpressMeta: TripMeta = {
   tripSlug: 'transilvania-express',
   paeseSlug: 'transilvania',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [],
   ritmo: 'Molto intenso — fino a 5 ore di guida in un solo giorno, e un altro tratto di 3h45 non-stop',

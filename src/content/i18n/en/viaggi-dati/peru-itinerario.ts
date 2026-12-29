@@ -38,7 +38,7 @@ export const peruItinerarioMeta: TripMeta = {
     cosaCercavo: undefined,
     treEsperienzePiuBelle:
       'Machu Picchu on the first shift before the groups, the night with a family on Amantaní on Titicaca, the Punta Unión pass on the Santa Cruz trek in the Cordillera Blanca',
-    cosaCambierei: undefined,
+    cosaCambierei: "The mistake I wouldn't make again is underestimating altitude, especially on multi-day treks.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

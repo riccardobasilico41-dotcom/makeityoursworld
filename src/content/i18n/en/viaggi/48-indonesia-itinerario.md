@@ -1,7 +1,7 @@
 # Indonesia in 35 Days: From Sumatra to Sulawesi, Island After Island
 
 **Stato bozza:** 🟡 in progress (itinerary and practical information complete and verified)
-**Periodo del viaggio:** six trips to Indonesia over the years
+**Periodo del viaggio:** six trips; the Java-Bali-Gili stretch in August 2024
 **Durata:** 35 days, 34 nights
 **Compagni di viaggio:** with friends, independent, with domestic flights, ferries, buses and mandatory local guides where required (Rinjani trek, orangutans at Bukit Lawang, Komodo dragons)
 **Categoria:** Asia · Indonesia · vulcani · giungla · trekking · isole · cultura

@@ -1,7 +1,7 @@
 # Messico Beach Life: dai cenote dello Yucatán allo squalo balena di Holbox
 
 **Stato bozza:** 🟡 in lavorazione (itinerario giorno per giorno completo grazie al diario personale, arricchito con le info pratiche del Travel Diary/Vade Mecum ufficiali; aneddoti di apertura/chiusura scritti come bozza da rileggere e personalizzare; alloggi di Mahahual, Tulum e Holbox confermati da Rick a dicembre 2026)
-**Periodo del viaggio:** più viaggi in Messico, d'estate e d'inverno
+**Periodo del viaggio:**
 **Durata:** 13 giorni, 12 notti (il Giorno 0 è una notte extra pre-tour a Cancún)
 **Compagni di viaggio:** con amici, in gruppo, su un pullmino con autista e il supporto di una DMC locale; in un altro viaggio ho rifatto lo Yucatán in auto a noleggio con amici
 **Categoria:** Nord America · Messico · Yucatán · Riviera Maya · mare · cenote
@@ -12,7 +12,7 @@
 Se devo scegliere un solo momento per aprire questo racconto, scelgo lo squalo balena di Holbox: otto ore in barca per nuotare accanto al pesce più grande del mondo, un'esperienza che costa parecchio ma vale ogni euro speso, e che resta il vero momento clou di tredici giorni passati ad attraversare lo Yucatán da una costa all'altra. Tra rovine maya, cenote turchesi e feste fino a tardi, è stato un viaggio che alternava cultura e vita notturna senza mai fermarsi davvero.
 
 ## Scheda pratica
-- **Quando andare:** clima tropicale, caldo e umido tutto l'anno, con piogge rare ma possibili, soprattutto sulla costa caraibica. La bioluminescenza a Punta Mosquito (Holbox) si vede meglio da maggio a settembre, soprattutto tra giugno e agosto e dipende da fasi lunari e meteo; la schiusa delle tartarughe lungo la costa (per esempio a Xcacel, vicino a Tulum) va da aprile a ottobre.
+- **Quando andare:** da dicembre a marzo, la stagione secca, la più comoda per rovine e cenote; da maggio a ottobre fa più caldo, piove di più e da giugno è la stagione degli uragani, ma da metà maggio a metà settembre c'è lo squalo balena a Holbox. Il clima resta tropicale, caldo e umido tutto l'anno. La bioluminescenza a Punta Mosquito (Holbox) si vede meglio da maggio a settembre, soprattutto tra giugno e agosto e dipende da fasi lunari e meteo; la schiusa delle tartarughe lungo la costa (per esempio a Xcacel, vicino a Tulum) va da aprile a ottobre.
 - **Documenti/visto:** passaporto con almeno 6 mesi di validità residua. Per soggiorni fino a 180 giorni non serve il visto turistico, ma bisogna avere già il biglietto aereo di andata e ritorno.
 - **Moneta:** peso messicano (MXN), cambio indicativo 1 € = 20 MXN. Meglio cambiare o prelevare in banca (serve il passaporto) che ai banchi di cambio per strada nelle zone turistiche, dove girano truffe con banconote false. Nei posti turistici le carte sono accettate, ma spesso con commissioni fino al 10%. A Holbox c'è un solo bancomat su tutta l'isola, quindi conviene arrivarci con abbastanza contanti.
 - **SIM/dati:** una SIM TelCel si compra nei chioschi o nei negozi OXXO/7-Eleven, circa 150 MXN + 200 MXN di ricarica (ce n'è uno proprio vicino al terminal ADO di Cancún). In alternativa, un'eSIM (Airalo, Holafly) da attivare prima di partire.

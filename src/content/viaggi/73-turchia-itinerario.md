@@ -16,6 +16,7 @@ La Turchia è un Paese grande, e il primo viaggio rischia di diventare una corsa
 ## Scheda pratica
 
 ### Quando andare, mese per mese
+- **Quando andare:** maggio-giugno e settembre-ottobre, i periodi migliori per tutto l'itinerario.
 - **Aprile:** Istanbul in fiore con il festival dei tulipani, Cappadocia fresca, mare ancora freddo (18-19 °C). Ottimo per città e archeologia.
 - **Maggio-giugno:** il periodo migliore per tutto l'itinerario. Mare a 21-24 °C, giornate lunghe, Efeso e Pamukkale ancora vivibili.
 - **Luglio-agosto:** mare perfetto ma caldo forte all'interno (Pamukkale e Selçuk oltre 35 °C), costa affollata e prezzi alti. Istanbul afosa.

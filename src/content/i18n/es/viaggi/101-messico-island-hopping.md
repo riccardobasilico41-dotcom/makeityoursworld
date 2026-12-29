@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración (ruta que combina varios viajes reales de Rick a México; información práctica verificada el 22 de diciembre de 2026, a comprobar antes de salir; recuerdos en primera persona solo los que da Rick, ninguno inventado)
 **Periodo del viaggio:**
 **Durata:** 14 días, 13 noches
-**Compagni di viaggio:** he estado en México varias veces, en furgoneta con un grupo y en coche de alquiler con amigos; este itinerario está pensado para viajar por libre, en pareja o en grupo pequeño, sin coche: ferris, autobuses ADO, colectivos y algún tour organizado
+**Compagni di viaggio:** he estado en México varias veces, en furgoneta con un grupo y en coche de alquiler con amigos; aquí he ordenado las islas en una ruta sin coche: ferris, autobuses ADO, colectivos y algún tour organizado
 **Categoria:** Nord America · Messico · Quintana Roo · Yucatán · Riviera Maya · isole · mare · snorkeling · cenote · maya
 
 ---

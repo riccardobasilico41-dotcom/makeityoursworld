@@ -41,7 +41,7 @@ export const baliNusaKomodoMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
-    conChiSonoPartito: 'itinerario pensato per viaggiare in autonomia, con driver a giornata a Bali e una barca con notti a bordo a Komodo',
+    conChiSonoPartito: 'in autonomia, con driver a giornata a Bali e una barca con notti a bordo a Komodo',
     treEsperienzePiuBelle: 'La danza Kecak a Uluwatu al tramonto, Padar all\'alba, i draghi di Rinca',
     aChiLoConsiglio: 'A chi vuole Bali, il mare delle Nusa e i draghi di Komodo in due settimane, senza passare più tempo in viaggio che fermo',
   },

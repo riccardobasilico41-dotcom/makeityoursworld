@@ -1,7 +1,7 @@
 # México Beach Life: de los cenotes de Yucatán al tiburón ballena de Holbox
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** varios viajes a México, en verano y en invierno
+**Periodo del viaggio:**
 **Durata:** 13 días, 12 noches (el Día 0 es una noche extra antes del tour en Cancún)
 **Compagni di viaggio:** con amigos, en grupo, en una furgoneta con conductor y el apoyo de una DMC local; en otro viaje volví a recorrer Yucatán en coche de alquiler con amigos
 **Categoria:** Nord America · Messico · Yucatán · Riviera Maya · mare · cenote
@@ -12,7 +12,7 @@
 Si tengo que elegir un solo momento para abrir este relato, elijo el tiburón ballena de Holbox: ocho horas en barca para nadar junto al pez más grande del mundo, una experiencia que cuesta bastante pero vale cada euro gastado, y que sigue siendo el verdadero momento estrella de trece días atravesando Yucatán de una costa a otra. Entre ruinas mayas, cenotes turquesa y fiestas hasta tarde, fue un viaje que alternaba cultura y vida nocturna sin pararse nunca de verdad.
 
 ## Scheda pratica
-- **Cuándo ir:** clima tropical, cálido y húmedo todo el año, con lluvias escasas pero posibles, sobre todo en la costa caribeña. La bioluminiscencia en Punta Mosquito (Holbox) se ve mejor de mayo a septiembre, sobre todo entre junio y agosto y depende de las fases lunares y del tiempo; la eclosión de las tortugas a lo largo de la costa (por ejemplo en Xcacel, cerca de Tulum) va de abril a octubre.
+- **Cuándo ir:** de diciembre a marzo, la temporada seca, la más cómoda para ruinas y cenotes; de mayo a octubre hace más calor, llueve más y desde junio es temporada de huracanes, pero de mediados de mayo a mediados de septiembre hay tiburón ballena en Holbox. El clima sigue siendo tropical, cálido y húmedo todo el año. La bioluminiscencia en Punta Mosquito (Holbox) se ve mejor de mayo a septiembre, sobre todo entre junio y agosto y depende de las fases lunares y del tiempo; la eclosión de las tortugas a lo largo de la costa (por ejemplo en Xcacel, cerca de Tulum) va de abril a octubre.
 - **Documentos/visado:** pasaporte con al menos 6 meses de validez restante. Para estancias de hasta 180 días no hace falta visado turístico, pero hay que tener ya el billete de avión de ida y vuelta.
 - **Moneda:** peso mexicano (MXN), cambio orientativo 1 € = 20 MXN. Mejor cambiar o sacar dinero en un banco (hace falta el pasaporte) que en las casas de cambio de la calle en las zonas turísticas, donde circulan estafas con billetes falsos. En los sitios turísticos se aceptan tarjetas, pero a menudo con comisiones de hasta el 10 %. En Holbox hay un solo cajero en toda la isla, así que conviene llegar con suficiente efectivo.
 - **SIM/datos:** una SIM TelCel se compra en los quioscos o en las tiendas OXXO/7-Eleven, unos 150 MXN + 200 MXN de recarga (hay uno justo al lado de la terminal ADO de Cancún). Como alternativa, una eSIM (Airalo, Holafly) para activar antes de salir.

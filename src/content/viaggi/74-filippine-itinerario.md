@@ -16,6 +16,7 @@ Le Filippine sono un Paese di isole, e il viaggio si costruisce intorno agli spo
 ## Scheda pratica
 
 ### Quando andare, mese per mese, e i tifoni
+- **Quando andare:** marzo-maggio, secco ovunque e con il mare calmo; da agosto a novembre c'è il rischio dei tifoni.
 - **Dicembre-febbraio:** stagione secca a Palawan e nelle Visayas, temperature gradevoli, mare a volte mosso per il vento del nord-est. Siargao, esposta al Pacifico, è nel periodo più piovoso e ventoso. Natale e Capodanno sono il periodo più caro e pieno dell'anno.
 - **Marzo-maggio:** il periodo migliore per questo itinerario, secco ovunque, mare calmo, ottima visibilità per le immersioni. Aprile e maggio sono i mesi più caldi (33-35 °C). La Settimana Santa riempie tutto: per quei giorni si prenota con mesi di anticipo.
 - **Giugno-luglio:** comincia la stagione delle piogge (habagat), con acquazzoni pomeridiani e i primi tifoni. Prezzi più bassi; Siargao è ancora buona.

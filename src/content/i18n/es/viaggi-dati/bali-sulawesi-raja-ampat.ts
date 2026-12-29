@@ -33,7 +33,7 @@ export const baliSulawesiRajaAmpatMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
-    conChiSonoPartito: 'itinerario pensado para viajar por libre, con Wale Adventure en el norte de Célebes y los homestays de Raja Ampat',
+    conChiSonoPartito: 'por libre, con Wale Adventure en el norte de Célebes y los homestays de Raja Ampat',
     treEsperienzePiuBelle: 'El mar de Raja Ampat, las paredes de Bunaken, la danza Kecak en Uluwatu',
     aChiLoConsiglio: 'A quien tiene poco tiempo y ama el mar; si se puede, una sola isla además de Bali, elegida según el mes',
   },

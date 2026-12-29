@@ -4,6 +4,7 @@ import type { TripMeta } from '@/lib/types'
 export const thailandiaMeta: TripMeta = {
   tripSlug: 'thailandia',
   paeseSlug: 'thailandia',
+  compagnia: 'gruppo',
   ritmo: "Intenso: casi cada día un traslado y una etapa distinta, entre van, barca y vuelo interno",
   trasporti: "Van organizado para el recorrido principal, ferris para las islas, vuelo interno Krabi-Bangkok",
   stile: ['mare', 'giungla', 'isole'],

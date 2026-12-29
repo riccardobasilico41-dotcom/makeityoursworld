@@ -8,6 +8,7 @@ import type { TripMeta } from '@/lib/types'
 export const newYork360Meta: TripMeta = {
   tripSlug: 'new-york-itinerario',
   paeseSlug: 'new-york',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [],
   ritmo: 'Molto intenso — 15-20 km a piedi al giorno, programma volutamente più ricco di quanto sia fattibile in 6 giorni',
@@ -30,7 +31,7 @@ export const newYork360Meta: TripMeta = {
     conChiSonoPartito: 'organizzazione flessibile, spese gestite di volta in volta',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'DUMBO con il ponte di Manhattan sullo sfondo, il tramonto al Top of the Rock, la messa gospel di Harlem',
-    cosaCambierei: undefined,
+    cosaCambierei: "Smetterei subito di rincorrere la lista completa: il programma era più ricco di quanto fosse fattibile in sei giorni. E imparerei le regole del baseball prima di entrare allo stadio.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

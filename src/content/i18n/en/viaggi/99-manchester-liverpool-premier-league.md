@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (areas Rick has visited many times, put together into one practical route; practical information checked in November 2026, to recheck before departure; first-person memories only those given by Rick, none invented)
 **Periodo del viaggio:**
 **Durata:** 4 days, 3 nights; with the optional 3-day extension in the Peak District and the Lake District, 7 days and 6 nights in all
-**Compagni di viaggio:** itinerary designed for a couple or a group of friends, all by train, tram and bus; a car is only needed if you want to explore the national parks freely
+**Compagni di viaggio:** I've been many times, visiting my brother; all by train, tram and bus; a car is only needed if you want to explore the national parks freely
 **Categoria:** Europa · Inghilterra · Manchester · Liverpool · calcio · Premier League · Lake District · Peak District · natura · treno
 
 ---

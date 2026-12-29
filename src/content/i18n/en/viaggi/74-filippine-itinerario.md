@@ -16,6 +16,7 @@ It's a sea trip for people who love being in the water: almost every day there's
 ## Scheda pratica
 
 ### When to go, month by month, and the typhoons
+- **When to go:** March-May, dry everywhere with calm seas; from August to November there is a risk of typhoons.
 - **December-February:** dry season in Palawan and the Visayas, pleasant temperatures, sea sometimes choppy from the northeast wind. Siargao, exposed to the Pacific, is in its rainiest and windiest period. Christmas and New Year are the priciest and fullest time of the year.
 - **March-May:** the best period for this itinerary, dry everywhere, calm sea, excellent visibility for diving. April and May are the hottest months (33-35 °C / 91-95°F). Holy Week fills everything: for those days you book months ahead.
 - **June-July:** the rainy season (habagat) begins, with afternoon downpours and the first typhoons. Lower prices; Siargao is still good.

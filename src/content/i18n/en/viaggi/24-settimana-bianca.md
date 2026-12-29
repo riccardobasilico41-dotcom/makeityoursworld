@@ -1,7 +1,7 @@
 # A Ski Week in Italy: How to Choose Where, When and How Much to Spend
 
 **Stato bozza:** 🟡 work in progress (comparisons between ski areas, prices and practical information verified and up to date; the first-person passages are written as a draft to reread and personalize)
-**Periodo del viaggio:** many ski weeks over the years
+**Periodo del viaggio:**
 **Durata:** 7 days, 6 nights
 **Compagni di viaggio:** with friends, independent, with ski pass and lodging booked as a package
 **Categoria:** Europa · Italia · sci · Dolomiti · montagna · inverno
@@ -14,7 +14,7 @@ The ski week is the Italian trip that more than any other gets decided out of ha
 I've been doing ski weeks since I was little, both weekends and longer stays.
 
 ## Scheda pratica
-- **When to go (the choice that matters most):**
+- **When to go (the choice that matters most):** January after Epiphany for value for money, March at high altitude for sun and long days.
   - **Christmas and New Year:** the two most expensive weeks of the year, with differences of **as much as forty percent** compared with January. Crowded slopes, lines, bookings months ahead.
   - **January after Epiphany:** the **best window by far** for value. Snow is generally excellent, ski areas fully open, slopes empty on weekdays, prices dropping right after the 6th. In return, intense cold and short days.
   - **February:** statistically the most reliable snow, but it coincides with school ski weeks, which vary from region to region. High prices and lines at midday.

@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:** del 30 de diciembre de 2025 al 5 de enero de 2026 (Nochevieja)
 **Durata:** 7 días
-**Compagni di viaggio:** mi propio viaje, que luego repitió prácticamente igual mi amigo Andrea, que lo rehízo más tarde
+**Compagni di viaggio:** mi propio viaje, que luego repitió prácticamente igual un amigo, que lo rehízo más tarde
 **Categoria:** Europa · Svezia · Lapponia · aurora boreale · inverno estremo
 
 ---
@@ -12,7 +12,7 @@
 Quería la Nochevieja más distinta posible de las que había vivido hasta entonces: nada de cena de gala, nada de ciudades abarrotadas, solo oscuridad, frío de verdad y la posibilidad concreta de ver la aurora boreal. La Laponia sueca, entre Kiruna y Abisko, garantiza exactamente eso, al precio de una Nochevieja decididamente más cara de lo normal, algo que entendí bien solo después, cuando empecé a informarme sobre cuánto costaría hacerlo en otra época.
 
 ## Scheda pratica
-- **Cuándo ir:** yo salí en Nochevieja (del 30 de diciembre de 2025 al 5 de enero de 2026), la peor época en cuanto a precios. La alternativa está en los consejos prácticos más abajo.
+- **Cuándo ir:** de finales de diciembre a marzo, en temporada de auroras, con frío seco y nieve; febrero-marzo es la época para gastar mucho menos, con días más largos y la aurora todavía frecuente. Yo salí en Nochevieja (del 30 de diciembre de 2025 al 5 de enero de 2026), la peor época en cuanto a precios: la alternativa está en los consejos prácticos más abajo.
 - **Documentos/visado:** ninguno, Suecia está en el espacio Schengen.
 - **Presupuesto indicativo:** unos 1.500 € por persona para un presupuesto básico, 1.800 € para un nivel más cómodo, con vuelos, alojamientos, transportes internos, excursiones y comidas incluidos.
 - **Cómo me moví:** vuelo Milán-Estocolmo, vuelo interno Estocolmo-Kiruna, tren panorámico Kiruna-Abisko y vuelta, mismo vuelo interno e internacional al regreso.

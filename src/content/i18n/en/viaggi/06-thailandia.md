@@ -1,10 +1,7 @@
 # Thailand: from Bangkok to the southern sea, with Chiang Mai, Phuket and the Similan Islands
 
 **Stato bozza:** 🟡 in progress (practical info and anecdotes ready, written as a draft to reread and personalize; photos missing)
-**Periodo del viaggio:** several trips over time: a structured loop Bangkok →
-Hua Hin → Chumphon → Khao Sok → Krabi → Koh Phi Phi → Bangkok, plus several
-visits to Bangkok, and separate trips to Chiang Mai, Phuket and the Similan Islands; the
-loop to the southern sea we did in March 2025
+**Periodo del viaggio:** March 2025, the loop to the southern sea; Bangkok several times, Chiang Mai, Phuket and the Similan Islands on other trips
 **Durata:** 11 days for the main loop, plus the extra stops
 **Categoria:** Asia · Thailandia · mare · giungla · cibo · isole
 
@@ -16,6 +13,7 @@ I've seen Bangkok many times over the years, and each time I discovered somethin
 Bangkok is incredible: a mix of contrasts.
 
 ## Scheda pratica
+- **When to go:** November to April for the Andaman Sea (Phuket, Krabi, Phi Phi, Similan), with December-March as the best months; the Gulf of Thailand (Samui, Phangan, Tao) has out-of-step seasons and is at its best in January-April and July-September. The Similan marine park closes from mid-May to mid-October. We did the loop to the southern sea in March, in the full dry season on the Andaman side.
 - **Documents:** no visa needed for short tourist stays (up to
   30 days by air): you need a valid passport and the TDAC, the digital arrival card to fill in online in the three days before arrival.
 - **Currency:** Thai baht (THB). Cash is always useful outside Bangkok;

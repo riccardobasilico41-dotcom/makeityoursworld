@@ -10,6 +10,7 @@ import type { TripMeta } from '@/lib/types'
 export const islanda2023Meta: TripMeta = {
   tripSlug: 'islanda-2023',
   paeseSlug: 'islanda',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [6, 7, 8],
   ritmo: 'Intenso — giornate lunghe di guida alternate a tappe naturalistiche molto dense, con notti quasi sempre in tenda',
@@ -31,7 +32,7 @@ export const islanda2023Meta: TripMeta = {
     conChiSonoPartito: undefined,
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
-    cosaCambierei: undefined,
+    cosaCambierei: "Starei molto più attento alle distanze e agli imprevisti: senza l'assicurazione di assistenza stradale, la batteria scarica di una macchina ci è costata un carro attrezzi carissimo e qualche tappa saltata. Pianificherei senza compattare tutto, con margine tra una tappa e l'altra, e porterei il cibo da casa.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

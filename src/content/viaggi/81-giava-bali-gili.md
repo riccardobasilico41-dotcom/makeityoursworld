@@ -1,7 +1,7 @@
 # Giava, Bali e Gili in due settimane: templi, vulcani, risaie e isole senza motori
 
 **Stato bozza:** 🟡 in lavorazione (tappe fatte da Rick nel viaggio lungo in Indonesia; tratte, tempi e costi ripresi dall'itinerario di 35 giorni, da riverificare prima di partire)
-**Periodo del viaggio:**
+**Periodo del viaggio:** agosto
 **Durata:** 14 giorni, 13 notti
 **Compagni di viaggio:** con amici, in autonomia, con un volo interno, treni, minivan, jeep 4x4, traghetto, driver a giornata e barca veloce
 **Categoria:** Asia · Indonesia · Giava · Bali · Gili · vulcani · templi · risaie · isole

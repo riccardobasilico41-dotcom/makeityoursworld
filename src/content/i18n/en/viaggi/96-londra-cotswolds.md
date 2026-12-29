@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (places Rick visited, put together into one practical route; practical information checked in October-November 2026, to recheck before departure; first-person memories only those given by Rick, none invented)
 **Periodo del viaggio:**
 **Durata:** 8 days, 7 nights
-**Compagni di viaggio:** itinerary designed for a couple or a small group, in London by Tube and on foot, then by train to Oxford and by rental car through the Cotswolds and on to Bath
+**Compagni di viaggio:** I lived in London and get around it by Tube and on foot; from there by train to Oxford and by rental car through the Cotswolds and on to Bath
 **Categoria:** Europa · Inghilterra · Londra · Cotswolds · Oxford · Bath · borghi · musei · treno
 
 ---

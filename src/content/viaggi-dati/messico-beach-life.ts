@@ -10,6 +10,7 @@ import type { TripMeta } from '@/lib/types'
 export const messicoBeachLifeMeta: TripMeta = {
   tripSlug: 'messico-beach-life',
   paeseSlug: 'messico',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [],
   ritmo: 'Intenso — pochi giorni di vero riposo, molti transfer e giornate a tappe serrate',
@@ -32,7 +33,7 @@ export const messicoBeachLifeMeta: TripMeta = {
     conChiSonoPartito: undefined,
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
-    cosaCambierei: undefined,
+    cosaCambierei: "Salterei Izamal e darei quel tempo a Mérida, che è molto bella e ha tanto da fare intorno, tra cenote e rovine. E con un giorno in più rallenterei su Bacalar, che ho visto solo in giornata.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

@@ -16,6 +16,7 @@ export const messicoYucatanCompletoMeta: TripMeta = {
   tripSlug: 'messico-yucatan-completo',
   paeseSlug: 'messico',
   provenienza: 'combined',
+  compagnia: 'gruppo',
   mesiConsigliati: [11, 12, 1, 2, 3, 4],
   ritmo:
     'Sveglia presto quasi ogni giorno, per entrare nei siti all\'apertura delle 8; una tappa nuova ogni uno o due giorni, con tre giornate di strada lunga (Campeche-Palenque, Palenque-Xpujil e Bacalar-Cancún) da fare tutte con la luce. Una giornata di riserva a Palenque e una di riposo a Bacalar.',
@@ -43,7 +44,7 @@ export const messicoYucatanCompletoMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
-    conChiSonoPartito: 'itinerario pensato per viaggiare in autonomia, con un\'auto a noleggio da Cancún o con Tren Maya, bus ADO e tour locali',
+    conChiSonoPartito: 'in due modi, in auto a noleggio con amici e in pullmino con un gruppo; per questo anello, auto da Cancún o Tren Maya, bus ADO e tour locali',
     treEsperienzePiuBelle:
       'Calakmul nella foresta, Palenque all\'apertura, la Ruta Puuc quasi vuota',
   },

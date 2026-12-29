@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const messicoYucatanCompletoMeta: TripMeta = {
   tripSlug: 'messico-yucatan-completo',
   paeseSlug: 'messico',
+  compagnia: 'gruppo',
   ritmo:
     "Madrugar casi todos los días, para entrar en los sitios a la apertura de las 8; una etapa nueva cada uno o dos días, con tres jornadas de carretera larga (Campeche-Palenque, Palenque-Xpujil y Bacalar-Cancún) que hay que hacer siempre con luz. Un día de reserva en Palenque y uno de descanso en Bacalar.",
   trasporti:
@@ -29,7 +30,7 @@ export const messicoYucatanCompletoMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
-    conChiSonoPartito: 'itinerario pensado para viajar por libre, con coche de alquiler desde Cancún o con Tren Maya, autobuses ADO y tours locales',
+    conChiSonoPartito: 'de dos maneras, en coche de alquiler con amigos y en furgoneta con un grupo; para este circuito, coche desde Cancún o Tren Maya, autobuses ADO y tours locales',
     treEsperienzePiuBelle:
       'Calakmul en la selva, Palenque a la apertura, la Ruta Puuc casi vacía',
   },

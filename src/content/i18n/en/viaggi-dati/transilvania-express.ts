@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const transilvaniaExpressMeta: TripMeta = {
   tripSlug: 'transilvania-express',
   paeseSlug: 'transilvania',
+  compagnia: 'gruppo',
   ritmo: 'Very intense — up to 5 hours of driving in a single day, and another 3h45 non-stop stretch',
   trasporti: 'Self-drive rental car for the whole trip, Uber/Bolt/taxi for getting around in cities',
   stile: ['on the road', 'castelli', 'road trip'],

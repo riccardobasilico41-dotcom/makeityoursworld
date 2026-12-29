@@ -35,9 +35,11 @@ export const indiaRajasthanVaranasiMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     conChiSonoPartito:
-      "with friends, independent, in late February 2026: a second-class berth from Delhi to Varanasi, third class from Varanasi to Agra, then a driver for all of Rajasthan (whom I wouldn't recommend)",
+      "travelling with others, independent, in late February 2026: a second-class berth from Delhi to Varanasi, third class from Varanasi to Agra, then a driver for all of Rajasthan (whom I wouldn't recommend)",
     treEsperienzePiuBelle:
       "The Taj Mahal seen twice, at sunset and at dawn; the three tigers of Ranthambore; the maharaja dinners in Jaipur",
+    cosaCambierei:
+      "I'd choose the driver more carefully: ours was a nutcase, and to save €2 in tolls he took a dirt road under construction, against the traffic. I'd agree tolls and route with him before setting off.",
     aChiLoConsiglio: "to anyone with nineteen days between October and March who wants the complete North of India and isn't afraid of sleeping on a train; with a better-chosen driver than ours",
   },
   tappeMappa: [

@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const newYork360Meta: TripMeta = {
   tripSlug: 'new-york-itinerario',
   paeseSlug: 'new-york',
+  compagnia: 'gruppo',
   ritmo: 'Very intense — 9-12 miles (15-20 km) on foot a day, a program deliberately fuller than what is doable in 6 days',
   trasporti: 'Subway, Uber/Lyft (especially at night) and on foot',
   stile: ['città', 'sport'],
@@ -23,7 +24,7 @@ export const newYork360Meta: TripMeta = {
     conChiSonoPartito: 'flexible planning, expenses sorted out as we went',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'DUMBO with the Manhattan Bridge in the background, sunset at Top of the Rock, the Harlem gospel service',
-    cosaCambierei: undefined,
+    cosaCambierei: "I'd stop chasing the full list from the start: the plan was richer than what was doable in six days. And I'd learn the rules of baseball before walking into the stadium.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

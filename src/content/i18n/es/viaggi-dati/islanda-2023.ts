@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const islanda2023Meta: TripMeta = {
   tripSlug: 'islanda-2023',
   paeseSlug: 'islanda',
+  compagnia: 'gruppo',
   ritmo: "Intenso — jornadas largas de conducción alternadas con paradas naturalistas muy densas, con noches casi siempre en tienda",
   trasporti: "Vuelo a Keflavík, coche de alquiler para todo el anillo (Ring Road), tienda de campaña alquilada en el lugar",
   stile: ['natura', 'avventura', 'campeggio', 'on the road'],
@@ -22,7 +23,7 @@ export const islanda2023Meta: TripMeta = {
     conChiSonoPartito: undefined,
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
-    cosaCambierei: undefined,
+    cosaCambierei: "Estaría mucho más atento a las distancias y a los imprevistos: sin el seguro de asistencia en carretera, la batería descargada de un coche nos costó una grúa carísima y alguna etapa saltada. Planificaría sin apretarlo todo, con margen entre una etapa y otra, y llevaría la comida de casa.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

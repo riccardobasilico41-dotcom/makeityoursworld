@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const messicoBeachLifeMeta: TripMeta = {
   tripSlug: 'messico-beach-life',
   paeseSlug: 'messico',
+  compagnia: 'gruppo',
   ritmo: 'Intense: few days of real rest, many transfers and days of tight stages',
   trasporti: 'Private van with a driver for the main transfers, ADO buses and the ferry to Holbox',
   stile: ['mare', 'cultura', 'natura', 'nightlife'],
@@ -23,7 +24,7 @@ export const messicoBeachLifeMeta: TripMeta = {
     conChiSonoPartito: undefined,
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
-    cosaCambierei: undefined,
+    cosaCambierei: "I'd skip Izamal and give that time to Mérida, which is very beautiful and has lots to do around it, between cenotes and ruins. And with one more day I'd slow down at Bacalar, which I only saw on a day trip.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

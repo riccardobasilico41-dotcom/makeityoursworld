@@ -31,7 +31,7 @@ export const baliNusaKomodoMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
-    conChiSonoPartito: 'itinerary designed for independent travel, with a day driver on Bali and a boat with nights on board in Komodo',
+    conChiSonoPartito: 'independently, with a day driver on Bali and a boat with nights on board in Komodo',
     treEsperienzePiuBelle: 'The Kecak dance at Uluwatu at sunset, Padar at sunrise, the dragons of Rinca',
     aChiLoConsiglio: 'To those who want Bali, the sea of the Nusas and the Komodo dragons in two weeks, without spending more time traveling than staying put',
   },

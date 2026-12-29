@@ -16,6 +16,7 @@ Es un viaje para quien ya ha viajado fuera de Europa y acepta algo de logística
 ## Scheda pratica
 
 ### Cuándo ir, mes por mes
+- **Cuándo ir:** octubre-noviembre, o marzo-abril; octubre es el mejor mes para todo el recorrido.
 - **Octubre:** la mejor elección para todo el recorrido. Luxor y Asuán a 30-35 °C, Siwa agradable, mar a 27-28 °C, tiburones oceánicos en Elphinstone y Brothers. El 22 de octubre está el fenómeno solar en Abu Simbel, con multitud y precios altos.
 - **Noviembre:** temperaturas ideales en todas partes, mar todavía a 25-26 °C. Último mes bueno para los tiburones pelágicos.
 - **Diciembre-febrero:** temporada alta en los yacimientos, jornadas frescas, noches frías (en Siwa y en el desierto cerca de 0 °C). Mar a 22-23 °C, viento fuerte, traje de neopreno de 5-7 mm. Navidad y Año Nuevo son el periodo más caro, con cruceros llenos. El 22 de febrero, segundo fenómeno solar en Abu Simbel.

@@ -31,7 +31,7 @@ export const maldiveGuidaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     conChiSonoPartito:
-      'a guide designed for independent travel, as a couple or with friends, booking guesthouses, speedboats and excursions directly',
+      'with friends, independently, booking guesthouses, speedboats and excursions directly',
     treEsperienzePiuBelle:
       "The whale shark in South Ari, the mantas at the cleaning stations or at Hanifaru, a resort's house reef at sunset",
     aChiLoConsiglio: 'anyone who wants a sea trip with big animals, spending less than you might imagine',

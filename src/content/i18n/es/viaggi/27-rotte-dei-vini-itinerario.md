@@ -1,7 +1,7 @@
 # Por las rutas de los grandes vinos: Langhe, Valpolicella y Toscana en 10 días
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas; no en vendimia
+**Periodo del viaggio:**
 **Durata:** 10 días, 9 noches
 **Compagni di viaggio:** con amigos, por libre, con coche de alquiler y bodegas reservadas
 **Categoria:** Europa · Italia · vino · enogastronomia · paesaggi
@@ -14,7 +14,7 @@ Italia es el mayor productor mundial de vino y tiene más de quinientas variedad
 *Mi recuerdo: elegir la bodega es imposible, es algo demasiado personal. Depende del gusto, del presupuesto y de la experiencia que se busque: algo más refinado o algo más auténtico. No era la vendimia, pero los vinos estaban todos muy buenos.*
 
 ## Scheda pratica
-- **Cuándo ir:** **septiembre y octubre**, durante la vendimia, cuando las bodegas trabajan y se ve el proceso en lugar del relato. Abril-junio es la segunda ventana. **En agosto muchas bodegas cierran** o están en preparación; de noviembre a marzo las visitas se reducen.
+- **Cuándo ir:** **septiembre y octubre**, durante la vendimia, cuando las bodegas trabajan y se ve el proceso en lugar del relato. Abril-junio es la segunda ventana. **En agosto muchas bodegas cierran** o están en preparación; de noviembre a marzo las visitas se reducen. Nosotros fuimos fuera de la vendimia: las bodegas se visitan igual, con cita, pero el trabajo de la cosecha no se ve.
 - **La regla número uno, reservar:** una bodega es una explotación agrícola con su ciclo de trabajo, **no es una tienda**. Quien se presenta sin avisar en la mayoría de los casos se encuentra la verja cerrada; quien escribe un correo tres días antes es recibido por el productor, que tiene una hora para ti. Entre esas dos jornadas hay una diferencia enorme.
 - **Máximo dos o tres bodegas al día.** Después de la tercera ya no se prueba nada con atención y la jornada se convierte en una colección de sellos. Mejor dos bien hechas, con tiempo para caminar entre las hileras.
 - **Quien conduce, el punto que hay que resolver antes de salir:** se visitan bodegas en zonas de colinas y se bebe. Las soluciones serias son tres. O **se prueba y se escupe**, como hacen los profesionales (el vino se juzga en la boca, no en el estómago, y en cada bodega hay el recipiente adecuado sobre la mesa), **se paga a un conductor** (varias zonas ofrecen servicios de lanzadera dedicados) o **se conduce por turnos**. En Italia las sanciones por conducir en estado de embriaguez son severas, y en las zonas vitivinícolas hay controles. *Mi recuerdo: nosotros condujimos por turnos. Beber y conducir es un juego feo y peligroso, además de ilegal.*

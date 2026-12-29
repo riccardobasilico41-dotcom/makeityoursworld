@@ -1,7 +1,7 @@
 # Settimana bianca in Italia: come scegliere dove, quando e quanto spendere
 
 **Stato bozza:** 🟡 in lavorazione (confronti tra comprensori, prezzi e informazioni pratiche verificate e aggiornate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare)
-**Periodo del viaggio:** tante settimane bianche negli anni
+**Periodo del viaggio:**
 **Durata:** 7 giorni, 6 notti
 **Compagni di viaggio:** con amici, in autonomia, con skipass e alloggio prenotati in pacchetto
 **Categoria:** Europa · Italia · sci · Dolomiti · montagna · inverno
@@ -14,7 +14,7 @@ La settimana bianca è il viaggio italiano che più di ogni altro si decide per 
 Le settimane bianche le faccio da quando sono piccolo, sia nei weekend sia per periodi più lunghi.
 
 ## Scheda pratica
-- **Quando andare (la scelta che conta di più):**
+- **Quando andare (la scelta che conta di più):** gennaio dopo l'Epifania per il rapporto qualità-prezzo, marzo in alta quota per il sole e le giornate lunghe.
   - **Natale e Capodanno:** le due settimane più care dell'anno, con differenze **anche del quaranta per cento** rispetto a gennaio. Piste affollate, code, prenotazioni con mesi di anticipo.
   - **Gennaio dopo l'Epifania:** la **finestra migliore in assoluto** per rapporto qualità-prezzo. Neve in genere ottima, comprensori aperti per intero, piste vuote nelle settimane feriali, prezzi in calo subito dopo il 6. In cambio, freddo intenso e giornate corte.
   - **Febbraio:** statisticamente la neve più affidabile, ma coincide con le settimane bianche scolastiche, che cambiano da regione a regione. Prezzi alti e code nelle ore centrali.

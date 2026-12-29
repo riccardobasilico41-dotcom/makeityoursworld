@@ -43,7 +43,7 @@ export const indiaRajasthan10GiorniMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     conChiSonoPartito:
-      'versione corta del viaggio lungo di Rick con Varanasi, in autonomia, con treni, autista per i trasferimenti e un volo interno',
+      'versione corta del mio viaggio lungo con Varanasi, in autonomia, con treni, autista per i trasferimenti e un volo interno',
     treEsperienzePiuBelle:
       'Il Taj Mahal all\'alba, il Forte di Mehrangarh sopra la città blu, il tramonto sul lago Pichola a Udaipur',
     aChiLoConsiglio: 'a chi va in India per la prima volta e ha dieci giorni tra ottobre e marzo',

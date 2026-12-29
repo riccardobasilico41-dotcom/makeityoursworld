@@ -16,6 +16,7 @@ It's a trip for people who have already traveled outside Europe and can accept a
 ## Scheda pratica
 
 ### When to go, month by month
+- **When to go:** October-November, or March-April; October is the best month for the whole circuit.
 - **October:** the best choice for the whole circuit. Luxor and Aswan at 30-35 °C (86-95 °F), Siwa pleasant, sea at 27-28 °C (81-82 °F), oceanic whitetip sharks at Elphinstone and the Brothers. On October 22 there's the solar phenomenon at Abu Simbel, with crowds and high prices.
 - **November:** ideal temperatures everywhere, sea still at 25-26 °C (77-79 °F). Last good month for pelagic sharks.
 - **December-February:** high season at the sites, cool days, cold nights (close to 0 °C / 32 °F in Siwa and the desert). Sea at 22-23 °C (72-73 °F), strong wind, 5-7 mm wetsuit. Christmas and New Year are the priciest period, with cruises full. On February 22 the second solar phenomenon at Abu Simbel.

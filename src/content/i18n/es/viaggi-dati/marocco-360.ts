@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const marocco360Meta: TripMeta = {
   tripSlug: 'marocco-itinerario',
   paeseSlug: 'marocco',
+  compagnia: 'gruppo',
   ritmo: 'Intenso: trayectos a menudo largos (hasta 4 horas) casi todos los días, con paradas y visitas por el camino',
   trasporti: 'Furgoneta privada con guía local para todos los trayectos',
   stile: ['deserto', 'kasbah', 'on the road'],

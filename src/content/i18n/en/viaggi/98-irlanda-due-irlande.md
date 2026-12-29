@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (a trip Rick took; practical information checked in October-November 2026, to recheck before departure; first-person memories only those given by Rick, none invented)
 **Periodo del viaggio:**
 **Durata:** 12 days, 11 nights, a driving loop from Dublin
-**Compagni di viaggio:** itinerary designed for independent travel, as a couple or a small group, with a rental car picked up and returned in Dublin
+**Compagni di viaggio:** independently, with a rental car picked up and returned in Dublin
 **Categoria:** Europa · Irlanda · Irlanda del Nord · Regno Unito · on the road · storia · costa · natura · pub e musica
 
 ---

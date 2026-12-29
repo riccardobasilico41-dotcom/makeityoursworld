@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const florida360Meta: TripMeta = {
   tripSlug: 'florida-road-trip',
   paeseSlug: 'florida',
+  compagnia: 'gruppo',
   ritmo: 'Muy intenso: casi 1.800 km al volante en 10 días, con un día (Naples-Orlando) de 5 h de conducción',
   trasporti: 'Coche de alquiler self-drive (Sixt) durante casi todo el tour, Uber/Lyft para los desplazamientos nocturnos en la ciudad',
   stile: ['on the road', 'road trip', 'mare'],

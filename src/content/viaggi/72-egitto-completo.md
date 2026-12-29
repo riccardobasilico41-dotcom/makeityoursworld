@@ -16,6 +16,7 @@ Tre settimane sono il tempo che serve per vedere l'Egitto senza scegliere. Il vi
 ## Scheda pratica
 
 ### Quando andare, mese per mese
+- **Quando andare:** ottobre-novembre, oppure marzo-aprile; ottobre è il mese migliore per l'intero giro.
 - **Ottobre:** la scelta migliore per l'intero giro. Luxor e Assuan a 30-35 °C, Siwa piacevole, mare a 27-28 °C, squali longimano a Elphinstone e Brothers. Il 22 ottobre c'è il fenomeno solare ad Abu Simbel, con folla e prezzi alti.
 - **Novembre:** temperature ideali ovunque, mare ancora a 25-26 °C. Ultimo mese buono per gli squali pelagici.
 - **Dicembre-febbraio:** alta stagione nei siti, giornate fresche, notti fredde (a Siwa e nel deserto vicine a 0 °C). Mare a 22-23 °C, vento forte, muta da 5-7 mm. Natale e Capodanno sono il periodo più caro, con crociere piene. Il 22 febbraio secondo fenomeno solare ad Abu Simbel.

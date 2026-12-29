@@ -1,7 +1,7 @@
 # On the Routes of the Great Wines: Langhe, Valpolicella and Tuscany in 10 Days
 
 **Stato bozza:** 🟡 in progress (itinerary and practical information verified; the first-person passages are written as a draft to be reread and personalized — the names of the wineries are left out on purpose, because the choice is too personal)
-**Periodo del viaggio:** several times over the years, no precise dates; not during the harvest
+**Periodo del viaggio:**
 **Durata:** 10 days, 9 nights
 **Compagni di viaggio:** with friends, independent, with a rental car and wineries booked
 **Categoria:** Europa · Italia · vino · enogastronomia · paesaggi
@@ -14,7 +14,7 @@ Italy is the world's largest wine producer and has over five hundred catalogued 
 *My memory: choosing the winery is impossible, it's far too personal. It depends on your taste, your budget and the experience you're after: something more refined or something more authentic. It wasn't harvest time, but the wines were all very good.*
 
 ## Scheda pratica
-- **When to go:** **September and October**, during the harvest, when the wineries are at work and you see the process instead of the story. April-June is the second window. **In August many wineries close** or are preparing; from November to March visits are reduced.
+- **When to go:** **September and October**, during the harvest, when the wineries are at work and you see the process instead of the story. April-June is the second window. **In August many wineries close** or are preparing; from November to March visits are reduced. We went outside the harvest: you can still visit the wineries, by appointment, but you don't see the harvest work.
 - **Rule number one, book:** a winery is a farm business with its own work cycle, **not a shop**. Those who show up unannounced in most cases find the gate closed; those who write an email three days earlier are received by the producer, who has an hour for you. Between these two days there is an enormous difference.
 - **Two or three wineries a day at most.** After the third you no longer taste anything attentively and the day becomes a collection of stamps. Better two done well, with time to walk among the rows.
 - **Who drives, the point to settle before leaving:** you visit wineries in hilly areas and you drink. There are three serious solutions. Either **taste and spit**, as professionals do (wine is judged in the mouth, not in the stomach, and every winery has the dedicated container on the table), **pay a driver** (several areas offer dedicated shuttle services), or **take turns driving**. In Italy the penalties for drunk driving are severe, and in the wine regions there are checks. *My memory: we took turns driving. Drinking and driving is an ugly, dangerous game, and illegal on top of that.*

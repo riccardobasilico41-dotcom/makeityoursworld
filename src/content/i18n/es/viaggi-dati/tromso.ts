@@ -22,7 +22,7 @@ export const tromsoMeta: TripMeta = {
     conChiSonoPartito: undefined,
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
-    cosaCambierei: undefined,
+    cosaCambierei: "No repetiría el trineo con perros: estuvo bien, pero me pareció un poco regular. Cuenta relativamente, porque con los animales soy sensible.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [{ nome: 'Tromsø', destinazioneSlug: 'tromso' }],

@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración (viaje hecho por Rick; información práctica verificada en octubre-noviembre de 2026, a comprobar antes de salir; recuerdos en primera persona solo los que da Rick, ninguno inventado)
 **Periodo del viaggio:**
 **Durata:** 12 días, 11 noches, ruta circular en coche desde Dublín
-**Compagni di viaggio:** itinerario pensado para viajar por libre, en pareja o en grupo pequeño, con un coche de alquiler recogido y devuelto en Dublín
+**Compagni di viaggio:** por libre, con un coche de alquiler recogido y devuelto en Dublín
 **Categoria:** Europa · Irlanda · Irlanda del Nord · Regno Unito · on the road · storia · costa · natura · pub e musica
 
 ---

@@ -14,6 +14,7 @@ Nueva York se vive a paso ligero, y en seis días la recorrí a pie a razón de 
 No era la primera vez: ya había estado de pequeño, en Navidad, y luego en agosto unos años antes. Este viaje es de septiembre de 2024, y justo después siguió en [Florida](/viaggi/florida-road-trip).
 
 ## Scheda pratica
+- **Cuándo ir:** de abril a junio y de septiembre a octubre, con temperaturas suaves; septiembre une la recta final hacia los playoffs de la MLB con los playoffs de la WNBA de las New York Liberty, y en octubre empieza la temporada de la NBA. Julio y agosto son bochornosos, con tormentas por la tarde; enero y febrero traen frío de verdad y posibles tormentas de nieve; en diciembre están las luces de Navidad, con los hoteles en sus precios más altos.
 - **Documentos:** ESTA obligatorio (autorización electrónica de viaje, https://esta.cbp.dhs.gov/) para los ciudadanos de la UE con pasaporte electrónico o biométrico, para estancias turísticas de hasta 90 días. Quien haya estado en Cuba, Corea del Norte, Siria o Irán no puede usar el ESTA y debe solicitar un visado propiamente dicho.
 - **Moneda:** dólar estadounidense. Las tarjetas se aceptan casi en todas partes y en muchos locales solo se paga con tarjeta, pero conviene llevar igualmente algo de efectivo.
 - **Desplazamientos:** sobre todo metro, Uber/Lyft (mejor descargar las apps antes de salir, comodísimas por la noche) y a pie, con una media de 15-20 km al día: un ritmo serio.

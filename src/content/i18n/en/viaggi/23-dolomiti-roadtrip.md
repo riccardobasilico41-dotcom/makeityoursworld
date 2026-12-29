@@ -15,6 +15,8 @@ That's why below you won't find an itinerary with fixed days. You'll find eleven
 
 ## Scheda pratica
 
+- **When to go:** June to mid-September for the trails, with September as the best month; December to March for skiing. The details, season by season, are below.
+
 **When to go, summer:** from June to mid-September, with **September as the best month by far**: a third of the people compared to August, clear air, colors, huts still open until the end of the month. July and August are the most crowded and most expensive months, and in June the leftover snowfields on the high passes are a serious variable.
 
 **When to go, winter:** from December to March. The ski season usually starts in early December and closes between late March and early April, depending on snowfall. New Year's and the Carnival weeks are the most expensive and most crowded periods; January on weekdays is the time with the best ratio between open slopes and lift lines.

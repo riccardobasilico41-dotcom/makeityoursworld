@@ -23,6 +23,7 @@ La scelta del mare è la domanda che arriva per prima, ed è spiegata per esteso
 - **Sharm el-Sheikh.** Ras Mohammed e Tiran restano tra le immersioni più famose del Mar Rosso, e Dahab è a un'ora. Contro: sta nel Sinai, e per Luxor serve un volo, di solito con scalo al Cairo. Ha senso solo invertendo il giro (Cairo, Luxor in aereo, ritorno al Cairo, volo per Sharm) e mettendo in conto un giorno di trasferimenti in più.
 
 ### Quando andare, mese per mese
+- **Quando andare:** da ottobre ad aprile; il periodo più equilibrato è ottobre-novembre.
 - **Ottobre-novembre:** il periodo più equilibrato. Luxor a 28-33 °C di giorno, mare a 26-28 °C. Da fine ottobre partono le tariffe alte.
 - **Dicembre-febbraio:** alta stagione per i siti, cielo terso, 20-24 °C al Cairo e a Luxor, notti fredde. Il mare scende a 22-23 °C e soffia vento forte: snorkeling con la muta corta, giornate in barca a volte annullate. Natale e Capodanno sono i giorni più cari e affollati dell'anno.
 - **Marzo-aprile:** clima ancora buono, possibili giornate di vento sabbioso (khamsin). Nel 2027 il Ramadan cade indicativamente tra l'8 febbraio e il 9 marzo: siti aperti, orari ridotti, ristoranti locali chiusi di giorno.

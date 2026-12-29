@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const lofotenEstate2025Meta: TripMeta = {
   tripSlug: 'lofoten-estate-2025',
   paeseSlug: 'norvegia',
+  compagnia: 'gruppo',
   ritmo: 'Medium-intense — demanding hikes alternating with calmer days, but always on the move',
   trasporti: 'Domestic flight Oslo-Bodø, rental car for everything else, local ferries between islands and fjords',
   stile: ['natura', 'avventura', 'on the road'],
@@ -23,7 +24,7 @@ export const lofotenEstate2025Meta: TripMeta = {
     conChiSonoPartito: undefined,
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
-    cosaCambierei: undefined,
+    cosaCambierei: "I'd consider a camper or a van: the roads are beautiful and there are plenty of equipped sites. And I'd leave more slack in the plan, keeping the hikes for the clear days, because when the weather is bad there's nothing to do on the Lofoten.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

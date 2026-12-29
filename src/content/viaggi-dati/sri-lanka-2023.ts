@@ -8,6 +8,7 @@ import type { TripMeta } from '@/lib/types'
 export const sriLanka2023Meta: TripMeta = {
   tripSlug: 'sri-lanka-2023',
   paeseSlug: 'sri-lanka',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [],
   ritmo: 'Molto denso — quasi ogni giorno una tappa diversa, tra templi, trekking, safari e spiagge',

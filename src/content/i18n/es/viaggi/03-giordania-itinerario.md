@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:** 27 de diciembre de 2023 - 3 de enero de 2024 *(Fin de Año; viaje hecho en el periodo de fuerte caída turística posterior al estallido del conflicto entre Israel y Palestina en octubre de 2023, cuando Jordania se vació de turistas a pesar de seguir siendo un país seguro y plenamente accesible)*
 **Durata:** 8 días, 7 noches
-**Compagni di viaggio:** con amigos, organizado a través de un DMC local, con coordinador sobre el terreno para traslados, guías y actividades (útil para contactar si quieres replicar el mismo itinerario)
+**Compagni di viaggio:** en grupo, con un viaje organizado por un DMC local que se encargaba de traslados, guías y actividades
 **Categoria:** Medio Oriente · Giordania · Capodanno · deserto · storia
 
 ---
@@ -12,9 +12,7 @@
 Petra es uno de los sitios más visitados del mundo, pero aquel Fin de Año la recorrí casi solo. El Siq estaba en silencio, el Tesoro se abrió ante mí con apenas un puñado de personas en lugar de las multitudes que esperaba: consecuencia directa del conflicto estallado en Oriente Medio pocos meses antes, que había vaciado Jordania de turistas aunque el país seguía siendo seguro y plenamente accesible. Fue un privilegio inesperado, y hizo este viaje distinto de cualquier otro: un país lleno de maravillas vividas casi en solitario.
 
 ## Scheda pratica
-- **Cuándo ir:** diciembre-enero. De día el clima invernal es suave, pero
-  por la noche hace frío, sobre todo en el desierto de Wadi Rum y en las
-  zonas altas (Monte Nebo, Petra): para las noches en tienda hacen falta capas gruesas.
+- **Cuándo ir:** de marzo a mayo y de octubre a noviembre, con el mejor clima para Petra y las caminatas en Wadi Rum; julio y agosto conviene evitarlos por el calor extremo en el desierto, en Áqaba y en el mar Muerto. Nosotros fuimos en Fin de Año, en pleno invierno: de día el clima es suave, pero por la noche hace frío, sobre todo en el desierto de Wadi Rum y en las zonas altas (Monte Nebo, Petra), y para las noches en tienda hacen falta capas gruesas.
 - **Documentos/visado:** Jordan Pass, muy recomendable. Incluye el visado
   de entrada y las entradas a los principales sitios (Petra, Jerash, Karak, Wadi
   Rum), siempre que te quedes en Jordania al menos 2 noches consecutivas.

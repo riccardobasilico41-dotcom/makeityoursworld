@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (percorso che combina più viaggi reali di Rick; informazioni pratiche verificate a ottobre-novembre 2026 e da ricontrollare prima di partire; ricordi in prima persona solo quelli dati da Rick, nessuno inventato)
 **Periodo del viaggio:**
 **Durata:** 16 giorni, 15 notti
-**Compagni di viaggio:** lo Yucatán l'ho girato in due modi, in auto a noleggio con amici e in pullmino con un gruppo; questo itinerario è pensato per viaggiare in autonomia, in coppia o in piccolo gruppo, con un'auto a noleggio ritirata e riconsegnata a Cancún; in alternativa Tren Maya e bus ADO per le tratte tra città, con tour locali per Calakmul e le cascate
+**Compagni di viaggio:** lo Yucatán l'ho girato in due modi, in auto a noleggio con amici e in pullmino con un gruppo; per questo anello, un'auto a noleggio ritirata e riconsegnata a Cancún; in alternativa Tren Maya e bus ADO per le tratte tra città, con tour locali per Calakmul e le cascate
 **Categoria:** Nord America · Messico · Yucatán · Campeche · Chiapas · Quintana Roo · maya · archeologia · cenote · roadtrip · cultura
 
 ---

@@ -16,6 +16,7 @@ Es un viaje adecuado para quien va por primera vez a Turquía y quiere ciudad, p
 ## Scheda pratica
 
 ### Cuándo ir, mes a mes
+- **Cuándo ir:** mayo-junio y septiembre-octubre, los mejores periodos para todo el itinerario.
 - **Abril:** Estambul en flor con el festival de los tulipanes, Capadocia fresca, mar todavía frío (18-19 °C). Excelente para ciudad y arqueología.
 - **Mayo-junio:** el mejor periodo para todo el itinerario. Mar a 21-24 °C, días largos, Éfeso y Pamukkale todavía llevaderos.
 - **Julio-agosto:** mar perfecto pero calor fuerte en el interior (Pamukkale y Selçuk por encima de 35 °C), costa abarrotada y precios altos. Estambul bochornosa.

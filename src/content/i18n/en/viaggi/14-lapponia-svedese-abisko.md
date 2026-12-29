@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (itinerary, prices, overnight stays and anecdotes are ready; the closing is a draft to reread; photos still missing)
 **Periodo del viaggio:** December 30, 2025 - January 5, 2026 (New Year)
 **Durata:** 7 days
-**Compagni di viaggio:** my own trip, later repeated almost identically by my friend Andrea, who did it again at a later time
+**Compagni di viaggio:** my own trip, later repeated almost identically by a friend, who did it again at a later time
 **Categoria:** Europa · Svezia · Lapponia · aurora boreale · inverno estremo
 
 ---
@@ -12,7 +12,7 @@
 I wanted the most different New Year possible from the ones I'd had up to then: no big dinner, no crowded cities, just darkness, real cold and a genuine chance of seeing the northern lights. Swedish Lapland, between Kiruna and Abisko, guarantees exactly that, at the price of a decidedly more expensive New Year than usual, something I only really understood later, when I started looking into how much it would cost to do it at a different time.
 
 ## Scheda pratica
-- **When to go:** I left at New Year (December 30, 2025 - January 5, 2026), the worst period for prices. The alternative is in the practical tips below.
+- **When to go:** from late December to March, in aurora season, with dry cold and snow; February-March is the time to spend much less, with longer days and the aurora still frequent. I left at New Year (December 30, 2025 - January 5, 2026), the worst period for prices: the alternative is in the practical tips below.
 - **Documents/visa:** none, Sweden is in the Schengen area.
 - **Estimated budget:** about €1,500 per person for a basic budget, €1,800 for a more comfortable level, with flights, accommodation, local transport, excursions and meals included. These are the figures from the agency quote, not yet compared with actual spending on site.
 - **How I got around:** Milan-Stockholm flight, domestic flight Stockholm-Kiruna, scenic train Kiruna-Abisko and back, same domestic and international flights on the way home.

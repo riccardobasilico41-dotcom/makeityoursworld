@@ -8,7 +8,7 @@ conflitto tra Israele e Palestina nell'ottobre 2023, quando la Giordania si è
 svuotata di turisti nonostante sia rimasta un paese sicuro e pienamente
 accessibile)*
 **Durata:** 8 giorni, 7 notti
-**Compagni di viaggio:** con amici, organizzato tramite un DMC locale, con coordinatore
+**Compagni di viaggio:** in gruppo, con un viaggio organizzato da un DMC locale che gestiva trasferimenti, guide e attività
 in loco per transfer, guide e attività (utile da contattare per chi vuole
 replicare lo stesso itinerario)
 **Categoria:** Medio Oriente · Giordania · Capodanno · deserto · storia
@@ -19,9 +19,7 @@ replicare lo stesso itinerario)
 Petra è uno dei siti più visitati al mondo, ma quel Capodanno l'ho attraversata quasi da solo. Il Siq era silenzioso, il Tesoro si è aperto davanti a me con appena una manciata di persone invece delle folle che mi aspettavo: conseguenza diretta del conflitto scoppiato in Medio Oriente pochi mesi prima, che aveva svuotato la Giordania di turisti nonostante il paese fosse rimasto sicuro e pienamente accessibile. È stato un privilegio che non mi aspettavo, e che ha reso questo viaggio diverso da qualunque altro: un paese pieno di meraviglie vissute quasi in solitaria.
 
 ## Scheda pratica
-- **Quando andare:** dicembre-gennaio. Di giorno il clima invernale è mite, ma
-  la notte fa freddo, soprattutto nel deserto di Wadi Rum e sulle alture (Monte
-  Nebo, Petra): per le sere in tenda servono strati pesanti.
+- **Quando andare:** marzo-maggio e ottobre-novembre, con il clima migliore per Petra e i trekking a Wadi Rum; luglio e agosto sono da evitare per il caldo estremo nel deserto, ad Aqaba e al Mar Morto. Noi ci siamo andati a Capodanno, in pieno inverno: di giorno il clima è mite, ma la notte fa freddo, soprattutto nel deserto di Wadi Rum e sulle alture (Monte Nebo, Petra), e per le sere in tenda servono strati pesanti.
 - **Documenti/visto:** Jordan Pass, molto consigliato. Include il visto
   d'ingresso e gli ingressi ai principali siti (Petra, Jerash, Karak, Wadi
   Rum), a patto di restare in Giordania almeno 2 notti consecutive.

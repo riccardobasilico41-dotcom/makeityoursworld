@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (viaggio fatto da Rick; informazioni pratiche verificate a ottobre-novembre 2026 e da ricontrollare prima di partire; ricordi in prima persona solo quelli dati da Rick, nessuno inventato)
 **Periodo del viaggio:**
 **Durata:** 12 giorni, 11 notti, anello in auto da Dublino
-**Compagni di viaggio:** itinerario pensato per viaggiare in autonomia, in coppia o in piccolo gruppo, con un'auto a noleggio ritirata e riconsegnata a Dublino
+**Compagni di viaggio:** in autonomia, con un'auto a noleggio ritirata e riconsegnata a Dublino
 **Categoria:** Europa · Irlanda · Irlanda del Nord · Regno Unito · on the road · storia · costa · natura · pub e musica
 
 ---

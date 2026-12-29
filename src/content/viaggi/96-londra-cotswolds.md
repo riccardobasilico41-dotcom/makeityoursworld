@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (luoghi visitati da Rick, rimessi in fila in un percorso pratico; informazioni pratiche verificate a ottobre-novembre 2026 e da ricontrollare prima di partire; ricordi in prima persona solo quelli dati da Rick, nessuno inventato)
 **Periodo del viaggio:**
 **Durata:** 8 giorni, 7 notti
-**Compagni di viaggio:** itinerario pensato per una coppia o un piccolo gruppo, a Londra con metropolitana e piedi, poi in treno fino a Oxford e in auto a noleggio per le Cotswolds e Bath
+**Compagni di viaggio:** a Londra ci ho vissuto e la giro in metropolitana e a piedi; da lì in treno fino a Oxford e in auto a noleggio per le Cotswolds e Bath
 **Categoria:** Europa · Inghilterra · Londra · Cotswolds · Oxford · Bath · borghi · musei · treno
 
 ---

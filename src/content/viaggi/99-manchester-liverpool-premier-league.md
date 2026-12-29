@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (zone che Rick ha visitato molte volte, rimesse in fila in un percorso pratico; informazioni pratiche verificate a novembre 2026 e da ricontrollare prima di partire; ricordi in prima persona solo quelli dati da Rick, nessuno inventato)
 **Periodo del viaggio:**
 **Durata:** 4 giorni, 3 notti; con i 3 giorni di estensione facoltativa nel Peak District e nel Lake District, 7 giorni e 6 notti in tutto
-**Compagni di viaggio:** itinerario pensato per una coppia o un gruppo di amici, tutto in treno, tram e bus; l'auto serve solo a chi vuole girare i parchi nazionali in libertà
+**Compagni di viaggio:** ci sono passato tante volte, andando a trovare mio fratello; tutto in treno, tram e bus; l'auto serve solo a chi vuole girare i parchi nazionali in libertà
 **Categoria:** Europa · Inghilterra · Manchester · Liverpool · calcio · Premier League · Lake District · Peak District · natura · treno
 
 ---

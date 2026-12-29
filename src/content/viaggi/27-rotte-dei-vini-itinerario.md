@@ -1,7 +1,7 @@
 # Sulle rotte dei grandi vini: Langhe, Valpolicella e Toscana in 10 giorni
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare — i nomi delle cantine mancano di proposito, perché la scelta è troppo personale)
-**Periodo del viaggio:** più volte negli anni, senza date precise; non in vendemmia
+**Periodo del viaggio:**
 **Durata:** 10 giorni, 9 notti
 **Compagni di viaggio:** con amici, in autonomia, con auto a noleggio e cantine prenotate
 **Categoria:** Europa · Italia · vino · enogastronomia · paesaggi
@@ -14,7 +14,7 @@ L'Italia è il maggior produttore mondiale di vino e ha oltre cinquecento variet
 *Il mio ricordo: scegliere la cantina è impossibile, è una cosa troppo personale. Dipende dal gusto, dal budget e dall'esperienza che si cerca: una cosa più ricercata o una più autentica. Non era vendemmia, ma i vini erano tutti molto buoni.*
 
 ## Scheda pratica
-- **Quando andare:** **settembre e ottobre**, durante la vendemmia, quando le cantine lavorano e si vede il processo invece del racconto. Aprile-giugno è la seconda finestra. **In agosto molte cantine chiudono** o sono in preparazione; da novembre a marzo le visite si riducono.
+- **Quando andare:** **settembre e ottobre**, durante la vendemmia, quando le cantine lavorano e si vede il processo invece del racconto. Aprile-giugno è la seconda finestra. **In agosto molte cantine chiudono** o sono in preparazione; da novembre a marzo le visite si riducono. Noi ci siamo stati fuori vendemmia: le cantine si visitano lo stesso, su appuntamento, ma il lavoro della raccolta non si vede.
 - **La regola numero uno, prenotare:** una cantina è un'azienda agricola con un suo ciclo di lavoro, **non è un negozio**. Chi si presenta senza preavviso nella maggior parte dei casi trova il cancello chiuso; chi scrive una mail tre giorni prima viene ricevuto dal produttore, che ha un'ora per te. Tra queste due giornate c'è una differenza enorme.
 - **Massimo due o tre cantine al giorno.** Dopo la terza non si assaggia più niente con attenzione e la giornata diventa una collezione di timbri. Meglio due fatte bene, con il tempo di camminare tra i filari.
 - **Chi guida, il punto da risolvere prima di partire:** si visitano cantine in zone collinari e si beve. Le soluzioni serie sono tre. O **si assaggia e si sputa**, come fanno i professionisti (il vino si giudica in bocca, non nello stomaco, e in ogni cantina c'è l'apposito contenitore sul tavolo), o **si paga un autista** (diverse zone offrono servizi navetta dedicati), oppure **si guida a turno**. In Italia le sanzioni per la guida in stato di ebbrezza sono severe, e nelle zone vitivinicole i controlli ci sono. *Il mio ricordo: noi abbiamo guidato a turno. Bere e guidare è un gioco brutto e pericoloso, oltre che illegale.*

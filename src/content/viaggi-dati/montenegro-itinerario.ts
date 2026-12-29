@@ -42,7 +42,7 @@ export const montenegroItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     conChiSonoPartito:
-      'itinerario pensato per viaggiare in autonomia, in coppia, con amici o in famiglia, con auto a noleggio',
+      'con amici, in autonomia, con auto a noleggio, traghetto di Kamenari e qualche escursione in barca e in gommone',
     treEsperienzePiuBelle:
       'Le Bocche di Cattaro dalle mura di Kotor, il monastero di Ostrog nella roccia, il canyon del Tara in gommone',
     aChiLoConsiglio: 'a chi ha dieci giorni a giugno o a settembre e vuole un roadtrip tra mare e montagna',

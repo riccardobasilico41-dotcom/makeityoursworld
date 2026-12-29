@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const sriLanka2023Meta: TripMeta = {
   tripSlug: 'sri-lanka-2023',
   paeseSlug: 'sri-lanka',
+  compagnia: 'gruppo',
   ritmo: "Very dense — almost every day a different stop, among temples, hiking, safaris and beaches",
   trasporti: "Private van with an English-speaking driver for the whole trip, plus one stretch on the scenic train from Nuwara Eliya to Ella",
   stile: ['on the road', 'natura', 'cultura'],

@@ -22,7 +22,7 @@ export const tromsoMeta: TripMeta = {
     conChiSonoPartito: undefined,
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
-    cosaCambierei: undefined,
+    cosaCambierei: "I wouldn't do the dog sledding again: it was nice, but it felt a bit so-so to me. That counts for little, because I'm sensitive about animals.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [{ nome: 'Tromsø', destinazioneSlug: 'tromso' }],

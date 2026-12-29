@@ -51,6 +51,8 @@ export const indiaRajasthanVaranasiMeta: TripMeta = {
       'in compagnia, in autonomia, a fine febbraio 2026: cuccetta in seconda classe da Delhi a Varanasi, in terza da Varanasi ad Agra, poi un autista per tutto il Rajasthan (che non consiglio)',
     treEsperienzePiuBelle:
       'Il Taj Mahal visto due volte, al tramonto e all\'alba; le tre tigri di Ranthambore; le cene da maharaja a Jaipur',
+    cosaCambierei:
+      'Sceglierei l\'autista con più criterio: il nostro era uno squinternato, e per risparmiare 2 € di casello ha preso uno sterrato in costruzione contromano. Pedaggi e percorso li chiarirei con lui prima di partire.',
     aChiLoConsiglio: 'a chi ha diciannove giorni tra ottobre e marzo, vuole l\'India del Nord completa e non ha paura di dormire in treno; con un autista scelto meglio del nostro',
   },
   tappeMappa: [

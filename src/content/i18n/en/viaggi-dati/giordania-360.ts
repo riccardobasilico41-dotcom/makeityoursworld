@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const giordania360Meta: TripMeta = {
   tripSlug: 'giordania-itinerario',
   paeseSlug: 'giordania',
+  compagnia: 'gruppo',
   ritmo: 'Intense: long transfers (up to 4h30 between Aqaba and Amman) almost every day',
   trasporti: 'Organized transfers (minivan/car) along the whole route, through a local DMC',
   stile: ['deserto', 'storia', 'capodanno'],

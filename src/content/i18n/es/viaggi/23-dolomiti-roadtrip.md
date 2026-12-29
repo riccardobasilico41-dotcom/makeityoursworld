@@ -15,6 +15,8 @@ Por eso aquí abajo no encontrarás un itinerario por días fijos. Encontrarás 
 
 ## Scheda pratica
 
+- **Cuándo ir:** de junio a mediados de septiembre para los senderos, con septiembre como mejor mes; de diciembre a marzo para esquiar. Los detalles, temporada por temporada, están aquí abajo.
+
 **Cuándo ir, verano:** de junio a mediados de septiembre, con **septiembre como el mejor mes de todos**: un tercio de la gente que en agosto, aire limpio, colores, refugios todavía abiertos hasta finales de mes. Julio y agosto son los meses más concurridos y más caros, y en junio los neveros residuales en los puertos altos son una variable seria.
 
 **Cuándo ir, invierno:** de diciembre a marzo. Normalmente la temporada de esquí empieza a principios de diciembre y cierra entre finales de marzo y principios de abril, según la nieve. Nochevieja y las semanas de Carnaval son los periodos más caros y más llenos; enero en los días laborables es el momento con la mejor relación entre pistas abiertas y cola en los remontes.

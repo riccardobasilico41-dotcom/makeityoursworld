@@ -1,10 +1,7 @@
 # Thailandia: da Bangkok al mare del sud, con Chiang Mai, Phuket e le Similan
 
 **Stato bozza:** 🟡 in lavorazione (info pratiche e aneddoti pronti — scritti come bozza da rileggere e personalizzare; mancano le foto)
-**Periodo del viaggio:** più viaggi nel tempo: un giro strutturato Bangkok →
-Hua Hin → Chumphon → Khao Sok → Krabi → Koh Phi Phi → Bangkok, più diverse
-visite a Bangkok, e viaggi separati a Chiang Mai, Phuket e le Similan; il giro
-verso il mare del sud l'abbiamo fatto a marzo 2025
+**Periodo del viaggio:** marzo 2025, il giro verso il mare del sud; Bangkok più volte, Chiang Mai, Phuket e le Similan in altri viaggi
 **Durata:** 11 giorni per il giro principale, più le tappe extra
 **Categoria:** Asia · Thailandia · mare · giungla · cibo · isole
 
@@ -16,6 +13,7 @@ Bangkok l'ho vista più volte nel corso degli anni, e ogni volta ho scoperto qua
 Bangkok è incredibile: un mix di contrasti.
 
 ## Scheda pratica
+- **Quando andare:** da novembre ad aprile per il mare delle Andamane (Phuket, Krabi, Phi Phi, Similan), con dicembre-marzo come mesi migliori; il Golfo di Thailandia (Samui, Phangan, Tao) ha stagioni sfasate e rende tra gennaio-aprile e luglio-settembre. Il parco marino delle Similan chiude da metà maggio a metà ottobre. Il giro verso il mare del sud l'abbiamo fatto a marzo, in piena stagione secca sulle Andamane.
 - **Documenti:** nessun visto necessario per soggiorni turistici brevi (fino a
   30 giorni via aereo), servono il passaporto valido e la
   TDAC, la carta d'arrivo digitale da compilare online nei tre giorni prima

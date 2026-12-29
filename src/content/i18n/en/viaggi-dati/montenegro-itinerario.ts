@@ -32,7 +32,7 @@ export const montenegroItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     conChiSonoPartito:
-      "itinerary designed for independent travel, as a couple, with friends or as a family, with a rental car",
+      "with friends, independent, with a rental car, the Kamenari ferry and a few boat and inflatable-boat trips",
     treEsperienzePiuBelle:
       "The Bay of Kotor from the Kotor walls, the Ostrog monastery in the rock, the Tara canyon by inflatable raft",
     aChiLoConsiglio: "to anyone with ten days in June or September who wants a road trip between sea and mountains",

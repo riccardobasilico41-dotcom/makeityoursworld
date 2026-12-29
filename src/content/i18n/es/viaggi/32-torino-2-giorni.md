@@ -1,7 +1,7 @@
 # Turín en 2 días: Egipto, la Mole y los soportales
 
 **Stato bozza:** 🟡 en preparación
-**Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas
+**Periodo del viaggio:**
 **Durata:** 2 días, 1 noche (ampliable a 3 con la Venaria o las Langhe)
 **Compagni di viaggio:** con amigos, por libre, a pie y en metro
 **Categoria:** Europa · Italia · Torino · musei · architettura · gastronomia

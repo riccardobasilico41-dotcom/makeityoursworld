@@ -11,6 +11,7 @@ import type { TripMeta } from '@/lib/types'
 export const thailandiaMeta: TripMeta = {
   tripSlug: 'thailandia',
   paeseSlug: 'thailandia',
+  compagnia: 'gruppo',
   provenienza: 'combined',
   mesiConsigliati: [],
   ritmo: 'Denso — quasi ogni giorno un trasferimento e una tappa diversa, tra van, barca e volo interno',

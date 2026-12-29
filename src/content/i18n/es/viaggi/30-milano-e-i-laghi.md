@@ -1,7 +1,7 @@
 # Milán en 2 días, la versión de 1, y los lagos en el día
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** vivo en Milán; los lagos varias veces a lo largo de los años, sin fechas precisas
+**Periodo del viaggio:**
 **Durata:** 2 días, 1 noche, con una versión de 1 día y las excursiones a los lagos
 **Compagni di viaggio:** con amigos, por libre, metro y trenes regionales
 **Categoria:** Europa · Italia · Milano · Lago di Como · design · arte

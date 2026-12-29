@@ -1,7 +1,7 @@
 # Las grandes ciudades en 12 días: Roma, Florencia, Venecia, Nápoles
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas
+**Periodo del viaggio:**
 **Durata:** 12 días, 11 noches
 **Compagni di viaggio:** con amigos, por libre, moviéndonos solo en alta velocidad
 **Categoria:** Europa · Italia · città d'arte · archeologia · gastronomia

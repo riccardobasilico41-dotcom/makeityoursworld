@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (a trip Rick actually took in late February 2026: the route, the overnight trains, the classes, the booking, Ranthambore, the Jaipur hotel and dinners, the street food and the driver come from him; itinerary and practical information verified with research in November 2026)
 **Periodo del viaggio:** late February 2026
 **Durata:** 19 days, 18 nights
-**Compagni di viaggio:** with friends, independent, with two nights in a sleeper berth, Delhi-Varanasi and Varanasi-Agra, and then a car with driver for all of Rajasthan
+**Compagni di viaggio:** travelling with others, independent, with two nights in a sleeper berth, Delhi-Varanasi and Varanasi-Agra, and then a car with driver for all of Rajasthan
 **Categoria:** Asia · India · Varanasi · Gange · Rajasthan · Ranthambore · safari · deserto del Thar · treni notturni · spiritualità
 
 ---

@@ -43,7 +43,7 @@ export const maldiveGuidaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     conChiSonoPartito:
-      'guida pensata per viaggiare in autonomia, in coppia o con amici, prenotando guesthouse, speedboat ed escursioni direttamente',
+      'con amici, in autonomia, prenotando guesthouse, speedboat ed escursioni direttamente',
     treEsperienzePiuBelle:
       'Lo squalo balena ad Ari Sud, le mante nelle stazioni di pulizia o a Hanifaru, la house reef di un resort al tramonto',
     aChiLoConsiglio: 'a chi vuole un viaggio di mare con grandi animali, spendendo meno di quanto si immagina',

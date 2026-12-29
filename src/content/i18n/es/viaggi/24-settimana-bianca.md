@@ -1,7 +1,7 @@
 # Semana blanca en Italia: cómo elegir dónde, cuándo y cuánto gastar
 
 **Stato bozza:** 🟡 en preparación
-**Periodo del viaggio:** muchas semanas blancas a lo largo de los años
+**Periodo del viaggio:**
 **Durata:** 7 días, 6 noches
 **Compagni di viaggio:** con amigos, por libre, con forfait y alojamiento reservados en paquete
 **Categoria:** Europa · Italia · sci · Dolomiti · montagna · inverno
@@ -14,7 +14,7 @@ La semana blanca es el viaje italiano que más se decide por costumbre: se va ad
 Hago semanas blancas desde pequeño, tanto fines de semana como estancias más largas.
 
 ## Scheda pratica
-- **Cuándo ir (la elección que más cuenta):**
+- **Cuándo ir (la elección que más cuenta):** enero después de Reyes por la relación calidad-precio, marzo en cotas altas por el sol y los días largos.
   - **Navidad y Nochevieja:** las dos semanas más caras del año, con diferencias **incluso del cuarenta por ciento** respecto a enero. Pistas llenas, colas, reservas con meses de antelación.
   - **Enero después de la Epifanía:** la **mejor ventana con diferencia** en relación calidad-precio. Nieve por lo general excelente, zonas esquiables abiertas por completo, pistas vacías entre semana, precios a la baja justo después del 6. A cambio, frío intenso y días cortos.
   - **Febrero:** estadísticamente la nieve más fiable, pero coincide con las semanas blancas escolares, que cambian de una región a otra. Precios altos y colas en las horas centrales.

@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (structure, practical info and anecdotes ready; Petra and Wadi Rum enriched with real details of the places)
 **Periodo del viaggio:** December 27, 2023 - January 3, 2024 *(New Year's; a trip made during the sharp drop in tourism after the Israel-Palestine conflict broke out in October 2023, when Jordan emptied of tourists even though it remained a safe and fully accessible country)*
 **Durata:** 8 days, 7 nights
-**Compagni di viaggio:** with friends, organized through a local DMC, with an on-site coordinator for transfers, guides and activities (useful to contact if you want to replicate the same itinerary)
+**Compagni di viaggio:** in a group, on a trip organised by a local DMC that handled transfers, guides and activities
 **Categoria:** Medio Oriente · Giordania · Capodanno · deserto · storia
 
 ---
@@ -12,7 +12,7 @@
 Petra is one of the most visited sites in the world, but that New Year's I walked through it almost alone. The Siq was silent, and the Treasury opened up in front of me with just a handful of people instead of the crowds I had expected. It was a direct result of the conflict that had broken out in the Middle East a few months earlier, which had emptied Jordan of tourists even though the country stayed safe and fully accessible. It was a privilege I never expected, and it made this trip different from any other: a country full of wonders, experienced almost in solitude.
 
 ## Scheda pratica
-- **When to go:** December-January. Winter days are mild, but nights are cold, especially in the Wadi Rum desert and at higher elevations (Mount Nebo, Petra): you need heavy layers for the evenings in the tent.
+- **When to go:** March-May and October-November, with the best weather for Petra and the Wadi Rum hikes; July and August are best avoided because of the extreme heat in the desert, in Aqaba and at the Dead Sea. We went at New Year's, in the middle of winter: days are mild, but nights are cold, especially in the Wadi Rum desert and at higher elevations (Mount Nebo, Petra), and you need heavy layers for the evenings in the tent.
 - **Documents/visa:** Jordan Pass, highly recommended. It includes the entry visa and admission to the main sites (Petra, Jerash, Karak, Wadi Rum), as long as you stay in Jordan at least 2 consecutive nights.
 - **Unusual timing:** I made this trip right after the conflict between Israel and Palestine began (October 2023). Tourism to Jordan had collapsed out of fear of its geographical proximity, even though the country was not involved in the conflict and remained entirely safe for visitors. So sites that are usually overrun, from Petra to Wadi Rum, I got to experience in a very rare quiet.
 - **How I got around:** transfers organized along the whole route (minivan/car), with some long drives (up to 4h30 between Aqaba and Amman).

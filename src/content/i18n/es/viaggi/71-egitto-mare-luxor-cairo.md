@@ -23,6 +23,7 @@ Es adecuado para quien viaja por primera vez a Egipto, para parejas y para famil
 - **Sharm el-Sheikh.** Ras Mohammed y Tirán siguen entre las inmersiones más famosas del mar Rojo, y Dahab está a una hora. En contra: está en el Sinaí, y para Luxor hace falta un vuelo, normalmente con escala en El Cairo. Solo tiene sentido invirtiendo el recorrido (El Cairo, Luxor en avión, vuelta a El Cairo, vuelo a Sharm) y contando con un día más de traslados.
 
 ### Cuándo ir, mes por mes
+- **Cuándo ir:** de octubre a abril; el periodo más equilibrado es octubre-noviembre.
 - **Octubre-noviembre:** el periodo más equilibrado. Luxor a 28-33 °C de día, mar a 26-28 °C. A partir de finales de octubre empiezan las tarifas altas.
 - **Diciembre-febrero:** temporada alta para los yacimientos, cielo despejado, 20-24 °C en El Cairo y en Luxor, noches frías. El mar baja a 22-23 °C y sopla un viento fuerte: snorkel con traje corto, jornadas en barco a veces canceladas. Navidad y Año Nuevo son los días más caros y concurridos del año.
 - **Marzo-abril:** clima todavía bueno, posibles jornadas de viento arenoso (khamsin). En 2027 el Ramadán cae aproximadamente entre el 8 de febrero y el 9 de marzo: yacimientos abiertos, horarios reducidos, restaurantes locales cerrados de día.

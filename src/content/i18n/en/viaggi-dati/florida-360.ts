@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const florida360Meta: TripMeta = {
   tripSlug: 'florida-road-trip',
   paeseSlug: 'florida',
+  compagnia: 'gruppo',
   ritmo: 'Very intense — almost 1,800 km at the wheel in 10 days, with one day (Naples-Orlando) of 5 hours of driving',
   trasporti: 'Self-drive rental car (Sixt) for almost the whole tour, Uber/Lyft for evening trips in town',
   stile: ['on the road', 'road trip', 'mare'],

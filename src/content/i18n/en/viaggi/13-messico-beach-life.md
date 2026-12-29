@@ -1,7 +1,7 @@
 # Mexico Beach Life: From the Cenotes of the Yucatán to the Whale Shark of Holbox
 
 **Stato bozza:** 🟡 in progress (complete day-by-day itinerary from the personal diary, enriched with practical info from the official Travel Diary/Vade Mecum)
-**Periodo del viaggio:** several trips to Mexico, in summer and in winter
+**Periodo del viaggio:**
 **Durata:** 13 days, 12 nights (Day 0 is an extra pre-tour night in Cancún)
 **Compagni di viaggio:** with friends, as a group, on a minibus with a driver and support from a local DMC; on another trip I did the Yucatán again by rental car with friends
 **Categoria:** Nord America · Messico · Yucatán · Riviera Maya · mare · cenote
@@ -12,7 +12,7 @@
 If I had to pick a single moment to open this story, I'd pick the whale shark at Holbox: eight hours on a boat to swim alongside the largest fish in the world, an experience that costs quite a bit but is worth every euro spent, and that remains the real highlight of thirteen days crossing the Yucatán from one coast to the other. Between Maya ruins, turquoise cenotes and parties that ran late, it was a trip that alternated culture and nightlife without ever really stopping.
 
 ## Scheda pratica
-- **When to go:** tropical climate, hot and humid all year, with rare but possible rain, especially on the Caribbean coast. The bioluminescence at Punta Mosquito (Holbox) is best seen from May to September, peaking from June to August and depends on moon phases and weather; turtle hatching along the coast (for example at Xcacel, near Tulum) runs from April to October.
+- **When to go:** December to March, the dry season, the easiest for ruins and cenotes; from May to October it's hotter and rainier, and from June it's hurricane season, but from mid-May to mid-September there are whale sharks at Holbox. The climate stays tropical, hot and humid all year. The bioluminescence at Punta Mosquito (Holbox) is best seen from May to September, peaking from June to August and depends on moon phases and weather; turtle hatching along the coast (for example at Xcacel, near Tulum) runs from April to October.
 - **Documents/visa:** passport with at least 6 months of remaining validity. For stays of up to 180 days no tourist visa is needed, but you must already have a round-trip plane ticket.
 - **Money:** Mexican peso (MXN), approximate rate €1 = 20 MXN. Better to exchange or withdraw at a bank (you need your passport) than at the street exchange booths in tourist areas, where counterfeit-bill scams go around. In tourist places cards are accepted, but often with fees of up to 10%. On Holbox there's only one ATM on the whole island, so it's best to arrive with enough cash.
 - **SIM/data:** a TelCel SIM can be bought at kiosks or at OXXO/7-Eleven stores, about 150 MXN + 200 MXN of top-up (there's one right near the ADO terminal in Cancún). Alternatively, an eSIM (Airalo, Holafly) to activate before leaving.

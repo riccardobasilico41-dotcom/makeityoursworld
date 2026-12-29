@@ -12,9 +12,7 @@
 De la noche del Adam's Peak recuerdo sobre todo el esfuerzo compartido: salir en plena noche para subir 2.243 metros por una escalinata de peregrinación completamente iluminada, en fila india con cientos de peregrinos locales, con el frío que se deja sentir solo en la cima después de horas de sudor en la subida. Sri Lanka en 12 días fue un concentrado increíble de paisajes distintos (de los lugares budistas de Anuradhapura a las playas del sur), pero si tengo que elegir un solo momento para abrir el relato es ese: no tanto el templo de la cumbre, como el desafío físico vivido junto a quienes recorren esa escalinata desde hace toda la vida.
 
 ## Scheda pratica
-- **Cuándo ir:** noviembre ya es temporada baja por las lluvias en la costa
-  oeste/sur, pero es temporada alta para el Adam's Peak (recorrido iluminado y lleno
-  de peregrinos hasta mayo) y para los safaris del norte-centro.
+- **Cuándo ir:** de enero a marzo, cuando la costa suroeste y las tierras altas están secas; mayo, junio y octubre son los meses más lluviosos, entre el monzón y las lluvias intermonzónicas. Nosotros fuimos en noviembre, que ya es temporada baja por las lluvias en la costa oeste/sur, pero es temporada alta para el Adam's Peak (recorrido iluminado y lleno de peregrinos hasta mayo) y para los safaris del norte-centro.
 - **Documentos/visado:** visado electrónico ETA obligatorio, solicitud online en
   eta.gov.lk, expedido en unas 24 h. *Actualización: en el momento de este
   viaje costaba unos 70 € por persona, pero desde el 25 de mayo de 2026 la ETA es gratuita

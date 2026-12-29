@@ -15,6 +15,8 @@ Per questo qui sotto non troverai un itinerario a giorni fissi. Troverai undici 
 
 ## Scheda pratica
 
+- **Quando andare:** da giugno a metà settembre per i sentieri, con settembre come mese migliore; da dicembre a marzo per lo sci. I dettagli, stagione per stagione, sono qui sotto.
+
 **Quando andare, estate:** da giugno a metà settembre, con **settembre come mese migliore in assoluto**: un terzo delle persone rispetto ad agosto, aria limpida, colori, rifugi ancora aperti fino a fine mese. Luglio e agosto sono i mesi più affollati e più cari, e a giugno i nevai residui sui passi alti sono una variabile seria.
 
 **Quando andare, inverno:** da dicembre a marzo. Di solito la stagione sciistica parte a inizio dicembre e chiude tra fine marzo e inizio aprile, a seconda dell'innevamento. Capodanno e le settimane di Carnevale sono i periodi più cari e più pieni; gennaio nei giorni feriali è il momento con il miglior rapporto tra piste aperte e coda agli impianti.

@@ -16,6 +16,7 @@ It's a trip suited to those going to Turkey for the first time who want cities, 
 ## Scheda pratica
 
 ### When to go, month by month
+- **When to go:** May-June and September-October, the best periods for the whole itinerary.
 - **April:** Istanbul in bloom with the tulip festival, Cappadocia cool, sea still cold (18-19 °C). Great for cities and archaeology.
 - **May-June:** the best period for the whole itinerary. Sea at 21-24 °C, long days, Ephesus and Pamukkale still bearable.
 - **July-August:** perfect sea but strong heat inland (Pamukkale and Selçuk over 35 °C), crowded coast and high prices. Istanbul is muggy.

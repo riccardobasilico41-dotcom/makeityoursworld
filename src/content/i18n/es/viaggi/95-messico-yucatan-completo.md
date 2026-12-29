@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración (ruta que combina varios viajes reales de Rick; información práctica verificada en octubre-noviembre de 2026, a comprobar antes de salir; recuerdos en primera persona solo los que da Rick, ninguno inventado)
 **Periodo del viaggio:**
 **Durata:** 16 días, 15 noches
-**Compagni di viaggio:** Yucatán lo he recorrido de dos maneras, en coche de alquiler con amigos y en furgoneta con un grupo; este itinerario está pensado para viajar por libre, en pareja o en grupo pequeño, con un coche de alquiler recogido y devuelto en Cancún; como alternativa Tren Maya y autobuses ADO entre ciudades, con tours locales para Calakmul y las cascadas
+**Compagni di viaggio:** Yucatán lo he recorrido de dos maneras, en coche de alquiler con amigos y en furgoneta con un grupo; para este circuito, un coche de alquiler recogido y devuelto en Cancún; como alternativa Tren Maya y autobuses ADO entre ciudades, con tours locales para Calakmul y las cascadas
 **Categoria:** Nord America · Messico · Yucatán · Campeche · Chiapas · Quintana Roo · maya · archeologia · cenote · roadtrip · cultura
 
 ---

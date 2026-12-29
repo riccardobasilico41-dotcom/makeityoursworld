@@ -14,6 +14,7 @@ New York moves at a brisk pace, and over six days I crossed it on foot, 9-12 mil
 It wasn't my first time: I'd been as a kid, around Christmas, and then in August a few years earlier. This trip was in September 2024, and right after it the journey went on to [Florida](/viaggi/florida-road-trip).
 
 ## Scheda pratica
+- **When to go:** April-June and September-October, with mild temperatures; September combines the MLB playoff race with the WNBA playoffs of the New York Liberty, and in October the NBA season begins. July and August are muggy, with afternoon thunderstorms; January and February bring real cold and possible snowstorms; December has the Christmas lights, with hotels at their most expensive.
 - **Documents:** ESTA required (electronic travel authorization, https://esta.cbp.dhs.gov/) for EU citizens with an electronic or biometric passport, for tourist stays of up to 90 days. Anyone who has been to Cuba, North Korea, Syria or Iran can't use the ESTA and has to apply for a proper visa.
 - **Currency:** US dollar. Cards are accepted almost everywhere and many places only take cards, but it's still worth carrying a little cash.
 - **Getting around:** mostly the subway, Uber/Lyft (better to download the apps before leaving, very handy at night) and walking, averaging 9-12 miles (15-20 km) a day: a serious pace.

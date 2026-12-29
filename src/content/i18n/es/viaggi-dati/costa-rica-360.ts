@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const costaRica360Meta: TripMeta = {
   tripSlug: 'costa-rica-itinerario',
   paeseSlug: 'costa-rica',
+  compagnia: 'gruppo',
   ritmo: 'Muy denso — probablemente el viaje más intenso de los que se cuentan aquí, 13 días de una costa a la otra del país',
   trasporti: 'Van privada con conductor para todos los traslados principales, más barcos para Tortuguero y algunas excursiones',
   stile: ['giungla', 'vulcani', 'pura vida'],

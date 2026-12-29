@@ -18,6 +18,7 @@ Es adecuado para quien conduce a gusto muchas horas, para parejas, amigos y fami
 ## Scheda pratica
 
 ### Cuándo ir, mes por mes, y las carreteras cerradas
+- **Cuándo ir:** de septiembre a mediados de octubre para el circuito completo; si no, de abril a junio, con la Tioga Road que suele abrir entre finales de mayo y junio.
 - **Noviembre-marzo:** el mejor periodo para Death Valley y Joshua Tree, pero Yosemite y Sequoia están nevados: la **Tioga Road** (CA-120 este), la carretera de Glacier Point pasado Badger Pass y la carretera del Kings Canyon cierran, y en las carreteras de montaña pueden ser obligatorias las cadenas incluso para los coches de alquiler. Lluvias en la costa y desprendimientos en Big Sur.
 - **Abril-mayo:** cascadas de Yosemite al máximo, desierto todavía habitable (30-38 °C en mayo en Death Valley), floraciones. La Tioga Road suele abrir entre finales de mayo y junio, según la nieve.
 - **Junio:** todo abierto; el desierto empieza a ser extremo. En la costa hay cielo gris por la mañana (June Gloom).

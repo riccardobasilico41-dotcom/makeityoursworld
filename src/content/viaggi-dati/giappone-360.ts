@@ -8,6 +8,7 @@ import type { TripMeta } from '@/lib/types'
 export const giappone360Meta: TripMeta = {
   tripSlug: 'giappone-itinerario',
   paeseSlug: 'giappone',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [4],
   ritmo: 'Molto denso — un anello classico Tokyo-Kyoto-Hiroshima-Osaka-Nara-Tokyo in poco più di una settimana e mezzo',

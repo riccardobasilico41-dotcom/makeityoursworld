@@ -32,7 +32,7 @@ export const montenegroItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     conChiSonoPartito:
-      'itinerario pensado para viajar por cuenta propia, en pareja, con amigos o en familia, con coche de alquiler',
+      'con amigos, por nuestra cuenta, con coche de alquiler, ferri de Kamenari y alguna excursión en barco y en lancha neumática',
     treEsperienzePiuBelle:
       'La bahía de Kotor desde las murallas, el monasterio de Ostrog en la roca, el cañón del Tara en neumática',
     aChiLoConsiglio: 'a quien tiene diez días en junio o en septiembre y quiere un roadtrip entre mar y montaña',

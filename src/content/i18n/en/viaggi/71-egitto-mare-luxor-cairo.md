@@ -23,6 +23,7 @@ It suits first-time visitors to Egypt, couples and families with kids old enough
 - **Sharm el-Sheikh.** Ras Mohammed and Tiran remain among the most famous dives in the Red Sea, and Dahab is an hour away. Downside: it's in the Sinai, and for Luxor you need a flight, usually with a stop in Cairo. It only makes sense by reversing the circuit (Cairo, Luxor by plane, back to Cairo, flight to Sharm) and budgeting an extra day of transfers.
 
 ### When to go, month by month
+- **When to go:** October to April; the most balanced period is October-November.
 - **October-November:** the most balanced period. Luxor at 28-33 °C (82-91 °F) by day, sea at 26-28 °C (79-82 °F). High rates start in late October.
 - **December-February:** high season for the sites, clear skies, 20-24 °C (68-75 °F) in Cairo and Luxor, cold nights. The sea drops to 22-23 °C (72-73 °F) and a strong wind blows: snorkeling with a shorty wetsuit, boat days sometimes canceled. Christmas and New Year are the priciest and most crowded days of the year.
 - **March-April:** climate still good, possible days of sandy wind (khamsin). In 2027 Ramadan falls roughly between February 8 and March 9: sites open, reduced hours, local restaurants closed during the day.

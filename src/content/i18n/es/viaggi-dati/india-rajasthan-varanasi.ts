@@ -38,6 +38,8 @@ export const indiaRajasthanVaranasiMeta: TripMeta = {
       "en compañía, por libre, a finales de febrero de 2026: litera en segunda clase de Delhi a Benarés, en tercera de Benarés a Agra, y luego un conductor para todo Rajastán (que no recomiendo)",
     treEsperienzePiuBelle:
       "El Taj Mahal visto dos veces, al atardecer y al amanecer; los tres tigres de Ranthambore; las cenas de maharajá en Jaipur",
+    cosaCambierei:
+      "Elegiría al conductor con más criterio: el nuestro era un chiflado, y para ahorrarse 2 € de peaje tomó un camino de tierra en obras en sentido contrario. Peajes y ruta los aclararía con él antes de salir.",
     aChiLoConsiglio: "a quien tiene diecinueve días entre octubre y marzo, quiere el norte de India completo y no le da miedo dormir en el tren; con un conductor mejor elegido que el nuestro",
   },
   tappeMappa: [

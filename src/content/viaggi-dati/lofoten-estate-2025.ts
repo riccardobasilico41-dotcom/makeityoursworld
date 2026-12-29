@@ -10,6 +10,7 @@ import type { TripMeta } from '@/lib/types'
 export const lofotenEstate2025Meta: TripMeta = {
   tripSlug: 'lofoten-estate-2025',
   paeseSlug: 'norvegia',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [7],
   ritmo: 'Medio-intenso — trekking impegnativi alternati a giornate più tranquille, ma sempre in movimento',
@@ -32,7 +33,7 @@ export const lofotenEstate2025Meta: TripMeta = {
     conChiSonoPartito: undefined,
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
-    cosaCambierei: undefined,
+    cosaCambierei: "Valuterei il camper o un van: le strade sono belle e i posti attrezzati sono tanti. E lascerei più margine nel programma, con i trekking tenuti per le giornate serene, perché se il tempo è brutto alle Lofoten non c'è niente da fare.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

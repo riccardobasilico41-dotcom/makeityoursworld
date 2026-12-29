@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const messicoYucatanCompletoMeta: TripMeta = {
   tripSlug: 'messico-yucatan-completo',
   paeseSlug: 'messico',
+  compagnia: 'gruppo',
   ritmo:
     "Early starts almost every day, to enter the sites when they open at 8 am; a new stop every one or two days, with three long road days (Campeche-Palenque, Palenque-Xpujil and Bacalar-Cancún) all to be done in daylight. A spare day in Palenque and a rest day in Bacalar.",
   trasporti:
@@ -29,7 +30,7 @@ export const messicoYucatanCompletoMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
-    conChiSonoPartito: "an itinerary designed for independent travel, with a rental car from Cancún or with the Tren Maya, ADO buses and local tours",
+    conChiSonoPartito: "in two ways, by rental car with friends and on a minibus with a group; for this loop, a car from Cancún or the Tren Maya, ADO buses and local tours",
     treEsperienzePiuBelle:
       "Calakmul in the forest, Palenque at opening time, the almost empty Puuc Route",
   },

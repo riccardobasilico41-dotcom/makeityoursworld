@@ -16,6 +16,7 @@ Es un viaje de mar para quien ama estar en el agua: casi cada día hay una barca
 ## Scheda pratica
 
 ### Cuándo ir, mes por mes, y los tifones
+- **Cuándo ir:** marzo-mayo, seco en todas partes y con el mar en calma; de agosto a noviembre hay riesgo de tifones.
 - **Diciembre-febrero:** estación seca en Palawan y en las Visayas, temperaturas agradables, mar a veces agitado por el viento del noreste. Siargao, expuesta al Pacífico, está en su época más lluviosa y ventosa. Navidad y Año Nuevo son la época más cara y llena del año.
 - **Marzo-mayo:** el mejor periodo para este itinerario, seco en todas partes, mar en calma, excelente visibilidad para las inmersiones. Abril y mayo son los meses más calurosos (33-35 °C). La Semana Santa lo llena todo: para esos días se reserva con meses de antelación.
 - **Junio-julio:** empieza la estación de lluvias (habagat), con chubascos por la tarde y los primeros tifones. Precios más bajos; Siargao sigue siendo buena.

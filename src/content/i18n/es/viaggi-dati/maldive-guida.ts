@@ -31,7 +31,7 @@ export const maldiveGuidaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     conChiSonoPartito:
-      "guía pensada para viajar por libre, en pareja o con amigos, reservando guesthouses, speedboats y excursiones directamente",
+      "con amigos, por libre, reservando guesthouses, speedboats y excursiones directamente",
     treEsperienzePiuBelle:
       "El tiburón ballena en Ari Sur, las mantas en las estaciones de limpieza o en Hanifaru, la house reef de un resort al atardecer",
     aChiLoConsiglio: "a quien quiere un viaje de mar con grandes animales, gastando menos de lo que se imagina",

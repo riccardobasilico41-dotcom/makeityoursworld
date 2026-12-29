@@ -1,7 +1,7 @@
 # Java, Bali and the Gilis in Two Weeks: Temples, Volcanoes, Rice Terraces and Islands Without Engines
 
 **Stato bozza:** 🟡 work in progress (stops done by Rick on the long trip through Indonesia; routes, times and costs taken from the 35-day itinerary, to be rechecked before you go)
-**Periodo del viaggio:**
+**Periodo del viaggio:** August
 **Durata:** 14 days, 13 nights
 **Compagni di viaggio:** with friends, independently, with one domestic flight, trains, minivans, 4x4 jeeps, a ferry, a driver by the day and a fast boat
 **Categoria:** Asia · Indonesia · Giava · Bali · Gili · vulcani · templi · risaie · isole

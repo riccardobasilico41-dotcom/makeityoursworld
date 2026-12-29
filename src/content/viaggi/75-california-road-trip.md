@@ -18,6 +18,7 @@ La California però va organizzata. I parchi più famosi dal 2026 fanno pagare a
 ## Scheda pratica
 
 ### Quando andare, mese per mese, e le strade chiuse
+- **Quando andare:** da settembre a metà ottobre per l'anello completo; in alternativa da aprile a giugno, con la Tioga Road che apre di solito tra fine maggio e giugno.
 - **Novembre-marzo:** il periodo migliore per Death Valley e Joshua Tree, ma Yosemite e Sequoia sono innevati: la **Tioga Road** (CA-120 est), la strada di Glacier Point oltre Badger Pass e la strada del Kings Canyon chiudono, e sulle strade di montagna possono essere obbligatorie le catene anche per le auto a noleggio. Piogge sulla costa e frane a Big Sur.
 - **Aprile-maggio:** cascate di Yosemite al massimo, deserto ancora vivibile (30-38 °C a maggio in Death Valley), fioriture. La Tioga Road apre di solito tra fine maggio e giugno, secondo la neve.
 - **Giugno:** tutto aperto; il deserto comincia a essere estremo. Sulla costa c'è il cielo grigio del mattino (June Gloom).

@@ -56,7 +56,7 @@ export const peruItinerarioMeta: TripMeta = {
     cosaCercavo: undefined,
     treEsperienzePiuBelle:
       'Machu Picchu al primo turno prima dei gruppi, la notte in famiglia ad Amantaní sul Titicaca, il passo di Punta Unión nel trek di Santa Cruz alla Cordillera Blanca',
-    cosaCambierei: undefined,
+    cosaCambierei: "L'errore che non rifarei è sottovalutare l'altitudine, soprattutto nei trekking di più giorni.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

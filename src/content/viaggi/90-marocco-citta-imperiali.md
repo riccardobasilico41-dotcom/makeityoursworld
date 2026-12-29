@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (viaggio fatto da Rick; informazioni pratiche verificate a novembre 2026; mancano ricordi personali e foto)
 **Periodo del viaggio:**
 **Durata:** 11 giorni, 10 notti
-**Compagni di viaggio:** itinerario su strada, con auto e autista o a noleggio, e bus CTM dove conviene
+**Compagni di viaggio:** tutto su strada, che è il modo che preferisco, con auto e autista o a noleggio, e bus CTM dove conviene
 **Categoria:** Africa · Marocco · città imperiali · Fès · Meknès · Volubilis · Rabat · Chefchaouen · medine · on the road
 
 ---

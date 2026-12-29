@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const giordania360Meta: TripMeta = {
   tripSlug: 'giordania-itinerario',
   paeseSlug: 'giordania',
+  compagnia: 'gruppo',
   ritmo: 'Intenso — traslados incluso largos (hasta 4h30 entre Áqaba y Amán) casi todos los días',
   trasporti: 'Traslados organizados (minivan/coche) en todo el recorrido, a través de un DMC local',
   stile: ['deserto', 'storia', 'capodanno'],
