@@ -1,7 +1,7 @@
 # Brighton, the Seven Sisters and the Thames at Kingston and Richmond: Three Days South of London
 
 **Stato bozza:** 🟡 in progress (places Rick visited, put together into one practical route; practical information checked in November 2026, to recheck before departure; first-person memories only those given by Rick, none invented)
-**Periodo del viaggio:**
+**Periodo del viaggio:** 2022, when I was living in London
 **Durata:** 3 days, 2 nights; each stop also works as a day trip from London
 **Compagni di viaggio:** places I visited on day trips or weekends from London (I studied in Kingston upon Thames), put in order as a route by train from London, on foot along the Thames and by bus along the coast, with no car
 **Categoria:** Europa · Inghilterra · Londra · Kingston upon Thames · Richmond Park · Brighton · Seven Sisters · South Downs · mare · scogliere · parchi · trekking · treno

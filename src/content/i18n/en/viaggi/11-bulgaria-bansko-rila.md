@@ -2,8 +2,8 @@
 
 **Stato bozza:** 🟢 ready for the site
 **Periodo del viaggio:** March 2025
-**Durata:** 5-6 days
-**Compagni di viaggio:** with friends, rental car from Sofia, driven to Bansko
+**Durata:** 5 days
+**Compagni di viaggio:** the three of us, for a stag party; rental car from Sofia, driven to Bansko
 **Categoria:** Europa · Bulgaria · sci · montagna · Balcani
 
 ---
@@ -50,7 +50,7 @@ On the slopes I remember the Batman statue: a fun touch. Eating in the mountain 
 
 **In practice:** adult day pass €45 in the 2026/27 season, season pass €870; price list on the official site banskoski.com · if you rent a full set of gear from Ulen the lift pass is 10% off · in high season it pays to be at the gondola early in the morning · rent gear in the shops in town, and try it on the evening before.
 
-### Day 5 — Excursion to Rila Monastery
+### Day 5 — Rila Monastery, Sofia and the trip home
 The day was for **Rila Monastery**, the largest and most important Orthodox monastery in Bulgaria, a UNESCO World Heritage Site since 1983, founded in the 10th century by the hermit Ivan of Rila. We stopped on the way back to Sofia, detouring from the main road.
 
 The complex is enclosed by 24-meter-high stone walls, with over 300 rooms and 110 monastic cells. What strikes you right away is the five-domed **Church of the Nativity of the Virgin**, entirely covered in brightly colored frescoes. Entrance to the complex and the church is free; you pay (€5 in 2026) for the Museum of Ecclesiastical History, with ancient manuscripts, icons and the famous Rafail Cross, carved in wood with over 1,500 tiny biblical figures.
@@ -59,14 +59,11 @@ The complex is enclosed by 24-meter-high stone walls, with over 300 rooms and 11
 
 After the days on the snow, the monastery was the real twist of the trip: a total contrast, and probably the strongest memory of the whole tour. From the monastery we went back to Sofia and spent one night in the center.
 
-**In practice:** from Bansko to the monastery about 2 hours by road, from the monastery to Sofia about 2 more hours · complex and church free, Museum of Ecclesiastical History €5 · outside the walls there are restaurants and stalls for lunch · in winter the road up the Rila valley can be icy: leave early.
-
-### Day 6 — Return
 From central Sofia, where we slept, the last stretch is dropping off the car at the airport. If your flight is in the afternoon, the morning is enough for a walk around central **Sofia**: the **Alexander Nevsky** cathedral with its gilded domes, the small early-Christian rotunda of **St George**, tucked into a courtyard between government buildings, and the Roman remains of **Serdica**, visible in the underpass of Serdika metro station. The center is walkable, and the car can be left in a paid parking lot.
 
 Coming from the south, you can stop first at the **Boyana Church**, at the foot of Mount Vitosha, a UNESCO site for its frescoes from 1259, among the most important in medieval Eastern European art. Visitors go in small groups for a few minutes to protect the paintings, so on busy days there's a short wait. *Before returning the car, fill the tank and photograph it, as you did at pickup.*
 
-**In practice:** Sofia airport is about 10 km from the center, also reachable by metro to Terminal 2 · Boyana Church about half an hour from the center, inexpensive ticket · be at the airport at least two hours before the flight.
+**In practice:** from Bansko to the monastery about 2 hours by road, from the monastery to Sofia about 2 more hours · complex and church free, Museum of Ecclesiastical History €5 · outside the walls there are restaurants and stalls for lunch · in winter the road up the Rila valley can be icy: leave early · Sofia airport is about 10 km from the center, also reachable by metro to Terminal 2 · Boyana Church about half an hour from the center, inexpensive ticket · be at the airport at least two hours before the flight.
 
 ## What to see / what to do
 - **The Bansko slopes**, in particular the 7.5 km lit run down to the town center for night skiing.

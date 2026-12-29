@@ -38,7 +38,7 @@ export const guidaBrightonSevenSisters: Guida = {
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
-    'Kingston upon Thames is where I studied, and it has a beautiful park; a little further on there is Richmond Park. Brighton is really lovely, even if at the weekend it turns into a kind of open-air stag party and people go all out. The Seven Sisters are pure nature: if you get a fine day they are incredible, if it rains or it\'s windy they might not be so pleasant.',
+    'I did Brighton and the Seven Sisters in 2022, when I was living in London. Kingston upon Thames is where I studied, and it has a beautiful park; a little further on there is Richmond Park. Brighton is really lovely, even if at the weekend it turns into a kind of open-air stag party and people go all out. The Seven Sisters are pure nature: if you get a fine day they are incredible, if it rains or it\'s windy they might not be so pleasant.',
     'The route puts the three together in three days, by train, bus and on foot. Each stop can also be done as a day trip from London. Here you\'ll find legs and times, opening hours and tickets, the buses to the cliffs, the rules for the ETA and the useful numbers, from the Consulate to the hospitals.',
     'I rechecked the details in December 2026. In winter opening hours get shorter and it gets dark around 4 pm: on the cliffs it\'s best to set off early.',
   ],

@@ -1,6 +1,6 @@
 import type { TripMeta } from '@/lib/types'
 
-// Overlay di metadati strutturati per "Arabia Saudita in 12 giorni".
+// Overlay di metadati strutturati per "Arabia Saudita in 8 giorni" (con l'Asir come estensione facoltativa, non fatta da Rick).
 // Il testo narrativo resta nel markdown (src/content/viaggi/22-arabia-saudita-itinerario.md).
 // `titoloGiorno` deve combaciare esattamente con le intestazioni "### Giorno N — ..."
 // del file markdown, altrimenti il merge in DayTimeline non trova la corrispondenza.
@@ -8,9 +8,10 @@ import type { TripMeta } from '@/lib/types'
 export const arabiaSauditaItinerarioMeta: TripMeta = {
   tripSlug: 'arabia-saudita-itinerario',
   paeseSlug: 'arabia-saudita',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [11, 12, 1, 2, 3],
-  ritmo: 'Medio, ma con distanze enormi: tre voli interni e trasferimenti lunghi, compensati da giornate non piene',
+  ritmo: 'Medio, ma con distanze enormi: due voli interni (tre con l\'estensione nell\'Asir) e trasferimenti lunghi, compensati da giornate non piene',
   trasporti: 'Voli interni Saudia e flynas, auto a noleggio ad AlUla e nell\'Asir, 4x4 con autista per l\'Edge of the World, Uber nelle città',
   stile: ['archeologia', 'deserto', 'montagna'],
   adattoA: [
@@ -21,7 +22,7 @@ export const arabiaSauditaItinerarioMeta: TripMeta = {
   puntiForti: [
     'Hegra, la seconda città nabatea dopo Petra, con centoundici tombe e quasi nessuno davanti',
     'L\'Edge of the World, trecento metri di scarpata senza recinzioni, biglietti né chioschi',
-    'Le montagne dell\'Asir, verdi e coltivate a terrazze, che smentiscono l\'idea stessa di Arabia',
+    'Le montagne dell\'Asir, verdi e coltivate a terrazze, che smentiscono l\'idea stessa di Arabia (estensione facoltativa, non l\'ho fatta)',
   ],
   criticita: [
     'Hegra si visita solo con guida e con prenotazione contingentata: va prenotata prima dei voli',
@@ -34,7 +35,7 @@ export const arabiaSauditaItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in autonomia, a marzo, con il visto turistico elettronico, voli interni e auto a noleggio',
+    conChiSonoPartito: 'in quattro, a marzo 2023, in autonomia, con il visto turistico elettronico, voli interni e auto a noleggio',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'Hegra senza nessuno davanti, l\'Edge of the World al tramonto, Al-Balad nell\'ultima ora di luce',
     cosaCambierei: undefined,
@@ -55,15 +56,11 @@ export const arabiaSauditaItinerarioMeta: TripMeta = {
     { titoloGiorno: 'Giorno 6 — Volo per Riyadh', tratta: 'Volo ULH → RUH (circa 2h)', pernottamento: 'Riyadh, Olaya o King Fahd Road', statoPernottamento: 'da-confermare', intensita: 'medio', destinazioneSlug: 'riyadh-diriyah', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-6-riyadh-skyline.jpg', imageAlt: 'Lo skyline di Riyadh al tramonto, con la Kingdom Tower in primo piano e i grattacieli del King Abdullah Financial District sullo sfondo' },
     { titoloGiorno: 'Giorno 7 — Diriyah', pernottamento: 'Riyadh', statoPernottamento: 'da-confermare', intensita: 'medio', costiNoti: 'biglietto d\'ingresso per At-Turaif, musei interni compresi', destinazioneSlug: 'riyadh-diriyah', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-7-diriyah.jpg', imageAlt: 'Le mura in mattoni di fango restaurate del quartiere storico di At-Turaif a Diriyah' },
     { titoloGiorno: 'Giorno 8 — L\'Edge of the World', tratta: 'Riyadh → Jebel Fihrayn (1h30, ultimo tratto su pista)', pernottamento: 'Riyadh', statoPernottamento: 'da-confermare', intensita: 'intenso', costiNoti: 'sito gratuito; escursione con 4x4 e autista 300-600 riyal', destinazioneSlug: 'riyadh-diriyah', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-8-edge-of-the-world.jpg', imageAlt: "Il ciglio della scarpata di Jebel Fihrayn, l'Edge of the World, al tramonto con le sagome degli escursionisti sul bordo" },
-    { titoloGiorno: 'Giorno 9 — Volo per Abha', tratta: 'Volo RUH → AHB (circa 1h30)', pernottamento: 'Abha', statoPernottamento: 'da-confermare', intensita: 'leggero', destinazioneSlug: 'abha-asir', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-9-asir-montagne.jpg', imageAlt: 'Le creste dei monti Sarawat viste dalla valle di Habala, vicino ad Abha, avvolte nella foschia' },
-    { titoloGiorno: 'Giorno 10 — Rijal Almaa', pernottamento: 'Abha', statoPernottamento: 'da-confermare', intensita: 'medio', destinazioneSlug: 'abha-asir', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-10-rijal-almaa.jpg', imageAlt: 'Le torri in pietra sovrapposte del villaggio patrimonio di Rijal Almaa, con le finestre decorate a colori sulle montagne dell\'Asir' },
-    { titoloGiorno: 'Giorno 11 — Le montagne', pernottamento: 'Abha', statoPernottamento: 'da-confermare', intensita: 'leggero', destinazioneSlug: 'abha-asir', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-11-asir-terrazze.jpg', imageAlt: 'Le terrazze coltivate sui pendii verdi delle montagne dell\'Asir, con un villaggio tradizionale sulla collina' },
-    { titoloGiorno: 'Giorno 12 — Rientro', tratta: 'Volo da Abha con scalo a Jeddah o Riyadh', intensita: 'leggero', destinazioneSlug: 'abha-asir', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-12-rientro.jpg', imageAlt: "La sala d'attesa vuota di un terminal aeroportuale, con l'aereo del volo di rientro visibile dal finestrino" },
   ],
   budget: [
     { etichetta: 'Visto turistico elettronico', valore: 'circa 535 riyal (attorno ai 130 €), assicurazione sanitaria inclusa' },
     { etichetta: 'Voli internazionali', valore: undefined },
-    { etichetta: 'Tre voli interni', valore: 'Saudia e flynas, prezzi bassi ma da sommare' },
+    { etichetta: 'Voli interni', valore: 'due nel mio giro, tre con l\'Asir: Saudia e flynas, prezzi bassi ma da sommare' },
     { etichetta: 'Alloggi ad AlUla', valore: 'la voce più alta del viaggio: strutture poche e prezzi alti' },
     { etichetta: 'Alloggi a Jeddah e Riyadh', valore: 'prezzi da capitale' },
     { etichetta: 'Ingressi', valore: 'Hegra con visita guidata contingentata; Diriyah At-Turaif; Edge of the World gratuito ma con escursione 300-600 riyal' },

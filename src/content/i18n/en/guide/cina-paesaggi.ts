@@ -5,7 +5,7 @@ import { guidaCinaClassica as cn } from './cina-classica'
  * English translation of src/content/guide/cina-paesaggi.ts.
  *
  * PDF guide «Landscapes of China». The story comes from src/content/viaggi/17-cina-paesaggi.md
- * (18 days with friends, independently, domestic flights and high-speed trains).
+ * (18 days in May 2026 with a small group of friends, independently, domestic flights and high-speed trains).
  * The country sections (entry, money, health, embassy, phrasebook) are the same as in the
  * Classic China guide, from Viaggiare Sicuri (updated 8 Oct 2026); here the consulates
  * covering Chongqing, Sichuan, Yunnan, Hunan and Guangxi are added.
@@ -22,7 +22,7 @@ export const guidaCinaPaesaggi: Guida = {
   titolo: 'Landscapes of China',
   sottotitolo: 'Chongqing, Zhangjiajie, Chengdu, Yunnan and the Li River: eighteen days of mountains, gorges and karst towers, with what you need to do them again.',
   intro: [
-    'I did this trip with friends, independently, with domestic flights and fast trains booked in advance: eighteen days from Chongqing to Guilin by way of the pillars of Zhangjiajie, the pandas of Chengdu, Lijiang, Tiger Leaping Gorge and Yangshuo.',
+    'I did this trip in May 2026, with another small group of friends, independently, with domestic flights and fast trains booked in advance: eighteen days from Chongqing to Guilin by way of the pillars of Zhangjiajie, the pandas of Chengdu, Lijiang, Tiger Leaping Gorge and Yangshuo.',
     'It is a trip of altitudes and bookings: lifts, cable cars, shows and panda bases have time slots and daily quotas. This guide lines up times, distances, coordinates, the official contacts and the things to sort out before you leave.',
     'I rechecked the entry rules and contacts in December 2026. The websites of Chinese parks are hard to consult from abroad: where I could not check a price or an opening time I left it out.',
   ],

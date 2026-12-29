@@ -1,9 +1,9 @@
 # México Beach Life: de los cenotes de Yucatán al tiburón ballena de Holbox
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:**
+**Periodo del viaggio:** Nochevieja 2024-25 (de finales de diciembre de 2024 a principios de enero de 2025)
 **Durata:** 13 días, 12 noches (el Día 0 es una noche extra antes del tour en Cancún)
-**Compagni di viaggio:** con amigos, en grupo, en una furgoneta con conductor y el apoyo de una DMC local; en otro viaje volví a recorrer Yucatán en coche de alquiler con amigos
+**Compagni di viaggio:** con un buen grupito de amigos, en una furgoneta con conductor; en mis viajes anteriores a México teníamos nuestro propio coche de alquiler
 **Categoria:** Nord America · Messico · Yucatán · Riviera Maya · mare · cenote
 
 ---

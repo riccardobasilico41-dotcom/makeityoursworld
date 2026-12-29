@@ -936,7 +936,7 @@ export const destinazioniArabiaSaudita: Destinazione[] = [
       'Approaching the border area with Yemen, which official advisories recommend against',
     ],
     miaEsperienza:
-      "We got there by domestic flight to Abha, and up there everything changed: green mountains, fog, cultivated terraces. We spent the first afternoon in Abha, among the painted houses and the market. The Asiri qatt, the colorful geometric patterns the women paint on the interiors of the houses, is UNESCO intangible heritage and has nothing in common with the austerity of the Najd. The next day I devoted to Rijal Almaa, the multi-story village of stone and quartz with facades that glitter in the sun, and in the afternoon we drove around the mountain villages, among terraces and fog, as far as Habala, on the escarpment. The last day was the slowest: the cable car, the trails on Jebel Sawda and the livestock and flower market, where vendors wear garlands on their heads. Worth knowing: here the good season is summer, when the rest of the Kingdom is unlivable and Saudis go up in droves to cool off.",
+      "I haven't been to the Asir: on the March 2023 trip we stopped at Riyadh, and the mountains stayed an extension still to do. This page is for anyone who wants to add them: you get there by domestic flight to Abha, and up there everything changes, with green mountains, fog and cultivated terraces. The Asiri qatt, the colorful geometric patterns the women paint on the interiors of the houses, is UNESCO intangible heritage and has nothing in common with the austerity of the Najd. Worth knowing: here the good season is summer, when the rest of the Kingdom is unlivable and Saudis go up in droves to cool off.",
     // GUIDA-START
     luoghi: [
       {

@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (a route combining several of Rick's real trips to Mexico; practical information checked on 22 December 2026, to recheck before departure; first-person memories only those given by Rick, none invented)
 **Periodo del viaggio:**
 **Durata:** 14 days, 13 nights
-**Compagni di viaggio:** I've been to Mexico several times, on a minibus with a group and by rental car with friends; here I've put the islands in order in a route without a car: ferries, ADO buses, colectivos and a few organised tours
+**Compagni di viaggio:** several trips to Mexico: with friends in a rental car and, over New Year 2024-25, in a minibus with a driver; here I've put the islands in order in a route without a car: ferries, ADO buses, colectivos and a few organised tours
 **Categoria:** Nord America · Messico · Quintana Roo · Yucatán · Riviera Maya · isole · mare · snorkeling · cenote · maya
 
 ---

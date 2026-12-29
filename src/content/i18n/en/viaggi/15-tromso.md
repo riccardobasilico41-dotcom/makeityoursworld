@@ -1,15 +1,15 @@
 # Tromsø: The Arctic Capital, Between Northern Lights, Huskies and Sami Culture
 
 **Stato bozza:** 🟡 in progress
-**Periodo del viaggio:** January 2026
+**Periodo del viaggio:** late January 2026, after Abisko
 **Durata:** 5 days
-**Compagni di viaggio:** with friends
+**Compagni di viaggio:** with four friends
 **Categoria:** Europa · Norvegia · Tromsø · aurora boreale · inverno
 
 ---
 
 ## Apertura personale
-What stayed with me from this trip are mostly flashes rather than a minute-by-minute diary: the biting cold as soon as we got off the plane, the darkness of the polar night broken by the city lights, and the feeling (that one is still sharp) of having seen the northern lights move across the sky for the first time. The activities we did, though, I remember well, and below is everything you need to organize them: prices, how they work, when to book.
+What stayed with me from this trip are mostly flashes rather than a minute-by-minute diary: the biting cold as soon as we got off the plane, the darkness of the polar night broken by the city lights, and the feeling (that one is still sharp) of seeing the northern lights move across the sky again, a few weeks after Abisko. The activities we did, though, I remember well, and below is everything you need to organize them: prices, how they work, when to book.
 
 ## Scheda pratica
 - **When to go:** aurora season, from late September to late March. It's the heart of the Arctic winter, with polar night in the middle months (December-January) and therefore darkness for much of the day.
@@ -92,7 +92,7 @@ Local cuisine revolves a lot around king crab (kongekrabbe) and dried cod (tørr
 | Whale watching (optional) | €130-260 |
 
 ## Chiusura personale
-What stayed with me most is the darkness of the polar night broken by the city lights, and the aurora, seen moving across the sky for the first time. We went out looking for it twice: the first time just outside the city, the second almost all the way to Sweden.
+What stayed with me most is the darkness of the polar night broken by the city lights, and the aurora, seen moving across the sky once again, after Abisko. We went out looking for it twice: the first time just outside the city, the second almost all the way to Sweden.
 
 The dog sled ride was nice, but I wouldn't do it again: it left me lukewarm. Then again, I'm sensitive about animals, so take that with a pinch of salt: it's still a really lovely experience.
 

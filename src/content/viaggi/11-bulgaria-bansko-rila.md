@@ -2,8 +2,8 @@
 
 **Stato bozza:** 🟢 pronta per il sito
 **Periodo del viaggio:** marzo 2025
-**Durata:** 5-6 giorni
-**Compagni di viaggio:** con amici, auto a noleggio da Sofia, guidata fino a Bansko
+**Durata:** 5 giorni
+**Compagni di viaggio:** in tre, per un addio al celibato; auto a noleggio da Sofia, guidata fino a Bansko
 **Categoria:** Europa · Bulgaria · sci · montagna · Balcani
 
 ---
@@ -50,7 +50,7 @@ Sulle piste mi ricordo la statua di Batman: carina. Mangiare nelle baite in quot
 
 **In pratica:** skipass giornaliero adulti 45 € nella stagione 2026/27, stagionale 870 €; listino sul sito ufficiale banskoski.com · noleggiando l'attrezzatura completa da Ulen lo skipass ha il 10% di sconto · al mattino in alta stagione conviene essere alla gondola presto · noleggio dell'attrezzatura nei negozi del centro, conviene provarla la sera prima.
 
-### Giorno 5 — Escursione al Monastero di Rila
+### Giorno 5 — Monastero di Rila, Sofia e rientro
 La giornata era per il **Monastero di Rila**, il più grande e importante monastero ortodosso di Bulgaria, Patrimonio UNESCO dal 1983, fondato nel X secolo dall'eremita Ivan di Rila. Ci siamo fermati lungo il tragitto di rientro verso Sofia, deviando dalla strada principale.
 
 Il complesso è racchiuso da mura di pietra alte 24 metri, con oltre 300 stanze e 110 celle monastiche. Colpisce subito la **Chiesa della Natività della Vergine**, a cinque cupole, tutta ricoperta di affreschi coloratissimi. L'ingresso al complesso e alla chiesa è gratuito; si paga (5 € nel 2026) l'accesso al Museo di Storia Ecclesiastica, con manoscritti antichi, icone e la celebre Croce di Rafail, intagliata in legno con oltre 1.500 minuscole figure bibliche.
@@ -59,14 +59,11 @@ Il complesso è racchiuso da mura di pietra alte 24 metri, con oltre 300 stanze 
 
 Dopo le giornate sulla neve, il monastero è stato il vero colpo di scena del viaggio: un contrasto totale, e probabilmente il ricordo più forte di tutto il tour. Dal monastero siamo tornati a Sofia e abbiamo dormito una notte in centro.
 
-**In pratica:** da Bansko al monastero circa 2 ore di strada, dal monastero a Sofia altre 2 ore circa · complesso e chiesa gratuiti, Museo di Storia Ecclesiastica 5 € · fuori dalle mura ci sono ristoranti e bancarelle per il pranzo · la strada nella valle di Rila d'inverno può essere ghiacciata: partire presto.
-
-### Giorno 6 — Rientro
 Dal centro di Sofia, dove abbiamo dormito, l'ultimo tratto è la riconsegna dell'auto in aeroporto. Se il volo è nel pomeriggio, la mattina basta per un giro nel centro di **Sofia**: la cattedrale di **Aleksandr Nevskij**, con le cupole dorate, la piccola rotonda paleocristiana di **San Giorgio**, nascosta in un cortile tra i palazzi del governo, e i resti romani di **Serdica**, che si vedono nel sottopassaggio della metro della stazione Serdika. Il centro si gira a piedi, e l'auto si può lasciare in un parcheggio a pagamento.
 
 Chi arriva da sud può fermarsi prima alla **Chiesa di Boyana**, ai piedi del monte Vitosha, patrimonio UNESCO per gli affreschi del 1259, tra i più importanti dell'arte medievale dell'Est europeo. Si entra a piccoli gruppi e per pochi minuti, per proteggere le pitture, quindi nei giorni affollati si aspetta un po'. *Prima di riconsegnare l'auto conviene fare il pieno e fotografarla, come al ritiro.*
 
-**In pratica:** l'aeroporto di Sofia è a circa 10 km dal centro, raggiungibile anche in metro fino al Terminal 2 · Chiesa di Boyana a circa mezz'ora dal centro, biglietto economico · in aeroporto almeno due ore prima del volo.
+**In pratica:** da Bansko al monastero circa 2 ore di strada, dal monastero a Sofia altre 2 ore circa · complesso e chiesa gratuiti, Museo di Storia Ecclesiastica 5 € · fuori dalle mura ci sono ristoranti e bancarelle per il pranzo · la strada nella valle di Rila d'inverno può essere ghiacciata: partire presto · l'aeroporto di Sofia è a circa 10 km dal centro, raggiungibile anche in metro fino al Terminal 2 · Chiesa di Boyana a circa mezz'ora dal centro, biglietto economico · in aeroporto almeno due ore prima del volo.
 
 ## Cosa vedere / cosa fare
 - **Le piste di Bansko**, in particolare la discesa illuminata di 7,5 km fino al centro città per lo sci notturno.
@@ -75,7 +72,7 @@ Chi arriva da sud può fermarsi prima alla **Chiesa di Boyana**, ai piedi del mo
 - **Chicca poco turistica:** le mehane fuori dal centro turistico, dove i prezzi scendono e la cucina è più genuina.
 
 ## Dove abbiamo dormito
-Ho scelto un hotel a Bansko, a pochi minuti a piedi dalla stazione della gondola: comodo per raggiungere le piste al mattino senza muovere l'auto, e a due passi dal centro storico per le serate in mehana. Non era una struttura di marca né particolarmente ricercata, solo una base pratica per la settimana sulla neve, e il nome non lo ricordo. L'ultima notte, dopo il Monastero di Rila, l'abbiamo passata in centro a Sofia.
+Ho scelto un hotel a Bansko, a pochi minuti a piedi dalla stazione della gondola: comodo per raggiungere le piste al mattino senza muovere l'auto, e a due passi dal centro storico per le serate in mehana. Non era una struttura di marca né particolarmente ricercata, solo una base pratica per i giorni sulla neve, e il nome non lo ricordo. L'ultima notte, dopo il Monastero di Rila, l'abbiamo passata in centro a Sofia.
 
 **Alternative vicino alla gondola:**
 *Economiche:* Hotel Dumanov (a circa 150 metri dalla stazione a valle della gondola), La Vien Guest House (5 minuti a piedi, gestione familiare)

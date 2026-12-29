@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const dolomitiRoadtripMeta: TripMeta = {
   tripSlug: 'dolomiti-roadtrip',
   paeseSlug: 'italia',
+  compagnia: 'coppia',
   ritmo:
     "Modular, no lineal: se combinan las zonas según los días disponibles, de un fin de semana en una sola zona a un recorrido de dos semanas. Tres propuestas listas de 5, 7 y 10 días en la ficha práctica.",
   trasporti:
@@ -28,6 +29,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
+    conChiSonoPartito: 'en pareja, en coche, en el verano de 2026',
     treEsperienzePiuBelle:
       "El enrosadira visto desde un refugio de altura, el recorrido circular de las Tre Cime a las seis y media de la mañana antes de la procesión de gente, la primera vez dentro de las galerías del Lagazuoi",
   },

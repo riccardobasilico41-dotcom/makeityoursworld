@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (itinerary, prices, overnight stays and anecdotes are ready; the closing is a draft to reread; photos still missing)
 **Periodo del viaggio:** December 30, 2025 - January 5, 2026 (New Year)
 **Durata:** 7 days
-**Compagni di viaggio:** my own trip, later repeated almost identically by a friend, who did it again at a later time
+**Compagni di viaggio:** as a couple; I later passed the route on almost unchanged to a friend, who did it at a later time
 **Categoria:** Europa · Svezia · Lapponia · aurora boreale · inverno estremo
 
 ---
@@ -12,7 +12,7 @@
 I wanted a New Year completely different from any I'd had before: no big dinner, no crowded cities, just darkness, real cold and a genuine chance of seeing the northern lights. Swedish Lapland, between Kiruna and Abisko, gives you exactly that, but New Year there costs a lot more than usual. I only really understood how much more later, when I looked at what the same trip would cost at another time of year.
 
 ## Scheda pratica
-- **When to go:** from late December to March, in aurora season, with dry cold and snow; February-March is the time to spend much less, with longer days and the aurora still frequent. I left at New Year (December 30, 2025 - January 5, 2026), the worst period for prices: the alternative is in the practical tips below.
+- **When to go:** from late December to March, in aurora season, with dry cold and snow; February-March is the time to spend much less, with longer days and the aurora still frequent. We left at New Year (December 30, 2025 - January 5, 2026), the worst period for prices: the alternative is in the practical tips below.
 - **Documents/visa:** none, Sweden is in the Schengen area.
 - **Estimated budget:** about €1,500 per person for a basic budget, €1,800 for a more comfortable level, with flights, accommodation, local transport, excursions and meals included. These are the figures from the agency quote, not yet compared with actual spending on site.
 - **How I got around:** Milan-Stockholm flight, domestic flight Stockholm-Kiruna, scenic train Kiruna-Abisko and back, same domestic and international flights on the way home.
@@ -23,42 +23,42 @@ I wanted a New Year completely different from any I'd had before: no big dinner,
 ## Itinerario giorno per giorno
 
 ### Day 1 — Milan → Stockholm
-I took the evening flight from Milan and landed in Stockholm late at night. I slept at the **Radisson Blu Royal Viking**, convenient for a single transit night before the flight to Kiruna the next day.
+We took the evening flight from Milan and landed in Stockholm late at night. We slept at the **Radisson Blu Royal Viking**, convenient for a single transit night before the flight to Kiruna the next day.
 
 The Royal Viking is next to Stockholm Central Station, so from Arlanda airport the simplest option is the Arlanda Express, the fast train that reaches the centre in about twenty minutes; alternatively there are regional trains and Flygbussarna buses, slower but cheaper. The next day you go back to the airport on the same train: for domestic flights to the north, be at Arlanda an hour and a half before. *At the end of December flights to Kiruna are few and full: if the flight from Milan lands late, the night in Stockholm avoids missing the connection.*
 
 **In practice:** Arlanda Express Arlanda-Stockholm Central about 20 minutes, ticket online or with a contactless card at the gates · in Sweden you pay by card almost everywhere, cash is rarely needed · snow clothing already in your hand luggage, you need it as soon as you land in Kiruna.
 
 ### Day 2 — Stockholm → Kiruna (New Year)
-In the morning I flew to Kiruna. In the afternoon I took my first walk around the city: the famous **red wooden church** and the center, which in the coming years will be dismantled and rebuilt little by little a few kilometers away because of the expansion of the LKAB iron mine. It is one of the most curious things about Kiruna: a city that moves piece by piece. I spent New Year in town, in a well-known pub in the center: I think it was called the Bishops Arms. The cold made itself felt right away. I slept at the **STF Malmfältens Folkhögskola**.
+In the morning we flew to Kiruna. In the afternoon we took our first walk around the city: the famous **red wooden church** and the center, which in the coming years will be dismantled and rebuilt little by little a few kilometers away because of the expansion of the LKAB iron mine. It is one of the most curious things about Kiruna: a city that moves piece by piece. We spent New Year in town, in a well-known pub in the center: I think it was called the Bishops Arms. The cold made itself felt right away. We slept at the **STF Malmfältens Folkhögskola**.
 
 Visitors today will find the church somewhere else: in August 2025 it was moved in one piece, on trailers, about five kilometres east, between the cemetery and the new centre. The relocation of the rest of the town will go on for years, and a walk between the old and new centres shows well how it works. From the airport to the centre there is a bus timed to flight arrivals, about twenty minutes, or a taxi. *Around New Year the sun does not rise in Kiruna: for a few weeks there are only a few hours of blue light in the middle of the day, and the walk around town has to fit into that window.*
 
 **In practice:** airport-centre bus with departures timed to flights, about 20 minutes and about 100-110 SEK, timetable on the airport's website · Kiruna church closed inside until its planned reopening in 2027, seen from outside · at New Year restaurants have reduced hours or close, book dinner.
 
 ### Day 3 — Kiruna → Abisko
-I traveled on the scenic Kiruna-Abisko train: a good hour through a landscape that gets gradually barer and more Arctic. In Abisko I settled into the **STF Abisko Turiststation**, the historic mountain station inside the national park, where the **Aurora Sky Station** chairlift starts. The train is the one on the line to Narvik, run by SJ: Abisko has two stops, Abisko Östra for the village and Abisko Turiststation in front of the lodge, which is the right one. In daylight you can take a short walk to the canyon of the Abiskojåkka river, a few minutes from the station, with frozen Lake Torneträsk in the background.
+We traveled on the scenic Kiruna-Abisko train: a good hour through a landscape that gets gradually barer and more Arctic. In Abisko we settled into the **STF Abisko Turiststation**, the historic mountain station inside the national park, where the **Aurora Sky Station** chairlift starts. The train is the one on the line to Narvik, run by SJ: Abisko has two stops, Abisko Östra for the village and Abisko Turiststation in front of the lodge, which is the right one. In daylight you can take a short walk to the canyon of the Abiskojåkka river, a few minutes from the station, with frozen Lake Torneträsk in the background.
 
-I spent the first evening on exactly that. Wow: hard to put into words. With about 15-20 minutes of chairlift (open until 1:00 a.m. in winter) you climb Mount Nuolja (900 m), up to a station with a restaurant, a bar and an observation tower. It is probably the best place in the world to see the aurora, thanks to the dry microclimate of the area: the famous "blue hole" above Abisko, where the surrounding mountains deflect clouds more often than in the rest of the region. In the 2026-27 season the chairlift alone starts at 260 SEK (about €23) per person, the Night Visit at 1,295 SEK (about €115) and the mountaintop dinner at 2,395 SEK (about €215), at the December 2026 exchange rate. *Today the evening ascent is sold as the Night Visit, with a guide and warm clothing included, from 8:30 p.m. to 1:00 a.m. and with few places: it must be booked, and if wind stops the chairlift the ticket is not refunded.*
+We spent the first evening on exactly that. Wow: hard to put into words. With about 15-20 minutes of chairlift (open until 1:00 a.m. in winter) you climb Mount Nuolja (900 m), up to a station with a restaurant, a bar and an observation tower. It is probably the best place in the world to see the aurora, thanks to the dry microclimate of the area: the famous "blue hole" above Abisko, where the surrounding mountains deflect clouds more often than in the rest of the region. In the 2026-27 season the chairlift alone starts at 260 SEK (about €23) per person, the Night Visit at 1,295 SEK (about €115) and the mountaintop dinner at 2,395 SEK (about €215), at the December 2026 exchange rate. *Today the evening ascent is sold as the Night Visit, with a guide and warm clothing included, from 8:30 p.m. to 1:00 a.m. and with few places: it must be booked, and if wind stops the chairlift the ticket is not refunded.*
 
 **In practice:** Kiruna-Abisko train with SJ, about an hour and a quarter, tickets on sj.se · Aurora Sky Station Night Visit 2026-27 from late October to late March, price on the STF website · up top the wind makes the cold harsher: layers, balaclava, double gloves.
 
 ### Day 4 — Abisko: snowmobile and aurora
 A full day, with the most adrenaline-filled activity of the trip: the **snowmobile on the frozen lake** of the national park. In the guided version you sit in a sled pulled by a snowmobile driven by a guide (about 2 hours, €100-110 per person); in self-drive you drive your own vehicle behind the guide at the head of the group (half a day, €150-250). Self-drive requires a driving licence. Operators provide overalls, boots, gloves and helmet: wear thermal layers underneath, because on the open lake the wind is strong and the chill multiplies with speed.
 
-No huskies: in Abisko we chose the snowmobile. If you want to try them, there is **husky sledding with aurora hunting**, with pickup at the STF Abisko Turiststation (best to arrive 45 minutes early): an hour or two of actual driving, about €240 per person for the evening version. That evening the aurora showed up, though not for long. I slept again at the STF Abisko Turiststation. *The aurora is not guaranteed: check the forecasts and the sky, and if you have several evenings, put the most expensive outings on the night with the best weather.*
+No huskies: in Abisko we chose the snowmobile. If you want to try them, there is **husky sledding with aurora hunting**, with pickup at the STF Abisko Turiststation (best to arrive 45 minutes early): an hour or two of actual driving, about €240 per person for the evening version. That evening the aurora showed up, though not for long. We slept again at the STF Abisko Turiststation. *The aurora is not guaranteed: check the forecasts and the sky, and if you have several evenings, put the most expensive outings on the night with the best weather.*
 
 **In practice:** snowmobile (and huskies, if you want them) to book before you leave, at New Year places run out · licence needed for self-drive · keep phone and camera batteries warm in a pocket, in the cold they drain in minutes.
 
 ### Day 5 — Abisko → Kiruna
-During the day I took the return train to Kiruna. I slept at the **Elite Hotel Frost - Hotel & Spa**, a clear change of pace from the more basic nights at the mountain station: sauna and relaxation after two intense days in the cold.
+During the day we took the return train to Kiruna. We slept at the **Elite Hotel Frost - Hotel & Spa**, a clear change of pace from the more basic nights at the mountain station: sauna and relaxation after two intense days in the cold.
 
 Trains between Abisko and Kiruna are few each day, so check the timetable the evening before and, if there is time, use the morning for a last walk in the park in the Arctic midday light. *In extreme cold a train may be cancelled: in that case there is the local bus, on a different timetable, or a taxi, which costs more on those days.* In Kiruna, if you still have energy, the afternoon is free for the new centre or to plan the LKAB mine tour for another time.
 
 **In practice:** Abisko-Kiruna train about an hour and a quarter, local bus as an alternative · LKAB mine tour only on some days of the week and with online booking · ICEHOTEL in Jukkasjärvi about twenty minutes from Kiruna for those with half a day free.
 
 ### Day 6 — Kiruna → Stockholm
-The afternoon flight (4:40 p.m.) took me back to Stockholm. A free last evening in the city before heading home, again at the **Radisson Blu Royal Viking**.
+The afternoon flight (4:40 p.m.) took us back to Stockholm. A free last evening in the city before heading home, again at the **Radisson Blu Royal Viking**.
 
 With the flight in the afternoon, the morning in Kiruna is free: a walk in the new centre or a stop at the ICEHOTEL in Jukkasjärvi, with a day ticket for non-guests. From the hotel to the airport take the flight bus or a taxi, allowing a margin for snow. In Stockholm the evening can be spent in **Gamla Stan**, the old town, about twenty minutes' walk from Central Station. *In early January it gets dark early in Stockholm, in the early afternoon: the walk happens under the evening lights.*
 

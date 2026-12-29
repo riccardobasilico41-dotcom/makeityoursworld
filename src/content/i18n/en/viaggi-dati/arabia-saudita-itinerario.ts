@@ -3,7 +3,8 @@ import type { TripMeta } from '@/lib/types'
 export const arabiaSauditaItinerarioMeta: TripMeta = {
   tripSlug: 'arabia-saudita-itinerario',
   paeseSlug: 'arabia-saudita',
-  ritmo: 'Medium, but with enormous distances: three domestic flights and long transfers, offset by days that are not packed',
+  compagnia: 'gruppo',
+  ritmo: 'Medium, but with enormous distances: two domestic flights (three with the Asir extension) and long transfers, offset by days that are not packed',
   trasporti: "Saudia and flynas domestic flights, rental car in AlUla and the Asir, 4x4 with a driver for the Edge of the World, Uber in the cities",
   stile: ['archeologia', 'deserto', 'montagna'],
   adattoA: [
@@ -14,7 +15,7 @@ export const arabiaSauditaItinerarioMeta: TripMeta = {
   puntiForti: [
     'Hegra, the second Nabataean city after Petra, with one hundred and eleven tombs and almost nobody in front of them',
     'The Edge of the World, a three-hundred-meter escarpment with no fences, tickets or kiosks',
-    "The Asir mountains, green and terraced, which undercut the very idea of Arabia",
+    "The Asir mountains, green and terraced, which undercut the very idea of Arabia (optional extension, I didn't do it)",
   ],
   criticita: [
     'Hegra can only be visited with a guide and a limited-number reservation: it has to be booked before the flights',
@@ -27,7 +28,7 @@ export const arabiaSauditaItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'independent, in March, with the electronic tourist visa, domestic flights and a rental car',
+    conChiSonoPartito: 'four of us, in March 2023, independent, with the electronic tourist visa, domestic flights and a rental car',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'Hegra with nobody in front, the Edge of the World at sunset, Al-Balad in the last hour of light',
     cosaCambierei: undefined,
@@ -48,15 +49,11 @@ export const arabiaSauditaItinerarioMeta: TripMeta = {
     { titoloGiorno: 'Day 6 — Flight to Riyadh', tratta: 'Flight ULH → RUH (about 2h)', pernottamento: 'Riyadh, Olaya or King Fahd Road', statoPernottamento: 'da-confermare', intensita: 'medio', destinazioneSlug: 'riyadh-diriyah', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-6-riyadh-skyline.jpg', imageAlt: 'The Riyadh skyline at sunset, with the Kingdom Tower in the foreground and the skyscrapers of the King Abdullah Financial District behind' },
     { titoloGiorno: 'Day 7 — Diriyah', pernottamento: 'Riyadh', statoPernottamento: 'da-confermare', intensita: 'medio', costiNoti: 'admission ticket for At-Turaif, interior museums included', destinazioneSlug: 'riyadh-diriyah', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-7-diriyah.jpg', imageAlt: 'The restored mud-brick walls of the historic At-Turaif district in Diriyah' },
     { titoloGiorno: 'Day 8 — The Edge of the World', tratta: 'Riyadh → Jebel Fihrayn (1h30, last stretch on a track)', pernottamento: 'Riyadh', statoPernottamento: 'da-confermare', intensita: 'intenso', costiNoti: 'free site; excursion with 4x4 and driver 300-600 riyals', destinazioneSlug: 'riyadh-diriyah', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-8-edge-of-the-world.jpg', imageAlt: 'The rim of the Jebel Fihrayn escarpment, the Edge of the World, at sunset with the silhouettes of hikers on the edge' },
-    { titoloGiorno: 'Day 9 — Flight to Abha', tratta: 'Flight RUH → AHB (about 1h30)', pernottamento: 'Abha', statoPernottamento: 'da-confermare', intensita: 'leggero', destinazioneSlug: 'abha-asir', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-9-asir-montagne.jpg', imageAlt: 'The ridges of the Sarawat mountains seen from the Habala valley, near Abha, wrapped in haze' },
-    { titoloGiorno: 'Day 10 — Rijal Almaa', pernottamento: 'Abha', statoPernottamento: 'da-confermare', intensita: 'medio', destinazioneSlug: 'abha-asir', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-10-rijal-almaa.jpg', imageAlt: 'The stacked stone towers of the heritage village of Rijal Almaa, with colorfully decorated windows in the Asir mountains' },
-    { titoloGiorno: 'Day 11 — The mountains', pernottamento: 'Abha', statoPernottamento: 'da-confermare', intensita: 'leggero', destinazioneSlug: 'abha-asir', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-11-asir-terrazze.jpg', imageAlt: 'The cultivated terraces on the green slopes of the Asir mountains, with a traditional village on the hill' },
-    { titoloGiorno: 'Day 12 — Return', tratta: 'Flight from Abha with a connection in Jeddah or Riyadh', intensita: 'leggero', destinazioneSlug: 'abha-asir', immagine: '/images/viaggi/arabia-saudita-itinerario/giorno-12-rientro.jpg', imageAlt: 'The empty waiting area of an airport terminal, with the return flight plane visible through the window' },
   ],
   budget: [
     { etichetta: 'Electronic tourist visa', valore: 'about 535 riyals (around €130), health insurance included' },
     { etichetta: 'International flights', valore: undefined },
-    { etichetta: 'Three domestic flights', valore: 'Saudia and flynas, low prices but they add up' },
+    { etichetta: 'Domestic flights', valore: 'two on my trip, three with the Asir: Saudia and flynas, low prices but they add up' },
     { etichetta: 'Accommodation in AlUla', valore: 'the highest item of the trip: few facilities and high prices' },
     { etichetta: 'Accommodation in Jeddah and Riyadh', valore: 'capital-city prices' },
     { etichetta: 'Admissions', valore: 'Hegra with limited-number guided visit; Diriyah At-Turaif; Edge of the World free but excursion 300-600 riyals' },

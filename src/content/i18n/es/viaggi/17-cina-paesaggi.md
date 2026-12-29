@@ -1,9 +1,9 @@
 # La otra China en 18 días: Zhangjiajie, Sichuan, Yunnan y Yangshuo
 
 **Stato bozza:** 🟡 en preparación
-**Periodo del viaggio:**
+**Periodo del viaggio:** mayo de 2026
 **Durata:** 18 días, 17 noches
-**Compagni di viaggio:** con amigos, por libre, con vuelos internos y alta velocidad reservados con antelación
+**Compagni di viaggio:** con otro grupito de amigos, por libre, con vuelos internos y alta velocidad reservados con antelación
 **Categoria:** Asia · Cina · paesaggi · trekking · montagna · natura
 
 ---

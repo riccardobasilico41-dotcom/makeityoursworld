@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const tromsoMeta: TripMeta = {
   tripSlug: 'tromso',
   paeseSlug: 'norvegia',
+  compagnia: 'gruppo',
   ritmo: 'Medio: una excursión organizada (media jornada o noche) al día, alternada con tiempo libre en la ciudad',
   trasporti: 'Vuelo directo o con escala a Tromsø, luego a pie por la ciudad y minibús/autocar organizados para las excursiones',
   stile: ['natura', 'avventura', 'inverno estremo'],
@@ -19,7 +20,7 @@ export const tromsoMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: undefined,
+    conChiSonoPartito: 'con cuatro amigos, a finales de enero de 2026, después de Abisko',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: "No repetiría el trineo con perros: estuvo bien, pero me pareció un poco regular. Cuenta relativamente, porque con los animales soy sensible.",

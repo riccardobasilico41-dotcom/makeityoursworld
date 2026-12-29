@@ -136,10 +136,10 @@ Per l'ultima notte ho dormito vicino al Palazzo del Parlamento, in un 4 stelle c
 Errori da non ripetere, questa volta, non ne ho. Un consiglio sì, ed è sulla strada. In Romania bisogna guidare con molta attenzione, soprattutto di notte: capita ancora spesso di incontrare calessi senza illuminazione. E il Paese ha uno dei tassi di incidenti stradali più alti d'Europa. Parti con margine, non rincorrere gli orari e, quando puoi, evita di guidare col buio.
 
 ## Materiale grezzo (appunti, non ancora editato)
-Fonti ufficiali del tour operator (WeRoad):
-1. **Transilvania Express** — foglio operativo sintetico con orari, contatti locali (autisti, guide, ristoranti) e budget di cassa comune per attività specifiche, giorno per giorno.
-2. **Diario di Viaggio Transilvania Express** — documento discorsivo completo per il coordinatore, con approfondimenti su ogni tappa, alternative in caso di maltempo, indicazioni su guide e prenotazioni, opzioni di cena/dopocena.
-3. **Vade Mecum Transilvania Express** — informazioni pratiche generali: contatti dell'Ambasciata d'Italia a Bucarest, documenti/visto, clima, cambio moneta, assicurazione, bagaglio, medicinali, vestiario, regole della cassa comune (90 € a persona, ritirata in contanti in lei al meeting di benvenuto).
+Fonti usate (documenti del viaggio, fatto tra amici: conferma di Rick del 29/12/2026):
+1. **Transilvania Express** — foglio operativo sintetico con orari, contatti locali (autisti, guide, ristoranti) e budget per attività specifiche, giorno per giorno.
+2. **Diario di Viaggio Transilvania Express** — documento discorsivo completo, con approfondimenti su ogni tappa, alternative in caso di maltempo, indicazioni su guide e prenotazioni, opzioni di cena/dopocena.
+3. **Vade Mecum Transilvania Express** — informazioni pratiche generali: contatti dell'Ambasciata d'Italia a Bucarest, documenti/visto, clima, cambio moneta, assicurazione, bagaglio, medicinali, vestiario.
 4. **Statistiche di sicurezza stradale UE** (Eurostat/Commissione Europea, dati 2024) — usate per contestualizzare il tema "strade belle ma impegnative" richiesto esplicitamente per questo viaggio.
 
 **Cosa manca ancora per chiudere la bozza:**

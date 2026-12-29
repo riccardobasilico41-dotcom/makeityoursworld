@@ -5,7 +5,7 @@ import { guidaMalesiaSingapore as ms } from './malesia-singapore'
  * English translation of src/content/guide/borneo-itinerario.ts.
  *
  * PDF guide «Borneo (Sabah)». The story comes from src/content/viaggi/20-borneo-itinerario.md
- * (12 days with friends, independently, with lodges and permits booked months in advance).
+ * (12 days in 2022, as a couple, independently, with lodges and permits booked months in advance).
  * The country parts (entry, MDAC, emergencies, embassy, Malay phrasebook) are those of the
  * Malaysia and Singapore guide (the English translation in ./malesia-singapore), from Viaggiare
  * Sicuri (Malaysia country page, updated 23 Oct 2026), which here adds the ESSZone security zone
@@ -29,7 +29,7 @@ export const guidaBorneo: Guida = {
   autore: 'Rick',
   verificatoAl: 'November 2026',
   intro: [
-    'I did this trip around Sabah with friends, independently, but with lodges and permits booked months ahead: the summit of Kinabalu, Sepilok, three days on the Kinabatangan and diving between Mabul and Sipadan.',
+    'I did this trip around Sabah in 2022, as a couple, independently, but with lodges and permits booked months ahead: the summit of Kinabalu, Sepilok, three days on the Kinabatangan and diving between Mabul and Sipadan.',
     'It is a trip you decide almost entirely at home: the Kinabalu permit with the Laban Rata mountain hut, the lodge on the river, the resort on Mabul and the day permit for Sipadan. This guide lays out distances, coordinates, the safety rules of the east coast, emergency numbers and official contacts.',
     'I rechecked rules and contacts in November 2026. I could not verify the permit fees on the official sources: I do not give them and I tell you where to look.',
   ],

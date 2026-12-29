@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (informazioni sui programmi stopover verificate e aggiornate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare — mancano date esatte, nomi degli alloggi e prezzi effettivamente pagati)
 **Periodo del viaggio:**
 **Durata:** 7 giorni se fatto tutto di seguito; ogni blocco è pensato per funzionare da solo in 24-48 ore
-**Compagni di viaggio:** con amici, in autonomia, usando i programmi stopover delle compagnie del Golfo
+**Compagni di viaggio:** più stopover negli ultimi anni, andando in Asia, in autonomia, usando i programmi stopover delle compagnie del Golfo
 **Categoria:** Medio Oriente · Emirati Arabi Uniti · Qatar · Arabia Saudita · stopover · architettura · deserto
 
 ---
@@ -120,7 +120,7 @@ La sera siamo andati sulla **Corniche**, che il giovedì è il momento sociale d
 - **Sharjah (mezza giornata da Dubai):** il Museo della Civiltà Islamica e il centro storico restaurato, nell'emirato dove l'alcol è vietato del tutto. Noi ci siamo stati: è nel giorno 2.
 - **Il nord del Qatar (+1 giorno da Doha):** Al Zubarah, i villaggi abbandonati e le lastre di Serra nel deserto.
 - **AlUla (+2 giorni da Jeddah):** Hegra, la seconda città nabatea dopo Petra, raggiungibile con un volo interno e compresa nei 4 giorni del visto stopover.
-- **Arabia Saudita completa (+12 giorni):** sul sito c'è un itinerario dedicato.
+- **Arabia Saudita completa (+8 giorni, 11 con l'Asir):** sul sito c'è un itinerario dedicato.
 
 ## Dove abbiamo dormito
 - **Dubai:** con Dubai Connect l'hotel è assegnato e non si sceglie. Fuori dal programma, Deira e Bur Dubai per i prezzi bassi e la metropolitana, Downtown per stare sotto il Burj Khalifa.

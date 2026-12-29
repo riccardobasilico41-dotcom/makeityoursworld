@@ -6,7 +6,7 @@ import type { Guida } from './types'
  * Emergenze, ambasciata, consolato, regole d'ingresso e sicurezza sono stati
  * ricontrollati il 2/11/2026 su Viaggiare Sicuri e sul Foreign Office britannico.
  * Attenzione: da luglio 2026 Viaggiare Sicuri sconsiglia la provincia di Aseer
- * (giorni 9-11), e la guida lo dice in apertura e nelle schede di quei giorni.
+ * (estensione 1-3, non fatta da Rick), e la guida lo dice in apertura e nelle schede di quei giorni.
  *
  * Distanze e tempi: router OSRM su dati OpenStreetMap, traffico libero.
  * Coordinate: src/content/mappe/coordinate.ts e OpenStreetMap (Photon).
@@ -17,12 +17,12 @@ export const guidaArabiaSaudita: Guida = {
   tripSlug: 'arabia-saudita-itinerario',
   paese: 'Arabia Saudita',
   titolo: 'Arabia Saudita',
-  sottotitolo: 'Jeddah, Hegra e AlUla, Riyadh e Diriyah, l\'Edge of the World e le montagne dell\'Asir. Dodici giorni con tre voli interni.',
+  sottotitolo: 'Jeddah, Hegra e AlUla, Riyadh e Diriyah e l\'Edge of the World in otto giorni con due voli interni, più l\'estensione facoltativa di tre giorni nelle montagne dell\'Asir.',
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Ho fatto questo giro con amici a marzo, con il visto turistico, in dodici giorni e con tre voli interni: Jeddah e il suo centro storico, AlUla con Hegra, Riyadh con Diriyah e l\'Edge of the World, poi le montagne dell\'Asir.',
-    'Prima di tutto un avviso che nel mio viaggio non c\'era. Da luglio 2026 Viaggiare Sicuri raccomanda di non andare nelle province di Jazan, Najran e Aseer, colpite da attacchi Houthi. Abha, Rijal Almaa e Habala (giorni 9-11) sono nella provincia di Aseer: oggi quei tre giorni non li rifarei. Controlla la scheda prima di partire.',
+    'Ho fatto questo giro a marzo 2023, in quattro, con il visto turistico, in otto giorni e con due voli interni: Jeddah e il suo centro storico, AlUla con Hegra, Riyadh con Diriyah e l\'Edge of the World. Le montagne dell\'Asir non le ho fatte: sono in fondo, come estensione facoltativa di tre giorni.',
+    'Prima di tutto un avviso che nel mio viaggio non c\'era. Da luglio 2026 Viaggiare Sicuri raccomanda di non andare nelle province di Jazan, Najran e Aseer, colpite da attacchi Houthi. Abha, Rijal Almaa e Habala (le tre giornate dell\'estensione) sono nella provincia di Aseer: oggi quell\'estensione non la consiglio. Controlla la scheda prima di partire.',
     'Qui trovi le strade e i voli, i posti con coordinate, le regole del paese (visto, alcol, abbigliamento, foto), i numeri di emergenza, il Consolato a Jeddah e l\'Ambasciata a Riad. L\'Arabia Saudita cambia regole più in fretta di qualunque guida: per Hegra e Diriyah prezzi e orari vanno presi dal sito ufficiale.',
   ],
   cosaInPiu: [
@@ -38,7 +38,7 @@ export const guidaArabiaSaudita: Guida = {
     { nome: 'AlUla · Hegra', gps: [26.62558, 37.91479], giorno: 'G3-G5', etichetta: 'sinistra' },
     { nome: 'Riyadh', gps: [24.64714, 46.7107], giorno: 'G6 · G7', etichetta: 'destra' },
     { nome: 'Edge of the World', gps: [24.95004, 46.00264], giorno: 'G8', etichetta: 'sopra' },
-    { nome: 'Abha · Asir', gps: [18.21643, 42.50436], giorno: 'G9-G11', etichetta: 'destra' },
+    { nome: 'Abha · Asir', gps: [18.21643, 42.50436], giorno: 'Est. 1-3', etichetta: 'destra' },
   ],
   giorni: [
     {
@@ -186,11 +186,12 @@ export const guidaArabiaSaudita: Guida = {
     },
     {
       numero: 9,
-      titolo: 'Volo per Abha (oggi sconsigliato)',
+      estensione: 1,
+      titolo: 'Volo per Abha (estensione, oggi sconsigliata)',
       paginaSito: '/destinazioni/arabia-saudita/abha-asir',
       racconto:
-        'Volo su Abha (AHB), circa un\'ora e mezza. Sopra i 2.000 metri: montagne verdi, nebbie, terrazzamenti. Il pomeriggio tra le case dipinte e il mercato; il qatt asiri, i motivi colorati dipinti dalle donne negli interni, è patrimonio immateriale UNESCO.',
-      tratte: [{ da: 'Riyadh (RUH)', a: 'Abha (AHB)', km: 856, minuti: 90, mezzo: 'volo', nelMioViaggio: 'circa 1 ora e mezza' }],
+        'Questa estensione non l\'ho fatta: il mio giro si è chiuso a Riyadh. Volo su Abha (AHB), circa un\'ora e mezza. Sopra i 2.000 metri: montagne verdi, nebbie, terrazzamenti. Il pomeriggio tra le case dipinte e il mercato; il qatt asiri, i motivi colorati dipinti dalle donne negli interni, è patrimonio immateriale UNESCO.',
+      tratte: [{ da: 'Riyadh (RUH)', a: 'Abha (AHB)', km: 856, minuti: 90, mezzo: 'volo' }],
       luoghi: [{ nome: 'Aeroporto di Abha (AHB)', gps: [18.24166, 42.65377], fonti: ['osm'] }],
       mangiare: [],
       dormire: 'Abha, offerta urbana normale e prezzi contenuti.',
@@ -198,7 +199,8 @@ export const guidaArabiaSaudita: Guida = {
     },
     {
       numero: 10,
-      titolo: 'Rijal Almaa e Habala (oggi sconsigliati)',
+      estensione: 2,
+      titolo: 'Rijal Almaa e Habala (estensione, oggi sconsigliata)',
       paginaSito: '/destinazioni/arabia-saudita/abha-asir',
       racconto:
         'Una giornata a Rijal Almaa, il villaggio di pietra e quarzo su più piani con il museo nelle case restaurate. Nel pomeriggio il giro dei villaggi di montagna in auto fino a Habala, sulla scarpata, che un tempo si raggiungeva solo con scale di corda.',
@@ -209,14 +211,15 @@ export const guidaArabiaSaudita: Guida = {
       ],
       mangiare: [],
       dormire: 'Abha.',
-      nota: 'Provincia di Aseer: vale l\'avviso di Viaggiare Sicuri del giorno 9.',
+      nota: 'Provincia di Aseer: vale l\'avviso di Viaggiare Sicuri dell\'estensione 1.',
     },
     {
       numero: 11,
-      titolo: 'Le montagne dell\'Asir (oggi sconsigliate)',
+      estensione: 3,
+      titolo: 'Le montagne dell\'Asir e il rientro (estensione, oggi sconsigliata)',
       paginaSito: '/destinazioni/arabia-saudita/abha-asir',
       racconto:
-        'La giornata lenta: la funivia dell\'Asir, i sentieri sul Jebel Sawda, il punto più alto del paese, e il mercato del bestiame e dei fiori, dove i venditori portano ghirlande sul capo. Il miele dell\'Asir costa caro; l\'areeka è il pane con miele e burro chiarificato.',
+        'La giornata lenta: la funivia dell\'Asir, i sentieri sul Jebel Sawda, il punto più alto del paese, e il mercato del bestiame e dei fiori, dove i venditori portano ghirlande sul capo. Il miele dell\'Asir costa caro; l\'areeka è il pane con miele e burro chiarificato. Poi il volo da Abha con scalo a Jeddah o Riyadh, e il rientro.',
       tratte: [],
       senzaStrada: 'Giro in auto intorno ad Abha.',
       luoghi: [],
@@ -224,21 +227,11 @@ export const guidaArabiaSaudita: Guida = {
       dormire: 'Abha.',
       nota: 'La zona di confine con lo Yemen è da evitare in ogni caso.',
     },
-    {
-      numero: 12,
-      titolo: 'Rientro',
-      racconto: 'Volo da Abha con scalo a Jeddah o Riyadh, e rientro. Se salti l\'Asir, il rientro parte direttamente da Riyadh.',
-      tratte: [],
-      senzaStrada: 'Volo con scalo.',
-      luoghi: [],
-      mangiare: [],
-      dormire: 'Nessun pernottamento.',
-    },
   ],
   mappa: {
     percorso: ['Jeddah', 'AlUla', 'Riyadh', 'Edge'],
     ritorno: ['Riyadh', 'Abha'],
-    legenda: 'Linea piena: Jeddah, AlUla e Riyadh (voli interni) con la gita all\'Edge of the World. Tratteggio: l\'Asir, oggi sconsigliato da Viaggiare Sicuri.',
+    legenda: 'Linea piena: Jeddah, AlUla e Riyadh (voli interni) con la gita all\'Edge of the World. Tratteggio: l\'estensione nell\'Asir, che non ho fatto e che oggi Viaggiare Sicuri sconsiglia.',
     notaTempi: 'Le tratte in volo hanno i chilometri in linea d\'aria tra gli aeroporti e i tempi annotati nel mio viaggio. Quelle su strada: OSRM su OpenStreetMap, senza traffico.',
     notaTempiFonti: ['osrm'],
     scalaKm: 200,

@@ -36,7 +36,7 @@ export const guidaBrightonSevenSisters: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'Kingston upon Thames è dove ho studiato io, e ha un parco bellissimo; poco più in là c\'è Richmond Park. Brighton è molto bella, anche se nel weekend diventa una specie di stag party a cielo aperto e la gente ci dà dentro. Le Seven Sisters sono natura: se becchi la giornata bella sono incredibili, se piove o c\'è vento potrebbero non essere così piacevoli.',
+    'Brighton e le Seven Sisters le ho girate nel 2022, quando vivevo a Londra. Kingston upon Thames è dove ho studiato io, e ha un parco bellissimo; poco più in là c\'è Richmond Park. Brighton è molto bella, anche se nel weekend diventa una specie di stag party a cielo aperto e la gente ci dà dentro. Le Seven Sisters sono natura: se becchi la giornata bella sono incredibili, se piove o c\'è vento potrebbero non essere così piacevoli.',
     'Il percorso tiene insieme le tre cose in tre giorni, in treno, bus e a piedi. Ogni tappa si fa anche in giornata da Londra. Qui ci sono tratte e tempi, orari e biglietti, i bus per le scogliere, le regole per l\'ETA e i numeri utili, dal Consolato agli ospedali.',
     'Ho ricontrollato i dati a dicembre 2026. D\'inverno gli orari si accorciano e fa buio verso le 16: sulle scogliere conviene partire presto.',
   ],

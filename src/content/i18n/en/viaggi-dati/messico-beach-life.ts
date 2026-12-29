@@ -21,7 +21,7 @@ export const messicoBeachLifeMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: undefined,
+    conChiSonoPartito: 'with a good-sized group of friends, over New Year 2024-25, in a minibus with a driver',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: "I'd skip Izamal and give that time to Mérida, which is very beautiful and has lots to do around it, between cenotes and ruins. And with one more day I'd slow down at Bacalar, which I only saw on a day trip.",

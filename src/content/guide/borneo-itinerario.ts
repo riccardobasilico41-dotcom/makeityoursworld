@@ -3,7 +3,7 @@ import { guidaMalesiaSingapore as ms } from './malesia-singapore'
 
 /**
  * Guida PDF «Borneo (Sabah)». Il racconto viene da src/content/viaggi/20-borneo-itinerario.md
- * (12 giorni con amici, in autonomia, lodge e permessi prenotati con mesi di anticipo).
+ * (12 giorni nel 2022, in coppia, in autonomia, lodge e permessi prenotati con mesi di anticipo).
  * Le parti di Paese (ingresso, MDAC, emergenze, ambasciata, frasario malese) sono quelle della
  * guida Malesia e Singapore, da Viaggiare Sicuri (scheda Malaysia, agg. 23/10/2026), che qui
  * aggiunge la zona di sicurezza ESSZone della costa orientale del Sabah.
@@ -22,7 +22,7 @@ export const guidaBorneo: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Questo giro in Sabah l\'ho fatto con amici, in autonomia, ma con lodge e permessi prenotati mesi prima: la vetta del Kinabalu, Sepilok, tre giorni sul Kinabatangan e le immersioni tra Mabul e Sipadan.',
+    'Questo giro in Sabah l\'ho fatto nel 2022, in coppia, in autonomia, ma con lodge e permessi prenotati mesi prima: la vetta del Kinabalu, Sepilok, tre giorni sul Kinabatangan e le immersioni tra Mabul e Sipadan.',
     'È un viaggio che si decide quasi tutto a casa: il permesso per il Kinabalu con il rifugio di Laban Rata, il lodge sul fiume, il resort a Mabul e il permesso giornaliero per Sipadan. Questa guida mette in fila distanze, coordinate, regole di sicurezza della costa orientale, numeri di emergenza e contatti ufficiali.',
     'Regole e contatti li ho ricontrollati a novembre 2026. Le tariffe dei permessi non sono riuscito a verificarle sulle fonti ufficiali: non le scrivo e ti indico dove guardare.',
   ],

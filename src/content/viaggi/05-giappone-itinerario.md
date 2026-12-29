@@ -13,6 +13,8 @@ dal quarto giorno in poi
 ## Nota su questa bozza
 La giornata al **Monte Fuji e alla Pagoda Chureito** (Giorno 3) mancava nel
 programma scritto all'inizio: l'ho rimessa al suo posto, subito dopo Kamakura.
+Rick l'ha fatta davvero (conferma del 29/12/2026): quel giorno una parte del
+gruppo è rimasta a Tokyo, lui è andato alla pagoda.
 Tokyo resta vissuta a spizzichi (arrivo e ultimi due giorni): con più tempo
 meriterebbe 4-5 giorni pieni.
 
@@ -67,7 +69,7 @@ Nel tardo pomeriggio siamo rientrati a Tokyo. Il tempo libero si può spendere a
 **In pratica:** linea Yokosuka Shimbashi-Kita-Kamakura circa 820 yen · Engaku-ji 400 yen, Kencho-ji 450 yen, Grande Buddha circa 300 yen · per il Grande Buddha e il mare si usa il trenino Enoden, fermata Hase · Shibuya Crossing dall'alto: belvedere gratuito del Centro per il Turismo aperto fino a sera, rooftop Mag8 circa 1.500 yen con un drink.
 
 ### Giorno 3 (08.04) — Monte Fuji e Pagoda Chureito
-Siamo partiti presto da Shinjuku verso **Kawaguchiko** con il treno diretto **Fuji Excursion**: circa due ore e 4.130 yen (chi ha già attivato il JR Pass copre il tratto fino a Otsuki e paga solo il supplemento Fujikyu, circa 1.770 yen). In alternativa ci sono i bus diretti da Shinjuku, Shibuya o Tokyo Station, due ore e 2.000-2.500 yen, da prenotare con anticipo. Per la pagoda siamo scesi prima, alla fermata **Chureito/Shimoyoshida**.
+Quel giorno il gruppo si è diviso: qualcuno è rimasto a Tokyo, io sono andato al Fuji e alla pagoda con gli altri. Siamo partiti presto da Shinjuku verso **Kawaguchiko** con il treno diretto **Fuji Excursion**: circa due ore e 4.130 yen (chi ha già attivato il JR Pass copre il tratto fino a Otsuki e paga solo il supplemento Fujikyu, circa 1.770 yen). In alternativa ci sono i bus diretti da Shinjuku, Shibuya o Tokyo Station, due ore e 2.000-2.500 yen, da prenotare con anticipo. Per la pagoda siamo scesi prima, alla fermata **Chureito/Shimoyoshida**.
 
 Alla **Pagoda Chureito**, nel parco Arakurayama Sengen, abbiamo salito i 398 gradini fino al belvedere più famoso del Giappone: la pagoda rossa a cinque piani davanti, il Fuji dietro. Qui la fioritura arriva circa una settimana dopo Tokyo, e i ciliegi erano ancora pieni: il posto giusto per recuperare i sakura persi in città. *Consiglio: arrivare il prima possibile, per evitare la folla e avere la luce migliore.* *Il mio ricordo: il Fuji era scoperto e c'erano ancora i ciliegi in fiore.*
 

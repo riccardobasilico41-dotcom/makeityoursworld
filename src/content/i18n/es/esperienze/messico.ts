@@ -13,7 +13,7 @@ export const esperienzeMessico: Esperienza[] = [
     durata: '8 horas (jornada completa)',
     periodo: "de temporada: las fechas cambian de un año a otro, conviene preguntarlas al operador",
     costo: 'caro; no apunté la cifra exacta',
-    comePrenotare: "en mi viaje la organizó la DMC local; quien va por su cuenta puede dirigirse a los operadores de la isla",
+    comePrenotare: "hay que dirigirse a los operadores de la isla",
     cosaPortare: "bañador, crema solar biodegradable (obligatoria en muchas áreas marinas protegidas), máscara propia si se prefiere no usar la de alquiler",
     perChiEAdatta: "cualquiera que sepa estar en el agua con máscara y tubo; no hace falta experiencia de buceo",
     miaEsperienza:
@@ -149,8 +149,8 @@ export const esperienzeMessico: Esperienza[] = [
     percheFarla: "El agua cambia de color según la profundidad: es una de las vistas más bonitas de Yucatán.",
     durata: 'en mi caso 2 horas de barca + 1 hora de kayak',
     periodo: 'todo el año',
-    costo: 'no lo apunté, porque estaba en el paquete de la DMC',
-    comePrenotare: "en mi viaje lo reservó la DMC local; por cuenta propia hay que dirigirse a los operadores de la laguna",
+    costo: 'no lo apunté',
+    comePrenotare: "hay que dirigirse a los operadores de la laguna",
     cosaPortare: 'bañador, crema solar biodegradable, muda seca',
     perChiEAdatta: 'cualquiera, actividad tranquila',
     miaEsperienza:

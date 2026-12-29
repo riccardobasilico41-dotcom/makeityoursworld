@@ -4,7 +4,7 @@ import type { Guida } from '@/content/guide/types'
  * English translation of src/content/guide/cina-classica.ts.
  *
  * PDF guide «Classic China». The story comes from src/content/viaggi/16-cina-classica.md
- * (15 days with friends, independently, high-speed trains).
+ * (15 days in August 2024 with a small group of friends, independently, high-speed trains).
  * Entry, emergencies, embassy and consulates, health: Viaggiare Sicuri (updated 1 Dec 2026).
  * Forbidden City: official Palace Museum website (consulted on 2 Nov 2026).
  * Simatai and Gubei Water Town (evening visit): TravelChinaGuide, updated 30 Nov 2026; the official site wtown.com
@@ -24,7 +24,7 @@ export const guidaCinaClassica: Guida = {
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
-    'I did this trip with friends, independently: fifteen days from Beijing to Hong Kong on high-speed trains booked from Italy, and Macao as a day trip.',
+    'I did this trip in August 2024, with a small group of friends, independently, and it was ferociously hot: fifteen days from Beijing to Hong Kong on high-speed trains booked from Italy, and Macao as a day trip.',
     'In China almost nothing works the way it does elsewhere: credit cards, maps, tickets bought on the spot. This guide is mainly for sorting out in advance the four things that make or break the trip (payments, connection, trains, museum bookings), and then for keeping times, distances, coordinates and emergency numbers in your pocket.',
     'I rechecked the entry rules and contacts in December 2026. Many Chinese websites cannot be accessed from abroad: where I could not check a price or an opening time I left it out, and I tell you where to check it.',
   ],

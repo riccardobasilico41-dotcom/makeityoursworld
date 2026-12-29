@@ -8,7 +8,7 @@ import type { Guida } from '@/content/guide/types'
  * Emergencies, embassy, consulate, entry rules and safety were
  * rechecked on 2 Nov 2026 on Viaggiare Sicuri and the British Foreign Office.
  * Note: since July 2026 Viaggiare Sicuri advises against the province of Aseer
- * (Days 9-11), and the guide says so at the start and on the pages of those days.
+ * (Extensions 1-3, not done by Rick), and the guide says so at the start and on the pages of those days.
  *
  * Distances and times: OSRM router on OpenStreetMap data, free-flowing traffic.
  * Coordinates: src/content/mappe/coordinate.ts and OpenStreetMap (Photon).
@@ -19,12 +19,12 @@ export const guidaArabiaSaudita: Guida = {
   tripSlug: 'arabia-saudita-itinerario',
   paese: 'Saudi Arabia',
   titolo: 'Saudi Arabia',
-  sottotitolo: 'Jeddah, Hegra and AlUla, Riyadh and Diriyah, the Edge of the World and the Asir mountains. Twelve days with three domestic flights.',
+  sottotitolo: 'Jeddah, Hegra and AlUla, Riyadh and Diriyah and the Edge of the World in eight days with two domestic flights, plus an optional three-day extension in the Asir mountains.',
   autore: 'Rick',
   verificatoAl: 'November 2026',
   intro: [
-    'I did this trip with friends in March, on a tourist visa, in twelve days and with three domestic flights: Jeddah and its old town, AlUla with Hegra, Riyadh with Diriyah and the Edge of the World, then the Asir mountains.',
-    'First of all, a warning that did not apply on my trip. Since July 2026 Viaggiare Sicuri, the Italian Foreign Ministry\'s travel advice service, recommends not going to the provinces of Jazan, Najran and Aseer, hit by Houthi attacks. Abha, Rijal Almaa and Habala (Days 9-11) are in the province of Aseer: today I would not do those three days again. Check the advice before you leave.',
+    'I did this trip in March 2023, four of us, on a tourist visa, in eight days and with two domestic flights: Jeddah and its old town, AlUla with Hegra, Riyadh with Diriyah and the Edge of the World. I did not do the Asir mountains: they are at the end, as an optional three-day extension.',
+    'First of all, a warning that did not apply on my trip. Since July 2026 Viaggiare Sicuri, the Italian Foreign Ministry\'s travel advice service, recommends not going to the provinces of Jazan, Najran and Aseer, hit by Houthi attacks. Abha, Rijal Almaa and Habala (the three days of the extension) are in the province of Aseer: today I would not recommend that extension. Check the advice before you leave.',
     'Here you will find the roads and flights, the places with coordinates, the country\'s rules (visa, alcohol, dress, photos), the emergency numbers, and the Italian Consulate in Jeddah and Embassy in Riyadh. Saudi Arabia changes its rules faster than any guide: for Hegra and Diriyah, take prices and opening hours from the official website.',
   ],
   cosaInPiu: [
@@ -40,7 +40,7 @@ export const guidaArabiaSaudita: Guida = {
     { nome: 'AlUla · Hegra', gps: [26.62558, 37.91479], giorno: 'Days 3-5', etichetta: 'sinistra' },
     { nome: 'Riyadh', gps: [24.64714, 46.7107], giorno: 'Day 6 · Day 7', etichetta: 'destra' },
     { nome: 'Edge of the World', gps: [24.95004, 46.00264], giorno: 'Day 8', etichetta: 'sopra' },
-    { nome: 'Abha · Asir', gps: [18.21643, 42.50436], giorno: 'Days 9-11', etichetta: 'destra' },
+    { nome: 'Abha · Asir', gps: [18.21643, 42.50436], giorno: 'Ext. 1-3', etichetta: 'destra' },
   ],
   giorni: [
     {
@@ -188,11 +188,12 @@ export const guidaArabiaSaudita: Guida = {
     },
     {
       numero: 9,
-      titolo: 'Flight to Abha (advised against today)',
+      estensione: 1,
+      titolo: 'Flight to Abha (extension, advised against today)',
       paginaSito: '/destinazioni/arabia-saudita/abha-asir',
       racconto:
-        'Flight to Abha (AHB), about an hour and a half. Above 2,000 metres: green mountains, mist, terraces. The afternoon among the painted houses and the market; qatt asiri, the colourful patterns painted by women on interior walls, is UNESCO intangible heritage.',
-      tratte: [{ da: 'Riyadh (RUH)', a: 'Abha (AHB)', km: 856, minuti: 90, mezzo: 'flight', nelMioViaggio: 'about 1 hour and a half' }],
+        'I did not do this extension: my trip ended in Riyadh. Flight to Abha (AHB), about an hour and a half. Above 2,000 metres: green mountains, mist, terraces. The afternoon among the painted houses and the market; qatt asiri, the colourful patterns painted by women on interior walls, is UNESCO intangible heritage.',
+      tratte: [{ da: 'Riyadh (RUH)', a: 'Abha (AHB)', km: 856, minuti: 90, mezzo: 'flight' }],
       luoghi: [{ nome: 'Abha Airport (AHB)', gps: [18.24166, 42.65377], fonti: ['osm'] }],
       mangiare: [],
       dormire: 'Abha, ordinary city accommodation and modest prices.',
@@ -200,7 +201,8 @@ export const guidaArabiaSaudita: Guida = {
     },
     {
       numero: 10,
-      titolo: 'Rijal Almaa and Habala (advised against today)',
+      estensione: 2,
+      titolo: 'Rijal Almaa and Habala (extension, advised against today)',
       paginaSito: '/destinazioni/arabia-saudita/abha-asir',
       racconto:
         'A day at Rijal Almaa, the multi-storey village of stone and quartz with the museum in the restored houses. In the afternoon a drive round the mountain villages to Habala, on the escarpment, which once could only be reached by rope ladders.',
@@ -211,30 +213,21 @@ export const guidaArabiaSaudita: Guida = {
       ],
       mangiare: [],
       dormire: 'Abha.',
-      nota: 'Province of Aseer: the Viaggiare Sicuri warning on Day 9 applies.',
+      nota: 'Province of Aseer: the Viaggiare Sicuri warning on Extension 1 applies.',
     },
     {
       numero: 11,
-      titolo: 'The Asir mountains (advised against today)',
+      estensione: 3,
+      titolo: 'The Asir mountains and home (extension, advised against today)',
       paginaSito: '/destinazioni/arabia-saudita/abha-asir',
       racconto:
-        'The slow day: the Asir cable car, the trails on Jebel Sawda, the highest point in the country, and the livestock and flower market, where the sellers wear garlands on their heads. Asir honey is expensive; areeka is bread with honey and clarified butter.',
+        'The slow day: the Asir cable car, the trails on Jebel Sawda, the highest point in the country, and the livestock and flower market, where the sellers wear garlands on their heads. Asir honey is expensive; areeka is bread with honey and clarified butter. Then the flight from Abha with a connection in Jeddah or Riyadh, and home.',
       tratte: [],
       senzaStrada: 'A drive around Abha.',
       luoghi: [],
       mangiare: [],
       dormire: 'Abha.',
       nota: 'The border area with Yemen is to be avoided in any case.',
-    },
-    {
-      numero: 12,
-      titolo: 'Going home',
-      racconto: 'Flight from Abha with a connection in Jeddah or Riyadh, and home. If you skip Asir, the flight home leaves directly from Riyadh.',
-      tratte: [],
-      senzaStrada: 'Flight with a connection.',
-      luoghi: [],
-      mangiare: [],
-      dormire: 'No overnight stay.',
     },
   ],
   mappa: {

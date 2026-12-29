@@ -11,6 +11,7 @@ import type { TripMeta } from '@/lib/types'
 export const dolomitiRoadtripMeta: TripMeta = {
   tripSlug: 'dolomiti-roadtrip',
   paeseSlug: 'italia',
+  compagnia: 'coppia',
   mesiConsigliati: [6, 7, 8, 9, 12, 1, 2, 3],
   ritmo:
     'Modulare, non lineare: si combinano le zone in base ai giorni disponibili, da un weekend su una zona sola a un giro di due settimane. Tre proposte pronte da 5, 7 e 10 giorni nella scheda pratica.',
@@ -37,6 +38,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
+    conChiSonoPartito: 'in coppia, in auto, nell\'estate 2026',
     treEsperienzePiuBelle:
       "L'enrosadira vista da un rifugio in quota, il giro ad anello delle Tre Cime alle sei e mezza del mattino prima della processione di gente, la prima volta dentro le gallerie del Lagazuoi",
   },

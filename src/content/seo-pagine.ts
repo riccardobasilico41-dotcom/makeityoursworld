@@ -48,7 +48,7 @@ export const seoPaesi: Record<string, SeoPagina> = {
   bulgaria: {
     seoTitle: "Sciare in Bulgaria: Bansko e il Monastero di Rila",
     seoDescription:
-      "Cinque-sei giorni tra le piste economiche di Bansko e il Monastero di Rila, il più importante della Bulgaria. Scheda pratica, costi e come arrivare.",
+      "Cinque giorni tra le piste economiche di Bansko e il Monastero di Rila, il più importante della Bulgaria. Scheda pratica, costi e come arrivare.",
     socialTitle: "Sciare in Bulgaria vale la pena? Bansko, i prezzi e il Monastero di Rila",
   },
   california: {

@@ -27,7 +27,7 @@ export const florida360Meta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'organizzato tramite un tour operator (WeRoad), con auto a noleggio self-drive',
+    conChiSonoPartito: 'in gruppo, con un viaggio organizzato da WeRoad, e in auto a noleggio self-drive (Sixt)',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'La Seven Mile Bridge alle Keys, il Saturn V al Kennedy Space Center, l\'airboat tour nelle Everglades',
     cosaCambierei: undefined,

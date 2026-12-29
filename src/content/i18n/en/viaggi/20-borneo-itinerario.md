@@ -1,9 +1,9 @@
 # Borneo in 12 Days: Kinabalu, Orangutans, the River and Sipadan
 
 **Stato bozza:** 🟡 in progress (itinerary and practical information complete and verified; the first-person passages are written as a draft to be reread and personalized)
-**Periodo del viaggio:**
+**Periodo del viaggio:** 2022
 **Durata:** 12 days, 11 nights
-**Compagni di viaggio:** with friends, independently, with lodges and permits booked months in advance
+**Compagni di viaggio:** as a couple, independently, with lodges and permits booked months in advance
 **Categoria:** Asia · Borneo · Malesia · fauna selvatica · trekking · diving
 
 ---

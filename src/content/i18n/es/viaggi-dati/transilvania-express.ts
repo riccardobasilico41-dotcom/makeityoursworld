@@ -20,7 +20,7 @@ export const transilvaniaExpressMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'organizado a través de un tour operador (WeRoad), con coche de alquiler self-drive',
+    conChiSonoPartito: 'entre amigos, con coche de alquiler self-drive',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'El Castillo de Peleș, Salina Turda con su lago subterráneo, las curvas de la Transfăgărășan',
     cosaCambierei: undefined,

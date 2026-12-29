@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const lapponiaSvedeseAbiskoMeta: TripMeta = {
   tripSlug: 'lapponia-svedese-abisko',
   paeseSlug: 'svezia',
+  compagnia: 'coppia',
   ritmo: 'Medium: two days of pure travel (flights, train) alternating with intense days of outdoor activities in extreme cold',
   trasporti: 'International flight to Stockholm, domestic flight Stockholm-Kiruna, scenic train Kiruna-Abisko and back',
   stile: ['natura', 'avventura', 'inverno estremo'],
@@ -19,7 +20,7 @@ export const lapponiaSvedeseAbiskoMeta: TripMeta = {
   budgetTotale: '€1,500 (basic budget) - €1,800 (top level) per person',
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: undefined,
+    conChiSonoPartito: 'as a couple',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: undefined,

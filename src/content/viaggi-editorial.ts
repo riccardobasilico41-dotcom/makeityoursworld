@@ -158,7 +158,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
   'bulgaria-bansko-rila': {
     seoTitle: "Sciare a Bansko vale la pena? 5 giorni con Rila",
     seoDescription:
-      "Cinque-sei giorni sulla neve di Bansko, piste oneste e prezzi bassi, con il Monastero di Rila come colpo di scena. Costi, skipass e 5 consigli.",
+      "Cinque giorni sulla neve di Bansko, piste oneste e prezzi bassi, con il Monastero di Rila come colpo di scena. Costi, skipass e 5 consigli.",
     socialTitle: "Sciare in Bulgaria vale la pena? Bansko, i prezzi veri e il Monastero di Rila",
     editorialHook:
       "Non mi aspettavo grandi cose dallo sci in Bulgaria, ed è quello che ho trovato. Il motivo per andarci è un altro.",
@@ -266,10 +266,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'secret',
   },
   'arabia-saudita-itinerario': {
-    seoTitle: "Arabia Saudita in 12 giorni: Hegra, AlUla e 10 errori",
+    seoTitle: "Arabia Saudita in 8 giorni: Hegra, AlUla e 10 errori",
     seoDescription:
-      "Dodici giorni tra Jeddah, Hegra, Riyadh e le montagne dell'Asir, con visto online, voli interni e auto. Cosa prenotare per primo e 10 errori da evitare.",
-    socialTitle: "Arabia Saudita in 12 giorni: perché Hegra si prenota prima dei voli (e altri 9 errori)",
+      "Otto giorni tra Jeddah, Hegra e Riyadh, più l'estensione nelle montagne dell'Asir, con visto online, voli interni e auto. Cosa prenotare per primo e 10 errori da evitare.",
+    socialTitle: "Arabia Saudita in 8 giorni: perché Hegra si prenota prima dei voli (e altri 9 errori)",
     editorialHook:
       "Hegra è contingentata: va prenotata prima dei voli, perché tutto l'itinerario ruota attorno a quella data.",
     editorialHookType: 'before-you-go',

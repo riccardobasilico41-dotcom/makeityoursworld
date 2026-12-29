@@ -186,7 +186,7 @@ export const esperienzeNorvegia: Esperienza[] = [
     cosaPortare: 'strati pesanti, si resta fermi all\'aperto per lunghi tratti in attesa del cielo sereno; molti operatori forniscono tute termiche extra',
     perChiEAdatta: 'chiunque, nessuna difficoltà fisica; è però una serata lunga e all\'aperto, da mettere in conto per chi soffre molto il freddo',
     miaEsperienza:
-      'È il ricordo più nitido di tutto il viaggio: dopo un\'attesa nel freddo, ho visto l\'aurora cominciare a muoversi nel cielo per la prima volta.',
+      'È il ricordo più nitido di tutto il viaggio: dopo un\'attesa nel freddo, ho visto di nuovo l\'aurora cominciare a muoversi nel cielo, dopo averla già vista ad Abisko.',
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['tromso'],

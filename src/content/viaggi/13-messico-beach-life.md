@@ -1,9 +1,9 @@
 # Messico Beach Life: dai cenote dello Yucatán allo squalo balena di Holbox
 
 **Stato bozza:** 🟡 in lavorazione (itinerario giorno per giorno completo grazie al diario personale, arricchito con le info pratiche del Travel Diary/Vade Mecum ufficiali; aneddoti di apertura/chiusura scritti come bozza da rileggere e personalizzare; alloggi di Mahahual, Tulum e Holbox confermati da Rick a dicembre 2026)
-**Periodo del viaggio:**
+**Periodo del viaggio:** Capodanno 2024-25 (da fine dicembre 2024 a inizio gennaio 2025)
 **Durata:** 13 giorni, 12 notti (il Giorno 0 è una notte extra pre-tour a Cancún)
-**Compagni di viaggio:** con amici, in gruppo, su un pullmino con autista e il supporto di una DMC locale; in un altro viaggio ho rifatto lo Yucatán in auto a noleggio con amici
+**Compagni di viaggio:** con un bel gruppetto di amici, su un pullmino con autista; nei viaggi precedenti in Messico avevamo un'auto a noleggio nostra
 **Categoria:** Nord America · Messico · Yucatán · Riviera Maya · mare · cenote
 
 ---

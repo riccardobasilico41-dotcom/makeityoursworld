@@ -1,9 +1,9 @@
-# Arabia Saudita in 12 giorni: Jeddah, Hegra, Riyadh e le montagne dell'Asir
+# Arabia Saudita in 8 giorni: Jeddah, Hegra e Riyadh, con l'estensione nelle montagne dell'Asir
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate e aggiornate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare — mancano date esatte, nomi degli alloggi e prezzi effettivamente pagati)
-**Periodo del viaggio:** marzo
-**Durata:** 12 giorni, 11 notti
-**Compagni di viaggio:** con amici, in autonomia, con voli interni, auto a noleggio e visto elettronico
+**Periodo del viaggio:** marzo 2023
+**Durata:** 8 giorni; con i 3 giorni di estensione facoltativa nell'Asir, 11 giorni in tutto
+**Compagni di viaggio:** in quattro, in autonomia, con voli interni, auto a noleggio e visto elettronico
 **Categoria:** Medio Oriente · Arabia Saudita · archeologia · deserto · montagna
 
 ---
@@ -12,13 +12,13 @@
 Fino al 2019 questo viaggio non si poteva fare: il visto turistico non esisteva, e si entrava in Arabia Saudita per lavoro, per affari o per il pellegrinaggio. Poi in pochi mesi è cambiato tutto: si richiede il visto online in mezz'ora, arriva per email, e ci si trova dentro un paese grande sette volte l'Italia che quasi nessuno ha mai visitato. Quello che si trova non somiglia ai vicini del Golfo: c'è una città nabatea gemella di Petra con centoundici tombe e nessuno davanti, un centro storico di pietra corallina che sta in piedi con le impalcature, una capitale costruita quasi interamente dopo gli anni Settanta con accanto la sua capitale originale in mattoni di fango, e a sud-ovest una regione di montagne verdi e terrazzamenti che smentisce l'idea stessa di Arabia. È anche un paese in trasformazione rapidissima e pieno di contraddizioni, e questo va detto: chi ci viaggia oggi lo vede in un momento preciso, che tra cinque anni sarà già un altro.
 
 ## Scheda pratica
-- **Quando andare:** **da novembre a marzo** per tutto il paese, con dicembre e febbraio come mesi migliori per AlUla e il deserto. In estate l'interno supera i 45-50 gradi e Jeddah diventa insopportabile per l'umidità. **L'eccezione è l'Asir:** quelle montagne stanno sopra i 2.000 metri e la loro stagione buona è l'estate, quando i sauditi salgono in massa a prendere il fresco. Chi vuole vederle anche in inverno troverà freddo e nebbia, e deve metterlo in conto. *Noi ci siamo andati a marzo, e di giorno faceva già caldo.*
+- **Quando andare:** **da novembre a marzo** per tutto il paese, con dicembre e febbraio come mesi migliori per AlUla e il deserto. In estate l'interno supera i 45-50 gradi e Jeddah diventa insopportabile per l'umidità. **L'eccezione è l'Asir:** quelle montagne stanno sopra i 2.000 metri e la loro stagione buona è l'estate, quando i sauditi salgono in massa a prendere il fresco. Chi vuole vederle anche in inverno troverà freddo e nebbia, e deve metterlo in conto. *Noi ci siamo andati a marzo 2023, e di giorno faceva già caldo.*
 - **Visto:** due strade. Il **visto turistico elettronico** su visa.visitsaudi.com, circa 535 riyal (attorno ai 130 €, assicurazione sanitaria obbligatoria inclusa), valido **un anno con ingressi multipli** e soggiorni fino a 90 giorni. Oppure, volando Saudia o flynas, il **visto stopover gratuito**, valido 4 giorni: non basta per questo itinerario, ma basta per Jeddah più AlUla. *Noi siamo entrati con il visto turistico.*
 - **Alcol:** **non esiste nel paese**, in nessuna forma e in nessun hotel, e introdurlo è un reato serio. Non ci sono zone franche.
 - **La Mecca e Medina:** **La Mecca è vietata ai non musulmani**, e i cartelli sulle autostrade indicano le deviazioni obbligatorie, con controlli. Medina ha regole più aperte, ma la zona della moschea del Profeta resta interdetta. Non è una formalità che si possa aggirare.
 - **Abbigliamento:** modesto per tutti. Dal 2019 le donne straniere **non devono indossare l'abaya né coprirsi il capo**, ma servono braccia e gambe coperte e abiti non aderenti. Per gli uomini, niente pantaloncini corti in pubblico. Le effusioni in pubblico vanno evitate.
 - **Fotografie:** fotografare persone, e in particolare donne, senza un permesso esplicito è un problema più serio che altrove nella regione. Bisogna chiedere sempre, e accettare il no.
-- **Distanze e trasporti:** enormi. Da Jeddah ad AlUla sono oltre 700 km, da Riyadh a Jeddah quasi 950. **I voli interni sono la norma**: Saudia e flynas collegano tutto a prezzi bassi, e questo itinerario ne prevede tre. L'auto a noleggio serve ad AlUla e nell'Asir; le strade principali sono ottime e **la benzina costa pochissimo**. In città Uber e Careem funzionano bene e costano poco.
+- **Distanze e trasporti:** enormi. Da Jeddah ad AlUla sono oltre 700 km, da Riyadh a Jeddah quasi 950. **I voli interni sono la norma**: Saudia e flynas collegano tutto a prezzi bassi, e il nostro giro ne ha avuti due, tre con l'estensione nell'Asir. L'auto a noleggio serve ad AlUla e nell'Asir; le strade principali sono ottime e **la benzina costa pochissimo**. In città Uber e Careem funzionano bene e costano poco.
 - **Pagamenti:** il paese si è digitalizzato in fretta, e nelle città carte e contactless funzionano ovunque, taxi compresi. Il contante serve nei souq e nei villaggi.
 - **Connettività:** ottima anche nel deserto lungo le direttrici principali e, a differenza di Emirati e Qatar, **le chiamate VoIP non sono bloccate**: WhatsApp funziona normalmente.
 - **Salute:** nessuna vaccinazione obbligatoria per il turismo. L'assicurazione inclusa nel visto è di base: conviene affiancarne una propria. Il rischio vero è il caldo, con la disidratazione. L'acqua del rubinetto non è potabile.
@@ -103,33 +103,33 @@ Conviene andarci nel pomeriggio e restare al tramonto, quando la roccia diventa 
 
 **In pratica:** tour con 4x4 e autista prenotati da Riyadh, di solito di mezza giornata nel pomeriggio · portare acqua, cibo, torcia e una giacca, perché al tramonto rinfresca · l'accesso può essere chiuso dalle autorità dopo le piogge o nei mesi più caldi · nessun servizio sul posto.
 
-### Giorno 9 — Volo per Abha
+## Estensione facoltativa: le montagne dell'Asir
+Tre giorni in più, facoltativi, dopo Riyadh. Io non l'ho fatta: il nostro giro, a marzo 2023, si è chiuso a Riyadh. È scritta per chi vuole aggiungerla, e da luglio 2026 Viaggiare Sicuri sconsiglia di andare nella provincia di Aseer, dove si trova Abha: prima di prenotare va controllata la scheda aggiornata.
+
+### Estensione 1 — Volo per Abha
 Volo interno su Abha (AHB), circa un'ora e mezza. Si sale sopra i 2.000 metri e cambia tutto: montagne verdi, nebbie, terrazzamenti coltivati. In aeroporto si ritira l'auto a noleggio, indispensabile nell'Asir perché villaggi e belvedere sono sparsi lungo strade di montagna senza trasporti pubblici utili. Il clima va preso sul serio: dopo il deserto si arriva a temperature fresche, e la sera serve una felpa.
 
-Il pomeriggio l'abbiamo passato ad **Abha**, tra le case dipinte e il mercato. Il **qatt asiri**, i motivi geometrici colorati dipinti dalle donne sugli interni delle case, è patrimonio immateriale UNESCO e non ha niente in comune con l'austerità del Najd. *Se il viaggio è invernale, qui si trovano freddo e nebbia: è l'unica regione del paese con il calendario invertito, e la sua stagione buona è l'estate.*
+Il pomeriggio si passa ad **Abha**, tra le case dipinte e il mercato. Il **qatt asiri**, i motivi geometrici colorati dipinti dalle donne sugli interni delle case, è patrimonio immateriale UNESCO e non ha niente in comune con l'austerità del Najd. *Se il viaggio è invernale, qui si trovano freddo e nebbia: è l'unica regione del paese con il calendario invertito, e la sua stagione buona è l'estate.*
 
 **In pratica:** voli Saudia e flynas da Riyadh e Jeddah · auto a noleggio da prenotare prima, specie in estate quando l'Asir è pieno di turismo interno · guidare con prudenza nella nebbia sui tornanti · hotel di città a prezzi contenuti, poche strutture nei villaggi.
 
-### Giorno 10 — Rijal Almaa
+### Estensione 2 — Rijal Almaa
 Una giornata nel villaggio più noto dell'Asir, **Rijal Almaa**: costruito in pietra e quarzo su più piani, con le facciate che luccicano al sole e le finestre bianche che spiccano sul grigio. È candidato al patrimonio UNESCO e ospita un museo nelle case restaurate. Si scende da Abha con una strada di tornanti verso la Tihama, la pianura costiera, e conviene arrivare al mattino, quando la luce sulla pietra è migliore e fa meno caldo che nel fondovalle.
 
-Nel pomeriggio abbiamo fatto il giro dei villaggi di montagna in auto, tra terrazzamenti e nebbia, fino a **Habala**, il villaggio sulla scarpata che un tempo si raggiungeva solo con scale di corda. Oggi ci si arriva con una funivia che scende lungo la parete, e il belvedere in cima è il punto migliore per capire quanto è ripida questa montagna. *La funivia ha orari ridotti e può fermarsi con il vento: conviene informarsi in hotel prima di partire.*
+Nel pomeriggio si fa il giro dei villaggi di montagna in auto, tra terrazzamenti e nebbia, fino a **Habala**, il villaggio sulla scarpata che un tempo si raggiungeva solo con scale di corda. Oggi ci si arriva con una funivia che scende lungo la parete, e il belvedere in cima è il punto migliore per capire quanto è ripida questa montagna. *La funivia ha orari ridotti e può fermarsi con il vento: conviene informarsi in hotel prima di partire.*
 
 **In pratica:** Abha-Rijal Almaa circa un'ora di strada di montagna · museo del villaggio con biglietto di poche decine di riyal, orari da controllare sul posto · funivia di Habala a pagamento, orari variabili · vestirsi a strati: tra il fondovalle e le creste la temperatura cambia molto.
 
-### Giorno 11 — Le montagne
+### Estensione 3 — Le montagne, poi il rientro
 La giornata lenta: la **funivia dell'Asir**, i sentieri sul **Jebel Sawda** (il punto più alto del paese) e il **mercato del bestiame e dei fiori**, che qui è ancora l'evento sociale della settimana. I venditori portano ghirlande di fiori sul capo, un'usanza che nel resto della penisola non esiste. Il mercato si tiene in un giorno fisso della settimana, diverso da paese a paese, e va chiesto in hotel; si va al mattino presto, quando arrivano gli allevatori.
 
 Il miele dell'Asir è il più pregiato dell'Arabia e si vende a prezzi importanti; poi c'è l'**areeka**, il pane con miele e burro chiarificato. Sul Jebel Sawda, intorno ai 3.000 metri, ci sono ginepri, nebbia e babbuini che si avvicinano alle auto: non vanno nutriti. *Meglio non avvicinarsi alla zona di confine con lo Yemen, sconsigliata dagli avvisi ufficiali.*
 
-**In pratica:** Jebel Sawda a circa mezz'ora-un'ora da Abha in auto · funivie a pagamento con orari che cambiano secondo la stagione · per il miele, comprare da produttori o negozi specializzati e chiedere di assaggiare · controllare gli avvisi della Farnesina prima di guidare verso sud.
-
-### Giorno 12 — Rientro
 Volo da Abha con scalo a Jeddah o Riyadh, e rientro. L'aeroporto di Abha è piccolo e vicino alla città, ma i voli internazionali passano quasi tutti dai due hub, quindi conviene prenotare la tratta interna sullo stesso biglietto del volo per l'Europa, per non rischiare la coincidenza. Se il volo è nel pomeriggio, la mattina basta per un ultimo giro al mercato di Abha o per un caffè arabo con vista sulle montagne.
 
 Prima di partire si riconsegna l'auto a noleggio con il pieno, che qui costa pochissimo, e si lascia un margine per la strada verso l'aeroporto, che con la nebbia può essere lenta. Chi ha preso il visto turistico annuale può tornare più volte nell'arco dell'anno, ed è un buon motivo per lasciare a un secondo viaggio la costa del Mar Rosso o il deserto.
 
-**In pratica:** lasciare almeno 3 ore tra il volo interno e quello internazionale se i biglietti sono separati · riconsegna dell'auto in aeroporto · il miele dell'Asir viaggia bene nel bagaglio da stiva, non in quello a mano · visto turistico valido un anno con ingressi multipli.
+**In pratica:** Jebel Sawda a circa mezz'ora-un'ora da Abha in auto · funivie a pagamento con orari che cambiano secondo la stagione · per il miele, comprare da produttori o negozi specializzati e chiedere di assaggiare · controllare gli avvisi della Farnesina prima di guidare verso sud · lasciare almeno 3 ore tra il volo interno e quello internazionale se i biglietti sono separati · riconsegna dell'auto in aeroporto · il miele dell'Asir viaggia bene nel bagaglio da stiva, non in quello a mano · visto turistico valido un anno con ingressi multipli.
 
 ## Cosa vedere / cosa fare
 - **Prenotare Hegra con settimane di anticipo.** Si entra solo con visita guidata contingentata.
@@ -139,7 +139,7 @@ Prima di partire si riconsegna l'auto a noleggio con il pieno, che qui costa poc
 - **L'Edge of the World con un 4x4 e una guida**, mai da soli.
 - **L'oasi di AlUla**, dopo due giorni di arenaria.
 - **La Corniche di Jeddah il giovedì sera**, la cosa più sociale del viaggio.
-- **L'Asir**, la parte che nessuno si aspetta e che quasi nessun itinerario include.
+- **L'Asir**, la parte che nessuno si aspetta e che quasi nessun itinerario include: è l'estensione facoltativa, io non l'ho fatta.
 
 ## Estensioni possibili
 - **Umluj e il Mar Rosso (+2 giorni tra Jeddah e AlUla):** un centinaio di isole di sabbia bianca e reef tra i meno danneggiati del pianeta, perché fino al 2019 nessun turista poteva arrivarci. Nessuna infrastruttura e pochi operatori. La finestra si sta chiudendo in fretta, perché su quella costa stanno sorgendo mega-progetti turistici.
@@ -151,13 +151,13 @@ Prima di partire si riconsegna l'auto a noleggio con il pieno, che qui costa poc
 - **Jeddah:** vicino ad Al-Balad per stare nella parte storica, o sulla Corniche per il mare. La città è dispersa, e la posizione conta.
 - **AlUla:** **prenotare con largo anticipo**. Le strutture sono poche rispetto alla domanda e i prezzi alti, soprattutto tra dicembre e febbraio, quando ci sono i festival. Si va dai resort nel deserto alle sistemazioni semplici nella città nuova.
 - **Riyadh:** il centro moderno attorno a Olaya o King Fahd Road, per i trasporti e i ristoranti. Senza Uber non si fa nulla: la città si estende per decine di chilometri.
-- **Abha:** offerta urbana normale e prezzi contenuti; nei villaggi di montagna cominciano a comparire piccole strutture, ma l'offerta è ancora limitata.
+- **Abha** (estensione, non l'ho fatta): offerta urbana normale e prezzi contenuti; nei villaggi di montagna cominciano a comparire piccole strutture, ma l'offerta è ancora limitata.
 
 ## Dove abbiamo mangiato
 - **Jeddah:** è la città dove si mangia meglio nel paese, perché secoli di pellegrinaggio hanno portato qui cucine da tutto il mondo musulmano. Kabsa, mandi yemenita cotto nel forno interrato, foul a colazione, pesce del Mar Rosso sulla Corniche.
 - **AlUla:** offerta limitata e cara. Da cercare i datteri dell'oasi, comprati dai produttori.
 - **Riyadh:** la cucina del Najd è più asciutta: kabsa, jareesh (grano spezzato cotto a lungo), mutabbaq. I quartieri vecchi hanno ristoranti popolari ottimi a pochissimo; quelli nuovi, una scena di caffè esplosa dopo il 2019.
-- **Asir:** più cereali e verdure che nel resto del paese, per via dell'agricoltura di montagna. Areeka e il miele dell'Asir.
+- **Asir** (estensione, non l'ho fatta): più cereali e verdure che nel resto del paese, per via dell'agricoltura di montagna. Areeka e il miele dell'Asir.
 - **Ovunque:** caffè arabo chiaro e speziato al cardamomo, servito con i datteri. È un rituale di ospitalità più che una consumazione, e rifiutarlo non si fa.
 
 ## Consigli pratici / errori da non ripetere
@@ -179,9 +179,9 @@ Il nostro giro è stato questo: Jeddah e il centro storico di Al-Balad, poi AlUl
 Itinerario e informazioni pratiche sono verificati e aggiornati a settembre 2026. L'Arabia Saudita è però il paese di questo archivio che **cambia più in fretta**: regole d'ingresso, costi del visto, accessi ai siti e norme di comportamento vanno riverificati sui canali ufficiali prima di partire.
 
 **Cosa manca ancora per chiudere la bozza:**
-- Anno e date esatte del viaggio (il mese è marzo).
+- Date esatte del viaggio (marzo 2023, in quattro: conferma di Rick del 29/12/2026).
 - Nomi degli alloggi effettivamente usati e prezzi pagati, soprattutto ad AlUla.
-- Se l'Asir è stato fatto davvero, e in quale stagione.
+- L'Asir non è stato fatto (Rick, 29/12/2026): i Giorni 9-11 sono diventati l'estensione facoltativa.
 - Se sono state aggiunte Umluj, il Rub' al-Khali o la costa orientale.
 - Aneddoti veri al posto delle bozze, soprattutto in apertura e chiusura.
 

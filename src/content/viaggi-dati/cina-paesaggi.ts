@@ -10,6 +10,7 @@ import type { TripMeta } from '@/lib/types'
 export const cinaPaesaggiMeta: TripMeta = {
   tripSlug: 'cina-paesaggi',
   paeseSlug: 'cina',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [4, 5, 9, 10],
   ritmo: 'Impegnativo: diciotto giorni tra parchi, quota e due giorni di trek, con tre voli interni a ricucire le distanze',
@@ -35,7 +36,7 @@ export const cinaPaesaggiMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in autonomia, con voli interni e ingressi ai parchi prenotati in anticipo',
+    conChiSonoPartito: 'con un altro gruppetto di amici, a maggio 2026, in autonomia, con voli interni e ingressi ai parchi prenotati in anticipo',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'I due giorni lungo la Gola del Salto della Tigre, Impression Lijiang sotto il ghiacciaio, la zattera sul fiume Li al mattino presto',
     cosaCambierei: undefined,

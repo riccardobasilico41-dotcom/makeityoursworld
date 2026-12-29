@@ -1,9 +1,9 @@
 # Malaysia and Singapore in Two Weeks: From Kuala Lumpur to the Strait, Eating All the Way
 
 **Stato bozza:** 🟡 in progress (itinerary and practical information complete and verified)
-**Periodo del viaggio:** August 2025
+**Periodo del viaggio:** second half of August 2025
 **Durata:** 14 days, 13 nights
-**Compagni di viaggio:** with friends, independent, using intercity buses, the ETS train and the border bus to Singapore
+**Compagni di viaggio:** five friends together, independent, using intercity buses, the ETS train and the border bus to Singapore
 **Categoria:** Asia · Malesia · Singapore · gastronomia · città coloniali · giungla
 
 ---

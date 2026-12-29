@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:**
 **Durata:** 7 días si se hace todo seguido; cada bloque está pensado para funcionar solo en 24-48 horas
-**Compagni di viaggio:** con amigos, por cuenta propia, usando los programas de escala de las aerolíneas del Golfo
+**Compagni di viaggio:** varias escalas en los últimos años, de camino a Asia, por cuenta propia, usando los programas de escala de las aerolíneas del Golfo
 **Categoria:** Medio Oriente · Emirati Arabi Uniti · Qatar · Arabia Saudita · stopover · architettura · deserto
 
 ---
@@ -120,7 +120,7 @@ Por la noche fuimos a la **Corniche**, que los jueves es el momento social de la
 - **Sharjah (media jornada desde Dubái):** el Museo de la Civilización Islámica y el centro histórico restaurado, en el emirato donde el alcohol está prohibido del todo. Nosotros fuimos: está en el día 2.
 - **El norte de Catar (+1 día desde Doha):** Al Zubarah, los pueblos abandonados y las placas de Serra en el desierto.
 - **AlUla (+2 días desde Yeda):** Hegra, la segunda ciudad nabatea después de Petra, accesible con un vuelo interno e incluida en los 4 días del visado de escala.
-- **Arabia Saudí completa (+12 días):** en la web hay un itinerario dedicado.
+- **Arabia Saudí completa (+8 días, 11 con el Asir):** en la web hay un itinerario dedicado.
 
 ## Dove abbiamo dormito
 - **Dubái:** con Dubai Connect el hotel viene asignado y no se elige. Fuera del programa, Deira y Bur Dubai por los precios bajos y el metro, Downtown para estar bajo el Burj Khalifa.

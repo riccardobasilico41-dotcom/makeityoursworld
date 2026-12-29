@@ -1,9 +1,9 @@
-# Arabia Saudí en 12 días: Yeda, Hegra, Riad y las montañas del Asir
+# Arabia Saudí en 8 días: Yeda, Hegra y Riad, con la extensión a las montañas del Asir
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** marzo
-**Durata:** 12 días, 11 noches
-**Compagni di viaggio:** con amigos, por nuestra cuenta, con vuelos internos, coche de alquiler y visado electrónico
+**Periodo del viaggio:** marzo de 2023
+**Durata:** 8 días; con los 3 días de extensión opcional en el Asir, 11 días en total
+**Compagni di viaggio:** éramos cuatro, por nuestra cuenta, con vuelos internos, coche de alquiler y visado electrónico
 **Categoria:** Medio Oriente · Arabia Saudita · archeologia · deserto · montagna
 
 ---
@@ -12,13 +12,13 @@
 Hasta 2019 este viaje no se podía hacer: el visado turístico no existía, y se entraba en Arabia Saudí por trabajo, por negocios o por la peregrinación. Luego, en pocos meses, todo cambió: el visado se solicita online en media hora, llega por correo electrónico, y uno se encuentra dentro de un país siete veces más grande que Italia que casi nadie ha visitado nunca. Lo que se encuentra no se parece a los vecinos del Golfo: hay una ciudad nabatea gemela de Petra con ciento once tumbas y nadie delante, un casco antiguo de piedra coralina que se sostiene en pie con andamios, una capital construida casi por completo después de los años setenta con, a su lado, su capital original de adobe, y al suroeste una región de montañas verdes y terrazas de cultivo que desmiente la idea misma de Arabia. Es también un país en transformación rapidísima y lleno de contradicciones, y hay que decirlo: quien viaja hoy lo ve en un momento preciso, que dentro de cinco años será ya otro.
 
 ## Scheda pratica
-- **Cuándo ir:** **de noviembre a marzo** para todo el país, con diciembre y febrero como mejores meses para AlUla y el desierto. En verano el interior supera los 45-50 grados y Yeda se vuelve insoportable por la humedad. **La excepción es el Asir:** esas montañas están por encima de los 2.000 metros y su buena estación es el verano, cuando los saudíes suben en masa a buscar el fresco. Quien quiera verlas también en invierno encontrará frío y niebla, y debe tenerlo en cuenta. *Nosotros fuimos en marzo, y de día ya hacía calor.*
+- **Cuándo ir:** **de noviembre a marzo** para todo el país, con diciembre y febrero como mejores meses para AlUla y el desierto. En verano el interior supera los 45-50 grados y Yeda se vuelve insoportable por la humedad. **La excepción es el Asir:** esas montañas están por encima de los 2.000 metros y su buena estación es el verano, cuando los saudíes suben en masa a buscar el fresco. Quien quiera verlas también en invierno encontrará frío y niebla, y debe tenerlo en cuenta. *Nosotros fuimos en marzo de 2023, y de día ya hacía calor.*
 - **Visado:** dos vías. El **visado turístico electrónico** en visa.visitsaudi.com, unos 535 riales (en torno a 130 €, seguro médico obligatorio incluido), válido **un año con entradas múltiples** y estancias de hasta 90 días. O, volando con Saudia o flynas, el **visado de escala gratuito**, válido 4 días: no basta para este itinerario, pero basta para Yeda más AlUla. *Nosotros entramos con el visado turístico.*
 - **Alcohol:** **no existe en el país**, en ninguna forma y en ningún hotel, e introducirlo es un delito grave. No hay zonas francas.
 - **La Meca y Medina:** **La Meca está vetada a los no musulmanes**, y los carteles de las autopistas indican los desvíos obligatorios, con controles. Medina tiene normas más abiertas, pero la zona de la mezquita del Profeta sigue vedada. No es una formalidad que se pueda eludir.
 - **Vestimenta:** modesta para todos. Desde 2019 las mujeres extranjeras **no tienen que llevar la abaya ni cubrirse la cabeza**, pero hacen falta brazos y piernas cubiertos y ropa que no sea ajustada. Para los hombres, nada de pantalón corto en público. Hay que evitar las muestras de afecto en público.
 - **Fotografías:** fotografiar a personas, y en particular a mujeres, sin un permiso explícito es un problema más serio que en otros lugares de la región. Hay que preguntar siempre, y aceptar el no.
-- **Distancias y transportes:** enormes. De Yeda a AlUla hay más de 700 km, de Riad a Yeda casi 950. **Los vuelos internos son lo normal**: Saudia y flynas conectan todo a precios bajos, y este itinerario prevé tres. El coche de alquiler hace falta en AlUla y en el Asir; las carreteras principales son excelentes y **la gasolina cuesta poquísimo**. En las ciudades Uber y Careem funcionan bien y cuestan poco.
+- **Distancias y transportes:** enormes. De Yeda a AlUla hay más de 700 km, de Riad a Yeda casi 950. **Los vuelos internos son lo normal**: Saudia y flynas conectan todo a precios bajos, y nuestra ruta tuvo dos, tres con la extensión al Asir. El coche de alquiler hace falta en AlUla y en el Asir; las carreteras principales son excelentes y **la gasolina cuesta poquísimo**. En las ciudades Uber y Careem funcionan bien y cuestan poco.
 - **Pagos:** el país se ha digitalizado deprisa, y en las ciudades las tarjetas y el pago sin contacto funcionan en todas partes, taxis incluidos. El efectivo hace falta en los zocos y en los pueblos.
 - **Conectividad:** excelente incluso en el desierto a lo largo de las rutas principales y, a diferencia de Emiratos y Catar, **las llamadas VoIP no están bloqueadas**: WhatsApp funciona con normalidad.
 - **Salud:** ninguna vacuna obligatoria para el turismo. El seguro incluido en el visado es básico: conviene añadir uno propio. El riesgo de verdad es el calor, con la deshidratación. El agua del grifo no es potable.
@@ -107,37 +107,37 @@ Conviene ir por la tarde y quedarse al atardecer, cuando la roca se vuelve roja,
 
 **En la práctica:** tour en 4x4 con conductor reservado desde Riad, normalmente de media jornada por la tarde · llevar agua, comida, linterna y una chaqueta, porque al atardecer refresca · las autoridades pueden cerrar el acceso después de las lluvias o en los meses más calurosos · ningún servicio en el lugar.
 
-### Día 9 — Vuelo a Abha
+## Ampliación opcional: las montañas del Asir
+Tres días más, opcionales, después de Riad. Yo no los hice: nuestra ruta, en marzo de 2023, terminó en Riad. Está escrita para quien quiera añadirlos, y desde julio de 2026 Viaggiare Sicuri, el servicio del Ministerio de Exteriores italiano, desaconseja viajar a la provincia de Asir, donde está Abha: antes de reservar hay que consultar la ficha actualizada.
+
+### Ampliación 1 — Vuelo a Abha
 Vuelo interno a Abha (AHB), aproximadamente una hora y media. Se sube por encima de los 2.000 metros y todo cambia: montañas verdes, nieblas, terrazas cultivadas. En el aeropuerto se recoge el coche de alquiler, imprescindible en el Asir porque pueblos y miradores están repartidos por carreteras de montaña sin transporte público útil. El clima hay que tomárselo en serio: después del desierto se llega a temperaturas frescas, y por la noche hace falta una sudadera.
 
-La tarde la pasamos en **Abha**, entre las casas pintadas y el mercado. El **qatt asiri**, los motivos geométricos de colores pintados por las mujeres en el interior de las casas, es patrimonio inmaterial de la UNESCO y no tiene nada en común con la austeridad del Néyed.
+La tarde es para **Abha**, entre las casas pintadas y el mercado. El **qatt asiri**, los motivos geométricos de colores pintados por las mujeres en el interior de las casas, es patrimonio inmaterial de la UNESCO y no tiene nada en común con la austeridad del Néyed.
 
 *Si el viaje es invernal, aquí se encuentran frío y niebla: es la única región del país con el calendario invertido, y su buena estación es el verano.*
 
 **En la práctica:** vuelos Saudia y flynas desde Riad y Yeda · coche de alquiler que conviene reservar antes, sobre todo en verano, cuando el Asir se llena de turismo nacional · conducir con prudencia en la niebla por las curvas · hoteles de ciudad a precios contenidos, pocas opciones en los pueblos.
 
-### Día 10 — Rijal Almaa
+### Ampliación 2 — Rijal Almaa
 Una jornada en el pueblo más conocido del Asir, **Rijal Almaa**: construido en piedra y cuarzo de varias plantas, con las fachadas que brillan al sol y las ventanas blancas que destacan sobre el gris. Es candidato a patrimonio de la UNESCO y alberga un museo en las casas restauradas. Se baja desde Abha por una carretera de curvas hacia la Tihama, la llanura costera, y conviene llegar por la mañana, cuando la luz sobre la piedra es mejor y hace menos calor que en el fondo del valle.
 
-Por la tarde hicimos la ruta en coche por los pueblos de montaña, entre terrazas y niebla, hasta **Habala**, el pueblo del escarpe al que antaño solo se llegaba con escaleras de cuerda. Hoy se llega con un teleférico que baja por la pared, y el mirador de arriba es el mejor lugar para entender lo empinada que es esta montaña. *El teleférico tiene horarios reducidos y puede pararse con el viento: conviene preguntar en el hotel antes de salir.*
+Por la tarde se hace la ruta en coche por los pueblos de montaña, entre terrazas y niebla, hasta **Habala**, el pueblo del escarpe al que antaño solo se llegaba con escaleras de cuerda. Hoy se llega con un teleférico que baja por la pared, y el mirador de arriba es el mejor lugar para entender lo empinada que es esta montaña. *El teleférico tiene horarios reducidos y puede pararse con el viento: conviene preguntar en el hotel antes de salir.*
 
 **En la práctica:** Abha-Rijal Almaa una hora aproximadamente de carretera de montaña · museo del pueblo con entrada de unas pocas decenas de riales, horarios a comprobar allí · teleférico de Habala de pago, con horarios variables · vestirse por capas: entre el fondo del valle y las crestas la temperatura cambia mucho.
 
-### Día 11 — Las montañas
+### Ampliación 3 — Las montañas, y el regreso
 La jornada lenta: el **teleférico del Asir**, los senderos del **Jebel Sawda** (el punto más alto del país) y el **mercado de ganado y de flores**, que aquí sigue siendo el acontecimiento social de la semana. Los vendedores llevan guirnaldas de flores en la cabeza, una costumbre que en el resto de la península no existe. El mercado se celebra un día fijo de la semana, distinto en cada pueblo, y conviene preguntarlo en el hotel; se va temprano por la mañana, cuando llegan los ganaderos.
 
 La miel del Asir es la más apreciada de Arabia y se vende a precios importantes; luego está el **areeka**, el pan con miel y mantequilla clarificada. En el Jebel Sawda, a unos 3.000 metros, hay enebros, niebla y babuinos que se acercan a los coches: no hay que darles de comer.
 
 *Mejor no acercarse a la zona de frontera con Yemen, desaconsejada por los avisos oficiales.*
 
-**En la práctica:** Jebel Sawda a entre media hora y una hora de Abha en coche · teleféricos de pago, con horarios que cambian según la temporada · para la miel, comprar a productores o en tiendas especializadas y pedir probarla · consultar los avisos oficiales de viaje antes de conducir hacia el sur.
-
-### Día 12 — Regreso
 Vuelo desde Abha con escala en Yeda o Riad, y regreso. El aeropuerto de Abha es pequeño y está cerca de la ciudad, pero casi todos los vuelos internacionales pasan por los dos grandes aeropuertos, así que conviene reservar el tramo interno en el mismo billete que el vuelo a Europa, para no arriesgar la conexión. Si el vuelo es por la tarde, la mañana basta para una última vuelta por el mercado de Abha o un café árabe con vistas a las montañas.
 
 Antes de salir se devuelve el coche de alquiler con el depósito lleno, que aquí cuesta poquísimo, y se deja margen para la carretera al aeropuerto, que con niebla puede ser lenta. Quien tiene el visado turístico anual puede volver varias veces durante el año, y es un buen motivo para dejar la costa del mar Rojo o el desierto para un segundo viaje.
 
-**En la práctica:** dejar al menos 3 horas entre el vuelo interno y el internacional si los billetes son separados · devolución del coche en el aeropuerto · la miel del Asir viaja bien en el equipaje facturado, no en el de mano · visado turístico válido un año con entradas múltiples.
+**En la práctica:** Jebel Sawda a entre media hora y una hora de Abha en coche · teleféricos de pago, con horarios que cambian según la temporada · para la miel, comprar a productores o en tiendas especializadas y pedir probarla · consultar los avisos oficiales de viaje antes de conducir hacia el sur · dejar al menos 3 horas entre el vuelo interno y el internacional si los billetes son separados · devolución del coche en el aeropuerto · la miel del Asir viaja bien en el equipaje facturado, no en el de mano · visado turístico válido un año con entradas múltiples.
 
 ## Qué ver / qué hacer
 - **Reservar Hegra con semanas de antelación.** Solo se entra con visita guiada y aforo limitado.
@@ -147,7 +147,7 @@ Antes de salir se devuelve el coche de alquiler con el depósito lleno, que aqu�
 - **El Edge of the World con un 4x4 y un guía**, nunca por cuenta propia.
 - **El oasis de AlUla**, tras dos días de arenisca.
 - **La Corniche de Yeda el jueves por la noche**, lo más social del viaje.
-- **El Asir**, la parte que nadie espera y que casi ningún itinerario incluye.
+- **El Asir**, la parte que nadie espera y que casi ningún itinerario incluye: es la extensión opcional, y yo no la hice.
 
 ## Extensiones posibles
 - **Umluj y el Mar Rojo (+2 días entre Yeda y AlUla):** un centenar de islas de arena blanca y arrecifes entre los menos dañados del planeta, porque hasta 2019 ningún turista podía llegar. Ninguna infraestructura y pocos operadores. La ventana se está cerrando deprisa, porque en esa costa están surgiendo megaproyectos turísticos.
@@ -159,13 +159,13 @@ Antes de salir se devuelve el coche de alquiler con el depósito lleno, que aqu�
 - **Yeda:** cerca de Al-Balad para estar en la parte histórica, o en la Corniche por el mar. La ciudad es dispersa, y la ubicación cuenta.
 - **AlUla:** **reservar con mucha antelación**. Los alojamientos son pocos para la demanda y los precios altos, sobre todo entre diciembre y febrero, cuando hay festivales. Van de los resorts en el desierto a los alojamientos sencillos de la ciudad nueva.
 - **Riad:** el centro moderno en torno a Olaya o King Fahd Road, por el transporte y los restaurantes. Sin Uber no se hace nada: la ciudad se extiende decenas de kilómetros.
-- **Abha:** oferta urbana normal y precios contenidos; en los pueblos de montaña empiezan a aparecer pequeños alojamientos, pero la oferta sigue siendo limitada.
+- **Abha** (extensión, no la hice): oferta urbana normal y precios contenidos; en los pueblos de montaña empiezan a aparecer pequeños alojamientos, pero la oferta sigue siendo limitada.
 
 ## Dove abbiamo mangiato
 - **Yeda:** es la ciudad donde mejor se come en el país, porque siglos de peregrinación han traído aquí cocinas de todo el mundo musulmán. Kabsa, mandi yemení cocinado en horno enterrado, foul en el desayuno, pescado del Mar Rojo en la Corniche.
 - **AlUla:** oferta limitada y cara. Hay que buscar los dátiles del oasis, comprados a los productores.
 - **Riad:** la cocina del Néyed es más seca: kabsa, jareesh (trigo partido cocido largo rato), mutabbaq. Los barrios viejos tienen restaurantes populares excelentes por poquísimo; los nuevos, una escena de cafés que estalló después de 2019.
-- **Asir:** más cereales y verduras que en el resto del país, por la agricultura de montaña. Areeka y la miel del Asir.
+- **Asir** (extensión, no la hice): más cereales y verduras que en el resto del país, por la agricultura de montaña. Areeka y la miel del Asir.
 - **En todas partes:** café árabe claro y especiado con cardamomo, servido con dátiles. Es un ritual de hospitalidad más que una consumición, y rechazarlo no se hace.
 
 ## Consejos prácticos / errores que no repetir

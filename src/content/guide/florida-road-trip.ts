@@ -20,7 +20,7 @@ export const guidaFlorida: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Ho girato la Florida con amici a settembre 2024, subito dopo New York, in dieci giorni e quasi 1.800 km, con un\'auto Sixt presa il secondo giorno e riconsegnata a Miami. Il giro è un anello: giù fino a Key West, su attraverso le Everglades fino a Naples, la costa del Golfo, Orlando, lo Space Center e di nuovo Miami Beach.',
+    'Ho girato la Florida in un viaggio di gruppo organizzato da WeRoad a settembre 2024, subito dopo New York, in dieci giorni e quasi 1.800 km, con un\'auto Sixt presa il secondo giorno e riconsegnata a Miami. Il giro è un anello: giù fino a Key West, su attraverso le Everglades fino a Naples, la costa del Golfo, Orlando, lo Space Center e di nuovo Miami Beach.',
     'Qui ci sono le tratte con i chilometri, gli indirizzi, gli orari e i biglietti dei posti, i pedaggi spiegati bene e i numeri da avere in tasca. Alcune cifre del racconto sul sito sono cambiate: qui trovi quelle aggiornate.',
     'Ho ricontrollato tutto a novembre 2026. Dal 2026 i parchi nazionali fanno pagare 100 $ in più ai visitatori stranieri: è la novità che pesa di più sul budget.',
   ],

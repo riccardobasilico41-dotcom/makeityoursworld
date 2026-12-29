@@ -26,7 +26,7 @@ export const guidaDolomitiRoadtrip: Guida = {
   autore: 'Rick',
   verificatoAl: 'November 2026',
   intro: [
-    'I travelled around the Dolomites with friends, by car and on our own. It is not an itinerary with fixed days: these are eleven different zones, close as the crow flies but separated by mountain passes, and everyone combines them according to the days they have. That is why in this guide each numbered card is a zone, not a calendar day.',
+    'I travelled around the Dolomites in summer 2026, as a couple, by car and on our own. It is not an itinerary with fixed days: these are eleven different zones, close as the crow flies but separated by mountain passes, and everyone combines them according to the days they have. That is why in this guide each numbered card is a zone, not a calendar day.',
     'If you want a starting point, the «Before you go» section has the article\'s three plans, of 5, 7 and 10 days. The map follows the 10-day one. The eleventh zone is the Pale di San Martino, which I love: they can be added to any plan, and we stayed in Pozza di Fassa, about forty minutes from the Rolle Pass.',
     'Compared with the site, here you will find the access rules updated to 2026 (Tre Cime, Braies, Alpe di Siusi, Seceda), lift prices taken from the operators\' websites, the kilometres between zones, hospitals and mountain numbers. Tolls and visitor caps change every season: before you leave, check again on the official sites listed at the end.',
   ],

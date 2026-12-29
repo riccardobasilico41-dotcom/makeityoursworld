@@ -37,7 +37,7 @@ export const seoPaesi: Record<string, SeoPagina> = {
   bulgaria: {
     seoTitle: "Skiing in Bulgaria: Bansko, Rila Monastery, costs",
     seoDescription:
-      "Five or six days between Bansko's slopes and Rila Monastery. Travel tips, entry requirements, trip cost and how to get there.",
+      "Five days between Bansko's slopes and Rila Monastery. Travel tips, entry requirements, trip cost and how to get there.",
     socialTitle: "Is skiing in Bulgaria worth it? Bansko, prices and Rila Monastery",
   },
   california: {

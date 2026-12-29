@@ -22,7 +22,7 @@ export const guidaFlorida: Guida = {
   autore: 'Rick',
   verificatoAl: 'November 2026',
   intro: [
-    'I toured Florida with friends in September 2024, right after New York, in ten days and almost 1,800 km, with a Sixt car picked up on the second day and returned in Miami. The route is a loop: down to Key West, up through the Everglades to Naples, the Gulf Coast, Orlando, the Space Center and back to Miami Beach.',
+    'I toured Florida on a group trip organised by WeRoad in September 2024, right after New York, in ten days and almost 1,800 km, with a Sixt car picked up on the second day and returned in Miami. The route is a loop: down to Key West, up through the Everglades to Naples, the Gulf Coast, Orlando, the Space Center and back to Miami Beach.',
     'Here you will find the legs with kilometres, the addresses, opening hours and tickets of the places, tolls explained properly and the numbers to keep in your pocket. Some figures in the story on the website have changed: here you will find the updated ones.',
     'I rechecked everything in November 2026. Since 2026 national parks charge foreign visitors $100 more: it is the change that weighs most on the budget.',
   ],

@@ -94,7 +94,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
   'bulgaria-bansko-rila': {
     seoTitle: "¿Merece la pena esquiar en Bansko? 5 días con Rila",
     seoDescription:
-      "Cinco o seis días en la nieve de Bansko, pistas honestas y precios bajos, con el Monasterio de Rila como golpe de efecto. Costes, forfait y 5 consejos.",
+      "Cinco días en la nieve de Bansko, pistas honestas y precios bajos, con el Monasterio de Rila como golpe de efecto. Costes, forfait y 5 consejos.",
     socialTitle: "¿Merece la pena esquiar en Bulgaria? Bansko, los precios reales y el Monasterio de Rila",
     editorialHook:
       "No esperaba grandes cosas del esquí en Bulgaria, y es lo que encontré. El motivo para ir es otro.",
@@ -201,10 +201,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'secret',
   },
   'arabia-saudita-itinerario': {
-    seoTitle: "Arabia Saudí en 12 días: Hegra, AlUla y 10 errores",
+    seoTitle: "Arabia Saudí en 8 días: Hegra, AlUla y 10 errores",
     seoDescription:
-      "Doce días entre Yeda, Hegra, Riad y las montañas del Asir, con visado online, vuelos internos y coche. Qué reservar primero y 10 errores a evitar.",
-    socialTitle: "Arabia Saudí en 12 días: por qué Hegra se reserva antes que los vuelos (y otros 9 errores)",
+      "Ocho días entre Yeda, Hegra y Riad, más la ampliación a las montañas del Asir, con visado online, vuelos internos y coche. Qué reservar primero y 10 errores a evitar.",
+    socialTitle: "Arabia Saudí en 8 días: por qué Hegra se reserva antes que los vuelos (y otros 9 errores)",
     editorialHook:
       "Hegra tiene cupo: hay que reservarla antes que los vuelos, porque todo el itinerario gira en torno a esa fecha.",
     editorialHookType: 'before-you-go',

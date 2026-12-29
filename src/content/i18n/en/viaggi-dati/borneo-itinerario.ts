@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const borneoItinerarioMeta: TripMeta = {
   tripSlug: 'borneo-itinerario',
   paeseSlug: 'borneo',
+  compagnia: 'coppia',
   ritmo: "Demanding: a summit above 4,000 meters, long transfers on slow roads and wake-ups before dawn almost every day",
   trasporti: "Flight from Kuala Lumpur, road transfers with organized packages, boats on the river and to the islands",
   stile: ['wildlife', 'trekking', 'diving'],
@@ -27,7 +28,7 @@ export const borneoItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: "independently, with lodges, permits and transfers booked months ahead",
+    conChiSonoPartito: 'as a couple, in 2022, independently, with lodges, permits and transfers booked months ahead',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: "Dawn at the summit of Kinabalu, the dawn outing on the Kinabatangan, the wall at Sipadan",
     cosaCambierei: undefined,

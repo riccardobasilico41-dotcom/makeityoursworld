@@ -200,7 +200,7 @@ export const guidaGiappone: Guida = {
       titolo: 'Mount Fuji and the Chureito Pagoda',
       paginaSito: '/destinazioni/giappone/monte-fuji-chureito',
       racconto:
-        "I left Shinjuku early on the Fuji Excursion and got off at Shimoyoshida for the pagoda. The 398 steps up to the viewpoint are worth the early alarm: the red pagoda in front, Fuji behind and the cherry trees still in full bloom, a week after Tokyo. My memory of it: Fuji was clear and the cherry trees were still in flower. Then the loop around Lake Kawaguchiko, the Tenjo ropeway and a soak in the onsen of Hotel Mifujien with the mountain in front of me. Back to Tokyo in the evening.",
+        "That day the group split up: some stayed in Tokyo, and I went to Fuji. I left Shinjuku early on the Fuji Excursion and got off at Shimoyoshida for the pagoda. The 398 steps up to the viewpoint are worth the early alarm: the red pagoda in front, Fuji behind and the cherry trees still in full bloom, a week after Tokyo. My memory of it: Fuji was clear and the cherry trees were still in flower. Then the loop around Lake Kawaguchiko, the Tenjo ropeway and a soak in the onsen of Hotel Mifujien with the mountain in front of me. Back to Tokyo in the evening.",
       tratte: [
         { da: 'Shinjuku', a: 'Kawaguchiko (stop at Shimoyoshida for Chureito)', km: 104, minuti: 113, mezzo: 'Fuji Excursion, all seats reserved', nelMioViaggio: 'about 2 hours' },
         { da: 'Kawaguchiko', a: 'Shinjuku', km: 104, minuti: 113, mezzo: 'Fuji Excursion' },

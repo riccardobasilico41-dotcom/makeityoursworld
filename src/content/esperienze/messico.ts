@@ -15,7 +15,7 @@ export const esperienzeMessico: Esperienza[] = [
     durata: '8 ore (giornata intera)',
     periodo: 'stagionale: le date cambiano di anno in anno, conviene chiederle all\'operatore',
     costo: 'caro; la cifra esatta non me la sono segnata',
-    comePrenotare: 'nel mio viaggio l\'ha organizzata la DMC locale; chi va da solo può rivolgersi agli operatori dell\'isola',
+    comePrenotare: 'ci si rivolge agli operatori dell\'isola',
     cosaPortare: 'costume, crema solare biodegradabile (obbligatoria in molte aree marine protette), maschera propria se si preferisce non usare quella a noleggio',
     perChiEAdatta: 'chiunque sappia stare in acqua con maschera e boccaglio; nessuna esperienza di immersione richiesta',
     miaEsperienza:
@@ -151,8 +151,8 @@ export const esperienzeMessico: Esperienza[] = [
     percheFarla: 'L\'acqua cambia colore secondo la profondità: è uno degli scorci più belli dello Yucatán.',
     durata: 'nel mio caso 2 ore di barca + 1 ora di kayak',
     periodo: 'tutto l\'anno',
-    costo: 'non me lo sono segnato, perché era nel pacchetto della DMC',
-    comePrenotare: 'nel mio viaggio l\'ha prenotato la DMC locale; in autonomia ci si rivolge agli operatori della laguna',
+    costo: 'non me lo sono segnato',
+    comePrenotare: 'ci si rivolge agli operatori della laguna',
     cosaPortare: 'costume, crema solare biodegradabile, cambio asciutto',
     perChiEAdatta: 'chiunque, attività tranquilla',
     miaEsperienza:

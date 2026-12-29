@@ -8,6 +8,7 @@ import type { TripMeta } from '@/lib/types'
 export const borneoItinerarioMeta: TripMeta = {
   tripSlug: 'borneo-itinerario',
   paeseSlug: 'borneo',
+  compagnia: 'coppia',
   provenienza: 'journey',
   mesiConsigliati: [4, 5, 6, 7, 8, 9],
   ritmo: 'Impegnativo: una vetta oltre i 4.000 metri, trasferimenti lunghi su strade lente e sveglie prima dell\'alba quasi ogni giorno',
@@ -34,7 +35,7 @@ export const borneoItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in autonomia, con lodge, permessi e trasferimenti prenotati con mesi di anticipo',
+    conChiSonoPartito: 'in coppia, nel 2022, in autonomia, con lodge, permessi e trasferimenti prenotati con mesi di anticipo',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'L\'alba in vetta al Kinabalu, l\'uscita all\'alba sul Kinabatangan, la parete di Sipadan',
     cosaCambierei: undefined,

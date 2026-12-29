@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const tromsoMeta: TripMeta = {
   tripSlug: 'tromso',
   paeseSlug: 'norvegia',
+  compagnia: 'gruppo',
   ritmo: 'Medium: one organized excursion (half day or evening) a day, alternating with free time in the city',
   trasporti: 'Direct flight or with a connection to Tromsø, then on foot in the city and organized minibuses/coaches for excursions',
   stile: ['natura', 'avventura', 'inverno estremo'],
@@ -19,7 +20,7 @@ export const tromsoMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: undefined,
+    conChiSonoPartito: 'with four friends, in late January 2026, after Abisko',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: "I wouldn't do the dog sledding again: it was nice, but it felt a bit so-so to me. That counts for little, because I'm sensitive about animals.",

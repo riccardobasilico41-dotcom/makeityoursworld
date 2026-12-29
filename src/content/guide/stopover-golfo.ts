@@ -20,7 +20,7 @@ export const guidaStopoverGolfo: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Questo giro l\'ho fatto con amici, in autonomia, usando gli scali delle compagnie del Golfo. Non è un itinerario classico: sono quattro blocchi indipendenti, ognuno buono come stopover di 24 o 48 ore, che messi in fila fanno una settimana tra novembre e marzo, l\'unica stagione in cui si sta all\'aperto.',
+    'Questi posti li ho visti in tanti stopover negli ultimi anni, andando in Asia, in autonomia, usando gli scali delle compagnie del Golfo. Non è un itinerario classico: sono quattro blocchi indipendenti, ognuno buono come stopover di 24 o 48 ore, che messi in fila fanno una settimana tra novembre e marzo, l\'unica stagione in cui si sta all\'aperto.',
     'Qui trovi, per ogni giorno, la strada dall\'aeroporto, i posti con indirizzo e coordinate, e poi le regole che contano davvero in questi tre paesi: chi dà l\'hotel e a quali condizioni, i visti, l\'alcol, i farmaci, i numeri di emergenza, ambasciate e consolati, gli ospedali.',
     'Le condizioni dei programmi stopover cambiano spesso: quelle che riporto sono le ultime che ho verificato sui siti delle compagnie. Prima di prenotare ricontrollale lì.',
   ],

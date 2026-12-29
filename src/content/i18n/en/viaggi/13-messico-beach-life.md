@@ -1,9 +1,9 @@
 # Mexico Beach Life: From the Cenotes of the Yucatán to the Whale Shark of Holbox
 
 **Stato bozza:** 🟡 in progress (complete day-by-day itinerary from the personal diary, enriched with practical info from the official Travel Diary/Vade Mecum)
-**Periodo del viaggio:**
+**Periodo del viaggio:** New Year 2024-25 (late December 2024 to early January 2025)
 **Durata:** 13 days, 12 nights (Day 0 is an extra pre-tour night in Cancún)
-**Compagni di viaggio:** with friends, as a group, on a minibus with a driver and support from a local DMC; on another trip I did the Yucatán again by rental car with friends
+**Compagni di viaggio:** with a good-sized group of friends, on a minibus with a driver; on my earlier trips to Mexico we had our own rental car
 **Categoria:** Nord America · Messico · Yucatán · Riviera Maya · mare · cenote
 
 ---

@@ -6,7 +6,7 @@ export const bulgaria: Paese = {
   continente: 'Europa',
   titolo: 'Bulgaria on the snow: skiing in Bansko and Rila Monastery',
   descrizione:
-    "Five or six days on the honest, inexpensive slopes of Bansko, with the final twist of Rila Monastery, the largest and most important Orthodox monastery in Bulgaria. An exotic ski interlude, away from the usual Alpine circuit.",
+    "Five days on the honest, inexpensive slopes of Bansko, with the final twist of Rila Monastery, the largest and most important Orthodox monastery in Bulgaria. An exotic ski interlude, away from the usual Alpine circuit.",
   periodoMigliore: 'ski season, December-April',
   durataConsigliata: '5-6 days',
   budgetIndicativo: "adult day pass in Bansko €45 (2026/27), dinner in a mehana €15-20 per person: among the cheapest ski destinations in Europe",

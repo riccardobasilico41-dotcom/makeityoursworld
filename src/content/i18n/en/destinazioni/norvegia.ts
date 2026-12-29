@@ -1588,7 +1588,7 @@ export const destinazioniNorvegia: Destinazione[] = [
       "Trying to do everything: between aurora, huskies, Sami and whale watching the bill climbs fast. Better to pick 2-3 activities and enjoy them properly",
     ],
     miaEsperienza:
-      "Of this trip I'm left with flashes more than a detailed diary: the biting cold as soon as we got off the plane, the darkness of the polar night, and the aurora seen moving across the sky for the first time during the minibus aurora chase. The activities we did, though, I remember well, and below you'll find everything you need to organize them the same way, or better.",
+      "Of this trip I'm left with flashes more than a detailed diary: the biting cold as soon as we got off the plane, the darkness of the polar night, and the aurora seen moving across the sky once again, after Abisko, during the minibus aurora chase. The activities we did, though, I remember well, and below you'll find everything you need to organize them the same way, or better.",
     luoghi: [
       {
         nome: "Arctic Cathedral (Ishavskatedralen)",
@@ -1659,7 +1659,7 @@ export const destinazioniNorvegia: Destinazione[] = [
         quando: "Late September to late March, a night with few clouds.",
         tempo: "an evening",
         costo: "about 1,200-2,200 NOK, €110-210 per person (December 2026 exchange rate)",
-        consiglio: "It was the first time I saw the aurora move across the sky."
+        consiglio: "I had already seen the aurora in Abisko, but watching it move across the sky again was the strongest memory."
       },
       {
         nome: "Huskies and Sami reindeer",

@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const cinaPaesaggiMeta: TripMeta = {
   tripSlug: 'cina-paesaggi',
   paeseSlug: 'cina',
+  compagnia: 'gruppo',
   ritmo: "Demanding: eighteen days of parks, altitude and two days of trekking, with three domestic flights stitching the distances together",
   trasporti: "High-speed rail in Hunan, three domestic flights (Zhangjiajie-Chengdu, Chengdu-Lijiang, Lijiang-Guilin), driver or bus for the parks, two days on foot along Tiger Leaping Gorge",
   stile: ['paesaggi', 'trekking', 'montagna'],
@@ -26,7 +27,7 @@ export const cinaPaesaggiMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: "independent, with domestic flights and park admissions booked in advance",
+    conChiSonoPartito: 'with another small group of friends, in May 2026, independent, with domestic flights and park admissions booked in advance',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: "The two days along Tiger Leaping Gorge, Impression Lijiang under the glacier, the raft on the Li River early in the morning",
     cosaCambierei: undefined,

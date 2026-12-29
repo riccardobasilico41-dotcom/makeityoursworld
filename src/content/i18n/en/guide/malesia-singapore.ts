@@ -4,7 +4,7 @@ import type { Guida } from '@/content/guide/types'
  * English translation of src/content/guide/malesia-singapore.ts.
  *
  * PDF guide «Malaysia and Singapore». The story comes from src/content/viaggi/19-malesia-singapore.md
- * (14 days, 13 nights, with friends, independently). The diary is still a draft: the only memory
+ * (14 days, 13 nights, five friends together, independently). The diary is still a draft: the only memory
  * confirmed by Rick is Taman Negara (10 Nov 2026); in December 2026 Rick also confirmed the
  * Cameron Highlands. The first person therefore stays at Taman Negara, in the Cameron Highlands (only for
  * what the md and the experience/destination page tell) and in the verdict on durian; the rest
@@ -32,7 +32,7 @@ export const guidaMalesiaSingapore: Guida = {
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
-    "I did this trip with friends, independently: long-distance buses, the river boat into Taman Negara and the bus that crosses the border all the way to Singapore. Fourteen days and thirteen nights along the west coast, from the capital to the strait, in August 2025; we also added the Perhentian Islands, on the east coast, and you will find a separate section on them. I have been to Singapore many times.",
+    "I did this trip in the second half of August 2025, five friends together, independently: long-distance buses, the river boat into Taman Negara and the bus that crosses the border all the way to Singapore. Fourteen days and thirteen nights along the west coast, from the capital to the strait; we also added the Perhentian Islands, on the east coast, and you will find a separate section on them. I have been to Singapore many times.",
     "The story is on the website. Here you have the legs with kilometres and times, the addresses, opening hours and tickets of the places, the coordinates to open on your phone, the two arrival cards to fill in online (MDAC for Malaysia, SG Arrival Card for Singapore), the accommodation taxes, the rules that cost you dearly in Singapore, the hospitals along the route and the two embassies.",
     "I rechecked prices, opening hours and rules in December 2026 against the official sources, listed at the end. Two things to know: the KLIA Ekspres goes from 55 to 65 ringgit on 1 January 2027, and in Singapore, from 27 November to 3 January, the Supertree Grove is reserved in the evening for those with a Christmas market ticket. The names of the places we stayed and the prices we paid are not in the diary: where the information is missing, I tell you where to look.",
   ],

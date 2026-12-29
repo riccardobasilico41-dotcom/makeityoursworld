@@ -1,9 +1,9 @@
 # Malasia y Singapur en dos semanas: de Kuala Lumpur al estrecho, comiendo
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** agosto de 2025
+**Periodo del viaggio:** segunda mitad de agosto de 2025
 **Durata:** 14 días, 13 noches
-**Compagni di viaggio:** con amigos, por nuestra cuenta, con autobuses interurbanos, el tren ETS y el autobús de frontera a Singapur
+**Compagni di viaggio:** éramos cinco amigos, por nuestra cuenta, con autobuses interurbanos, el tren ETS y el autobús de frontera a Singapur
 **Categoria:** Asia · Malesia · Singapore · gastronomia · città coloniali · giungla
 
 ---

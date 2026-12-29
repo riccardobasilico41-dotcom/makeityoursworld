@@ -1,15 +1,15 @@
 # Tromsø: la capital ártica, entre aurora, huskies y cultura sami
 
 **Stato bozza:** 🟡 en elaboración
-**Periodo del viaggio:** enero de 2026
+**Periodo del viaggio:** finales de enero de 2026, después de Abisko
 **Durata:** 5 días
-**Compagni di viaggio:** con amigos
+**Compagni di viaggio:** con cuatro amigos
 **Categoria:** Europa · Norvegia · Tromsø · aurora boreale · inverno
 
 ---
 
 ## Apertura personale
-De este viaje me quedaron sobre todo flashes más que un diario minuto a minuto: el frío punzante nada más bajar del avión, la oscuridad de la noche polar interrumpida por las luces de la ciudad, y la sensación (esa sí nítida) de haber visto la aurora moverse en el cielo por primera vez. Las actividades que hicimos, en cambio, las recuerdo bien, y aquí abajo está todo lo necesario para organizarlas: precios, cómo funcionan, cuándo reservarlas.
+De este viaje me quedaron sobre todo flashes más que un diario minuto a minuto: el frío punzante nada más bajar del avión, la oscuridad de la noche polar interrumpida por las luces de la ciudad, y la sensación (esa sí nítida) de haber visto otra vez la aurora moverse en el cielo, pocas semanas después de Abisko. Las actividades que hicimos, en cambio, las recuerdo bien, y aquí abajo está todo lo necesario para organizarlas: precios, cómo funcionan, cuándo reservarlas.
 
 ## Scheda pratica
 - **Cuándo ir:** temporada de la aurora, de finales de septiembre a finales de marzo. Es pleno invierno ártico, con la noche polar en los meses centrales (diciembre-enero) y, por tanto, oscuridad durante gran parte del día.
@@ -92,7 +92,7 @@ La cocina local gira mucho en torno al cangrejo real (kongekrabbe) y al bacalao 
 | Avistamiento de ballenas (opcional) | 130-260 € |
 
 ## Chiusura personale
-Lo que más me quedó es la oscuridad de la noche polar interrumpida por las luces de la ciudad, y la aurora vista moverse por el cielo por primera vez. Salimos a buscarla dos veces: la primera justo a las afueras de la ciudad, la segunda casi hasta Suecia.
+Lo que más me quedó es la oscuridad de la noche polar interrumpida por las luces de la ciudad, y la aurora vista moverse por el cielo una vez más, después de Abisko. Salimos a buscarla dos veces: la primera justo a las afueras de la ciudad, la segunda casi hasta Suecia.
 
 El trineo con perros estuvo bien, pero no lo repetiría: me pareció un poco así así. Eso sí, yo con los animales soy sensible, así que cuenta relativamente: sigue siendo una experiencia muy bonita.
 

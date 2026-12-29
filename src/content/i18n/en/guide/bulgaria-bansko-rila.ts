@@ -20,11 +20,11 @@ export const guidaBulgariaBanskoRila: Guida = {
   tripSlug: "bulgaria-bansko-rila",
   paese: "Bulgaria",
   titolo: "Bulgaria on the snow",
-  sottotitolo: "Six days between the slopes of Bansko and Rila Monastery, by car from Sofia. 2026/27 ski passes, winter roads, prices in euros and useful numbers.",
+  sottotitolo: "Five days between the slopes of Bansko and Rila Monastery, by car from Sofia. 2026/27 ski passes, winter roads, prices in euros and useful numbers.",
   autore: "Rick",
   verificatoAl: "December 2026",
   intro: [
-    "I went to Bansko in March 2025. I didn't expect great things from skiing in Bulgaria, and so it was: nice, well-groomed slopes, nothing over the top compared with the Alps. You go for the slightly exotic experience of skiing off the usual circuit, spending little. The surprise ending was Rila Monastery, on the way back to Sofia.",
+    "I went to Bansko in March 2025, the three of us, for five days: it was a stag party. I didn't expect great things from skiing in Bulgaria, and so it was: nice, well-groomed slopes, nothing over the top compared with the Alps. You go for the slightly exotic experience of skiing off the usual circuit, spending little. The surprise ending was Rila Monastery, on the way back to Sofia.",
     "In this guide you will find the legs with kilometres and times, the ski pass and the dates of the 2026/27 season, the rules for driving in winter, the vignette, the Rila museums, the embassy and hospitals, and a Bulgarian phrasebook with the Cyrillic alphabet.",
     "Since 1 January 2026 Bulgaria has used the euro. Until the end of 2026 prices are displayed in euros and in leva; the lev figures in older accounts are divided by 1.95583. I rechecked the data in December 2026: the ski pass has gone up since my trip.",
   ],
@@ -38,11 +38,11 @@ export const guidaBulgariaBanskoRila: Guida = {
     "Budget in euros, ski packing list, Bulgarian phrasebook and numbers",
   ],
   tappe: [
-    { nome: "Sofia", gps: [42.6959, 23.3328], giorno: "Day 1 · Day 6", etichetta: "destra" },
+    { nome: "Sofia", gps: [42.6959, 23.3328], giorno: "Day 1 · Day 5", etichetta: "destra" },
     { nome: "Bansko", gps: [41.83933, 23.48871], giorno: "Days 1-4", etichetta: "destra" },
     { nome: "Todorka", gps: [41.75274, 23.43179], giorno: "Days 2-4", etichetta: "sinistra" },
     { nome: "Rila Monastery", gps: [42.13331, 23.34012], giorno: "Day 5", etichetta: "sinistra" },
-    { nome: "Boyana", gps: [42.6447, 23.2665], giorno: "Day 6", etichetta: "sinistra" },
+    { nome: "Boyana", gps: [42.6447, 23.2665], giorno: "Day 5", etichetta: "sinistra" },
   ],
   giorni: [
     {
@@ -90,46 +90,32 @@ export const guidaBulgariaBanskoRila: Guida = {
     },
     {
       numero: 5,
-      titolo: "Rila Monastery",
+      titolo: "Rila Monastery, Sofia and home",
       paginaSito: "/destinazioni/bulgaria/monastero-rila",
       racconto:
-        "The day was for Rila Monastery, the largest in Bulgaria and a UNESCO World Heritage Site: a detour on the way back towards Sofia. Inside the stone walls is the Church of the Nativity, with five domes, covered in vividly coloured frescoes. After the days on the snow it was the twist of the trip, and probably the strongest memory.",
+        "The day was for Rila Monastery, the largest in Bulgaria and a UNESCO World Heritage Site: a detour on the way back towards Sofia. Inside the stone walls is the Church of the Nativity, with five domes, covered in vividly coloured frescoes. After the days on the snow it was the twist of the trip, and probably the strongest memory. Last stretch towards Sofia and car returned at the airport. With an afternoon flight, the morning is enough for the centre: the Alexander Nevsky cathedral with its golden domes, the Rotunda of St George in the courtyard between the government buildings and the Roman remains of Serdica in the metro underpass. Before entering the city, from the south, there is Boyana Church.",
       tratte: [
         { da: "Bansko", a: "Rila Monastery", km: 95, minuti: 107, nelMioViaggio: "about 2 hours" },
         { da: "Rila Monastery", a: "Sofia, Boyana Church", km: 115, minuti: 110, nelMioViaggio: "about 2 hours" },
+        { da: "Boyana Church", a: "Alexander Nevsky Cathedral", km: 9, minuti: 13 },
+        { da: "Sofia centre", a: "Sofia Airport", km: 11, minuti: 13 },
       ],
       luoghi: [
         { nome: "Rila Monastery complex", gps: [42.13331, 23.34012], biglietto: "Complex and church free", web: "rilskimanastir.org", nota: "Shoulders and knees covered in church; no photos or videos inside the religious buildings. Outside the walls, restaurants and stalls for lunch.", fonti: ["rila", "osm"] },
         { nome: "Church of the Nativity of the Virgin", gps: [42.13339, 23.34018], orari: "Monday-Thursday 6:30-18, Friday-Sunday 6:30-18:30 according to the site's page", biglietto: "Free", fonti: ["osm"] },
         { nome: "Museum of Church History and Rafail's Cross", gps: [42.13334, 23.34072], biglietto: "€5 adults (2026)", nota: "Manuscripts, icons and the carved wooden cross with over 1,500 figures.", fonti: ["rila-museo", "osm"] },
         { nome: "Hrelyo Tower", gps: [42.1336, 23.34021], biglietto: "€3 adults according to the site's page", nota: "The 14th-century tower in the middle of the courtyard, the oldest part of the complex.", fonti: ["osm"] },
-      ],
-      mangiare: [
-        { nome: "Restaurants outside the monastery walls", cosa: "Quick lunch before setting off again", stato: "non-provato", fonti: [] },
-      ],
-      dormire: "After the monastery we went back to Sofia and slept one night in the centre; I don't remember the name of the hotel. The centre is handy for the walking tour the next day, and the airport is about 10 km away.",
-      nota: "For the monastery you leave the Struma motorway at Kocherinovo. The road up the Rila valley can be icy in winter: leave early and reach Sofia in daylight.",
-      costiNoti: ["Museum of Church History: €5 (2026)"],
-    },
-    {
-      numero: 6,
-      titolo: "Sofia and home",
-      paginaSito: "/destinazioni/bulgaria/monastero-rila",
-      racconto:
-        "Last stretch towards Sofia and car returned at the airport. With an afternoon flight, the morning is enough for the centre: the Alexander Nevsky cathedral with its golden domes, the Rotunda of St George in the courtyard between the government buildings and the Roman remains of Serdica in the metro underpass. Before entering the city, from the south, there is Boyana Church.",
-      tratte: [
-        { da: "Boyana Church", a: "Alexander Nevsky Cathedral", km: 9, minuti: 13 },
-        { da: "Sofia centre", a: "Sofia Airport", km: 11, minuti: 13 },
-      ],
-      luoghi: [
         { nome: "Boyana Church", gps: [42.6447, 23.2665], orari: "Roughly 9-17:30 in winter, 9:30-18 in summer", nota: "UNESCO World Heritage Site, frescoes from 1259. You go in in small groups for a few minutes: on busy days there is a wait. No photos inside. 2026 price in euros not verified.", fonti: ["nim", "osm"] },
         { nome: "Alexander Nevsky Cathedral", gps: [42.6959, 23.3328], biglietto: "Free entry to the church", nota: "Shoulders and knees covered.", fonti: ["osm"] },
         { nome: "Rotunda of St George and Serdica", gps: [42.6969, 23.3229], nota: "The rotunda is in the courtyard behind the Sofia Balkan hotel; the remains of Serdica are in the underpass of Serdika metro station.", fonti: ["osm"] },
         { nome: "Sofia Metro", biglietto: "Single journey €0.80; you can also pay by contactless card at the gates", web: "metropolitan.bg", nota: "Line M4 links Terminal 2 with the centre (Serdika) in about 20 minutes. From Terminal 1 a free shuttle to T2.", fonti: ["metro"] },
       ],
-      mangiare: [],
-      dormire: "No night: departure day.",
-      nota: "Before returning the car fill up the tank and photograph it, as at pick-up. Be at the airport at least two hours before your flight.",
+      mangiare: [
+        { nome: "Restaurants outside the monastery walls", cosa: "Quick lunch before setting off again", stato: "non-provato", fonti: [] },
+      ],
+      dormire: "After the monastery we went back to Sofia and slept one night in the centre; I don't remember the name of the hotel. The centre is handy for the walking tour the next day, and the airport is about 10 km away.",
+      nota: "For the monastery you leave the Struma motorway at Kocherinovo. The road up the Rila valley can be icy in winter: leave early and reach Sofia in daylight. Before returning the car fill up the tank and photograph it, as at pick-up. Be at the airport at least two hours before your flight.",
+      costiNoti: ["Museum of Church History: €5 (2026)"],
     },
   ],
   mappa: {
@@ -364,7 +350,7 @@ export const guidaBulgariaBanskoRila: Guida = {
     "Opening hours of the church and price of Hrelyo Tower at Rila (from the site's page)",
     "Address and phone number of the Razlog hospital",
     "Prices of transfers, buses and equipment hire (figures from the trip)",
-    "Where we slept on the night between day 5 and day 6",
+    "Where we slept in Sofia on the night after Rila Monastery",
   ],
   consultate: "Consulted on 2 December 2026. Lift prices come out close to the season and the switch to the euro has changed many price lists: check the sources before you go.",
   fonti: [

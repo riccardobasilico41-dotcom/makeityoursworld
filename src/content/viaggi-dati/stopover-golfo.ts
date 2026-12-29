@@ -34,7 +34,7 @@ export const stopoverGolfoMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in autonomia, usando i programmi stopover delle compagnie del Golfo',
+    conChiSonoPartito: 'più stopover negli ultimi anni, andando in Asia, in autonomia, usando i programmi stopover delle compagnie del Golfo',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'Il creek di Dubai in abra, la luce sotto la cupola del Louvre Abu Dhabi, le dune che entrano in acqua a Khor Al Adaid',
     cosaCambierei: undefined,

@@ -178,7 +178,7 @@ export const esperienzeNorvegia: Esperienza[] = [
     cosaPortare: 'capas gruesas, se permanece quieto al aire libre durante largos ratos a la espera del cielo despejado; muchos operadores facilitan monos térmicos adicionales',
     perChiEAdatta: 'cualquiera, ninguna dificultad física; es, sin embargo, una noche larga y al aire libre, que hay que tener en cuenta para quien sufra mucho el frío',
     miaEsperienza:
-      'Es el recuerdo más nítido de todo el viaje: tras una espera en el frío, vi la aurora empezar a moverse en el cielo por primera vez.',
+      'Es el recuerdo más nítido de todo el viaje: tras una espera en el frío, vi otra vez la aurora empezar a moverse en el cielo, después de haberla visto ya en Abisko.',
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['tromso'],

@@ -7,6 +7,24 @@ Formato delle tabelle: viaggio | mese e anno | gruppo/coppia/solo | domanda prec
 ## Già risolto con Rick
 
 - costa-rica-itinerario: Corcovado fatto da Bahía Drake (29/12/2026); «con il senno di poi: più giorni nel parco», inserito in it/en/es.
+- giappone-itinerario (29/12/2026): la giornata al Fuji e alla Pagoda Chureito l'ha fatta lui; quel giorno una parte del gruppo è rimasta a Tokyo. Giorno 3 e guida in prima persona con il gruppo diviso. Resta aperto solo 16 o 17 aprile.
+- thailandia (29/12/2026): marzo 2025 è il giro principale. Intestazione invariata, certezza ALTA.
+- florida-road-trip (29/12/2026): viaggio di gruppo WeRoad, settembre 2024 (partenza probabilmente il 13 o 14). «Compagni di viaggio», overlay, guida e destinazione Florida dicono WeRoad; auto Sixt in gruppo.
+- transilvania-express (29/12/2026): tra amici, non WeRoad. Tolto WeRoad da overlay e fonti (con «cassa comune» e coordinatore negli appunti).
+- tromso (29/12/2026): fine gennaio 2026, dopo Abisko, con quattro amici. Aurora «per la prima volta» diventata «di nuovo / ancora una volta, dopo Abisko» in md, guida, destinazione ed esperienza Norvegia.
+- lapponia-svedese-abisko (29/12/2026): in coppia. compagnia 'coppia', «noi» per le cose fatte insieme in md e guida.
+- bulgaria-bansko-rila (29/12/2026): in tre, cinque giorni, addio al celibato. Durata «5 giorni»; il vecchio Giorno 6 (solo la riconsegna dell'auto e il volo da Sofia) unito al Giorno 5 in md, overlay e guida.
+- malesia-singapore (29/12/2026): in cinque, seconda metà di agosto 2025.
+- brighton-seven-sisters (29/12/2026): 2022, quando viveva a Londra. Compagnia non detta.
+- messico-beach-life (29/12/2026): il viaggio raccontato è il Capodanno 2024-25 con un bel gruppetto di amici, pullmino con autista, niente DMC (tolta ovunque, anche dalle esperienze Messico). Nei viaggi precedenti avevano un'auto a noleggio loro.
+- messico-island-hopping (29/12/2026): più viaggi; «Compagni di viaggio» ora dice amici in auto a noleggio e Capodanno 2024-25 in pullmino con autista. Nessuna data in testa.
+- cina-classica (29/12/2026): gruppetto di amici, agosto 2024, caldo fortissimo; frase su agosto aggiunta in «Quando andare».
+- cina-paesaggi (29/12/2026): un altro gruppetto di amici, maggio 2026.
+- borneo-itinerario (29/12/2026): in coppia, 2022.
+- stopover-golfo (29/12/2026): esperienze di tanti stopover negli ultimi anni, andando in Asia. Nessuna data in testa.
+- arabia-saudita-itinerario (29/12/2026): in quattro, marzo 2023, Asir non fatto. I Giorni 9-11 (con il rientro da Abha) sono diventati «Estensione 1-3»; titolo, Durata, editoriale e guida ora dicono 8 giorni.
+- dolomiti-roadtrip (29/12/2026): estate 2026, in coppia.
+- settimana-bianca, grandi-citta-italia, sicilia-itinerario, rotte-dei-vini-itinerario, roma-4-giorni, firenze-3-giorni, milano-e-i-laghi, venezia-3-giorni, torino-2-giorni, napoli-3-giorni (29/12/2026): fatte innumerevoli volte da quando era piccolo. Nessuna data in testa, nessuna compagnia.
 
 ## Da verificare dopo una data
 
@@ -21,54 +39,30 @@ Fonte: docs/viaggi-inventario.md («Lotto 1»), testi dei viaggi in it/en/es, ov
 
 | viaggio | mese e anno (cosa si sa) | gruppo/coppia/solo | domanda precisa | indizi trovati |
 |---|---|---|---|---|
-| giappone-itinerario | 6-17 aprile 2024 (in testa); programma originale 6-16 aprile | gruppo | Il giorno al Monte Fuji e alla Pagoda Chureito c'è stato davvero? E l'ultimo giorno è il 16 o il 17 aprile? | 113700b: «giornata per il Monte Fuji, che nella realtà non avete fatto», 11 giorni fino al 16/4; oggi md:5 «6-17 aprile», md:13-14 «l'ho rimessa al suo posto»; DR12:66-67 «Fuji scoperto, ciliegi ancora in fiore» |
-| thailandia | marzo 2025 per «il giro verso il mare del sud» (testata ora: «marzo 2025, il giro verso il mare del sud; Bangkok più volte, Chiang Mai, Phuket e le Similan in altri viaggi») | gruppo | Marzo 2025 è il giro principale di 11 giorni (Bangkok-Hua Hin-Chumphon-Khao Sok-Krabi-Phi Phi) o il viaggio a parte Phuket/Similan? | DR12:165 «il giro di mare verso Phuket era a marzo 2025»; il giro principale non passa da Phuket; IPOTESI: marzo 2025 = giro principale, perché il testo lo chiama «giro verso il mare del sud» (md:4, md:14) |
-| florida-road-trip | settembre 2024 | gruppo | Giorni esatti? Ed eravate con WeRoad (coordinatore) o in auto tra amici senza tour operator? | IPOTESI date: 12/13-21/22 settembre 2024 (NY finisce il 12/9, Florida «subito dopo», 10 giorni). Overlay conChi «tour operator (WeRoad)» e md:169 fonti WeRoad, ma md:6 «con amici, auto a noleggio self-drive (Sixt)» |
-| transilvania-express | 31/10-4/11/2024 | gruppo | Era un viaggio WeRoad con coordinatore o tra amici? | Overlay conChi «tour operator (WeRoad)», md:139 fonti WeRoad, 49650ea «cassa comune gestita dal coordinatore»; md:6 «con amici» |
-| tromso | gennaio 2026 (da ricontrollare) | gruppo? (solo «con amici» di 29d381e) | Tromsø quando è stato? Prima o dopo Abisko (30/12/2025-5/1/2026)? E con chi? | md:95 «l'aurora vista muoversi nel cielo per la prima volta», ma ad Abisko l'aurora l'hai vista verso il 2/1/2026 (DR12:225-226); i due programmi vengono dallo stesso preventivo per Capodanno (md:100, lapponia md:119). IPOTESI: Tromsø è di un altro inverno, precedente ad Abisko |
-| lapponia-svedese-abisko | 30/12/2025-5/1/2026 | ? (almeno due: «abbiamo scelto la motoslitta») | Con chi eri: in coppia, con amici, in gruppo? Il testo alterna «io» (Giorni 2-3) e «noi» (md:49) | md:49 «abbiamo scelto la motoslitta… Ho dormito ancora allo STF»; nell'intestazione il nome dell'amico che ha rifatto il giro è stato tolto (privacy) |
-| bulgaria-bansko-rila | marzo 2025 | gruppo? (solo «con amici» di 29d381e) | Con chi eri? E i giorni sono 5 o 6? | md:78 «Ho scelto un hotel… l'ultima notte l'abbiamo passata a Sofia»; «Durata: 5-6 giorni» ma G1, G2-4, G5, G6 = 6 giorni |
-| malesia-singapore | agosto 2025 | ? («il mio amico», md:56) | Eravate in due (tu e un amico) o in più persone? Giorni esatti di agosto? | md:56 «il mio amico ne ha trovata una pure sotto l'ascella»; prenotazione di Abdul's Chalet fatta a marzo 2025 (DR12:266) |
-| brighton-seven-sisters | nessuna data | ? | In che anni ci sei andato e con chi? Brighton e le Seven Sisters erano gite da Londra mentre studiavi a Kingston? | Chiusura: «Kingston upon Thames è dove ho studiato io». IPOTESI: anni del master alla Kingston University / dell'anno a Londra (guide/londra-cotswolds.ts:213). Intestazione «pensato per una coppia o un gruppo» riscritta in prima persona |
-| messico-island-hopping | nessuna (combina più viaggi) | ? | In che anni e mesi sei stato in Messico, e quali viaggi erano in pullmino con il gruppo e quali in auto con amici? | md:6; md:76 Chichén Itzá quattro volte; nessuna data dei viaggi messicani |
-| messico-beach-life | nessuna (testata «più viaggi, d'estate e d'inverno» svuotata) | gruppo (pullmino, DMC, «ragazze del gruppo») | Il viaggio del diario G0-12 in che mese e anno era? | IPOTESI: estate (fra metà maggio e metà settembre), perché al G11 c'è lo squalo balena (DR12:77, md:124) e la bioluminescenza a Holbox; anno ignoto |
-| cina-classica | nessuna (Rick non la ricorda) | gruppo? | Almeno l'anno o la stagione? Con chi eri? | DR12:45-46; nessun indizio di stagione nel testo |
-| cina-paesaggi | nessuna | gruppo? | Mese e anno? Stesso viaggio di cina-classica o un altro? Con chi? | DR12:242 senza risposta |
+| giappone-itinerario | 6-17 aprile 2024 (in testa); programma originale 6-16 aprile | gruppo | L'ultimo giorno è il 16 o il 17 aprile? (Il Fuji è risolto: fatto, 29/12/2026) | 113700b: 11 giorni fino al 16/4; oggi md:5 «6-17 aprile» |
 | corea-del-sud-itinerario | nessuna | gruppo? | Anno e stagione? Con chi? | IPOTESI: prima di luglio 2023, perché sei entrato nella JSA (DR12:252, md:49), chiusa ai turisti da luglio 2023 |
-| borneo-itinerario | nessuna | gruppo? | Mese e anno? Con chi? Stesso viaggio di Malesia-Singapore (agosto 2025)? | DR12:269 senza risposta |
-| stopover-golfo | nessuna (più stopover) | gruppo? | Anni dei singoli stopover (Dubai, Abu Dhabi, Sharjah, Doha, Jeddah)? Con chi? | DR12:276-277; md:155 |
-| arabia-saudita-itinerario | marzo, anno ignoto | gruppo? | Che anno? L'Asir (Giorni 9-11) l'avete fatto davvero? Con chi? | IPOTESI: marzo 2020 o dopo (visto turistico dal 2019, DR12:287, md:12); md:184 «Se l'Asir è stato fatto davvero» |
-| dolomiti-roadtrip | nessuna | gruppo? | Hai un anno/stagione di riferimento per il giro (estate o inverno)? Con chi? | md:96 «Noi dormivamo a Pozza di Fassa»; DR12:295 senza risposta |
-| settimana-bianca | nessuna (tante volte; testata svuotata) | gruppo? | Una settimana bianca di riferimento per il racconto giorno per giorno (anno, comprensorio, con chi)? | md:12 «le faccio da quando sono piccolo» |
-| grandi-citta-italia, sicilia-itinerario, rotte-dei-vini-itinerario, roma-4-giorni, firenze-3-giorni, milano-e-i-laghi, venezia-3-giorni | nessuna (più volte; testate svuotate) | gruppo? (solo «con amici» di 29d381e) | Per ciascuna: con chi eri di solito (amici, coppia)? Una volta di riferimento con mese e anno? | DR12:308-365; rotte: «non era vendemmia» (DR12:329), ora detto in «Quando andare» |
 
 ### «Con il senno di poi» senza parole di Rick (cosaCambierei vuoto)
 Domanda unica per ciascuno: «Col senno di poi, cosa faresti diversamente in questo viaggio?»
 giordania, sri-lanka, thailandia, marocco, florida, transilvania (md: «errori da non ripetere non ne ho»), brighton, island-hopping, bulgaria, lapponia (md:116 il Capodanno caro lo rifaresti?), cina-classica (md: «partire preparati e con calma» è un consiglio, non un rimpianto), cina-paesaggi, corea, malesia, borneo, stopover-golfo, arabia-saudita, dolomiti, settimana-bianca, grandi-città, sicilia (chiusura: «non provare a fare tutta l'isola»: è un rimpianto tuo?), rotte-dei-vini, roma, firenze («un grande museo al giorno»: rimpianto o regola?), milano, venezia.
 
 ### Contraddizioni
-- **giappone, Monte Fuji e durata:** 113700b, file 05-giappone-360.md righe 5-9 («la versione originale del programma copriva 11 giorni fino al 16.04; qui aggiungiamo una giornata per il Monte Fuji, che nella realtà non avete fatto») vs src/content/viaggi/05-giappone-itinerario.md:5 («6-17 aprile 2024», 12 giorni) e :13-14 («l'ho rimessa al suo posto») e DR12:66-67.
 - **costa-rica, compagnia:** 49650ea md:168 «Fonti ufficiali del tour operator (WeRoad)» e coordinatore vs e7c4df2 e src/content/viaggi/12-costa-rica-itinerario.md:6 «gruppetto di amici… senza coordinatore».
 - **costa-rica, anno:** src/content/viaggi/12-costa-rica-itinerario.md:274 (nota interna) «Anno del viaggio ancora da confermare» vs :4 «novembre 2024» (nota superata, non visibile).
-- **florida, organizzazione:** src/content/viaggi-dati/florida-360.ts:30 «tour operator (WeRoad)» e md:169 vs src/content/viaggi/09-florida-road-trip.md:6 «con amici, auto a noleggio self-drive (Sixt)».
-- **transilvania, organizzazione:** src/content/viaggi-dati/transilvania-express.ts conChi «tour operator (WeRoad)» e md:139 vs src/content/viaggi/10-transilvania-express.md:6 «con amici».
 - **sri-lanka, organizzazione:** src/content/viaggi-dati/sri-lanka-2023.ts:31 e md:9 «DMC locale (WanderlustAsia)» vs src/content/viaggi/04-sri-lanka-2023.md:327 «Itinerario 11/11-22/11 (WeRoad)» (possono essere vere entrambe: WeRoad con DMC locale; da confermare).
-- **tromso / lapponia:** src/content/viaggi/15-tromso.md:95 «l'aurora vista… per la prima volta» vs aurora già vista ad Abisko (src/content/viaggi/14-lapponia-svedese-abisko.md:116; DR12:225-226) se Tromsø è del gennaio 2026.
-- **thailandia, data:** src/content/viaggi/06-thailandia.md:4 e :11 «giro verso il mare del sud a marzo 2025» (giro principale senza Phuket) vs DR12:165 «il giro di mare verso Phuket era a marzo 2025».
 - **messico-beach-life, Giorno 9:** src/content/viaggi/13-messico-beach-life.md:249 «non è chiarissimo se la notte del Giorno 9 sia a Tulum o a Playa del Carmen» vs :198 «Playa del Carmen — solo serata, nessun pernottamento».
-- **messico-beach-life, intestazione:** «più viaggi in Messico» (vecchia md:4) vs il racconto, che viene da un solo diario G0-12 (md:243).
-- **bulgaria, durata:** md:5 «5-6 giorni» vs intestazioni G1, G2-4, G5, G6 (6 giorni).
 - **islanda, durata:** titolo e md:6 «9 giorni» vs 10 intestazioni (Giorno 0-9; G0 = partenza dall'Italia).
-- **titoli «in due settimane»** con 12-13 giorni: sri-lanka (12), giappone (12), costa-rica (13), borneo (12), grandi-citta-italia (12), arabia-saudita (12).
+- **titoli «in due settimane»** con 12-13 giorni: sri-lanka (12), giappone (12), costa-rica (13), borneo (12), grandi-citta-italia (12). L'Arabia ora è «in 8 giorni».
 - **stopover-golfo:** Sharjah visitata (md:53, :155) ma non è tra le 7 giornate.
-- **arabia-saudita, Asir:** testo con l'Asir ai Giorni 9-11 vs md:184 «Se l'Asir è stato fatto davvero».
+- **bulgaria-bansko-rila, 5 giorni e la notte a Sofia:** Rick dice cinque giorni, e il vecchio Giorno 6 (riconsegna dell'auto e volo) è stato unito al Giorno 5. Ma il Giorno 5 dice che dopo Rila «abbiamo dormito una notte in centro» a Sofia (md:60), quindi il volo sarebbe il giorno dopo. Domanda: il volo era il mattino dopo (cioè sei giorni di calendario, cinque «pieni»), o quella notte a Sofia non c'è stata?
+- **florida-road-trip, giorni esatti:** settembre 2024, partenza probabilmente il 13 o il 14: va bene lasciare solo «settembre 2024» in testa?
 
 ### Ricordi incompatibili con il periodo
 - **sri-lanka (novembre 2023), Adam's Peak:** il ricordo della salita notturna «in fila con i pellegrini» (md:15, chiusura) e la frase «novembre… alta stagione per l'Adam's Peak (percorso illuminato… fino a maggio)» (md:18): la stagione ufficiale del pellegrinaggio, con il sentiero illuminato, parte di solito con il Poya di dicembre. Non toccato: da verificare con Rick (salita fatta davvero a novembre? sentiero già illuminato?).
-- **arabia-saudita (marzo):** Asir ai Giorni 9-11 fuori dalla sua stagione buona (estate, md «Quando andare»); il testo lo dice già («chi vuole vederle anche in inverno troverà freddo e nebbia»). Da confermare se fatto.
-- **malesia-singapore (agosto 2025):** itinerario sulla costa ovest con finestra dicembre-marzo; il testo lo dice già (md:15). Nessun ricordo da cambiare.
-- **tromso:** vedi Contraddizioni (aurora «per la prima volta»).
+- **malesia-singapore (seconda metà di agosto 2025):** itinerario sulla costa ovest con finestra dicembre-marzo; il testo lo dice già (md:15). Nessun ricordo da cambiare.
 - **costa-rica (novembre):** tartarughe e balene non viste, già detto dal testo (md:65, md:212): coerente.
+- **messico-beach-life (Capodanno 2024-25), ricordi incompatibili con Capodanno: forse da un altro viaggio in Messico?** Rick dice che il viaggio raccontato è quello di Capodanno 2024-25, ma nel diario ci sono cose che a fine dicembre-inizio gennaio non tornano. Non toccate, da chiedere: lo **squalo balena a Holbox** del Giorno 11 (md:121-124, chiusura md:216, apertura md:12, titolo, guida ed esperienza «Nuotare con lo squalo balena»), che c'è solo da metà maggio a metà settembre; il **sargasso** «in estate» (md:42) è solo un consiglio, non un ricordo. Da verificare anche la **bioluminescenza a Punta Mosquito** (Giorno 10, md:117), che di solito si vede tra la primavera e l'autunno. Domanda: lo squalo balena (e la bioluminescenza) li hai visti in un altro viaggio in Messico, d'estate? Se sì, li spostiamo in island-hopping o li segniamo come ricordi di un altro viaggio.
+- **transilvania-express (tra amici):** il testo parla ancora di «assicurazione inclusa nel pacchetto» (md:21), «meeting di benvenuto» (md:40), «cena di benvenuto (inclusa)» (md:42), biglietti di Salina Turda «inclusi nel pacchetto» (md:70) e «cena di arrivederci (non inclusa)» (md:85), anche in en/es. Domanda: tra amici avevate comprato un pacchetto da un'agenzia locale, o queste parti vanno tolte?
 - Nessun altro passaggio incompatibile trovato nei testi «Quando andare» riscritti.
 
 ## Lotto 01 (viaggi 32-64): casi aperti per Rick
@@ -77,8 +71,6 @@ Fatto in questo giro: intestazione Indonesia precisata (agosto 2024 per il tratt
 
 | viaggio | mese e anno (cosa si sa) | gruppo/coppia/solo | domanda precisa | indizi trovati |
 |---|---|---|---|---|
-| torino-2-giorni | più volte negli anni, senza date (risposta di Rick) | ? | Ci sei andato con amici, in coppia o da solo? Se le volte sono diverse, quella raccontata qui (Museo Egizio, Mole, Superga) con chi era? | Intestazione tenuta così («più volte negli anni»), perché è la risposta di Rick del 3/12/2026 (domande-ricordi-2026-12.md:374). «con amici» solo da 29d381e. |
-| napoli-3-giorni | più volte negli anni, senza date (risposta di Rick) | ? | Con chi eri nel soggiorno in centro e con chi in quello a Posillipo? | Intestazione tenuta (domande-ricordi-2026-12.md:383); md:97 ricordo «ho dormito sia nel centro storico… sia a Posillipo». |
 | costiera-e-isole | nessuna | ? | In che mese e anno? Quali isole hai fatto davvero (Capri, Ischia, Procida)? Con chi? | IPOTESI: nessun indizio stagionale reale. |
 | eolie-in-vela | nessuna | ? (amici + skipper) | Mese e anno della settimana in barca? Eravate un gruppo di amici sulla stessa barca o una cabina su una barca condivisa? | IPOTESI: «da sabato a sabato» = formula charter estiva (giugno-settembre). |
 | sicilia-completa | nessuna | ? | Mese e anno dei 17 giorni? Con chi? | IPOTESI: nessuno (EXIF Selinunte 2013 è di Wikimedia). |

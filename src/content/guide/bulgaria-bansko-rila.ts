@@ -17,11 +17,11 @@ export const guidaBulgariaBanskoRila: Guida = {
   tripSlug: "bulgaria-bansko-rila",
   paese: "Bulgaria",
   titolo: "Bulgaria on the snow",
-  sottotitolo: "Sei giorni tra le piste di Bansko e il Monastero di Rila, con l'auto da Sofia. Skipass 2026/27, strade invernali, prezzi in euro e numeri utili.",
+  sottotitolo: "Cinque giorni tra le piste di Bansko e il Monastero di Rila, con l'auto da Sofia. Skipass 2026/27, strade invernali, prezzi in euro e numeri utili.",
   autore: "Rick",
   verificatoAl: "dicembre 2026",
   intro: [
-    "A Bansko ci sono andato a marzo 2025. Dallo sci in Bulgaria non mi aspettavo grandi cose, e così è stato: piste carine, ben tenute, niente di esagerato rispetto alle Alpi. Ci si va per l'esperienza un po' esotica di sciare fuori dal solito giro, spendendo poco. Il finale a sorpresa è stato il Monastero di Rila, sulla strada del ritorno verso Sofia.",
+    "A Bansko ci sono andato a marzo 2025, in tre, per cinque giorni: era un addio al celibato. Dallo sci in Bulgaria non mi aspettavo grandi cose, e così è stato: piste carine, ben tenute, niente di esagerato rispetto alle Alpi. Ci si va per l'esperienza un po' esotica di sciare fuori dal solito giro, spendendo poco. Il finale a sorpresa è stato il Monastero di Rila, sulla strada del ritorno verso Sofia.",
     "In questa guida ci sono le tratte con chilometri e tempi, lo skipass e le date della stagione 2026/27, le regole per guidare d'inverno, la vignetta, i musei di Rila, ambasciata e ospedali, e un frasario di bulgaro con l'alfabeto cirillico.",
     "Dal 1° gennaio 2026 la Bulgaria usa l'euro. Fino a fine 2026 i prezzi sono esposti in euro e in lev; le cifre in lev dei vecchi racconti si dividono per 1,95583. Ho ricontrollato i dati a dicembre 2026: lo skipass è salito rispetto al mio viaggio.",
   ],
@@ -35,11 +35,11 @@ export const guidaBulgariaBanskoRila: Guida = {
     "Budget in euro, valigia da sci, frasario e numeri in bulgaro",
   ],
   tappe: [
-    { nome: "Sofia", gps: [42.6959, 23.3328], giorno: "G1 · G6", etichetta: "destra" },
+    { nome: "Sofia", gps: [42.6959, 23.3328], giorno: "G1 · G5", etichetta: "destra" },
     { nome: "Bansko", gps: [41.83933, 23.48871], giorno: "G1-4", etichetta: "destra" },
     { nome: "Todorka", gps: [41.75274, 23.43179], giorno: "G2-4", etichetta: "sinistra" },
     { nome: "Monastero di Rila", gps: [42.13331, 23.34012], giorno: "G5", etichetta: "sinistra" },
-    { nome: "Boyana", gps: [42.6447, 23.2665], giorno: "G6", etichetta: "sinistra" },
+    { nome: "Boyana", gps: [42.6447, 23.2665], giorno: "G5", etichetta: "sinistra" },
   ],
   giorni: [
     {
@@ -87,46 +87,32 @@ export const guidaBulgariaBanskoRila: Guida = {
     },
     {
       numero: 5,
-      titolo: "Il Monastero di Rila",
+      titolo: "Il Monastero di Rila, Sofia e rientro",
       paginaSito: "/destinazioni/bulgaria/monastero-rila",
       racconto:
-        "La giornata era per il Monastero di Rila, il più grande della Bulgaria, patrimonio UNESCO: una deviazione sulla strada del rientro verso Sofia. Dentro le mura di pietra c'è la Chiesa della Natività, a cinque cupole, coperta di affreschi coloratissimi. Dopo le giornate sulla neve è stato il colpo di scena del viaggio, e probabilmente il ricordo più forte.",
+        "La giornata era per il Monastero di Rila, il più grande della Bulgaria, patrimonio UNESCO: una deviazione sulla strada del rientro verso Sofia. Dentro le mura di pietra c'è la Chiesa della Natività, a cinque cupole, coperta di affreschi coloratissimi. Dopo le giornate sulla neve è stato il colpo di scena del viaggio, e probabilmente il ricordo più forte. Ultimo tratto verso Sofia e riconsegna dell'auto in aeroporto. Con il volo nel pomeriggio, la mattina basta per il centro: la cattedrale di Aleksandr Nevskij con le cupole dorate, la rotonda di San Giorgio nel cortile tra i palazzi del governo e i resti romani di Serdica nel sottopassaggio della metro. Prima di entrare in città, da sud, c'è la Chiesa di Boyana.",
       tratte: [
         { da: "Bansko", a: "Monastero di Rila", km: 95, minuti: 107, nelMioViaggio: "circa 2 ore" },
         { da: "Monastero di Rila", a: "Sofia, Chiesa di Boyana", km: 115, minuti: 110, nelMioViaggio: "circa 2 ore" },
+        { da: "Chiesa di Boyana", a: "Cattedrale Aleksandr Nevskij", km: 9, minuti: 13 },
+        { da: "Centro di Sofia", a: "Aeroporto di Sofia", km: 11, minuti: 13 },
       ],
       luoghi: [
         { nome: "Complesso del Monastero di Rila", gps: [42.13331, 23.34012], biglietto: "Complesso e chiesa gratuiti", web: "rilskimanastir.org", nota: "Spalle e ginocchia coperte in chiesa; niente foto né video dentro gli edifici religiosi. Fuori dalle mura ristoranti e bancarelle per il pranzo.", fonti: ["rila", "osm"] },
         { nome: "Chiesa della Natività della Vergine", gps: [42.13339, 23.34018], orari: "Lunedì-giovedì 6:30-18, venerdì-domenica 6:30-18:30 secondo la scheda del sito", biglietto: "Gratuita", fonti: ["osm"] },
         { nome: "Museo di Storia Ecclesiastica e Croce di Rafail", gps: [42.13334, 23.34072], biglietto: "5 € adulti (2026)", nota: "Manoscritti, icone e la croce di legno intagliata con oltre 1.500 figure.", fonti: ["rila-museo", "osm"] },
         { nome: "Torre di Hrelyo", gps: [42.1336, 23.34021], biglietto: "3 € adulti secondo la scheda del sito", nota: "La torre del Trecento al centro del cortile, la parte più antica del complesso.", fonti: ["osm"] },
-      ],
-      mangiare: [
-        { nome: "Ristoranti fuori dalle mura del monastero", cosa: "Pranzo veloce prima di ripartire", stato: "non-provato", fonti: [] },
-      ],
-      dormire: "Dopo il monastero siamo tornati a Sofia e abbiamo dormito una notte in centro; il nome dell'hotel non lo ricordo. Il centro è comodo per il giro a piedi del giorno dopo, e l'aeroporto è a circa 10 km.",
-      nota: "Per il monastero si lascia l'autostrada Struma all'altezza di Kocherinovo. La strada nella valle di Rila d'inverno può essere ghiacciata: parti presto e arriva a Sofia con la luce.",
-      costiNoti: ["Museo di Storia Ecclesiastica: 5 € (2026)"],
-    },
-    {
-      numero: 6,
-      titolo: "Sofia e rientro",
-      paginaSito: "/destinazioni/bulgaria/monastero-rila",
-      racconto:
-        "Ultimo tratto verso Sofia e riconsegna dell'auto in aeroporto. Con il volo nel pomeriggio, la mattina basta per il centro: la cattedrale di Aleksandr Nevskij con le cupole dorate, la rotonda di San Giorgio nel cortile tra i palazzi del governo e i resti romani di Serdica nel sottopassaggio della metro. Prima di entrare in città, da sud, c'è la Chiesa di Boyana.",
-      tratte: [
-        { da: "Chiesa di Boyana", a: "Cattedrale Aleksandr Nevskij", km: 9, minuti: 13 },
-        { da: "Centro di Sofia", a: "Aeroporto di Sofia", km: 11, minuti: 13 },
-      ],
-      luoghi: [
         { nome: "Chiesa di Boyana", gps: [42.6447, 23.2665], orari: "Indicativamente 9-17:30 d'inverno, 9:30-18 d'estate", nota: "Patrimonio UNESCO, affreschi del 1259. Si entra a piccoli gruppi per pochi minuti: nei giorni pieni si aspetta. Foto vietate dentro. Prezzo in euro 2026 non verificato.", fonti: ["nim", "osm"] },
         { nome: "Cattedrale Aleksandr Nevskij", gps: [42.6959, 23.3328], biglietto: "Ingresso libero alla chiesa", nota: "Spalle e ginocchia coperte.", fonti: ["osm"] },
         { nome: "Rotonda di San Giorgio e Serdica", gps: [42.6969, 23.3229], nota: "La rotonda è nel cortile dietro l'hotel Sofia Balkan; i resti di Serdica sono nel sottopassaggio della metro Serdika.", fonti: ["osm"] },
         { nome: "Metro di Sofia", biglietto: "Corsa singola 0,80 €; pagabile anche con carta contactless ai tornelli", web: "metropolitan.bg", nota: "La linea M4 collega il Terminal 2 al centro (Serdika) in circa 20 minuti. Dal Terminal 1 navetta gratuita per il T2.", fonti: ["metro"] },
       ],
-      mangiare: [],
-      dormire: "Nessuna notte: giorno di partenza.",
-      nota: "Prima di riconsegnare l'auto fai il pieno e fotografala, come al ritiro. In aeroporto almeno due ore prima del volo.",
+      mangiare: [
+        { nome: "Ristoranti fuori dalle mura del monastero", cosa: "Pranzo veloce prima di ripartire", stato: "non-provato", fonti: [] },
+      ],
+      dormire: "Dopo il monastero siamo tornati a Sofia e abbiamo dormito una notte in centro; il nome dell'hotel non lo ricordo. Il centro è comodo per il giro a piedi del giorno dopo, e l'aeroporto è a circa 10 km.",
+      nota: "Per il monastero si lascia l'autostrada Struma all'altezza di Kocherinovo. La strada nella valle di Rila d'inverno può essere ghiacciata: parti presto e arriva a Sofia con la luce. Prima di riconsegnare l'auto fai il pieno e fotografala, come al ritiro. In aeroporto almeno due ore prima del volo.",
+      costiNoti: ["Museo di Storia Ecclesiastica: 5 € (2026)"],
     },
   ],
   mappa: {
@@ -361,7 +347,7 @@ export const guidaBulgariaBanskoRila: Guida = {
     "Orari della chiesa e prezzo della Torre di Hrelyo a Rila (dalla scheda del sito)",
     "Indirizzo e telefono dell'ospedale di Razlog",
     "Prezzi di transfer, bus e noleggio attrezzatura (cifre del viaggio)",
-    "Dove si è dormito la notte tra il giorno 5 e il giorno 6",
+    "Dove si è dormito a Sofia la notte dopo il Monastero di Rila",
   ],
   consultate: "Consultate il 2 dicembre 2026. I prezzi degli impianti escono a ridosso della stagione e il passaggio all'euro ha cambiato molti listini: guarda le fonti prima di partire.",
   fonti: [

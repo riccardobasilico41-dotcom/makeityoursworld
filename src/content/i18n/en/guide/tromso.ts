@@ -18,7 +18,7 @@ import {
  * English translation of src/content/guide/tromso.ts.
  *
  * PDF guide «Tromsø: the Arctic capital». The story comes from
- * src/content/viaggi/15-tromso.md: a trip Rick made in January 2026, of which
+ * src/content/viaggi/15-tromso.md: a trip Rick made in late January 2026 (after Abisko, with four friends), of which
  * few direct memories remain. The first person is only for the confirmed ones
  * (the two aurora outings, his opinion of the dog sledding, the activities
  * done); the rest is written impersonally.
@@ -39,7 +39,7 @@ export const guidaTromso: Guida = {
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
-    'I went to Tromsø in January 2026, with friends, for five days with a single base in the centre. What I have left of that trip is more flashes than a diary: the biting cold as soon as we got off the plane, the darkness of the polar night broken by the city lights, the aurora seen moving across the sky for the first time.',
+    'I went to Tromsø in late January 2026, after Abisko, with four friends, for five days with a single base in the centre. What I have left of that trip is more flashes than a diary: the biting cold as soon as we got off the plane, the darkness of the polar night broken by the city lights, the aurora seen moving across the sky once again.',
     'The activities, though, I remember well: aurora chasing, husky sledding, half a day with reindeer and a Sami guide. Here are the prices, opening hours and addresses to organise them, plus the city to see between one outing and the next.',
     'I rechecked everything in December 2026. Excursion prices change during the season: the figures are «from» prices, so always check the operator\'s website.',
   ],
@@ -83,7 +83,7 @@ export const guidaTromso: Guida = {
       titolo: 'Aurora chasing by minibus',
       paginaSito: '/esperienze/norvegia/aurora-chase-minibus-tromso',
       racconto:
-        'The evening is for the aurora, with a guide and a minibus. You leave the city to get away from the lights and chase the clear sky, sometimes along the coast, sometimes inland, on some evenings as far as Finland: the guides decide the departure and destination at the last minute, based on the weather and the aurora index. We went out twice. The first time we stayed just outside the city, the second we had to go much further, practically towards Sweden. That is where I saw the aurora moving across the sky for the first time.',
+        'The evening is for the aurora, with a guide and a minibus. You leave the city to get away from the lights and chase the clear sky, sometimes along the coast, sometimes inland, on some evenings as far as Finland: the guides decide the departure and destination at the last minute, based on the weather and the aurora index. We went out twice. The first time we stayed just outside the city, the second we had to go much further, practically towards Sweden. That is where I saw the aurora moving across the sky again.',
       tratte: [],
       senzaStrada: 'The guide decides the route that same evening: from a few kilometres outside the city up to the border with Sweden or Finland. You leave in the evening and get back after midnight, 6-8 hours in all.',
       luoghi: [

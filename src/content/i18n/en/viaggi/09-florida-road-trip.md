@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress
 **Periodo del viaggio:** September 2024
 **Durata:** 10 days, 9 nights
-**Compagni di viaggio:** with friends, self-drive rental car (Sixt)
+**Compagni di viaggio:** as a group, on a trip organised by WeRoad; the group got around in self-drive rental cars (Sixt)
 **Categoria:** Nord America · USA · Florida · on the road · road trip · mare
 
 ---

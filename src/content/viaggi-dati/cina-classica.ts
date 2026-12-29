@@ -10,6 +10,7 @@ import type { TripMeta } from '@/lib/types'
 export const cinaClassicaMeta: TripMeta = {
   tripSlug: 'cina-classica',
   paeseSlug: 'cina',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [4, 5, 9, 10],
   ritmo: 'Sostenuto ma non sfiancante: quattro basi in quindici giorni, con i trasferimenti affidati all\'alta velocità invece che alle giornate di viaggio',
@@ -34,7 +35,7 @@ export const cinaClassicaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in autonomia, con treni e prenotazioni dei musei organizzati dall\'Italia',
+    conChiSonoPartito: 'con un gruppetto di amici, ad agosto 2024, in autonomia, con treni e prenotazioni dei musei organizzati dall\'Italia',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'La Muraglia a Simatai, i giardini di Suzhou in un martedì mattina, la traversata del porto di Hong Kong in Star Ferry all\'ora blu',
     cosaCambierei: undefined,

@@ -198,7 +198,7 @@ export const guidaGiappone: Guida = {
       titolo: 'Monte Fuji e Pagoda Chureito',
       paginaSito: '/destinazioni/giappone/monte-fuji-chureito',
       racconto:
-        "Partito presto da Shinjuku con il Fuji Excursion, sono sceso a Shimoyoshida per la pagoda. I 398 gradini fino al belvedere valgono la sveglia: la pagoda rossa davanti, il Fuji dietro e i ciliegi ancora pieni, una settimana dopo Tokyo. Il mio ricordo: il Fuji era scoperto e c'erano ancora i ciliegi in fiore. Poi il giro del lago Kawaguchiko, la funivia del Tenjo e un bagno all'onsen dell'Hotel Mifujien con la montagna davanti. In serata di nuovo a Tokyo.",
+        "Quel giorno il gruppo si è diviso: qualcuno è rimasto a Tokyo, io sono andato al Fuji. Partito presto da Shinjuku con il Fuji Excursion, sono sceso a Shimoyoshida per la pagoda. I 398 gradini fino al belvedere valgono la sveglia: la pagoda rossa davanti, il Fuji dietro e i ciliegi ancora pieni, una settimana dopo Tokyo. Il mio ricordo: il Fuji era scoperto e c'erano ancora i ciliegi in fiore. Poi il giro del lago Kawaguchiko, la funivia del Tenjo e un bagno all'onsen dell'Hotel Mifujien con la montagna davanti. In serata di nuovo a Tokyo.",
       tratte: [
         { da: 'Shinjuku', a: 'Kawaguchiko (fermata a Shimoyoshida per Chureito)', km: 104, minuti: 113, mezzo: 'Fuji Excursion, tutti posti riservati', nelMioViaggio: 'circa 2 ore' },
         { da: 'Kawaguchiko', a: 'Shinjuku', km: 104, minuti: 113, mezzo: 'Fuji Excursion' },

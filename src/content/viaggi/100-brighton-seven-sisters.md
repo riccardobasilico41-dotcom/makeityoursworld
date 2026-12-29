@@ -1,7 +1,7 @@
 # Brighton, le Seven Sisters e il Tamigi di Kingston e Richmond: tre giorni a sud di Londra
 
 **Stato bozza:** 🟡 in lavorazione (luoghi visitati da Rick, rimessi in fila in un percorso pratico; informazioni pratiche verificate a novembre 2026 e da ricontrollare prima di partire; ricordi in prima persona solo quelli dati da Rick, nessuno inventato)
-**Periodo del viaggio:**
+**Periodo del viaggio:** 2022, quando vivevo a Londra
 **Durata:** 3 giorni, 2 notti; ogni tappa si fa anche in giornata da Londra
 **Compagni di viaggio:** posti visti in giornata o nel weekend da Londra (a Kingston upon Thames ho studiato), messi in fila in un percorso in treno da Londra, a piedi lungo il Tamigi e in bus lungo la costa, senza auto
 **Categoria:** Europa · Inghilterra · Londra · Kingston upon Thames · Richmond Park · Brighton · Seven Sisters · South Downs · mare · scogliere · parchi · trekking · treno

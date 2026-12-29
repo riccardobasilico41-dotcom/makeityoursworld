@@ -8,6 +8,7 @@ import type { TripMeta } from '@/lib/types'
 export const malesiaSingaporeMeta: TripMeta = {
   tripSlug: 'malesia-singapore',
   paeseSlug: 'malesia',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [12, 1, 2, 3],
   ritmo: 'Rilassato per gli standard del sud-est asiatico: sei basi in quattordici giorni, con trasferimenti brevi e mezzi comodi',
@@ -34,7 +35,7 @@ export const malesiaSingaporeMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in autonomia, con autobus interurbani e prenotazioni fatte via via',
+    conChiSonoPartito: 'in cinque, in autonomia, con autobus interurbani e prenotazioni fatte via via',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'L\'assam laksa a George Town, la night walk a Taman Negara, lo spettacolo ai Supertree di Singapore',
     cosaCambierei: undefined,

@@ -20,7 +20,7 @@ export const transilvaniaExpressMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'organized through a tour operator (WeRoad), with a self-drive rental car',
+    conChiSonoPartito: 'among friends, with a self-drive rental car',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'Peleș Castle, Salina Turda with its underground lake, the hairpin bends of the Transfăgărășan',
     cosaCambierei: undefined,

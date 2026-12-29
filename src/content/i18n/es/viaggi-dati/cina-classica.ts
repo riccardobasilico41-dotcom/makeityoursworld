@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const cinaClassicaMeta: TripMeta = {
   tripSlug: 'cina-classica',
   paeseSlug: 'cina',
+  compagnia: 'gruppo',
   ritmo: 'Intenso pero no agotador: cuatro bases en quince días, con los traslados confiados a la alta velocidad en lugar de a jornadas enteras de viaje',
   trasporti: "Trenes de alta velocidad en el eje Pekín-Xi'an-Shanghái, vuelo o tren largo a Hong Kong, ferri a Macao; metro en todas las ciudades",
   stile: ['grandi classici', 'alta velocità', 'megalopoli'],
@@ -25,7 +26,7 @@ export const cinaClassicaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'por libre, con los trenes y las reservas de los museos organizados desde Italia',
+    conChiSonoPartito: 'con un grupito de amigos, en agosto de 2024, por libre, con los trenes y las reservas de los museos organizados desde Italia',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'La Muralla en Simatai, los jardines de Suzhou un martes por la mañana, la travesía del puerto de Hong Kong en el Star Ferry a la hora azul',
     cosaCambierei: undefined,

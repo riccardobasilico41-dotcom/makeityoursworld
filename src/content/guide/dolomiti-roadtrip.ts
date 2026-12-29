@@ -21,7 +21,7 @@ export const guidaDolomitiRoadtrip: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Le Dolomiti le ho girate con amici, in auto e in autonomia. Non è un itinerario a giorni fissi: sono undici zone diverse, vicine in linea d\'aria ma separate da passi di montagna, e ognuno le combina secondo i giorni che ha. Per questo in questa guida ogni scheda numerata è una zona, non un giorno di calendario.',
+    'Le Dolomiti le ho girate nell\'estate 2026, in coppia, in auto e in autonomia. Non è un itinerario a giorni fissi: sono undici zone diverse, vicine in linea d\'aria ma separate da passi di montagna, e ognuno le combina secondo i giorni che ha. Per questo in questa guida ogni scheda numerata è una zona, non un giorno di calendario.',
     'Chi vuole un punto di partenza trova nella sezione «Prima di partire» le tre proposte dell\'articolo, da 5, 7 e 10 giorni. La mappa segue quella da 10 giorni. L\'undicesima zona sono le Pale di San Martino, che amo: si aggiungono a qualunque proposta, e noi dormivamo a Pozza di Fassa, a una quarantina di minuti dal Passo Rolle.',
     'Rispetto al sito qui ci sono le regole d\'accesso aggiornate al 2026 (Tre Cime, Braies, Alpe di Siusi, Seceda), i prezzi degli impianti presi dai siti dei gestori, i chilometri tra le zone, gli ospedali e i numeri per la montagna. Pedaggi e contingentamenti cambiano ogni stagione: prima di partire ricontrolla sui siti ufficiali, elencati in fondo.',
   ],

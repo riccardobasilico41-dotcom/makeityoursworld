@@ -2,7 +2,7 @@ import type { Guida } from './types'
 
 /**
  * Guida PDF «Cina classica». Il racconto viene da src/content/viaggi/16-cina-classica.md
- * (15 giorni con amici, in autonomia, treni ad alta velocità).
+ * (15 giorni ad agosto 2024 con un gruppetto di amici, in autonomia, treni ad alta velocità).
  * Ingresso, emergenze, ambasciata e consolati, salute: Viaggiare Sicuri (agg. 01/12/2026).
  * Città Proibita: sito ufficiale del Palace Museum (consultato il 2/11/2026).
  * Simatai e Gubei Water Town (visita serale): TravelChinaGuide, agg. 30/11/2026; il sito ufficiale wtown.com
@@ -22,7 +22,7 @@ export const guidaCinaClassica: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'Questo giro l\'ho fatto con amici, in autonomia: quindici giorni da Pechino a Hong Kong con i treni ad alta velocità prenotati dall\'Italia, e Macao in giornata.',
+    'Questo giro l\'ho fatto ad agosto 2024, con un gruppetto di amici, in autonomia, e faceva un caldo tremendo: quindici giorni da Pechino a Hong Kong con i treni ad alta velocità prenotati dall\'Italia, e Macao in giornata.',
     'In Cina quasi niente funziona come altrove: carte di credito, mappe, biglietti comprati sul posto. Questa guida serve soprattutto a sistemare prima le quattro cose che decidono il viaggio (pagamenti, connessione, treni, prenotazioni dei musei), poi a tenere in tasca tempi, distanze, coordinate e numeri di emergenza.',
     'Le regole d\'ingresso e i contatti li ho ricontrollati a dicembre 2026. Molti siti cinesi non si lasciano consultare dall\'estero: dove non ho potuto verificare un prezzo o un orario non l\'ho scritto, e ti indico dove controllarlo.',
   ],

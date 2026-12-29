@@ -6,7 +6,7 @@ export const bulgaria: Paese = {
   continente: 'Europa',
   titolo: 'Bulgaria sobre la nieve: esquí en Bansko y el Monasterio de Rila',
   descrizione:
-    'Cinco o seis días en las pistas honestas y económicas de Bansko, con el golpe de efecto final del Monasterio de Rila, el mayor y más importante monasterio ortodoxo de Bulgaria. Un paréntesis de esquí exótico, fuera del circuito alpino habitual.',
+    'Cinco días en las pistas honestas y económicas de Bansko, con el golpe de efecto final del Monasterio de Rila, el mayor y más importante monasterio ortodoxo de Bulgaria. Un paréntesis de esquí exótico, fuera del circuito alpino habitual.',
   periodoMigliore: 'temporada de esquí, diciembre-abril',
   durataConsigliata: '5-6 días',
   budgetIndicativo: 'forfait de un día para adultos en Bansko 45 € (2026/27), cena en mehana 15-20 € por cabeza: entre los destinos de esquí más económicos de Europa',

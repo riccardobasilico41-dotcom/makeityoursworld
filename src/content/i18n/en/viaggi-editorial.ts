@@ -92,9 +92,9 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'before-you-go',
   },
   'bulgaria-bansko-rila': {
-    seoTitle: "Bansko ski trip: 5-6 days, prices, ski pass and Rila",
+    seoTitle: "Bansko ski trip: 5 days, prices, ski pass and Rila",
     seoDescription:
-      "Is skiing in Bulgaria worth it? Five or six days in Bansko, honest slopes and low prices, with Rila Monastery as the twist. Costs, ski pass and 5 tips.",
+      "Is skiing in Bulgaria worth it? Five days in Bansko, honest slopes and low prices, with Rila Monastery as the twist. Costs, ski pass and 5 tips.",
     socialTitle: "Is skiing in Bulgaria worth it? Bansko, real prices and Rila Monastery",
     editorialHook:
       "I didn't expect much from skiing in Bulgaria, and that's what I found. The reason to go is something else.",
@@ -200,10 +200,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'secret',
   },
   'arabia-saudita-itinerario': {
-    seoTitle: "Saudi Arabia itinerary 12 days: Hegra, AlUla, Riyadh",
+    seoTitle: "Saudi Arabia itinerary 8 days: Hegra, AlUla, Riyadh",
     seoDescription:
-      "A Saudi Arabia trip in 12 days: Jeddah, Hegra, Riyadh and the Asir mountains, with online visa, domestic flights, a car. What to book first, 10 mistakes",
-    socialTitle: "Saudi Arabia in 12 days: why Hegra is booked before the flights (and 9 more mistakes)",
+      "A Saudi Arabia trip in 8 days: Jeddah, Hegra and Riyadh, plus an Asir mountains extension, with online visa, domestic flights, a car. What to book first, 10 mistakes",
+    socialTitle: "Saudi Arabia in 8 days: why Hegra is booked before the flights (and 9 more mistakes)",
     editorialHook:
       "Hegra is capped: book it before the flights, because the whole itinerary revolves around that date.",
     editorialHookType: 'before-you-go',

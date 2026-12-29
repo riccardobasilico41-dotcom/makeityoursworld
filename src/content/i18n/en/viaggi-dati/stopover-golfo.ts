@@ -26,7 +26,7 @@ export const stopoverGolfoMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'on our own, using the stopover programs of the Gulf airlines',
+    conChiSonoPartito: 'several stopovers in recent years, on the way to Asia, independently, using the stopover programs of the Gulf airlines',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: "Dubai Creek by abra, the light under the dome of the Louvre Abu Dhabi, the dunes running into the water at Khor Al Adaid",
     cosaCambierei: undefined,

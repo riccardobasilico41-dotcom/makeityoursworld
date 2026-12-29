@@ -15,6 +15,7 @@ import type { TripMeta } from '@/lib/types'
 export const tromsoMeta: TripMeta = {
   tripSlug: 'tromso',
   paeseSlug: 'norvegia',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [9, 10, 11, 12, 1, 2, 3],
   ritmo: 'Medio — una escursione organizzata (mezza giornata o serata) al giorno, alternata a tempo libero in città',
@@ -33,7 +34,7 @@ export const tromsoMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: undefined,
+    conChiSonoPartito: 'con quattro amici, a fine gennaio 2026, dopo Abisko',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: "Non rifarei la slitta con i cani: è stata bella, ma mi è sembrata un po' così così. Conta relativamente, perché con gli animali sono sensibile.",

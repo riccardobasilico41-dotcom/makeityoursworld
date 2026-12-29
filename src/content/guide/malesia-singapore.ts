@@ -2,7 +2,7 @@ import type { Guida } from './types'
 
 /**
  * Guida PDF «Malesia e Singapore». Il racconto viene da src/content/viaggi/19-malesia-singapore.md
- * (14 giorni, 13 notti, con amici, in autonomia). Il diario è ancora una bozza: l'unico ricordo
+ * (14 giorni, 13 notti, in cinque tra amici, in autonomia). Il diario è ancora una bozza: l'unico ricordo
  * confermato da Rick è Taman Negara (10/11/2026); a dicembre 2026 Rick ha confermato anche le
  * Cameron Highlands. La prima persona resta quindi a Taman Negara, alle Cameron Highlands (solo per
  * ciò che raccontano il md e la scheda esperienza/destinazione) e nel giudizio sul durian; il resto
@@ -27,7 +27,7 @@ export const guidaMalesiaSingapore: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    "Questo giro l'ho fatto con amici, in autonomia: autobus interurbani, la barca sul fiume per entrare a Taman Negara e il bus che attraversa la frontiera fino a Singapore. Quattordici giorni e tredici notti lungo la costa ovest, dalla capitale allo stretto, ad agosto 2025; in più abbiamo aggiunto le isole Perhentian, sulla costa est, e trovi una scheda apposta. A Singapore sono stato tante volte.",
+    "Questo giro l'ho fatto nella seconda metà di agosto 2025, in cinque tra amici, in autonomia: autobus interurbani, la barca sul fiume per entrare a Taman Negara e il bus che attraversa la frontiera fino a Singapore. Quattordici giorni e tredici notti lungo la costa ovest, dalla capitale allo stretto; in più abbiamo aggiunto le isole Perhentian, sulla costa est, e trovi una scheda apposta. A Singapore sono stato tante volte.",
     "Sul sito c'è il racconto. Qui ci sono le tratte con chilometri e tempi, gli indirizzi, gli orari e i biglietti dei posti, le coordinate da aprire nel telefono, le due carte d'arrivo da compilare online (MDAC per la Malesia, SG Arrival Card per Singapore), le tasse sugli alloggi, le regole che a Singapore costano care, gli ospedali lungo il percorso e le due ambasciate.",
     "Prezzi, orari e regole li ho ricontrollati a dicembre 2026 sulle fonti ufficiali, elencate in fondo. Due novità da sapere: il KLIA Ekspres passa da 55 a 65 ringgit il 1° gennaio 2027, e a Singapore, dal 27 novembre al 3 gennaio, il Supertree Grove la sera è riservato a chi ha il biglietto del mercatino di Natale. Nomi degli alloggi e prezzi pagati nel diario non ci sono: dove manca il dato, ti dico dove guardare.",
   ],

@@ -22,7 +22,7 @@ export const guidaStopoverGolfo: Guida = {
   autore: 'Rick',
   verificatoAl: 'November 2026',
   intro: [
-    'I did this trip with friends, independently, using the stopovers of the Gulf airlines. It is not a classic itinerary: it is four separate blocks, each good for a 24 or 48-hour stopover, which put together make a week between November and March, the only season when you can be outdoors.',
+    'I saw these places on many stopovers in recent years, on the way to Asia, independently, using the stopovers of the Gulf airlines. It is not a classic itinerary: it is four separate blocks, each good for a 24 or 48-hour stopover, which put together make a week between November and March, the only season when you can be outdoors.',
     'Here you will find, for each day, the route from the airport, the places with address and coordinates, and then the rules that really matter in these three countries: who gives you the hotel and on what conditions, visas, alcohol, medicines, emergency numbers, embassies and consulates, hospitals.',
     'The conditions of the stopover programmes change often: the ones I give are the latest I checked on the airlines\' websites. Check them again there before booking.',
   ],

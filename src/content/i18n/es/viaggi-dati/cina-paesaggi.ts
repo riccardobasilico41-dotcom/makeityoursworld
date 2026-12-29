@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const cinaPaesaggiMeta: TripMeta = {
   tripSlug: 'cina-paesaggi',
   paeseSlug: 'cina',
+  compagnia: 'gruppo',
   ritmo: 'Exigente: dieciocho días entre parques, altitud y dos días de trek, con tres vuelos internos para coser las distancias',
   trasporti: 'Alta velocidad en Hunan, tres vuelos internos (Zhangjiajie-Chengdu, Chengdu-Lijiang, Lijiang-Guilin), conductor o autobús para los parques, dos días a pie por la Garganta del Salto del Tigre',
   stile: ['paesaggi', 'trekking', 'montagna'],
@@ -26,7 +27,7 @@ export const cinaPaesaggiMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'por libre, con vuelos internos y entradas a los parques reservados con antelación',
+    conChiSonoPartito: 'con otro grupito de amigos, en mayo de 2026, por libre, con vuelos internos y entradas a los parques reservados con antelación',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'Los dos días a lo largo de la Garganta del Salto del Tigre, Impression Lijiang bajo el glaciar, la balsa por el río Li a primera hora de la mañana',
     cosaCambierei: undefined,

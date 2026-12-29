@@ -1,9 +1,9 @@
 # Cina classica in 15 giorni: Pechino, Xi'an, Shanghai, Hong Kong e Macao
 
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche completi e verificati; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare — mancano date esatte, nomi degli alloggi e prezzi effettivamente pagati)
-**Periodo del viaggio:**
+**Periodo del viaggio:** agosto 2024
 **Durata:** 15 giorni, 14 notti
-**Compagni di viaggio:** con amici, in autonomia, con treni ad alta velocità prenotati dall'Italia
+**Compagni di viaggio:** con un gruppetto di amici, in autonomia, con treni ad alta velocità prenotati dall'Italia
 **Categoria:** Asia · Cina · grandi classici · alta velocità · megalopoli · storia
 
 ---
@@ -14,7 +14,7 @@ La Cina classica è il viaggio che tutti immaginano quando pensano alla Cina: la
 La mia impressione, detta come mi viene: la Cina è un bordello, ma che figata. In generale si mangia bene, anche se tendenzialmente molto piccante, e spesso non sai bene cosa hai ordinato: fa parte dell'esperienza.
 
 ## Scheda pratica
-- **Quando andare:** aprile-maggio o settembre-ottobre. Vanno evitati in ogni caso la Settimana d'oro (1-7 ottobre) e il Capodanno cinese: in quei giorni si muove mezzo paese, i treni sono esauriti da settimane e i siti diventano impraticabili. Anche i primi giorni di maggio sono festivi e affollati.
+- **Quando andare:** aprile-maggio o settembre-ottobre. Vanno evitati in ogni caso la Settimana d'oro (1-7 ottobre) e il Capodanno cinese: in quei giorni si muove mezzo paese, i treni sono esauriti da settimane e i siti diventano impraticabili. Anche i primi giorni di maggio sono festivi e affollati. Io ci sono andato ad agosto 2024 e faceva un caldo tremendo: d'estate al nord e sulla costa fa molto caldo e umido, e con le vacanze scolastiche cinesi i siti più famosi sono pieni.
 - **Documenti/visto:** passaporto con almeno 6 mesi di validità. Per i cittadini italiani l'ingresso è senza visto fino a 30 giorni consecutivi, in regime di esenzione prorogato fino al 31 dicembre 2028 (chi parte dopo il 2028 deve ricontrollare), con ingressi multipli ammessi. Hong Kong e Macao hanno una frontiera propria: si esce e si rientra, e ogni rientro nella Cina continentale apre un nuovo periodo di 30 giorni. Ogni straniero va registrato presso la polizia entro 24 ore dall'arrivo. Gli hotel lo fanno al check-in; chi dorme in appartamenti privati deve andarci di persona.
 - **Moneta:** renminbi/yuan (CNY). A Hong Kong si usa il dollaro di Hong Kong, a Macao la pataca (ma i dollari di Hong Kong sono accettati alla pari).
 - **Pagamenti, il punto critico numero uno:** la Cina continentale vive quasi del tutto senza contanti. **Alipay e WeChat Pay vanno installati, verificati e collegati a una carta Visa o Mastercard prima di partire**, con una connessione stabile e il passaporto a portata di mano: farlo una volta atterrati è molto più difficile. Le carte fisiche si usano solo negli hotel di fascia alta. Per legge i contanti non si possono rifiutare, ma molti piccoli esercenti non hanno il resto: vanno tenuti come riserva, non come metodo. Gli ATM che accettano carte estere esistono (i più affidabili sono Bank of China e ICBC), ma non sono tutti. **Il VPN va spento al momento del pagamento**, altrimenti l'antifrode blocca la transazione.

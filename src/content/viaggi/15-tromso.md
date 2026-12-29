@@ -1,15 +1,15 @@
 # Tromsø: la capitale artica, tra aurora, husky e cultura sami
 
 **Stato bozza:** 🟡 in lavorazione (itinerario, attività e aneddoti pronti — la chiusura è una bozza da rileggere; sezioni pratiche — prezzi, orari, come si prenota — completate con ricerca per farne una guida utile, non solo un ricordo; mancano ancora le foto)
-**Periodo del viaggio:** gennaio 2026
+**Periodo del viaggio:** fine gennaio 2026, dopo Abisko
 **Durata:** 5 giorni
-**Compagni di viaggio:** con amici
+**Compagni di viaggio:** con quattro amici
 **Categoria:** Europa · Norvegia · Tromsø · aurora boreale · inverno
 
 ---
 
 ## Apertura personale
-Di questo viaggio mi sono rimasti soprattutto flash più che un diario minuto per minuto: il freddo pungente appena scesi dall'aereo, il buio della notte polare interrotto dalle luci della città, e la sensazione (quella sì nitida) di aver visto l'aurora muoversi nel cielo per la prima volta. Le attività fatte, però, le ricordo bene, e qui sotto c'è tutto quello che serve per organizzarle: prezzi, come funzionano, quando prenotarle.
+Di questo viaggio mi sono rimasti soprattutto flash più che un diario minuto per minuto: il freddo pungente appena scesi dall'aereo, il buio della notte polare interrotto dalle luci della città, e la sensazione (quella sì nitida) di aver visto di nuovo l'aurora muoversi nel cielo, poche settimane dopo Abisko. Le attività fatte, però, le ricordo bene, e qui sotto c'è tutto quello che serve per organizzarle: prezzi, come funzionano, quando prenotarle.
 
 ## Scheda pratica
 - **Quando andare:** stagione dell'aurora, da fine settembre a fine marzo. È pieno inverno artico, con la notte polare nei mesi centrali (dicembre-gennaio) e quindi buio per gran parte della giornata.
@@ -92,7 +92,7 @@ La cucina locale ruota molto intorno al granchio reale (kongekrabbe) e al baccal
 | Whale watching (facoltativo) | 130-260 € |
 
 ## Chiusura personale
-Quello che mi è rimasto di più è il buio della notte polare interrotto dalle luci della città, e l'aurora vista muoversi nel cielo per la prima volta. Siamo usciti a cercarla due volte: la prima subito fuori città, la seconda quasi fino alla Svezia.
+Quello che mi è rimasto di più è il buio della notte polare interrotto dalle luci della città, e l'aurora vista muoversi nel cielo ancora una volta, dopo Abisko. Siamo usciti a cercarla due volte: la prima subito fuori città, la seconda quasi fino alla Svezia.
 
 La slitta con i cani è stata bella, ma non la rifarei: mi è sembrata un po' così così. Io però con gli animali sono sensibile, quindi conta relativamente: resta comunque un'esperienza molto bella.
 

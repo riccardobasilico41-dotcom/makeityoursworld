@@ -1,9 +1,9 @@
 # Classic China in 15 Days: Beijing, Xi'an, Shanghai, Hong Kong and Macau
 
 **Stato bozza:** 🟡 in progress
-**Periodo del viaggio:**
+**Periodo del viaggio:** August 2024
 **Durata:** 15 days, 14 nights
-**Compagni di viaggio:** with friends, independent, with high-speed trains booked from Italy
+**Compagni di viaggio:** with a small group of friends, independent, with high-speed trains booked from Italy
 **Categoria:** Asia · Cina · grandi classici · alta velocità · megalopoli · storia
 
 ---
@@ -14,7 +14,7 @@ Classic China is the trip everyone pictures when they think of China: the Great 
 My impression, straight out: China is total chaos, but what a blast. In general you eat well, though the food tends to be very spicy, and you often don't quite know what you've ordered: that's part of the experience.
 
 ## Scheda pratica
-- **When to go:** April-May or September-October. In any case avoid Golden Week (October 1-7) and Chinese New Year: half the country is on the move, trains are sold out weeks ahead and the booking sites become unusable. The first days of May are also holidays and crowded.
+- **When to go:** April-May or September-October. In any case avoid Golden Week (October 1-7) and Chinese New Year: half the country is on the move, trains are sold out weeks ahead and the booking sites become unusable. The first days of May are also holidays and crowded. I went in August 2024 and it was ferociously hot: in summer the north and the coast are very hot and humid, and with the Chinese school holidays the most famous sites are packed.
 - **Documents/visa:** passport valid for at least 6 months. Citizens of the UK, Italy and most other EU countries can enter visa-free for up to 30 consecutive days, under an exemption extended through December 31, 2028 (if you travel after 2028, check again), with multiple entries allowed; check the rules for your nationality, because the list doesn't include everyone (US citizens, for example, still need a visa, unless they use the 240-hour visa-free transit to a third country). Hong Kong and Macau have their own border: you leave and re-enter, and each re-entry into mainland China starts a new 30-day period. Every foreigner must be registered with the police within 24 hours of arrival. Hotels do it at check-in; if you're staying in a private apartment you have to go in person.
 - **Currency:** renminbi/yuan (CNY). Hong Kong uses the Hong Kong dollar, Macau the pataca (but Hong Kong dollars are accepted at par).
 - **Payments, critical point number one:** mainland China lives almost entirely without cash. **Alipay and WeChat Pay must be installed, verified and linked to a Visa or Mastercard before you leave**, with a stable connection and your passport at hand: doing it once you've landed is much harder. Physical cards only work in high-end hotels. By law cash can't be refused, but many small vendors don't have change: keep it as a backup, not as your main method. ATMs that accept foreign cards exist (the most reliable are Bank of China and ICBC), but not all of them do. **Turn the VPN off when paying**, otherwise the anti-fraud system blocks the transaction.

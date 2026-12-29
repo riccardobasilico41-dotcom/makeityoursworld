@@ -3,7 +3,7 @@ import { guidaCinaClassica as cn } from './cina-classica'
 
 /**
  * Guida PDF «Cina dei paesaggi». Il racconto viene da src/content/viaggi/17-cina-paesaggi.md
- * (18 giorni con amici, in autonomia, voli interni e alta velocità).
+ * (18 giorni a maggio 2026 con un gruppetto di amici, in autonomia, voli interni e alta velocità).
  * Le parti di Paese (ingresso, soldi, salute, ambasciata, frasario) sono le stesse della guida
  * Cina classica, da Viaggiare Sicuri (agg. 08/10/2026); qui si aggiungono i consolati
  * competenti per Chongqing, Sichuan, Yunnan, Hunan e Guangxi.
@@ -20,7 +20,7 @@ export const guidaCinaPaesaggi: Guida = {
   titolo: 'Cina dei paesaggi',
   sottotitolo: 'Chongqing, Zhangjiajie, Chengdu, lo Yunnan e il fiume Li: diciotto giorni di montagne, gole e torri carsiche, con quello che serve per rifarli.',
   intro: [
-    'Questo giro l\'ho fatto con amici, in autonomia, con voli interni e treni veloci prenotati in anticipo: diciotto giorni da Chongqing a Guilin passando per i pilastri di Zhangjiajie, i panda di Chengdu, Lijiang, la Gola del Salto della Tigre e Yangshuo.',
+    'Questo giro l\'ho fatto a maggio 2026, con un altro gruppetto di amici, in autonomia, con voli interni e treni veloci prenotati in anticipo: diciotto giorni da Chongqing a Guilin passando per i pilastri di Zhangjiajie, i panda di Chengdu, Lijiang, la Gola del Salto della Tigre e Yangshuo.',
     'È un viaggio di quote e di prenotazioni: ascensori, funivie, spettacoli e basi dei panda hanno fasce orarie e quote giornaliere. Questa guida mette in fila tempi, distanze, coordinate, i contatti ufficiali e le cose da sistemare prima di partire.',
     'Le regole d\'ingresso e i contatti li ho ricontrollati a dicembre 2026. I siti dei parchi cinesi non si lasciano consultare bene dall\'estero: dove non ho potuto verificare un prezzo o un orario non l\'ho scritto.',
   ],

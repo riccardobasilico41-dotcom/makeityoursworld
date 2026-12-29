@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress
 **Periodo del viaggio:**
 **Durata:** 7 days if done back to back; each block is designed to work on its own in 24-48 hours
-**Compagni di viaggio:** with friends, on our own, using the stopover programs of the Gulf airlines
+**Compagni di viaggio:** several stopovers in recent years, on the way to Asia, independently, using the stopover programs of the Gulf airlines
 **Categoria:** Medio Oriente · Emirati Arabi Uniti · Qatar · Arabia Saudita · stopover · architettura · deserto
 
 ---
@@ -120,7 +120,7 @@ In the evening we went to the **Corniche**, which on Thursday is the city's soci
 - **Sharjah (half a day from Dubai):** the Museum of Islamic Civilization and the restored old town, in the emirate where alcohol is banned completely. We went: it's in day 2.
 - **Northern Qatar (+1 day from Doha):** Al Zubarah, the abandoned villages and Serra's slabs in the desert.
 - **AlUla (+2 days from Jeddah):** Hegra, the second Nabataean city after Petra, reachable on a domestic flight and covered by the 4 days of the stopover visa.
-- **Full Saudi Arabia (+12 days):** the site has a dedicated itinerary.
+- **Full Saudi Arabia (+8 days, 11 with the Asir):** the site has a dedicated itinerary.
 
 ## Dove abbiamo dormito
 - **Dubai:** with Dubai Connect the hotel is assigned and you don't choose. Outside the program, Deira and Bur Dubai for low prices and the metro, Downtown to be under the Burj Khalifa.

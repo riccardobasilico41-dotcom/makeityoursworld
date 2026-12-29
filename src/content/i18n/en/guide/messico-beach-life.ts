@@ -156,7 +156,7 @@ export const guidaMessicoBeachLife: Guida = {
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
-    'We crossed the Yucatán with friends, from one coast to the other, in a private van with a driver and the support of a local agency. The driver, Manuel, booked guides and lunches along the way: without him some of the tightly packed days would not have been possible. I have been to Mexico several times, in summer and in winter: the whale shark, though, has to be looked for in its season, from mid-May to mid-September.',
+    'We crossed the Yucatán over New Year 2024-25, with a good-sized group of friends, from one coast to the other, in a minibus with a driver. On my earlier trips to Mexico we had our own rental car. The driver, Manuel, booked guides and lunches along the way: without him some of the tightly packed days would not have been possible. I have been to Mexico several times, in summer and in winter: the whale shark, though, has to be looked for in its season, from mid-May to mid-September.',
     'Here you will find the routes with kilometres and times, the 2026 opening hours and prices of the archaeological sites, the ferry to Holbox, the Visitax, the peninsula\'s two time zones, consulates and hospitals, and a Spanish phrasebook. The days are numbered 1 to 13: on the website the first one is «Day 0».',
     'I checked the information again in December 2026. Prices at the Yucatán sites changed several times in 2026 (Chichén Itzá got a single ticket, Tulum the Parque del Jaguar): always check the source before you go.',
   ],
@@ -512,7 +512,7 @@ export const guidaMessicoBeachLife: Guida = {
         { nome: 'ADO', cosa: 'Buses from Cancún airport and between cities', web: 'ado.com.mx', stato: 'usato', fonti: ['ado'] },
         { nome: 'Holbox Express', cosa: 'Chiquilá-Holbox ferry', telefono: '+52 984 187 3326', web: 'holboxexpress.com', stato: 'non-provato', avviso: 'Phone number from a 2023 article: confirm it again.', fonti: ['ruptura-ferry'] },
         { nome: '9 Hermanos', cosa: 'Chiquilá-Holbox ferry', telefono: '+52 984 108 7514', stato: 'non-provato', avviso: 'Phone number from a 2023 article: confirm it again.', fonti: ['ruptura-ferry'] },
-        { nome: 'Private van with driver and local agency', cosa: 'All the transfers from Cancún to Holbox; the driver booked guides and lunches', stato: 'usato', avviso: 'Contact details not published in the trip.', fonti: [] },
+        { nome: 'Minibus with driver', cosa: 'All the transfers from Cancún to Holbox; the driver booked guides and lunches', stato: 'usato', avviso: 'Contact details not published in the trip.', fonti: [] },
       ],
     },
     {
@@ -526,7 +526,7 @@ export const guidaMessicoBeachLife: Guida = {
   budget: {
     righe: [
       { voce: 'Flight Italy-Cancún' },
-      { voce: 'Private van with driver and local agency', nota: 'package, price not recorded' },
+      { voce: 'Minibus with driver', nota: 'price not recorded' },
       { voce: 'ADO airport-downtown bus', costo: 'about 140 MXN' },
       { voce: 'Visitax', costo: 'a little under 300 MXN', nota: '2.5 UMA in 2026' },
       { voce: 'Chichén Itzá', costo: '697 MXN', nota: '2026 single ticket' },

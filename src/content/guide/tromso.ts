@@ -16,7 +16,7 @@ import {
 
 /**
  * Guida PDF «Tromsø: la capitale artica». Il racconto viene da
- * src/content/viaggi/15-tromso.md: viaggio fatto da Rick a gennaio 2026, di cui
+ * src/content/viaggi/15-tromso.md: viaggio fatto da Rick a fine gennaio 2026 (dopo Abisko, con quattro amici), di cui
  * restano pochi ricordi diretti. La prima persona è solo per quelli
  * confermati (le due uscite per l'aurora, il giudizio sulla slitta con i
  * cani, le attività fatte); il resto è scritto in forma impersonale.
@@ -37,7 +37,7 @@ export const guidaTromso: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'A Tromsø sono andato a gennaio 2026, con amici, per cinque giorni con un\'unica base in centro. Di quel viaggio mi restano più flash che un diario: il freddo pungente appena scesi dall\'aereo, il buio della notte polare interrotto dalle luci della città, l\'aurora vista muoversi nel cielo per la prima volta.',
+    'A Tromsø sono andato a fine gennaio 2026, dopo Abisko, con quattro amici, per cinque giorni con un\'unica base in centro. Di quel viaggio mi restano più flash che un diario: il freddo pungente appena scesi dall\'aereo, il buio della notte polare interrotto dalle luci della città, l\'aurora vista muoversi nel cielo ancora una volta.',
     'Le attività però le ricordo bene: caccia all\'aurora, slitta con gli husky, mezza giornata con le renne e una guida sami. Qui ci sono prezzi, orari e indirizzi per organizzarle, più la città da vedere tra un\'uscita e l\'altra.',
     'Ho ricontrollato tutto a dicembre 2026. Le escursioni cambiano prezzo durante la stagione: le cifre sono «a partire da», guarda sempre il sito dell\'operatore.',
   ],
@@ -81,7 +81,7 @@ export const guidaTromso: Guida = {
       titolo: 'Caccia all\'aurora in minibus',
       paginaSito: '/esperienze/norvegia/aurora-chase-minibus-tromso',
       racconto:
-        'La serata è per l\'aurora, con una guida e un minibus. Si esce dalla città per allontanarsi dalle luci e si insegue il cielo sereno, a volte lungo la costa, a volte nell\'entroterra, in certe sere fino in Finlandia: partenza e meta le decidono le guide all\'ultimo, su meteo e indice dell\'aurora. Noi siamo usciti due volte. La prima siamo rimasti subito fuori città, la seconda siamo dovuti andare molto più in là, praticamente verso la Svezia. È lì che ho visto l\'aurora muoversi nel cielo per la prima volta.',
+        'La serata è per l\'aurora, con una guida e un minibus. Si esce dalla città per allontanarsi dalle luci e si insegue il cielo sereno, a volte lungo la costa, a volte nell\'entroterra, in certe sere fino in Finlandia: partenza e meta le decidono le guide all\'ultimo, su meteo e indice dell\'aurora. Noi siamo usciti due volte. La prima siamo rimasti subito fuori città, la seconda siamo dovuti andare molto più in là, praticamente verso la Svezia. È lì che ho visto di nuovo l\'aurora muoversi nel cielo.',
       tratte: [],
       senzaStrada: 'Il percorso lo decide la guida la sera stessa: da pochi chilometri fuori città fino al confine con Svezia o Finlandia. Si parte in serata e si rientra dopo mezzanotte, 6-8 ore in tutto.',
       luoghi: [

@@ -6,7 +6,7 @@ export const bulgaria: Paese = {
   continente: 'Europa',
   titolo: 'Bulgaria on the snow: sci a Bansko e il Monastero di Rila',
   descrizione:
-    'Cinque-sei giorni sulle piste oneste ed economiche di Bansko, con il colpo di scena finale del Monastero di Rila, il più grande e importante monastero ortodosso di Bulgaria. Una parentesi sciistica esotica, fuori dal solito giro alpino.',
+    'Cinque giorni sulle piste oneste ed economiche di Bansko, con il colpo di scena finale del Monastero di Rila, il più grande e importante monastero ortodosso di Bulgaria. Una parentesi sciistica esotica, fuori dal solito giro alpino.',
   periodoMigliore: 'stagione sciistica, dicembre-aprile',
   durataConsigliata: '5-6 giorni',
   budgetIndicativo: 'skipass giornaliero adulti a Bansko 45 € (2026/27), cena in mehana 15-20 € a testa: tra le destinazioni sciistiche più economiche d\'Europa',

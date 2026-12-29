@@ -178,7 +178,7 @@ export const esperienzeNorvegia: Esperienza[] = [
     cosaPortare: "heavy layers, you stand still outdoors for long stretches waiting for clear sky; many operators provide extra thermal suits",
     perChiEAdatta: "anyone, no physical difficulty; but it's a long evening outdoors, to be factored in for anyone who really suffers from the cold",
     miaEsperienza:
-      "It's the sharpest memory of the whole trip: after waiting in the cold, I saw the aurora start moving across the sky for the first time.",
+      "It's the sharpest memory of the whole trip: after waiting in the cold, I saw the aurora start moving across the sky again, having already seen it in Abisko.",
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['tromso'],

@@ -53,7 +53,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
-    'I wanted a New Year unlike any before: no big dinner, just darkness, real cold and the chance to see the aurora. I spent it in a well-known pub in Kiruna, between 2025 and 2026, then two nights in Abisko with the Aurora Sky Station chairlift and the snowmobile. The thermometer reached -25/-26 °C: a dry cold that, if you wrap up well, does not get into your bones. Your nose is another story.',
+    'I wanted a New Year unlike any before: no big dinner, just darkness, real cold and the chance to see the aurora. We spent it, the two of us, in a well-known pub in Kiruna, between 2025 and 2026, then two nights in Abisko with the Aurora Sky Station chairlift and the snowmobile. The thermometer reached -25/-26 °C: a dry cold that, if you wrap up well, does not get into your bones. Your nose is another story.',
     'Here you will find the flights and trains of the trip, the 2026-27 season prices of the Aurora Sky Station, the LKAB mine and the ICEHOTEL, daylight hours, the embassy and hospitals, the budget in kronor and a Swedish phrasebook.',
     'The trip was organised by an agency and the prices in the quote are not today\'s: some have changed quite a lot. I rechecked them in December 2026. Before booking, always look at the source.',
   ],
@@ -76,7 +76,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       titolo: 'Milan → Stockholm',
       paginaSito: '/destinazioni/svezia/stoccolma',
       racconto:
-        'Evening flight from Milan, landing at Stockholm Arlanda late in the evening. I slept at the Radisson Blu Royal Viking, next to the central station: a transit night before the next day\'s flight to Kiruna.',
+        'Evening flight from Milan, landing at Stockholm Arlanda late in the evening. We slept at the Radisson Blu Royal Viking, next to the central station: a transit night before the next day\'s flight to Kiruna.',
       tratte: [
         { da: 'Milan', a: 'Stockholm Arlanda', km: 1650, minuti: 165, mezzo: 'flight' },
         { da: 'Arlanda', a: 'Stockholm Central', km: 42, minuti: 18, mezzo: 'Arlanda Express' },
@@ -94,7 +94,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       titolo: 'Kiruna, New Year',
       paginaSito: '/destinazioni/svezia/kiruna',
       racconto:
-        'In the morning, the flight to Kiruna. In the afternoon, the first walk around town: the red wooden church and the centre, which is moving piece by piece because of the expansion of the LKAB iron mine. I spent New Year in town, in a well-known pub in the centre: I think it was called the Bishops Arms. The cold made itself felt right away. I slept at STF Malmfältens Folkhögskola.',
+        'In the morning, the flight to Kiruna. In the afternoon, the first walk around town: the red wooden church and the centre, which is moving piece by piece because of the expansion of the LKAB iron mine. We spent New Year in town, in a well-known pub in the centre: I think it was called the Bishops Arms. The cold made itself felt right away. We slept at STF Malmfältens Folkhögskola.',
       tratte: [
         { da: 'Stockholm Arlanda', a: 'Kiruna (KRN)', km: 990, minuti: 95, mezzo: 'domestic flight' },
         { da: 'Kiruna Airport', a: 'Malmfältens Folkhögskola', km: 11, minuti: 13, mezzo: 'airport bus or taxi', nelMioViaggio: 'about 20 minutes by bus' },
@@ -115,7 +115,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       titolo: 'Abisko and the Aurora Sky Station',
       paginaSito: '/esperienze/svezia/aurora-sky-station',
       racconto:
-        'Train from Kiruna to Abisko, a good hour through ever barer landscape. I settled in at STF Abisko Turiststation, the mountain station inside the national park, where the Aurora Sky Station chairlift starts. The first evening I went up there, and it was wow: an experience hard to put into words.',
+        'Train from Kiruna to Abisko, a good hour through ever barer landscape. We settled in at STF Abisko Turiststation, the mountain station inside the national park, where the Aurora Sky Station chairlift starts. The first evening we went up there, and it was wow: an experience hard to put into words.',
       tratte: [
         { da: 'Kiruna', a: 'Abisko Turiststation', km: 96, minuti: 75, mezzo: 'train', nelMioViaggio: 'a good hour' },
       ],
@@ -139,7 +139,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       titolo: 'Abisko, snowmobile and aurora',
       paginaSito: '/esperienze/svezia/motoslitta-lago-ghiacciato',
       racconto:
-        'A full day, with the snowmobile on the park\'s frozen lake: the most adrenaline-filled activity of the trip. No huskies: we chose the snowmobile. That evening the aurora showed up, though not for long. I slept again at STF Abisko Turiststation.',
+        'A full day, with the snowmobile on the park\'s frozen lake: the most adrenaline-filled activity of the trip. No huskies: we chose the snowmobile. That evening the aurora showed up, though not for long. We slept again at STF Abisko Turiststation.',
       tratte: [],
       senzaStrada: 'No transfers: the excursions leave from the STF station or the village, with pick-up by the operator.',
       luoghi: [
@@ -176,7 +176,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       titolo: 'Kiruna → Stockholm and home',
       paginaSito: '/destinazioni/svezia/stoccolma',
       racconto:
-        'The afternoon flight, at 16:40, took me back to Stockholm, again to the Radisson Blu Royal Viking. The next day, the flight to Milan at 17:35, landing in the evening.',
+        'The afternoon flight, at 16:40, took us back to Stockholm, again to the Radisson Blu Royal Viking. The next day, the flight to Milan at 17:35, landing in the evening.',
       tratte: [
         { da: 'Elite Hotel Frost', a: 'Kiruna Airport', km: 5, minuti: 7, mezzo: 'airport bus or taxi' },
         { da: 'Kiruna', a: 'Stockholm Arlanda', km: 990, minuti: 95, mezzo: 'domestic flight' },

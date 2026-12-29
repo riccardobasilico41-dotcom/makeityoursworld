@@ -30,7 +30,7 @@ export const messicoBeachLifeMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: undefined,
+    conChiSonoPartito: 'con un bel gruppetto di amici, a Capodanno 2024-25, in pullmino con autista',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: "Salterei Izamal e darei quel tempo a Mérida, che è molto bella e ha tanto da fare intorno, tra cenote e rovine. E con un giorno in più rallenterei su Bacalar, che ho visto solo in giornata.",

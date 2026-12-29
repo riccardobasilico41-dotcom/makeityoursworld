@@ -1,7 +1,7 @@
 # Brighton, las Seven Sisters y el Támesis de Kingston y Richmond: tres días al sur de Londres
 
 **Stato bozza:** 🟡 en elaboración (lugares visitados por Rick, reunidos en una ruta práctica; información práctica verificada en noviembre de 2026, a comprobar antes de salir; recuerdos en primera persona solo los que da Rick, ninguno inventado)
-**Periodo del viaggio:**
+**Periodo del viaggio:** 2022, cuando vivía en Londres
 **Durata:** 3 días, 2 noches; cada etapa se puede hacer también en el día desde Londres
 **Compagni di viaggio:** lugares que visité en excursiones de un día o de fin de semana desde Londres (estudié en Kingston upon Thames), ordenados en una ruta en tren desde Londres, a pie junto al Támesis y en autobús por la costa, sin coche
 **Categoria:** Europa · Inghilterra · Londra · Kingston upon Thames · Richmond Park · Brighton · Seven Sisters · South Downs · mare · scogliere · parchi · trekking · treno

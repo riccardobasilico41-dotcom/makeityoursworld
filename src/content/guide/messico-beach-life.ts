@@ -154,7 +154,7 @@ export const guidaMessicoBeachLife: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'Lo Yucatán l\'abbiamo attraversato con amici, da una costa all\'altra, su un van privato con autista e il supporto di un\'agenzia locale. Il driver, Manuel, prenotava guide e pranzi lungo la strada: senza di lui alcune giornate a tappe serrate non sarebbero state possibili. In Messico sono stato più volte, d\'estate e d\'inverno: lo squalo balena però va cercato nella sua stagione, da metà maggio a metà settembre.',
+    'Lo Yucatán l\'abbiamo attraversato a Capodanno 2024-25, con un bel gruppetto di amici, da una costa all\'altra, su un pullmino con autista. Nei viaggi precedenti in Messico avevamo un\'auto a noleggio nostra. Il driver, Manuel, prenotava guide e pranzi lungo la strada: senza di lui alcune giornate a tappe serrate non sarebbero state possibili. In Messico sono stato più volte, d\'estate e d\'inverno: lo squalo balena però va cercato nella sua stagione, da metà maggio a metà settembre.',
     'Qui ci sono le tratte con chilometri e tempi, gli orari e i prezzi 2026 dei siti archeologici, il traghetto per Holbox, la Visitax, i due fusi orari della penisola, consolati e ospedali, e un frasario di spagnolo. I giorni sono numerati da 1 a 13: sul sito il primo è il «Giorno 0».',
     'Ho ricontrollato i dati a dicembre 2026. I prezzi dei siti dello Yucatán sono cambiati più volte nel 2026 (a Chichén Itzá è arrivato il biglietto unico, a Tulum il Parque del Jaguar): prima di partire guarda sempre la fonte.',
   ],
@@ -510,7 +510,7 @@ export const guidaMessicoBeachLife: Guida = {
         { nome: 'ADO', cosa: 'Bus dall\'aeroporto di Cancún e fra le città', web: 'ado.com.mx', stato: 'usato', fonti: ['ado'] },
         { nome: 'Holbox Express', cosa: 'Traghetto Chiquilá-Holbox', telefono: '+52 984 187 3326', web: 'holboxexpress.com', stato: 'non-provato', avviso: 'Telefono da un articolo del 2023: riconfermalo.', fonti: ['ruptura-ferry'] },
         { nome: '9 Hermanos', cosa: 'Traghetto Chiquilá-Holbox', telefono: '+52 984 108 7514', stato: 'non-provato', avviso: 'Telefono da un articolo del 2023: riconfermalo.', fonti: ['ruptura-ferry'] },
-        { nome: 'Van privato con autista e agenzia locale', cosa: 'Tutti i trasferimenti da Cancún a Holbox; il driver prenotava guide e pranzi', stato: 'usato', avviso: 'Contatti non pubblicati nel viaggio.', fonti: [] },
+        { nome: 'Pullmino con autista', cosa: 'Tutti i trasferimenti da Cancún a Holbox; il driver prenotava guide e pranzi', stato: 'usato', avviso: 'Contatti non pubblicati nel viaggio.', fonti: [] },
       ],
     },
     {
@@ -524,7 +524,7 @@ export const guidaMessicoBeachLife: Guida = {
   budget: {
     righe: [
       { voce: 'Volo Italia-Cancún' },
-      { voce: 'Van privato con autista e agenzia locale', nota: 'pacchetto, prezzo non annotato' },
+      { voce: 'Pullmino con autista', nota: 'prezzo non annotato' },
       { voce: 'Bus ADO aeroporto-centro', costo: 'circa 140 MXN' },
       { voce: 'Visitax', costo: 'poco meno di 300 MXN', nota: '2,5 UMA nel 2026' },
       { voce: 'Chichén Itzá', costo: '697 MXN', nota: 'biglietto unico 2026' },

@@ -20,7 +20,7 @@ export const florida360Meta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'organizado a través de un tour operador (WeRoad), con coche de alquiler self-drive',
+    conChiSonoPartito: 'en grupo, con un viaje organizado por WeRoad, en coches de alquiler self-drive (Sixt)',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'El Seven Mile Bridge en los Cayos, el Saturn V en el Kennedy Space Center, el tour en airboat por los Everglades',
     cosaCambierei: undefined,

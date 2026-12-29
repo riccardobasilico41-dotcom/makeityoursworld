@@ -26,7 +26,7 @@ export const stopoverGolfoMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'por cuenta propia, usando los programas de escala de las aerolíneas del Golfo',
+    conChiSonoPartito: 'varias escalas en los últimos años, de camino a Asia, por cuenta propia, usando los programas de escala de las aerolíneas del Golfo',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'El creek de Dubái en abra, la luz bajo la cúpula del Louvre Abu Dabi, las dunas que entran en el agua en Khor Al Adaid',
     cosaCambierei: undefined,

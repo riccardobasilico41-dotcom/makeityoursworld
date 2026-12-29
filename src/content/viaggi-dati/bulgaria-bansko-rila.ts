@@ -10,6 +10,7 @@ import type { TripMeta } from '@/lib/types'
 export const bulgariaBanskoRilaMeta: TripMeta = {
   tripSlug: 'bulgaria-bansko-rila',
   paeseSlug: 'bulgaria',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [12, 1, 2, 3, 4],
   ritmo: 'Rilassato — tre giorni pieni sulle piste, un giorno di visita al monastero lungo il tragitto di rientro',
@@ -28,7 +29,7 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: 'Non mi aspettavo grandi cose dallo sci in Bulgaria, ed è esattamente quello che ho trovato: piste carine, ben tenute, niente di esagerato rispetto alle Alpi. Ma è proprio questo il bello — andarci non è tanto per lo sci in sé, quanto per l\'esperienza esotica di sciare in un angolo d\'Europa che raramente finisce nei programmi delle vacanze bianche.',
-    conChiSonoPartito: 'auto a noleggio da Sofia, guidata fino a Bansko',
+    conChiSonoPartito: 'in tre, per un addio al celibato; auto a noleggio da Sofia, guidata fino a Bansko',
     cosaCercavo: 'un weekend diverso, economico, con un finale a sorpresa',
     treEsperienzePiuBelle: 'La discesa notturna illuminata di 7,5 km, le giornate sulle piste di Bansko, gli affreschi del Monastero di Rila',
     cosaCambierei: undefined,
@@ -61,8 +62,8 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
       imageAlt: 'Una seggiovia della Bansko Ski Zone sale verso la cresta innevata vicino al Todorka Peak',
     },
     {
-      titoloGiorno: 'Giorno 5 — Escursione al Monastero di Rila',
-      tratta: 'Bansko → Monastero di Rila → Sofia',
+      titoloGiorno: 'Giorno 5 — Monastero di Rila, Sofia e rientro',
+      tratta: 'Bansko → Monastero di Rila → Sofia → aeroporto',
       pernottamento: 'una notte in centro a Sofia (nome dell\'hotel non ricordato)',
       statoPernottamento: 'provato',
       intensita: 'medio',
@@ -70,16 +71,6 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
       destinazioneSlug: 'monastero-rila',
       immagine: '/images/viaggi/bulgaria-bansko-rila/giorno-5-rila-monastero.jpg',
       imageAlt: 'La Chiesa della Natività della Vergine al Monastero di Rila, con le cupole e il portico interamente affrescato',
-    },
-    {
-      titoloGiorno: 'Giorno 6 — Rientro',
-      tratta: 'Sofia → aeroporto → rientro',
-      pernottamento: 'nessun pernottamento (giorno di partenza)',
-      statoPernottamento: 'provato',
-      intensita: 'leggero',
-      destinazioneSlug: 'monastero-rila',
-      immagine: '/images/viaggi/bulgaria-bansko-rila/giorno-6-rientro.jpg',
-      imageAlt: 'Un aereo in fase di atterraggio in cielo sereno, in avvicinamento a Sofia per il rientro',
     },
   ],
   budget: [

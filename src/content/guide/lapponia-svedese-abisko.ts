@@ -51,7 +51,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'Volevo un Capodanno diverso da tutti quelli passati: niente cenone, solo buio, freddo vero e la possibilità di vedere l\'aurora. L\'ho passato in un pub famoso di Kiruna, tra il 2025 e il 2026, poi due notti ad Abisko con la seggiovia dell\'Aurora Sky Station e la motoslitta. Il termometro è arrivato a -25/-26 °C: un freddo secco, che se ti copri bene non entra nelle ossa. Il naso è un\'altra storia.',
+    'Volevo un Capodanno diverso da tutti quelli passati: niente cenone, solo buio, freddo vero e la possibilità di vedere l\'aurora. L\'ho passato in coppia, in un pub famoso di Kiruna, tra il 2025 e il 2026, poi due notti ad Abisko con la seggiovia dell\'Aurora Sky Station e la motoslitta. Il termometro è arrivato a -25/-26 °C: un freddo secco, che se ti copri bene non entra nelle ossa. Il naso è un\'altra storia.',
     'Qui ci sono i voli e i treni del giro, i prezzi della stagione 2026-27 di Aurora Sky Station, miniera LKAB e ICEHOTEL, gli orari della luce, l\'ambasciata e gli ospedali, il budget in corone e un frasario di svedese.',
     'Il giro l\'ha organizzato un\'agenzia e i prezzi del preventivo non sono quelli di oggi: alcuni sono cambiati parecchio. Li ho ricontrollati a dicembre 2026. Prima di prenotare guarda sempre la fonte.',
   ],
@@ -74,7 +74,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       titolo: 'Milano → Stoccolma',
       paginaSito: '/destinazioni/svezia/stoccolma',
       racconto:
-        'Volo serale da Milano e atterraggio a Stoccolma Arlanda in tarda serata. Ho dormito al Radisson Blu Royal Viking, accanto alla stazione centrale: una notte di transito prima del volo per Kiruna del giorno dopo.',
+        'Volo serale da Milano e atterraggio a Stoccolma Arlanda in tarda serata. Abbiamo dormito al Radisson Blu Royal Viking, accanto alla stazione centrale: una notte di transito prima del volo per Kiruna del giorno dopo.',
       tratte: [
         { da: 'Milano', a: 'Stoccolma Arlanda', km: 1650, minuti: 165, mezzo: 'volo' },
         { da: 'Arlanda', a: 'Stoccolma Centrale', km: 42, minuti: 18, mezzo: 'Arlanda Express' },
@@ -92,7 +92,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       titolo: 'Kiruna, Capodanno',
       paginaSito: '/destinazioni/svezia/kiruna',
       racconto:
-        'La mattina il volo per Kiruna. Nel pomeriggio il primo giro della città: la chiesa di legno rossa e il centro, che si sposta pezzo per pezzo per l\'espansione della miniera di ferro LKAB. Il Capodanno l\'ho passato in città, in un pub famoso del centro: mi sembra si chiamasse Bishops Arms. Il freddo si è fatto sentire da subito. Ho dormito allo STF Malmfältens Folkhögskola.',
+        'La mattina il volo per Kiruna. Nel pomeriggio il primo giro della città: la chiesa di legno rossa e il centro, che si sposta pezzo per pezzo per l\'espansione della miniera di ferro LKAB. Il Capodanno l\'abbiamo passato in città, in un pub famoso del centro: mi sembra si chiamasse Bishops Arms. Il freddo si è fatto sentire da subito. Abbiamo dormito allo STF Malmfältens Folkhögskola.',
       tratte: [
         { da: 'Stoccolma Arlanda', a: 'Kiruna (KRN)', km: 990, minuti: 95, mezzo: 'volo interno' },
         { da: 'Aeroporto di Kiruna', a: 'Malmfältens Folkhögskola', km: 11, minuti: 13, mezzo: 'bus dei voli o taxi', nelMioViaggio: 'circa 20 minuti in bus' },
@@ -113,7 +113,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       titolo: 'Abisko e l\'Aurora Sky Station',
       paginaSito: '/esperienze/svezia/aurora-sky-station',
       racconto:
-        'Treno da Kiruna ad Abisko, un\'ora abbondante in un paesaggio sempre più spoglio. Mi sono sistemato allo STF Abisko Turiststation, la stazione di montagna dentro il parco nazionale, da cui parte la seggiovia dell\'Aurora Sky Station. La prima sera sono salito lassù, ed è stato wow: un\'esperienza difficile da spiegare a parole.',
+        'Treno da Kiruna ad Abisko, un\'ora abbondante in un paesaggio sempre più spoglio. Ci siamo sistemati allo STF Abisko Turiststation, la stazione di montagna dentro il parco nazionale, da cui parte la seggiovia dell\'Aurora Sky Station. La prima sera siamo saliti lassù, ed è stato wow: un\'esperienza difficile da spiegare a parole.',
       tratte: [
         { da: 'Kiruna', a: 'Abisko Turiststation', km: 96, minuti: 75, mezzo: 'treno', nelMioViaggio: 'un\'ora abbondante' },
       ],
@@ -137,7 +137,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       titolo: 'Abisko, motoslitta e aurora',
       paginaSito: '/esperienze/svezia/motoslitta-lago-ghiacciato',
       racconto:
-        'Giornata piena, con la motoslitta sul lago ghiacciato del parco: l\'attività più adrenalinica del viaggio. Niente husky: abbiamo scelto la motoslitta. Quella sera l\'aurora si è fatta vedere, anche se non a lungo. Ho dormito ancora allo STF Abisko Turiststation.',
+        'Giornata piena, con la motoslitta sul lago ghiacciato del parco: l\'attività più adrenalinica del viaggio. Niente husky: abbiamo scelto la motoslitta. Quella sera l\'aurora si è fatta vedere, anche se non a lungo. Abbiamo dormito ancora allo STF Abisko Turiststation.',
       tratte: [],
       senzaStrada: 'Nessuno spostamento: le escursioni partono dalla stazione STF o dal paese, con ritiro dell\'operatore.',
       luoghi: [
@@ -174,7 +174,7 @@ export const guidaLapponiaSvedeseAbisko: Guida = {
       titolo: 'Kiruna → Stoccolma e rientro',
       paginaSito: '/destinazioni/svezia/stoccolma',
       racconto:
-        'Il volo del pomeriggio, alle 16:40, mi ha riportato a Stoccolma, di nuovo al Radisson Blu Royal Viking. Il giorno dopo il volo per Milano alle 17:35, con atterraggio in serata.',
+        'Il volo del pomeriggio, alle 16:40, ci ha riportati a Stoccolma, di nuovo al Radisson Blu Royal Viking. Il giorno dopo il volo per Milano alle 17:35, con atterraggio in serata.',
       tratte: [
         { da: 'Elite Hotel Frost', a: 'Aeroporto di Kiruna', km: 5, minuti: 7, mezzo: 'bus dei voli o taxi' },
         { da: 'Kiruna', a: 'Stoccolma Arlanda', km: 990, minuti: 95, mezzo: 'volo interno' },

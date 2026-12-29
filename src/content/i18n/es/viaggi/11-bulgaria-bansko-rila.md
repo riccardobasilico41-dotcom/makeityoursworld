@@ -2,8 +2,8 @@
 
 **Stato bozza:** 🟢 lista para el sitio
 **Periodo del viaggio:** marzo de 2025
-**Durata:** 5-6 días
-**Compagni di viaggio:** con amigos, coche de alquiler desde Sofía, conduciendo hasta Bansko
+**Durata:** 5 días
+**Compagni di viaggio:** éramos tres, para una despedida de soltero; coche de alquiler desde Sofía, conduciendo hasta Bansko
 **Categoria:** Europa · Bulgaria · sci · montagna · Balcani
 
 ---
@@ -50,7 +50,7 @@ En las pistas me acuerdo de la estatua de Batman: muy maja. Comer en los refugio
 
 **En la práctica:** forfait de un día para adultos 45 € en la temporada 2026/27, de temporada 870 €; tarifas en la web oficial banskoski.com · alquilando el equipo completo en Ulen el forfait tiene un 10 % de descuento · en temporada alta conviene estar pronto en la góndola · alquiler del material en las tiendas del centro, mejor probarlo la tarde anterior.
 
-### Día 5 — Excursión al Monasterio de Rila
+### Día 5 — Monasterio de Rila, Sofía y regreso
 La jornada era para el **Monasterio de Rila**, el mayor y más importante monasterio ortodoxo de Bulgaria, Patrimonio de la Humanidad de la UNESCO desde 1983, fundado en el siglo X por el ermitaño Iván de Rila. Paramos en el camino de regreso hacia Sofía, desviándonos de la carretera principal.
 
 El conjunto está encerrado por muros de piedra de 24 metros de altura, con más de 300 habitaciones y 110 celdas monásticas. Llama la atención enseguida la **Iglesia de la Natividad de la Virgen**, de cinco cúpulas, toda cubierta de frescos coloridísimos. La entrada al conjunto y a la iglesia es gratuita; se paga (5 € en 2026) el acceso al Museo de Historia Eclesiástica, con manuscritos antiguos, iconos y la célebre Cruz de Rafail, tallada en madera con más de 1.500 diminutas figuras bíblicas.
@@ -59,14 +59,11 @@ El conjunto está encerrado por muros de piedra de 24 metros de altura, con más
 
 Después de los días en la nieve, el monasterio fue el verdadero golpe de efecto del viaje: un contraste total, y probablemente el recuerdo más fuerte de todo el recorrido. Desde el monasterio volvimos a Sofía y dormimos una noche en el centro.
 
-**En la práctica:** de Bansko al monasterio unas 2 horas de carretera, del monasterio a Sofía otras 2 horas aproximadamente · conjunto e iglesia gratuitos, Museo de Historia Eclesiástica 5 € · fuera de las murallas hay restaurantes y puestos para comer · en invierno la carretera del valle de Rila puede tener hielo: salir pronto.
-
-### Día 6 — Regreso
 Desde el centro de Sofía, donde dormimos, el último tramo es la devolución del coche en el aeropuerto. Si el vuelo es por la tarde, la mañana basta para una vuelta por el centro de **Sofía**: la catedral de **Alejandro Nevski**, con sus cúpulas doradas, la pequeña rotonda paleocristiana de **San Jorge**, escondida en un patio entre edificios del gobierno, y los restos romanos de **Sérdica**, visibles en el paso subterráneo de la estación de metro Serdika. El centro se recorre a pie, y el coche se puede dejar en un aparcamiento de pago.
 
 Quien llega desde el sur puede parar antes en la **Iglesia de Boyana**, al pie del monte Vitosha, patrimonio de la UNESCO por sus frescos de 1259, de los más importantes del arte medieval de Europa del Este. Se entra en grupos pequeños y durante pocos minutos para proteger las pinturas, así que los días con mucha gente toca esperar un poco. *Antes de devolver el coche conviene llenar el depósito y fotografiarlo, igual que al recogerlo.*
 
-**En la práctica:** el aeropuerto de Sofía está a unos 10 km del centro, también en metro hasta la Terminal 2 · Iglesia de Boyana a una media hora del centro, entrada económica · en el aeropuerto al menos dos horas antes del vuelo.
+**En la práctica:** de Bansko al monasterio unas 2 horas de carretera, del monasterio a Sofía otras 2 horas aproximadamente · conjunto e iglesia gratuitos, Museo de Historia Eclesiástica 5 € · fuera de las murallas hay restaurantes y puestos para comer · en invierno la carretera del valle de Rila puede tener hielo: salir pronto · el aeropuerto de Sofía está a unos 10 km del centro, también en metro hasta la Terminal 2 · Iglesia de Boyana a una media hora del centro, entrada económica · en el aeropuerto al menos dos horas antes del vuelo.
 
 ## Qué ver / qué hacer
 - **Las pistas de Bansko**, en particular la bajada iluminada de 7,5 km hasta el centro de la ciudad para el esquí nocturno.
