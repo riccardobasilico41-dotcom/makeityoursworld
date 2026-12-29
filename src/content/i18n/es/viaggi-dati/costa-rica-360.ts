@@ -23,7 +23,7 @@ export const costaRica360Meta: TripMeta = {
     conChiSonoPartito: 'con un grupito de amigos, llegando a cuentagotas, cada uno con su vuelo; alquilamos una van con conductor',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'El trayecto en barco hacia Tortuguero, las aguas termales de El Choyin, el Parque Nacional Manuel Antonio',
-    cosaCambierei: undefined,
+    cosaCambierei: 'Le dedicaría más días al Corcovado. Yo lo hice en el día saliendo de Bahía Drake: es el parque más salvaje de Costa Rica y merece más tiempo.',
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

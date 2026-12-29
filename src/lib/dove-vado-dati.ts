@@ -36,7 +36,7 @@ export function viaggiPerQuiz(lingua: Lingua): ViaggioQuiz[] {
       mesiConsigliati: f.mesiConsigliati,
       europa: f.aree.length > 0 && f.aree.every((a) => a === 'europa'),
       interessi: interessiDa([...(meta?.stile ?? []), ...it.categorie, ...it.tags]),
-      compagnia: compagniaDa([it.compagni, meta?.viaggioInBreve.conChiSonoPartito ?? '', ...(meta?.adattoA ?? [])]),
+      compagnia: compagniaDa([{ gruppo: 'gruppo', coppia: 'coppia', solo: 'da solo', '': '' }[meta?.compagnia ?? ''], it.compagni, meta?.viaggioInBreve.conChiSonoPartito ?? '', ...(meta?.adattoA ?? [])]),
       costo: costoVerificato(f.paesi[0]),
     }
   })

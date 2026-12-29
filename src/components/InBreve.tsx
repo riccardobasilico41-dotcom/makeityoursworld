@@ -1,5 +1,5 @@
 import type React from 'react'
-import { CalendarDays, Clock, Gauge, Heart, MapPinned, Wallet, type LucideIcon } from 'lucide-react'
+import { CalendarCheck, CalendarDays, Clock, Gauge, Heart, MapPinned, Wallet, type LucideIcon } from 'lucide-react'
 import { richNodes } from '@/components/ui/Rich'
 import { ScaricaGuida } from '@/components/ScaricaGuida'
 import type { DatiInBreve } from '@/lib/riepilogo-viaggio'
@@ -9,8 +9,8 @@ const T = {
   it: {
     titolo: 'In breve',
     durata: 'Durata',
-    quando: 'Quando',
-    migliore: 'Periodo migliore',
+    quando: 'Quando andare',
+    ilMioViaggio: 'Il mio viaggio',
     tappe: 'Tappe principali',
     budget: 'Budget indicativo',
     ritmo: 'Ritmo',
@@ -23,8 +23,8 @@ const T = {
   en: {
     titolo: 'At a glance',
     durata: 'Length',
-    quando: 'When',
-    migliore: 'Best time to go',
+    quando: 'Best time to go',
+    ilMioViaggio: 'My trip',
     tappe: 'Main stops',
     budget: 'Estimated budget',
     ritmo: 'Pace',
@@ -37,8 +37,8 @@ const T = {
   es: {
     titolo: 'En resumen',
     durata: 'Duración',
-    quando: 'Cuándo',
-    migliore: 'Mejor época',
+    quando: 'Cuándo ir',
+    ilMioViaggio: 'Mi viaje',
     tappe: 'Paradas principales',
     budget: 'Presupuesto orientativo',
     ritmo: 'Ritmo',
@@ -62,7 +62,9 @@ export function InBreve({ dati, lingua, slug }: { dati: DatiInBreve; lingua: Lin
   const t = T[lingua]
   const voci: { label: string; value?: string; icona: LucideIcon; largo?: boolean }[] = [
     { label: t.durata, value: dati.durata, icona: Clock },
-    { label: dati.quandoMigliore ? t.migliore : t.quando, value: dati.quando, icona: CalendarDays },
+    // il periodo ideale c'è per ogni viaggio; quello in cui è partito Rick solo se è certo
+    { label: t.quando, value: dati.quando, icona: CalendarDays },
+    { label: t.ilMioViaggio, value: dati.ilMioViaggio, icona: CalendarCheck },
     { label: t.budget, value: dati.budget, icona: Wallet },
     { label: t.ritmo, value: dati.ritmo, icona: Gauge },
     { label: t.tappe, value: dati.tappeInOrdine ?? dati.tappe, icona: MapPinned, largo: true },

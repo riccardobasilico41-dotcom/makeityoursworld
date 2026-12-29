@@ -431,6 +431,8 @@ function sovrapponiMeta(it: TripMeta, t: TripMeta): TripMeta {
     paeseSlug: it.paeseSlug,
     // `stile` è una chiave (filtri, etichette): si traduce solo a schermo, vedi i18n/etichette.ts
     stile: it.stile,
+    // chiave, non testo: vale quella italiana
+    compagnia: it.compagnia,
     unitaGiorniLabel: it.unitaGiorniLabel,
     tappeMappa: it.tappeMappa.map((tp, i) => ({ ...tp, nome: t.tappeMappa?.[i]?.nome ?? tp.nome })),
     giorni: it.giorni.map((g, i) => {

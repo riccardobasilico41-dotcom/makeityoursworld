@@ -293,6 +293,13 @@ export type TripMeta = {
    */
   provenienza?: 'journey' | 'combined'
   /**
+   * Con chi è partito Rick: 'gruppo' (amici o gruppo organizzato), 'coppia' o 'solo'. Valorizzato
+   * SOLO quando i diari o il testo del viaggio lo dicono esplicitamente; mai dedotto da un «noi»
+   * o da «Compagni di viaggio»/«conChiSonoPartito», che restano testo libero su come ha viaggiato.
+   * Assente = non si sa, e la riga «Con chi» non compare. Uguale in tutte le lingue (vale l'italiano).
+   */
+  compagnia?: 'gruppo' | 'coppia' | 'solo'
+  /**
    * Mesi (1-12) consigliati per rifare l'itinerario, presi dal testo che c'è già («Quando
    * andare» della Scheda pratica o il vecchio «Periodo del viaggio» quando conteneva una
    * stagione consigliata). Diversi dai mesi in cui Rick è partito davvero, che si leggono dal

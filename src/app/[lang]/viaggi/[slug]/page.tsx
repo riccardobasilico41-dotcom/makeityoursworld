@@ -99,7 +99,7 @@ const T = {
     inQuestaPagina: 'In questa pagina',
     min: 'min',
     diLettura: 'di lettura',
-    periodo: 'Periodo: ',
+    periodo: 'Il mio viaggio: ',
     durata: 'Durata: ',
     effettuato: (p: string) => `Viaggio effettuato nel periodo: ${p}.`,
     verifica: 'Prezzi, orari, documenti e traghetti vanno sempre verificati prima della partenza.',
@@ -114,8 +114,6 @@ const T = {
     segnala: 'Segnala un errore',
     oggettoErrore: (t: string) => `Errore nella pagina: ${t}`,
     rottaLeadUnica: (nome: string) => `Tutte le tappe del viaggio ruotano attorno a una sola destinazione, ${nome}: la mappa mostra dove si trova.`,
-    budgetNota:
-      "Voci di spesa indicative: dove non c'è un dato affidabile, la voce resta vuota invece di una stima inventata.",
     doveHoDormito: 'Dove ho dormito',
     doveHoDormitoSub: 'Gli hotel tappa per tappa, con le alternative',
     doveHoMangiato: 'Dove ho mangiato',
@@ -123,6 +121,7 @@ const T = {
     cosaCercavo: 'Cosa cercavo',
     treEsperienzePiuBelle: 'Le tre esperienze più belle',
     cosaCambierei: 'Cosa cambierei oggi',
+    sennoDiPoi: 'Con il senno di poi: cosa farei diversamente',
     aChiLoConsiglio: 'A chi lo consiglio',
     guideCollegate: 'Guide nate da questo viaggio',
     guida: 'Guida',
@@ -151,7 +150,7 @@ const T = {
     inQuestaPagina: 'On this page',
     min: 'min',
     diLettura: 'read',
-    periodo: 'Period: ',
+    periodo: 'My trip: ',
     durata: 'Length: ',
     effettuato: (p: string) => `Trip taken in: ${p}.`,
     verifica: 'Prices, opening hours, documents and ferries should always be checked before departure.',
@@ -166,8 +165,6 @@ const T = {
     segnala: 'Report a mistake',
     oggettoErrore: (t: string) => `Mistake on the page: ${t}`,
     rottaLeadUnica: (nome: string) => `Every stop of the trip revolves around a single destination, ${nome}: the map shows where it is.`,
-    budgetNota:
-      "Indicative costs: where there's no reliable figure, the line is left blank instead of an invented estimate.",
     doveHoDormito: 'Where I stayed',
     doveHoDormitoSub: 'The hotels stop by stop, with alternatives',
     doveHoMangiato: 'Where I ate',
@@ -175,6 +172,7 @@ const T = {
     cosaCercavo: 'What I was looking for',
     treEsperienzePiuBelle: 'The three best experiences',
     cosaCambierei: 'What I would change today',
+    sennoDiPoi: "With hindsight: what I'd do differently",
     aChiLoConsiglio: 'Who I recommend it to',
     guideCollegate: 'Guides born from this trip',
     guida: 'Guide',
@@ -203,7 +201,7 @@ const T = {
     inQuestaPagina: 'En esta página',
     min: 'min',
     diLettura: 'de lectura',
-    periodo: 'Periodo: ',
+    periodo: 'Mi viaje: ',
     durata: 'Duración: ',
     effettuato: (p: string) => `Viaje realizado en el periodo: ${p}.`,
     verifica: 'Los precios, horarios, documentos y ferris deben comprobarse siempre antes de salir.',
@@ -218,8 +216,6 @@ const T = {
     segnala: 'Avisar de un error',
     oggettoErrore: (t: string) => `Error en la página: ${t}`,
     rottaLeadUnica: (nome: string) => `Todas las paradas del viaje giran en torno a un solo destino, ${nome}: el mapa muestra dónde está.`,
-    budgetNota:
-      'Partidas de gasto orientativas: donde no hay un dato fiable, la partida queda vacía en lugar de una estimación inventada.',
     doveHoDormito: 'Dónde dormí',
     doveHoDormitoSub: 'Los hoteles parada a parada, con alternativas',
     doveHoMangiato: 'Dónde comí',
@@ -227,6 +223,7 @@ const T = {
     cosaCercavo: 'Qué buscaba',
     treEsperienzePiuBelle: 'Las tres mejores experiencias',
     cosaCambierei: 'Qué cambiaría hoy',
+    sennoDiPoi: 'Visto ahora: qué haría distinto',
     aChiLoConsiglio: 'A quién se lo recomiendo',
     guideCollegate: 'Guías nacidas de este viaje',
     guida: 'Guía',
@@ -264,7 +261,6 @@ const CAMPI_VIAGGIO_IN_BREVE = [
   'percheHoScelto',
   'cosaCercavo',
   'treEsperienzePiuBelle',
-  'cosaCambierei',
   'aChiLoConsiglio',
 ] as const satisfies (keyof ViaggioInBreve)[]
 
@@ -308,7 +304,9 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
   if (cosaVedereSezione) toc.push({ href: `#${slugify(cosaVedereSezione.titolo)}`, label: t.cosaVedere })
   if (viaggio.doveDormito) toc.push({ href: '#dove-dormire', label: t.doveDormire })
   if (viaggio.doveMangiato) toc.push({ href: '#dove-mangiare', label: t.doveMangiare })
-  if (meta) toc.push({ href: '#budget', label: t.budget })
+  const haBudget = Boolean(meta?.budget.some((v) => v.valore))
+  if (haBudget) toc.push({ href: '#budget', label: t.budget })
+  if (meta?.viaggioInBreve.cosaCambierei) toc.push({ href: '#senno-di-poi', label: t.sennoDiPoi })
   if (consigliSezione) {
     toc.push({ href: `#${slugify(consigliSezione.titolo)}`, label: t.consigli })
     toc.push({ href: `#${slugify(consigliSezione.titolo)}`, label: t.errori })
@@ -370,7 +368,8 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
             [
               { domanda: t.faqGiorni(nomePaese), risposta: [viaggio.durata, meta.ritmo].filter(Boolean).join('. ') },
               { domanda: t.faqCosto(nomePaese), risposta: meta.budgetTotale },
-              { domanda: t.faqQuando(nomePaese), risposta: viaggio.periodo },
+              // «quando andare» è il periodo ideale, non la data in cui è partito Rick
+              { domanda: t.faqQuando(nomePaese), risposta: inBreve.quando },
               ...domande.map((d) => ({ domanda: d.testo, risposta: d.risposta?.testo })),
             ],
             lingua,
@@ -440,6 +439,8 @@ function SignatureViaggioContent({
   domande: Domanda[]
 }) {
   const t = T[lingua]
+  // la sezione budget solo se almeno una voce ha un valore
+  const haBudget = meta.budget.some((v) => v.valore)
 
   // indice: le sezioni nell'ordine in cui compaiono in pagina (serve per segnare quella che si
   // legge), una voce per ancora; i giorni con numero, data e luogo dal titolo del markdown
@@ -453,6 +454,7 @@ function SignatureViaggioContent({
     '#dove-dormire',
     '#dove-mangiare',
     '#budget',
+    '#senno-di-poi',
     consigliSezione ? `#${slugify(consigliSezione.titolo)}` : '',
     '#organizza',
   ]
@@ -842,15 +844,21 @@ function SignatureViaggioContent({
               )}
             </div>
 
-            <div id="budget" className="entrata scroll-mt-24">
-              <h2 className="titolo-sezione text-alpine">{t.budget}</h2>
-              <p className="mt-2 text-sm text-stone">
-                {t.budgetNota}
-              </p>
-              <div className="mt-4">
-                <BudgetBreakdown voci={meta.budget} />
+            {haBudget && (
+              <div id="budget" className="entrata scroll-mt-24">
+                <h2 className="titolo-sezione text-alpine">{t.budget}</h2>
+                <div className="mt-4">
+                  <BudgetBreakdown voci={meta.budget} />
+                </div>
               </div>
-            </div>
+            )}
+
+            {meta.viaggioInBreve.cosaCambierei && (
+              <div id="senno-di-poi" className="entrata scroll-mt-24 border-l-4 border-rosso pl-5 sm:pl-6">
+                <h2 className="titolo-sezione text-alpine">{t.sennoDiPoi}</h2>
+                <p className="mt-3 text-lg leading-relaxed text-ink">{richNodes(meta.viaggioInBreve.cosaCambierei)}</p>
+              </div>
+            )}
 
             {consigliSezione && (
               <div id={slugify(consigliSezione.titolo)} className="scroll-mt-24">

@@ -24,7 +24,7 @@ export const costaRica360Meta: TripMeta = {
     conChiSonoPartito: "with a small group of friends, arriving in dribs and drabs, each on our own flight; we hired a van with a driver",
     cosaCercavo: undefined,
     treEsperienzePiuBelle: "The boat ride to Tortuguero, the El Choyin hot springs, Manuel Antonio National Park",
-    cosaCambierei: undefined,
+    cosaCambierei: "I'd give Corcovado more days. I did it as a day trip from Bahía Drake: it's the wildest park in Costa Rica and it deserves more time.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

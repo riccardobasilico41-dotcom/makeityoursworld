@@ -31,7 +31,7 @@ export const costaRica360Meta: TripMeta = {
     conChiSonoPartito: 'con un gruppetto di amici, arrivati a sprazzi ognuno con il suo volo; abbiamo noleggiato un van con autista',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'Il tragitto in barca verso Tortuguero, le sorgenti termali di El Choyin, il Parco Nazionale Manuel Antonio',
-    cosaCambierei: undefined,
+    cosaCambierei: "Dedicherei più giorni al Corcovado. Io l'ho fatto in giornata partendo da Bahía Drake: è il parco più selvaggio del Costa Rica e merita più tempo.",
     aChiLoConsiglio: undefined,
   },
   tappeMappa: [

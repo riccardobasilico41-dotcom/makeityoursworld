@@ -35,30 +35,27 @@ const NOTA_LAVORO =
 
 const T = {
   it: {
-    ilMioViaggio: 'il mio viaggio',
-    consigliato: 'consigliato',
+    compagnia: { gruppo: 'in gruppo', coppia: 'in coppia', solo: 'da solo' },
     tappa: 'tappa',
     tappe: 'tappe',
     paesi: 'Paesi',
     inPaese: (n: string, paese: string) => `${n} in ${paese}`,
   },
   en: {
-    ilMioViaggio: 'my trip',
-    consigliato: 'recommended',
+    compagnia: { gruppo: 'in a group', coppia: 'as a couple', solo: 'solo' },
     tappa: 'stop',
     tappe: 'stops',
     paesi: 'countries',
     inPaese: (n: string, paese: string) => `${n} in ${paese}`,
   },
   es: {
-    ilMioViaggio: 'mi viaje',
-    consigliato: 'recomendado',
+    compagnia: { gruppo: 'en grupo', coppia: 'en pareja', solo: 'solo' },
     tappa: 'parada',
     tappe: 'paradas',
     paesi: 'países',
     inPaese: (n: string, paese: string) => `${n} en ${paese}`,
   },
-} satisfies Record<Lingua, Record<string, string | ((a: string, b: string) => string)>>
+} satisfies Record<Lingua, Record<string, string | Record<NonNullable<TripMeta['compagnia']>, string> | ((a: string, b: string) => string)>>
 
 /** Prefisso delle tappe di rientro/arrivo (nelle tre lingue), da togliere per ricavare il luogo. */
 export const PREFISSO_TAPPA =
@@ -108,16 +105,20 @@ function paesiDelViaggio(viaggio: Viaggio, meta: TripMeta, lingua: Lingua): stri
 
 export type DatiRiepilogo = {
   durata?: string
+  /** «Quando andare»: il periodo ideale per rifare il viaggio (Scheda pratica, poi mesiConsigliati). Mai la data di Rick. */
   quando?: string
-  /** true quando manca la data vera del viaggio e «quando» è il periodo migliore per andarci. */
-  quandoMigliore?: boolean
+  /** «Il mio viaggio»: quando è partito Rick, dal «Periodo del viaggio» del markdown; assente se l'intestazione è vuota. */
+  ilMioViaggio?: string
   budget?: string
   /** Prima opzione per arrivare in centro dall'aeroporto (il resto è nella Scheda pratica). */
   aeroporto?: string
   ritmo?: string
   muoversi?: string
   tappe?: string
-  conChi?: string
+  /** «Con chi»: TripMeta.compagnia tradotta («in coppia»); assente se non è noto. */
+  compagnia?: string
+  /** Testo libero su come ha viaggiato («in autonomia, con auto a noleggio»): «Compagni di viaggio» del markdown, o viaggioInBreve.conChiSonoPartito. */
+  comeHoViaggiato?: string
   adattoA?: string
 }
 
@@ -138,7 +139,8 @@ function intervalliMesi(mesi: number[], lingua: Lingua): string | undefined {
   return gruppi.map((g) => (g.length === 1 ? nomi[g[0] - 1] : `${nomi[g[0] - 1]}-${nomi[g[g.length - 1] - 1]}`)).join(', ')
 }
 
-const maiuscola = (t?: string) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : undefined)
+// la prima lettera, anche dopo un ** di grassetto («**aprile…» → «**Aprile…»)
+const maiuscola = (t?: string) => (t ? t.replace(/\p{L}/u, (c) => c.toUpperCase()) : undefined)
 
 /** Le prime voci di «adatto a» che stanno in una riga lunga; almeno la prima, accorciata. */
 function adattoA(voci: string[]): string | undefined {
@@ -157,16 +159,13 @@ export function datiRiepilogo(viaggio: Viaggio, meta: TripMeta, lingua: Lingua):
   const t = T[lingua]
   const scheda = vociSchedaPratica(viaggio.schedaPratica)
 
-  const ideale = breve(prima(scheda, (k) => /^(quando|when|cu[aá]ndo)$/.test(k) || /^(quando andare|when to go|cu[aá]ndo (ir|viajar))/.test(k)), 70)
-  const fatto = viaggio.periodoBreve
-  // «Periodo del viaggio» a volte è una data vera (6-13 luglio 2025), a volte già un consiglio
-  // (maggio-settembre): solo nel primo caso si affianca il periodo consigliato della Scheda pratica.
-  const eUnaData = /\d/.test(fatto)
+  // due dati separati, mai nella stessa stringa: il periodo ideale (per ogni viaggio) e quello
+  // in cui è partito Rick (solo se l'intestazione «Periodo del viaggio» c'è: i contenuti la
+  // lasciano vuota quando la data non è certa)
   const quando =
-    fatto && ideale && eUnaData && !ideale.toLowerCase().includes(fatto.toLowerCase())
-      ? `${fatto} (${t.ilMioViaggio}) · ${t.consigliato}: ${ideale.charAt(0).toLowerCase()}${ideale.slice(1)}`
-      : fatto || ideale || intervalliMesi(mesiConsigliatiDelViaggio(viaggio.slug), lingua)
-  const quandoMigliore = !fatto
+    breve(prima(scheda, (k) => /^(quando|when|cu[aá]ndo)$/.test(k) || /^(quando andare|when to go|best time( to go)?|cu[aá]ndo (ir|viajar))/.test(k)), 70) ??
+    intervalliMesi(mesiConsigliatiDelViaggio(viaggio.slug), lingua)
+  const ilMioViaggio = viaggio.periodoBreve.trim() || undefined
 
   const totale = meta.budget.find((v) => /^(totale|total)$/i.test(v.etichetta.trim()))?.valore
   // dalla Scheda pratica vale solo una cifra: «gestito dal DMC» non è un budget
@@ -203,13 +202,14 @@ export function datiRiepilogo(viaggio: Viaggio, meta: TripMeta, lingua: Lingua):
   return {
     durata: maiuscola(viaggio.durataBreve),
     quando: maiuscola(quando),
-    quandoMigliore,
+    ilMioViaggio: maiuscola(ilMioViaggio),
     budget,
     aeroporto,
     ritmo: breve(meta.ritmo, 90),
     muoversi,
     tappe,
-    conChi: maiuscola(viaggio.compagniBreve),
+    compagnia: meta.compagnia ? maiuscola(t.compagnia[meta.compagnia]) : undefined,
+    comeHoViaggiato: maiuscola(viaggio.compagniBreve || breve(meta.viaggioInBreve.conChiSonoPartito, 110)),
     adattoA: adattoA(meta.adattoA),
   }
 }
@@ -260,7 +260,7 @@ const FRASE = {
     passando: (x: string) => `passando per ${x}`,
     altre: (n: number) => `altre ${n} tappe`,
     altreBreve: (n: number) => `e altre ${n}`,
-    migliore: (m: string) => `periodo migliore: ${m}`,
+    migliore: (m: string) => `quando andare: ${m}`,
     fatto: (p: string) => `il mio viaggio: ${p}`,
     budget: (b: string) => `budget indicativo: ${b}`,
   },
@@ -286,7 +286,7 @@ const FRASE = {
     passando: (x: string) => `pasando por ${x}`,
     altre: (n: number) => `otras ${n} paradas`,
     altreBreve: (n: number) => `y ${n} más`,
-    migliore: (m: string) => `mejor época: ${m}`,
+    migliore: (m: string) => `cuándo ir: ${m}`,
     fatto: (p: string) => `mi viaje: ${p}`,
     budget: (b: string) => `presupuesto orientativo: ${b}`,
   },
@@ -319,7 +319,7 @@ export type DatiInBreve = DatiRiepilogo & {
  * Dati dell'«In breve» in cima alla pagina viaggio e la frase di sintesi, costruita solo con
  * quello che c'è già (durata e periodo del markdown, tappe della mappa, mesi consigliati,
  * budget di TripMeta). Esempio: «9 giorni in Islanda in anello da Reykjavík, passando per Vík,
- * Höfn e Akureyri. Periodo migliore: giugno-agosto; il mio viaggio: luglio 2023. Budget indicativo: …».
+ * Höfn e Akureyri. Quando andare: giugno-agosto; il mio viaggio: luglio 2023. Budget indicativo: …».
  */
 export function datiInBreve(viaggio: Viaggio, meta: TripMeta, lingua: Lingua): DatiInBreve {
   const d = datiRiepilogo(viaggio, meta, lingua)
@@ -348,8 +348,8 @@ export function datiInBreve(viaggio: Viaggio, meta: TripMeta, lingua: Lingua): D
   const dove = nomePaese && !(nomi.length === 1 && nomi[0].toLowerCase() === nomePaese.toLowerCase()) ? f.paese(nomePaese) : ''
 
   const mesiMigliori = intervalliMesi(mesiConsigliatiDelViaggio(viaggio.slug), lingua)
-  const periodoMigliore = mesiMigliori ?? (d.quandoMigliore ? d.quando : undefined)
-  const fatto = /\d/.test(viaggio.periodoBreve) ? viaggio.periodoBreve : undefined
+  const periodoMigliore = mesiMigliori ?? d.quando
+  const fatto = d.ilMioViaggio
 
   const frasi = [
     // la durata senza le parentesi («9 giorni, 8 notti (6 in tenda…)»): i dettagli restano nella casella

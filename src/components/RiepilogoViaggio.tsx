@@ -1,4 +1,4 @@
-import { Globe2, Route, Sparkles, Users, PlaneLanding } from 'lucide-react'
+import { Compass, Globe2, Route, Sparkles, Users, PlaneLanding } from 'lucide-react'
 import { InfoPratiche } from '@/components/scheda/Blocchi'
 import { datiRiepilogo } from '@/lib/riepilogo-viaggio'
 import { getPaese } from '@/lib/geo'
@@ -17,13 +17,15 @@ const T = {
     paesi: 'Paesi e area',
     stile: 'Tipo di viaggio',
     conChi: 'Con chi',
+    comeHoViaggiato: 'Come ho viaggiato',
   },
   en: {
     aeroporto: 'From the airport',
     muoversi: 'Getting around',
     paesi: 'Countries and area',
     stile: 'Type of trip',
-    conChi: 'Traveling with',
+    conChi: 'Who I travelled with',
+    comeHoViaggiato: 'How I travelled',
   },
   es: {
     aeroporto: 'Desde el aeropuerto',
@@ -31,6 +33,7 @@ const T = {
     paesi: 'Países y zona',
     stile: 'Tipo de viaje',
     conChi: 'Con quién',
+    comeHoViaggiato: 'Cómo viajé',
   },
 } satisfies Record<Lingua, Record<string, string>>
 
@@ -79,7 +82,9 @@ export async function RiepilogoViaggio({ viaggio, meta }: { viaggio: Viaggio; me
           { label: t.muoversi, value: d.muoversi, icona: Route },
           { label: t.paesi, value: paesiEArea(viaggio.slug, lingua), icona: Globe2 },
           { label: t.stile, value: stile(meta, lingua), icona: Sparkles },
-          { label: t.conChi, value: d.conChi, icona: Users },
+          // «Con chi» è il dato strutturato (TripMeta.compagnia), solo se noto; «Come ho viaggiato» il testo libero
+          { label: t.conChi, value: d.compagnia, icona: Users },
+          { label: t.comeHoViaggiato, value: d.comeHoViaggiato, icona: Compass },
         ]}
       />
     </div>
