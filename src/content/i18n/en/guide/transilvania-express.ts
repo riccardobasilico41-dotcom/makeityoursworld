@@ -59,7 +59,7 @@ export const guidaTransilvaniaExpress: Guida = {
       titolo: "Bucharest",
       paginaSito: "/destinazioni/transilvania/bucarest",
       racconto:
-        "First night at the Hotel Duke Romana, in the Piața Romană area. In the late afternoon the guided tour of the Palace of the Parliament, the outsized palace Ceaușescu wanted: one hour, with no left-luggage. In the evening the welcome at the hotel, the walking tour with a local guide and dinner at Caru' cu Bere, in Lipscani, with folk dancing between the tables: super good for me, and a lovely place too.",
+        "First night at the Hotel Duke Romana, in the Piața Romană area. In the late afternoon the guided tour of the Palace of the Parliament, the outsized palace Ceaușescu wanted: one hour, with no left-luggage. In the evening the welcome at the hotel, the walking tour with a local guide and dinner at Caru' cu Bere, in Lipscani, with folk dancing between the tables: really good, I thought, and a lovely place too.",
       tratte: [
         { da: "Henri Coandă Airport (Otopeni)", a: "Piața Romană", km: 17, minuti: 23, mezzo: "taxi or Bolt; train to Gara de Nord in 20-25 minutes" },
       ],

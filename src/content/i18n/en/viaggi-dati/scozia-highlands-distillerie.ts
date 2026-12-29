@@ -21,7 +21,7 @@ export const scoziaHighlandsDistillerieMeta: TripMeta = {
     'The road between Rannoch Moor and Glencoe',
     'The Glenfinnan viaduct and the Isle of Skye with the Quiraing',
     'The fish at Ee-Usk in Oban',
-    'The famous distilleries, from Talisker to Speyside, and two hidden gems like Dalwhinnie and Glen Ord',
+    'The famous distilleries, from Talisker to Speyside, plus two quieter ones, Dalwhinnie and Glen Ord',
     "The North Coast 500, 830 km along the far north: Rick drove it",
   ],
   criticita: [

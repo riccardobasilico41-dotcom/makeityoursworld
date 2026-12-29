@@ -250,7 +250,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "A 10 day Sicily trip itinerary with a rental car: Etna, Syracuse, Noto and the Baroque. Why take only half the island, driving times, 8 mistakes.",
     socialTitle: "Don't do all of Sicily in 10 days: do this instead (Etna, Greeks and Baroque)",
     editorialHook:
-      "On Sicily's inland highways, add a third to the map times: on paper it looks like an island, it's a nation.",
+      "On Sicily's inland highways, add a third to the map times: it looks like an island on paper, but it drives like a country.",
     editorialHookType: 'skip-instead',
   },
   'rotte-dei-vini-itinerario': {

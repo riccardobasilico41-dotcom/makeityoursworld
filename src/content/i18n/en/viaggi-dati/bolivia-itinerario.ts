@@ -21,7 +21,7 @@ export const boliviaItinerarioMeta: TripMeta = {
     "The sharp jump to the Rio Yacuma pampas, where caimans, capybaras and pink dolphins are seen with an ease found nowhere else on the trip",
   ],
   criticita: [
-    "Altitude is the central theme of the trip: La Paz sits at 3,640 meters, El Alto and Potosí above 4,000, the Sud Lípez nearly 4,800 — the first two days in La Paz must be taken completely easy, no exceptions",
+    "Altitude is the central theme of the trip: La Paz sits at 3,640 meters, El Alto and Potosí above 4,000, the Sud Lípez nearly 4,800: take the first two days in La Paz completely easy, no exceptions",
     "Road blockades are frequent after the change of government in 2025 and can isolate whole areas for days, wiping out flights and transfers: keep the itinerary flexible, especially on the overland stretches Uyuni-Potosí-Sucre",
     "Book the Uyuni tour in advance from La Paz or online, not on the spot: street and pop-up agencies in Uyuni change the itinerary after payment, overload their vehicles or use drivers without a license or insurance",
     "On the Death Road it doesn't pay to skimp on the operator: almost all reported accidents involve the cheap tier with poorly maintained bikes and groups that are too big",

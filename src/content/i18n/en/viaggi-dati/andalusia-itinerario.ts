@@ -23,7 +23,7 @@ export const andalusiaItinerarioMeta: TripMeta = {
   ],
   criticita: [
     "Alhambra tickets are sold only online up to three months ahead and in high season sell out weeks, sometimes months, in advance: book them as soon as you set the date of your trip",
-    "Summer heat in Seville and Córdoba is a serious planning factor: averages of 36-37°C in July-August, with the all-time Spanish record of 47.6°C reached in Córdoba in August 2021 — this itinerary is meant for March-May or September-early November",
+    "Summer heat in Seville and Córdoba is a serious planning factor: averages of 36-37°C in July-August, with the all-time Spanish record of 47.6°C reached in Córdoba in August 2021. This itinerary is meant for March-May or September-early November",
     "Holy Week and the Feria de Abril in Seville bring big crowds and much higher prices: factor that in if your trip falls in that period",
     "Córdoba-Granada has no direct AVE as fast as the other routes: the bus is often more practical than the regional train",
   ],

@@ -53,7 +53,7 @@ At **Geysir** the water shoots up every six or seven minutes: in a quarter of an
 
 The afternoon was a string of waterfalls. At **Seljalandsfoss** (parking 700 ISK) you walk behind the curtain of water; the nearby Gljúfrabúi is reached by walking inside the river. Half an hour by car and there's **Skógafoss**, with its roughly 470 steps up to the top of the fall. In the evening we pitched the tent for the first time at the **Skógafoss** campsite, right at the foot of the waterfall, and had dinner there.
 
-Then the decision made almost as a joke. At the end of July the sun doesn't set, tiredness isn't enough, and so, instead of sleeping, we set off again for the **DC-3 wreck at Sólheimasandur**, abandoned on the sand since 1973. Twenty minutes by car to the parking lot on the Ring Road, then 4 km on foot over black sand, flat and with no shelter from the wind, between 40 and 60 minutes each way. *A real slog after an already full day, but probably the most absurd and memorable moment of the whole trip.* We got back to the campsite in the dead of night, with a light that never fully faded.
+Then the decision made almost as a joke. At the end of July the sun doesn't set, tiredness isn't enough, and so, instead of sleeping, we set off again for the **DC-3 wreck at Sólheimasandur**, abandoned on the sand since 1973. Twenty minutes by car to the parking lot on the Ring Road, then 4 km on foot over black sand, flat and with no shelter from the wind, between 40 and 60 minutes each way. *A real slog after an already full day, but probably the strangest and most memorable moment of the whole trip.* We got back to the campsite in the dead of night, with a light that never fully faded.
 
 **In practice:** Geysir and Gullfoss are free · Seljalandsfoss parking 700 ISK · Skógafoss campsite at the foot of the waterfall; further on, the Vík one costs about 1,950 ISK, shower 300 ISK · cars can't go past the parking lot for the DC-3: 4 km on foot each way · shop in Hvolsvöllur, further on supermarkets are few.
 
@@ -121,21 +121,21 @@ With an afternoon flight you can use the morning for one last hot soak: the **Bl
 **In practice:** from Keflavík to the airport a few minutes; from Reykjavík Flybus from BSÍ about 45 minutes, ticket online · at the airport at least two hours early, more in July and August · Blue Lagoon by booking only, check on safetravel.is that the area is open · VAT refund at the airport desk.
 
 ## What to see / what to do
-- **Erupting volcano on the Reykjanes peninsula:** the Litli-Hrútur eruption, seen up close in summer 2023, one of the most powerful experiences in all of Iceland.
+- **Erupting volcano on the Reykjanes peninsula:** the Litli-Hrútur eruption, seen up close in summer 2023, one of the most powerful things I saw in Iceland.
 - **Vatnajökull glacier trek** from Skaftafell, with crampons and a guide: crevasses and blue ice a few steps away.
-- **Kayaking among the icebergs at Jökulsárlón** (with Ice Guide): you experience the glacial lagoon much more from the inside than from the viewpoint alone.
+- **Kayaking among the icebergs at Jökulsárlón** (with Ice Guide): you see the glacial lagoon from the water, among the ice, not just from the viewpoint.
 - **Geysir and Gullfoss:** the classic Golden Circle, not to be skipped.
 - **Seljalandsfoss** (you walk behind it) and **Skógafoss**: the most photogenic waterfalls
   in the south.
 - **Plane wreck at Sólheimasandur:** I went **on foot, at
   night**, thanks to the late-July light: 4 km each way on
-  black sand, a good hour each direction. *The real gem of the trip, but only if
+  black sand, a good hour each direction. *The best moment of the trip, but only if
   you're willing to take on a slog after an already full day.*
 - **Reynisfjara:** black sand beach, beautiful but to be respected for
   safety.
 - **Jökulsárlón and Diamond Beach:** the glacial lagoon with seals and
   icebergs, and the beach where they run aground on the black sand.
-- **Stuðlagil Canyon:** a less-visited gem, basalt columns and turquoise
+- **Stuðlagil Canyon:** less visited, with basalt columns and turquoise
   water.
 - **Mývatn area:** geothermal and volcanic phenomena concentrated in a few hours
   of visit (Hverir, Dimmuborgir, Grjótagjá, Goðafoss).

@@ -4,13 +4,13 @@ export const islanda2023Meta: TripMeta = {
   tripSlug: 'islanda-2023',
   paeseSlug: 'islanda',
   compagnia: 'gruppo',
-  ritmo: 'Intense — long driving days alternating with very dense nature stops, with nights almost always in a tent',
+  ritmo: 'Intense: long driving days alternating with very dense nature stops, with nights almost always in a tent',
   trasporti: "Flight to Keflavík, rental car for the whole loop (Ring Road), tent rented on site",
   stile: ['natura', 'avventura', 'campeggio', 'on the road'],
   adattoA: ['couples', 'small groups', "people who don't mind sleeping in a tent even with temperatures close to 0°C"],
   puntiForti: [
     "The full loop of the island (Ring Road) in 9 days, with almost all the great Icelandic classics in a single trip",
-    "A truly rare mix in one itinerary: glacier, glacial lagoon, active volcano and natural hot springs",
+    "A rare mix in one itinerary: glacier, glacial lagoon, active volcano and natural hot springs",
     "Camping cuts accommodation costs, the biggest expense on an island that is already expensive",
   ],
   criticita: [

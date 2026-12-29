@@ -47,7 +47,7 @@ The evening is the time for a second historic café, different from the one on t
 **In practice:** the Sisi Museum, the Imperial Apartments and the Silver Collection share a single €27 ticket, best bought online · the Spanish Riding School's morning exercises only take place on some days: check the official calendar · the Naschmarkt is closed on Sundays · U4 underground to Kettenbrückengasse, or U1, U2 and U4 to Karlsplatz.
 
 ### Day 3 — Schönbrunn
-We devoted almost the whole day to **Schönbrunn**, the summer residence of the imperial family. Of the palace's over 1,400 rooms a selection is visited, with the short route or the full one. In the afternoon, the free **Baroque gardens**, up to the **Gloriette**, the pavilion on the hill with a view over the whole complex and the city.
+We spent almost the whole day at **Schönbrunn**, the summer residence of the imperial family. Of the palace's over 1,400 rooms a selection is visited, with the short route or the full one. In the afternoon, the free **Baroque gardens**, up to the **Gloriette**, the pavilion on the hill with a view over the whole complex and the city.
 
 Those with time and energy can add the **Schönbrunn Zoo**, in the same park, among the oldest in the world still in operation.
 

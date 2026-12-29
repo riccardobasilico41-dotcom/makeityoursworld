@@ -46,8 +46,8 @@ export const guidaScoziaHighlandsDistillerie: Guida = {
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
-    "Scotland is done by car. I went in July and drove all the way round: Glasgow only in passing, the Hebrides from Oban, the Glenfinnan Viaduct for the Harry Potter train, Skye, Inverness and Loch Ness, the distilleries and the Cairngorms. For me Glencoe is beautiful, Loch Ness a bit meh. In Oban, at Ee-Usk, I had wonderful fish.",
-    "Driving on the left is fine for me, but it takes practice: in the Highlands many roads are single-track, with passing places to let oncoming traffic through. And zero tolerance at the wheel: whoever drives doesn't drink, not even the distillery tasting. Here you will find the legs with kilometres and times, opening hours and prices of castles and distilleries, the ferries, the rules of the road and the numbers to keep in your pocket, from the Consulate in Edinburgh to the hospitals.",
+    "Scotland is done by car. I went in July and drove all the way round: Glasgow only in passing, the Hebrides from Oban, the Glenfinnan Viaduct for the Harry Potter train, Skye, Inverness and Loch Ness, the distilleries and the Cairngorms. I loved Glencoe; Loch Ness was a bit meh. In Oban, at Ee-Usk, I had wonderful fish.",
+    "I'm fine driving on the left, but it takes practice: in the Highlands many roads are single-track, with passing places to let oncoming traffic through. And zero tolerance at the wheel: whoever drives doesn't drink, not even the distillery tasting. Here you will find the legs with kilometres and times, opening hours and prices of castles and distilleries, the ferries, the rules of the road and the numbers to keep in your pocket, from the Consulate in Edinburgh to the hospitals.",
     "I rechecked the information in December 2026. The weather is unpredictable in every season: leave some slack in the days for the most famous views. I also recommend autumn, with the autumn colours.",
   ],
   cosaInPiu: [
@@ -126,7 +126,7 @@ export const guidaScoziaHighlandsDistillerie: Guida = {
       titolo: 'Oban: the distillery, McCaig\'s Tower and dinner at Ee-Usk',
       paginaSito: '/destinazioni/scozia/oban',
       racconto:
-        "Oban is the harbour town where the ferries to the islands leave from. From here I went to the Hebrides. In the centre is Oban Distillery, small, squeezed between the seafront and the hill, with one of the most compact tours of the trip. Above the harbour is McCaig's Tower, the stone colosseum with the view over the bay, ten minutes' walk from the centre. If you want an island, take the ferry to Mull and spend the day in Tobermory, with its coloured houses on the harbour. In the evening, dinner at Ee-Usk, on the North Pier: for me wonderful fish.",
+        "Oban is the harbour town where the ferries to the islands leave from. From here I went to the Hebrides. In the centre is Oban Distillery, small, squeezed between the seafront and the hill, with one of the most compact tours of the trip. Above the harbour is McCaig's Tower, the stone colosseum with the view over the bay, ten minutes' walk from the centre. If you want an island, take the ferry to Mull and spend the day in Tobermory, with its coloured houses on the harbour. In the evening, dinner at Ee-Usk, on the North Pier: wonderful fish.",
       tratte: [
         { da: 'Oban', a: 'Craignure (Mull)', km: 15, minuti: 48, mezzo: 'CalMac ferry', nelMioViaggio: '45-50 minutes' },
         { da: 'Craignure', a: 'Tobermory', km: 33, minuti: 60, nelMioViaggio: 'about an hour, single-track road' },
@@ -229,7 +229,7 @@ export const guidaScoziaHighlandsDistillerie: Guida = {
       titolo: 'From Skye to Inverness along Loch Ness',
       paginaSito: '/destinazioni/scozia/inverness-loch-ness',
       racconto:
-        "A day on the road. You leave the island by the bridge and stop at Eilean Donan, better in the morning, before the coaches. The A87 crosses the mountains of Glen Shiel to Invergarry, then the A82 runs along the whole north shore of Loch Ness, through Fort Augustus with the locks of the Caledonian Canal. On the shore is Urquhart Castle, in ruins on a headland. In the evening you reach Inverness, with the River Ness and its small centre. The loch, for me, is a bit meh: worth the stop along the way, not the trip on its own.",
+        "A day on the road. You leave the island by the bridge and stop at Eilean Donan, better in the morning, before the coaches. The A87 crosses the mountains of Glen Shiel to Invergarry, then the A82 runs along the whole north shore of Loch Ness, through Fort Augustus with the locks of the Caledonian Canal. On the shore is Urquhart Castle, in ruins on a headland. In the evening you reach Inverness, with the River Ness and its small centre. I found the loch a bit meh: worth the stop along the way, not the trip on its own.",
       tratte: [
         { da: 'Portree', a: 'Eilean Donan', km: 70, minuti: 63 },
         { da: 'Eilean Donan', a: 'Urquhart', km: 86, minuti: 69 },
@@ -341,7 +341,7 @@ export const guidaScoziaHighlandsDistillerie: Guida = {
         { voce: 'Driving licence', valore: 'For Italian citizens, the Italian driving licence is valid without an international permit. You rent in Edinburgh, preferably at the airport or outside the centre. A car that is not too big, for the single-track roads; if you are not used to a manual gearbox operated with the left hand, book an automatic.', fonti: ['patente'] },
         { voce: 'Alcohol', valore: 'In Scotland the limit is 50 mg per 100 ml of blood (22 micrograms per 100 ml of breath), against 80 mg in England. My advice is zero tolerance: whoever drives doesn\'t drink, not even the tasting.', fonti: ['alcol'] },
         { voce: 'Single-track roads', valore: 'You pull into the passing place on your left, or wait opposite the one on your right, and say thanks with a wave. You never park in passing places, not even for a photo. Sheep and deer cross without warning.', fonti: ['visitscotland-guida'] },
-        { voce: 'Driving on the left', valore: 'At roundabouts you go clockwise and give way to traffic coming from the right. My memory: driving on the left is fine for me, but it takes practice. And in the countryside the roads are sometimes narrow.' },
+        { voce: 'Driving on the left', valore: 'At roundabouts you go clockwise and give way to traffic coming from the right. My memory: I\'m fine driving on the left, but it takes practice. And in the countryside the roads are sometimes narrow.' },
         { voce: 'Fuel', valore: 'In the Highlands and on the North Coast 500 petrol stations are far apart: fill up whenever you can.' },
         { voce: 'Signal', valore: 'Many stretches with no coverage: download offline maps beforehand.' },
         { voce: 'CalMac ferries', valore: 'Oban-Craignure, Mallaig-Armadale, Kennacraig-Islay. With a car you book; on foot there is almost always room.', fonti: ['calmac'] },

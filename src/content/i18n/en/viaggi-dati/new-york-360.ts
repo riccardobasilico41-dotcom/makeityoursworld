@@ -4,7 +4,7 @@ export const newYork360Meta: TripMeta = {
   tripSlug: 'new-york-itinerario',
   paeseSlug: 'new-york',
   compagnia: 'gruppo',
-  ritmo: 'Very intense — 9-12 miles (15-20 km) on foot a day, a program deliberately fuller than what is doable in 6 days',
+  ritmo: 'Very intense: 9-12 miles (15-20 km) on foot a day, a program deliberately fuller than what is doable in 6 days',
   trasporti: 'Subway, Uber/Lyft (especially at night) and on foot',
   stile: ['città', 'sport'],
   adattoA: ['anyone who wants to see both Manhattan and Brooklyn in a week', 'anyone who wants to add a live sports game to the classic tourist program', 'anyone willing to pick priorities rather than do everything'],

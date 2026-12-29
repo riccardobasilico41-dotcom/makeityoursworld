@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-I didn't expect much from skiing in Bulgaria, and that's exactly what I found: nice, well-kept slopes, nothing over the top compared to the Alps. But that's exactly the charm: you don't go so much for the skiing itself as for the exotic experience of skiing in a corner of Europe that rarely makes it into winter holiday brochures. A different weekend, inexpensive, with a surprise ending among the frescoes of Rila Monastery.
+I didn't expect much from skiing in Bulgaria, and that's exactly what I found: nice, well-kept slopes, nothing over the top compared to the Alps. But that's the charm: you go less for the skiing than for the novelty of skiing in a corner of Europe that rarely makes it into winter holiday brochures. A cheap, different kind of weekend, with a surprise ending among the frescoes of Rila Monastery.
 
 ## Scheda pratica
 - **When to go:** the Bulgarian ski season runs from December to mid-April (in Bansko, in 2026/27, the lifts open on December 3 and close on April 11), with artificial snow on most of the slopes (snow-gun coverage over 90%): snow is guaranteed even in the driest periods.
@@ -72,7 +72,7 @@ Coming from the south, you can stop first at the **Boyana Church**, at the foot 
 - **The Bansko slopes**, in particular the 7.5 km lit run down to the town center for night skiing.
 - **Rila Monastery**, the real highlight of the trip.
 - **Bansko's old town**, with the stone houses of the local painting school.
-- **Off-the-beaten-path gem:** the mehanas outside the tourist center, where prices drop and the food is more genuine.
+- **Off the beaten path:** the mehanas outside the tourist center, where prices drop and the food is more genuine.
 
 ## Dove abbiamo dormito
 I chose a hotel in Bansko, a few minutes' walk from the gondola station: convenient for reaching the slopes in the morning without moving the car, and a couple of steps from the old town for evenings in the mehana. It wasn't a branded or particularly refined place, just a practical base for the week on the snow.

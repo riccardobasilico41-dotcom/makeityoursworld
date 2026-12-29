@@ -21,7 +21,7 @@ You only need the car for three days. In the city it would be a burden, between 
 - **Currency and payments:** pound sterling. Cards and contactless work almost everywhere.
 - **Getting around London:** Tube and buses, paying with a contactless card or an Oyster card, always the same card, which has a daily spending cap.
 - **Trains:** trains leave London Paddington for Oxford, for the Cotswolds line to Moreton-in-Marsh and for Bath. Check times and prices on nationalrail.co.uk.
-- **Driving:** you drive on the left. EU and US driving licences are valid for visitors with no international permit. In England the alcohol limit is 80 mg per 100 ml of blood, but my advice is simple: whoever drives doesn't drink. *My memory: driving on the left is fine for me, but it takes some practice, let's say. And in the countryside the roads can get narrow now and then.*
+- **Driving:** you drive on the left. EU and US driving licences are valid for visitors with no international permit. In England the alcohol limit is 80 mg per 100 ml of blood, but my advice is simple: whoever drives doesn't drink. *My memory: I'm fine driving on the left, but it does take some practice. And in the countryside the roads can get narrow now and then.*
 - **A car in London:** better not. In the central zone you pay the Congestion Charge, £18 a day (2026), plus the ULEZ for the most polluting vehicles.
 - **Health:** the EHIC covers necessary treatment in the public NHS service; travel insurance is still recommended.
 - **Sockets:** type G, with three rectangular pins. You need an adapter.
@@ -107,7 +107,7 @@ Then you walk up to the **Circus** and the **Royal Crescent**, the eighteenth-ce
 - **Whoever drives doesn't drink.** Not even a pint at the village pub.
 
 ## Chiusura personale
-For me London is still home: I did my master's at Kingston University, in Kingston upon Thames, and then lived in the city for about a year, working in the centre. In the Cotswolds, driving on the left is fine for me, but it takes a bit of practice, and in the countryside the roads can get narrow now and then.
+For me London is still home: I did my master's at Kingston University, in Kingston upon Thames, and then lived in the city for about a year, working in the centre. In the Cotswolds I'm fine driving on the left, but it takes a bit of practice, and in the countryside the roads can get narrow now and then.
 
 ## Tag
 `#inghilterra` `#londra` `#cotswolds` `#oxford` `#bath` `#bibury` `#borghi` `#musei` `#treno` `#campagnainglese` `#regnounito`

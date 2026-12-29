@@ -29,7 +29,7 @@ export const indonesiaItinerarioMeta: TripMeta = {
     "In Bali the generic south around Seminyak is mass tourism without much personality: day trips from Ubud to Sidemen, Amed, Munduk and Lovina are done by scooter (same caution about riding) or with a private driver by the day, a very common practice on the island",
     "e-VOA and All Indonesia Arrival Card (mandatory since 2025) have to be completed before every entry into the country on the official portals",
     "The itinerary crosses two time zones (WIB and WITA): keep it in mind when fitting domestic flights together, especially on the Java-to-Bali leg",
-    "Kawah Ijen requires a gas mask: the sulfur fumes are truly dangerous, not a formality",
+    "Kawah Ijen requires a gas mask: the sulfur fumes are genuinely dangerous, so take it seriously",
     "ATMs are rare outside Bali and Java (Lombok, Komodo, Flores, inland Sulawesi): better to arrive already stocked up on cash",
     "If your dates coincide with Nyepi (Balinese New Year), Bali stops for 24 hours and the airport closes",
   ],

@@ -11,7 +11,7 @@
 ## Apertura personale
 Classic China is the trip everyone pictures when they think of China: the Great Wall, the Terracotta Army, the Bund. It's also the trip that, more than any other, gets decided before you leave, sitting at a computer, because here almost nothing that works elsewhere works: not credit cards, not maps, not tickets bought on the spot. If you show up with four things sorted (trains, payments, connection, museum reservations), you find a country that is surprisingly easy, safe and cheap. If you put them off, you'll sort them out anyway, but you'll lose your first three days. This itinerary is built on the single east-west axis that high-speed rail makes simple, and it ends in two places that are China only on paper: Hong Kong and Macau.
 
-My impression, put the way it comes to me: China is total chaos, but what a blast. In general you eat well, though the food tends to be very spicy, and you often don't quite know what you've ordered: that's part of the experience.
+My impression, straight out: China is total chaos, but what a blast. In general you eat well, though the food tends to be very spicy, and you often don't quite know what you've ordered: that's part of the experience.
 
 ## Scheda pratica
 - **When to go:** April-May or September-October. In any case avoid Golden Week (October 1-7) and Chinese New Year: half the country is on the move, trains are sold out weeks ahead and the booking sites become unusable. The first days of May are also holidays and crowded.

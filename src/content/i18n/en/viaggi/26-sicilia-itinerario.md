@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-Sicily is systematically undersized at the planning stage: on the map it looks like an island, in reality it's a nation, and the classic "tour of Sicily in a week" turns into six days on interior state roads. The choice that pays off most is the opposite: take **one half** and do it well. This itinerary covers the eastern half (the Greek and Baroque one, dominated by Etna), which is the right choice the first time, with the western half (Palermo, Monreale, Segesta) saved for a second trip. Ten days, two or three bases, and time to stop.
+Everyone underestimates Sicily. It looks like an island on the map, but it drives like a country, and the classic "tour of Sicily in a week" turns into six days on inland state roads. Pick **one half** and do it properly. This itinerary covers the eastern half (the Greek and Baroque one, dominated by Etna), which is the right choice the first time, with the western half (Palermo, Monreale, Segesta) saved for a second trip. Ten days, two or three bases, with time to stay put.
 
 ## Scheda pratica
 - **When to go:** **May-June and September-October**, no debate. July and August are scorching (the interior often exceeds 40 degrees), crowded and expensive. Winter is mild and excellent for art cities and archaeological sites, but the sea is out of the picture and many coastal facilities are closed. April and November are excellent and little visited.

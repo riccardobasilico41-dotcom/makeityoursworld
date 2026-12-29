@@ -21,7 +21,7 @@ export const dolomitiRoadtripMeta: TripMeta = {
   ],
   criticita: [
     "Summer overtourism is real and concentrated: Lago di Braies and the Tre Cime in the middle hours of July-August mean lines, parking lots full by 8 and an experience very different from the one the photos sell",
-    'Parking and cable cars in the most photographed areas cost amounts that weigh on a daily budget — they should be factored in, not discovered on the spot',
+    'Parking and cable cars in the most photographed areas cost enough to dent a daily budget: factor them in before you go',
     'Since 2026 the road to the Tre Cime requires mandatory online booking in addition to the toll, and Lago di Braies limits car access between 9 and 16 in high season',
     "Huts are booked from January-February for the summer: whoever thinks about it in June for August doesn't sleep in one",
     "In winter the Sella Ronda with the Dolomiti Superski pass is among the most crowded circuits in the Alps on weekends and over the Christmas holidays",

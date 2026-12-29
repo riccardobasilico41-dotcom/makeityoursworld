@@ -21,7 +21,7 @@ export const eolieInVelaMeta: TripMeta = {
     'The gas bubbles between Lisca Bianca and Bottaro, swimming above active underwater fumaroles',
   ],
   criticita: [
-    "The ordinances on the climb to Stromboli — maximum altitude, guide requirement, ban periods — have changed several times and must be checked at the time",
+    "The ordinances on the climb to Stromboli (maximum altitude, guide requirement, ban periods) have changed several times and must be checked at the time",
     "Access to the Gran Cratere of Vulcano was closed and then reopened with limitations after the gas crisis of 2021",
     'The weather rules: in a heavy sea certain anchorages become unusable, Stromboli in particular',
     'On several islands fresh water arrives by tanker ships and is a scarce good',

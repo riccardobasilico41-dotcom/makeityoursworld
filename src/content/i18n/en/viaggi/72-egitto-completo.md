@@ -222,7 +222,7 @@ In the afternoon we arrived at **Edfu**, the Temple of Horus, the best preserved
 ### Day 14 — Esna and arrival in Luxor: Karnak and Luxor Temple
 We went through the **Esna lock**, where vendors sometimes throw tablecloths and galabiyas from their boats up onto the decks of the ships. We reached **Luxor** at the end of the morning. Many dahabiyas and some ships also stop at the **Temple of Khnum** in Esna, where recent restoration has brought the ceiling's colors back to light: if the stop is on your program, don't miss it. On arrival in Luxor the boat stays the hotel for the last night, handy for getting around the east bank.
 
-We devoted the afternoon to the east bank: the **Karnak** complex, with the hypostyle hall of 134 columns and the sacred lake, and at sunset the **Luxor Temple**, linked to Karnak by the avenue of sphinxes reopened in 2021. Karnak is huge and deserves at least two hours, best in the late afternoon, when the sun is low and the columns cast shade. *Inside the temples, people who offer to show you a hidden relief then ask for a tip: you can politely say no.*
+We spent the afternoon on the east bank: the **Karnak** complex, with the hypostyle hall of 134 columns and the sacred lake, and at sunset the **Luxor Temple**, linked to Karnak by the avenue of sphinxes reopened in 2021. Karnak is huge and deserves at least two hours, best in the late afternoon, when the sun is low and the columns cast shade. *Inside the temples, people who offer to show you a hidden relief then ask for a tip: you can politely say no.*
 
 **In practice**
 - Karnak 600 EGP, Luxor Temple 500 EGP

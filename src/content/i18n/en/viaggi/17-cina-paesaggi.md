@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-This is the trip you take the second time, when the Great Wall and the Terracotta Army are already behind you and the real question remains: what is China like when it stops being the China of monuments? The answer lies in four provinces that foreign travelers barely touch (Hunan, Sichuan, Yunnan, Guangxi) and in a sequence of landscapes with few equals: quartzite pillars drifting in and out of the fog, a town built over a waterfall, a vertical megalopolis where the subway runs through an inhabited building, a 5,600-meter massif serving as the backdrop to an open-air show, a gorge three thousand meters deep to cross on foot, and the karst towers on the Li River. You walk a lot, you climb to altitude, and almost everywhere you're the only foreigner in sight.
+This is the trip you take the second time, when the Great Wall and the Terracotta Army are already behind you and you want to know what China is like away from the monuments. The answer is four provinces that foreign travelers barely touch (Hunan, Sichuan, Yunnan, Guangxi) and a run of landscapes that are hard to match: quartzite pillars drifting in and out of the fog, a town built over a waterfall, a vertical megalopolis where the subway runs through an inhabited building, a 5,600-meter massif serving as the backdrop to an open-air show, a gorge three thousand meters deep to cross on foot, and the karst towers on the Li River. You walk a lot, you climb to altitude, and almost everywhere you're the only foreigner in sight.
 
 My impression of China, in a nutshell: total chaos, but what a blast. You eat well pretty much everywhere, though it tends to be very spicy, and you often don't know what you've ordered: but that's part of the experience.
 
@@ -37,7 +37,7 @@ Before you even leave the airport it's worth sorting out two things: payments an
 **In practice:** airport to Yuzhong by metro, about an hour with one change, a ticket of about 6-7 yuan · taxis and Didi are cheap, but at rush hour the bridges jam · sleep between Jiefangbei and Hongya Dong to do everything on foot
 
 ### Day 2 — Vertical Chongqing
-We devoted the day to the strangest city in China. At **Liziba** the monorail enters and exits the sixth floor of an inhabited apartment building; then the old district of **Ciqikou**, preserved inside the megalopolis.
+We spent the day in the strangest city in China. At **Liziba** the monorail enters and exits the sixth floor of an inhabited apartment building; then the old district of **Ciqikou**, preserved inside the megalopolis.
 
 In the late afternoon we took the **cable car over the Yangtze**: a few yuan, five minutes suspended above the river, with the city lighting up on both sides.
 

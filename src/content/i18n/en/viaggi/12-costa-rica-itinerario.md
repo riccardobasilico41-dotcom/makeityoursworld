@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-Costa Rica is best told starting from its own motto: that «Pura Vida» which I discovered is not a tourist slogan at all, but a real way of living time, slower and less anxious than usual. I understood it from the very first days, between a casado eaten in a local soda and the first howler monkey heard shouting from the trees overhead: a sound that, the first time, makes you jump more than you'd expect. Thirteen days crossing the country from one coast to the other, from the Caribbean Sea to the Pacific, make it the densest trip among the ones told here.
+The best way into Costa Rica is its motto, «Pura Vida», which turned out to be how people actually live rather than a tourist slogan: slower and less anxious than usual. I got it within the first few days, between a casado eaten in a local soda and the first howler monkey heard shouting from the trees overhead: a sound that, the first time, makes you jump more than you'd expect. Thirteen days crossing the country from one coast to the other, from the Caribbean Sea to the Pacific, make it the most packed trip on this site.
 
 Overall Costa Rica is beautiful. Incredible nature, surfing, animals everywhere. But activities are very expensive, because of the American influence: bear in mind you almost always pay in dollars, and that says it all.
 

@@ -349,7 +349,7 @@ export const meraviglie: Meraviglia[] = [
     paese: "India",
     citta: "Agra",
     titolo: "Taj Mahal: why a sunrise entry pays off and how to avoid the fake-shop scams",
-    descrizione: "The white marble mausoleum commissioned by the Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal, on the banks of the Yamuna river. One of the most photographed monuments in the world, and one where the time of your visit radically changes the experience.",
+    descrizione: "The white marble mausoleum commissioned by the Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal, on the banks of the Yamuna river. One of the most photographed monuments in the world, and what you see depends a lot on what time you go.",
     storiaBreve: "Built between 1632 and 1653 by about 20,000 craftsmen, it is considered the pinnacle of Mughal architecture, with Persian, Islamic and Indian influences. UNESCO World Heritage Site since 1983, a New7Wonder since 2007.",
     visitataPersonalmente: true,
     periodoMigliore: "November-February, with milder temperatures; avoid the monsoon (July-September, very high humidity) and the summer (April-June, often over 40°C).",

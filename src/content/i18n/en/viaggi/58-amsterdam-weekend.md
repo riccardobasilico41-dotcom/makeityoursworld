@@ -72,7 +72,7 @@ One possible loop starts at the **Vondelpark**, goes through the **De Pijp** nei
 - **Keukenhof (+half a day, March-May only):** the large tulip park near Lisse, open only a few weeks a year in spring.
 
 ## Dove abbiamo dormito
-The **Grachtengordel** is the most central and characteristic area, convenient on foot for almost everything. **Jordaan**, just to the west, is the more residential alternative and often a bit cheaper, ten minutes' walk from the heart of the historic center.
+The **Grachtengordel** is the most central and atmospheric area, convenient on foot for almost everything. **Jordaan**, just to the west, is the more residential alternative and often a bit cheaper, ten minutes' walk from the heart of the historic center.
 
 ## Dove abbiamo mangiato
 **Bitterballen** with a Dutch beer in the *bruine kroegen* of Jordaan; **haring** from the street stalls around the canals; warm **stroopwafel** from the market stalls; a **rijsttafel** in one of the Indonesian restaurants in the center, a direct legacy of the Dutch colonial past.

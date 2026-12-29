@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-New York moves at a brisk pace, and over six days I crossed it on foot, 9-12 miles (15-20 km) a day, getting back each evening worn out but with my head full of different skylines: from Times Square lit up on the first night to the sunset from Top of the Rock, which New Yorkers themselves prefer to the Empire State Building as a viewpoint. It's a rhythm that leaves little room to breathe, but it's also the only way to fit into a few days a city that deserves far more time.
+New York moves at a brisk pace, and over six days I crossed it on foot, 9-12 miles (15-20 km) a day, getting back each evening worn out but with my head full of different skylines: from Times Square lit up on the first night to the sunset from Top of the Rock, which New Yorkers themselves prefer to the Empire State Building as a viewpoint. It's a pace that leaves little room to breathe, but it's the only way to fit a city that deserves far more time into a few days.
 
 It wasn't my first time: I'd been as a kid, around Christmas, and then in August a few years earlier. This trip was in September 2024, and right after it the journey went on to [Florida](/viaggi/florida-road-trip).
 
@@ -27,7 +27,7 @@ It wasn't my first time: I'd been as a kid, around Christmas, and then in August
 ### Day 1 (07.09) — Arrival, Times Square
 From **JFK** to Manhattan there are three options: a yellow cab at a flat fare, Uber or Lyft, or the **AirTrain** to Jamaica and then the subway or the LIRR train, the cheapest but also the least comfortable with luggage. From **Newark** there's the NJ Transit train to Penn Station. Flights from Europe usually land in the early afternoon, and with the six-hour time difference from Central Europe tiredness comes early: keep the first day light, with nothing booked at a fixed time. *It's worth staying awake until evening, to fix your sleep pattern straight away.*
 
-We arrived, dropped our bags at the Paramount Hotel, at 235 W 46th St, and our first dinner was at **Shake Shack**. Before heading out, it's worth booking **Top of the Rock**, the Rockefeller Center observation deck, for the following days. Then a walk through **Times Square**: at night, with the lights and the billboards, the impact is almost a must on the first evening. We ended the night at Magic Hour Bar.
+We arrived, dropped our bags at the Paramount Hotel, at 235 W 46th St, and our first dinner was at **Shake Shack**. Before heading out, it's worth booking **Top of the Rock**, the Rockefeller Center observation deck, for the following days. Then a walk through **Times Square**: at night, with the lights and the billboards, it's practically compulsory on the first evening. We ended the night at Magic Hour Bar.
 
 **In practice:** yellow cab from JFK to Manhattan at a flat fare of about $70, plus tolls, surcharges and tip, 45-75 minutes depending on traffic · AirTrain about $8.75 plus the $3 subway, paid by tapping a contactless card at the turnstiles (OMNY) · the Paramount is a short walk from Times Square, so the first evening is all on foot · Top of the Rock has timed tickets: sunset slots sell out first · in Times Square the costumed characters ask for money for photos.
 
@@ -84,7 +84,7 @@ In September you can combine two different sports in the same trip:
 - **Statue of Liberty and Ellis Island**: the story of immigration told up close.
 - **DUMBO**: the most photographed view in Brooklyn, looking over the Manhattan Bridge.
 - **Broadway**: a live musical, a must.
-- **A live game**: baseball (Yankees or Mets) or basketball (New York Liberty), the most genuine way to experience the city as an ordinary New Yorker for an evening.
+- **A live game**: baseball (Yankees or Mets) or basketball (New York Liberty), the best way to spend an evening like an ordinary New Yorker.
 - **Harlem on Sunday morning**: between the gospel service and the Apollo Theater, the side of New York that's less postcard.
 - **High Line and The Vessel**: the former elevated railway turned into a linear park, one of the city's best examples of urban regeneration.
 

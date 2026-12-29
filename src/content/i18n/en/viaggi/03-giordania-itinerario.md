@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-Petra is one of the most visited sites in the world, but that New Year's I walked through it almost alone. The Siq was silent, and the Treasury opened up in front of me with just a handful of people instead of the crowds I had expected. It was a direct result of the conflict that had broken out in the Middle East a few months earlier, which had emptied Jordan of tourists even though the country stayed safe and fully accessible. It was a privilege I never expected, and it made this trip different from any other: a country full of wonders, experienced almost in solitude.
+Petra is one of the most visited sites in the world, but that New Year's I walked through it almost alone. The Siq was silent, and the Treasury opened up in front of me with just a handful of people instead of the crowds I had expected. It was a direct result of the conflict that had broken out in the Middle East a few months earlier, which had emptied Jordan of tourists even though the country stayed safe and fully accessible. I never expected that privilege, and it made this trip unlike any other: a country full of extraordinary places, and I had them almost to myself.
 
 ## Scheda pratica
 - **When to go:** March-May and October-November, with the best weather for Petra and the Wadi Rum hikes; July and August are best avoided because of the extreme heat in the desert, in Aqaba and at the Dead Sea. We went at New Year's, in the middle of winter: days are mild, but nights are cold, especially in the Wadi Rum desert and at higher elevations (Mount Nebo, Petra), and you need heavy layers for the evenings in the tent.
@@ -91,7 +91,7 @@ For the airport leave with plenty of margin, especially from the center: at rush
 **In practice:** center to Queen Alia airport about 45 minutes without traffic · Uber and Careem work in Amman · spend your last dinars at the airport duty free, abroad the exchange rate is poor
 
 ## What to see / what to do
-- **Petra**: the heart of the trip. The Siq, the Treasury at the end of the gorge and, for the most determined, the climb to the Monastery. Experienced almost empty, it's a rare thing to tell about.
+- **Petra**: the heart of the trip. The Siq, the Treasury at the end of the gorge and, for the most determined, the climb to the Monastery. Seeing it almost empty is something few people get to tell.
 - **Wadi Rum**: jeep safari through canyons and red dunes, a camel ride, a night in a desert tent camp and an unmatched starry sky.
 - **Jerash**: one of the best-preserved Roman cities in the world.
 - **Dead Sea**: you float in the hypersaline water, even better at sunset.
@@ -142,7 +142,7 @@ For the airport leave with plenty of margin, especially from the center: at rush
 ## Chiusura personale
 What stays with me from this New Year's is mostly a contrast: Petra and Wadi Rum almost all to ourselves, and the thought that the quiet came from a difficult moment for the region. I felt safe the whole time, much more than the fears I kept hearing about had made me expect.
 
-If I have to keep just one memory, it's New Year's Eve at the tent camp in Wadi Rum, under a sky full of stars, far from any light. Hard to imagine a more absurd way to see out the old year.
+If I have to keep just one memory, it's New Year's Eve at the tent camp in Wadi Rum, under a sky full of stars, far from any light. I can't think of a stranger way to see out the old year.
 
 ## Tag
 `#giordania` `#petra` `#wadirum` `#capodanno` `#mediooriente` `#deserto`

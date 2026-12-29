@@ -81,7 +81,7 @@ export const tourDuMontBlancMeta: TripMeta = {
       intensita: 'leggero',
       destinazioneSlug: 'montagne-francesi',
       immagine: '/images/viaggi/tour-du-mont-blanc/giorno-4-courmayeur.jpg',
-      imageAlt: 'View from above of Courmayeur, nestled in the valley among the woods, with the road winding along the valley floor',
+      imageAlt: 'View from above of Courmayeur, down in the valley among the woods, with the road winding along the valley floor',
     },
     {
       titoloGiorno: 'Day 5 — Rifugio Bonatti',

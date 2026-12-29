@@ -217,7 +217,7 @@ export const guidaCostaRicaItinerario: Guida = {
       titolo: 'Puerto Viejo and Cahuita National Park',
       paginaSito: '/destinazioni/costa-rica/puerto-viejo',
       racconto:
-        'Four hours, four and a half, by van to Puerto Viejo, with sandwiches from the Panaderia Francesa. On arrival, bikes from Rasta Lion and the coast by pedal power: Punta Uva for a swim, then Playa Chiquita and Cocles for sunset, with howler monkeys overhead. The next day the Cahuita tour with José, a local guide, $50 in cash: an hour in the park, a swim on an inner beach, and we saw a nurse shark, rays, several sloths and monkeys of every kind. Then the Bribri community with the chocolate workshop and a waterfall. It is a cultural experience, not something authentic deep in the jungle: it is not like the Mentawai.',
+        'Four hours, four and a half, by van to Puerto Viejo, with sandwiches from the Panaderia Francesa. On arrival, bikes from Rasta Lion and the coast by pedal power: Punta Uva for a swim, then Playa Chiquita and Cocles for sunset, with howler monkeys overhead. The next day the Cahuita tour with José, a local guide, $50 in cash: an hour in the park, a swim on an inner beach, and we saw a nurse shark, rays, several sloths and monkeys of every kind. Then the Bribri community with the chocolate workshop and a waterfall. It is a cultural visit set up for tourists, nothing like the Mentawai deep in the jungle.',
       tratte: [
         { da: 'San José', a: 'Puerto Viejo de Talamanca', km: 216, minuti: 206, nelMioViaggio: '4 to 4 and a half hours' },
         { da: 'Puerto Viejo', a: 'Punta Uva', km: 9, minuti: 15, mezzo: 'bike', nelMioViaggio: 'about 40 minutes of pedalling' },

@@ -11,7 +11,7 @@
 ## Apertura personale
 Berlin can't be covered in three days like other European capitals, which is why the days become four here: it's a much more spread-out and less dense city than Paris or Kraków, where getting from one neighborhood to another almost always requires public transport, and where the twentieth century left more layers than in almost any other capital on the continent: capital of the Reich, a city split in two by the Wall for twenty-eight years, finally the symbol of German reunification.
 
-That twentieth century can't be skirted, and it wouldn't be right to try: a whole day of this itinerary is dedicated to the places of remembrance, from the Wall to the Topography of Terror. Not just any tourist stops, but places that ask for time and attention.
+That twentieth century can't be skirted, and it wouldn't be right to try: a whole day of this itinerary is dedicated to the places of remembrance, from the Wall to the Topography of Terror. These are places that ask for time and attention, more than ordinary sightseeing.
 
 The rest of the city, though, is anything but only memory: Museum Island with the archaeology of half the world, and the eastern neighborhoods like Kreuzberg and Friedrichshain, grown right on the rubble of the divided city to become among the liveliest in Europe. Four days are enough to hold all this together, without rushing either half.
 

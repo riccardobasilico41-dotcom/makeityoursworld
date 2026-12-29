@@ -59,7 +59,7 @@ In the afternoon, beach or ferry, and rest.
 ### Day 3 — Amalfi, Atrani and Ravello
 We went by ferry to **Amalfi**, which was a **Maritime Republic** when Venice was still a gamble and which today is a small town with a disproportionate past.
 
-There's the **Duomo**, with its monumental staircase and striped facade, and above all the **Cloister of Paradise**, with its interlaced arches of Arab-Norman taste, the most beautiful thing in town. Then the **Paper Museum**, in a historic paper mill inside the valley: **Amalfi made "bambagina paper" with the Arab method** as far back as the Middle Ages, and the museum shows the machines and vats still in place.
+There's the **Duomo**, with its monumental staircase and striped facade, and above all the **Cloister of Paradise**, with its interlaced Arab-Norman arches, the best thing in town. Then the **Paper Museum**, in a historic paper mill inside the valley: **Amalfi made "bambagina paper" with the Arab method** as far back as the Middle Ages, and the museum shows the machines and vats still in place.
 
 **Two hundred meters from Amalfi**, behind the headland, is **Atrani**: **the smallest municipality in Italy by area**, a little square with the church and the houses packed against it, and **almost nobody**, while Amalfi is full. You get there on foot in ten minutes along the road or through a pedestrian passage, and it's the most instructive contrast on the Coast.
 
@@ -103,7 +103,7 @@ For those who prefer walking there's the **Path of the Fortini** along the weste
 **In practice:** bus to Anacapri from Capri or Marina Grande · Monte Solaro chairlift, stops in strong wind · Villa San Michele with a ticket · boat trip around the island to book at Marina Grande · Blue Grotto only in calm sea and without a queue, entry paid separately on the boat.
 
 ### Day 7 — Ischia: the Castle and the thermal baths
-We took the ferry to **Ischia**, **the largest island in the bay** and the one least like its reputation: it's not a popular Capri, it's something else entirely. It's volcanic, green, home to sixty thousand people, and has **a thermal tradition documented since antiquity**.
+We took the ferry to **Ischia**, **the largest island in the bay** and the one least like its reputation: forget the idea of a cheaper Capri. It's volcanic, green, home to sixty thousand people, and has **a thermal tradition documented since antiquity**.
 
 The first stop was the **Aragonese Castle** at **Ischia Ponte**, on a rock islet connected by a stone bridge. You go up by an elevator cut into the rock or by the ramp, and above there's a whole citadel, with a view over the whole bay: churches, terraces, a convent with the **cemetery of the Poor Clare nuns**, where bodies were left to decompose on stone seats while the sisters prayed right beside them.
 
@@ -187,7 +187,7 @@ In the afternoon we returned to Naples.
 - **Factor in the steps.** The coast is vertical, and you walk down to the sea.
 
 ## Chiusura personale
-Of the steps from Nocelle down to Positano, more than 1,700, your legs still remember them the next day. For me the Coast is done like this: no car, everything by ferry, and climbing up to the paths above the road, where there's nobody. The islands aren't interchangeable, and doing two well is better than rushing three.
+Of the steps from Nocelle down to Positano, more than 1,700, your legs still remember them the next day. To me, this is how you do the Coast: no car, everything by ferry, and climbing up to the paths above the road, where there's nobody. The islands aren't interchangeable, and doing two well is better than rushing three.
 
 ## Tag
 `#costieraamalfitana` `#capri` `#ischia` `#procida` `#italia` `#campania` `#sentierodeglidei` `#isole`

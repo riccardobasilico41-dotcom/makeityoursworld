@@ -246,7 +246,7 @@ export const guidaCostieraEIsole: Guida = {
       titolo: 'Capri, from above and from the sea',
       paginaSito: '/destinazioni/italia/isole-golfo-napoli',
       racconto:
-        'In the morning to Anacapri, then the single-seat chairlift up Monte Solaro, 589 metres, with the whole of Capri below: for me the best experience on the island. In Anacapri there is also Villa San Michele, Axel Munthe\'s house with the sphinx on the parapet. The afternoon by boat: round the island, under the arch of the middle Faraglione, among grottoes and coves, with a swim. The Blue Grotto is only worth it if the sea is right and there is no queue; if you prefer walking there is the Sentiero dei Fortini or Villa Jovis.',
+        'In the morning to Anacapri, then the single-seat chairlift up Monte Solaro, 589 metres, with the whole of Capri below: the best thing I did on the island. In Anacapri there is also Villa San Michele, Axel Munthe\'s house with the sphinx on the parapet. The afternoon by boat: round the island, under the arch of the middle Faraglione, among grottoes and coves, with a swim. The Blue Grotto is only worth it if the sea is right and there is no queue; if you prefer walking there is the Sentiero dei Fortini or Villa Jovis.',
       tratte: [
         { da: 'Marina Grande', a: 'Anacapri (chairlift)', km: 6, minuti: 9, mezzo: 'bus or taxi (road estimate)' },
       ],

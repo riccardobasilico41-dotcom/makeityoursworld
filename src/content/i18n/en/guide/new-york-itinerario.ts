@@ -60,7 +60,7 @@ export const guidaNewYork: Guida = {
           indirizzo: '235 W 46th St, New York, NY 10036',
           telefono: '+1 212 764 5500',
           gps: [40.75965, -73.98701],
-          nota: 'Today it is called «Paramount Times Square – A Generator Hotel». Very central, a beautiful lobby, small and simple rooms: for me good value for money.',
+          nota: 'Today it is called «Paramount Times Square – A Generator Hotel». Very central, a beautiful lobby, small and simple rooms: good value for money, I think.',
           fonti: ['paramount', 'osm'],
         },
         {

@@ -51,7 +51,7 @@ Then **Lake Kawaguchiko**, which we went around to look at Fuji from another sid
 **In practice:** Fuji Excursion from Shinjuku about 4,130 yen, seats to be booked in advance; direct buses 2,000-2,500 yen · Chureito Pagoda free to enter, 398 steps · onsen at Hotel Mifujien about 1,200 yen · Fuji is best seen in the morning: in the afternoon clouds often cover it.
 
 ### Day 4 (09.04) — Tokyo-Kyoto
-Early at the station in Tokyo, we took the Hikari Shinkansen to Kyoto, two hours and forty minutes. We arrived mid-morning, left our luggage and went to the **Nishiki Market**, the big covered market, to be walked tasting a bit of everything: a couple of hours between food and shops, and at the end of the market a gallery opens up, running from clothes to electronics.
+Early at the station in Tokyo, we took the Hikari Shinkansen to Kyoto, two hours and forty minutes. We arrived mid-morning, left our luggage and went to the **Nishiki Market**, the big covered market, best walked slowly, tasting as you go: a couple of hours between food and shops, and at the end of the market a gallery opens up, running from clothes to electronics.
 
 In the early afternoon we reached **Kiyomizudera**, one of the most famous temples in Japan, a finalist in the poll for the new seven wonders of the world: twenty-five minutes by bus from Nishiki or thirty-five on foot via Gion, and an hour's visit. For the rest of the afternoon there are two paths: the **Miyako Odori**, the traditional dance of geiko and maiko (6,000 yen, seasonal, worth checking the dates), or the **Funaoka Onsen**, a neighborhood hot spring bath, small, old-fashioned and inexpensive.
 
@@ -84,7 +84,7 @@ In the evening there's the **tea ceremony** with Camellia, in the heart of Gion:
 ### Day 7 (12.04) — Kyoto-Hiroshima-Miyajima
 The trick of this day is done the evening before: ship the heavy luggage to Osaka with takkyubin, from the hotel or a 7-Eleven, to travel light for two days. We left early and the Hikari Shinkansen took us to Hiroshima in about two hours.
 
-In late morning we were at the **Peace Memorial** and the **Peace Park**, with the Museum: a couple of hours with the audio guide. It's an intense and necessary stop, to be approached calmly. After a quick lunch, the ferry, included in the JR Pass, took us to **Miyajima**. On the island the street food is mostly oysters, the local dish: it's not for everyone, but it should be tried at least once. We dedicated the afternoon to the **Itsukushima Shrine**, with the famous torii that seems to float on the water, and to the **Daisho-in**.
+In late morning we were at the **Peace Memorial** and the **Peace Park**, with the Museum: a couple of hours with the audio guide. It's an intense and necessary stop, to be approached calmly. After a quick lunch, the ferry, included in the JR Pass, took us to **Miyajima**. On the island the street food is mostly oysters, the local dish: they're not for everyone, but worth trying once. We dedicated the afternoon to the **Itsukushima Shrine**, with the famous torii that seems to float on the water, and to the **Daisho-in**.
 
 *My memory: Hiroshima pushed me to my limit: towards the end I had to speed up, because emotionally it was "too much". I liked Miyajima, but I wouldn't call it essential, and the same goes for Hiroshima: if you have fewer days, I'd cut this part (my personal opinion).*
 
@@ -106,7 +106,7 @@ The train to Osaka doesn't need to be booked and is taken calmly after lunch. Af
 ### Day 9 (14.04) — Osaka and Nara
 From Namba the Kintetsu line goes to **Nara** (worth checking whether the JR Pass covers it). The first stop was a sweet one: at **Nakatanidou** you eat mochi, and around mid-morning there's the preparation show, always packed, so it's better to arrive early.
 
-Then **Nara Park**, among the sacred deer roaming free and the temples: **Todaiji** with the great Buddha, one of the most beautiful in Japan, **Kasuga Taisha**, the shrine of a thousand lanterns, **Gangoji** if time remains, and the walk along **Old Nara Street** between the two main temples, where the deer gather. We had lunch at **Maguro Koya**, tuna and sashimi of remarkable quality. *My memory: out-of-this-world tuna, truly delicious.*
+Then **Nara Park**, among the sacred deer roaming free and the temples: **Todaiji** with the great Buddha, one of the most beautiful in Japan, **Kasuga Taisha**, the shrine of a thousand lanterns, **Gangoji** if time remains, and the walk along **Old Nara Street** between the two main temples, where the deer gather. We had lunch at **Maguro Koya**, tuna and sashimi of remarkable quality. *My memory: out-of-this-world tuna, seriously good.*
 
 In the afternoon we went back to Osaka for the **Kuromon Market** and the fluffy cheesecake from **Rikuro-Ojisan no Mise**, 900-1,000 yen for the whole cake, to share. We spent the evening in **Shinsekai**: the **Tsutenkaku Tower** (900 yen, closes in the evening, better not to arrive late) and, for the curious, **Tobita Shinchi**, the best-known red-light district in western Japan, to be looked at only from outside and with respect. For dinner there are the local specialties, kushikatsu, okonomiyaki, takoyaki, at **Jumbo-tsuribune Tsurikichi** or in one of the many little places in the area. Second night at the Sarasa Hotel Namba.
 
@@ -164,13 +164,13 @@ Japan offers more chances than the plan includes for a traditional hot bath, and
 - **Mixed onsen**: rare but they exist, and there a towel or cloth is usually allowed instead of complete nudity.
 
 ## What to see / what to do
-- **Chureito Pagoda and Mount Fuji:** the symbol image of Japan and, with a bit of luck, the right place to catch the sakura missed in Tokyo.
+- **Chureito Pagoda and Mount Fuji:** the classic picture of Japan and, with a bit of luck, the right place to catch the sakura missed in Tokyo.
 - **Fushimi Inari:** the thousand vermilion torii, crowded at any hour: the higher you climb, the thinner the crowd.
 - **Kinkaku-ji:** the Golden Pavilion, an icon.
 - **Miyajima and the floating torii**, with the Hiroshima Peace Memorial balancing the day with a moment of reflection.
 - **Himeji Castle:** the most beautiful feudal castle in Japan.
 - **Nara deer park:** an almost surreal experience, with the sacred deer wandering free among the temples.
-- **Shibuya Crossing and Shinjuku by night:** the most contemporary Japan, to be experienced at least one evening.
+- **Shibuya Crossing and Shinjuku by night:** modern Japan at its loudest, worth at least one evening.
 - **A real izakaya**, ideally small and local, to understand what it means to eat "the Japanese way" in company.
 
 ## Dove abbiamo dormito
@@ -213,7 +213,7 @@ A well-located tower hotel, connected directly to the Sunshine City mall: conven
 ## Chiusura personale
 The classic Japan route is packed with tourists everywhere, Kyoto above all: there I'd say go out early in the morning, to get a more authentic feel. At Fushimi Inari I climbed all the way to the top: the view is nothing special, but the experience is lovely.
 
-Hiroshima was my limit: towards the end I had to speed up, because emotionally it was "too much". I liked Miyajima, but if you have fewer days, for me you can cut this part. Dotonbori, on the other hand, I loved, even though my friends had mixed opinions, and in Nara I ate an out-of-this-world tuna.
+Hiroshima was my limit: towards the end I had to speed up, because emotionally it was "too much". I liked Miyajima, but if you have fewer days, I'd cut this part. Dotonbori, on the other hand, I loved, even though my friends had mixed opinions, and in Nara I ate an out-of-this-world tuna.
 
 And Tokyo, seen in bits between the arrival and the last two days, would deserve a holiday of its own.
 

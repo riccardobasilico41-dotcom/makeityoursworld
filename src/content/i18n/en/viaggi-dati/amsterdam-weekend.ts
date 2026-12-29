@@ -11,7 +11,7 @@ export const amsterdamWeekendMeta: TripMeta = {
     'cicloturismo',
   ],
   adattoA: [
-    'anyone who wants a European weekend of art, canals and an urban culture truly built around the bicycle',
+    'anyone who wants a European weekend of art, canals and a city that really is built around the bicycle',
     'anyone willing to book the Anne Frank House and the main museums well in advance',
     'anyone comfortable getting around by public transport, on foot and by bike, with no need for a car',
   ],

@@ -125,7 +125,7 @@ Half a day, or a full one at a relaxed pace. From Kyoto you get there on the JR 
 
 Todaiji with the Great Buddha, Kasuga Taisha with its lanterns, the sika deer roaming free in the park. The Daibutsuden is one of the largest wooden buildings in the world and houses the bronze Buddha statue; from the temple a forest path leads to Kasuga Taisha, with thousands of stone and bronze lanterns. The deer approach anyone who buys the special crackers: *they can push and bite, so hand out crackers one at a time and keep maps in your pocket.* Return to Kyoto for the night, or move on to Osaka to be closer to tomorrow's Nankai line.
 
-*My memory: in Nara I ate out-of-this-world tuna at **Maguro Koya**, truly delicious.*
+*My memory: in Nara I ate out-of-this-world tuna at **Maguro Koya**, seriously good.*
 
 **In practice:** Todaiji Daibutsuden 800 yen · Kasuga Taisha with a paid area around the main sanctuary · from Nara to Osaka by JR train in under an hour, to stay in Namba.
 

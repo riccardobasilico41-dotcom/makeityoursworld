@@ -3,7 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const bulgariaBanskoRilaMeta: TripMeta = {
   tripSlug: 'bulgaria-bansko-rila',
   paeseSlug: 'bulgaria',
-  ritmo: 'Relaxed — three full days on the slopes, one day visiting the monastery on the way back',
+  ritmo: 'Relaxed: three full days on the slopes, one day visiting the monastery on the way back',
   trasporti: 'Rental car from Sofia, driven to Bansko (alternatives: private/shared shuttle, public bus, train+minibus)',
   stile: ['skiing', 'mountains', 'balkans'],
   adattoA: ['people looking for an inexpensive weekend on the snow that is different from the Alps', 'people who want to combine skiing and culture in a few days', "people on their first ski trip who aren't looking for a demanding ski area"],
@@ -18,12 +18,12 @@ export const bulgariaBanskoRilaMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
-    percheHoScelto: "I didn't expect much from skiing in Bulgaria, and that's exactly what I found: nice, well-kept slopes, nothing over the top compared to the Alps. But that's exactly the charm — you don't go so much for the skiing itself as for the exotic experience of skiing in a corner of Europe that rarely makes it into winter holiday brochures.",
+    percheHoScelto: "I didn't expect much from skiing in Bulgaria, and that's exactly what I found: nice, well-kept slopes, nothing over the top compared to the Alps. But that's the charm: you go less for the skiing than for the novelty of skiing in a corner of Europe that rarely makes it into winter holiday brochures.",
     conChiSonoPartito: 'rental car from Sofia, driven to Bansko',
     cosaCercavo: 'a different, inexpensive weekend, with a surprise ending',
     treEsperienzePiuBelle: "The 7.5 km lit night run, the days on the Bansko slopes, the frescoes of Rila Monastery",
     cosaCambierei: undefined,
-    aChiLoConsiglio: "A trip that doesn't bet everything on skiing — the slopes are pleasant but honest, without the charm of the big Alpine resorts — and that instead works very well as an exotic, inexpensive interlude off the usual circuit.",
+    aChiLoConsiglio: "A trip that doesn't bet everything on skiing (the slopes are pleasant but honest, without the charm of the big Alpine resorts) and that works very well as an exotic, inexpensive interlude off the usual circuit.",
   },
   tappeMappa: [
     { nome: 'Bansko', destinazioneSlug: 'bansko' },

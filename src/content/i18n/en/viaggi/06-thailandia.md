@@ -8,9 +8,9 @@
 ---
 
 ## Apertura personale
-I've seen Bangkok many times over the years, and each time I discovered something different: a line from seven in the morning for Jay Fai's Michelin-starred street food, a different rooftop bar every evening, a new neighborhood found almost by chance. More than a single trip, Thailand for me is the sum of several different trips over time (the main 11-day loop through jungle and southern islands, plus repeated visits to Bangkok and separate trips to Chiang Mai and the Similan Islands), each with its own different Thailand to tell. The loop to the southern sea we did in March 2025.
+I've seen Bangkok many times over the years, and each time I discovered something different: a line from seven in the morning for Jay Fai's Michelin-starred street food, a different rooftop bar every evening, a new neighborhood found almost by chance. For me Thailand isn't one trip but the sum of several different trips over time (the main 11-day loop through jungle and southern islands, plus repeated visits to Bangkok and separate trips to Chiang Mai and the Similan Islands), each with its own different Thailand to tell. The loop to the southern sea we did in March 2025.
 
-Bangkok is incredible: a mix of contrasts.
+Bangkok is incredible, a city of contrasts.
 
 ## Scheda pratica
 - **When to go:** November to April for the Andaman Sea (Phuket, Krabi, Phi Phi, Similan), with December-March as the best months; the Gulf of Thailand (Samui, Phangan, Tao) has out-of-step seasons and is at its best in January-April and July-September. The Similan marine park closes from mid-May to mid-October. We did the loop to the southern sea in March, in the full dry season on the Andaman side.
@@ -378,10 +378,10 @@ became over the years one of the largest beach parties in the world: between
 - **Bond Island and canoe from Krabi**: movie-set views, in the literal sense.
 - **The Similan Islands**: probably the best snorkeling/diving reachable
   in a day from the mainland in the whole country.
-- **Koh Phi Phi**: despite mass tourism, it remains a crazy
-  scenery, especially seen from above from the viewpoint.
-- **Full Moon Party in Koh Phangan**: if it falls on the right dates, an
-  experience to have at least once, knowing what to expect.
+- **Koh Phi Phi**: despite mass tourism, the scenery is still
+  unreal, especially from the viewpoint above.
+- **Full Moon Party in Koh Phangan**: if it falls on the right dates, worth
+  doing once, as long as you know what to expect.
 - **Jay Fai in Bangkok**: the only Michelin-starred street stall in the
   world, an experience to have at least once in a lifetime.
 - **Doi Suthep and an ethical elephant sanctuary in Chiang Mai**: the more
@@ -409,7 +409,7 @@ became over the years one of the largest beach parties in the world: between
   back and forth from Samui.
 
 ## Chiusura personale
-I've seen Bangkok many times, and it's still incredible: a mix of contrasts. From the main loop I take home the sunset cruise on Cheow Lan Lake, in Khao Sok, and Bangkok's street food, with the hour and a half queuing at Jay Fai (and I got off lightly).
+I've seen Bangkok many times, and it's still incredible, a city of contrasts. From the main loop I take home the sunset cruise on Cheow Lan Lake, in Khao Sok, and Bangkok's street food, with the hour and a half queuing at Jay Fai (and I got off lightly).
 
 Between the Similans and Phi Phi, the Similans win for the sea; for island life and nights out, Phi Phi. Just don't stand too close at the fire shows: you smell of kerosene the next day too.
 

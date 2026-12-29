@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-If I had to pick a single moment to open this story, I'd pick the whale shark at Holbox: eight hours on a boat to swim alongside the largest fish in the world, an experience that costs quite a bit but is worth every euro spent, and that remains the real highlight of thirteen days crossing the Yucatán from one coast to the other. Between Maya ruins, turquoise cenotes and parties that ran late, it was a trip that alternated culture and nightlife without ever really stopping.
+If I had to pick a single moment to open this story, I'd pick the whale shark at Holbox: eight hours on a boat to swim alongside the largest fish in the world. It costs quite a bit and it was worth every euro: the real highlight of thirteen days crossing the Yucatán from one coast to the other. With Maya ruins, turquoise cenotes and parties that ran late, the trip swung between culture and nightlife and hardly ever stopped.
 
 ## Scheda pratica
 - **When to go:** December to March, the dry season, the easiest for ruins and cenotes; from May to October it's hotter and rainier, and from June it's hurricane season, but from mid-May to mid-September there are whale sharks at Holbox. The climate stays tropical, hot and humid all year. The bioluminescence at Punta Mosquito (Holbox) is best seen from May to September, peaking from June to August and depends on moon phases and weather; turtle hatching along the coast (for example at Xcacel, near Tulum) runs from April to October.
@@ -60,7 +60,7 @@ Lunch (late) at the **Ik Kil cenote**, which closes at 17; here too you pay by c
 **In practice:** Chichén Itzá with a single ticket of 697 pesos for foreigners since 27 March 2026, open from 8 am to 4 pm with last entry at 3 pm · arrive at opening, before the coaches from Cancún · Ik Kil and Izamal along the road to Mérida · Chichén Itzá-Mérida about 2 hours.
 
 ### Day 4 — Mérida, break day: Playa Progreso
-A day without transfers, dedicated to an excursion to **Playa Progreso**, leaving in the morning. At the beach club **El Adiós** I asked for Ana: with a consumption the beach loungers are free. In Progreso there's also the **meteorite museum**, and not far away **Isla C. Olimpios**, a very beautiful, less visited alternative beach.
+A day without transfers, dedicated to an excursion to **Playa Progreso**, leaving in the morning. At the beach club **El Adiós** I asked for Ana: with a consumption the beach loungers are free. In Progreso there's also the **meteorite museum**, and not far away **Isla C. Olimpios**, a lovely, less visited alternative beach.
 
 *Also around Mérida you can swim with the pigs at the "pig beach", the playa de los cerditos: a curious activity, less touristy than the rest of the program, to add to or alternate with the Progreso day.*
 
@@ -87,7 +87,7 @@ We left Campeche as soon as possible. The driver dropped me in Cathedral Square 
 **In practice:** Campeche-Mahahual over 500 km, 6-7 hours of driving not counting stops · entering Quintana Roo the clock moves one hour forward · few gas stations and little signal along the way: fill up and download offline maps · in Mahahual you eat on the malecón.
 
 ### Day 7 — Mahahual: Bacalar, snorkeling and Temazcal
-A dense day. In the morning, a **2-hour boat tour at Bacalar** (with an hour of kayak included after the boat), on the famous lagoon of seven colors. In the early afternoon, **snorkeling among the turtles at Mahahual**: very beautiful and well liked. Bacalar is about an hour and a half by road from Mahahual, and the morning is the best time for the lagoon: the water is calmer, the light brings out the shades from turquoise to deep blue and there are fewer boats. The tour usually takes in the cenotes inside the lagoon, the pirates' channel and the white-bottomed shallows where you stop for a swim; in Mahahual you snorkel on the reef a few minutes by boat from the beach.
+A dense day. In the morning, a **2-hour boat tour at Bacalar** (with an hour of kayak included after the boat), on the famous lagoon of seven colors. In the early afternoon, **snorkeling among the turtles at Mahahual**: lovely, and everyone enjoyed it. Bacalar is about an hour and a half by road from Mahahual, and the morning is the best time for the lagoon: the water is calmer, the light brings out the shades from turquoise to deep blue and there are fewer boats. The tour usually takes in the cenotes inside the lagoon, the pirates' channel and the white-bottomed shallows where you stop for a swim; in Mahahual you snorkel on the reef a few minutes by boat from the beach.
 
 *My memory: we saw five or six turtles, close to the beach.*
 
@@ -98,7 +98,7 @@ In the evening, the trip's second **Temazcal**, an experience I'd call "spiritua
 ### Day 8 — Tulum: chill day
 In Tulum we slept in a villa. A relaxed day at **Caleta Tankah** (entry 300 MXN per person, no cards). At first the sea wasn't inviting and I was almost about to leave after a few minutes, but there's no refund, not even right after going in. Then the sun came out and the day changed completely: the cenote inside the caleta is very nice. *Practical note: think carefully before going in, because there's no refund under any circumstances.*
 
-In the area I also swam in a **cenote near Dos Ojos**, in the Sac Actun system of flooded caves. It's a completely different style from the open-air cenotes of the Yucatán: here you descend into a real cave, with stalactites and crystal-clear water. Cenotes come in three types, open, semi-open and closed, and it's worth trying all three; for me the closed ones are the best. The ones between Tulum and Puerto Aventuras, like Dos Ojos and the others of the Sac Actun system, are all beautiful. In Puerto Aventuras there's also **Río Secreto**, very beautiful (the basic tour is around 89 dollars), but the cenotes in this area cost about a third and are very similar.
+In the area I also swam in a **cenote near Dos Ojos**, in the Sac Actun system of flooded caves. It's a completely different style from the open-air cenotes of the Yucatán: here you descend into a real cave, with stalactites and crystal-clear water. Cenotes come in three types, open, semi-open and closed, and it's worth trying all three; I like the closed ones best. The ones between Tulum and Puerto Aventuras, like Dos Ojos and the others of the Sac Actun system, are all beautiful. In Puerto Aventuras there's also **Río Secreto**, very beautiful (the basic tour is around 89 dollars), but the cenotes in this area cost about a third and are very similar.
 
 A top evening at **Straw Hat**, with "hot" games that livened up the night (and created more than one little travel couple).
 
@@ -107,7 +107,7 @@ A top evening at **Straw Hat**, with "hot" games that livened up the night (and 
 ### Day 9 — Tulum and Playa del Carmen
 In the morning we visited the **Tulum archaeological site**, on the cliff above the Caribbean. Lunch and afternoon at **Playa Paraíso**, one of the most beautiful beaches of the whole trip: I stopped at **El Paraíso Hotel Tulum** (the second beach club on the right as you enter the beach, with paid loungers). The ruins are very beautiful, but between the park and the archaeological zone the bill adds up, and access to Playa Paraíso also goes through Parque del Jaguar, which you pay for: in good weather it's worth it. Many beach clubs are expensive and so-so, so choose carefully where to eat. It's best to arrive at the 8 am opening, before the heat and the groups from Cancún: the site is small, takes an hour or a little more, and from the viewpoint above the beach you see El Castillo on the cliff over the sea. You enter through Parque del Jaguar, with one ticket for the park and one for the archaeological zone, and an electric train takes you to the entrance. Playa Paraíso is a few minutes further south, along the coast road.
 
-In the evening we were in **Playa del Carmen**, at **Clandestino**, where the girls in the group were offered more than one drink. Playa del Carmen is about 45 minutes from Tulum, and in the evening life centers on **Quinta Avenida**, the pedestrian street parallel to the sea, and the side streets towards the beach. *Keep an eye on your drink and take licensed taxis back.* That said, for me Playa del Carmen isn't worth a stop by day: I'd only pass through.
+In the evening we were in **Playa del Carmen**, at **Clandestino**, where the girls in the group were offered more than one drink. Playa del Carmen is about 45 minutes from Tulum, and in the evening life centers on **Quinta Avenida**, the pedestrian street parallel to the sea, and the side streets towards the beach. *Keep an eye on your drink and take licensed taxis back.* That said, I don't think Playa del Carmen is worth a stop by day: I'd only pass through.
 
 **In practice:** Tulum archaeological zone about 165 pesos for foreigners plus about 100 for Parque del Jaguar since 2026, open 8 am to 5 pm with last entry at 3:30 pm · bring cash, cards aren't always accepted at the ticket office · beach club loungers paid or with a minimum spend · Tulum-Playa del Carmen about 45 minutes.
 
@@ -119,7 +119,7 @@ In Holbox we slept at **Naj Casa Holbox**, in the village, a few minutes' walk f
 **In practice:** Chiquilá-Holbox ferry about 330 pesos each way, frequent departures from morning to evening · paid guarded parking in Chiquilá · golf cart taxis in the village, price to agree · repellent and water shoes for Punta Mosquito.
 
 ### Day 11 — Holbox: whale shark
-An 8-hour excursion to swim with the **whale shark**, the real must of the trip. It costs quite a bit, but it's worth every peso spent: if I had to recommend a single activity from the whole itinerary it would be this one, and it's probably the perfect conclusion to the tour. The boats leave the Holbox pier early in the morning and sail an hour or more offshore, where the whale sharks gather to feed on plankton. You go into the water in turns of two or three people with a guide, for a few minutes at a time, and the rules are strict: no touching, minimum distance, no flash. The tour usually ends with a snorkeling stop and a light lunch on board.
+An 8-hour excursion to swim with the **whale shark**, the real must of the trip. It's expensive, but worth every peso: if I had to recommend a single activity from the whole itinerary it would be this one, and it's probably the perfect conclusion to the tour. The boats leave the Holbox pier early in the morning and sail an hour or more offshore, where the whale sharks gather to feed on plankton. You go into the water in turns of two or three people with a guide, for a few minutes at a time, and the rules are strict: no touching, minimum distance, no flash. The tour usually ends with a snorkeling stop and a light lunch on board.
 
 It's a seasonal activity: the season runs roughly from mid-May to mid-September, with July and August as the best months, and early in the season sightings aren't guaranteed. I've been to Mexico several times, in summer and in winter: the whale shark has to be sought in its season, and outside that window Day 11 needs replacing. Book with licensed operators and ask what's included, because sometimes the park wristband is paid separately. *The open sea can be rough: if you get seasick, take remedies before boarding.*
 
@@ -145,8 +145,8 @@ In the evening, **Coco Bongo**: one of those places to do at least once, and a d
 - **Playa Paraíso in Tulum**, among the most beautiful beaches of the whole itinerary.
 - **The cenote near Dos Ojos** (Sac Actun system), for those who want to try the "cave" style as well as the open-air cenotes.
 - **The bioluminescence at Punta Mosquito**, Holbox: a natural phenomenon worth the evening, mosquitoes included.
-- **The whale shark at Holbox**: the highlight of the whole trip, not to be missed for any reason.
-- **Day trips to the islands:** **Isla Contoy**, which looks like the set of a desert-island reality show, and **Cozumel** are worth it; Cozumel's snorkeling is nice but nothing extraordinary, except **El Cielo** and **El Cielito**, beautiful in good weather. **Isla Mujeres**, for me, can be skipped. When I did them, boat trips cost around 100-150 dollars per person, and the big Cancún hotels sell them too. Today Isla Contoy starts at about 140-180 dollars plus the park fee: only authorised operators go there, with a cap of 200 visitors a day, so book ahead.
+- **The whale shark at Holbox**: the highlight of the whole trip; don't miss it.
+- **Day trips to the islands:** **Isla Contoy**, which looks like the set of a desert-island reality show, and **Cozumel** are worth it; Cozumel's snorkeling is nice but nothing extraordinary, except **El Cielo** and **El Cielito**, beautiful in good weather. I'd skip **Isla Mujeres**. When I did them, boat trips cost around 100-150 dollars per person, and the big Cancún hotels sell them too. Today Isla Contoy starts at about 140-180 dollars plus the park fee: only authorised operators go there, with a cap of 200 visitors a day, so book ahead.
 - **Akumal**, for snorkeling with turtles right from the beach: nice, though nothing exceptional and crowded.
 - **Uxmal**: of all the Maya ruins I've seen, these are the ones I liked most.
 - **Calakmul**, if you have the energy and the time: it's worth it, but it's a long detour, into the forest on the border with Guatemala. It's in the *Complete Yucatán* trip.
@@ -213,7 +213,7 @@ A boutique hotel in the village, on Calle Hernán Cortés, with an outdoor pool,
 - **Playa del Carmen:** drinks at Clandestino
 
 ## Chiusura personale
-Among the Temazcal, the whale shark and the bioluminescence of Punta Mosquito, I give the podium to the whale shark: it's the only one of the three experiences I'd recommend without hesitation to anyone doing this trip. Thirteen days of ruins, cenotes and nightlife were intense but never tiring, even if slowing down at Bacalar (seen only in a day) would have been the right choice if I'd had an extra day available.
+Among the Temazcal, the whale shark and the bioluminescence of Punta Mosquito, the whale shark wins: it's the only one of the three experiences I'd recommend without hesitation to anyone doing this trip. Thirteen days of ruins, cenotes and nightlife were intense but never tiring, even if slowing down at Bacalar (seen only in a day) would have been the right choice if I'd had an extra day.
 
 ## Tag
 `#messico` `#yucatan` `#rivieramaya` `#cenote` `#holbox` `#tulum` `#nordamerica`

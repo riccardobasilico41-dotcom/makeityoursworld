@@ -146,7 +146,7 @@ Three islands in twelve days can be done, but every island deserves at least a w
 - **Pay the Bali levy online** before you leave.
 
 ## Chiusura personale
-Raja Ampat is the most beautiful place I've seen underwater. I went in August, which every guide marks as the wrong season: the wind stretched a couple of transfers, but the sea was stunning and in ten days I didn't see a drop of rain. With reefs full of fish and hardly any other tourists, for me it was a compromise I don't regret.
+Raja Ampat is the most beautiful place I've seen underwater. I went in August, which every guide marks as the wrong season: the wind stretched a couple of transfers, but the sea was stunning and in ten days I didn't see a drop of rain. With reefs full of fish and hardly any other tourists, it was a compromise I don't regret.
 
 I went back to Indonesia for the people, the places and the smiles. Twelve days for three islands is not much: if you can, pick one and give it the week it deserves.
 

@@ -54,43 +54,43 @@ That's why below you won't find an itinerary with fixed days. You'll find eleven
 
 ### Val Gardena, Ortisei and Seceda
 The most accessible and most scenic area for those short on time: from Ortisei a gondola takes you in a few minutes to Seceda, where the grassy ridge suddenly breaks into vertical walls with a view of the Odle: one of the most reproduced images of the Dolomites, and for once reality holds up against the photo. For me Seceda was incredible, but it's a bit too overexposed: you need to get there early, really early. Below, the Alpe di Siusi is the largest alpine plateau in Europe, almost flat, perfect for walking without suffering. Val Gardena is also the center of Ladin wood-sculpting craft, if you want something other than mountains for an afternoon.
-*Hidden gem: the Puez-Odle Nature Park, just behind Seceda, where people thin out suddenly as soon as you move away from the gondola station.*
+*Tip: the Puez-Odle Nature Park, just behind Seceda, where people thin out suddenly as soon as you move away from the gondola station.*
 
 ### Alta Badia and the Fanes-Sennes Park
 Bordering Val Gardena beyond the Passo Gardena, Alta Badia has a stronger Ladin identity and a slightly less touristy rhythm. The Fanes-Sennes-Braies Park, reachable from San Vigilio di Marebbe, is a system of high-altitude basins between vertical walls, lakes and mountain farms: the part of the Alta Via 1 that almost no day hiker reaches, even though it's within a day's reach.
-*Hidden gem: Lago di Fanes itself, often ignored by those who stop at the more photographed Lago di Braies not far away.*
+*Tip: Lago di Fanes itself, often ignored by those who stop at the more photographed Lago di Braies not far away.*
 
 ### The Four Passes and the Sella Ronda
 The loop of the four passes around the Sella Group (Gardena, Sella, Pordoi, Campolongo) is the classic car outing in the Dolomites, about 55 kilometers in a loop with views that change every few minutes. In summer it can also be done by bike (it's a regular stage of the Giro d'Italia almost every year) or on foot over several days along the Sella Ronda via ferrata. Along the way, the detour to the Cinque Torri (an easy loop among isolated rock spires, with the Rifugio Nuvolau on top of a panoramic knoll) is the stop almost everyone makes and nobody regrets.
-*Hidden gem: driving the loop at dawn, before nine, when the passes are still empty of motorbikes and campers.*
+*Tip: driving the loop at dawn, before nine, when the passes are still empty of motorbikes and campers.*
 
 ### Lagazuoi and the Great War trenches
 At Passo Falzarego, fifteen minutes from Cortina, the Lagazuoi cable car takes you to the top of a massif that still bears the marks of the First World War: tunnels dug by hand into the rock between 1915 and 1917, when Austrians and Italians fought over the mountain centimeter by centimeter. You can go up by cable car and come down on foot through the tunnels. In this form it exists in no other Alpine area: military history and geology in the same route. Lagazuoi is moving: it gives you chills to think about what happened up there.
-*Hidden gem: the Tunnels Trail in its downhill version, much less demanding and less exposed than going up, suited to those who want to see the trenches without facing serious elevation gain.*
+*Tip: the Tunnels Trail in its downhill version, much less demanding and less exposed than going up, suited to those who want to see the trenches without facing serious elevation gain.*
 
 ### The Marmolada, Queen of the Dolomites
 The highest mountain in the Dolomites (3,343 meters) and the only one with what remains of a real glacier, now much reduced and monitored every summer after the collapse of 2022. The cable car from Malga Ciapela climbs to Punta Rocca in three sections, with a view that on clear days reaches the Julian Alps. At its foot, Lago di Fedaia is an artificial reservoir that gives the classic reflection of the glacier in the water.
-*Hidden gem: the Malga Ciapela side is the touristy one; the Passo Fedaia side toward Canazei, less trodden, offers the same view with a fraction of the people.*
+*Tip: the Malga Ciapela side is the touristy one; the Passo Fedaia side toward Canazei, less trodden, offers the same view with a fraction of the people.*
 
 ### The Braies Valley
 The most photographed lake in the Dolomites, and the one where overtourism shows the most: emerald green water, wooden rowboats, walls closing the valley on three sides. Since 2026 it is also the starting point of the Alta Via 1 toward Belluno. **Car access is limited in high season with mandatory booking between 9 and 16**. Outside that window, or with the shuttle bus, access is simpler.
-*Hidden gem: arriving by seven in the morning, before the quota begins: the lake is the same, the light is better and for an hour you have it almost to yourself.*
+*Tip: arriving by seven in the morning, before the quota begins: the lake is the same, the light is better and for an hour you have it almost to yourself.*
 
 ### The Tre Cime di Lavaredo and San Candido
 The ultimate symbol of the Dolomites, three vertical walls visible from dozens of kilometers away. Imposing, but they too are a bit overexposed: better to arrive really early. The loop around the base (Rifugio Auronzo, Rifugio Lavaredo, Forcella Lavaredo, Rifugio Locatelli, from which you get the classic view of the north faces) is about ten kilometers with 350 meters of elevation gain, doable by anyone who walks with a minimum of fitness. San Candido, at the foot of the valley, is a tidy town with one of the most important Romanesque collegiate churches in South Tyrol and an old town worth a stroll of its own.
-*Hidden gem: walking up from Val Fiscalina instead of driving, avoiding toll and booking altogether: it's a full day, and it's how it was done before the road existed.*
+*Tip: walking up from Val Fiscalina instead of driving, avoiding toll and booking altogether: it's a full day, and it's how it was done before the road existed.*
 
 ### Brunico and the Val Pusteria
 The most important urban center of the Val Pusteria, and the natural hub between Braies, San Candido and the rest of the eastern Dolomites. The old town, with the Stadtgasse climbing toward the bishop's castle, is among the best preserved in South Tyrol and feels like a real city more than a mountain village. It's also the most convenient logistical base for those who want to sleep in one place and move by day to Braies, San Candido and Plan de Corones.
-*Hidden gem: the Ethnographic Museum of Teodone, just outside town, a farmhouse museum that tells South Tyrolean farm life better than any information panel.*
+*Tip: the Ethnographic Museum of Teodone, just outside town, a farmhouse museum that tells South Tyrolean farm life better than any information panel.*
 
 ### Vipiteno and the Upper Isarco Valley
 The northernmost point of this guide, almost at the Austrian border, and the least "Dolomitic" area in the strict sense (here the mountains are rounder, less vertical), but with a medieval old town among the most beautiful in South Tyrol, dominated by the Tower of the Twelve (Zwölferturm), 46 meters high and built in 1472. It deserves a stop for those arriving or leaving from the north, more than being a destination in itself.
-*Hidden gem: the Val di Vizze, which opens right east of Vipiteno, with mountain farms and trails almost empty even in August.*
+*Tip: the Val di Vizze, which opens right east of Vipiteno, with mountain farms and trails almost empty even in August.*
 
 ### Val di Sole, the other face of Trentino
 The only area in this guide that is not technically Dolomites: geologically it belongs to the Ortles-Cevedale group and looks onto the Brenta Dolomites, a dolomitic massif in its own right that UNESCO includes in the same recognition. It's worth the detour for the contrast: considerably lower prices, almost empty trails, and the Pejo and Rabbi thermal baths as a final reward for the legs. It's the right area for those who have already done the "postcard" Dolomites and are looking for something closer to how they must have been thirty years ago.
-*Hidden gem: the Stelvio National Park, which starts right here and offers a wilder high mountain than the South Tyrolean one.*
+*Tip: the Stelvio National Park, which starts right here and offers a wilder high mountain than the South Tyrolean one.*
 
 ### The Pale di San Martino and Passo Rolle
 The southernmost group in this guide, in Trentino, above San Martino di Castrozza. Beyond the walls lies a rock plateau above 2,500 meters, with no meadows or trees, unlike any other area of the Dolomites. I love the Pale, partly because there are far fewer people than in the famous areas. We stayed in Pozza di Fassa, which isn't far: Passo Rolle is about 38 kilometers away, around forty minutes by car via Predazzo and Paneveggio, and San Martino di Castrozza is nine kilometers further down, on the other side of the pass.
@@ -98,7 +98,7 @@ The southernmost group in this guide, in Trentino, above San Martino di Castrozz
 **Passo Rolle** (1,984 meters) is where you see the Cimon della Pala, the most recognizable face of the group. From there you go up to the **Baita Segantini**, the hut with the small lake that reflects the Cimon: from 15 June to 15 September 2026 the road is closed to private cars, so you walk up or take the shuttle from the pass car park. From **San Martino di Castrozza** the Colverde gondola and then the **Rosetta cable car** take you to the top of the plateau, next to Rifugio Rosetta: it's the easiest way to walk on that rock desert without serious elevation gain. On the north side, toward Paneveggio, the **Val Venegia** is a valley of pastures and mountain huts closed off by the same walls seen from the other side.
 
 **In practice:** Pozza di Fassa-Passo Rolle about 38 km and 40 minutes without traffic, San Martino di Castrozza about 46 km and 50 minutes · Passo Rolle-Baita Segantini shuttle €5 per person (one way or return), roughly 8 am to 6 pm · Colverde plus Rosetta €34 return in summer 2026, lifts open from 20 June to 27 September, last ride up the Rosetta at 3:50 pm · from 27 June to 6 September 2026 a daily scheduled bus runs from Paneveggio to Malga Venegia.
-*Hidden gem: the Val Venegia early in the morning, starting from the Pian dei Casoni car park: you walk almost on the flat toward the walls of the Focobon and the Mulaz.*
+*Tip: the Val Venegia early in the morning, starting from the Pian dei Casoni car park: you walk almost on the flat toward the walls of the Focobon and the Mulaz.*
 
 ## What to do in summer
 
@@ -135,7 +135,7 @@ The Dolomites in winter are a different world from the summer one, with a largel
 **Ice climbing and frozen waterfalls:** a niche but growing activity, especially in the Val Pusteria and Val Gardena, for those looking for something different from skiing.
 
 ## Where to sleep
-The choice of area matters more than the single property, for the reason explained above: public transport works within a valley, not between different valleys. In general, **huts** are the experience to have at least once and are booked from January-February for summer: shared dormitories, dinner at 7, quiet at 10, sleeping bag liner mandatory, almost always cash only. In the valley floor, South Tyrol's **farm stays (masi)** have a quality-to-price ratio that hotels can't match, but they have to be booked months ahead for July and August. Brunico, Ortisei and Corvara are the most convenient logistical bases for those who want to move by day across several areas without changing lodging every night. For the Pale di San Martino the Val di Fassa works well too: we stayed in Pozza di Fassa, about forty minutes from Passo Rolle.
+The choice of area matters more than the single property, for the reason explained above: public transport works within a valley, not between different valleys. In general, a night in a **hut** is worth doing at least once; they are booked from January-February for summer: shared dormitories, dinner at 7, quiet at 10, sleeping bag liner mandatory, almost always cash only. In the valley floor, South Tyrol's **farm stays (masi)** have a quality-to-price ratio that hotels can't match, but they have to be booked months ahead for July and August. Brunico, Ortisei and Corvara are the most convenient logistical bases for those who want to move by day across several areas without changing lodging every night. For the Pale di San Martino the Val di Fassa works well too: we stayed in Pozza di Fassa, about forty minutes from Passo Rolle.
 
 ## Where to eat
 In a hut you eat a precise, repetitive cuisine that after three days you love: canederli in broth, goulash, polenta with melted cheese and mushrooms, Kaiserschmarrn for dessert, and barley soup, the high-altitude dish par excellence. In the valley floor, South Tyrol has its own cuisine that is neither Italian nor Austrian: speck, Schlutzkrapfen (rye ravioli with spinach), strudel, and the autumn Törggelen in the farmhouses, when the new wine comes out. In Val di Sole and in Trentino more generally the cuisine turns toward speck canederli, Storo polenta and mountain-farm cheeses. To drink, Lagrein and Schiava in South Tyrol, Teroldego in Trentino.

@@ -99,7 +99,7 @@ export const guidaTromso: Guida = {
       titolo: 'Huskies and sledding',
       paginaSito: '/esperienze/norvegia/husky-sledding-tromso',
       racconto:
-        'A day in the snowy landscapes outside the city, on a sled pulled by huskies. Tromsø Villmarkssenter, on the island of Kvaløya, is reached by minibus from the centre; you are given a thermal suit and boots, then you set off with a musher who drives, or with the options where you drive the sled yourself. After the ride, a visit to the kennels and the puppies. For me it was nice, but I would not do it again: it felt a bit so-so to me. But I am sensitive about animals, so that only counts so much: it is still a very beautiful experience.',
+        'A day in the snowy landscapes outside the city, on a sled pulled by huskies. Tromsø Villmarkssenter, on the island of Kvaløya, is reached by minibus from the centre; you are given a thermal suit and boots, then you set off with a musher who drives, or with the options where you drive the sled yourself. After the ride, a visit to the kennels and the puppies. It was nice, but I would not do it again: it left me lukewarm. Then again, I am sensitive about animals, so take that with a pinch of salt: it is still a lovely experience.',
       tratte: [],
       senzaStrada: 'Minibus transfer from the centre to Kvaløya, 25-35 minutes each way, included in the price.',
       luoghi: [

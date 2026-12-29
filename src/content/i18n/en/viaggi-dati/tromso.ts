@@ -3,13 +3,13 @@ import type { TripMeta } from '@/lib/types'
 export const tromsoMeta: TripMeta = {
   tripSlug: 'tromso',
   paeseSlug: 'norvegia',
-  ritmo: 'Medium — one organized excursion (half day or evening) a day, alternating with free time in the city',
+  ritmo: 'Medium: one organized excursion (half day or evening) a day, alternating with free time in the city',
   trasporti: 'Direct flight or with a connection to Tromsø, then on foot in the city and organized minibuses/coaches for excursions',
   stile: ['natura', 'avventura', 'inverno estremo'],
-  adattoA: ['couples', 'friends', 'anyone looking for a concentrated package of Arctic activities in a few days'],
+  adattoA: ['couples', 'friends', 'anyone who wants to pack a lot of Arctic activities into a few days'],
   puntiForti: [
     'All the key activities of the Arctic winter (aurora, huskies, Sami) reachable on day excursions from a single base in the city',
-    'The Arctic Cathedral and the Fjellheisen give the city itself a strong identity, not just a starting point for excursions',
+    'The Arctic Cathedral and the Fjellheisen make the city worth seeing in its own right, beyond being a base for excursions',
     'A well-connected area, also for adding whale watching or a night in a glass igloo with a little extra organization',
   ],
   criticita: [

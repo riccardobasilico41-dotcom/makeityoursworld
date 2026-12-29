@@ -40,7 +40,7 @@ In the evening we walked around the center of Pest, to get the measure of the ci
 **In practice:** from central Pest to the castle by bus 16 or by the Budavári Sikló funicular from Clark Ádám Square, which often has a queue in summer · the upper terrace of the Fisherman's Bastion and Matthias Church have separate tickets costing a few thousand forints · a lot of uphill walking on cobbles: comfortable shoes.
 
 ### Day 2 — The Parliament and the Jewish Quarter
-We devoted the morning to the **Hungarian Parliament** (Országház), completed in 1904, among the largest parliament buildings in the world. The guided tour (to be booked in advance) takes you into the main halls and up to the Holy Crown of Saint Stephen, kept under the central dome.
+We spent the morning at the **Hungarian Parliament** (Országház), completed in 1904, among the largest parliament buildings in the world. The guided tour (to be booked in advance) takes you into the main halls and up to the Holy Crown of Saint Stephen, kept under the central dome.
 
 In the early afternoon we went to the **Great Synagogue on Dohány Street**, in Moorish style, the largest in Europe and the second in the world after the one in New York. In the memorial garden is Imre Varga's **Tree of Life**, a metal sculpture in the shape of a weeping willow dedicated to the Hungarian victims of the Shoah: one of the most sober and important places in the city.
 
@@ -49,7 +49,7 @@ In the late afternoon we entered the **Jewish Quarter** (Erzsébetváros), now t
 **In practice:** Parliament about 7,000 forints for EU citizens, tour of about 45 minutes at fixed times and languages, tickets to book online several days ahead · ID required at the entrance · the Great Synagogue closes on Saturdays and Jewish holidays, shoulders covered to enter.
 
 ### Day 3 — The Baths: Széchenyi or Gellért
-We kept a day apart for the most characteristic experience of Budapest: the **baths**. The **Széchenyi Baths**, in the City Park, are the largest complex in Europe, with three outdoor pools that are hot all year round; in winter the steam rising from the water among the snow is probably the most famous image of the city. The **Gellért Baths**, at the foot of the hill of the same name on the Buda side, are the Art Nouveau alternative, more intimate and elegant, with mosaics and colored stained glass around the main pool; they have been closed for restoration since 1 October 2025, though, with reopening expected in 2028, and on the Buda side the alternative is the **Rudas Baths**.
+We kept a day apart for the most Budapest thing of all: the **baths**. The **Széchenyi Baths**, in the City Park, are the largest complex in Europe, with three outdoor pools that are hot all year round; in winter the steam rising from the water among the snow is probably the most famous image of the city. The **Gellért Baths**, at the foot of the hill of the same name on the Buda side, are the Art Nouveau alternative, more intimate and elegant, with mosaics and colored stained glass around the main pool; they have been closed for restoration since 1 October 2025, though, with reopening expected in 2028, and on the Buda side the alternative is the **Rudas Baths**.
 
 Between changing room, locker queues and time in the pools, it's best to allow **at least two and a half to three hours**: it's not a one-hour stop between two museums.
 

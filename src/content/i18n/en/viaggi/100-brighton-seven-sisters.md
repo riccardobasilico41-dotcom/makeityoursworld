@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-*My memory: Brighton and the Seven Sisters are doable as a day trip or a weekend from London. Brighton is really beautiful, but at the weekend it turns into a sort of open-air stag party, with lots of booze and bar hopping, so people really go for it. Still, it's very beautiful. The Seven Sisters, on the other hand, are nature: if you get a good day they're incredible, while if it rains or it's windy it might not be so pleasant. And then there's Kingston upon Thames, where I studied, which has a beautiful park, and Richmond Park.*
+*My memory: Brighton and the Seven Sisters are doable as a day trip or a weekend from London. Brighton is really beautiful, but at the weekend it turns into a sort of open-air stag party, with lots of booze and bar hopping, so people really go for it. It's still lovely. The Seven Sisters, on the other hand, are nature: if you get a good day they're incredible, while if it rains or it's windy it might not be so pleasant. And then there's Kingston upon Thames, where I studied, which has a beautiful park, and Richmond Park.*
 
 The first day stays close to London, along the Thames south-west of the city: **Kingston upon Thames**, with its riverside and bridge, then **Richmond Park**, the largest of the Royal Parks, with free-roaming deer, and the view from **Richmond Hill**. You go back to sleep in London.
 

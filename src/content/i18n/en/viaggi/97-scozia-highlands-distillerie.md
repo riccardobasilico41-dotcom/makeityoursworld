@@ -11,7 +11,7 @@
 ## Apertura personale
 Scotland is done by car. I went in July and drove around it. The first thing to factor in is driving "the other way round": you keep left, the gearstick is on the other side, and at roundabouts you go clockwise. In the Highlands many roads also have a single lane, with passing places to let oncoming traffic through. You get used to it quickly, but take the first miles calmly.
 
-The loop starts in **Edinburgh**, goes through **Glasgow** and **Loch Lomond**, comes down to the sea at **Oban** and climbs through the mountains of **Glencoe** to **Fort William** and the **Glenfinnan** viaduct. Then the **Isle of Skye**, **Loch Ness** and **Inverness**, the distilleries of **Speyside** and the **Cairngorms**, before returning to Edinburgh. I did this whole loop: Glasgow only in passing, the Hebrides from Oban, the Glenfinnan viaduct for the Harry Potter train. For me Glencoe is beautiful, Loch Ness a bit meh. In Oban I ate very good fish at **Ee-Usk**, on the harbour.
+The loop starts in **Edinburgh**, goes through **Glasgow** and **Loch Lomond**, comes down to the sea at **Oban** and climbs through the mountains of **Glencoe** to **Fort William** and the **Glenfinnan** viaduct. Then the **Isle of Skye**, **Loch Ness** and **Inverness**, the distilleries of **Speyside** and the **Cairngorms**, before returning to Edinburgh. I did this whole loop: Glasgow only in passing, the Hebrides from Oban, the Glenfinnan viaduct for the Harry Potter train. I loved Glencoe; Loch Ness was a bit meh. In Oban I ate very good fish at **Ee-Usk**, on the harbour.
 
 The weather is unpredictable: sun, rain and wind can all come in the same hour. Keep a waterproof jacket in the car even in August, and don't build your days around a single view.
 
@@ -20,7 +20,7 @@ If you have a few more days, you can go up to the far north, on the **North Coas
 And one rule applies to the whole trip, distilleries included. In Scotland the drink-driving limit is lower than in England, but my advice is even simpler: **zero tolerance**. Whoever drives doesn't drink, not even a taste.
 
 ## Scheda pratica
-- **When to go:** The itinerary works from May to September, with the longest days, and for me autumn, with the foliage, is beautiful too; the weather stays unpredictable in every season
+- **When to go:** The itinerary works from May to September, with the longest days, and I think autumn, with the foliage, is beautiful too; the weather stays unpredictable in every season
 - **Documents:** Scotland is part of the United Kingdom, outside the European Union. Since April 2, 2025, EU citizens need an **ETA** (US citizens since January 2025), to apply for on gov.uk or with the official UK ETA app: it costs £20 (2026) and is valid for 2 years, or until your passport expires. You need a **passport**: the ID card is accepted only in special cases.
 - **Car:** rent it in Edinburgh. EU and US driving licences are valid for visitors with no international permit. A car that isn't too big is better, for the single-track roads.
 - **Driving on the left:** on single-track roads you pull into the passing place on your left, or wait opposite the one on your right, and thank the other driver with a wave. You don't park in passing places. Sheep and deer cross suddenly.
@@ -62,7 +62,7 @@ Then you drive up along **Loch Lomond**, with a stop at **Luss**, on the shore. 
 
 Those who want an island take the CalMac ferry to **Mull** and spend the day in **Tobermory**, with its colourful houses on the harbour and another distillery. You land at Craignure, and from there Tobermory is about an hour on a single-track road. From Oban I went to the Hebrides. *With a car the ferry must be booked ahead; on foot there's almost always room.*
 
-In the evening you have dinner at **Ee-Usk**, on the North Pier: fish and seafood on the water, with the ferries passing in front. For me it's delicious. Book ahead.
+In the evening you have dinner at **Ee-Usk**, on the North Pier: fish and seafood on the water, with the ferries passing in front. I loved it. Book ahead.
 
 **In practice:** Oban distillery £24 (2026), open every day, until 7pm from May to September · McCaig's Tower free · Oban-Craignure ferry about 45-50 minutes, timetable on calmac.co.uk · Ee-Usk to be booked, in summer even a few days ahead.
 
@@ -97,7 +97,7 @@ The afternoon is in **Carbost**, on the shore of Loch Harport, for the **Taliske
 ### Day 9 — From Skye to Inverness along Loch Ness
 A day on the road. You leave the island by the bridge, pass **Eilean Donan** and reach **Loch Ness**. If you didn't stop at the castle on day 6, this is your chance, ideally in the morning before the coaches. From Eilean Donan the A87 crosses the mountains of Glen Shiel to Invergarry; then the A82 runs along the whole north shore of the loch, through **Fort Augustus**, where you can see the locks of the Caledonian Canal.
 
-On the shore stands **Urquhart Castle**, ruined on a headland: tickets are bought online, with a date and time slot, on the Historic Environment Scotland website. In the evening you reach **Inverness**, the capital of the Highlands, with the River Ness and a small centre, handy for dinner and a stroll. I did Inverness and Loch Ness. The loch, for me, is a bit meh: worth the stop along the way, not the trip on its own.
+On the shore stands **Urquhart Castle**, ruined on a headland: tickets are bought online, with a date and time slot, on the Historic Environment Scotland website. In the evening you reach **Inverness**, the capital of the Highlands, with the River Ness and a small centre, handy for dinner and a stroll. I did Inverness and Loch Ness. I found the loch a bit meh: worth the stop along the way, not the trip on its own.
 
 Those who chose the North Coast 500 variant set off from here, or straight from Skye towards Applecross.
 
@@ -133,7 +133,7 @@ I did the distilleries, and they're a part of the trip not to skip. There are di
 - **Glenfiddich**, **The Macallan** and **The Glenlivet** (Speyside, day 10): visits by booking on the official websites, where you should check prices and hours.
 - **Cardhu** (Knockando, Speyside): tours from £18 for "A Nip Round", 1 hour, and from £23 for the "Flavour Journey", 1 hour and a half. May to September 10-18; January and February open Thursday to Monday. It can't be reached by public transport.
 
-**Two hidden gems**
+**Two quieter ones**
 - **Dalwhinnie** (day 11): founded in 1897, at 355 metres it is one of the highest distilleries in Scotland, inside Cairngorms National Park. 45-minute classic tour from £21, 30-minute guided tasting from £14. Open every day 10-16.
 - **Glen Ord** (Muir of Ord, on the Black Isle): the distillery of The Singleton, northwest of Inverness. The North Coast 500 website names it as the ideal start or end of the route. Classic tour of 1 hour and a quarter from £24. May to August 10-18, September to April 10-17. Dates are bookable about 90 days ahead.
 
@@ -150,7 +150,7 @@ On the south coast of the island there are three distilleries close to one anoth
 - **Laphroaig:** March to October every day 9:45-17 (2026). Tours and prices on the official website.
 
 ## North Coast 500 variant: the far north
-The **North Coast 500** is a 516-mile loop, about 830 km, that starts and ends in Inverness and goes around the northern tip of Scotland. Driven in one go it would take 11-13 hours, but most people who do it take 5-7 days. I drove it: for me it's a beautiful road.
+The **North Coast 500** is a 516-mile loop, about 830 km, that starts and ends in Inverness and goes around the northern tip of Scotland. Driven in one go it would take 11-13 hours, but most people who do it take 5-7 days. I drove it, and it's a beautiful road.
 
 With 4-5 extra days you enter from the west side, leaving Skye after day 8, and come out at Inverness, where you pick up the itinerary again from Speyside. The stages below are a suggestion:
 - **Day A:** from Skye to **Applecross** over the **Bealach na Bà**, the pass with tight hairpins and a view of Skye, then the mountains of **Torridon**.
@@ -181,7 +181,7 @@ I went in July, but I recommend autumn too: with the foliage Scotland is beautif
 
 ## Practical tips / mistakes not to repeat
 - **Zero tolerance at the wheel.** The Scottish limit is lower than the English one, and my advice is not to drink at all. Taste the driver's dram in the evening, at the hotel.
-- **Take the first miles on the left calmly.** It's better to pick up the car outside central Edinburgh, where the roads are quieter. *My memory: driving on the left is fine for me, but it takes some practice, let's say. And in the countryside the roads can get narrow now and then.*
+- **Take the first miles on the left calmly.** It's better to pick up the car outside central Edinburgh, where the roads are quieter. *My memory: I'm fine driving on the left, but it does take some practice. And in the countryside the roads can get narrow now and then.*
 - **Passing places are only for letting cars through.** Don't park there for photos.
 - **Book accommodation and distillery tours in advance.** In summer Skye and Speyside fill up.
 - **Edinburgh Castle and Urquhart with an online ticket.** They have timed entry.
@@ -190,7 +190,7 @@ I went in July, but I recommend autumn too: with the foliage Scotland is beautif
 - **Don't build a day around a single view.** In fog you can't see the Quiraing: you need a plan B.
 
 ## Chiusura personale
-I drove around Scotland in July. Driving on the left is fine for me, but it takes some practice, let's say, and in the countryside the roads can get narrow now and then. Glencoe is beautiful, Loch Ness a bit meh; in Oban I ate very good fish at Ee-Usk, and I went to Glenfinnan specifically for the Harry Potter train.
+I drove around Scotland in July. I'm fine driving on the left, but it takes some practice, and in the countryside the roads can get narrow now and then. Glencoe is beautiful, Loch Ness a bit meh; in Oban I ate very good fish at Ee-Usk, and I went to Glenfinnan specifically for the Harry Potter train.
 
 If you have four or five extra days, do the North Coast 500: it's beautiful. And zero tolerance at the wheel: whoever drives doesn't drink. I went in July, but autumn, with the foliage, is beautiful too.
 

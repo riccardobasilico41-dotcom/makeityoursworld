@@ -98,7 +98,7 @@ In Miami you park: on the street in Mid Beach it costs $3 an hour at any hour, i
 ### Day 8 — Miami Beach
 First of all the car has to be returned on time: date, time and place are on the voucher, and punctuality avoids extra costs for delays or damage.
 
-The morning is at the sea, toward the hotel's neighborhood or toward South Beach, by car or renting bikes and scooters. Among the busiest spots are **Muscle Beach**, with the free outdoor gym, and beach clubs like **Nikki Beach**. The alternative I recommend is an hour and a half on foot with the **Art Deco Welcome Center** ($30, to book), which tells the story of Miami Beach passing by the most famous hotels, Versace Mansion included.
+The morning is for the beach, toward the hotel's neighborhood or toward South Beach, by car or renting bikes and scooters. Among the busiest spots are **Muscle Beach**, with the free outdoor gym, and beach clubs like **Nikki Beach**. The alternative I recommend is an hour and a half on foot with the **Art Deco Welcome Center** ($30, to book), which tells the story of Miami Beach passing by the most famous hotels, Versace Mansion included.
 
 The **Speed Boat Tour "Thriller Miami"** is in the GoCity Pass: you book on [gocity.com](https://gocity.com/en/miami/attractions/thriller-miami-speedboat-adventures), show up 45 minutes early and sign a waiver, better filled in online in advance.
 
@@ -125,7 +125,7 @@ To Miami airport allow from half an hour to an hour from Miami Beach, by Uber, L
 - The sunset at **Mallory Square** in Key West.
 - Wildlife spotting in the **Everglades** (alligators, manatees, herons).
 - The **Kennedy Space Center**, and with a bit of luck a live launch: check the calendar beforehand.
-- **Little-touristed gem:** the Domino Park in Little Havana, where elderly Cubans meet every day to play: a piece of everyday life far from the beaten paths.
+- **Away from the tourists:** the Domino Park in Little Havana, where elderly Cubans meet every day to play: everyday life well away from the tourist trail.
 
 ## Dove abbiamo dormito
 **Miami (Day 1 and Day 8-9) — Generator Miami**

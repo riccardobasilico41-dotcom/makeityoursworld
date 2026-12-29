@@ -11,12 +11,12 @@
 ## Apertura personale
 The idea is simple: the sea, and no stress inland. Three islands, Holbox, Isla Contoy and Cozumel, two bases on the Riviera, Cancún and Tulum, and only the land trips I wouldn't skip: Chichén Itzá with a cenote next door, the Tulum ruins with Playa Paraíso, and a closed cenote in the Dos Ojos area.
 
-Holbox, Tulum, the cenotes and Chichén Itzá come from my *Mexico Beach Life* trip. Isla Contoy and Cozumel from my other trips to Mexico. Isla Mujeres, for me, you can leave out, and here it stays among the variations.
+Holbox, Tulum, the cenotes and Chichén Itzá come from my *Mexico Beach Life* trip. Isla Contoy and Cozumel from my other trips to Mexico. I'd leave out Isla Mujeres, so here it's only among the variations.
 
 No rental car: you get around by ferry, ADO bus and a few tours. The only night inland is in Valladolid, to get into Chichén Itzá at opening time, before the coaches from Cancún. For the Yucatán of the Maya cities there's the other trip, *Complete Yucatán*.
 
 ## Scheda pratica
-- **When to go:** it depends on what matters most. From mid-May to mid-September there are whale sharks at Holbox, but it's very hot, sargassum can reach the beaches and from June it's Atlantic hurricane season. From December to April the weather is drier, but there are no whale sharks, and with the north wind (the "nortes") boat trips can be cancelled.
+- **When to go:** you have to choose between whale sharks and drier weather. From mid-May to mid-September there are whale sharks at Holbox, but it's very hot, sargassum can reach the beaches and from June it's Atlantic hurricane season. From December to April the weather is drier, but there are no whale sharks, and with the north wind (the "nortes") boat trips can be cancelled.
 - **Documents:** you need a passport, no tourist visa for stays up to 180 days. On arrival they may ask for your return ticket and accommodation booking. In Quintana Roo you pay the **Visitax**, about 285 pesos per person (2.5 UMA), online only on the official portal: through intermediaries you can pay up to double.
 - **Money:** Mexican peso (MXN). Cash for boats, park fees, cenotes and colectivos. Holbox has very few ATMs: arrive with cash for all your days on the island.
 - **Time zone:** Quintana Roo (Cancún, Holbox, Tulum, Cozumel) is one hour ahead of Yucatán state (Valladolid, Chichén Itzá). It matters for opening times and buses on the Chichén Itzá day.
@@ -38,7 +38,7 @@ It's worth withdrawing plenty of cash here, at an ATM inside a bank, and buying 
 **In practice:** ADO bus airport-downtown about half an hour · Visitax paid online before leaving · cash for Contoy and Holbox.
 
 ### Day 2 — Isla Contoy, a day on the boat
-**Isla Contoy** is a small protected island north of Isla Mujeres, home mostly to seabirds. You go by boat for the day, with a snorkelling stop. For me it's worth it: it has the desert-island feel of a reality show, with the white beach and nothing else around. Boat trips cost around 100-150 dollars per person when I did them, and the big hotels in Cancún sell them too. Today they start at about 140-180 dollars, plus the park fee.
+**Isla Contoy** is a small protected island north of Isla Mujeres, home mostly to seabirds. You go by boat for the day, with a snorkelling stop. I think it's worth it: it has the desert-island feel of a reality show, with the white beach and nothing else around. Boat trips cost around 100-150 dollars per person when I did them, and the big hotels in Cancún sell them too. Today they start at about 140-180 dollars, plus the park fee.
 
 You stay a few hours on the island. You swim only on the beach the guide shows you, no single-use plastic, no drones. In strong wind the harbour master closes the port and the trip is cancelled: it's worth putting it at the start of the trip, to keep a spare day. *Back in Cancún in the evening there's Navíos, my favourite: you dine on the pier and there's often a crocodile staring at you from the water.*
 
@@ -47,7 +47,7 @@ You stay a few hours on the island. You swim only on the beach the guide shows y
 ### Day 3 — From Cancún to Holbox
 From the ADO terminal in Cancún you take the bus to **Chiquilá**, about three to three and a half hours. At the port you take the ferry: about twenty minutes and you're on **Holbox**. There are no cars on the island: you get around on foot, by bike or with the golf carts that work as taxis, and the streets are sand.
 
-In the afternoon you go to **Punta Mosquito**, a spit of sand east of the village that you reach by walking through the shallow water. In the evening, in the right season, the **bioluminescence**: for me one of the most beautiful moments of the trip. The mosquitoes are merciless, though, so plenty of repellent. *I stayed at Naj Casa Holbox, in the village, a few minutes' walk from the beach and the pier.*
+In the afternoon you go to **Punta Mosquito**, a spit of sand east of the village that you reach by walking through the shallow water. In the evening, in the right season, the **bioluminescence**, one of my favourite moments of the trip. The mosquitoes are merciless, though, so plenty of repellent. *I stayed at Naj Casa Holbox, in the village, a few minutes' walk from the beach and the pier.*
 
 **In practice:** ADO Cancún-Chiquilá about 3-3.5 hours · ferry about 330 pesos one way, 9 Hermanos or Holbox Express · golf-cart taxi, price to agree · bioluminescence is best from May to September, on moonless nights.
 
@@ -59,7 +59,7 @@ The season runs roughly from mid-May to mid-September, with July and August the 
 **In practice:** book with authorised operators and ask whether the park wristband is included · departure around 7-8 am, back in the early afternoon · biodegradable sunscreen, long-sleeved top, water.
 
 ### Day 5 — Holbox: the 3 Islas and the beach
-A slow day. In the morning the **3 Islas tour**, about three hours by boat between Isla Pájaros, the Yalahau cenote and Isla Pasión, with flamingos, mangroves and birds. For me it's nice but a bit repetitive, if you've already seen similar things on the trip. It's still better than a day stuck on the beach.
+A slow day. In the morning the **3 Islas tour**, about three hours by boat between Isla Pájaros, the Yalahau cenote and Isla Pasión, with flamingos, mangroves and birds. I found it nice but a bit repetitive, if you've already seen similar things on the trip. It's still better than a day stuck on the beach.
 
 In the afternoon you stay on the beach in front of the village, with shallow, calm water, and in the evening you watch the sunset from the west side. It's the last evening on the island: check you have cash for the following days.
 
@@ -84,7 +84,7 @@ After the visit you go to the **Ik Kil cenote**, a few minutes away: an open, de
 ### Day 8 — From Valladolid to Tulum, the afternoon at the sea
 ADO bus in the morning from Valladolid to **Tulum**, about two hours, and you're back on Quintana Roo time. Tulum is the base for three nights. The town is inland, the beaches and hotels on the coast a few kilometres away: you get around by bike, colectivo or taxi, with the price agreed first.
 
-The afternoon is at the sea. In Tulum many beach clubs are expensive and so-so: choose carefully where to sit and where to eat. North of town there's **Caleta Tankah**, with a cenote inside the cove, very nice: entry was 300 pesos in cash and there's no refund in any case, not even after a few minutes. I went in when the sea looked uninviting, then the sun came out and the day changed. *In Tulum I stayed in a villa.*
+The afternoon is for the beach. In Tulum many beach clubs are expensive and so-so: choose carefully where to sit and where to eat. North of town there's **Caleta Tankah**, with a cenote inside the cove, very nice: entry was 300 pesos in cash and there's no refund in any case, not even after a few minutes. I went in when the sea looked uninviting, then the sun came out and the day changed. *In Tulum I stayed in a villa.*
 
 **In practice:** ADO Valladolid-Tulum about 2 hours · beach club loungers paid or with a minimum spend · Caleta Tankah cash only, no refunds.
 
@@ -97,14 +97,14 @@ Then you go down to **Playa Paraíso**, one of the most beautiful beaches I've s
 - Tulum: 165 pesos for foreigners for the national park and archaeological zone, plus 100 pesos for the Parque del Jaguar (2026). Open 8 am to 5 pm, last entry at 3.30 pm. Cash: cards aren't always accepted at the till.
 
 ### Day 10 — A closed cenote in the Dos Ojos area
-Cenotes come in three types, open, semi-open and closed, and it's worth trying all three. Ik Kil is open; today it's a closed one, which for me are the most beautiful. The area is between Tulum and Puerto Aventuras, with **Dos Ojos** and the other cenotes of the **Sac Actun** system: they're all gorgeous. I swam in a cenote near Dos Ojos: you go down into a real cave, with stalactites and crystal-clear water.
+Cenotes come in three types, open, semi-open and closed, and it's worth trying all three. Ik Kil is open; today it's a closed one, the kind I like best. The area is between Tulum and Puerto Aventuras, with **Dos Ojos** and the other cenotes of the **Sac Actun** system: they're all gorgeous. I swam in a cenote near Dos Ojos: you go down into a real cave, with stalactites and crystal-clear water.
 
 In Puerto Aventuras there's also **Río Secreto**, very beautiful, but the cenotes in this area cost about a third and are very similar. If you like, in the afternoon you can stop at **Akumal** for snorkelling with the turtles from the beach: beautiful, but crowded and nothing exceptional.
 
 **In practice:** Sac Actun system cenotes with separate entry, often cash only · torch and mask useful in the caves · colectivo along the Tulum-Playa del Carmen highway, get off at the cenote entrance · at Akumal access to the bay is regulated.
 
 ### Day 11 — From Tulum to Cozumel, via Playa del Carmen
-ADO bus from Tulum to **Playa del Carmen**, about 45 minutes, and then the ferry to **Cozumel**. For me Playa del Carmen isn't worth a stop: here you only pass through, from the terminal to the pier. On Cozumel you sleep two nights in San Miguel, the town in front of the ferry landing.
+ADO bus from Tulum to **Playa del Carmen**, about 45 minutes, and then the ferry to **Cozumel**. I don't think Playa del Carmen is worth a stop: here you only pass through, from the terminal to the pier. On Cozumel you sleep two nights in San Miguel, the town in front of the ferry landing.
 
 The afternoon is free: a walk on the seafront, a swim from one of the beaches south of town, and in the evening the sunset, which on the island you see over the sea towards the mainland. It's worth booking the next day's snorkelling trip here and asking how the sea is.
 
@@ -149,7 +149,7 @@ Only the recommended areas here. Where I stayed is in the *Mexico Beach Life* tr
 ## Variations
 **Base in Playa del Carmen instead of Cozumel.** You sleep in Playa del Carmen and visit Cozumel for the day by ferry. You save a hotel change, but for me Playa del Carmen isn't worth a stop, and the last ferries from Cozumel leave around 8 pm.
 
-**Isla Mujeres in half a day.** Ferries to Isla Mujeres leave from the port of Cancún. For me it's an island you can leave out: I only put it as half a day on day 13, for those who want a fourth island.
+**Isla Mujeres in half a day.** Ferries to Isla Mujeres leave from the port of Cancún. I'd leave it out: I only put it as half a day on day 13, for those who want a fourth island.
 
 **Chichén Itzá as a day trip from Cancún.** You do it with an organised tour, without sleeping in Valladolid. But you arrive mid-morning, with the heat and the crowds, and the day is long. The Tren Maya has a station at Chichén Itzá: times and prices show once you pick a date.
 

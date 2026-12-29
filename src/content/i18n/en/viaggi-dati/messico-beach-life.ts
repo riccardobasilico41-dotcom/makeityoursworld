@@ -11,7 +11,7 @@ export const messicoBeachLifeMeta: TripMeta = {
   puntiForti: [
     'Covers both the Yucatán/interior side (Chichén Itzá, cenotes, Mérida) and the coastal Riviera Maya in a single loop',
     'The whale shark at Holbox as the finale, not as an isolated stop',
-    'Two Temazcals at different points of the trip, not just a "postcard" one',
+    'Two Temazcals at different points of the trip, rather than one for the postcard',
   ],
   criticita: [
     'Very dense pace on some days (especially Day 5 and Day 6): little margin for the unexpected',

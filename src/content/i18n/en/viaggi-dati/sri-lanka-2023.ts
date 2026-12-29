@@ -4,7 +4,7 @@ export const sriLanka2023Meta: TripMeta = {
   tripSlug: 'sri-lanka-2023',
   paeseSlug: 'sri-lanka',
   compagnia: 'gruppo',
-  ritmo: "Very dense — almost every day a different stop, among temples, hiking, safaris and beaches",
+  ritmo: "Very dense: almost every day a different stop, among temples, hiking, safaris and beaches",
   trasporti: "Private van with an English-speaking driver for the whole trip, plus one stretch on the scenic train from Nuwara Eliya to Ella",
   stile: ['on the road', 'natura', 'cultura'],
   adattoA: ["those who want to see the cultural triangle, the tea mountains and the beaches of the south in a single trip", "those looking for a physical challenge like Adam's Peak", "organized trips with a private van and a local DMC"],

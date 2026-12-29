@@ -23,7 +23,7 @@ export const isoleSicilianeMeta: TripMeta = {
   criticita: [
     "Pantelleria and Lampedusa are not connected to each other: to get from one to the other you go back to Sicily",
     "The wind cancels ferries and flights: tight connections and non-changeable tickets should be avoided",
-    "The rules of the Isola dei Conigli Reserve — capped numbers, hours, closures for Caretta caretta nesting — change every season",
+    "The rules of the Isola dei Conigli Reserve (capped numbers, hours, closures for Caretta caretta nesting) change every season",
     "The Grotta del Genovese can only be visited with a guide and by reservation, not by showing up on the spot",
     "There are no sandy beaches on Pantelleria, and rental vehicles are few and run out",
     "On Pantelleria and Lampedusa the water comes from desalination plants and cisterns",

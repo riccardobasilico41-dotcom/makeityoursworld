@@ -16,7 +16,7 @@ export const costaAzzurraMeta: TripMeta = {
     'those who have time for an extension into the high mountains',
   ],
   puntiForti: [
-    "The Cap d'Antibes coastal path, free and unmissable",
+    "The Cap d'Antibes coastal path: free, and a must",
     'The Fondation Maeght in Saint-Paul-de-Vence, with the Giacometti courtyard',
     'The Lérins Islands off Cannes, a quarter of an hour away and from another world',
   ],

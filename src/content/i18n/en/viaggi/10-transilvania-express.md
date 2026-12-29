@@ -39,7 +39,7 @@ If there is time, you can also see the **Romanian Athenaeum**, a neoclassical co
 
 In the evening there was the welcome meeting at the hotel, then the **walking tour** with a local guide. Alternatively there are the free walking tours by GuruWalk or Freetour.com, or a personalized guide like Catalina or Stefania, about €100 for a 2.5-3 hour tour.
 
-The **welcome dinner** (included) was at **Caru' cu Bere**, in the historic Lipscani district, a traditional restaurant where you taste a bit of all Romanian cuisine: excellent soups and pork knuckle. For me it was really good, and a lovely place too. During the evening, at regular intervals, there are folk shows with dancers in traditional costumes. The budget is €25-30/pax and covers a main dish (sarmale, mici or chicken, always with polenta, sauerkraut and potatoes), an alcoholic drink and a dessert: papanași, fritters with cream and berries, to be shared between two or three people, given the enormous portions. After dinner Lipscani is full of bars and clubs with music until late.
+The **welcome dinner** (included) was at **Caru' cu Bere**, in the historic Lipscani district, a traditional restaurant where you taste a bit of all Romanian cuisine: excellent soups and pork knuckle. I thought it was really good, and the place is lovely too. During the evening, at regular intervals, there are folk shows with dancers in traditional costumes. The budget is €25-30/pax and covers a main dish (sarmale, mici or chicken, always with polenta, sauerkraut and potatoes), an alcoholic drink and a dessert: papanași, fritters with cream and berries, to be shared between two or three people, given the enormous portions. After dinner Lipscani is full of bars and clubs with music until late.
 
 *Practical note: it's best to withdraw cash as soon as you land and book taxis from the touch screens in the arrivals terminal (the airport-center fare should not exceed 60 LEI). Reliable companies: Cobălcescu and Cris Taxi.*
 
@@ -69,7 +69,7 @@ Then **Sighișoara**, a UNESCO medieval town with cobbled streets and colorful h
 
 In about 2h by car we reached the underground salt mine of **Salina Turda** (in 2024 tickets were included in the package; today adult entry costs about 75 lei, about €14), one of the most spectacular attractions of the trip. The visit lasts 2-3 hours; at the bottom of the salt mine there are foosball, ping pong and rowboats for rent for a ride on the underground lake. A guide for groups is booked in advance: about 205 lei, paid on site. We did the boat ride: honestly, it's nicer to look at than to do. But the whole structure of the salt mine is impressive.
 
-In the late afternoon we set off again for **Sibiu** (1h30 by car), with check-in and a dinner reservation. The options: **Crama Sibiul Vechi**, the most characteristic restaurant in the city, in a rustic cellar (minced meat meatballs, farmer's stew with polenta; few seats, reservation mandatory), or **La Dobrun**, very close to the hotel, or **Crama Ileana**. After dinner at the **Oldie's Pub** (good for large groups) or at the **Geea Caffe** (more intimate).
+In the late afternoon we set off again for **Sibiu** (1h30 by car), with check-in and a dinner reservation. The options: **Crama Sibiul Vechi**, the most atmospheric restaurant in the city, in a rustic cellar (minced meat meatballs, farmer's stew with polenta; few seats, reservation mandatory), or **La Dobrun**, very close to the hotel, or **Crama Ileana**. After dinner at the **Oldie's Pub** (good for large groups) or at the **Geea Caffe** (more intimate).
 
 **In practice:** Zărnești Bear Sanctuary only by online booking, morning visit · Viscri 12 lei · Salina Turda with an online ticket to skip the line and paid parking · inside the salt mine it's cool all year: bring a sweater · Turda-Sibiu about an hour and a half.
 
@@ -100,7 +100,7 @@ The areas are designed for different visitors: the one with water slides and wav
 - The **underground salt mine of Salina Turda**, with the lake you can row on and the games at the bottom.
 - The **Transfăgărășan**, Romania's scenic road par excellence.
 - The UNESCO old town of **Sighișoara**, with the birthplace of Count Dracula.
-- **Less touristy gem:** the Râșnov Fortress, 15 km from Brașov, much less crowded than Bran Castle and just as beautiful, with a more "epic" than "vampiric" atmosphere.
+- **Fewer tourists:** the Râșnov Fortress, 15 km from Brașov, much less crowded than Bran Castle and just as beautiful, with a more "epic" than "vampiric" atmosphere.
 
 ## Dove abbiamo dormito
 **Bucharest, arrival — Hotel Duke Romana** *(Piața Romană area)*

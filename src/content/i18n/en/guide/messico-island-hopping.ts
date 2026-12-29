@@ -116,7 +116,7 @@ export const guidaMessicoIslandHopping: Guida = {
       titolo: 'Isla Contoy, a day on the boat',
       paginaSito: '/consigli/holbox-cozumel-isla-mujeres-o-contoy',
       racconto:
-        'Isla Contoy is a small protected island north of Isla Mujeres, home mostly to seabirds. You go by boat for the day, with a snorkelling stop. For me it\'s worth it: it has the desert-island feel of a reality show, with the white beach and nothing else around. Boat trips cost around 100-150 dollars per person when I did them, and the big hotels in Cancún sell them too; today they start at about 140-180 dollars, plus the park fee. You stay a few hours on the island. In the evening, back in Cancún, there\'s Navíos, my favourite: you dine on the pier and there\'s often a crocodile staring at you from the water.',
+        'Isla Contoy is a small protected island north of Isla Mujeres, home mostly to seabirds. You go by boat for the day, with a snorkelling stop. I think it\'s worth it: it has the desert-island feel of a reality show, with the white beach and nothing else around. Boat trips cost around 100-150 dollars per person when I did them, and the big hotels in Cancún sell them too; today they start at about 140-180 dollars, plus the park fee. You stay a few hours on the island. In the evening, back in Cancún, there\'s Navíos, my favourite: you dine on the pier and there\'s often a crocodile staring at you from the water.',
       tratte: [],
       senzaStrada: 'A day on the tour operator\'s boat: departure point, times and length of the crossing depend on the tour you choose.',
       luoghi: [
@@ -134,7 +134,7 @@ export const guidaMessicoIslandHopping: Guida = {
       titolo: 'From Cancún to Holbox',
       paginaSito: '/destinazioni/messico/holbox',
       racconto:
-        'From the ADO terminal in Cancún you take the bus to Chiquilá, about three to three and a half hours. At the port you take the ferry: about twenty minutes and you\'re on Holbox. There are no cars on the island: you get around on foot, by bike or with the golf carts that work as taxis, and the streets are sand. In the afternoon you go to Punta Mosquito, a spit of sand east of the village that you reach by walking through the shallow water. In the evening, in the right season, the bioluminescence: for me one of the most beautiful moments of the trip. The mosquitoes are merciless, though. I stayed at Naj Casa Holbox, in the village, a few minutes\' walk from the beach and the pier.',
+        'From the ADO terminal in Cancún you take the bus to Chiquilá, about three to three and a half hours. At the port you take the ferry: about twenty minutes and you\'re on Holbox. There are no cars on the island: you get around on foot, by bike or with the golf carts that work as taxis, and the streets are sand. In the afternoon you go to Punta Mosquito, a spit of sand east of the village that you reach by walking through the shallow water. In the evening, in the right season, the bioluminescence, one of my favourite moments of the trip. The mosquitoes are merciless, though. I stayed at Naj Casa Holbox, in the village, a few minutes\' walk from the beach and the pier.',
       tratte: [
         { da: 'Cancún', a: 'Chiquilá', km: 147, minuti: 133, mezzo: 'ADO bus', nelMioViaggio: 'about 3-3.5 hours by bus' },
         { da: 'Chiquilá', a: 'Holbox', km: 11, minuti: 25, mezzo: 'ferry', nelMioViaggio: '20-25 minutes\' crossing' },
@@ -170,7 +170,7 @@ export const guidaMessicoIslandHopping: Guida = {
       titolo: 'Holbox: the 3 Islas and the beach',
       paginaSito: '/esperienze/messico/tour-3-islas-holbox',
       racconto:
-        'A slow day. In the morning the 3 Islas tour, about three hours by boat between Isla Pájaros, the Yalahau cenote and Isla Pasión, with flamingos, mangroves and birds. For me it\'s nice but a bit repetitive if you\'ve already seen similar things on the trip; still better than a day stuck on the beach. In the afternoon you stay on the beach in front of the village, with shallow, calm water, and in the evening you watch the sunset from the west side. It\'s the last evening on the island: check you have cash for the next days.',
+        'A slow day. In the morning the 3 Islas tour, about three hours by boat between Isla Pájaros, the Yalahau cenote and Isla Pasión, with flamingos, mangroves and birds. I found it nice but a bit repetitive if you\'ve already seen similar things on the trip; still better than a day stuck on the beach. In the afternoon you stay on the beach in front of the village, with shallow, calm water, and in the evening you watch the sunset from the west side. It\'s the last evening on the island: check you have cash for the next days.',
       tratte: [],
       senzaStrada: 'A boat tour of about 3 hours from the village, then everything on foot or by bike.',
       luoghi: [
@@ -268,7 +268,7 @@ export const guidaMessicoIslandHopping: Guida = {
       titolo: 'A closed cenote in the Dos Ojos area',
       paginaSito: '/consigli/quali-cenote-scegliere',
       racconto:
-        'Cenotes come in three types, open, semi-open and closed, and it\'s worth trying all three. Ik Kil is open; today it\'s a closed one, which for me are the most beautiful. The area is between Tulum and Puerto Aventuras, with Dos Ojos and the other cenotes of the Sac Actun system: they\'re all stunning. I swam in a cenote near Dos Ojos: you go down into a real cave, with stalactites and crystal-clear water. In Puerto Aventuras there\'s also Río Secreto, very beautiful, but the cenotes in this area cost about a third and are very similar. If you like, in the afternoon you can stop at Akumal for snorkelling with turtles: nice, but crowded and nothing exceptional.',
+        'Cenotes come in three types, open, semi-open and closed, and it\'s worth trying all three. Ik Kil is open; today it\'s a closed one, the kind I like best. The area is between Tulum and Puerto Aventuras, with Dos Ojos and the other cenotes of the Sac Actun system: they\'re all stunning. I swam in a cenote near Dos Ojos: you go down into a real cave, with stalactites and crystal-clear water. In Puerto Aventuras there\'s also Río Secreto, very beautiful, but the cenotes in this area cost about a third and are very similar. If you like, in the afternoon you can stop at Akumal for snorkelling with turtles: nice, but crowded and nothing exceptional.',
       tratte: [
         { da: 'Tulum', a: 'Dos Ojos cenote', km: 20, minuti: 26, mezzo: 'colectivo on the highway or taxi' },
       ],
@@ -286,7 +286,7 @@ export const guidaMessicoIslandHopping: Guida = {
       titolo: 'From Tulum to Cozumel, via Playa del Carmen',
       paginaSito: '/destinazioni/messico/playa-del-carmen',
       racconto:
-        'ADO bus from Tulum to Playa del Carmen, about 45 minutes, then the ferry to Cozumel. For me Playa del Carmen isn\'t worth a stop: you only pass through, from the terminal to the pier. On Cozumel you sleep two nights in San Miguel, the town facing the ferry dock. The afternoon is free: a walk along the seafront, a swim at one of the beaches south of town, and in the evening the sunset over the sea towards the coast. It\'s worth booking the next day\'s snorkelling trip here and asking about the sea.',
+        'ADO bus from Tulum to Playa del Carmen, about 45 minutes, then the ferry to Cozumel. I don\'t think Playa del Carmen is worth a stop: you only pass through, from the terminal to the pier. On Cozumel you sleep two nights in San Miguel, the town facing the ferry dock. The afternoon is free: a walk along the seafront, a swim at one of the beaches south of town, and in the evening the sunset over the sea towards the coast. It\'s worth booking the next day\'s snorkelling trip here and asking about the sea.',
       tratte: [
         { da: 'Tulum', a: 'Playa del Carmen', km: 63, minuti: 52, mezzo: 'ADO bus', nelMioViaggio: 'about 45 minutes' },
         { da: 'Playa del Carmen', a: 'Cozumel', km: 18, minuti: 40, mezzo: 'ferry (as the crow flies)', nelMioViaggio: '35-45 minutes\' crossing' },
@@ -440,8 +440,8 @@ export const guidaMessicoIslandHopping: Guida = {
     {
       titolo: 'Variations',
       righe: [
-        { voce: 'Base in Playa del Carmen', valore: 'Sleep in Playa del Carmen and visit Cozumel for the day: one hotel change fewer, but for me Playa isn\'t worth a stop, and the last ferries from Cozumel leave around 8 pm.' },
-        { voce: 'Isla Mujeres', valore: 'From the port of Cancún, for half a day on day 13, for those who want a fourth island. For me you can leave it out.' },
+        { voce: 'Base in Playa del Carmen', valore: 'Sleep in Playa del Carmen and visit Cozumel for the day: one hotel change fewer, but I don\'t think Playa is worth a stop, and the last ferries from Cozumel leave around 8 pm.' },
+        { voce: 'Isla Mujeres', valore: 'From the port of Cancún, for half a day on day 13, for those who want a fourth island. I\'d leave it out.' },
         { voce: 'Chichén Itzá from Cancún', valore: 'With a day tour, without sleeping in Valladolid; but you arrive mid-morning, with the heat and the crowds. The Tren Maya has a station at Chichén Itzá: timetables and prices show up when you choose the date.' },
         { voce: 'More sea', valore: 'Drop Valladolid and Chichén Itzá and add a night on Holbox and one on Cozumel.' },
         { voce: 'Out of season', valore: 'From October to mid-May day 4 becomes Cabo Catoche, or an extra day on the beach on Holbox.' },

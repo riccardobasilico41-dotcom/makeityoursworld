@@ -33,7 +33,7 @@ It's not a vacation for everyone. You're cramped, you depend on the weather, and
 ### Day 1 — Boarding at Milazzo and transfer to Vulcano
 We boarded in the afternoon: safety briefing, provisioning and settling in aboard. The bunks are narrow, and that's where you understand why the bag had to be soft. Before boarding, do the shopping for the week together with the skipper, who knows what you can find on the islands and what you can't: bottled water, fruit, pasta, breakfasts and something for lunches at anchor. On the smaller islands the shops are small and expensive, and on Filicudi and Alicudi almost non-existent.
 
-In the late afternoon we left for **Vulcano**, about an hour and a half of crossing. It's the island closest to Sicily and the first impact is **olfactory** before visual: the smell of sulfur arrives before the island does, and it's strong.
+In the late afternoon we left for **Vulcano**, about an hour and a half of crossing. It's the island closest to Sicily and it hits your **nose** before your eyes: the smell of sulfur arrives before the island does, and it's strong.
 
 Anchorage or mooring in the Porto di Levante area. First dinner aboard, and the first night at anchor with the boat moving. *On the first evening, anyone prone to seasickness should take their remedy before dinner, because the rocking at anchor is felt most on the first nights.*
 

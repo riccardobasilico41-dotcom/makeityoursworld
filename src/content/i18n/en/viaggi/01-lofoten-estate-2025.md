@@ -53,7 +53,7 @@ The afternoon was for the **Festvågtind trail**, starting from Festvågtind Par
 **In practice:** RIB to the Trollfjord to book ahead, in summer places run out · in Henningsvær you park for a fee at the entrance to the village · Festvågtind about 3 hours up and down, shoes with soles that grip on rock · at Paleo Arctic it's worth booking
 
 ### Day 4 — Svolvær → Reine → Nesland
-Breakfast at Kringla, a full tank of gas and 55 minutes by car to the **Borg Viking Museum**, which opens around mid-morning. It deserves an unhurried visit: an introductory film of about twenty minutes, a well-made exhibition and the reconstruction of the Viking longhouse. Outside you can shoot a bow, throw an axe or go out on horseback and by boat with a reservation; I skipped it, between the cold and the waits. We had lunch shortly after noon in Leknes, at **DIGG Restaurant**: simple, good, not memorable.
+Breakfast at Kringla, a full tank of gas and 55 minutes by car to the **Borg Viking Museum**, which opens around mid-morning. Don't rush it: an introductory film of about twenty minutes, a well-made exhibition and the reconstruction of the Viking longhouse. Outside you can shoot a bow, throw an axe or go out on horseback and by boat with a reservation; I skipped it, between the cold and the waits. We had lunch shortly after noon in Leknes, at **DIGG Restaurant**: simple, good, not memorable.
 
 In the early afternoon we reached **Reine** (parking 200 NOK for three hours) for **Reinebringen**, the signature hike of the Lofoten: 1,978 stone steps built by Nepalese sherpas, 448 meters of elevation gain in 1.1 km. Technically it's easy, they're just steps, but you feel the elevation gain. The average time is between two and four hours; I took an hour and fifty in all: 45 minutes up, half an hour at the top and half an hour down. *The view repays the effort, but only with a clear sky.* *My memory: we got lucky. The sun was out, with a very strong wind, and the next day the rain came.*
 
@@ -80,7 +80,7 @@ In the afternoon, as soon as the sky opened up, we walked from **Nesland toward 
 **In practice:** Å Fishing Village Museum with an entry ticket, guided tours in summer · Anita's Seafood in Sakrisøy, open in summer, you order at the counter · in Nusfjord in summer you pay a ticket to enter the village
 
 ### Day 7 — Bodø and Back to Oslo
-Wake-up before dawn for the morning ferry from **Moskenes** to Bodø, about three and a quarter hours of sailing (at the port 40 minutes early). In Bodø we had breakfast at Melkebaren, where the service is slow. Then **Mjelle** beach, pleasant but unremarkable after what we'd seen in the previous days, and the ten-minute ferry to **Misten and Kjerringøy**, staying in the car (at the pier half an hour early). Kjerringøy didn't thrill me, but it honestly fills a few hours. *Note: if Bodø/Glimt is playing at home, going to the stadium may be worth it.*
+Wake-up before dawn for the morning ferry from **Moskenes** to Bodø, about three and a quarter hours of sailing (at the port 40 minutes early). In Bodø we had breakfast at Melkebaren, where the service is slow. Then **Mjelle** beach, pleasant but unremarkable after what we'd seen in the previous days, and the ten-minute ferry to **Misten and Kjerringøy**, staying in the car (at the pier half an hour early). Kjerringøy didn't thrill me, but it does fill a few hours. *Note: if Bodø/Glimt is playing at home, going to the stadium may be worth it.*
 
 We came back on the early afternoon ferry, treated ourselves to a bit of beach between the Bobil Plats and Nils Fredrik campsites, then fuel, car return and the flight to Oslo, landing in the evening. The last dinner was at **Café Sara**, a simple place open late, perfect after a flight (on weekends it's best to book).
 
@@ -96,7 +96,7 @@ We came back on the early afternoon ferry, treated ourselves to a bit of beach b
 - **Village of Å** + Fisherman's Museum: the "historic" Lofoten, the fishermen's Lofoten.
 - **Henningsvær:** the most photographed soccer field in Norway and a
   bohemian atmosphere.
-- **Off-the-beaten-path gem:** the Nesland–Nusfjord walk, scenic and without the
+- **Off the beaten path:** the Nesland–Nusfjord walk, scenic and without the
   crowds of the most famous hikes.
 
 ## Dove abbiamo dormito

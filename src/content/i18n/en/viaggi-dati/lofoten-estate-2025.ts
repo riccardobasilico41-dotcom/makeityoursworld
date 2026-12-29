@@ -4,7 +4,7 @@ export const lofotenEstate2025Meta: TripMeta = {
   tripSlug: 'lofoten-estate-2025',
   paeseSlug: 'norvegia',
   compagnia: 'gruppo',
-  ritmo: 'Medium-intense — demanding hikes alternating with calmer days, but always on the move',
+  ritmo: 'Medium-intense: demanding hikes alternating with calmer days, but always on the move',
   trasporti: 'Domestic flight Oslo-Bodø, rental car for everything else, local ferries between islands and fjords',
   stile: ['natura', 'avventura', 'on the road'],
   adattoA: ['couples', 'small groups', 'anyone who loves walking and nature'],

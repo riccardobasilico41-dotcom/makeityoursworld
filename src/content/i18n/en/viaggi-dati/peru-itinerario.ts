@@ -23,7 +23,7 @@ export const peruItinerarioMeta: TripMeta = {
     'The Cruz del Cóndor in the Colca Canyon, when condors take flight using the morning thermals',
   ],
   criticita: [
-    "Altitude is the real theme of the trip: you need at least two days of real acclimatization in Cusco, and as many separately in Puno (12,500 ft / 3,812 m) and Huaraz (about 10,000 ft / 3,050 m) — they're three different altitudes, not a single acclimatization that holds for the whole trip",
+    "Altitude is the real theme of the trip: you need at least two days of real acclimatization in Cusco, and as many separately in Puno (12,500 ft / 3,812 m) and Huaraz (about 10,000 ft / 3,050 m), because acclimatizing at one altitude doesn't cover the next",
     'Machu Picchu has to be booked well ahead depending on the season: the classic Inca Trail sells out 5-6 months ahead (8-12 for the peak June-August dates), Huayna Picchu and Machu Picchu Mountain 2-4 months; permits for the year are released in October of the previous one',
     'Thefts by fake taxi drivers on trips to and from airports, and in Cusco street money changers who pass counterfeit or out-of-circulation bills: taxis only booked or via app, exchange only at a bank or authorized casa de cambio',
     'Only buses of the main companies for long overland legs, including the overnight to Huaraz: accidents tied to poor vehicles or drivers are a real risk',

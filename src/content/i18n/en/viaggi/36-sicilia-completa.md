@@ -230,7 +230,7 @@ A last granita with brioche, last purchases (**Bronte pistachio**, Modica chocol
 
 ## Possible extensions
 - **Aeolian Islands (+5-8 days):** from Milazzo, with Stromboli in permanent eruption. They have a dedicated itinerary, best by boat.
-- **Egadi, Pantelleria and Lampedusa (+7-10 days):** the truly Sicilian islands, with a dedicated itinerary.
+- **Egadi, Pantelleria and Lampedusa (+7-10 days):** the most Sicilian of the islands, with a dedicated itinerary.
 - **Madonie and Nebrodi (+2-3 days):** the villages of the mountain interior (Castelbuono, Petralia, Gangi), with woods, mushrooms and a Sicily that looks like no postcard.
 - **Malta (+3-4 days):** connected by sea in season from Pozzallo and Catania, it's a coherent historical complement.
 

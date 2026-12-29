@@ -8,7 +8,7 @@ export const lapponiaSvedeseAbiskoMeta: TripMeta = {
   stile: ['natura', 'avventura', 'inverno estremo'],
   adattoA: ['couples', 'friends', "those who want the northern lights more than big cities"],
   puntiForti: [
-    'Abisko has one of the most favorable microclimates in the world for seeing the aurora, thanks to its characteristic "blue hole" of clear sky',
+    'Abisko has one of the most favorable microclimates in the world for seeing the aurora, thanks to its famous "blue hole" of clear sky',
     'A mix of very different activities in the same stay: the scenic chairlift at the Aurora Sky Station and the snowmobile on the frozen lake',
     "The contrast between the basic STF-style nights and the spa at the Elite Hotel Frost on the way back breaks up the pace of the trip nicely",
   ],

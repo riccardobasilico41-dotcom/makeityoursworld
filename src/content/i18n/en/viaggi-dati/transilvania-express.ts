@@ -4,7 +4,7 @@ export const transilvaniaExpressMeta: TripMeta = {
   tripSlug: 'transilvania-express',
   paeseSlug: 'transilvania',
   compagnia: 'gruppo',
-  ritmo: 'Very intense — up to 5 hours of driving in a single day, and another 3h45 non-stop stretch',
+  ritmo: 'Very intense: up to 5 hours of driving in a single day, and another 3h45 non-stop stretch',
   trasporti: 'Self-drive rental car for the whole trip, Uber/Bolt/taxi for getting around in cities',
   stile: ['on the road', 'castelli', 'road trip'],
   adattoA: ['those who want to see the best of Transylvania in a long weekend', 'those who don\'t mind a lot of driving on mountain roads', 'those looking for castles, history and a bit of Dracula legend'],
