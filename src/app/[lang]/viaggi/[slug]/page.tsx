@@ -4,7 +4,8 @@ import { Filigrana } from '@/components/Filigrana'
 import { SalvaBottone } from '@/components/SalvaBottone'
 import { ScaricaGuida } from '@/components/ScaricaGuida'
 import { FirmaAutore, FirmaBreve } from '@/components/FirmaAutore'
-import { OrganizzaViaggio } from '@/components/OrganizzaViaggio'
+import { OrganizzaViaggio, PrenotaViaggio } from '@/components/OrganizzaViaggio'
+import { luoghiDaPrenotare, viaggioInAuto } from '@/lib/prenota-viaggio'
 import { notFound } from 'next/navigation'
 import { listaPerViaggio, copertina as copertinaViaggio, editoriale } from '@/lib/i18n/contenuti'
 import { linguaCorrente } from '@/lib/i18n/server'
@@ -273,6 +274,9 @@ const ICONE_IN_BREVE = {
   aChiLoConsiglio: Users,
 } as const
 
+/** Voce «Prenota» della barra dei giorni su mobile: porta al riquadro dopo «In breve». */
+const T_PRENOTA: Record<Lingua, string> = { it: 'Prenota', en: 'Book', es: 'Reservar' }
+
 export default async function ViaggioPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
   const lingua = await linguaCorrente()
@@ -477,6 +481,10 @@ function SignatureViaggioContent({
   const mapsUrl = linkGoogleMaps(luoghiDellaRotta(viaggio.slug, lingua))
   // guida PDF (nella lingua della pagina se c'è, altrimenti in italiano): anche nella barra sticky su mobile
   const pdf = pdfGuida(viaggio.slug, lingua)
+  // «Prenota questo viaggio» (subito dopo «In breve») e «Organizza il viaggio» (in fondo): i luoghi
+  // dove si dorme col loro Paese tradotto, non i titoli delle tappe («Arrivo a Kyoto»)
+  const luoghiPrenota = luoghiDaPrenotare(meta, lingua)
+  const paesePrenota = getPaese(meta.paeseSlug, lingua)?.nome ?? etichetta(viaggio.categorie[1] ?? getContinente(viaggio.categorie), lingua)
   // crediti delle foto dei giorni (chiave: titolo italiano del giorno) riportati ai titoli della lingua,
   // giorno per giorno nello stesso ordine: al client passa solo quello che serve a questo viaggio
   const creditiViaggio = creditiGiornoFoto[viaggio.slug] ?? {}
@@ -624,6 +632,7 @@ function SignatureViaggioContent({
               paeseSlug={meta.paeseSlug}
               rottaSlug={rotta ? viaggio.slug : undefined}
               pdf={pdf ? { href: pdf.href, lingua: pdf.lingua, etichetta: testiPdf(pdf, lingua).completo } : undefined}
+              prenota={{ href: '#prenota', etichetta: T_PRENOTA[lingua] }}
             />
             {viaggio.apertura && (
               <p className="font-display text-xl italic leading-relaxed text-alpine sm:text-2xl lg:text-3xl">
@@ -644,6 +653,12 @@ function SignatureViaggioContent({
                   />
                 </div>
               )}
+              <PrenotaViaggio
+                luoghi={luoghiPrenota}
+                paese={paesePrenota}
+                auto={viaggioInAuto(getViaggioBySlug(viaggio.slug, 'it') ?? viaggio)}
+                cina={viaggio.categorie.includes('Cina')}
+              />
             </div>
 
             <ReelDalViaggio reels={reelsPerViaggio(viaggio.slug)} lingua={lingua} />
@@ -894,7 +909,7 @@ function SignatureViaggioContent({
               </div>
             )}
             <OrganizzaViaggio
-              tappe={meta.tappeMappa.filter((t) => !t.soloGiornata).map((t) => t.nome.replace(PREFISSO_TAPPA, ''))}
+              luoghi={luoghiPrenota}
               paese={viaggio.categorie[1] ?? getContinente(viaggio.categorie)}
               asia={getContinente(viaggio.categorie) === 'Asia'}
               cina={viaggio.categorie.includes('Cina')}

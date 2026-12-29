@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useId, useRef, useState } from 'react'
-import { ChevronDown, FileDown, Map as MapIcon, X } from 'lucide-react'
+import { BedDouble, ChevronDown, FileDown, Map as MapIcon, X } from 'lucide-react'
 import { RouteLine } from './RouteLine'
 import { MiniMappaRotta } from './rotta-client'
 import { useAncoraAttiva } from './useAncoraAttiva'
@@ -69,6 +69,7 @@ export function GiorniBarraMobile({
   paeseSlug,
   rottaSlug,
   pdf,
+  prenota,
 }: {
   giorni: VoceGiorno[]
   sezioni: VoceSezione[]
@@ -84,6 +85,11 @@ export function GiorniBarraMobile({
    * della pagina senza tornare in cima. `etichetta` è il nome accessibile completo (lingua e peso).
    */
   pdf?: { href: string; lingua: Lingua; etichetta: string }
+  /**
+   * «Prenota»: ancora al riquadro dei link di prenotazione dopo «In breve» (#prenota). Sta fermo
+   * all'inizio della fila dei capitoli, fuori dallo scorrimento, così è sempre a un tocco.
+   */
+  prenota?: { href: string; etichetta: string }
 }) {
   const lingua = useLingua()
   const t = T[lingua]
@@ -144,7 +150,7 @@ export function GiorniBarraMobile({
     const fila = capitoliRef.current
     const voce = sezione >= 0 ? (fila?.children[sezione] as HTMLElement | undefined) : undefined
     if (!fila || !voce) return
-    fila.scrollTo({ left: voce.offsetLeft - 24, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+    fila.scrollTo({ left: voce.offsetLeft - fila.clientLeft - parseFloat(getComputedStyle(fila).paddingLeft), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
   }, [sezione])
 
   // all'apertura, il giorno corrente è già in vista nell'elenco
@@ -219,11 +225,22 @@ export function GiorniBarraMobile({
         )}
       </nav>
       {/* i capitoli a portata di pollice: si scorrono di lato, quello che si legge è pieno */}
-      {sezioni.length > 1 && (
+      {(sezioni.length > 1 || prenota) && (
+        <div className="flex items-start">
+        {prenota && (
+          <a
+            href={prenota.href}
+            className="mb-2 ml-6 inline-flex min-h-9 shrink-0 items-center gap-1 border border-rosso bg-rosso px-2.5 text-xs font-semibold text-cream sm:ml-8"
+          >
+            <BedDouble size={13} aria-hidden />
+            {prenota.etichetta}
+          </a>
+        )}
+        {sezioni.length > 1 && (
         <ul
           ref={capitoliRef}
           aria-label={t.sezioni}
-          className="flex gap-1.5 overflow-x-auto pb-2 pl-6 pr-6 [scrollbar-width:none] sm:px-8 [&::-webkit-scrollbar]:hidden"
+          className={`relative flex min-w-0 flex-1 gap-1.5 overflow-x-auto pb-2 pr-6 [scrollbar-width:none] sm:pr-8 [&::-webkit-scrollbar]:hidden ${prenota ? 'pl-1.5' : 'pl-6 sm:pl-8'}`}
         >
           {sezioni.map((s, i) => (
             <li key={s.href} className="shrink-0">
@@ -239,6 +256,8 @@ export function GiorniBarraMobile({
             </li>
           ))}
         </ul>
+        )}
+        </div>
       )}
       <div aria-hidden className="absolute inset-x-0 -bottom-0.5 h-0.5 overflow-hidden">
         <div ref={lineaRef} className="h-full origin-left bg-rosso" style={{ transform: 'scaleX(0)' }} />

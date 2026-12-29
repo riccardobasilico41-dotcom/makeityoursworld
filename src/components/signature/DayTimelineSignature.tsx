@@ -1,5 +1,6 @@
 'use client'
 
+import { luogoPerPartner } from '@/lib/luogo-partner'
 import { forwardRef, useEffect, useState } from 'react'
 import Link from '@/components/ui/Link'
 import { linkDestinazione } from '@/lib/link-destinazione'
@@ -161,7 +162,8 @@ export const DayTimelineSignature = forwardRef<
         // «Prenota» solo se il pernottamento nomina un hotel scritto in «Dove abbiamo dormito»
         const hotelDelGiorno = hotelCitato(info?.pernottamento, hotel)
         const tour = !RIENTRO.test(titolo) ? giorno.corpo.match(TOUR_TIPICO)?.[0] : undefined
-        const luogoTour = titolo.split(/[,:(—–]/)[0].trim()
+        // il posto, non il titolo del giorno: «Arrivo a Kyoto» → «Kyoto», «Tulum e i cenote» → «Tulum»
+        const luogoTour = luogoPerPartner(titolo)
         const aperto = !chiusi || aperti.has(i)
         const corpoId = `${idGiorno(i)}-corpo`
         // una riga di anticipo: la prima frase del racconto, senza markdown

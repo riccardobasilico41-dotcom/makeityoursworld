@@ -7,7 +7,7 @@ import { getAllViaggi } from '@/lib/viaggi'
 import { MESI_BREVI, NOMI_MESI, fasciaDi, giorniDaDurata, stiliDaCategorie } from '@/lib/viaggi-filtri-stato'
 import { mesiConsigliatiDelViaggio } from '@/lib/viaggi-filtri'
 import { LOCALE, type Lingua } from '@/lib/i18n/config'
-import guide from '@/content/guide-pdf.json'
+import { contaGuidePdf } from '@/lib/guide-pdf-archivio'
 
 /** Valori del contratto URL di /viaggi (`durata`, `stile`): restano in italiano in tutte le lingue. */
 const DURATE = ['weekend', '4-7', '8-14', '15+'] as const
@@ -110,13 +110,13 @@ const T = {
 /** I numeri della striscia, letti dai dati del sito a ogni rigenerazione della Home. */
 function numeri(lingua: Lingua) {
   const viaggi = getAllViaggi(lingua)
-  const slug = new Set(viaggi.map((v) => v.slug))
   return {
     itinerari: viaggi.length,
     // Paesi con almeno un viaggio o una destinazione: è la copertura dell'archivio, non i Paesi visitati
     paesi: contaPaesi(getAllPaesi(lingua)),
     giornate: viaggi.reduce((n, v) => n + v.giorni.length, 0),
-    guide: Object.keys(guide).filter((s) => slug.has(s)).length,
+    // stesso conteggio dell'archivio /guide-pdf, a cui porta la cella
+    guide: contaGuidePdf(lingua),
   }
 }
 
@@ -183,7 +183,7 @@ export function ScopertaHome({ lingua }: { lingua: Lingua }) {
     { valore: n.itinerari, etichetta: t.itinerari },
     { valore: n.paesi, etichetta: t.paesi },
     { valore: n.giornate, etichetta: t.giornate },
-    { valore: n.guide, etichetta: t.guide },
+    { valore: n.guide, etichetta: t.guide, href: '/guide-pdf' },
   ].filter((v) => v.valore > 0)
 
   return (
@@ -192,8 +192,21 @@ export function ScopertaHome({ lingua }: { lingua: Lingua }) {
         <Container largo>
           <dl className="grid grid-cols-2 lg:grid-cols-4">
             {voci.map((v, i) => (
-              <div key={v.etichetta} className={`flex flex-col-reverse gap-1.5 py-6 sm:py-8 ${CELLA[i]}`}>
-                <dt className="text-sm leading-snug text-stone">{v.etichetta}</dt>
+              <div key={v.etichetta} className={`relative flex flex-col-reverse gap-1.5 py-6 sm:py-8 ${CELLA[i]}`}>
+                <dt className="text-sm leading-snug text-stone">
+                  {'href' in v && v.href ? (
+                    // tutta la cella porta all'archivio delle guide (link esteso con ::after)
+                    <Link
+                      href={v.href}
+                      className="group inline-flex items-center gap-1.5 font-semibold text-rosso underline decoration-rosso/40 underline-offset-4 after:absolute after:inset-0 hover:decoration-rosso"
+                    >
+                      {v.etichetta}
+                      <ArrowRight size={14} aria-hidden className="shrink-0 transition-transform group-hover:translate-x-0.5" />
+                    </Link>
+                  ) : (
+                    v.etichetta
+                  )}
+                </dt>
                 <dd className="numero-editoriale text-ink">{fmt.format(v.valore)}</dd>
               </div>
             ))}

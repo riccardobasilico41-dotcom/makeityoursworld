@@ -43,6 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       lastModified: dateContenuto('meraviglie', m.slug)?.aggiornato,
     })),
+    { path: '/guide-pdf', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/attrezzatura', priority: 0.7, changeFrequency: 'monthly' as const },
     ...listeAttrezzatura.map((l) => ({
       path: `/attrezzatura/${l.slug}`,

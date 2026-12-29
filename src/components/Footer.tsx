@@ -13,6 +13,7 @@ const T = {
     destinazioni: 'Tutte le destinazioni',
     attrezzatura: 'Cosa portare',
     consigli: 'Consigli di viaggio',
+    guide: 'Guide PDF',
     lavoriamo: 'Lavoriamo insieme',
     chiSono: 'Chi sono',
     comeLavoro: 'Come lavoro',
@@ -28,6 +29,7 @@ const T = {
     destinazioni: 'All destinations',
     attrezzatura: 'What to pack',
     consigli: 'Travel tips',
+    guide: 'PDF guides',
     lavoriamo: 'Work with me',
     chiSono: 'About',
     comeLavoro: 'How I work',
@@ -43,6 +45,7 @@ const T = {
     destinazioni: 'Todos los destinos',
     attrezzatura: 'Qué llevar',
     consigli: 'Consejos de viaje',
+    guide: 'Guías en PDF',
     lavoriamo: 'Trabajemos juntos',
     chiSono: 'Sobre mí',
     comeLavoro: 'Cómo trabajo',
@@ -89,6 +92,10 @@ export async function Footer() {
           <span className="mx-3 text-cream/30">·</span>
           <Link href="/consigli" className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
             {t.consigli}
+          </Link>
+          <span className="mx-3 text-cream/30">·</span>
+          <Link href="/guide-pdf" className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
+            {t.guide}
           </Link>
           <span className="mx-3 text-cream/30">·</span>
           <Link href="/lavoriamo-insieme" className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">

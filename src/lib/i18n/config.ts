@@ -56,6 +56,7 @@ export const SEGMENTI: Record<Lingua, Record<string, string>> = {
     'dove-vado': 'where-should-i-go',
     'cosa-uso-in-viaggio': 'travel-resources',
     cerca: 'search',
+    'guide-pdf': 'pdf-guides',
   },
   es: {
     viaggi: 'viajes',
@@ -77,5 +78,6 @@ export const SEGMENTI: Record<Lingua, Record<string, string>> = {
     'dove-vado': 'a-donde-voy',
     'cosa-uso-in-viaggio': 'recursos-de-viaje',
     cerca: 'buscar',
+    'guide-pdf': 'guias-pdf',
   },
 }

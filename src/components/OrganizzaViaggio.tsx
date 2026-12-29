@@ -1,5 +1,5 @@
 import Link from '@/components/ui/Link'
-import { ArrowUpRight, BedDouble, Car, Luggage, ShieldCheck, Smartphone, Ticket, TrainFront } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, BedDouble, Car, Luggage, ShieldCheck, Smartphone, Ticket, TrainFront } from 'lucide-react'
 import { linkDaHref, prenota, type LinkPartner } from '@/lib/affiliazioni'
 import { AvvisoAffiliati, LinkEsterno } from '@/components/LinkPartner'
 import type { ListaAttrezzatura } from '@/content/attrezzatura'
@@ -7,6 +7,7 @@ import { linguaCorrente } from '@/lib/i18n/server'
 import { etichetta } from '@/lib/i18n/etichette'
 import type { Lingua } from '@/lib/i18n/config'
 import type { ReactNode } from 'react'
+import type { LuogoDaPrenotare } from '@/lib/prenota-viaggio'
 
 const T = {
   it: {
@@ -151,15 +152,15 @@ function Riga({
  * «link affiliati» compare da solo quando almeno uno dei link mostrati è affiliato.
  */
 export async function OrganizzaViaggio({
-  tappe,
+  luoghi: tappe,
   paese,
   asia,
   cina,
   lista,
   guida,
 }: {
-  /** Luoghi dove dormire e cosa prenotare, nell'ordine del viaggio. */
-  tappe: string[]
+  /** Luoghi dove dormire e cosa prenotare, nell'ordine del viaggio (`luoghiDaPrenotare`). */
+  luoghi: LuogoDaPrenotare[]
   paese: string
   asia: boolean
   cina: boolean
@@ -170,12 +171,14 @@ export async function OrganizzaViaggio({
   const lingua = await linguaCorrente()
   const t = T[lingua]
   const paeseVisto = etichetta(paese, lingua)
-  const luoghi = [...new Set(tappe)].slice(0, 5)
-  if (luoghi.length === 0) luoghi.push(paeseVisto)
+  // il luogo e il suo Paese nella lingua della pagina («Tulum, Mexico»), non il titolo della tappa
+  const luoghi = tappe.slice(0, 5)
+  if (luoghi.length === 0) luoghi.push({ nome: paeseVisto, paese: '' })
+  const conPaese = (l: LuogoDaPrenotare) => (l.paese && l.paese !== l.nome ? `${l.nome}, ${l.paese}` : l.nome)
 
-  const hotel = luoghi.map((l) => ({ testo: l, link: prenota.hotel(`${l}, ${paese}`, lingua) }))
-  if (asia) hotel.push({ testo: t.hotelTrip, link: prenota.hotelAsia(luoghi[0], lingua) })
-  const tour = luoghi.map((l) => ({ testo: l, link: prenota.tour(l, lingua) }))
+  const hotel = luoghi.map((l) => ({ testo: l.nome, link: prenota.hotel(conPaese(l), lingua) }))
+  if (asia) hotel.push({ testo: t.hotelTrip, link: prenota.hotelAsia(luoghi[0].nome, lingua) })
+  const tour = luoghi.map((l) => ({ testo: l.nome, link: prenota.tour(conPaese(l), lingua) }))
   const esim = [
     { testo: t.esimPer(paeseVisto), nota: 'Airalo', link: prenota.esim(lingua) },
     { testo: t.esimIllimitata, nota: 'Holafly', link: prenota.esimAlternativa(lingua) },
@@ -240,5 +243,113 @@ export async function PrenotaQui({ voci }: { voci: Voce[] }) {
         </p>
       )}
     </div>
+  )
+}
+
+const TP = {
+  it: {
+    titolo: 'Prenota questo viaggio',
+    lead: 'Le ricerche partono dai posti dove ho dormito: date e prezzi li scegli tu sul sito del partner.',
+    dormire: (luogo: string) => `Dormire a ${luogo}`,
+    tour: (luogo: string) => `Tour ed esperienze in ${luogo}`,
+    auto: 'Noleggio auto',
+    treni: 'Treni ad alta velocità',
+    esim: 'eSIM per i dati',
+    assicurazione: 'Assicurazione di viaggio',
+    tutti: (n: number) => (n > 1 ? `Hotel e tour di tutte le ${n} tappe` : 'Tutti i link per organizzare il viaggio'),
+  },
+  en: {
+    titolo: 'Book this trip',
+    lead: 'The searches start from the places I slept in: you pick dates and prices on the partner’s site.',
+    dormire: (luogo: string) => `Stay in ${luogo}`,
+    tour: (luogo: string) => `Tours and activities in ${luogo}`,
+    auto: 'Car rental',
+    treni: 'High-speed trains',
+    esim: 'Data eSIM',
+    assicurazione: 'Travel insurance',
+    tutti: (n: number) => (n > 1 ? `Hotels and tours for all ${n} stops` : 'All the links to plan the trip'),
+  },
+  es: {
+    titolo: 'Reserva este viaje',
+    lead: 'Las búsquedas parten de los sitios donde dormí: fechas y precios los eliges tú en la web del socio.',
+    dormire: (luogo: string) => `Dormir en ${luogo}`,
+    tour: (luogo: string) => `Tours y actividades en ${luogo}`,
+    auto: 'Alquiler de coche',
+    treni: 'Trenes de alta velocidad',
+    esim: 'eSIM de datos',
+    assicurazione: 'Seguro de viaje',
+    tutti: (n: number) => (n > 1 ? `Hoteles y tours de las ${n} paradas` : 'Todos los enlaces para organizar el viaje'),
+  },
+} satisfies Record<Lingua, Record<string, string | ((x: never) => string)>>
+
+/**
+ * «Prenota questo viaggio»: un riquadro compatto subito dopo «In breve», con 3-4 azioni costruite
+ * dai dati del viaggio (dove dormire nella prima tappa, tour nel Paese, auto o treni o eSIM,
+ * assicurazione) e l'ancora alla striscia completa #organizza, che su mobile sta a ~20.000 px.
+ * Stessi link e stessa logica rel/avviso di «Organizza il viaggio».
+ */
+export async function PrenotaViaggio({
+  luoghi,
+  paese,
+  auto,
+  cina,
+}: {
+  luoghi: LuogoDaPrenotare[]
+  /** Paese del viaggio nella lingua della pagina, se le tappe non ne hanno uno. */
+  paese: string
+  auto: boolean
+  cina: boolean
+}) {
+  const lingua = await linguaCorrente()
+  const t = TP[lingua]
+  const primo = luoghi[0]
+  const nazione = primo?.paese || paese
+  const conPaese = (l: LuogoDaPrenotare) => (l.paese && l.paese !== l.nome ? `${l.nome}, ${l.paese}` : l.nome)
+
+  const azioni: { icona: typeof BedDouble; testo: string; nota: string; link: LinkPartner }[] = []
+  if (primo) azioni.push({ icona: BedDouble, testo: t.dormire(primo.nome), nota: 'Booking', link: prenota.hotel(conPaese(primo), lingua) })
+  if (nazione || primo) {
+    const dove = nazione || primo.nome
+    azioni.push({ icona: Ticket, testo: t.tour(dove), nota: 'GetYourGuide', link: prenota.tour(dove, lingua) })
+  }
+  if (auto) azioni.push({ icona: Car, testo: t.auto, nota: 'DiscoverCars', link: prenota.auto(lingua) })
+  else if (cina) azioni.push({ icona: TrainFront, testo: t.treni, nota: 'Trip.com', link: prenota.treniCina(lingua) })
+  else azioni.push({ icona: Smartphone, testo: t.esim, nota: 'Airalo', link: prenota.esim(lingua) })
+  azioni.push({ icona: ShieldCheck, testo: t.assicurazione, nota: 'Heymondo', link: prenota.assicurazione(lingua) })
+
+  return (
+    <section id="prenota" aria-labelledby="prenota-titolo" className="scroll-mt-28 border-2 border-ink bg-cream p-5 sm:p-6">
+      <h2 id="prenota-titolo" className="font-display text-xl text-ink sm:text-2xl">
+        {t.titolo}
+      </h2>
+      <p className="mt-1 text-sm leading-relaxed text-stone">{t.lead}</p>
+      <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+        {azioni.map(({ icona: Icona, testo, nota, link }) => (
+          <li key={link.href} className="flex">
+            <a
+              href={link.href}
+              target="_blank"
+              rel={link.rel}
+              className="group flex min-h-14 w-full items-center gap-3 border border-ink/20 bg-white px-3.5 py-2 text-ink transition-colors hover:border-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-1"
+            >
+              <Icona size={18} aria-hidden="true" className="shrink-0 text-rosso" />
+              <span className="min-w-0 flex-1">
+                <span className="block text-sm font-semibold leading-snug group-hover:text-rosso">{testo}</span>
+                <span className="block text-xs text-stone">{nota}</span>
+              </span>
+              <ArrowUpRight size={15} aria-hidden="true" className="shrink-0 text-stone group-hover:text-rosso" />
+            </a>
+          </li>
+        ))}
+      </ul>
+      <a
+        href="#organizza"
+        className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-rosso underline decoration-rosso/40 underline-offset-4 hover:decoration-rosso"
+      >
+        {t.tutti(luoghi.length)}
+        <ArrowDown size={15} aria-hidden="true" />
+      </a>
+      <AvvisoAffiliati link={azioni.map((a) => a.link)} lingua={lingua} className="mt-1" />
+    </section>
   )
 }
