@@ -23,6 +23,9 @@ const T = {
     viaggi: 'Viaggi',
     destinazioni: 'Destinazioni',
     chiSono: 'Chi sono',
+    quando: 'Quando andare',
+    guide: 'Guide PDF',
+    quiz: 'Dove vado?',
     consigli: 'Consigli',
     meraviglie: 'Meraviglie',
     tuttiPaesi: 'Tutti i Paesi',
@@ -41,6 +44,9 @@ const T = {
     viaggi: 'Trips',
     destinazioni: 'Destinations',
     chiSono: 'About',
+    quando: 'When to go',
+    guide: 'PDF guides',
+    quiz: 'Where should I go?',
     consigli: 'Tips',
     meraviglie: 'Wonders',
     tuttiPaesi: 'All countries',
@@ -59,6 +65,9 @@ const T = {
     viaggi: 'Viajes',
     destinazioni: 'Destinos',
     chiSono: 'Sobre mí',
+    quando: 'Cuándo ir',
+    guide: 'Guías PDF',
+    quiz: '¿A dónde voy?',
     consigli: 'Consejos',
     meraviglie: 'Maravillas',
     tuttiPaesi: 'Todos los países',
@@ -66,11 +75,11 @@ const T = {
     sette: 'Las siete maravillas',
     salta: 'Ir al contenido',
   },
-} satisfies Record<Lingua, { aree: Record<string, string>; viaggi: string; destinazioni: string; chiSono: string; consigli: string; meraviglie: string; tuttiPaesi: string; tuttaArea: (a: string) => string; sette: string; salta: string }>
+} satisfies Record<Lingua, { aree: Record<string, string>; viaggi: string; destinazioni: string; chiSono: string; quando: string; guide: string; quiz: string; consigli: string; meraviglie: string; tuttiPaesi: string; tuttaArea: (a: string) => string; sette: string; salta: string }>
 
 
 /* Testata: marchio a macchina da scrivere a sinistra, a destra il menu
- * (Viaggi, Destinazioni con aree e Paesi, Meraviglie, Chi sono), la bandierina della lingua,
+ * (Viaggi, Destinazioni con aree e Paesi, Quando andare, Guide PDF, Dove vado?, Chi sono), la bandierina della lingua,
  * «Cerca» e il cuore dei salvati, filo sotto. Non sticky nelle pagine interne:
  * StickyTableOfContents porta l'orientamento nelle pagine lunghe. Nella Home è fissa e
  * trasparente sopra il video finché non si scorre (Testata.tsx). */
@@ -102,8 +111,12 @@ export async function Header() {
       voci: getAllMeraviglie(lingua).map((m) => ({ nome: m.nome, href: `/meraviglie/${m.slug}` })),
       tutti: { nome: t.sette, href: '/meraviglie' },
     },
-    consigli: { nome: t.consigli, href: '/consigli' },
+    // gli articoli «Quando andare» sono una sezione dell'indice dei Consigli (ancora del tema)
+    quando: { nome: t.quando, href: '/consigli#tema-quando' },
+    guide: { nome: t.guide, href: '/guide-pdf' },
+    quiz: { nome: t.quiz, href: '/dove-vado' },
     chiSono: { nome: t.chiSono, href: '/chi-sono' },
+    consigli: { nome: t.consigli, href: '/consigli' },
   }
 
   return (
@@ -112,8 +125,8 @@ export async function Header() {
       <a href="#contenuto" className="salta-al-contenuto">
         {t.salta}
       </a>
-      <div className="flex items-center justify-between gap-x-3 px-4 py-4 sm:px-8 lg:px-12 xl:gap-x-6 2xl:gap-x-10">
-        <Link href="/" className="shrink-0 text-[1.2rem] text-ink min-[420px]:text-[1.35rem] sm:text-[1.6rem] xl:text-[1.35rem] min-[1680px]:text-[1.6rem]">
+      <div className="flex items-center justify-between gap-x-2 px-3 py-4 min-[360px]:gap-x-3 min-[360px]:px-4 sm:px-8 lg:px-12 xl:gap-x-6 2xl:gap-x-10">
+        <Link href="/" className="shrink-0 text-[1.2rem] text-ink max-[359px]:text-[0.9rem] min-[420px]:text-[1.35rem] sm:text-[1.6rem] xl:text-[1.35rem] min-[1680px]:text-[1.6rem]">
           <Marchio />
         </Link>
         <div className="flex shrink-0 items-center gap-x-1 min-[420px]:gap-x-3 sm:gap-x-5 xl:gap-x-4 2xl:gap-x-5">

@@ -29,18 +29,21 @@ function testoDi(nodo: ReactNode): string {
  * 5-6 su mobile.
  */
 function scalaTitolo(lunghezza: number): string {
-  if (lunghezza <= 32) return 'text-[clamp(2.5rem,5.2vw,5rem)] max-w-[18ch]'
-  if (lunghezza <= 56) return 'text-[clamp(2rem,4vw,3.75rem)] max-w-[22ch]'
-  return 'text-[clamp(1.85rem,3.2vw,3rem)] max-w-[28ch]'
+  // Young Serif è largo: corpi un poco sotto quelli del vecchio grotesk, stessa misura della riga.
+  if (lunghezza <= 32) return 'text-[clamp(2.4rem,4.6vw,4.5rem)] max-w-[18ch]'
+  if (lunghezza <= 56) return 'text-[clamp(2rem,3.6vw,3.4rem)] max-w-[22ch]'
+  return 'text-[clamp(1.8rem,2.9vw,2.75rem)] max-w-[28ch]'
 }
 
 /**
- * Apertura unica di tutte le pagine interne, Stile A "Ghat" (stessa grammatica
- * dell'hero della Home): briciole di pane, etichetta rossa, titolo grotesk a
- * scala secondo la lunghezza, sottotitolo, dati e azioni a sinistra; a destra la foto o il
- * video vero, senza didascalie (crediti in /crediti-fotografici). Senza media diventa una testata tipografica
- * a colonna unica, allineata al contenitore della pagina.
- * Sempre chiusa da una riga spessa (border-b-2), mai fondi scuri o sfumature.
+ * Apertura unica di tutte le pagine interne (viaggi, Paesi, destinazioni, esperienze, aree,
+ * consigli, archivi, 404). Uno schema solo, in chiaro: briciole, occhiello rosso, titolo in
+ * Young Serif a scala secondo la lunghezza, introduzione, dati e azioni a sinistra; a destra la
+ * foto o il video vero, senza velo e senza didascalie (crediti in /crediti-fotografici). Sotto lg
+ * la foto apre la pagina. Senza media diventa una testata tipografica a colonna unica.
+ * Il testo parte sempre dal margine del `Container`, come il contenuto sotto.
+ * Sempre chiusa da una riga spessa (border-b-2), mai testo sopra la foto: l'unica apertura
+ * «cinema» è quella della Home (CinematicHero).
  */
 export async function PageHeader({
   crumbs,
@@ -52,10 +55,8 @@ export async function PageHeader({
   meta,
   actions,
   media,
-  pieno,
   riquadro,
   compatto,
-  grande,
   timbro,
   inAlto,
 }: {
@@ -69,8 +70,6 @@ export async function PageHeader({
   meta?: ReactNode
   actions?: ReactNode
   media?: Media
-  /** Foto a tutta larghezza con il testo sopra, in chiaro (pagine di Paesi e destinazioni). */
-  pieno?: boolean
   /** Blocco dopo l'introduzione e prima dei dati (l'«In breve» delle pagine viaggio). */
   riquadro?: ReactNode
   /**
@@ -78,11 +77,6 @@ export async function PageHeader({
    * per le pagine con un `riquadro` che deve stare in vista senza scorrere su desktop.
    */
   compatto?: boolean
-  /**
-   * Con `pieno`: l'apertura grande come quella della Home (quasi tutto schermo, titolo `titolo-hero`,
-   * velo concentrato in basso a sinistra così la foto resta viva). Per le pagine Paese.
-   */
-  grande?: boolean
   /** Non più mostrato sotto la foto: i crediti sono raccolti in /crediti-fotografici. */
   credito?: Credito
   /** Elemento sopra l'angolo della foto (il timbro del viaggio); solo nella testata con la foto accanto. */
@@ -95,18 +89,17 @@ export async function PageHeader({
   inAlto?: boolean
 }) {
   const lingua = await linguaCorrente()
-  const chiaro = pieno && !!media
   const briciole = crumbs && crumbs.length > 0 && (
-    <nav aria-label={T[lingua].briciole} className={`flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs ${chiaro ? 'text-cream' : 'text-stone'}`}>
+    <nav aria-label={T[lingua].briciole} className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs text-stone">
       {crumbs.map((c, i) => (
         <span key={`${c.label}-${i}`} className="inline-flex items-center gap-1.5">
           {i > 0 && <span aria-hidden="true">/</span>}
           {c.href ? (
-            <Link href={c.href} className={`py-1 underline-offset-2 hover:underline ${chiaro ? 'hover:text-cream' : 'hover:text-rosso'}`}>
+            <Link href={c.href} className="py-1 underline-offset-2 hover:underline hover:text-rosso">
               {c.label}
             </Link>
           ) : (
-            <span aria-current="page" className={`inline-block max-w-[22ch] truncate align-bottom sm:max-w-[48ch] ${chiaro ? 'text-cream' : 'text-ink'}`} title={c.label}>
+            <span aria-current="page" className="inline-block max-w-[22ch] truncate align-bottom text-ink sm:max-w-[48ch]" title={c.label}>
               {c.label}
             </span>
           )}
@@ -120,23 +113,19 @@ export async function PageHeader({
     <div>
       {(eyebrow || badge) && (
         <div className="mb-3 flex flex-wrap items-center gap-3">
-          {eyebrow && <p className={`text-xs font-semibold uppercase tracking-[0.2em] ${chiaro ? 'text-cream' : 'text-rosso'}`}>{eyebrow}</p>}
+          {eyebrow && <p className="occhiello">{eyebrow}</p>}
           {badge}
         </div>
       )}
-      <h1 className={`${grande && chiaro ? 'titolo-hero max-w-[14ch]' : `font-display text-balance ${scalaTitolo(testoDi(title).length)}`} ${chiaro ? 'text-cream [text-shadow:0_2px_24px_rgb(0_0_0/0.35)]' : 'text-ink'}`}>
+      <h1 className={`font-display text-balance text-ink ${scalaTitolo(testoDi(title).length)}`}>
         {title}
         {titleNote && (
-          <span className={`mt-3 block max-w-[46ch] font-sans text-lg font-normal leading-snug tracking-normal text-pretty sm:text-xl ${chiaro ? 'text-cream' : 'text-stone'}`}>{titleNote}</span>
+          <span className="mt-3 block max-w-[46ch] font-sans text-lg font-normal leading-snug tracking-normal text-pretty text-stone sm:text-xl">{titleNote}</span>
         )}
       </h1>
-      {lead && <div className={`mt-6 max-w-[52ch] text-lg leading-relaxed ${chiaro ? 'text-cream' : 'text-stone'}`}>{lead}</div>}
+      {lead && <div className="mt-6 max-w-[52ch] text-lg leading-relaxed text-stone">{lead}</div>}
       {riquadro && <div className="mt-8">{riquadro}</div>}
-      {/* sulla foto scura il testo secondario resta crema anche se chi passa `meta` scrive text-stone
-          (era 1,15:1 nelle destinazioni) */}
-      {meta && (
-        <div className={`mt-8 border-t pt-6 ${chiaro ? 'border-cream/25 text-cream [&_.text-stone]:text-cream' : 'border-ink/15'}`}>{meta}</div>
-      )}
+      {meta && <div className="mt-8 border-t border-ink/15 pt-6">{meta}</div>}
       {actions && <div className="mt-8 flex flex-wrap items-center gap-6">{actions}</div>}
     </div>
   )
@@ -152,44 +141,11 @@ export async function PageHeader({
     )
   }
 
-  if (chiaro) {
-    // Foto a tutta larghezza: briciole sempre in alto, alla stessa altezza in ogni pagina della famiglia
-    // (Paese, destinazione, esperienza, area, 404); il testo sta in basso a sinistra sulla sfumatura scura.
-    if (grande) {
-      return (
-        <section className="relative isolate flex min-h-[min(90svh,56rem)] flex-col overflow-hidden border-b-2 border-ink bg-ink [text-shadow:0_1px_14px_rgb(0_0_0/0.5)]">
-          <div className="absolute inset-0 -z-10">
-            <HeaderMedia media={media} sizes="100vw" />
-            {/* velo in basso e a sinistra, dove sta il testo (≥ 4,5:1); in alto a destra la foto resta piena */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 via-45% to-black/5" />
-            <div className="absolute inset-y-0 left-0 w-3/4 bg-gradient-to-r from-black/50 to-transparent" />
-            <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/45 to-transparent" />
-          </div>
-          {briciole && <div className="mx-auto w-full max-w-[84rem] px-6 pt-8 sm:px-8 sm:pt-10 lg:px-12">{briciole}</div>}
-          <div className="mx-auto mt-auto w-full max-w-[84rem] px-6 pb-12 pt-24 sm:px-8 sm:pb-16 sm:pt-32 lg:px-12">{corpo}</div>
-        </section>
-      )
-    }
-    return (
-      <section className="relative isolate flex min-h-[min(78vh,44rem)] flex-col overflow-hidden border-b-2 border-ink bg-alpine [text-shadow:0_1px_14px_rgb(0_0_0/0.5)]">
-        <div className="absolute inset-0 -z-10">
-          <HeaderMedia media={media} sizes="100vw" />
-          {/* velo pensato per il testo in chiaro: almeno 4,5:1 anche sulle foto con cielo bianco */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/60 via-55% to-black/25" />
-          <div className="absolute inset-y-0 left-0 w-2/3 bg-gradient-to-r from-black/40 to-transparent" />
-          {/* in alto, dietro le briciole */}
-          <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/50 to-transparent" />
-        </div>
-        {briciole && <div className="mx-auto w-full max-w-6xl px-6 pt-8 sm:px-8 sm:pt-10">{briciole}</div>}
-        <div className="mx-auto mt-auto w-full max-w-6xl px-6 pb-12 pt-24 sm:px-8 sm:pb-16 sm:pt-32">{corpo}</div>
-      </section>
-    )
-  }
-
-  // Testo su fondo chiaro con la foto accanto (viaggi, meraviglie, guide): briciole in alto, testo in basso.
+  // Testo su fondo chiaro con la foto accanto: briciole in alto, testo in basso (o in alto con `inAlto`).
+  // A sinistra il testo parte dal margine del Container (72rem + 2rem di respiro), non dal bordo della finestra.
   return (
     <section className={`grid border-b-2 border-ink lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] ${compatto ? '' : 'lg:min-h-[min(46rem,calc(100dvh-4rem))]'}`}>
-      <div className={`flex flex-col px-6 pb-12 pt-8 sm:px-8 sm:pt-10 lg:px-12 ${compatto ? 'lg:pb-10' : 'lg:pb-14'}`}>
+      <div className={`flex flex-col px-6 pb-12 pt-8 sm:px-8 sm:pt-10 lg:pl-[max(2rem,calc((100vw-72rem)/2+2rem))] lg:pr-12 ${compatto ? 'lg:pb-10' : 'lg:pb-14'}`}>
         {briciole}
         <div className={`${inAlto ? '' : 'lg:mt-auto'} ${briciole ? (compatto || inAlto ? 'mt-6 lg:pt-6' : 'mt-8 lg:pt-12') : ''}`}>{corpo}</div>
       </div>

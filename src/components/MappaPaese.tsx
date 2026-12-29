@@ -430,7 +430,7 @@ export function MappaPaese({
                 <path d="M9 1 L16 24 L9 19 L2 24 Z" fill="var(--color-cream)" stroke="var(--color-ink)" strokeWidth="1.5" strokeLinejoin="round" />
                 <path d="M9 1 L9 19 L2 24 Z" fill="var(--color-ink)" />
               </svg>
-              <span className="mt-0.5 font-display text-[11px] font-bold leading-none">N</span>
+              <span className="mt-0.5 font-sans text-[11px] font-bold leading-none">N</span>
             </div>
             <div className="absolute right-2 top-2 flex gap-2">
               {zoomato && (

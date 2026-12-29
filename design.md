@@ -1,170 +1,321 @@
+---
+version: alpha
+name: Make It Yours World — Taccuino
+description: Diario di viaggio editoriale. Carta panna, inchiostro caldo, un solo rosso; titoli in un serif largo e morbido, testo in un sans pensato per leggere bene.
+colors:
+  primary: "#B3261E"
+  primary-dark: "#8E1D17"
+  ink: "#161412"
+  alpine: "#1E1B18"
+  alpine-dark: "#121110"
+  stone: "#3B3833"
+  cream: "#F4EEE3"
+  cream-dark: "#E9E0CF"
+  sabbia: "#E3D3B8"
+  white: "#FFFFFF"
+typography:
+  hero:
+    fontFamily: Young Serif
+    fontSize: clamp(2.5rem, 1.35rem + 4.4vw, 6rem)
+    fontWeight: 400
+    lineHeight: 1
+    letterSpacing: "-0.015em"
+  h1:
+    fontFamily: Young Serif
+    fontSize: clamp(2.4rem, 4.6vw, 4.5rem)
+    fontWeight: 400
+    lineHeight: 1.05
+    letterSpacing: "-0.01em"
+  h1-long:
+    fontFamily: Young Serif
+    fontSize: clamp(1.8rem, 2.9vw, 2.75rem)
+    fontWeight: 400
+    lineHeight: 1.05
+    letterSpacing: "-0.01em"
+  h2:
+    fontFamily: Young Serif
+    fontSize: clamp(1.75rem, 1.25rem + 1.5vw, 2.5rem)
+    fontWeight: 400
+    lineHeight: 1.08
+    letterSpacing: "-0.01em"
+  h3:
+    fontFamily: Young Serif
+    fontSize: 1.375rem
+    fontWeight: 400
+    lineHeight: 1.2
+    letterSpacing: 0em
+  stat:
+    fontFamily: Young Serif
+    fontSize: clamp(2.25rem, 1.8rem + 1.6vw, 3.25rem)
+    fontWeight: 400
+    lineHeight: 1
+    fontFeature: '"lnum", "tnum"'
+  body-lg:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 1.125rem
+    fontWeight: 400
+    lineHeight: 1.625
+  body-md:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 1rem
+    fontWeight: 400
+    lineHeight: 1.6
+  label:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 0.75rem
+    fontWeight: 600
+    lineHeight: 1rem
+    letterSpacing: 0.2em
+  nav:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 0.95rem
+    fontWeight: 500
+  brand:
+    fontFamily: American Typewriter
+    fontWeight: 700
+rounded:
+  none: 0px
+  dot: 9999px
+spacing:
+  xs: 4px
+  sm: 12px
+  md: 24px
+  lg: 32px
+  section-mobile: 56px
+  section-desktop: 80px
+  container: 72rem
+  container-wide: 84rem
+components:
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.cream}"
+    typography: "{typography.nav}"
+    rounded: "{rounded.none}"
+    height: 48px
+  button-primary-hover:
+    backgroundColor: "{colors.primary-dark}"
+    textColor: "{colors.cream}"
+  button-secondary:
+    backgroundColor: "{colors.cream}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.none}"
+    height: 48px
+  button-secondary-hover:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.cream}"
+  eyebrow:
+    textColor: "{colors.primary}"
+    typography: "{typography.label}"
+  page-header:
+    backgroundColor: "{colors.cream}"
+    textColor: "{colors.ink}"
+    typography: "{typography.h1}"
+  page-header-lead:
+    backgroundColor: "{colors.cream}"
+    textColor: "{colors.stone}"
+    typography: "{typography.body-lg}"
+  home-hero:
+    backgroundColor: "{colors.alpine-dark}"
+    textColor: "{colors.cream}"
+    typography: "{typography.hero}"
+  home-hero-second-line:
+    backgroundColor: "{colors.alpine-dark}"
+    textColor: "{colors.sabbia}"
+  card-feature:
+    backgroundColor: "{colors.white}"
+    textColor: "{colors.ink}"
+    typography: "{typography.h3}"
+    rounded: "{rounded.none}"
+  card-list:
+    backgroundColor: "{colors.white}"
+    textColor: "{colors.alpine}"
+    rounded: "{rounded.none}"
+  section-alt:
+    backgroundColor: "{colors.cream-dark}"
+    textColor: "{colors.ink}"
+  footer:
+    backgroundColor: "{colors.alpine}"
+    textColor: "{colors.cream}"
+---
+
 # Design — Make It Yours World
 
-Il sistema che il sito usa davvero (dicembre 2026). Le regole stanno in `src/app/globals.css`
-(token e utility) e in pochi componenti condivisi; questo file li descrive. Se un componente
-nuovo ha bisogno di qualcosa che qui non c'è, si aggiunge qui e in `globals.css`, non a mano
-nel componente.
+Il sistema che il sito usa davvero (fine dicembre 2026). Le regole stanno in `src/app/globals.css`
+(token e utility), in `src/app/caratteri.ts` (font) e in pochi componenti condivisi; questo file
+li descrive. Se un componente nuovo ha bisogno di qualcosa che qui non c'è, si aggiunge qui e in
+`globals.css`, non a mano nel componente.
 
-Stile «Ghat», editoriale e grafico: **angoli vivi ovunque** (niente pillole, niente schede
-arrotondate; tondi solo i pallini indicatori), **bordi neri**, **ombre rosse sfalsate e piene**
-(nessuna sfumatura), un solo accento rosso.
+## Overview
 
-## Colori
+Stile «Taccuino»: un diario di viaggio stampato, non un'app. **Angoli vivi ovunque** (niente
+pillole, niente schede arrotondate; tondi solo i pallini indicatori), **bordi neri**, **ombre
+rosse sfalsate e piene** (nessuna sfumatura), un solo accento rosso su carta panna. I titoli
+hanno la voce di un serif morbido e largo, il testo quella di un sans fatto per leggere bene
+anche al sole e sul telefono. Lo scheletro grafico (bordi, ombre, schede) è quello dello stile
+«Ghat» di ottobre 2026; cambiano i caratteri e l'apertura delle pagine.
 
-Token in `:root` di `globals.css`, esposti a Tailwind con `@theme inline` (`bg-cream`,
-`text-rosso`…). I nomi storici restano, i valori sono questi:
+## Colors
 
-| token | valore | uso |
-|---|---|---|
-| `cream` | `#F4EEE3` | fondo della pagina (panna) |
-| `cream-dark` | `#E9E0CF` | fasce alternate (spesso a `/30`–`/50`) |
-| `alpine` | `#1E1B18` | titoli, fondi scuri |
-| `alpine-dark` | `#121110` | fondo delle foto mentre arrivano |
-| `ink` | `#161412` | testo, bordi |
-| `stone` | `#3B3833` | testo secondario |
-| `rosso` / `rosso-dark` | `#B3261E` / `#8E1D17` | unico accento: occhielli, CTA, ombre, icone della riga meta |
+Token in `:root` di `globals.css` (OKLCH, qui l'equivalente esadecimale), esposti a Tailwind con
+`@theme inline` (`bg-cream`, `text-rosso`…). I nomi storici restano.
 
-`sabbia` (`#E3D3B8`): solo la seconda riga, in corsivo, del titolo dell'apertura della Home, sullo
-scuro.
+- **Rosso `#B3261E`** (`rosso`, *primary*): l'unico accento. Occhielli, CTA, ombre delle schede,
+  icone della riga meta, numeri. `rosso-dark` `#8E1D17` per il passaggio.
+- **Inchiostro `#161412`** (`ink`): testo e bordi. **`alpine` `#1E1B18`**: titoli e fondi scuri;
+  `alpine-dark` `#121110` dietro le foto mentre arrivano.
+- **Pietra `#3B3833`** (`stone`): testo secondario (≥ 9:1 sul panna).
+- **Panna `#F4EEE3`** (`cream`): fondo della pagina; `cream-dark` `#E9E0CF` per le fasce alternate
+  (spesso a `/30`–`/50`).
+- **Sabbia `#E3D3B8`**: solo la seconda riga del titolo dell'apertura della Home, sullo scuro.
 
-Colori di servizio, anche loro token (niente esadecimali nei componenti):
-`carta` (apertura con le filigrane), `pergamena` (mappa disegnata delle meraviglie), `mappa`,
-`mappa-riga`, `mappa-griglia` (mappe del mondo e del Paese), `mese-5` … `mese-2` con i loro
-`-bordo` (calendari dei mesi; la scala completa è `COLORE_MESE` in `src/lib/colori-mesi.ts`).
-Negli attributi SVG si passano come `style={{ stroke: 'var(--color-…)' }}`.
+Colori di servizio, anche loro token (niente esadecimali nei componenti): `carta`, `pergamena`,
+`mappa`, `mappa-riga`, `mappa-griglia`, `mese-5` … `mese-2` con i loro `-bordo` (scala completa in
+`src/lib/colori-mesi.ts`). Negli attributi SVG si passano come `style={{ stroke: 'var(--color-…)' }}`.
+Etichette sulle foto: colori scuri per area in `src/lib/colori-etichette.ts` (≥ 4,5:1 col testo
+crema). `colorePaese` colora la prima parte dei titoli dei viaggi: è l'unica seconda voce di
+colore ammessa, e solo lì.
 
-Etichette sulle foto: colori scuri per area in `src/lib/colori-etichette.ts` (contrasto ≥ 4,5:1
-col testo crema). `coloreArea` per Paesi e viaggi, `coloreTipo` solo per il tipo di una
-destinazione. `colorePaese` è il colore della prima parte dei titoli dei viaggi.
+## Typography
 
-## Caratteri
+Tre famiglie, non di più. Self-hosted in `src/app/fonts` con `next/font/local` (`caratteri.ts`),
+file di Google Fonts divisi in `latin` (accenti italiani e spagnoli, ñ, ¿ ¡, €, virgolette) e
+`latin-ext` (ł, ő, ș… dei nomi di luogo) con il loro `unicode-range`: il secondo si scarica solo
+se la pagina lo usa. Nella pila CSS il file `latin-ext` viene prima, poi `latin` con il fallback
+metrico (`--font-display`, `--font-sans` in `globals.css`).
 
-Self-hosted in `src/app/fonts` con `next/font/local`.
+- **Young Serif** (`font-display`): titoli, numeri grandi, nomi nei menu. **Ha solo il peso 400 e
+  nessun corsivo.** `html { font-synthesis: none }` impedisce al browser di inventare grassetti e
+  corsivi: un `font-bold` o un `italic` su un titolo non fa niente, e non va scritto.
+- **Atkinson Hyperlegible Next** (`font-sans`, variabile 200-800 con corsivo vero): testo,
+  interfaccia, etichette, dati, mappe. Pesi usati: 400 testo, 500 menu, 600 occhielli e link,
+  700 grassetti nel testo.
+- **Macchina da scrivere** (`font-typewriter`: American Typewriter su Apple, Courier Prime 700
+  altrove): solo il marchio «make it yours.world» e i dettagli «da diario».
 
-- **Bricolage Grotesque** (500-800) per i titoli: `font-display`, peso 750, interlinea 0.98,
-  tracking -0.03em, sempre in tondo (anche `italic` resta dritto).
-- **Schibsted Grotesk** (400-700) per il testo: `font-sans`.
-- **Courier Prime** (`font-typewriter`) solo per i dettagli «da diario».
-- **Serif editoriale** (`--font-serif-editoriale`: Iowan Old Style, Palatino, Georgia; caratteri di
-  sistema, nessun file da scaricare): **solo** nell'apertura della Home, per il titolo (`titolo-hero`,
-  seconda riga `titolo-hero-corsivo` in corsivo e sabbia) e per i numeri della striscia sotto
-  (`numero-editoriale`). È l'unica eccezione voluta ai titoli in Bricolage.
+Scala dei titoli (rapporto ≥ 1,25 tra un gradino e l'altro, gerarchia fatta da corpo e
+interlinea, mai dal grassetto):
 
-Due misure di titolo in tutto il sito:
+| uso | classe | corpo | interlinea | tracking |
+|---|---|---|---|---|
+| apertura della Home | `titolo-hero` | 40 → 96 px | 1 | -0,015em |
+| H1 delle pagine interne | `PageHeader` (`scalaTitolo`) | 38 → 72 px (corto), 32 → 54 px (medio), 29 → 44 px (lungo) | 1,05 | -0,01em |
+| H2 di sezione | `titolo-sezione` (via `SectionHeading`) | 28 → 40 px | 1,08 | -0,01em |
+| titolo di scheda o riquadro | `titolo-scheda` | 20 → 22 px | 1,2 | 0 |
+| numeri della striscia | `numero-editoriale` | 36 → 52 px | 1 | -0,01em, cifre tabellari |
 
-- `titolo-sezione`: H2 di sezione, 28 → 40 px, peso 750. Si usa attraverso `SectionHeading`
-  (`src/components/ui/SectionHeading.tsx`), con `eyebrow` facoltativo, `description` e `laterale`
-  (testo o link a destra del titolo).
-- `titolo-scheda`: titolo di ogni scheda o riquadro, 20 → 22 px, peso 650. **Sempre questo**,
-  mai `font-display text-xl` scritto a mano.
+Young Serif è largo: niente tracking più stretto di -0,015em, nemmeno nei titoli enormi.
+Testo: 16-18 px, interlinea 1,6, righe entro 65-75 caratteri (`max-w-[52ch]` per le introduzioni).
+`occhiello`: 12 px, 600, maiuscolo, tracking 0,2em, rosso.
 
-`occhiello`: la riga rossa in maiuscoletto (12 px, semibold, tracking 0.2em) sopra un titolo o
-dentro una scheda.
+Le anteprime social (`src/lib/og.tsx`) usano gli stessi caratteri in TTF statico
+(`src/lib/og-fonts`: Young Serif 400, Atkinson Hyperlegible Next 600, Courier Prime 700). La
+pagina di stampa delle guide (`guide/[slug]/stampa/stile.ts`) legge le variabili di `caratteri.ts`.
 
-## Spaziatura e impaginazione
+## Layout
 
 - `Container` (`src/components/ui/Container.tsx`): `max-w-6xl px-6 sm:px-8` (`largo` = 84rem).
   Mai riscritto a mano.
 - `sezione`: spaziatura verticale delle sezioni (56 → 80 px). Niente `py-16` sparsi.
-- Griglie di schede: `gap-5`, 1 → 2 (sm) → 3 (lg) colonne. Gli `li` sono `flex`, le schede
-  `h-full`, così in una riga hanno tutte la stessa altezza.
+- Griglie di schede: `gap-5`, 1 → 2 (sm) → 3 (lg) colonne; `li` `flex`, schede `h-full`.
 
-## Bottoni
+### Apertura delle pagine: uno schema solo
 
-- `btn btn-primario`: rosso pieno, 48 px d'altezza, una sola azione principale per vista.
-- `btn btn-secondario`: bordo nero 2 px, fondo dal contesto (`bg-white` o `bg-cream`),
-  al passaggio si riempie di nero.
-- `btn-icona`: quadrato 44 px con la sola icona (frecce dei binari, salva, chiudi, torna su, zoom
-  della mappa); si spegne da solo quando è `disabled`.
-- `chip`: filtri e salti rapidi, filo leggero, 44 px.
-- Link testuali: rossi, semibold, freccia `ArrowRight` 15.
+Tutte le pagine interne (viaggi, Paesi, destinazioni, esperienze, aree, Amazzonia, consigli,
+archivi, ricerca, Red Bull, 404) aprono con `PageHeader` (`src/components/ui/PageHeader.tsx`), in
+chiaro, sempre nello stesso ordine e con le stesse distanze:
 
-Pressione di tutti i bottoni: 1 px verso il basso, niente altro.
+1. briciole (12 px, pietra; la prima è `HOME[lingua]` di `src/lib/i18n/briciole.ts`);
+2. `occhiello` rosso (+ `badge` facoltativo) → 12 px →
+3. H1 in Young Serif, corpo secondo la lunghezza (`titleNote`: seconda riga in sans dentro l'H1) → 24 px →
+4. introduzione `lead` (18 px, pietra, 52ch) → 32 px →
+5. `riquadro` facoltativo («In breve» dei viaggi), `meta` sopra un filo, `actions`.
 
-## Schede
+Con una foto o un video (`media`) la testata si divide 7/5: testo a sinistra, che parte dal
+margine del `Container` come il contenuto sotto, foto a destra senza velo e senza testo sopra; sotto
+`lg` la foto apre la pagina. Senza media è una testata tipografica a colonna unica. Varianti:
+`compatto` (alta quanto il testo), `inAlto` (testo sotto le briciole invece che in basso: articoli
+dei Consigli), `timbro` (sull'angolo della foto dei viaggi). Chiusa sempre da `border-b-2`.
+**Non esiste più la testata con il testo sulla foto** (`pieno`/`grande`, tolte a dicembre 2026).
 
-Tre famiglie, tutte in `globals.css`:
+L'unica apertura «cinema» è la Home: `CinematicHero`, video «Runaway» a tutta larghezza (90 % della
+finestra su schermi orizzontali; sul telefono 16:9 sotto la testata), `titolo-hero` su due righe
+(la seconda in sabbia, dritta), una riga di testo, `HeroFinder`, pausa in basso a destra. Il poster
+è l'LCP; con «riduci movimento» resta fermo. Sotto, `ScopertaHome` con i numeri letti dai dati.
 
-- **`scheda` + `scheda-link`** («feature»): bordo nero 2 px e ombra rossa 6 px; al passaggio
-  l'ombra si allunga a 9 px e la scheda sale di 2 px (solo se il movimento è consentito), alla
-  pressione torna giù. Per ciò che è messo in evidenza: viaggi top della Home, aree, inviti
-  all'azione, il primo risultato del quiz.
-- **`scheda-lista`**: filo leggero su bianco, al passaggio diventa nero. Per tutti gli elenchi e
-  le griglie (archivio viaggi, Paesi, destinazioni, esperienze, meraviglie, consigli, liste
-  dell'attrezzatura, salvati).
-- **`scheda-riquadro`**: bordo nero 2 px senza ombra e senza stato di passaggio. Solo per blocchi
-  di contenuto **non cliccabili** (contatti consigliati, agenzie, proposte di collaborazione).
+### Navigazione
 
-Anatomia comune di una scheda con foto:
+`Header` → `Testata` (sticky; scorrendo in giù si nasconde, risalendo torna, solo `transform`; nella
+Home trasparente sopra il video finché la pagina è in cima). Menu (`NavPrincipale`), stesse voci e
+stesso ordine su desktop e telefono:
 
-1. **Foto** in un contenitore `scheda-foto` con proporzione fissa: `aspect-[4/3]` per le schede
-   di elenco, `aspect-[16/10]` per i Paesi. Unica eccezione voluta: la variante `top` di
-   `TripCard` (fila della Home) con altezze che cambiano un poco da scheda a scheda.
-2. **Velo** `velo-foto` (uno solo, dal basso) e **etichetta** `EtichettaFoto`
-   (`src/components/ui/EtichettaFoto.tsx`): Paese nel colore della sua area; per le destinazioni
-   il tipo nel colore del tipo.
-3. **Corpo** `p-5 sm:p-6`, `gap-3`: `titolo-scheda`, descrizione `line-clamp-3`, riga meta con
-   icone rosse 14 px (`Clock` durata, `CalendarDays` periodo, `MapPin` luogo) sopra un filo.
-4. **CTA** `CtaScheda` (`src/components/ui/CtaScheda.tsx`): testo rosso semibold e `ArrowRight` 15
-   che scivola di 2 px. Le parole sono in `CTA` nello stesso file, uguali in tutte le schede:
-   «Leggi l'itinerario» (viaggi), «Scopri» (destinazioni, esperienze), «Esplora il Paese»,
-   «Leggi la guida» (meraviglie, consigli), «Apri la lista».
+**Viaggi · Destinazioni ▾ · Quando andare · Guide PDF · Dove vado? · Chi sono**
 
-Senza foto, il riquadro tiene la stessa proporzione con un fondo scuro e un'icona decorativa
-(`aria-hidden`): le schede in griglia restano allineate.
+- Destinazioni apre il pannello aree → Paesi; in fondo «Tutto su …», «Le sette meraviglie»,
+  «Destinazioni».
+- Quando andare porta alla sezione del tema in `/consigli#tema-quando`; Guide PDF a `/guide-pdf`
+  (`/pdf-guides`, `/es/guias-pdf`); Dove vado? al quiz.
+- Sul telefono: Viaggi e Destinazioni come due bottoni grandi, poi le altre quattro voci, poi aree
+  e meraviglie a fisarmonica, Consigli, «Cerca nel sito», lingua.
+- Lingua: bandierina (`Bandiera.tsx`, SVG 3:2) con menu delle altre due (`SelettoreLingua.tsx`).
 
-Componenti:
+## Elevation & Depth
 
-- `TripCard` (client): l'unica scheda di un viaggio, varianti `elenco`, `confronto` (archivio,
-  «Questo mese») e `top` (Home, con tappe e link al Paese); `evidenza` per la scheda «feature»;
-  `testo` per sostituire la descrizione (quiz). I dati li prepara `riduciPerScheda`
-  (`src/lib/viaggio-scheda.ts`) sul server, Paese e area compresi.
-- `PaeseCard`, `DestinationCard`, `MeravigliaCard`, `ExperienceCard`.
-- `BinarioCard`: l'unica fila che scorre in orizzontale (frecce `btn-icona`, barra di avanzamento,
-  scroll-snap).
-- `sizes` delle foto: lo passa il contenitore, dai valori di `SIZES` in `src/lib/schede.ts`
-  (`binario`, `griglia3`, `griglia2`, `singola`).
+Nessuna ombra sfumata. Profondità solo con **ombre rosse piene sfalsate** (6 px, 9 px al passaggio)
+sulle schede «feature» e ombre nere piene (6 px) sui pannelli del menu. Niente vetro, niente
+`backdrop-blur`, niente gradienti decorativi; il velo scuro si usa solo dove c'è testo su foto
+(schede con etichetta, apertura della Home).
 
-## Passaggio, focus, movimento
+## Shapes
 
-- **Hover sulle foto**: solo `scheda-foto`, zoom del 3 % in 500 ms, mai con «riduci movimento».
-  Niente `hover:scale-105` né `active:scale-…` scritti a mano: la pressione delle schede la dà
-  `scheda-link`.
-- **Focus**: uno solo, il filo rosso globale `:focus-visible` (2 px, staccato 2 px; crema sui
-  fondi scuri). Le schede non hanno anelli propri; `scheda-lista` e `scheda-link` reagiscono anche
-  al focus di un link interno (`:has(a:focus-visible)`). Fanno eccezione i campi dei moduli, che
-  tengono un anello perché il filo resterebbe sotto il bordo nero.
-- Durate: micro 120 ms, short 220 ms, long 420 ms; easing `--ease-out` `cubic-bezier(0.16, 1, 0.3, 1)`.
-- Comparsa allo scorrimento solo in CSS (`Reveal`, `RevealItem`, `.rivela`): il contenuto è
-  visibile anche senza JavaScript.
+Angoli vivi (`rounded-none`) su tutto: bottoni, schede, campi, pannelli, bandiere. Tondi solo i
+pallini indicatori e l'avatar della firma. Bordi: 2 px neri per ciò che conta, 1 px `ink/15` per i
+fili di separazione.
 
-## Briciole
+## Components
 
-La prima briciola è `HOME[lingua]` (`src/lib/i18n/briciole.ts`: Home / Home / Inicio), sia
-nell'intestazione sia nel JSON-LD `BreadcrumbList`.
-
-## Pagine
-
-- Apertura delle pagine interne: `PageHeader` (`src/components/ui/PageHeader.tsx`). La Home apre
-  con `CinematicHero`: il video «Runaway» a tutta larghezza (90 % della finestra su schermi
-  orizzontali; sul telefono 16:9 sotto la testata), titolo serif, una riga di testo, una sola
-  ricerca (`HeroFinder`) e due link sobri (archivio e quiz); pausa discreta in basso a destra. Il
-  poster è l'LCP; con «riduci movimento» resta fermo il poster. Subito sotto, `ScopertaHome`: la
-  striscia con i numeri dell'archivio (letti dai dati: itinerari, Paesi raccontati, giornate, guide
-  PDF; mai «Paesi visitati») e «Da dove cominciare» con durata, mese e interessi.
-- **Testata** (`Testata.tsx`): sticky; scorrendo in giù si nasconde, risalendo torna compatta, solo
-  con `transform` (niente CLS). Nella Home è fissa e trasparente sopra il video finché la pagina è
-  in cima (`.testata-home[data-trasparente]` inverte i colori della sola barra).
-- **Lingua**: la bandierina della lingua corrente (`Bandiera.tsx`, SVG 3:2 ad angoli vivi) apre un
-  piccolo menu con le altre due (`SelettoreLingua.tsx`, `role="menu"`, frecce, Esc).
-- L'apertura con le filigrane (`IntroFiligrane`) compare solo se la visita comincia dalla Home, per
-  circa un secondo.
+- **Bottoni**: `btn btn-primario` (rosso pieno, 48 px, una sola azione principale per vista),
+  `btn btn-secondario` (bordo nero 2 px, si riempie di nero), `btn-icona` (44 px), `chip` (filtri,
+  44 px). Link testuali rossi, 600, `ArrowRight` 15. Pressione: 1 px in giù, niente altro.
+- **Schede**: `scheda` + `scheda-link` («feature»: bordo nero 2 px, ombra rossa 6 → 9 px, sale di
+  2 px); `scheda-lista` (filo leggero su bianco, diventa nero al passaggio: tutti gli elenchi);
+  `scheda-riquadro` (bordo nero, nessuno stato: blocchi non cliccabili).
+- **Anatomia di una scheda con foto**: `scheda-foto` con proporzione fissa (`4/3` elenchi, `16/10`
+  Paesi) → `velo-foto` + `EtichettaFoto` → corpo `p-5 sm:p-6 gap-3` con `titolo-scheda`,
+  descrizione `line-clamp-3`, riga meta con icone rosse 14 px → `CtaScheda` (parole in `CTA`).
+- Componenti: `TripCard` (`elenco`, `confronto`, `top`; `evidenza`), `PaeseCard`,
+  `DestinationCard`, `MeravigliaCard`, `ExperienceCard`, `BinarioCard`. `sizes` da `SIZES` in
+  `src/lib/schede.ts`.
 - **Ben**, la mascotte: `src/components/ben/` e `docs/BEN.md`.
+
+### Movimento e focus
+
+- Durate: micro 120 ms, short 220 ms, long 420 ms; easing `--ease-out` `cubic-bezier(0.16, 1, 0.3, 1)`.
+  Si animano solo `transform` e `opacity`, mai proprietà di layout.
+- Foto: solo `scheda-foto` zooma al passaggio (500 ms), mai con «riduci movimento».
+- Comparsa allo scorrimento solo in CSS (`Reveal`, `RevealItem`, `.rivela`): contenuto visibile
+  anche senza JavaScript, fermo con «riduci movimento». Niente rimbalzi né elastici.
+- Focus: uno solo, il filo rosso globale `:focus-visible` (2 px, staccato 2 px; crema sullo scuro).
+
+## Do's and Don'ts
+
+- **Do** usare `titolo-sezione` / `titolo-scheda` / `PageHeader` per ogni titolo; **don't**
+  scrivere `font-display text-xl font-bold` a mano.
+- **Do** lasciare i titoli a peso 400 e in tondo; **don't** mettere `font-bold`, `font-extrabold`,
+  `italic` o tracking stretto (`tracking-[-0.03em]`) su `font-display`.
+- **Do** aprire ogni pagina interna con `PageHeader`; **don't** rifare una testata con il testo
+  sopra la foto (resta solo la Home).
+- **Do** tenere tre famiglie (Young Serif, Atkinson, macchina da scrivere); **don't** aggiungerne
+  una quarta, nemmeno di sistema.
+- **Do** passare ogni colore da un token; **don't** esadecimali nei componenti (le bandiere sì).
+- **Do** angoli vivi e ombre piene; **don't** pillole, `rounded-xl`, vetro, gradienti nel testo,
+  bordi colorati su un solo lato delle schede.
+- **Do** un solo bottone rosso pieno per vista; **don't** due CTA primarie affiancate.
 
 ---
 
 ### Storico
 
-Il sistema nasce da `hallmark redesign` (Fraunces + Inter, blu alpino, bottoni a pillola) e passa
-allo stile «Ghat» nell'ottobre 2026. La versione precedente di questo file, con le scelte di
-allora (macrostrutture, nav N6, footer Ft1), è nella storia git.
+`hallmark redesign` (Fraunces + Inter, blu alpino, pillole) → stile «Ghat» (ottobre 2026,
+Bricolage Grotesque + Schibsted Grotesk, serif di sistema nell'apertura) → «Taccuino» (dicembre
+2026: Young Serif + Atkinson Hyperlegible Next, un solo schema di testata, menu con Quando andare,
+Guide PDF e quiz). Le versioni precedenti di questo file sono nella storia git.

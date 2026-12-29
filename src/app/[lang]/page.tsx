@@ -190,7 +190,7 @@ export default async function HomePage() {
           <Reveal>
             <div className="flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between">
               <div>
-                <p className="max-w-xl font-display text-3xl font-extrabold leading-[1.02] tracking-[-0.03em] text-balance text-cream sm:text-5xl">
+                <p className="max-w-xl font-display text-3xl leading-[1.02] text-balance text-cream sm:text-5xl">
                   {t.prossimo}
                 </p>
                 <p className="mt-3 max-w-md text-sm leading-relaxed text-cream/75">{t.archivio(viaggi.length)}</p>

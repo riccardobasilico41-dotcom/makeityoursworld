@@ -62,7 +62,6 @@ export default async function AmazzoniaPage() {
         ]}
       />
       <PageHeader
-        pieno
         crumbs={[{ label: HOME[lingua], href: '/' }, { label: t.titolo.split(':')[0] }]}
         eyebrow={t.eyebrow}
         title={t.titolo}

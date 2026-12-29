@@ -51,7 +51,7 @@ export async function CinematicHero({ subtext, nViaggi }: { subtext: string; nVi
       <div className="relative z-20 px-5 pt-6 pb-10 sm:px-8 sm:pt-8 landscape:md:mt-auto landscape:md:px-12 landscape:md:pt-0 landscape:md:pb-14 landscape:md:pr-28 landscape:xl:px-16 landscape:xl:pb-16">
         <h1 className="titolo-hero max-w-[16ch] text-cream">
           <span className="block">{prima}</span>
-          <span className="titolo-hero-corsivo block">{seconda}</span>
+          <span className="titolo-hero-seconda block">{seconda}</span>
         </h1>
         <p className="mt-5 max-w-[44ch] text-base leading-relaxed text-cream sm:text-lg">{subtext}</p>
         <div className="mt-7 sm:mt-8">

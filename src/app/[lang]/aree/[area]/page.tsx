@@ -142,7 +142,6 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
         ]}
       />
       <PageHeader
-        pieno
         crumbs={[{ label: t.home, href: '/' }, { label: t.destinazioni, href: '/destinazioni' }, { label: nome }]}
         eyebrow={t.eyebrow(d.nPaesi, d.nDest)}
         title={nome}

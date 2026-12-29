@@ -22,24 +22,32 @@ export type Menu = {
   viaggi: VoceMenu
   /** «Destinazioni»: link a /destinazioni e, a tendina, le aree con i loro Paesi */
   destinazioni: VoceMenu & { aree: GruppoMenu[] }
+  /** Articoli «Quando andare» dei Consigli (sezione del tema nell'indice). */
+  quando: VoceMenu
+  /** Archivio delle guide PDF. */
+  guide: VoceMenu
+  /** Quiz «Dove vado?». */
+  quiz: VoceMenu
+  chiSono: VoceMenu
+  /** Fuori dalla riga principale: nel pannello Destinazioni e nel menu del telefono. */
   meraviglie: GruppoMenu
   consigli: VoceMenu
-  chiSono: VoceMenu
 }
 
 const FOCUS = 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rosso'
 const VOCE = `inline-flex min-h-11 items-center whitespace-nowrap text-[0.95rem] font-medium text-ink transition-colors duration-150 hover:text-rosso ${FOCUS}`
 
 /**
- * Menu principale. Da xl (1280 px) in su, in riga: Viaggi · Destinazioni ▾ ·
- * Meraviglie ▾ · Chi sono. «Destinazioni» apre un pannello a due colonne: a
- * sinistra le aree, a destra i Paesi dell'area scelta (passaggio del mouse o
- * focus). Sotto xl: pulsante «Menu» con Viaggi e Destinazioni in cima, poi le
- * aree a fisarmonica, Meraviglie, Chi sono e la ricerca. Esc chiude tutto.
+ * Menu principale. Da xl (1280 px) in su, in riga: Viaggi · Destinazioni ▾ · Quando andare ·
+ * Guide PDF · Dove vado? · Chi sono. «Destinazioni» apre un pannello a due colonne: a
+ * sinistra le aree, a destra i Paesi dell'area scelta (passaggio del mouse o focus); in fondo
+ * le sette meraviglie e tutte le destinazioni. Sotto xl: pulsante «Menu» con le stesse voci
+ * nello stesso ordine, poi le aree e le meraviglie a fisarmonica, i Consigli e la ricerca.
+ * Esc chiude tutto.
  */
 export function NavPrincipale({ menu }: { menu: Menu }) {
   const t = T[useLingua()]
-  const [aperto, setAperto] = useState<'destinazioni' | 'meraviglie' | null>(null)
+  const [aperto, setAperto] = useState<'destinazioni' | null>(null)
   const [areaAttiva, setAreaAttiva] = useState(0)
   const [mobile, setMobile] = useState(false)
   const pathname = usePathname()
@@ -83,7 +91,7 @@ export function NavPrincipale({ menu }: { menu: Menu }) {
   const area = destinazioni.aree[areaAttiva] ?? destinazioni.aree[0]
 
   /** Voce con link + freccia che apre il pannello (funzione di render, non componente: niente rimontaggi). */
-  function tendina(chiave: 'destinazioni' | 'meraviglie', voce: VoceMenu, pannello: string, children: ReactNode) {
+  function tendina(chiave: 'destinazioni', voce: VoceMenu, pannello: string, children: ReactNode) {
     const isOpen = aperto === chiave
     return (
       <li
@@ -136,7 +144,7 @@ export function NavPrincipale({ menu }: { menu: Menu }) {
           </li>
 
           {tendina('destinazioni', destinazioni, 'menu-destinazioni', (
-            <div className="grid w-[46rem] grid-cols-[13rem_1fr] border-2 border-ink bg-cream shadow-[6px_6px_0_0_var(--color-ink)]">
+            <div className="grid w-[50rem] grid-cols-[16rem_1fr] border-2 border-ink bg-cream shadow-[6px_6px_0_0_var(--color-ink)]">
               <ul className="border-r-2 border-ink py-3">
                 {destinazioni.aree.map((a, i) => (
                   <li key={a.nome}>
@@ -170,42 +178,27 @@ export function NavPrincipale({ menu }: { menu: Menu }) {
                     <Link href={area.tutti.href} className={`inline-flex min-h-11 items-center text-sm font-semibold text-rosso hover:underline ${FOCUS}`}>
                       {area.tutti.nome} →
                     </Link>
-                    <Link href={destinazioni.href} className={`inline-flex min-h-11 items-center text-sm font-semibold text-ink hover:text-rosso hover:underline ${FOCUS}`}>
-                      {destinazioni.nome} →
-                    </Link>
+                    <span className="flex flex-wrap gap-x-6">
+                      <Link href={meraviglie.tutti.href} className={`inline-flex min-h-11 items-center text-sm font-semibold text-ink hover:text-rosso hover:underline ${FOCUS}`}>
+                        {meraviglie.tutti.nome} →
+                      </Link>
+                      <Link href={destinazioni.href} className={`inline-flex min-h-11 items-center text-sm font-semibold text-ink hover:text-rosso hover:underline ${FOCUS}`}>
+                        {destinazioni.nome} →
+                      </Link>
+                    </span>
                   </div>
                 </div>
               )}
             </div>
           ))}
 
-          {tendina('meraviglie', { nome: meraviglie.nome, href: meraviglie.href ?? meraviglie.tutti.href }, 'menu-meraviglie', (
-            <div className="w-max border-2 border-ink bg-cream p-5 shadow-[6px_6px_0_0_var(--color-ink)]">
-              <ul>
-                {meraviglie.voci.map((v) => (
-                  <li key={v.href}>
-                    <Link href={v.href} className={`block py-1 text-[0.95rem] text-ink hover:text-rosso hover:underline hover:decoration-rosso hover:underline-offset-4 ${FOCUS}`}>
-                      {v.nome}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-              <Link href={meraviglie.tutti.href} className={`mt-4 block border-t border-ink/15 pt-3 text-sm font-semibold text-rosso hover:underline ${FOCUS}`}>
-                {meraviglie.tutti.nome} →
+          {[menu.quando, menu.guide, menu.quiz, menu.chiSono].map((v) => (
+            <li key={v.href}>
+              <Link href={v.href} className={VOCE}>
+                {v.nome}
               </Link>
-            </div>
+            </li>
           ))}
-
-          <li>
-            <Link href={menu.consigli.href} className={VOCE}>
-              {menu.consigli.nome}
-            </Link>
-          </li>
-          <li>
-            <Link href={menu.chiSono.href} className={VOCE}>
-              {menu.chiSono.nome}
-            </Link>
-          </li>
         </ul>
       </nav>
 
@@ -235,8 +228,19 @@ export function NavPrincipale({ menu }: { menu: Menu }) {
               <li key={v.href}>
                 <Link
                   href={v.href}
-                  className={`flex min-h-12 items-center justify-between border-2 border-ink px-4 font-display text-xl text-ink transition-colors duration-150 hover:bg-ink hover:text-cream ${FOCUS}`}
+                  className={`flex min-h-12 items-center justify-between gap-2 border-2 border-ink px-3 font-display text-lg text-ink transition-colors duration-150 hover:bg-ink hover:text-cream min-[420px]:px-4 min-[420px]:text-xl ${FOCUS}`}
                 >
+                  {v.nome}
+                  {/* sotto i 420 px «Destinazioni» riempie il bottone: la freccia resta solo dove c'è posto */}
+                  <span aria-hidden="true" className="hidden min-[420px]:inline">→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <ul className="mb-6 border-t border-ink/15">
+            {[menu.quando, menu.guide, menu.quiz, menu.chiSono].map((v) => (
+              <li key={v.href} className="border-b border-ink/15">
+                <Link href={v.href} className={`flex min-h-12 items-center justify-between font-display text-xl text-ink hover:text-rosso ${FOCUS}`}>
                   {v.nome}
                   <span aria-hidden="true">→</span>
                 </Link>
@@ -272,11 +276,6 @@ export function NavPrincipale({ menu }: { menu: Menu }) {
             <li className="border-b border-ink/15">
               <Link href={menu.consigli.href} className={`flex min-h-12 items-center font-display text-xl text-ink hover:text-rosso ${FOCUS}`}>
                 {menu.consigli.nome}
-              </Link>
-            </li>
-            <li className="border-b border-ink/15">
-              <Link href={menu.chiSono.href} className={`flex min-h-12 items-center font-display text-xl text-ink hover:text-rosso ${FOCUS}`}>
-                {menu.chiSono.nome}
               </Link>
             </li>
           </ul>

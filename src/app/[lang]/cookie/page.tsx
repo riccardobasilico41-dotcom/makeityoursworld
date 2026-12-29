@@ -135,7 +135,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const PROSA =
-  'prose prose-neutral max-w-3xl prose-headings:font-display prose-headings:font-medium prose-headings:text-alpine prose-p:text-stone prose-li:text-stone prose-strong:text-ink prose-strong:font-semibold prose-a:text-rosso prose-a:no-underline hover:prose-a:underline prose-th:text-ink prose-td:text-stone'
+  'prose prose-neutral max-w-3xl prose-headings:font-display prose-headings:font-normal prose-headings:text-alpine prose-p:text-stone prose-li:text-stone prose-strong:text-ink prose-strong:font-semibold prose-a:text-rosso prose-a:no-underline hover:prose-a:underline prose-th:text-ink prose-td:text-stone'
 
 const GARANTE = 'https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9677876'
 

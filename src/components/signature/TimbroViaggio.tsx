@@ -45,7 +45,7 @@ export function TimbroViaggio({
           {T[lingua].partenza} · {partenza}
         </p>
       )}
-      <p className="font-display text-lg font-extrabold uppercase leading-tight tracking-wide">{paese}</p>
+      <p className="font-display text-lg uppercase leading-tight tracking-wide">{paese}</p>
       {typeof lat === 'number' && typeof lng === 'number' && (
         <p className="font-mono text-[10px] tabular-nums tracking-wide">
           {gradi(lat, 'N', 'S')} {gradi(lng, 'E', 'W')}

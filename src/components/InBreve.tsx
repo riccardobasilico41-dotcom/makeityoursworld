@@ -129,7 +129,7 @@ function NumeriChiave({ dati, lingua }: { dati: DatiInBreve; lingua: Lingua }) {
     >
       {voci.map((v, i) => (
         <div key={v.label} className={`flex min-w-0 flex-col justify-end py-3 ${i > 0 ? 'border-l border-ink/15 pl-3' : ''} ${voci.length === 4 && i === 3 ? 'max-sm:col-span-3 max-sm:border-l-0 max-sm:border-t max-sm:pl-0' : ''}`}>
-          <dd className={`font-display font-extrabold leading-none tracking-tight text-rosso tabular-nums ${v.piccolo ? 'text-lg leading-tight [overflow-wrap:anywhere] lg:text-2xl' : 'whitespace-nowrap text-4xl sm:text-5xl'}`}>{v.valore}</dd>
+          <dd className={`font-display leading-none text-rosso tabular-nums ${v.piccolo ? 'text-lg leading-tight [overflow-wrap:anywhere] lg:text-2xl' : 'whitespace-nowrap text-4xl sm:text-5xl'}`}>{v.valore}</dd>
           <dt className="order-first mb-1.5 text-[11px] font-semibold uppercase leading-tight tracking-wider text-stone/85">{v.label}</dt>
         </div>
       ))}

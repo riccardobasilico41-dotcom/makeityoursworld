@@ -301,7 +301,6 @@ export default async function DestinazionePage({
             </p>
           ) : undefined
         }
-        pieno
         actions={
           <SalvaBottone
             elemento={{ tipo: 'destinazione', id: `${paeseSlug}/${destinazione.slug}`, titolo: destinazione.nome, href: `/destinazioni/${paeseSlug}/${destinazione.slug}`, immagine: destinazione.immagine, sottotitolo: paese.nome }}

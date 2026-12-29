@@ -28,20 +28,21 @@ const ROSSO = '#B3261E'
 
 /*
  * Font del sito in versione statica TTF (Satori non legge woff2 né i font
- * variabili): istanze ricavate con fontTools dai woff2 di src/app/fonts.
- * Bricolage 800 per il titolo, Schibsted 600 per etichetta e firma, Courier
- * Prime 700 per il marchio a macchina da scrivere come nell'header.
+ * variabili): istanze statiche scaricate da Google Fonts.
+ * Young Serif 400 (l'unico peso che ha) per il titolo, Atkinson Hyperlegible
+ * Next 600 per etichetta e firma, Courier Prime 700 per il marchio a macchina
+ * da scrivere come nell'header.
  */
 const FONT_DIR = path.join(process.cwd(), 'src/lib/og-fonts')
-let fontCache: Promise<{ name: string; data: Buffer; weight: 600 | 700 | 800; style: 'normal' }[]> | null = null
+let fontCache: Promise<{ name: string; data: Buffer; weight: 400 | 600 | 700; style: 'normal' }[]> | null = null
 function caricaFont() {
   fontCache ??= Promise.all([
-    readFile(path.join(FONT_DIR, 'BricolageGrotesque-ExtraBold.ttf')),
-    readFile(path.join(FONT_DIR, 'SchibstedGrotesk-SemiBold.ttf')),
+    readFile(path.join(FONT_DIR, 'YoungSerif-Regular.ttf')),
+    readFile(path.join(FONT_DIR, 'AtkinsonHyperlegibleNext-SemiBold.ttf')),
     readFile(path.join(FONT_DIR, 'CourierPrime-Bold.ttf')),
-  ]).then(([bricolage, schibsted, courier]) => [
-    { name: 'Bricolage', data: bricolage, weight: 800, style: 'normal' },
-    { name: 'Schibsted', data: schibsted, weight: 600, style: 'normal' },
+  ]).then(([young, atkinson, courier]) => [
+    { name: 'Young Serif', data: young, weight: 400, style: 'normal' },
+    { name: 'Atkinson', data: atkinson, weight: 600, style: 'normal' },
     { name: 'Courier', data: courier, weight: 700, style: 'normal' },
   ])
   return fontCache
@@ -94,8 +95,8 @@ const avatar = () => (avatarCache ??= fotoDataUrl('/images/chi-sono/rick-avatar.
 
 function corpoTitolo(titolo: string, conFoto: boolean) {
   const n = titolo.length
-  if (!conFoto) return n > 70 ? 70 : n > 45 ? 82 : 96
-  return n > 70 ? 54 : n > 45 ? 62 : 72
+  if (!conFoto) return n > 70 ? 64 : n > 45 ? 76 : 88
+  return n > 70 ? 50 : n > 45 ? 58 : 66
 }
 
 /**
@@ -134,7 +135,7 @@ export async function ogImage({
           display: 'flex',
           position: 'relative',
           backgroundColor: conFoto ? INCHIOSTRO : PANNA,
-          fontFamily: 'Schibsted',
+          fontFamily: 'Atkinson',
         }}
       >
         {foto && (
@@ -214,10 +215,11 @@ export async function ogImage({
                 style={{
                   display: 'block',
                   marginTop: 22,
-                  fontFamily: 'Bricolage',
+                  fontFamily: 'Young Serif',
+                  fontWeight: 400,
                   fontSize: size,
-                  lineHeight: 1.04,
-                  letterSpacing: -1.5,
+                  lineHeight: 1.08,
+                  letterSpacing: -0.5,
                   color: testo,
                   lineClamp: 3,
                 }}

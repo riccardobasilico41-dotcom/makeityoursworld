@@ -61,7 +61,7 @@ export function FieldDossier({
         {eyebrow && (
           <p className={`font-mono text-[0.65rem] uppercase tracking-[0.2em] ${mutedClasses}`}>{eyebrow}</p>
         )}
-        <p className={`mt-3 font-display font-medium leading-[1.05] text-balance ${titleSize}`}>{titolo}</p>
+        <p className={`mt-3 font-display leading-[1.05] text-balance ${titleSize}`}>{titolo}</p>
       </div>
 
       <div className={`relative z-10 mt-6 flex items-end justify-between gap-3 font-mono text-[0.65rem] tabular-nums ${mutedClasses}`}>

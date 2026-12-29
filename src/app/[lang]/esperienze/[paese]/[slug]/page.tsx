@@ -225,7 +225,6 @@ export default async function EsperienzaPage({
             </p>
           ) : undefined
         }
-        pieno
         actions={
           <SalvaBottone
             elemento={{ tipo: 'esperienza', id: `${paeseSlug}/${esperienza.slug}`, titolo: esperienza.nome, href: `/esperienze/${paeseSlug}/${esperienza.slug}`, immagine: esperienza.immagine, sottotitolo: paese.nome }}

@@ -74,8 +74,8 @@ export function PaginaNonTrovata({ lingua }: { lingua: Lingua }) {
       <PageHeader
         eyebrow={
           // «ERRORE 404» / «ERROR 404» enorme, da cartello stradale: è la prima cosa che si legge
-          <span className="block font-display text-[clamp(4.5rem,16vw,11rem)] leading-[0.85] tracking-tight normal-case text-cream [text-shadow:0_4px_32px_rgb(0_0_0/0.45)]">
-            {t.cartello} <span className="text-[oklch(70%_0.16_32)]">404</span>
+          <span className="block font-display text-[clamp(4rem,14vw,9.5rem)] leading-[0.9] tracking-normal normal-case text-ink">
+            {t.cartello} <span className="text-rosso">404</span>
           </span>
         }
         title={t.titolo}
@@ -87,7 +87,6 @@ export function PaginaNonTrovata({ lingua }: { lingua: Lingua }) {
           </HeaderAction>
         }
         media={{ tipo: 'foto', src: '/images/copertine/islanda-2024.jpg', alt: t.alt }}
-        pieno
       />
       <section className="sezione">
         <Container className="grid gap-5 sm:grid-cols-3">

@@ -40,8 +40,6 @@ export default async function RedBullCymiPage() {
     <>
       <JsonLd data={breadcrumbJsonLd([{ nome: HOME[lingua], percorso: '/' }, { nome: 'Red Bull Can You Make It', percorso: PERCORSO }], lingua)} />
       <PageHeader
-        pieno
-        grande
         crumbs={[{ label: HOME[lingua], href: '/' }, { label: 'Red Bull Can You Make It' }]}
         eyebrow={t.eyebrow}
         title={t.titolo}
@@ -165,7 +163,7 @@ export default async function RedBullCymiPage() {
         <Container>
           <div className="flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <p className="max-w-xl font-display text-3xl font-extrabold leading-[1.02] tracking-[-0.03em] text-balance sm:text-4xl">{t.chiusura.titolo}</p>
+              <p className="max-w-xl font-display text-3xl leading-[1.02] text-balance sm:text-4xl">{t.chiusura.titolo}</p>
               <p className="mt-3 max-w-md text-sm leading-relaxed text-cream/75">{t.chiusura.testo}</p>
             </div>
             <Link href="/viaggi" className="btn btn-primario shrink-0">

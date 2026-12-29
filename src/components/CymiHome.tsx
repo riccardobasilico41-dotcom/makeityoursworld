@@ -16,7 +16,7 @@ export function CymiHome({ lingua }: { lingua: Lingua }) {
           <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
             <div>
               <p className="occhiello !text-sabbia">{t.occhiello}</p>
-              <h2 id="cymi-home" className="mt-3 font-display text-[clamp(2rem,1.3rem+2.8vw,3.75rem)] font-extrabold leading-[0.97] tracking-[-0.04em] text-balance">
+              <h2 id="cymi-home" className="mt-3 font-display text-[clamp(2rem,1.3rem+2.8vw,3.75rem)] leading-[0.97] text-balance">
                 {t.titolo}
               </h2>
               <p className="mt-5 max-w-[48ch] text-lg leading-relaxed text-cream/85">{t.testo}</p>

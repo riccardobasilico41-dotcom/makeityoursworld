@@ -57,7 +57,7 @@ export function FeaturedJourney({
         <Reveal>
           <div className="max-w-2xl py-14 sm:py-20">
             <p className="occhiello !text-sabbia">{t.inEvidenza}</p>
-            <h2 id="evidenza-titolo" className="mt-3 font-display text-[clamp(2.25rem,1.4rem+3.4vw,4.5rem)] font-extrabold leading-[0.95] tracking-[-0.04em] text-balance text-cream">
+            <h2 id="evidenza-titolo" className="mt-3 font-display text-[clamp(2.25rem,1.4rem+3.4vw,4.5rem)] leading-[0.95] text-balance text-cream">
               {titolo}
             </h2>
             {(durata || periodo) && (

@@ -16,7 +16,7 @@ export function RouteTimeline({ tappe, paeseSlug }: { tappe: TappaMappa[]; paese
         const content = (
           <>
             <span className="absolute -left-[calc(2rem+5px)] top-1 flex h-[11px] w-[11px] items-center justify-center rounded-full border-2 border-alpine bg-cream sm:-left-[calc(2.5rem+5px)]" />
-            <span className="font-display text-base font-medium text-ink">{tappa.nome}</span>
+            <span className="font-display text-base text-ink">{tappa.nome}</span>
           </>
         )
 

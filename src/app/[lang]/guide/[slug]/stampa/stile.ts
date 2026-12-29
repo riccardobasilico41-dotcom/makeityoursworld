@@ -39,16 +39,16 @@ body > header, body > footer, nextjs-portal, [data-nextjs-toast] { display: none
 main { display: block; }
 * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
 
-.guida { color: #161412; font-family: var(--font-schibsted), Arial, sans-serif; font-size: 8.6pt; line-height: 1.42; }
+.guida { color: #161412; font-family: var(--font-atkinson-ext), var(--font-atkinson), Arial, sans-serif; font-synthesis: none; font-size: 8.6pt; line-height: 1.42; }
 @media screen {
   .guida { background: #e9e6df; padding: 10mm 0; }
   .guida > section { width: 148mm; min-height: 210mm; margin: 0 auto 8mm; background: #fff; padding: 15mm 12mm 14mm 13mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
   .guida > section.copertina { padding: 0; margin: 0 auto 8mm; }
 }
 
-.guida h1, .guida h2, .guida h3 { font-family: var(--font-bricolage), Arial, sans-serif; letter-spacing: -0.02em; margin: 0; }
-.guida h2 { font-size: 19pt; line-height: 1; font-weight: 750; margin: 1mm 0 4mm; }
-.guida h3 { font-size: 10pt; font-weight: 700; margin: 4.5mm 0 1.8mm; break-after: avoid; }
+.guida h1, .guida h2, .guida h3 { font-family: var(--font-young-serif-ext), var(--font-young-serif), Georgia, serif; font-weight: 400; letter-spacing: -0.005em; margin: 0; }
+.guida h2 { font-size: 18pt; line-height: 1.08; font-weight: 400; margin: 1mm 0 4mm; }
+.guida h3 { font-size: 10.5pt; line-height: 1.2; font-weight: 400; margin: 4.5mm 0 1.8mm; break-after: avoid; }
 .guida p { margin: 0 0 2mm; }
 .occhiello { font-size: 6.8pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin: 0; }
 .rosso { color: #B3261E; }
@@ -68,10 +68,10 @@ main { display: block; }
 .copertina-velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(22,20,18,.55) 0%, rgba(22,20,18,0) 28%, rgba(22,20,18,0) 45%, rgba(22,20,18,.92) 100%); }
 .copertina-testo { position: absolute; inset: 0; padding: 12mm; display: flex; flex-direction: column; justify-content: space-between; }
 .marchio { font-family: "American Typewriter", var(--font-courier-prime), monospace; font-weight: 700; font-size: 11pt; }
-.copertina h1 { font-size: 46pt; line-height: .92; font-weight: 800; margin: 2mm 0 3mm; color: #fff; }
+.copertina h1 { font-size: 42pt; line-height: 1; font-weight: 400; margin: 2mm 0 3mm; color: #fff; }
 .copertina .occhiello { color: #F6F5F1; }
 .copertina-sotto { font-size: 10.5pt; line-height: 1.3; max-width: 105mm; color: #ECEAE3; }
-.firma { font-family: var(--font-bricolage), sans-serif; font-weight: 700; font-size: 13pt; color: #fff; margin-top: 4mm !important; border-top: 2px solid #B3261E; padding-top: 2.5mm; display: inline-block; }
+.firma { font-family: var(--font-young-serif-ext), var(--font-young-serif), Georgia, serif; font-weight: 400; font-size: 13pt; color: #fff; margin-top: 4mm !important; border-top: 2px solid #B3261E; padding-top: 2.5mm; display: inline-block; }
 .verificato { font-size: 7pt; color: #cfcac0; letter-spacing: .04em; }
 
 /* Elenchi */
@@ -102,15 +102,15 @@ main { display: block; }
 /* Mappa */
 .mappa-griglia { display: block; }
 .mappa { display: block; width: 100%; height: auto; max-height: 160mm; margin: 0 auto 2mm; }
-.m-nome { font: 700 9.5px var(--font-schibsted), Arial, sans-serif; fill: #161412; }
-.m-giorno { font: 400 8px var(--font-schibsted), Arial, sans-serif; fill: #B3261E; }
-.m-acqua { font: italic 400 8px var(--font-schibsted), Arial, sans-serif; fill: #5b7a86; }
+.m-nome { font: 700 9.5px var(--font-atkinson-ext), var(--font-atkinson), Arial, sans-serif; fill: #161412; }
+.m-giorno { font: 400 8px var(--font-atkinson-ext), var(--font-atkinson), Arial, sans-serif; fill: #B3261E; }
+.m-acqua { font: italic 400 8px var(--font-atkinson-ext), var(--font-atkinson), Arial, sans-serif; fill: #5b7a86; }
 .mappa-legenda { break-before: page; }
 .mappa-legenda .tabella { font-size: 7.4pt; }
 
 /* Giorni */
 .giorno-testa { display: flex; gap: 3mm; align-items: flex-end; margin-bottom: 3mm; }
-.giorno-num { font-family: var(--font-bricolage), sans-serif; font-weight: 800; font-size: 44pt; line-height: .8; color: #B3261E; }
+.giorno-num { font-family: var(--font-young-serif-ext), var(--font-young-serif), Georgia, serif; font-weight: 400; font-size: 44pt; line-height: .8; color: #B3261E; }
 .giorno-testa h2 { margin: 0; font-size: 17pt; }
 .giorno-foto { margin: 0 0 3mm; }
 .giorno-foto img { width: 100%; height: 34mm; object-fit: cover; display: block; }

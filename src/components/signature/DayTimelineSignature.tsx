@@ -184,7 +184,7 @@ export const DayTimelineSignature = forwardRef<
           <li key={giorno.titolo} id={idGiorno(i)} className="scroll-mt-20 lg:scroll-mt-8">
             <Reveal className="grid gap-3">
               <div className="flex items-center gap-4">
-                <span aria-hidden="true" className="font-display text-6xl font-medium leading-none text-alpine/20">
+                <span aria-hidden="true" className="font-display text-6xl leading-none text-alpine/20">
                   {numero.padStart(2, '0')}
                 </span>
                 {info && (
@@ -203,7 +203,7 @@ export const DayTimelineSignature = forwardRef<
                   {unita} {numero}
                   {data && <span className="ml-2 font-normal tabular-nums tracking-normal text-stone">{data}</span>}
                 </p>
-                <h3 className="mt-1.5 font-display text-2xl font-medium leading-tight text-ink sm:text-3xl">{titolo}</h3>
+                <h3 className="mt-1.5 font-display text-2xl leading-tight text-ink sm:text-3xl">{titolo}</h3>
 
                 {!aperto && (
                   <div className="mt-4 flex gap-4 border-l-2 border-rosso/60 pl-4">

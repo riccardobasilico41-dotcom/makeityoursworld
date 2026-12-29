@@ -678,7 +678,7 @@ export function MappaAtlante({
             data-etichetta=""
             x={DX}
             y={4}
-            className="pointer-events-none fill-ink font-display text-[10.5px] font-semibold uppercase tracking-[0.12em]"
+            className="pointer-events-none fill-ink font-sans text-[10.5px] font-semibold uppercase tracking-[0.12em]"
             style={stileEtichetta}
           >
             {p.nome}
@@ -930,12 +930,12 @@ export function MappaAtlante({
                         textAnchor="middle"
                         className={
                           e.tipo === 'mare'
-                            ? 'font-display text-[11px] font-medium uppercase tracking-[0.42em]'
+                            ? 'font-sans text-[11px] font-medium uppercase tracking-[0.42em]'
                             : acqua
                               ? 'font-sans text-[10px] italic tracking-[0.12em]'
                               : e.tipo === 'ponte'
                                 ? 'fill-ink font-sans text-[8.5px] italic tracking-[0.06em]'
-                                : 'fill-stone font-display text-[10.5px] font-semibold uppercase tracking-[0.3em]'
+                                : 'fill-stone font-sans text-[10.5px] font-semibold uppercase tracking-[0.3em]'
                         }
                         fill={acqua || e.tipo === 'mare' ? SCRITTA_ACQUA : undefined}
                         style={e.tipo === 'mare' ? undefined : { paintOrder: 'stroke', stroke: acqua || e.tipo === 'ponte' || !zona ? 'var(--color-cream)' : velatura(zona.colore)[0], strokeWidth: 3, strokeLinejoin: 'round' }}
@@ -985,7 +985,7 @@ export function MappaAtlante({
                         +{membri.length}
                       </text>
                     </g>
-                    <text data-etichetta="" x={DX} y={4} className="pointer-events-none fill-ink font-display text-[10.5px] font-semibold uppercase tracking-[0.12em]" style={stileEtichetta}>
+                    <text data-etichetta="" x={DX} y={4} className="pointer-events-none fill-ink font-sans text-[10.5px] font-semibold uppercase tracking-[0.12em]" style={stileEtichetta}>
                       {capo ? capo.nome : ''}
                     </text>
                   </g>
@@ -1013,7 +1013,7 @@ export function MappaAtlante({
                   </g>
                 ))}
                 <circle r={1.6} fill="var(--color-ink)" />
-                <text y={-26.5} textAnchor="middle" className="fill-ink font-display text-[9px] font-bold">
+                <text y={-26.5} textAnchor="middle" className="fill-ink font-sans text-[9px] font-bold">
                   N
                 </text>
               </svg>
@@ -1038,7 +1038,7 @@ export function MappaAtlante({
                   <span className="flex-1 bg-ink" />
                   <span className="flex-1 bg-cream" />
                 </div>
-                <div className="mt-0.5 flex justify-between font-display text-[9px] font-semibold uppercase leading-none tracking-wider">
+                <div className="mt-0.5 flex justify-between font-sans text-[9px] font-semibold uppercase leading-none tracking-wider">
                   <span>0</span>
                   <span data-meta="" className="-translate-x-1/2 pl-1">
                     50

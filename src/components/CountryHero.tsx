@@ -75,24 +75,14 @@ export async function CountryHero({
               {t.itinerario}
               <ArrowRight size={16} aria-hidden="true" />
             </HeaderAction>
-            {destinazioniHref &&
-              (media ? (
-                <a
-                  href={destinazioniHref}
-                  className="inline-flex min-h-11 items-center text-[0.95rem] font-semibold text-cream underline decoration-rosso decoration-2 underline-offset-[6px] hover:text-cream/80"
-                >
-                  {t.esplora}
-                </a>
-              ) : (
-                <HeaderAction href={destinazioniHref} secondary>
-                  {t.esplora}
-                </HeaderAction>
-              ))}
+            {destinazioniHref && (
+              <HeaderAction href={destinazioniHref} secondary>
+                {t.esplora}
+              </HeaderAction>
+            )}
           </>
         }
         media={media}
-        pieno
-        grande
         credito={credito}
         meta={meta}
       />

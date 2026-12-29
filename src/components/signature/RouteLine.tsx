@@ -129,7 +129,7 @@ export function RouteLine({
           const qui = evidenzia?.includes(i)
           const contenuto = (
             <>
-              <span className={`font-display text-sm font-medium ${qui ? 'font-semibold text-rosso' : labelClassName}`}>{p.nome}</span>
+              <span className={`font-display text-sm ${qui ? 'text-rosso' : labelClassName}`}>{p.nome}</span>
               {p.coordinateLabel && (
                 <span className="ml-2 font-mono text-[0.65rem] tabular-nums text-current/60">
                   {p.coordinateLabel}

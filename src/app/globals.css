@@ -2,7 +2,8 @@
 @plugin "@tailwindcss/typography";
 
 /* Hallmark · genre: editorial · theme: custom "Stile A · Ghat" (bianco calce, nero
- * caldo, un solo rosso sindoor) · display Bricolage Grotesque + body Schibsted Grotesk
+ * caldo, un solo rosso sindoor) · caratteri «Taccuino»: display Young Serif + body
+ * Atkinson Hyperlegible Next
  * · nav: N6 · footer: Ft1 · designed-as-app
  * I nomi dei token restano quelli storici (alpine, cream, rosso…) per non toccare
  * i componenti: cambiano solo i valori. Vedi design.md. */
@@ -15,9 +16,7 @@
   --color-rosso-dark: oklch(42% 0.15 27);     /* #8E1D17 */
   --color-stone: oklch(33% 0.012 70);         /* #3B3833, più scuro per leggere sopra le filigrane */
   --color-ink: oklch(19% 0.006 60);           /* #161412 */
-  --color-sabbia: oklch(86% 0.045 75);        /* #E3D3B8 sabbia: la riga in corsivo del titolo dell'apertura, sullo scuro */
-
-  /* Serif editoriale, solo per il titolo e i numeri dell'apertura della Home: caratteri di sistema. */
+  --color-sabbia: oklch(86% 0.045 75);        /* #E3D3B8 sabbia: la seconda riga del titolo dell'apertura, sullo scuro */
 
   /* Colori di servizio, fuori dalla palette principale ma fissi: niente più esadecimali sparsi. */
   --color-carta: #fbf8f2;        /* fondo dell'apertura con le filigrane */
@@ -64,8 +63,10 @@
   --color-mese-3-bordo: var(--color-mese-3-bordo);
   --color-mese-2: var(--color-mese-2);
   --color-mese-2-bordo: var(--color-mese-2-bordo);
-  --font-display: var(--font-bricolage);
-  --font-sans: var(--font-schibsted);
+  /* il file latin-ext viene prima: ha solo i caratteri che mancano a quello latin (unicode-range),
+   * poi il file latin con il suo fallback metrico (caratteri.ts) */
+  --font-display: var(--font-young-serif-ext), var(--font-young-serif), Georgia, serif;
+  --font-sans: var(--font-atkinson-ext), var(--font-atkinson), system-ui, sans-serif;
   --font-typewriter: "American Typewriter", var(--font-courier-prime), "Courier New", monospace;
 }
 
@@ -79,13 +80,20 @@ body {
   color: var(--color-ink);
 }
 
-/* Stile A: titoli grotesk pesanti e stretti, sempre in tondo. */
+/* Titoli in Young Serif: un solo peso (400) e nessun corsivo. Il browser non deve inventarli:
+ * `font-synthesis: none` su tutta la pagina evita grassetti e corsivi finti anche se un componente
+ * scrive font-bold, <strong> o italic su un titolo (Atkinson ha pesi e corsivi veri, Courier Prime
+ * si usa solo nel suo 700). Tracking appena stretto (il carattere è largo), interlinea compatta. */
+html {
+  font-synthesis: none;
+}
 .font-display {
-  letter-spacing: -0.03em;
+  font-weight: 400;
+  letter-spacing: -0.01em;
 }
 :is(h1, h2, h3).font-display {
-  font-weight: 750;
-  line-height: 0.98;
+  font-weight: 400;
+  line-height: 1.05;
 }
 .font-display.italic {
   font-style: normal;
@@ -148,7 +156,7 @@ html[data-marchio='visto'] .marchio-lettera {
   margin-bottom: 0.35rem;
   font-family: var(--font-display);
   font-size: 1.05rem;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--color-alpine);
 }
 .hotel-schede p > em:first-of-type { color: var(--color-ink); }
@@ -413,24 +421,25 @@ html[data-marchio='visto'] .marchio-lettera {
 }
 
 /* Titoli. Due misure in tutto il sito:
- * - `titolo-sezione` (H2 delle sezioni di pagina): 28 px sul telefono, 40 px su desktop, peso 750;
- * - `titolo-scheda` (titolo di una scheda o di un riquadro, H3 o H2 interni): 20-24 px, peso 650.
+ * - `titolo-sezione` (H2 delle sezioni di pagina): 28 px sul telefono, 40 px su desktop;
+ * - `titolo-scheda` (titolo di una scheda o di un riquadro, H3 o H2 interni): 20-22 px.
+ * Young Serif ha solo il peso 400: la gerarchia la fanno corpo e interlinea, mai il grassetto.
  * Il colore lo decide il contesto (text-alpine sul chiaro, text-cream sullo scuro).
  * Niente icone davanti agli H2: l'icona resta solo dentro le schede e i riquadri di avviso. */
 @utility titolo-sezione {
   font-family: var(--font-display);
-  font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.5rem);
-  font-weight: 750;
-  line-height: 1.02;
-  letter-spacing: -0.03em;
+  font-size: clamp(1.75rem, 1.25rem + 1.5vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
   text-wrap: balance;
 }
 @utility titolo-scheda {
   font-family: var(--font-display);
   font-size: 1.25rem;
-  font-weight: 650;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
   @media (width >= 40rem) {
     font-size: 1.375rem;
   }
@@ -438,17 +447,17 @@ html[data-marchio='visto'] .marchio-lettera {
 /* i titoli dei testi lunghi (guide, viaggi) seguono le stesse due misure */
 .prose :where(h2):not(:where(.not-prose, .not-prose *)) {
   font-family: var(--font-display);
-  font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.5rem);
-  font-weight: 750;
-  line-height: 1.02;
-  letter-spacing: -0.03em;
+  font-size: clamp(1.75rem, 1.25rem + 1.5vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
 }
 .prose :where(h3):not(:where(.not-prose, .not-prose *)) {
   font-family: var(--font-display);
   font-size: 1.375rem;
-  font-weight: 650;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
 }
 
 /* Domande frequenti: una sola fisarmonica (Paesi, destinazioni, guide). Le voci vicine
@@ -510,18 +519,18 @@ html[data-marchio='visto'] .marchio-lettera {
  * Apertura della Home (CinematicHero) e testata trasparente sopra il video (Testata.tsx).
  * ------------------------------------------------------------------------------------------- */
 
-/* Titolo dell'apertura: lo stesso carattere dei titoli del sito (Bricolage), solo più grande.
- * Niente serif né corsivo: due righe dritte e compatte; la seconda cambia solo colore (sabbia). */
+/* Titolo dell'apertura: lo stesso carattere dei titoli del sito (Young Serif), solo più grande.
+ * Niente corsivo: due righe dritte e compatte; la seconda cambia solo colore (sabbia). */
 .titolo-hero {
   font-family: var(--font-display);
-  font-size: clamp(2.6rem, 1.4rem + 4.8vw, 6.75rem);
-  font-weight: 800;
-  line-height: 0.95;
-  letter-spacing: -0.04em;
+  font-size: clamp(2.5rem, 1.35rem + 4.4vw, 6rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.015em;
   text-wrap: balance;
   text-shadow: 0 1px 28px rgb(0 0 0 / 0.35);
 }
-.titolo-hero-corsivo {
+.titolo-hero-seconda {
   color: var(--color-sabbia);
 }
 
@@ -529,9 +538,9 @@ html[data-marchio='visto'] .marchio-lettera {
 .numero-editoriale {
   font-family: var(--font-display);
   font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.25rem);
-  font-weight: 750;
+  font-weight: 400;
   line-height: 1;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.01em;
   font-variant-numeric: lining-nums tabular-nums;
 }
 

@@ -90,7 +90,7 @@ export function ViaggiTop({ lingua }: { lingua: Lingua }) {
                 <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/25 via-45% to-transparent" />
                 <div className="relative flex flex-col gap-3 p-6 sm:p-7">
                   <EtichettaFoto area={v.area}>{v.luogo}</EtichettaFoto>
-                  <h3 className={`font-display font-extrabold leading-[0.98] tracking-[-0.03em] text-balance text-cream ${i === 0 ? 'text-2xl sm:text-[2rem]' : 'text-xl sm:text-2xl'}`}>
+                  <h3 className={`font-display leading-[0.98] text-balance text-cream ${i === 0 ? 'text-2xl sm:text-[2rem]' : 'text-xl sm:text-2xl'}`}>
                     <Link href={`/viaggi/${v.slug}`} className="after:absolute after:inset-0 after:z-10">
                       {v.titolo}
                     </Link>
