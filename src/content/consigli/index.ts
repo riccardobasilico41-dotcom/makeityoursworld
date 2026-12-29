@@ -77,6 +77,11 @@ import { consiglioDomodossolaBerna } from './domodossola-berna-in-treno'
 import { consiglioDoveMangiareLima } from './dove-mangiare-a-lima'
 import { consiglioGiliTrawanganAirMeno } from './gili-trawangan-air-o-meno'
 import { consiglioIsoleCaraibiMessico } from './holbox-cozumel-isla-mujeres-o-contoy'
+import { consiglioDoveMangiareCancun } from './dove-mangiare-a-cancun'
+import { consiglioDoveMangiareMerida } from './dove-mangiare-a-merida'
+import { consiglioDoveMangiareValladolid } from './dove-mangiare-a-valladolid'
+import { consiglioDoveMangiareTulum } from './dove-mangiare-a-tulum'
+import { consiglioQualiCenote } from './quali-cenote-scegliere'
 
 /** Registro degli articoli «Consigli» (generato da tools/indice-consigli.mjs). */
 export const CONSIGLI: Consiglio[] = [
@@ -158,4 +163,9 @@ export const CONSIGLI: Consiglio[] = [
   consiglioDoveMangiareLima,
   consiglioGiliTrawanganAirMeno,
   consiglioIsoleCaraibiMessico,
+  consiglioDoveMangiareCancun,
+  consiglioDoveMangiareMerida,
+  consiglioDoveMangiareValladolid,
+  consiglioDoveMangiareTulum,
+  consiglioQualiCenote,
 ]
