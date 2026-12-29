@@ -43,8 +43,8 @@ export function autore(lingua: Lingua) {
 export const AUTORE = autore('it')
 
 /**
- * Dati del sito, nel layout di ogni pagina: WebSite (con la ricerca dell'archivio viaggi, che legge
- * ?q=) e Blog, entrambi pubblicati da Rick. È un diario personale, non un'azienda: niente Organization
+ * Dati del sito, nel layout di ogni pagina: WebSite e Blog (niente SearchAction: Google ha ritirato
+ * il box di ricerca nei sitelink a novembre 2024), entrambi pubblicati da Rick. È un diario personale, non un'azienda: niente Organization
  * inventata, l'editore è la persona. Gli @id legano questi nodi all'autore degli articoli.
  */
 export function sitoJsonLd(lingua: Lingua) {
@@ -60,11 +60,6 @@ export function sitoJsonLd(lingua: Lingua) {
         description: SITO[lingua].description,
         inLanguage: LOCALE[lingua].html,
         publisher: { '@id': ID_AUTORE },
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: { '@type': 'EntryPoint', urlTemplate: `${url('/viaggi', lingua)}?q={search_term_string}` },
-          'query-input': 'required name=search_term_string',
-        },
       },
       {
         '@type': 'Blog',
@@ -231,10 +226,18 @@ export type DomandaRisposta = { domanda: string; risposta?: string }
  * pagina (costo, durata, periodo…): per i motori di risposta AI e per Google.
  * Le voci senza risposta si saltano; sotto due domande non si emette nulla.
  */
-export function faqJsonLd(voci: DomandaRisposta[], lingua: Lingua) {
-  const piene = voci
+export function vociFaq(voci: DomandaRisposta[]): Required<DomandaRisposta>[] {
+  return voci
     .filter((v): v is Required<DomandaRisposta> => Boolean(v.risposta?.trim()))
     .map((v) => ({ ...v, risposta: v.risposta.replace(/\*\*|__|\[([^\]]+)\]\([^)]*\)/g, '$1').trim() }))
+}
+
+/**
+ * Il markup va emesso solo per domande e risposte visibili in pagina (linee guida Google):
+ * per le domande costruite dai campi pratici c'è <DomandeRapide>, che le mostra e le marca insieme.
+ */
+export function faqJsonLd(voci: DomandaRisposta[], lingua: Lingua) {
+  const piene = vociFaq(voci)
   if (piene.length < 2) return null
   return {
     '@context': 'https://schema.org',

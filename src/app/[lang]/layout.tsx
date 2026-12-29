@@ -1,7 +1,7 @@
 import { IntroFiligrane } from '@/components/IntroFiligrane'
 import { IMMAGINI_INTRO } from '@/content/intro-immagini'
 import { SALTA_INTRO } from '@/lib/intro-salta'
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { classiHtml } from "../caratteri";
 import "../globals.css";
 import { Header } from "@/components/Header";
@@ -15,6 +15,14 @@ import { lang } from "next/root-params";
 import { LINGUE, LOCALE, isLingua } from "@/lib/i18n/config";
 import { LinguaProvider } from "@/lib/i18n/LinguaProvider";
 import { SITO } from "@/lib/i18n/sito";
+
+// Barra del browser e di stato nel colore della testata (panna, --color-cream): il sito è solo chiaro.
+// viewport-fit=cover rende validi gli env(safe-area-inset-*) già usati da TornaSu, testata,
+// barra dei giorni e lightbox (senza, valevano 0). Lo zoom resta libero.
+export const viewport: Viewport = {
+  themeColor: "#F4EEE3",
+  viewportFit: "cover",
+};
 
 export async function generateMetadata(): Promise<Metadata> {
   const l = await lang();

@@ -14,7 +14,9 @@ export function testiPdf(pdf: PdfGuida, lingua: Lingua) {
   const t = T[lingua]
   const nota = pdf.lingua !== lingua ? t.inLingua[pdf.lingua] : ''
   const peso = pesoPdf(pdf.byte, lingua)
-  return { scarica: t.scarica, breve: t.breve, nota, peso, completo: [t.scarica, nota, `PDF, ${peso}`].filter(Boolean).join(' ') }
+  // «PDF» è già in `scarica`: prima l'etichetta diceva «guida PDF PDF, 4,9 MB»
+  const completo = `${[t.scarica, nota].filter(Boolean).join(' ')}, ${peso}`
+  return { scarica: t.scarica, breve: t.breve, nota, peso, completo }
 }
 
 /**

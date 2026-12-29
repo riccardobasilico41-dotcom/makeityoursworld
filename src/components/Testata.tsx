@@ -104,7 +104,9 @@ export function Testata({ children }: { children: ReactNode }) {
       ref={ref}
       data-stato={stato}
       data-trasparente={home && stato === 'cima' && trasparente ? 'true' : 'false'}
-      className={`testata top-0 z-40 border-b ${home ? 'testata-home fixed inset-x-0' : 'sticky'}`}
+      /* pt/pl/pr env(): con viewport-fit=cover la testata fissa della Home sta sotto la tacca; quella
+         sticky prende i margini laterali dal body (globals.css, blocco «mobile-native») */
+      className={`testata top-0 z-40 border-b pt-[env(safe-area-inset-top)] ${home ? 'testata-home fixed inset-x-0 pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)]' : 'sticky'}`}
     >
       {children}
     </header>

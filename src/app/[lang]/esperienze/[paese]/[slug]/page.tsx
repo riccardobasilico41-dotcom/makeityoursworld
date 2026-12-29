@@ -15,7 +15,8 @@ import { SectionHeading } from '@/components/ui/SectionHeading'
 import { RelatedContent } from '@/components/RelatedContent'
 import { ComparisonBlock } from '@/components/ComparisonBlock'
 import { JsonLd } from '@/components/JsonLd'
-import { breadcrumbJsonLd, faqJsonLd, paginaLuogoJsonLd } from '@/lib/structured-data'
+import { breadcrumbJsonLd, paginaLuogoJsonLd } from '@/lib/structured-data'
+import { DomandeRapide } from '@/components/scheda/DomandeRapide'
 import { dateContenuto, dataLeggibile, ETICHETTA_AGGIORNATO } from '@/lib/date-contenuti'
 import { areaDelPaese } from '@/lib/viaggi-filtri'
 import { getArea } from '@/lib/aree'
@@ -202,14 +203,6 @@ export default async function EsperienzaPage({
             { nome: paese.nome, percorso: `/destinazioni/${paeseSlug}` },
             { nome: esperienza.nome, percorso: `/esperienze/${paeseSlug}/${esperienza.slug}` },
           ], lingua),
-          faqJsonLd([
-            { domanda: t.faqCosto(esperienza.nome), risposta: esperienza.costo },
-            { domanda: t.faqDurata(esperienza.nome), risposta: esperienza.durata },
-            { domanda: t.faqPeriodo(esperienza.nome), risposta: esperienza.periodo },
-            { domanda: t.faqPrenotare(esperienza.nome), risposta: esperienza.comePrenotare },
-            { domanda: t.faqPortare(esperienza.nome), risposta: esperienza.cosaPortare },
-            { domanda: t.faqPerChi(esperienza.nome), risposta: esperienza.perChiEAdatta },
-          ], lingua),
         ].filter((d) => d !== null)}
       />
       <PageHeader
@@ -277,6 +270,20 @@ export default async function EsperienzaPage({
               <ElencoNumerato voci={esperienza.alternative} />
             </div>
           )}
+
+          {/* le domande frequenti, visibili e marcate in FAQPage con lo stesso testo */}
+          <DomandeRapide
+            lingua={lingua}
+            className="max-w-4xl"
+            voci={[
+              { domanda: t.faqCosto(esperienza.nome), risposta: esperienza.costo },
+              { domanda: t.faqDurata(esperienza.nome), risposta: esperienza.durata },
+              { domanda: t.faqPeriodo(esperienza.nome), risposta: esperienza.periodo },
+              { domanda: t.faqPrenotare(esperienza.nome), risposta: esperienza.comePrenotare },
+              { domanda: t.faqPortare(esperienza.nome), risposta: esperienza.cosaPortare },
+              { domanda: t.faqPerChi(esperienza.nome), risposta: esperienza.perChiEAdatta },
+            ]}
+          />
 
           <div className="grid items-start gap-10 lg:grid-cols-2">
             <div className="space-y-10">

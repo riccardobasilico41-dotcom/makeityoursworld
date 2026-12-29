@@ -58,7 +58,8 @@ import type { Esperienza } from '@/lib/types'
 import type { ViaggioInBreve, TripMeta } from '@/lib/types'
 import { getContinente, slugify } from '@/lib/utils'
 import { JsonLd } from '@/components/JsonLd'
-import { articoloViaggioJsonLd, breadcrumbJsonLd, faqJsonLd, viaggioTuristicoJsonLd } from '@/lib/structured-data'
+import { articoloViaggioJsonLd, breadcrumbJsonLd, viaggioTuristicoJsonLd } from '@/lib/structured-data'
+import { DomandeRapide } from '@/components/scheda/DomandeRapide'
 import { linkDestinazione } from '@/lib/link-destinazione'
 import { RelatedContent } from '@/components/RelatedContent'
 import { getAllConsigli } from '@/lib/consigli'
@@ -363,17 +364,6 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
             },
             lingua,
           ),
-          // domande che si cercano davvero («how many days», «trip cost»), con le risposte già in pagina
-          faqJsonLd(
-            [
-              { domanda: t.faqGiorni(nomePaese), risposta: [viaggio.durata, meta.ritmo].filter(Boolean).join('. ') },
-              { domanda: t.faqCosto(nomePaese), risposta: meta.budgetTotale },
-              // «quando andare» è il periodo ideale, non la data in cui è partito Rick
-              { domanda: t.faqQuando(nomePaese), risposta: inBreve.quando },
-              ...domande.map((d) => ({ domanda: d.testo, risposta: d.risposta?.testo })),
-            ],
-            lingua,
-          ),
         ].filter((d) => d !== null)}
       />
       <ScrollProgress className="fixed inset-x-0 top-0 z-[60] h-0.5 bg-rosso motion-reduce:hidden max-lg:hidden" />
@@ -394,6 +384,7 @@ export default async function ViaggioPage({ params }: { params: Promise<{ slug: 
         altreSezioni={altreSezioni}
         esperienze={esperienze}
         domande={domande}
+        nomePaese={nomePaese}
       />
     </>
   )
@@ -422,6 +413,7 @@ function SignatureViaggioContent({
   esperienze,
   domande,
   inBreve,
+  nomePaese,
 }: {
   lingua: Lingua
   viaggio: Viaggio
@@ -437,6 +429,8 @@ function SignatureViaggioContent({
   altreSezioni: SezioneViaggio[]
   esperienze: Esperienza[]
   domande: Domanda[]
+  /** Il luogo del titolo o il Paese, per le domande frequenti. */
+  nomePaese: string
 }) {
   const t = T[lingua]
   // la sezione budget solo se almeno una voce ha un valore
@@ -859,6 +853,20 @@ function SignatureViaggioContent({
                 <p className="mt-3 text-lg leading-relaxed text-ink">{richNodes(meta.viaggioInBreve.cosaCambierei)}</p>
               </div>
             )}
+
+            {/* domande che si cercano davvero («how many days», «trip cost»), visibili e marcate in FAQPage
+                con lo stesso testo; le domande dei lettori sono già in pagina (DomandeViaggio), solo nel JSON-LD */}
+            <DomandeRapide
+              lingua={lingua}
+              className="entrata"
+              voci={[
+                { domanda: t.faqGiorni(nomePaese), risposta: [viaggio.durata, meta.ritmo].filter(Boolean).join('. ') },
+                { domanda: t.faqCosto(nomePaese), risposta: meta.budgetTotale },
+                // «quando andare» è il periodo ideale, non la data in cui è partito Rick
+                { domanda: t.faqQuando(nomePaese), risposta: inBreve.quando },
+              ]}
+              giaVisibili={domande.map((d) => ({ domanda: d.testo, risposta: d.risposta?.testo }))}
+            />
 
             {consigliSezione && (
               <div id={slugify(consigliSezione.titolo)} className="scroll-mt-24">

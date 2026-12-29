@@ -590,3 +590,96 @@ html[data-marchio='visto'] .marchio-lettera {
   --color-cream: oklch(95.2% 0.017 80);
   --color-rosso: oklch(50.5% 0.18 27);
 }
+
+/* Tabelle negli articoli (Prose): sotto 640 px le tabelle da 3+ colonne scorrono in orizzontale
+ * invece di schiacciarsi, con un avviso sopra e una sfumatura a destra. Desktop invariato. */
+.tabella-scorre-area { overflow-x: auto; }
+@media (max-width: 639.98px) {
+  .tabella-scorre:has(th:nth-child(3), td:nth-child(3)) { position: relative; margin: 2em 0; }
+  .tabella-scorre:has(th:nth-child(3), td:nth-child(3))::before {
+    content: 'Scorri la tabella →';
+    display: block;
+    margin-bottom: 0.4rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-rosso);
+  }
+  .tabella-scorre:lang(en):has(th:nth-child(3), td:nth-child(3))::before { content: 'Scroll the table →'; }
+  .tabella-scorre:lang(es):has(th:nth-child(3), td:nth-child(3))::before { content: 'Desliza la tabla →'; }
+  .tabella-scorre:has(th:nth-child(3), td:nth-child(3))::after {
+    content: '';
+    position: absolute;
+    top: 1.5rem;
+    right: 0;
+    bottom: 0;
+    width: 2rem;
+    pointer-events: none;
+    background: linear-gradient(to right, transparent, var(--color-cream));
+  }
+  .tabella-scorre:has(th:nth-child(3), td:nth-child(3)) table { min-width: 34rem; margin: 0; }
+  .tabella-scorre:has(th:nth-child(3), td:nth-child(3)) th,
+  .tabella-scorre:has(th:nth-child(3), td:nth-child(3)) td { white-space: normal; }
+}
+
+/* ==========================================================================
+ * MOBILE-NATIVE (audit del 29/12, skill mobile-native). Blocco aggiunto in coda: le utility sopra
+ * (btn, chip, schede, zoom delle foto) usano `&:hover` senza condizioni, e sul telefono il primo tocco
+ * lascia lo stato di passaggio «appiccicato». Qui, solo sui dispositivi senza un puntatore preciso,
+ * quegli stati tornano al valore di riposo. Il riscontro al tocco resta `:active`.
+ * ========================================================================== */
+@media (hover: none), (pointer: coarse) {
+  .btn-primario:hover {
+    border-color: var(--color-rosso);
+    background: var(--color-rosso);
+  }
+  /* il fondo del secondario lo decide il contesto: trasparente, bg-white o bg-cream */
+  .btn-secondario:hover {
+    background-color: transparent;
+    color: var(--color-ink);
+  }
+  .btn-secondario.bg-white:hover { background-color: white; }
+  .btn-secondario.bg-cream:hover { background-color: var(--color-cream); }
+  .btn-icona:hover {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+  }
+  .btn-icona.bg-alpine-dark:hover {
+    background-color: var(--color-alpine-dark);
+    color: var(--color-cream);
+  }
+  /* le chip attive (bg-ink) restano piene */
+  .chip:not(.bg-ink):hover {
+    border-color: color-mix(in oklch, var(--color-ink) 22%, transparent);
+    background-color: transparent;
+    color: var(--color-ink);
+  }
+  .chip.bg-white:not(.bg-ink):hover { background-color: white; }
+  .chip.bg-cream:not(.bg-ink):hover { background-color: var(--color-cream); }
+  .scheda-link:hover:not(:focus-visible) {
+    box-shadow: 6px 6px 0 var(--color-rosso);
+    transform: none;
+  }
+  .scheda-lista:is(a, button):hover:not(:focus-visible),
+  .scheda-lista:has(a:hover):not(:has(a:focus-visible)) {
+    border-color: color-mix(in oklch, var(--color-alpine) 15%, transparent);
+  }
+  .group:hover .scheda-foto img {
+    transform: none;
+  }
+
+  /* iOS ingrandisce la pagina se un campo ha il testo sotto i 16 px (ricerca e filtri di /viaggi, quiz, cerca) */
+  input:not([type='checkbox'], [type='radio'], [type='range'], [type='button'], [type='submit']),
+  select,
+  textarea {
+    font-size: max(16px, 1em);
+  }
+}
+
+/* viewport-fit=cover (layout): in orizzontale il contenuto non deve finire sotto la tacca.
+ * Le barre fisse (testata della Home, TornaSu, lightbox) aggiungono i loro margini da sé. */
+body {
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}

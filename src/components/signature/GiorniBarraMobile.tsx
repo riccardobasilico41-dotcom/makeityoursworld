@@ -167,7 +167,7 @@ export function GiorniBarraMobile({
       className="sticky top-0 z-30 -mx-6 border-y-2 border-ink bg-cream sm:-mx-8 lg:hidden"
       style={{ paddingTop: 'env(safe-area-inset-top)' }}
     >
-      <nav aria-label={t.indice} className="flex items-stretch gap-1.5 py-1.5 pl-[max(1.5rem,env(safe-area-inset-left))] pr-[max(1.5rem,env(safe-area-inset-right))] sm:px-8">
+      <nav aria-label={t.indice} className="flex items-stretch gap-1.5 py-1.5 px-6 sm:px-8">
         <button
           type="button"
           aria-expanded={aperto === 'indice'}
@@ -220,7 +220,7 @@ export function GiorniBarraMobile({
         <ul
           ref={capitoliRef}
           aria-label={t.sezioni}
-          className="flex gap-1.5 overflow-x-auto pb-2 pl-[max(1.5rem,env(safe-area-inset-left))] pr-6 [scrollbar-width:none] sm:px-8 [&::-webkit-scrollbar]:hidden"
+          className="flex gap-1.5 overflow-x-auto pb-2 pl-6 pr-6 [scrollbar-width:none] sm:px-8 [&::-webkit-scrollbar]:hidden"
         >
           {sezioni.map((s, i) => (
             <li key={s.href} className="shrink-0">

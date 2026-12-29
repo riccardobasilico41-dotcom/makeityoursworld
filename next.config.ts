@@ -20,7 +20,19 @@ const nextConfig: NextConfig = {
     });
     const viaggiEn: Record<string, string> = slugEn.viaggi;
     const viaggiEs: Record<string, string> = slugEs.viaggi;
+    // Header di sicurezza su tutte le risposte (HSTS lo aggiunge già Vercel). Niente CSP per ora:
+    // X-Frame-Options copre il clickjacking; una CSP andrebbe provata prima in Report-Only.
+    const sicurezza = {
+      source: '/:path*',
+      headers: [
+        { key: 'X-Content-Type-Options', value: 'nosniff' },
+        { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+        { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+        { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), browsing-topics=()' },
+      ],
+    };
     return [
+      sicurezza,
       ...Object.keys(guidePdf).map((slug) => canonico(`/guide-pdf/${slug}.pdf`, `/it/viaggi/${slug}`)),
       ...Object.keys(guidePdfEn).map((slug) => canonico(`/guide-pdf/en/${slug}.pdf`, `/trips/${viaggiEn[slug] ?? slug}`)),
       ...Object.keys(guidePdfEs).map((slug) => canonico(`/guide-pdf/es/${slug}.pdf`, `/es/viajes/${viaggiEs[slug] ?? slug}`)),

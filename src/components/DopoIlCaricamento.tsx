@@ -12,8 +12,18 @@ const GESTI = ['scroll', 'pointerdown', 'keydown', 'touchstart'] as const
  * `mobileAlPrimoGesto`: sui telefoni (sotto 640 px) aspetta anche il primo gesto (scorrere,
  * toccare, un tasto). Una decorazione grande che compare da sola a pagina ferma diventava
  * l'elemento LCP (filigrana a 4,1 s); dopo il primo gesto il browser non misura più l'LCP.
+ * `alPrimoGesto`: lo stesso su tutti gli schermi (su desktop la filigrana era l'LCP, 1,35 s,
+ * nel viaggio Messico island hopping: audit del 29/12).
  */
-export function DopoIlCaricamento({ children, mobileAlPrimoGesto = false }: { children: ReactNode; mobileAlPrimoGesto?: boolean }) {
+export function DopoIlCaricamento({
+  children,
+  mobileAlPrimoGesto = false,
+  alPrimoGesto = false,
+}: {
+  children: ReactNode
+  mobileAlPrimoGesto?: boolean
+  alPrimoGesto?: boolean
+}) {
   const [pronto, setPronto] = useState(false)
   useEffect(() => {
     let annullato = false
@@ -31,7 +41,7 @@ export function DopoIlCaricamento({ children, mobileAlPrimoGesto = false }: { ch
       GESTI.forEach((g) => window.removeEventListener(g, gesto))
       dopoIlCarico()
     }
-    if (mobileAlPrimoGesto && window.matchMedia('(max-width: 639px)').matches) {
+    if (alPrimoGesto || (mobileAlPrimoGesto && window.matchMedia('(max-width: 639px)').matches)) {
       GESTI.forEach((g) => window.addEventListener(g, gesto, { once: true, passive: true }))
     } else dopoIlCarico()
     return () => {
@@ -39,6 +49,6 @@ export function DopoIlCaricamento({ children, mobileAlPrimoGesto = false }: { ch
       window.removeEventListener('load', via)
       GESTI.forEach((g) => window.removeEventListener(g, gesto))
     }
-  }, [mobileAlPrimoGesto])
+  }, [mobileAlPrimoGesto, alPrimoGesto])
   return pronto ? <>{children}</> : null
 }
