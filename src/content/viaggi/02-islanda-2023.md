@@ -4,7 +4,7 @@
 indicative e logistica di dettaglio; apertura e chiusura scritte dai ricordi dell'autore; campeggi confermati)
 **Periodo del viaggio:** fine luglio-inizio agosto 2023
 **Durata:** 9 giorni, 8 notti (6 in tenda, 2 in hotel a Keflavík)
-**Compagni di viaggio:** con amici, auto a noleggio condivisa, cassa comune per i pasti durante il percorso
+**Compagni di viaggio:** con amici, auto a noleggio condivisa, spesa per i pasti divisa a persona durante il percorso
 **Categoria:** Europa · Islanda · on the road · campeggio · Ring Road
 
 ---
@@ -20,7 +20,7 @@ Alle due di notte, davanti al relitto dell'aereo di Sólheimasandur, c'era ancor
   chi guida.
 - **Come mi sono mosso:** volo su Keflavík, auto a noleggio (Sixt), tenda a
   noleggio sul posto.
-- **Budget:** pasti e spesa gestiti con una cassa comune (utile se si viaggia in
+- **Budget:** pasti e spesa divisi a persona (utile se si viaggia in
   compagnia). In Islanda gli alcolici sono carissimi (conviene portarli da casa o prenderli in
   duty-free), e lo stesso vale per caffè e moka.
 - **Clima:** vento fortissimo: le portiere dell'auto vanno sempre chiuse, per non
@@ -30,14 +30,14 @@ Alle due di notte, davanti al relitto dell'aereo di Sólheimasandur, c'era ancor
   guidare, per alternarsi nei tratti più lunghi.
 - **Dall'aeroporto al centro:** si atterra a **Keflavík (KEF)**, a circa 50 km da Reykjavík. **Flybus** fino al terminal BSÍ in circa 45 minuti, circa 4.000 ISK, con corse legate agli arrivi (online, al banco o a bordo; con Flybus+ si arriva agli hotel) · **Airport Direct**, fino al suo terminal o agli hotel, circa 5.000 ISK · **bus Strætó 55**, il più economico (circa 2.400 ISK, a bordo o con l'app), ma lento e con poche corse · **taxi** circa 20.000-25.000 ISK, niente Uber · chi noleggia l'auto la ritira direttamente in aeroporto, ed è la soluzione più comoda.
 
-## Itinerario giorno per giorno
-### Giorno 0
+## Prima di partire
 Il giorno della partenza dall'Italia. Per Keflavík ci sono voli diretti, soprattutto stagionali, e collegamenti con scalo nel Nord Europa; il diretto dura circa quattro ore. È la giornata per chiudere la logistica che in Islanda non si improvvisa: auto e tenda prenotate da settimane, i campeggi della Ring Road segnati sulla mappa, una carta di credito con PIN per i distributori di benzina, quasi tutti self-service e spesso senza personale.
 
 In valigia vanno strati caldi e impermeabili anche a luglio, perché di notte si scende vicino a 0°C, e una mascherina per dormire: con il sole di mezzanotte la tenda non fa mai buio. All'arrivo, prima di uscire dalla zona bagagli, c'è il duty-free di Keflavík, dove gli alcolici costano molto meno che nei Vínbúðin, i negozi statali che sull'isola hanno il monopolio. *Il giorno prima conviene controllare su safetravel.is e su vedur.is meteo, strade e stato dell'area vulcanica.*
 
 **In pratica:** volo diretto Italia-Keflavík circa 4 ore · auto e tenda da prenotare con largo anticipo per luglio e agosto · carta con PIN per la benzina · alcolici al duty-free dell'arrivo.
 
+## Itinerario giorno per giorno
 ### Giorno 1 — Arrivo a Keflavík e l'eruzione vista da vicino
 Siamo atterrati a Keflavík nel tardo pomeriggio, e la prima Islanda è stata quella, poco romantica, della zona aeroportuale. Il bus 55 porta in una ventina di minuti alla fermata *Kellir* (4 € a persona), a due passi dal Konvin Hotel: giusto il tempo di lasciare lo zaino e siamo usciti a cena.
 
@@ -229,7 +229,7 @@ Chi ha un volo nel pomeriggio può usare la mattina per un ultimo bagno caldo: l
 ## Dove abbiamo mangiato
 - Keflavík: Kaffi Duus (pesce misto, ~30 €), la prima sera e di nuovo l'ultima
 - Reynisfjara: baracchino hot dog/zuppa in spiaggia
-- Giorni 4-7: quasi sempre cucina da campeggio, con la cassa comune
+- Giorni 4-7: quasi sempre cucina da campeggio, con la spesa divisa a persona
 
 ## Consigli pratici / cosa mettere in valigia
 - **Zaino, non trolley**: 50/60 litri, da imbarcare (non in cabina, soprattutto

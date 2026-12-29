@@ -1,4 +1,4 @@
-# Bali, Célebes y Raja Ampat en dos semanas: de los arrozales a los arrecifes más ricos del mundo
+# Bali, Célebes y Raja Ampat en 12 días: de los arrozales a los arrecifes más ricos del mundo
 
 **Stato bozza:** 🟡 en preparación (Bali, Célebes y Raja Ampat los ha visto Rick, Raja Ampat en agosto de 2026; vuelos, ferris y precios verificados el 5 de noviembre de 2026 en fuentes oficiales y del sector, que hay que volver a comprobar antes de salir. Importe del permiso de Raja Ampat para extranjeros sin confirmar)
 **Periodo del viaggio:** Raja Ampat en agosto de 2026

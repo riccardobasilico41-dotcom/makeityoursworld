@@ -42,7 +42,7 @@ Il 1° e il 2 novembre il Messico festeggia il Día de los Muertos, e il [viaggi
 Nel Golfo novembre riapre la stagione all'aperto: a Dubai circa 31 °C di giorno e 21 di notte, a Doha intorno ai 30. Lo [stopover nel Golfo](/viaggi/stopover-golfo) si fa a pezzi o tutto di seguito tra [Dubai](/destinazioni/emirati-arabi-uniti/dubai), [Abu Dhabi](/destinazioni/emirati-arabi-uniti/abu-dhabi) e [Doha](/destinazioni/qatar/doha). Con gli stopover delle compagnie del Golfo l'hotel costa poco; il Qatar viaggia intorno ai 115 € al giorno, gli Emirati sui 175.
 
 ### Arabia Saudita
-In Arabia Saudita a novembre comincia la stagione buona in tutto il Paese, con Riyadh sui 28 °C. È un mese buono più che ideale: il fresco vero di [AlUla](/destinazioni/arabia-saudita/alula) e del deserto arriva tra dicembre e febbraio. Il [viaggio di due settimane](/viaggi/arabia-saudita-itinerario) costa circa 175 € al giorno, con AlUla e i voli interni come voci più pesanti.
+In Arabia Saudita a novembre comincia la stagione buona in tutto il Paese, con Riyadh sui 28 °C. È un mese buono più che ideale: il fresco vero di [AlUla](/destinazioni/arabia-saudita/alula) e del deserto arriva tra dicembre e febbraio. Il [viaggio di 12 giorni](/viaggi/arabia-saudita-itinerario) costa circa 175 € al giorno, con AlUla e i voli interni come voci più pesanti.
 
 ## Natura
 
@@ -107,7 +107,7 @@ On 1 and 2 November Mexico celebrates the Día de los Muertos, and the [16-day t
 In the Gulf November brings back the outdoor season: in Dubai around 31 °C by day and 21 at night, in Doha around 30. The [Gulf stopover](/viaggi/stopover-golfo) can be done in pieces or all at once between [Dubai](/destinazioni/emirati-arabi-uniti/dubai), [Abu Dhabi](/destinazioni/emirati-arabi-uniti/abu-dhabi) and [Doha](/destinazioni/qatar/doha). With the Gulf airlines' stopover deals hotels are cheap; Qatar runs at around €115 a day, the Emirates around €175.
 
 ### Saudi Arabia
-In Saudi Arabia November starts the good season across the country, with Riyadh around 28 °C. It is a good month rather than an ideal one: the real cool weather in [AlUla](/destinazioni/arabia-saudita/alula) and the desert comes between December and February. The [two-week trip](/viaggi/arabia-saudita-itinerario) costs around €175 a day, with AlUla and domestic flights as the biggest items.
+In Saudi Arabia November starts the good season across the country, with Riyadh around 28 °C. It is a good month rather than an ideal one: the real cool weather in [AlUla](/destinazioni/arabia-saudita/alula) and the desert comes between December and February. The [12-day trip](/viaggi/arabia-saudita-itinerario) costs around €175 a day, with AlUla and domestic flights as the biggest items.
 
 ## Nature
 
@@ -172,7 +172,7 @@ El 1 y el 2 de noviembre México celebra el Día de Muertos, y el [viaje de 16 d
 En el Golfo noviembre reabre la temporada al aire libre: en Dubái unos 31 °C de día y 21 de noche, en Doha unos 30. La [escala en el Golfo](/viaggi/stopover-golfo) se hace por partes o seguida entre [Dubái](/destinazioni/emirati-arabi-uniti/dubai), [Abu Dabi](/destinazioni/emirati-arabi-uniti/abu-dhabi) y [Doha](/destinazioni/qatar/doha). Con las escalas de las aerolíneas del Golfo el hotel sale barato; Catar ronda los 115 € al día, los Emiratos los 175.
 
 ### Arabia Saudí
-En Arabia Saudí noviembre abre la buena temporada en todo el país, con Riad en unos 28 °C. Es un mes bueno más que ideal: el fresco de verdad en [AlUla](/destinazioni/arabia-saudita/alula) y en el desierto llega entre diciembre y febrero. El [viaje de dos semanas](/viaggi/arabia-saudita-itinerario) cuesta unos 175 € al día, con AlUla y los vuelos internos como partidas más pesadas.
+En Arabia Saudí noviembre abre la buena temporada en todo el país, con Riad en unos 28 °C. Es un mes bueno más que ideal: el fresco de verdad en [AlUla](/destinazioni/arabia-saudita/alula) y en el desierto llega entre diciembre y febrero. El [viaje de 12 días](/viaggi/arabia-saudita-itinerario) cuesta unos 175 € al día, con AlUla y los vuelos internos como partidas más pesadas.
 
 ## Naturaleza
 

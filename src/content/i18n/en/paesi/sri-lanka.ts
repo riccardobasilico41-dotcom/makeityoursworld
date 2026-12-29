@@ -9,7 +9,7 @@ export const sriLanka: Paese = {
     "Twelve days in a private van: the Buddhist cultural triangle, the night climb of Adam's Peak, the tea plantations of Nuwara Eliya, the scenic train to Ella and the beaches of the south. In a little over a week and a half we crossed landscapes that are very different from one another.",
   periodoMigliore: "November: high season for Adam's Peak and the safaris in the north-center, but already low season because of the rains on the west and south coast",
   durataConsigliata: '12 days, 11 nights',
-  budgetIndicativo: "about €250 a head of common fund at departure, plus another €200 a head during the trip for food, drinks and extra activities",
+  budgetIndicativo: "about €250 per person for spending on the ground, to have when leaving, plus another €200 per person during the trip for food, drinks and extra activities",
   scheda: {
     documenti:
       "Passport valid for at least 6 months. The ETA (electronic authorization) is still mandatory and is requested at eta.gov.lk, but since May 25, 2026 it has been free for citizens of a list of countries that includes Italy and the UK (check whether yours is on it); before that it cost about €70 per person. It is valid for 30 days. The yellow fever vaccination is mandatory only for those arriving from a risk country.",

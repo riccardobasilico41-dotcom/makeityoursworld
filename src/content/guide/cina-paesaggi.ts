@@ -22,13 +22,13 @@ export const guidaCinaPaesaggi: Guida = {
   intro: [
     'Questo giro l\'ho fatto con amici, in autonomia, con voli interni e treni veloci prenotati in anticipo: diciotto giorni da Chongqing a Guilin passando per i pilastri di Zhangjiajie, i panda di Chengdu, Lijiang, la Gola del Salto della Tigre e Yangshuo.',
     'È un viaggio di quote e di prenotazioni: ascensori, funivie, spettacoli e basi dei panda hanno fasce orarie e quote giornaliere. Questa guida mette in fila tempi, distanze, coordinate, i contatti ufficiali e le cose da sistemare prima di partire.',
-    'Le regole d\'ingresso e i contatti li ho ricontrollati a novembre 2026. I siti dei parchi cinesi non si lasciano consultare bene dall\'estero: dove non ho potuto verificare un prezzo o un orario non l\'ho scritto.',
+    'Le regole d\'ingresso e i contatti li ho ricontrollati a dicembre 2026. I siti dei parchi cinesi non si lasciano consultare bene dall\'estero: dove non ho potuto verificare un prezzo o un orario non l\'ho scritto.',
   ],
   cosaInPiu: [
     'Una scheda per ogni giorno con distanze, tempi, coordinate GPS e un QR verso la pagina del sito',
     'Le prenotazioni a quota da fare prima: panda, Tianmen Shan, Yulong Xueshan, Impression Lijiang',
     'Quota e freddo: cosa cambia sopra i 3.000 metri',
-    'Esenzione dal visto fino al 31 dicembre 2026, carta d\'ingresso online, pagamenti e connessione',
+    'Esenzione dal visto fino al 31 dicembre 2028, carta d\'ingresso online, pagamenti e connessione',
     'Ambasciata a Pechino e consolati di Chongqing e Canton, numeri di emergenza',
     'Frasario mandarino con i caratteri da mostrare',
   ],

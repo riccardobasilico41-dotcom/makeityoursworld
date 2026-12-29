@@ -59,21 +59,24 @@ Il pomeriggio è per **Anfield**, lo stadio del Liverpool, con il tour e il muse
 
 **In pratica:** cattedrale anglicana gratuita, torre a pagamento · Cavern Club 6 sterline di giorno · tour di Anfield 26 sterline, museo da solo 14 · per Anfield il bus 26 da Liverpool ONE o il 17 da Queen Square; nei giorni di partita anche il 917.
 
-### Giorno 5 — Estensione: Peak District, da Edale a Castleton passando da Mam Tor
+## Estensioni facoltative: Peak District e Lake District
+Tre giorni in più, facoltativi, dopo i quattro in città.
+
+### Estensione 1 — Peak District, da Edale a Castleton passando da Mam Tor
 Da Manchester Piccadilly il treno Northern della Hope Valley arriva a **Edale** in tre quarti d'ora circa. Edale è un villaggio in fondo alla valle, dove comincia la Pennine Way, il sentiero che sale verso nord. Da qui si sale su **Mam Tor**, la «collina che trema», e si cammina lungo il crinale con la vista sulla valle di Edale da una parte e sulla Hope Valley dall'altra.
 
 Si scende a **Castleton**, il villaggio delle grotte. La **Peak Cavern** ha l'ingresso più grande del paese, la **Speedwell Cavern** si visita in barca in una miniera allagata. Il castello di Peveril, sopra il paese, è chiuso fino a marzo 2027. Per tornare si va a piedi alla stazione di Hope, o si prende il bus 272 per Hathersage e il treno. *Sulle strade intorno a Mam Tor e alla Winnats Pass dal 2026 non ci si può fermare: chi è in auto usa i parcheggi.*
 
 **In pratica:** Manchester Piccadilly-Edale circa 45 minuti, un treno all'ora · Peak Cavern 22,25 sterline online, Speedwell Cavern 23,50 · scarponi e giacca: il crinale è esposto al vento · notte di nuovo a Manchester.
 
-### Giorno 6 — Estensione: Lake District, Windermere, Ambleside e Grasmere
+### Estensione 2 — Lake District, Windermere, Ambleside e Grasmere
 Da Manchester Piccadilly o dall'aeroporto i treni Northern arrivano diretti a **Windermere** in poco più di due ore. Si scende a **Bowness**, sul lago, e si prende il battello di Windermere Lake Cruises fino ad **Ambleside**, all'altro capo: è il modo più bello per vedere il lago più lungo d'Inghilterra.
 
 Da Ambleside il bus 599 o il 555 porta a **Grasmere**, il villaggio del poeta William Wordsworth. Si visita la **Dove Cottage**, la casa dove ha vissuto, con il museo accanto, e la tomba nel cimitero della chiesa di St Oswald. Intorno al lago di Grasmere ci sono passeggiate facili, anche di un'ora. Notte ad Ambleside o a Grasmere. *Per Hill Top, la casa di Beatrix Potter, servono i biglietti a orario prenotati, e senza auto ci si arriva con fatica.*
 
 **In pratica:** battello Bowness-Ambleside da 19,20 sterline · Dove Cottage 16 sterline, dal martedì al sabato, 10-16 · bus 599 e 555 tra Windermere, Ambleside e Grasmere.
 
-### Giorno 7 — Estensione: Keswick, Derwentwater e Catbells, poi il rientro
+### Estensione 3 — Keswick, Derwentwater e Catbells, poi il rientro
 Il bus 555 porta da Grasmere a **Keswick**, la cittadina sul lago di **Derwentwater**. Dal molo parte la Keswick Launch, il battello che fa il giro del lago: si scende a **Hawes End** e si sale su **Catbells**, la collina più amata del Lake District, con la vista sul lago e sulle montagne intorno. La salita è breve ma ripida, con un tratto finale sulle rocce.
 
 Di ritorno a Keswick, una passeggiata di mezz'ora porta al **Castlerigg Stone Circle**, il cerchio di pietre preistorico in mezzo alle montagne, gratuito e sempre aperto. Nel pomeriggio il bus 555 riporta a Windermere, e da lì il treno va a Manchester e all'aeroporto. *Chi ha il volo la sera stessa deve contare il bus e il treno: è meglio dormire un'altra notte e partire la mattina dopo.*
@@ -103,8 +106,8 @@ Vedere una partita in Inghilterra è un'esperienza a sé: il pub prima, la strad
 
 ## Come cambia con più o meno giorni
 - **3 giorni:** un giorno e mezzo a Manchester e un giorno e mezzo a Liverpool, con la partita o il tour di uno stadio solo.
-- **Solo il Peak District:** basta il Giorno 5, in giornata da Manchester. Chi ha l'auto aggiunge **Chatsworth** e **Bakewell**.
-- **Solo il Lake District:** i Giorni 6 e 7, con una notte in più per fare tutto con calma, o per Ullswater e Aira Force.
+- **Solo il Peak District:** basta l'Estensione 1, in giornata da Manchester. Chi ha l'auto aggiunge **Chatsworth** e **Bakewell**.
+- **Solo il Lake District:** le Estensioni 2 e 3, con una notte in più per fare tutto con calma, o per Ullswater e Aira Force.
 - **Con l'auto:** utile nei parchi, per Hill Top, Tarn Hows, Chatsworth e Dovedale. Meglio ritirarla alla fine dei giorni in città: a Manchester e a Liverpool non serve.
 - **Con Londra:** da Liverpool Lime Street ci sono treni diretti Avanti West Coast per Londra Euston, e da lì l'itinerario [*Londra e le Cotswolds*](/viaggi/londra-cotswolds).
 
@@ -118,7 +121,7 @@ Vedere una partita in Inghilterra è un'esperienza a sé: il pub prima, la strad
 - **Manchester:** in centro, tra Piccadilly, il Northern Quarter e Deansgate, per avere tutto a piedi e il treno per l'aeroporto e per Liverpool vicino. Salford Quays è comoda per l'Old Trafford ma lontana dalla vita della sera.
 - **Liverpool:** intorno a Liverpool ONE e al waterfront, a piedi dal Royal Albert Dock e dalla stazione di Lime Street. Nei weekend con la partita in casa i prezzi salgono: conviene prenotare appena si sa la data.
 - **Peak District:** si torna a dormire a Manchester; chi resta trova pub con camere a Castleton e nella Hope Valley.
-- **Lake District:** Ambleside o Grasmere per la notte del Giorno 6; Keswick per chi aggiunge una notte prima del rientro. Nei mesi estivi e nei fine settimana i B&B si riempiono presto.
+- **Lake District:** Ambleside o Grasmere per la notte dell'Estensione 2; Keswick per chi aggiunge una notte prima del rientro. Nei mesi estivi e nei fine settimana i B&B si riempiono presto.
 
 ## Dove mangiare
 - **A Manchester** il Northern Quarter e Ancoats sono le zone per mangiare e bere. Mackie Mayor, il vecchio mercato della carne trasformato in food hall, è a un passo dal Northern Quarter.

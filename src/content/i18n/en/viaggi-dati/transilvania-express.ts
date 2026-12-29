@@ -89,7 +89,7 @@ export const transilvaniaExpressMeta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Flights', valore: undefined },
-    { etichetta: 'Shared funds', valore: '€80-90 per person' },
+    { etichetta: 'Organised activities', valore: '€80-90 per person' },
     { etichetta: 'Average personal spending', valore: '€120-150' },
     { etichetta: 'Therme București (optional)', valore: 'Galaxy area 141-151 lei for the day (about €26-28); The Palm and Elysium more' },
     { etichetta: 'Total', valore: undefined },

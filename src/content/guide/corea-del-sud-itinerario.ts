@@ -18,15 +18,15 @@ export const guidaCorea: Guida = {
   titolo: 'Corea del Sud',
   sottotitolo: 'Seoul, la DMZ, il Seoraksan, Andong, Gyeongju, Busan e le haenyeo di Jeju. Quattordici giorni, giorno per giorno.',
   autore: 'Rick',
-  verificatoAl: 'novembre 2026',
+  verificatoAl: 'dicembre 2026',
   intro: [
     'Ho fatto questo giro con amici, in autonomia: KTX e autobus express prenotati in anticipo, auto a noleggio solo a Jeju. Quattordici giorni da Seoul alla costa est, poi giù per Andong, Gyeongju e Busan, e il volo per Jeju.',
     'Sul sito c\'è il racconto. Qui ci sono le distanze, le coordinate, le prenotazioni da fare prima (Giardino Segreto, DMZ, templestay, Hallasan), i numeri di emergenza e un frasario coreano con l\'hangul da mostrare.',
-    'Regole d\'ingresso e contatti li ho ricontrollati a novembre 2026: fino al 31 dicembre 2026 gli italiani non devono chiedere la K-ETA. Prezzi e orari dei siti non sono riuscito a verificarli sulle fonti ufficiali, quindi non li scrivo.',
+    'Regole d\'ingresso e contatti li ho ricontrollati a dicembre 2026: fino al 31 dicembre 2027 gli italiani non devono chiedere la K-ETA. Prezzi e orari dei siti non sono riuscito a verificarli sulle fonti ufficiali, quindi non li scrivo.',
   ],
   cosaInPiu: [
     'Una scheda per ogni giorno con distanze, tempi, coordinate GPS e un QR verso la pagina del sito',
-    'K-ETA sospesa fino a fine 2026, Arrival Card online, patente internazionale per Jeju',
+    'K-ETA sospesa fino a fine 2027, Arrival Card online, patente internazionale per Jeju',
     'Le prenotazioni che non si fanno sul posto: Giardino Segreto, DMZ, templestay, Hallasan',
     'Ambasciata a Seoul, consolato onorario a Busan, ospedali internazionali di Seoul, numeri di emergenza',
     'Frasario coreano con l\'hangul',
@@ -328,7 +328,7 @@ export const guidaCorea: Guida = {
       righe: [
         { voce: 'Passaporto', valore: 'Almeno 3 mesi di validità residua, integro: uno strappato o danneggiato può bastare per essere respinti.', fonti: ['vs'] },
         { voce: 'Visto', valore: 'Non serve per turismo sotto i 90 giorni. Possono chiedere il biglietto di ritorno.', fonti: ['vs'] },
-        { voce: 'K-ETA', valore: 'Per gli italiani l\'obbligo è sospeso fino al 31 dicembre 2026. Se viaggi dopo, controlla su k-eta.go.kr.', fonti: ['vs'] },
+        { voce: 'K-ETA', valore: 'Per gli italiani l\'obbligo è sospeso fino al 31 dicembre 2027. Se viaggi dopo, controlla su k-eta.go.kr.', fonti: ['vs'] },
         { voce: 'Arrival Card', valore: 'Si compila all\'arrivo, oppure prima online su e-arrivalcard.go.kr. Dichiarazione doganale solo se hai beni da dichiarare.', fonti: ['vs'] },
         { voce: 'Patente', valore: 'Per guidare a Jeju serve la patente internazionale (Ginevra 1949 o Vienna 1968). Assicurazione auto obbligatoria.', fonti: ['vs'] },
       ],
@@ -397,7 +397,7 @@ export const guidaCorea: Guida = {
     {
       gruppo: 'Siti ufficiali',
       voci: [
-        { nome: 'K-ETA', cosa: 'Autorizzazione elettronica, sospesa per gli italiani fino al 31/12/2026', web: 'k-eta.go.kr', stato: 'ufficiale', fonti: ['vs'] },
+        { nome: 'K-ETA', cosa: 'Autorizzazione elettronica, sospesa per gli italiani fino al 31/12/2027', web: 'k-eta.go.kr', stato: 'ufficiale', fonti: ['vs'] },
         { nome: 'e-Arrival Card', cosa: 'Precompilazione della carta di sbarco', web: 'e-arrivalcard.go.kr', stato: 'ufficiale', fonti: ['vs'] },
         { nome: 'Korail', cosa: 'Biglietti KTX', web: 'letskorail.com', stato: 'ufficiale', fonti: [] },
         { nome: 'Templestay', cosa: 'Prenotazione dei soggiorni nei templi', web: 'eng.templestay.com', stato: 'ufficiale', fonti: [] },
@@ -511,7 +511,7 @@ export const guidaCorea: Guida = {
     'Ospedali fuori Seoul (Busan, Gyeongju, Jeju)',
   ],
   fonti: [
-    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina), scheda Corea del Sud (rev. 07/10/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/KOR.json' },
+    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina), scheda Corea del Sud (agg. 23/11/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/KOR.json' },
     { id: 'prese', titolo: 'WorldStandards, prese elettriche in Corea del Sud', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/south-korea/' },
     { id: 'jsa', titolo: 'Kyunghyang Shinmun, visite a Panmunjom e alla JSA (22/10/2026)', url: 'https://www.khan.co.kr/en/article/202610220808007' },
     { id: 'osm', titolo: 'OpenStreetMap (coordinate)', url: 'https://www.openstreetmap.org' },

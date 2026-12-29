@@ -17,7 +17,7 @@ export const sriLanka2023Meta: TripMeta = {
     'Los horarios de trenes y traslados son a menudo imprevisibles (el tren panorámico Nuwara Eliya-Ella en particular)',
     'Varios hoteles intermedios (Nallathanniya sobre todo) son puntos de apoyo funcionales más que alojamientos de vacaciones',
   ],
-  budgetTotale: 'unos 250 € por persona de caja común de salida, más otros 200 € por persona durante el viaje',
+  budgetTotale: 'unos 250 € por persona para los gastos sobre el terreno, a tener a la salida, más otros 200 € por persona durante el viaje',
   viaggioInBreve: {
     percheHoScelto: undefined,
     conChiSonoPartito: 'furgoneta privada con conductor durante todo el recorrido, con DMC local (WanderlustAsia) para organizar hoteles y actividades',
@@ -176,7 +176,7 @@ export const sriLanka2023Meta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Vuelos', valore: undefined },
-    { etichetta: 'Caja común de salida', valore: '250 € por persona' },
+    { etichetta: 'Gastos sobre el terreno, a la salida', valore: '250 € por persona' },
     { etichetta: 'Gastos durante el viaje (comida, bebidas, recuerdos, masajes)', valore: '200 € por persona' },
     { etichetta: 'Visado ETA', valore: 'gratuito para muchas nacionalidades de la UE desde el 25 de mayo de 2026 (unos 70 € en la época del viaje)' },
     { etichetta: 'Total', valore: undefined },

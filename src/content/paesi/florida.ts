@@ -11,7 +11,7 @@ export const florida: Paese = {
     'Dieci giorni e quasi 1.800 km al volante: il turchese delle Keys, la palude delle Everglades, il kitsch dorato di Orlando e i razzi della NASA a Cape Canaveral, e per finire le spiagge e la vita notturna di Miami Beach.',
   periodoMigliore: 'clima caldo-umido tutto l\'anno, con estati molto piovose e rischio uragani in stagione',
   durataConsigliata: '10 giorni, 9 notti',
-  budgetIndicativo: 'cassa comune di partenza 270 € a persona, più 900-1.000$ a testa di spesa media personale, esclusi voli',
+  budgetIndicativo: '270 € a persona per attività e auto, più 900-1.000$ a persona di spesa media personale, esclusi voli',
   scheda: {
     documenti:
       'Passaporto elettronico valido oltre la data di rientro (meglio almeno 3 mesi) e autorizzazione ESTA per soggiorni turistici fino a 90 giorni. Dal 30 settembre 2025 l\'ESTA costa 40,27$, quasi il doppio dei 21$ di prima, e vale 2 anni. Chi è stato a Cuba dal 12 gennaio 2021 in poi non può usarla e deve chiedere un visto vero e proprio (150-250 €, con tempi di 30-45 giorni).',

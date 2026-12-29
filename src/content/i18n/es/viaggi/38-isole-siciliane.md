@@ -1,4 +1,4 @@
-# Las islas sicilianas: Égadas, Pantelaria y Lampedusa en dos semanas
+# Las islas sicilianas: Égadas, Pantelaria y Lampedusa en 12 días
 
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:**

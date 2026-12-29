@@ -321,7 +321,7 @@ export const guidaTransilvaniaExpress: Guida = {
     righe: [
       { voce: "Flight Italy-Bucharest" },
       { voce: "Rental car with rovinieta", nota: "price not recorded; plus fuel and parking" },
-      { voce: "Shared trip kitty", costo: "€80-90 per person", nota: "organised activities, in cash lei" },
+      { voce: "Organised activities", costo: "€80-90 per person", nota: "in cash lei" },
       { voce: "Average personal spending", costo: "€120-150", nota: "from the trip, 2024" },
       { voce: "Palace of the Parliament", costo: "85 lei", nota: "about €16" },
       { voce: "Peleș Castle", costo: "100 lei", nota: "about €19" },
@@ -337,7 +337,7 @@ export const guidaTransilvaniaExpress: Guida = {
       { voce: "Pub crawl in Bucharest", costo: "€16", nota: "on the trip" },
       { voce: "Hotels, 4 nights" },
     ],
-    nota: "2026 entrance fees from the official websites; shared kitty, dinners and pub crawl are the figures from the 2024 trip. Local guides, car parks and many restaurants are paid in cash.",
+    nota: "2026 entrance fees from the official websites; organised activities, dinners and pub crawl are the figures from the 2024 trip. Local guides, car parks and many restaurants are paid in cash.",
     cambio: "Reference exchange rate: €1 = 5.3379 lei (ECB, 2 Dec 2026). 100 lei is about €18.70.",
     cambioFonti: ["cambio"],
   },

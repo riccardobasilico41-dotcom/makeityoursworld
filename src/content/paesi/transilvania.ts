@@ -11,7 +11,7 @@ export const transilvania: Paese = {
     'Cinque giorni pieni on the road tra Valacchia e Transilvania: il Castello di Peleș, il "Castello di Dracula" a Bran, le saline sotterranee di Salina Turda e la Transfăgărășan, una delle strade panoramiche più famose al mondo, tra tornanti di montagna e avvistamenti di orsi dal finestrino.',
   periodoMigliore: 'ponte di Halloween o inizio novembre, con clima freddo e spesso piovoso o nevoso',
   durataConsigliata: '5 giorni, 4 notti',
-  budgetIndicativo: 'circa 80-90 € di cassa comune, più 120-150 € di spesa media personale',
+  budgetIndicativo: 'circa 80-90 € a persona per le attività organizzate, più 120-150 € di spesa media personale',
   scheda: {
     documenti:
       'La Romania è nell\'Unione Europea e, dal 1° gennaio 2025, è a pieno titolo nell\'area Schengen anche alle frontiere terrestri: ai cittadini italiani basta la carta d\'identità elettronica (CIE). La patente italiana vale senza conversioni né permessi internazionali.',

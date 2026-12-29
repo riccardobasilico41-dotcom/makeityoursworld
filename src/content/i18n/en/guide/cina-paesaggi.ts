@@ -24,13 +24,13 @@ export const guidaCinaPaesaggi: Guida = {
   intro: [
     'I did this trip with friends, independently, with domestic flights and fast trains booked in advance: eighteen days from Chongqing to Guilin by way of the pillars of Zhangjiajie, the pandas of Chengdu, Lijiang, Tiger Leaping Gorge and Yangshuo.',
     'It is a trip of altitudes and bookings: lifts, cable cars, shows and panda bases have time slots and daily quotas. This guide lines up times, distances, coordinates, the official contacts and the things to sort out before you leave.',
-    'I rechecked the entry rules and contacts in November 2026. The websites of Chinese parks are hard to consult from abroad: where I could not check a price or an opening time I left it out.',
+    'I rechecked the entry rules and contacts in December 2026. The websites of Chinese parks are hard to consult from abroad: where I could not check a price or an opening time I left it out.',
   ],
   cosaInPiu: [
     'A page for each day with distances, times, GPS coordinates and a QR code to the website page',
     'The quota bookings to make in advance: pandas, Tianmen Shan, Yulong Xueshan, Impression Lijiang',
     'Altitude and cold: what changes above 3,000 metres',
-    'Visa exemption until 31 December 2026, online arrival card, payments and connection',
+    'Visa exemption until 31 December 2028, online arrival card, payments and connection',
     'Italian Embassy in Beijing and Italian consulates in Chongqing and Guangzhou, emergency numbers',
     'Mandarin phrasebook with the characters to show',
   ],

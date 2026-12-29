@@ -51,7 +51,7 @@ Around noon we ate at a roadside rest stop, with lots of choice and good food, a
 **In practice:** leave at dawn to reach the markets before the crowds · prices at the floating market are inflated, bargain · Cicada open Friday to Sunday from about 4 pm to 11 pm, Tamarind next door on the same evenings · in Hua Hin stay near the beach or the centre.
 
 ### Day 3 — Hua Hin-Chumphon
-We left early for **Sam Roi Yot National Park** (200 THB per person, usually collected by the coordinator in the shared kitty). The beach of **Laem Sala** is reached by boat, a quarter of an hour, or on foot in forty minutes, depending on the sea. From there a short hike in the forest leads to the **Phra Nakorn Cave**, with a royal pavilion inside: when the light filters in from above it is one of the most photographed views in Thailand. We stayed on the beach until lunch.
+We left early for **Sam Roi Yot National Park** (200 THB per person). The beach of **Laem Sala** is reached by boat, a quarter of an hour, or on foot in forty minutes, depending on the sea. From there a short hike in the forest leads to the **Phra Nakorn Cave**, with a royal pavilion inside: when the light filters in from above it is one of the most photographed views in Thailand. We stayed on the beach until lunch.
 
 In the early afternoon we changed vehicle for the safari in **Kui Buri National Park** (1,050 THB per person), hunting for gaur and wild elephants. *Better to say it clearly to the group: it is not an African safari, the animals are often seen from far away and sometimes not seen at all.* If there is time, **Wat Thang Sai**; then three and a half hours of driving to **Chumphon**. For dinner, the Cube Bar or the Helio Restaurant.
 

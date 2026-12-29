@@ -1,4 +1,4 @@
-# Normandía y Bretaña en dos semanas
+# Normandía y Bretaña en 12 días
 
 **Stato bozza:** 🟡 en elaboración (itinerario e información práctica verificados)
 **Periodo del viaggio:**

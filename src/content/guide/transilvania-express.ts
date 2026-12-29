@@ -319,7 +319,7 @@ export const guidaTransilvaniaExpress: Guida = {
     righe: [
       { voce: "Volo Italia-Bucarest" },
       { voce: "Auto a noleggio con rovinieta", nota: "prezzo non annotato; più carburante e parcheggi" },
-      { voce: "Cassa comune del viaggio", costo: "80-90 € a persona", nota: "attività organizzate, in lei contanti" },
+      { voce: "Attività organizzate", costo: "80-90 € a persona", nota: "in lei contanti" },
       { voce: "Spesa personale media", costo: "120-150 €", nota: "dal viaggio, 2024" },
       { voce: "Palazzo del Parlamento", costo: "85 lei", nota: "circa 16 €" },
       { voce: "Castello di Peleș", costo: "100 lei", nota: "circa 19 €" },
@@ -335,7 +335,7 @@ export const guidaTransilvaniaExpress: Guida = {
       { voce: "Pub crawl a Bucarest", costo: "16 €", nota: "nel viaggio" },
       { voce: "Hotel, 4 notti" },
     ],
-    nota: "Ingressi 2026 dai siti ufficiali; cassa comune, cene e pub crawl sono le cifre del viaggio del 2024. Guide locali, parcheggi e molti locali si pagano in contanti.",
+    nota: "Ingressi 2026 dai siti ufficiali; attività organizzate, cene e pub crawl sono le cifre del viaggio del 2024. Guide locali, parcheggi e molti locali si pagano in contanti.",
     cambio: "Cambio di riferimento: 1 € = 5,3379 lei (BCE, 2/12/2026). 100 lei sono circa 18,70 €.",
     cambioFonti: ["cambio"],
   },

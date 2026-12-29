@@ -150,7 +150,7 @@ Per l'aeroporto conviene uscire con largo margine, soprattutto dal centro: nelle
     Dead Sea.
 
 - **Zona Petra/Wadi Musa (Giorno 3-4)**: anche qui ho dormito in un hotel
-  generico (nome non annotato). Wadi Musa è comoda perché si trova a pochi
+  generico. Wadi Musa è comoda perché si trova a pochi
   minuti a piedi o in navetta dall'ingresso di Petra.
   - **Economici:** Petra Cabin Hostel, Rocky Mountain Hotel (piccolo hotel a
     conduzione familiare, terrazza panoramica).
@@ -158,8 +158,8 @@ Per l'aeroporto conviene uscire con largo margine, soprattutto dal centro: nelle
   - **Più lussuosi:** Petra Moon Luxury Hotel (boutique, vicinissimo
     all'ingresso), Petra Marriott Hotel.
 
-- **Wadi Rum (Giorno 5)**: ho dormito in un campo tendato nel deserto (il nome
-  non lo ricordo), in una classica tenda beduina con cena e colazione incluse e
+- **Wadi Rum (Giorno 5)**: ho dormito in un campo tendato nel deserto,
+  in una classica tenda beduina con cena e colazione incluse e
   un cielo stellato impareggiabile. Nella zona questo tipo di sistemazione è
   diffusissimo, dalle tende semplici alle più recenti «martian dome»/bubble tent.
   - **Campo base, bagno condiviso:** Wadi Rum Bedouin Camp, Bedouin Lifestyle
@@ -168,7 +168,7 @@ Per l'aeroporto conviene uscire con largo margine, soprattutto dal centro: nelle
   - **Luxury desert camp:** Sun City Camp (celebre per i «martian domes»),
     Palmera Camp (tende/bubble panoramiche con bagno privato).
 
-- **Aqaba (Giorno 6)**: ho dormito in un hotel generico (nome non annotato),
+- **Aqaba (Giorno 6)**: ho dormito in un hotel generico,
   comodo perché vicino alla spiaggia e al lungomare.
   - **Economici:** Days Inn Hotel & Suites Aqaba, Extra Traveller (hostel).
   - **Fascia media:** Golden Tulip Aqaba, Bratus Hotel Aqaba.

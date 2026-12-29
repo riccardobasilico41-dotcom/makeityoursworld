@@ -29,19 +29,19 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'before-you-go',
   },
   'sri-lanka-2023': {
-    seoTitle: "Sri Lanka en dos semanas: itinerario de los templos al mar",
+    seoTitle: "Sri Lanka en 12 días: itinerario de los templos al mar",
     seoDescription:
       "Doce días en van con conductor: el triángulo cultural, la subida nocturna al Adam's Peak, el té de Nuwara Eliya, el tren a Ella y el mar del sur.",
-    socialTitle: "Adam's Peak de noche, el tren a Ella y el mar: Sri Lanka en dos semanas",
+    socialTitle: "Adam's Peak de noche, el tren a Ella y el mar: Sri Lanka en 12 días",
     editorialHook:
       "Al Adam's Peak se sube de noche: 2.243 metros por una escalinata iluminada, haciendo cola con cientos de peregrinos.",
     editorialHookType: 'hidden-side',
   },
   'giappone-itinerario': {
-    seoTitle: "Japón en dos semanas: itinerario con Fuji, Kioto y sakura",
+    seoTitle: "Japón en 12 días: itinerario con Fuji, Kioto y sakura",
     seoDescription:
       "Tokio, el monte Fuji, Kioto, Hiroshima, Miyajima, Osaka y Nara en 12 días en abril, con el JR Pass, los onsen y qué saber sobre izakayas y cuentas.",
-    socialTitle: "Sakura casi acabados, el Fuji y los onsen: Japón en dos semanas en abril",
+    socialTitle: "Sakura casi acabados, el Fuji y los onsen: Japón en 12 días en abril",
     editorialHook:
       "Llegué por los sakura con pocos días de retraso: a principios de abril los pétalos ya caían como nieve rosa.",
     editorialHookType: 'wish-i-knew',
@@ -76,7 +76,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
   'florida-road-trip': {
     seoTitle: "Florida en coche en 10 días: itinerario y 7 errores",
     seoDescription:
-      "Casi 1.800 km de los Cayos a Orlando: Key West, los Everglades, parques temáticos, Cabo Cañaveral y Miami Beach. Con caja común de 270 € y qué evitar.",
+      "Casi 1.800 km de los Cayos a Orlando: Key West, los Everglades, parques temáticos, Cabo Cañaveral y Miami Beach. Con 270 € por persona de actividades y coche, y qué evitar.",
     socialTitle: "1.800 km de los Cayos a Orlando: Florida en 10 días y 7 errores a evitar",
     editorialHook:
       "En Florida los peajes son sin efectivo: con el coche de alquiler los cobra la empresa de alquiler, comisión incluida.",
@@ -183,10 +183,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'before-you-go',
   },
   'borneo-itinerario': {
-    seoTitle: "Borneo en dos semanas: Kinabalu, orangutanes, Sipadan",
+    seoTitle: "Borneo en 12 días: Kinabalu, orangutanes, Sipadan",
     seoDescription:
       "Doce días en el Borneo malasio: la subida al Kinabalu, los orangutanes, el río Kinabatangan y Sipadan. Permisos, efectivo, malaria y 9 errores a evitar.",
-    socialTitle: "Kinabalu y Sipadan se reservan con meses de antelación: Borneo en dos semanas y 9 errores a evitar",
+    socialTitle: "Kinabalu y Sipadan se reservan con meses de antelación: Borneo en 12 días y 9 errores a evitar",
     editorialHook:
       "El Kinabalu tiene 160 permisos al día, Sipadan 250: quien intenta reservar sobre el terreno, por lo general, se queda fuera.",
     editorialHookType: 'mistakes',
@@ -201,10 +201,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'secret',
   },
   'arabia-saudita-itinerario': {
-    seoTitle: "Arabia Saudí en dos semanas: Hegra, AlUla y 10 errores",
+    seoTitle: "Arabia Saudí en 12 días: Hegra, AlUla y 10 errores",
     seoDescription:
       "Doce días entre Yeda, Hegra, Riad y las montañas del Asir, con visado online, vuelos internos y coche. Qué reservar primero y 10 errores a evitar.",
-    socialTitle: "Arabia Saudí en dos semanas: por qué Hegra se reserva antes que los vuelos (y otros 9 errores)",
+    socialTitle: "Arabia Saudí en 12 días: por qué Hegra se reserva antes que los vuelos (y otros 9 errores)",
     editorialHook:
       "Hegra tiene cupo: hay que reservarla antes que los vuelos, porque todo el itinerario gira en torno a esa fecha.",
     editorialHookType: 'before-you-go',
@@ -238,10 +238,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'skip-instead',
   },
   'grandi-citta-italia': {
-    seoTitle: "Roma, Florencia, Venecia y Nápoles en dos semanas: 9 errores",
+    seoTitle: "Roma, Florencia, Venecia y Nápoles en 12 días: 9 errores",
     seoDescription:
       "Las cuatro ciudades de arte en 12 días, solo en alta velocidad. Cuándo ir, qué reservar para entrar de verdad y los 9 errores que arruinan el viaje.",
-    socialTitle: "Las grandes ciudades italianas casi siempre se visitan mal: dos semanas bien hechos",
+    socialTitle: "Las grandes ciudades italianas casi siempre se visitan mal: 12 días bien hechos",
     editorialHook:
       "Coliseo, Uffizi, cúpula, Borghese, Última Cena y Pompeya: sin reserva, en ninguno de estos casos se entra.",
     editorialHookType: 'mistakes',
@@ -355,7 +355,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'mistakes',
   },
   'isole-siciliane': {
-    seoTitle: "Égadas, Pantelaria y Lampedusa en dos semanas: 10 errores",
+    seoTitle: "Égadas, Pantelaria y Lampedusa en 12 días: 10 errores",
     seoDescription:
       "Tres archipiélagos sicilianos que no se conectan entre sí, en 12 días entre vuelos, ferris, bici y scooter. Cómo encajarlos, versiones cortas y 10 errores.",
     socialTitle: "Égadas, Pantelaria y Lampedusa en un solo viaje: cómo hacerlo y 10 errores a evitar",
@@ -383,10 +383,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'skip-instead',
   },
   'normandia-bretagna': {
-    seoTitle: "Normandía y Bretaña en dos semanas: itinerario en coche",
+    seoTitle: "Normandía y Bretaña en 12 días: itinerario en coche",
     seoDescription:
       "Doce días en coche: cinco en Normandía entre las playas del desembarco y el Mont-Saint-Michel, siete por la costa bretona. El orden y 4 errores.",
-    socialTitle: "Normandía y Bretaña en dos semanas: por qué importa el orden, y 4 errores a evitar",
+    socialTitle: "Normandía y Bretaña en 12 días: por qué importa el orden, y 4 errores a evitar",
     editorialHook:
       "La bahía del Mont-Saint-Michel no se cruza por cuenta propia, y un museo hay que verlo antes que las playas del desembarco.",
     editorialHookType: 'mistakes',
@@ -765,10 +765,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'comparison',
   },
   'bali-sulawesi-raja-ampat': {
-    seoTitle: "Bali, Célebes y Raja Ampat: itinerario de dos semanas",
+    seoTitle: "Bali, Célebes y Raja Ampat: itinerario de 12 días",
     seoDescription:
       "Bali, el norte de Célebes entre Tangkoko y Bunaken, y Raja Ampat en homestay: vuelos internos, ferri a Waisai, temporadas y versiones con una sola isla.",
-    socialTitle: "Bali, Célebes y Raja Ampat en dos semanas: el mejor mar, sin volver atrás",
+    socialTitle: "Bali, Célebes y Raja Ampat en 12 días: el mejor mar, sin volver atrás",
     editorialHook:
       "De Manado a Sorong hay vuelo directo, y de Sorong a Bali también: así tres islas lejanísimas caben en doce días. Con las versiones solo Célebes y solo Raja Ampat, para elegir según el mes.",
     editorialHookType: 'comparison',
@@ -864,10 +864,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'before-you-go',
   },
   'irlanda-due-irlande': {
-    seoTitle: "Irlanda e Irlanda del Norte en coche en dos semanas",
+    seoTitle: "Irlanda e Irlanda del Norte en coche en 12 días",
     seoDescription:
       "Ruta circular desde Dublín: Kerry, acantilados de Moher, Connemara, Derry, Giant's Causeway y Belfast. Documentos, ETA, conducción por la izquierda.",
-    socialTitle: "Las dos Irlandas en dos semanas: de la República a Belfast, y por qué el norte pide pasaporte",
+    socialTitle: "Las dos Irlandas en 12 días: de la República a Belfast, y por qué el norte pide pasaporte",
     editorialHook:
       "Para entrar en Irlanda del Norte el DNI no basta: hacen falta pasaporte y la ETA británica, aunque llegues en coche desde Dublín.",
     editorialHookType: 'before-you-go',

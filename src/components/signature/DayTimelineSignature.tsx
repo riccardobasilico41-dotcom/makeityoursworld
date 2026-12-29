@@ -138,7 +138,7 @@ export const DayTimelineSignature = forwardRef<
   const chiusi = giorni.length > 3 && !tutti
 
   return (
-    <>
+    <div className="min-w-0">
     <LightboxFoto foto={foto} indice={aperta} onCambia={setAperta} />
     {chiusi && (
       <div className="-mt-4 mb-8 flex justify-end">
@@ -170,7 +170,11 @@ export const DayTimelineSignature = forwardRef<
           .replace(/\s+/g, ' ')
           .trim()
           .split(/(?<=[.!?])\s/)[0]
-          ?.slice(0, 180)
+        // oltre circa 180 caratteri: taglio a fine parola, con i puntini
+        const anticipoBreve =
+          anticipo && anticipo.length > 180
+            ? anticipo.slice(0, 180).replace(/[\s,;:.!?—–-]+\S*$/, '').replace(/[\s,;:—–-]+$/, '') + '…'
+            : anticipo
 
         return (
           // <li> figlio diretto di <ol> (HTML valido); l'animazione sta dentro, sul contenuto.
@@ -208,7 +212,7 @@ export const DayTimelineSignature = forwardRef<
                           <span className="min-w-0">{info.tratta}</span>
                         </p>
                       )}
-                      {anticipo && <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-stone">{anticipo}</p>}
+                      {anticipoBreve && <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-stone">{anticipoBreve}</p>}
                       <button
                         type="button"
                         onClick={() => apri(i)}
@@ -350,6 +354,6 @@ export const DayTimelineSignature = forwardRef<
         )
       })}
     </ol>
-    </>
+    </div>
   )
 })

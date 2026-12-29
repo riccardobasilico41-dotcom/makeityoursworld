@@ -1,4 +1,4 @@
-# Le due Irlande: dalla Repubblica all'Irlanda del Nord in due settimane
+# Le due Irlande: dalla Repubblica all'Irlanda del Nord in 12 giorni
 
 **Stato bozza:** 🟡 in lavorazione (viaggio fatto da Rick; informazioni pratiche verificate a ottobre-novembre 2026 e da ricontrollare prima di partire; ricordi in prima persona solo quelli dati da Rick, nessuno inventato)
 **Periodo del viaggio:**

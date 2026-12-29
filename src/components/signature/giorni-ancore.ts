@@ -1,6 +1,11 @@
-/** Numero del giorno letto dal titolo «Giorno N — …» (o «Day N», «Día N»), altrimenti la posizione nella timeline. */
+/**
+ * Numero del giorno letto dal titolo «Giorno N — …» (o «Day N», «Día N»), altrimenti la posizione
+ * nella timeline. Un intervallo («Giorno 2-4») resta intervallo: il giorno dopo è il 5, senza salti.
+ */
 export function numeroGiorno(titolo: string, indice: number): string {
-  return titolo.match(/(?:Giorno|Day|Día)\s+(\d+)/i)?.[1] ?? String(indice + 1)
+  const m = titolo.match(/(?:Giorno|Day|Día)\s+(\d+)(?:\s*[-–]\s*(\d+))?/i)
+  if (!m) return String(indice + 1)
+  return m[2] ? `${m[1]}-${m[2]}` : m[1]
 }
 
 /** Ancora di ogni giorno: per posizione, così resta unica anche se due titoli hanno lo stesso numero. */

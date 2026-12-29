@@ -32,7 +32,7 @@ export const destinazioniFlorida: Destinazione[] = [
     comeSpostarsi: 'Uber o Lyft (unos 30-40 $ desde el aeropuerto, 15 $ entre Mid Beach y South Beach); coche de alquiler para el resto del tour.',
     periodoMigliore: 'todo el año, cálido y húmedo',
     costi: "Aparcamiento en la calle en Mid Beach 3 $/hora las 24 horas; tour Art Deco 30 $ en el viaje, hoy 50 $ (2026). Presupuesto bajo unos 120-180 € al día por persona (hostel, autobús y comida cubana en Little Havana); medio 250-400 € (hotel de gama media en Miami Beach, Uber, un museo y cena en restaurante); alto desde 600 € (hotel de lujo, beach clubs y locales). En enero de 2026 una habitación en Miami-Dade costaba de media casi 280 $ la noche, y en Miami Beach entre mediados de febrero y mediados de abril se superaban los 640 $ (2026).",
-    erroriDaEvitare: ['Añadir la propina (18-20 %) sin comprobar si ya está incluida en la cuenta', 'Pagar con el fondo común sin haber comprobado la resort fee del hotel'],
+    erroriDaEvitare: ['Añadir la propina (18-20 %) sin comprobar si ya está incluida en la cuenta', 'Pagar el hotel sin haber comprobado su resort fee'],
     miaEsperienza:
       'Little Havana, con los ancianos cubanos que cada día juegan al dominó en el Domino Park, fue la joya menos turística de Miami: un trozo de vida cotidiana lejos de los circuitos más trillados.',
     luoghi: [

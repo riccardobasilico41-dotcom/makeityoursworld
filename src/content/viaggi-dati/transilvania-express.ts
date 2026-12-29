@@ -96,7 +96,7 @@ export const transilvaniaExpressMeta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Voli', valore: undefined },
-    { etichetta: 'Cassa comune', valore: '80-90 € a persona' },
+    { etichetta: 'Attività organizzate', valore: '80-90 € a persona' },
     { etichetta: 'Spesa media personale', valore: '120-150 €' },
     { etichetta: 'Terme di Bucarest (facoltative)', valore: 'zona Galaxy 141-151 lei la giornata (circa 26-28 €); The Palm ed Elysium di più' },
     { etichetta: 'Totale', valore: undefined },

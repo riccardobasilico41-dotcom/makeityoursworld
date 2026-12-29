@@ -1,4 +1,4 @@
-# Sri Lanka en dos semanas: de los templos antiguos al té de Nuwara Eliya, hasta las playas del sur
+# Sri Lanka en 12 días: de los templos antiguos al té de Nuwara Eliya, hasta las playas del sur
 
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:** 11-22 de noviembre de 2023
@@ -20,7 +20,7 @@ De la noche del Adam's Peak recuerdo sobre todo el esfuerzo compartido: salir en
   viaje costaba unos 70 € por persona, pero desde el 25 de mayo de 2026 la ETA es gratuita
   para los titulares de pasaporte italiano (y de otros países de una lista). Las condiciones cambian: conviene
   comprobarlas siempre antes de partir.*
-- **Presupuesto:** caja común de salida recomendada 250 € por persona (basta
+- **Presupuesto:** para los gastos sobre el terreno recomiendo salir con 250 € por persona (basta
   incluso con actividades extra), más una media de otros 200 € por persona durante el
   viaje para comida, bebidas, agua, recuerdos y masajes.
 - **Cómo me moví:** furgoneta privada con conductor angloparlante durante todo el

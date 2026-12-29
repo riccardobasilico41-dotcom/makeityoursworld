@@ -1,4 +1,4 @@
-# Bali, Sulawesi e Raja Ampat in due settimane: dalle risaie ai reef più ricchi del mondo
+# Bali, Sulawesi e Raja Ampat in 12 giorni: dalle risaie ai reef più ricchi del mondo
 
 **Stato bozza:** 🟡 in lavorazione (Bali, Sulawesi e Raja Ampat li ha visti Rick, Raja Ampat ad agosto 2026; voli, traghetti e prezzi verificati il 5 novembre 2026 su fonti ufficiali e di settore, da ricontrollare prima di partire. Importo del permesso di Raja Ampat per gli stranieri non confermato)
 **Periodo del viaggio:** Raja Ampat ad agosto 2026

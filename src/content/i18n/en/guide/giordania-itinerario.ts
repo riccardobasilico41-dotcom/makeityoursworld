@@ -77,7 +77,7 @@ export const guidaGiordania: Guida = {
           fonti: ['zajal'],
         },
       ],
-      dormire: 'Hotel in central Amman; the name is not noted in my travel documents. The area between the Roman Theatre and Rainbow Street lets you get around on foot.',
+      dormire: 'Hotel in central Amman. The area between the Roman Theatre and Rainbow Street lets you get around on foot.',
       costiNoti: ['Dinner at Zajal: about 15 JOD'],
     },
     {
@@ -195,7 +195,7 @@ export const guidaGiordania: Guida = {
         },
       ],
       mangiare: [],
-      dormire: 'Hotel in Wadi Musa (name not noted), a few minutes from the Petra entrance. Two nights in a row here.',
+      dormire: 'Hotel in Wadi Musa, a few minutes from the Petra entrance. Two nights in a row here.',
       nota: 'In the programme Mount Nebo came after Karak. On the map it is 10 km from Madaba and 27 from the Dead Sea: if you organise it yourself, it is quicker to see it in the morning, before heading south.',
     },
     {
@@ -317,7 +317,7 @@ export const guidaGiordania: Guida = {
           fonti: [],
         },
       ],
-      dormire: 'Hotel in Aqaba near the beach and the seafront (name not noted).',
+      dormire: 'Hotel in Aqaba near the beach and the seafront.',
       nota: 'Aqaba also has an Italian Honorary Vice Consulate: the numbers are on the emergencies page.',
     },
     {
@@ -363,7 +363,7 @@ export const guidaGiordania: Guida = {
           fonti: ['lp-rainbow'],
         },
       ],
-      dormire: 'Hotel in central Amman (name not noted).',
+      dormire: 'Hotel in central Amman.',
       costiNoti: ['Desert buggy, 2 hours (adventure option): 40 JOD'],
     },
     {
@@ -702,7 +702,6 @@ export const guidaGiordania: Guida = {
     'Prices of SIMs and eSIMs, taxi fare from the airport, usual tips',
     'Phone numbers of Talet Al Jabal, C.Ling, Suzana and Sheikh El Harah; whether the Soho and Hangover shops in Madaba exist',
     'Single-source numbers (Hikayet Sitti, Al Yakhor): I printed them with a warning, confirm them',
-    'Names of the hotels in Amman, Wadi Musa and Aqaba (not noted in my documents) and of the camp in Wadi Rum (I do not remember it)',
     'Phone numbers of South Shouneh Hospital and the government hospital in Karak',
   ],
   fonti: [

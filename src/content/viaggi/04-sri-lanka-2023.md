@@ -1,4 +1,4 @@
-# Sri Lanka in due settimane: dai templi antichi al tè di Nuwara Eliya, fino alle spiagge del sud
+# Sri Lanka in 12 giorni: dai templi antichi al tè di Nuwara Eliya, fino alle spiagge del sud
 
 **Stato bozza:** 🟡 in lavorazione (itinerario completo, orari trasformati in fasce
 orarie descrittive, correzioni rispetto al programma originale e aneddoti
@@ -23,8 +23,8 @@ Della notte dell'Adam's Peak ricordo soprattutto la fatica condivisa: partire ne
   viaggio costava circa 70 € a persona, ma dal 25 maggio 2026 l'ETA è gratuita
   per i titolari di passaporto italiano. Le condizioni cambiano: conviene
   controllarle sempre prima di partire.*
-- **Budget:** cassa comune di partenza consigliata 250 € a testa (basta
-  anche con attività extra), più una media di altri 200 € a testa durante il
+- **Budget:** per le spese sul posto consiglio di partire con 250 € a persona (bastano
+  anche con attività extra), più una media di altri 200 € a persona durante il
   viaggio per cibo, bevande, acqua, souvenir e massaggi.
 - **Come mi sono mosso:** van privato con autista anglofono per tutto il
   viaggio (incluso nel pacchetto), un tratto in treno panoramico da Nuwara

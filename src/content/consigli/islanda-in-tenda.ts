@@ -41,7 +41,7 @@ Nei campeggi si paga a persona, a volte con un piccolo supplemento per la tenda.
 - **Camp Egilsstaðir**: circa 2.000-2.400 ISK, con lavanderia e cucine al chiuso;
 - **Hamrar ad [Akureyri](/destinazioni/islanda/akureyri)**: circa 1.500 ISK a persona più la tenda.
 
-I campeggi più grandi, come quello di [Ásbyrgi](/destinazioni/islanda/asbyrgi), d’estate conviene prenotarli. La spesa vera è il resto: auto, benzina e cibo. Il cibo costa tanto, davvero tanto. Noi avevamo una cassa comune e cucinavamo quasi sempre al campeggio; la spesa grossa si fa nei Krónan o Bónus dei paesi più grandi (noi a Hvolsvöllur, Akureyri, Borgarnes), perché più avanti i supermercati sono pochi. Alcolici e caffè sono carissimi: meglio portarli da casa o prenderli al duty-free all’arrivo.
+I campeggi più grandi, come quello di [Ásbyrgi](/destinazioni/islanda/asbyrgi), d’estate conviene prenotarli. La spesa vera è il resto: auto, benzina e cibo. Il cibo costa tanto, davvero tanto. Noi dividevamo la spesa a persona e cucinavamo quasi sempre al campeggio; la spesa grossa si fa nei Krónan o Bónus dei paesi più grandi (noi a Hvolsvöllur, Akureyri, Borgarnes), perché più avanti i supermercati sono pochi. Alcolici e caffè sono carissimi: meglio portarli da casa o prenderli al duty-free all’arrivo.
 
 ## Noleggiare tenda e auto
 Non serve portare la tenda dall’Italia. Noi l’abbiamo presa da **RENTATENT**, a Kópavogur (Vesturvör 32b, apre alle 9), e l’abbiamo riconsegnata a Reykjavík l’ultimo giorno. L’auto era di **Sixt**, ritirata all’aeroporto di Keflavík. Per luglio e agosto entrambe vanno prenotate settimane prima.
@@ -114,7 +114,7 @@ Campsites charge per person, sometimes with a small fee for the tent. The prices
 - **Camp Egilsstaðir**: about 2,000-2,400 ISK, with laundry and indoor kitchens;
 - **Hamrar in [Akureyri](/destinazioni/islanda/akureyri)**: about 1,500 ISK per person plus the tent.
 
-Bigger campsites such as [Ásbyrgi](/destinazioni/islanda/asbyrgi) are worth booking in summer. The real costs are the car, fuel and food. Food is expensive, really expensive. We kept a shared kitty and cooked at the campsite almost every night; do your big shop at Krónan or Bónus in the larger towns (we used Hvolsvöllur, Akureyri and Borgarnes), because supermarkets thin out further on. Alcohol and coffee cost a fortune: bring them from home or buy at the arrivals duty-free.
+Bigger campsites such as [Ásbyrgi](/destinazioni/islanda/asbyrgi) are worth booking in summer. The real costs are the car, fuel and food. Food is expensive, really expensive. We split the groceries per person and cooked at the campsite almost every night; do your big shop at Krónan or Bónus in the larger towns (we used Hvolsvöllur, Akureyri and Borgarnes), because supermarkets thin out further on. Alcohol and coffee cost a fortune: bring them from home or buy at the arrivals duty-free.
 
 ## Renting a tent and a car
 You don’t need to fly with a tent. We rented ours from **RENTATENT** in Kópavogur (Vesturvör 32b, opens at 9am) and returned it in Reykjavík on the last day. The car came from **Sixt**, picked up at Keflavík airport. For July and August, book both weeks ahead.
@@ -187,7 +187,7 @@ Los campings cobran por persona, a veces con un pequeño suplemento por la tiend
 - **Camp Egilsstaðir**: unos 2.000-2.400 ISK, con lavandería y cocinas cubiertas;
 - **Hamrar en [Akureyri](/destinazioni/islanda/akureyri)**: unos 1.500 ISK por persona más la tienda.
 
-Los campings grandes, como el de [Ásbyrgi](/destinazioni/islanda/asbyrgi), conviene reservarlos en verano. El gasto fuerte es lo demás: coche, gasolina y comida. La comida es cara, muy cara. Teníamos un bote común y cocinábamos casi siempre en el camping; la compra grande se hace en los Krónan o Bónus de los pueblos más grandes (nosotros en Hvolsvöllur, Akureyri y Borgarnes), porque más adelante hay pocos supermercados. El alcohol y el café son carísimos: mejor traerlos de casa o comprarlos en el duty-free de llegada.
+Los campings grandes, como el de [Ásbyrgi](/destinazioni/islanda/asbyrgi), conviene reservarlos en verano. El gasto fuerte es lo demás: coche, gasolina y comida. La comida es cara, muy cara. Repartíamos la compra por persona y cocinábamos casi siempre en el camping; la compra grande se hace en los Krónan o Bónus de los pueblos más grandes (nosotros en Hvolsvöllur, Akureyri y Borgarnes), porque más adelante hay pocos supermercados. El alcohol y el café son carísimos: mejor traerlos de casa o comprarlos en el duty-free de llegada.
 
 ## Alquilar tienda y coche
 No hace falta llevar la tienda desde casa. Nosotros la alquilamos en **RENTATENT**, en Kópavogur (Vesturvör 32b, abre a las 9), y la devolvimos en Reikiavik el último día. El coche era de **Sixt**, recogido en el aeropuerto de Keflavík. Para julio y agosto hay que reservar ambos con semanas de antelación.

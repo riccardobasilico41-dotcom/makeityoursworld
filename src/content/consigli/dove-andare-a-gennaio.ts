@@ -31,7 +31,7 @@ Stagione secca, mare calmo e visibilità ottima per lo snorkeling, con 31 °C di
 Gennaio apre la finestra più asciutta, con mare calmo per le escursioni in barca tra le lagune di [El Nido](/destinazioni/filippine/el-nido) e [Coron](/destinazioni/filippine/coron). Massime di 31 °C e poca pioggia; il budget medio è sui 110 € al giorno, con barche e voli interni come voci principali. L'[itinerario di 18 giorni nelle Filippine](/viaggi/filippine-itinerario) unisce Palawan a Bohol e Siargao.
 
 ### Sri Lanka, costa sud-ovest
-Costa sud-ovest e altopiano sono asciutti, ed è la stagione per salire all'alba sull'Adam's Peak da [Nallathanniya](/destinazioni/sri-lanka/nallathanniya). Sull'altopiano di Kandy si va dai 27 °C di giorno ai 18 di notte, al mare fa più caldo. In fascia media circa 90 € al giorno; il [viaggio di due settimane in Sri Lanka](/viaggi/sri-lanka-2023) chiude sul mare di [Hikkaduwa](/destinazioni/sri-lanka/hikkaduwa).
+Costa sud-ovest e altopiano sono asciutti, ed è la stagione per salire all'alba sull'Adam's Peak da [Nallathanniya](/destinazioni/sri-lanka/nallathanniya). Sull'altopiano di Kandy si va dai 27 °C di giorno ai 18 di notte, al mare fa più caldo. In fascia media circa 90 € al giorno; il [viaggio di 12 giorni in Sri Lanka](/viaggi/sri-lanka-2023) chiude sul mare di [Hikkaduwa](/destinazioni/sri-lanka/hikkaduwa).
 
 ## Cultura
 
@@ -42,7 +42,7 @@ Giornate sui 23 °C a Jaipur e minime di 8: il clima giusto per forti e palazzi.
 È alta stagione nei siti, con cielo terso, 23 °C di giorno e notti fredde, intorno ai 7. Il Mar Rosso è fresco ma balneabile per chi non teme l'acqua sui 22 gradi. La spesa media è sui 105 € al giorno, con gli ingressi da stranieri che pesano; [Luxor](/destinazioni/egitto/luxor) e il [Cairo](/destinazioni/egitto/cairo) sono nel [viaggio di 11 giorni](/viaggi/egitto-mare-luxor-cairo).
 
 ### Arabia Saudita, AlUla
-Gennaio è il mese di [AlUla](/destinazioni/arabia-saudita/alula) e del deserto: 20 °C di giorno, notti fresche, niente pioggia. Gli alloggi ad AlUla sono pochi e cari e la media sale a circa 175 € al giorno. Le tombe nabatee di Hegra sono una delle tappe dell'[Arabia Saudita in due settimane](/viaggi/arabia-saudita-itinerario).
+Gennaio è il mese di [AlUla](/destinazioni/arabia-saudita/alula) e del deserto: 20 °C di giorno, notti fresche, niente pioggia. Gli alloggi ad AlUla sono pochi e cari e la media sale a circa 175 € al giorno. Le tombe nabatee di Hegra sono una delle tappe dell'[Arabia Saudita in 12 giorni](/viaggi/arabia-saudita-itinerario).
 
 ## Natura
 
@@ -101,7 +101,7 @@ Dry season, calm sea and excellent visibility for snorkelling, with 31 °C by da
 January opens the driest window, with calm water for boat trips among the lagoons of [El Nido](/destinazioni/filippine/el-nido) and [Coron](/destinazioni/filippine/coron). Highs of 31 °C and little rain; a mid-range budget is about €110 a day, with boats and domestic flights as the main costs. The [18-day Philippines itinerary](/viaggi/filippine-itinerario) pairs Palawan with Bohol and Siargao.
 
 ### Sri Lanka, south-west coast
-The south-west coast and the hill country are dry, and it is the season for the dawn climb of Adam's Peak from [Nallathanniya](/destinazioni/sri-lanka/nallathanniya). Around Kandy it ranges from 27 °C by day to 18 at night, and the coast is warmer. About €90 a day mid-range; the [two-week Sri Lanka trip](/viaggi/sri-lanka-2023) ends by the sea at [Hikkaduwa](/destinazioni/sri-lanka/hikkaduwa).
+The south-west coast and the hill country are dry, and it is the season for the dawn climb of Adam's Peak from [Nallathanniya](/destinazioni/sri-lanka/nallathanniya). Around Kandy it ranges from 27 °C by day to 18 at night, and the coast is warmer. About €90 a day mid-range; the [12-day Sri Lanka trip](/viaggi/sri-lanka-2023) ends by the sea at [Hikkaduwa](/destinazioni/sri-lanka/hikkaduwa).
 
 ## Culture
 
@@ -112,7 +112,7 @@ Days around 23 °C in Jaipur and lows of 8: the right weather for forts and pala
 High season at the sites, with clear skies, 23 °C by day and cold nights around 7. The Red Sea is cool but swimmable if water around 22 °C doesn't put you off. Mid-range spending is about €105 a day, with foreigner ticket prices adding up; [Luxor](/destinazioni/egitto/luxor) and [Cairo](/destinazioni/egitto/cairo) are part of the [11-day trip](/viaggi/egitto-mare-luxor-cairo).
 
 ### Saudi Arabia, AlUla
-January is the month for [AlUla](/destinazioni/arabia-saudita/alula) and the desert: 20 °C by day, cool nights, no rain. Accommodation in AlUla is scarce and expensive, pushing the mid-range average to about €175 a day. The Nabataean tombs of Hegra are a stop on [Saudi Arabia in two weeks](/viaggi/arabia-saudita-itinerario).
+January is the month for [AlUla](/destinazioni/arabia-saudita/alula) and the desert: 20 °C by day, cool nights, no rain. Accommodation in AlUla is scarce and expensive, pushing the mid-range average to about €175 a day. The Nabataean tombs of Hegra are a stop on [Saudi Arabia in 12 days](/viaggi/arabia-saudita-itinerario).
 
 ## Nature
 
@@ -171,7 +171,7 @@ Temporada seca, mar en calma y visibilidad excelente para el snorkel, con 31 °C
 Enero abre la ventana más seca, con mar tranquilo para las excursiones en barco entre las lagunas de [El Nido](/destinazioni/filippine/el-nido) y [Coron](/destinazioni/filippine/coron). Máximas de 31 °C y poca lluvia; el presupuesto medio ronda los 110 € al día, con barcos y vuelos internos como gastos principales. El [itinerario de 18 días por Filipinas](/viaggi/filippine-itinerario) une Palawan con Bohol y Siargao.
 
 ### Sri Lanka, costa suroeste
-La costa suroeste y las tierras altas están secas, y es la temporada para subir al amanecer al Adam's Peak desde [Nallathanniya](/destinazioni/sri-lanka/nallathanniya). En la zona de Kandy se va de 27 °C de día a 18 de noche, y en la costa hace más calor. Unos 90 € al día en gama media; el [viaje de dos semanas por Sri Lanka](/viaggi/sri-lanka-2023) termina en el mar de [Hikkaduwa](/destinazioni/sri-lanka/hikkaduwa).
+La costa suroeste y las tierras altas están secas, y es la temporada para subir al amanecer al Adam's Peak desde [Nallathanniya](/destinazioni/sri-lanka/nallathanniya). En la zona de Kandy se va de 27 °C de día a 18 de noche, y en la costa hace más calor. Unos 90 € al día en gama media; el [viaje de 12 días por Sri Lanka](/viaggi/sri-lanka-2023) termina en el mar de [Hikkaduwa](/destinazioni/sri-lanka/hikkaduwa).
 
 ## Cultura
 
@@ -182,7 +182,7 @@ Días de unos 23 °C en Jaipur y mínimas de 8: el clima justo para fuertes y pa
 Temporada alta en los yacimientos, con cielo limpio, 23 °C de día y noches frías, sobre los 7. El mar Rojo está fresco pero se puede nadar si el agua a unos 22 grados no echa para atrás. El gasto medio ronda los 105 € al día, con las entradas para extranjeros pesando bastante; [Luxor](/destinazioni/egitto/luxor) y [El Cairo](/destinazioni/egitto/cairo) están en el [viaje de 11 días](/viaggi/egitto-mare-luxor-cairo).
 
 ### Arabia Saudí, AlUla
-Enero es el mes de [AlUla](/destinazioni/arabia-saudita/alula) y del desierto: 20 °C de día, noches frescas, nada de lluvia. En AlUla hay pocos alojamientos y caros, y la media sube a unos 175 € al día. Las tumbas nabateas de Hegra son una de las etapas de [Arabia Saudí en dos semanas](/viaggi/arabia-saudita-itinerario).
+Enero es el mes de [AlUla](/destinazioni/arabia-saudita/alula) y del desierto: 20 °C de día, noches frescas, nada de lluvia. En AlUla hay pocos alojamientos y caros, y la media sube a unos 175 € al día. Las tumbas nabateas de Hegra son una de las etapas de [Arabia Saudí en 12 días](/viaggi/arabia-saudita-itinerario).
 
 ## Naturaleza
 

@@ -11,7 +11,7 @@ export const florida: Paese = {
     "Ten days and almost 1,800 km at the wheel: the turquoise of the Keys, the Everglades swamp, the golden kitsch of Orlando and the NASA rockets at Cape Canaveral, and to finish the beaches and nightlife of Miami Beach.",
   periodoMigliore: "hot and humid climate all year, with very rainy summers and hurricane risk in season",
   durataConsigliata: '10 days, 9 nights',
-  budgetIndicativo: "starting shared kitty €270 per person, plus $900-1,000 each of average personal spending, flights excluded",
+  budgetIndicativo: "€270 per person for activities and the car, plus $900-1,000 each of average personal spending, flights excluded",
   scheda: {
     documenti:
       "Electronic passport valid beyond the return date (at least 3 months is better) and ESTA authorization for tourist stays of up to 90 days. Since September 30, 2025 the ESTA costs $40.27, almost double the previous $21, and is valid for 2 years. Anyone who has been to Cuba on or after 12 January 2021 can't use it and has to apply for a proper visa (€150-250, with waiting times of 30-45 days).",

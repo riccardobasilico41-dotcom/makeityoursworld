@@ -3,7 +3,7 @@ import type { FonteGuida, Guida } from './types'
 /**
  * Guida PDF «Islanda in tenda, Ring Road». Il racconto viene da
  * src/content/viaggi/02-islanda-2023.md e da src/content/viaggi-dati/islanda-2023.ts.
- * Il «Giorno 0» del sito (partenza dall'Italia) è dentro la scheda 1.
+ * La sezione «Prima di partire» del sito (partenza dall'Italia) è dentro la scheda 1.
  *
  * Prima persona solo per i ricordi confermati dall'autore: Kaffi Duus (prima e
  * ultima sera), l'eruzione del Litli-Hrútur, il relitto del DC-3 di notte, il
@@ -61,7 +61,7 @@ export const guidaIslanda2023: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    'Alle due di notte, davanti al relitto del DC-3 di Sólheimasandur, c\'era ancora luce. Poi il risveglio in tenda accanto alla cascata, e il kayak tra gli iceberg di Jökulsárlón con le foche intorno. Nove giorni sulla Ring Road con amici, un\'auto a noleggio, una tenda presa a Kópavogur e una cassa comune per la spesa.',
+    'Alle due di notte, davanti al relitto del DC-3 di Sólheimasandur, c\'era ancora luce. Poi il risveglio in tenda accanto alla cascata, e il kayak tra gli iceberg di Jökulsárlón con le foche intorno. Nove giorni sulla Ring Road con amici, un\'auto a noleggio, una tenda presa a Kópavogur e la spesa divisa a persona.',
     'Qui ci sono le tratte con chilometri e tempi, i campeggi, i parcheggi a pagamento, la tassa chilometrica sulle auto a noleggio in vigore dal 2026, lo stato dell\'area vulcanica di Reykjanes, l\'assistenza consolare e gli ospedali, e un frasario di islandese. Il «Giorno 0» del sito, la partenza, è dentro la prima scheda.',
     'Se lo rifacessi lascerei più margine tra una tappa e l\'altra. A noi si è scaricata la batteria dell\'auto: carro attrezzi pagato caro, senza assistenza stradale, e alcune tappe saltate. Ho ricontrollato i dati a dicembre 2026; prima di partire guarda sempre la fonte.',
   ],
@@ -442,7 +442,7 @@ export const guidaIslanda2023: Guida = {
       { voce: 'Whale watching', costo: 'da 12.990 ISK', nota: 'circa 95 € in barca grande; il RIB costa di più' },
       { voce: 'Blue Lagoon', costo: 'da 11.990 ISK', nota: 'circa 87,50 €' },
       { voce: 'Torre di Hallgrímskirkja', costo: '1.500 ISK' },
-      { voce: 'Spesa e pasti', nota: 'cassa comune; il cibo costa molto: portane un po\' da casa' },
+      { voce: 'Spesa e pasti', nota: 'divisi a persona; il cibo costa molto: portane un po\' da casa' },
       { voce: 'Carro attrezzi senza assistenza stradale', nota: 'nel viaggio, «un sacco di soldi»: meglio la copertura nel noleggio' },
     ],
     nota: 'Un totale nel viaggio non è stato calcolato. Le cifre sono tariffe 2026 pubblicate o quelle annotate nel viaggio. Si paga quasi tutto con carta.',

@@ -11,7 +11,7 @@ export const transilvania: Paese = {
     'Five full days on the road between Wallachia and Transylvania: Peleș Castle, the "Dracula\'s Castle" at Bran, the underground salt mine of Salina Turda and the Transfăgărășan, one of the most famous scenic roads in the world, with mountain hairpin bends and bear sightings from the car window.',
   periodoMigliore: 'Halloween long weekend or early November, with cold weather that is often rainy or snowy',
   durataConsigliata: '5 days, 4 nights',
-  budgetIndicativo: 'about €80-90 in shared funds, plus €120-150 of average personal spending',
+  budgetIndicativo: 'about €80-90 per person for organised activities, plus €120-150 of average personal spending',
   scheda: {
     documenti:
       "Romania is in the European Union and, since January 1, 2025, is a full member of the Schengen area at land borders too: EU citizens only need a national ID card or passport; UK and US citizens need a passport and can stay up to 90 days in any 180 without a visa. An EU driving licence is valid with no conversion or international permit.",

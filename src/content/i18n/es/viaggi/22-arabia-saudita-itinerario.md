@@ -1,4 +1,4 @@
-# Arabia Saudí en dos semanas: Yeda, Hegra, Riad y las montañas del Asir
+# Arabia Saudí en 12 días: Yeda, Hegra, Riad y las montañas del Asir
 
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:** marzo

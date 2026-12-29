@@ -1,4 +1,4 @@
-# Bali, Sulawesi and Raja Ampat in Two Weeks: From Rice Terraces to the Richest Reefs in the World
+# Bali, Sulawesi and Raja Ampat in 12 Days: From Rice Terraces to the Richest Reefs in the World
 
 **Stato bozza:** 🟡 work in progress (Rick has seen Bali, Sulawesi and Raja Ampat, Raja Ampat in August 2026; flights, ferries and prices checked on November 5, 2026 against official and industry sources, to be rechecked before you go. The Raja Ampat permit amount for foreigners is not confirmed)
 **Periodo del viaggio:** Raja Ampat in August 2026

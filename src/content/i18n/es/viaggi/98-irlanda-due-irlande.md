@@ -1,4 +1,4 @@
-# Las dos Irlandas: de la República a Irlanda del Norte en dos semanas
+# Las dos Irlandas: de la República a Irlanda del Norte en 12 días
 
 **Stato bozza:** 🟡 en elaboración (viaje hecho por Rick; información práctica verificada en octubre-noviembre de 2026, a comprobar antes de salir; recuerdos en primera persona solo los que da Rick, ninguno inventado)
 **Periodo del viaggio:**

@@ -9,7 +9,7 @@ export const sriLanka: Paese = {
     "Doce días en furgoneta privada: el triángulo cultural budista, la subida nocturna al Adam's Peak, las plantaciones de té de Nuwara Eliya, el tren panorámico hasta Ella y las playas del sur. En poco más de una semana y media atravesamos paisajes muy distintos entre sí.",
   periodoMigliore: "noviembre: temporada alta para el Adam's Peak y los safaris del norte-centro, pero ya temporada baja por las lluvias en la costa oeste y sur",
   durataConsigliata: '12 días, 11 noches',
-  budgetIndicativo: 'unos 250 € por persona de caja común a la salida, más otros 200 € por persona durante el viaje para comida, bebidas y actividades extra',
+  budgetIndicativo: 'unos 250 € por persona para los gastos sobre el terreno, a tener a la salida, más otros 200 € por persona durante el viaje para comida, bebidas y actividades extra',
   scheda: {
     documenti:
       "Pasaporte con al menos 6 meses de validez. La ETA (autorización electrónica) sigue siendo obligatoria y se solicita en eta.gov.lk, pero desde el 25 de mayo de 2026 es gratuita para quien tiene pasaporte italiano (y para otras nacionalidades de una lista que conviene comprobar en eta.gov.lk); antes costaba unos 70 € por persona. Vale 30 días. La vacunación contra la fiebre amarilla es obligatoria solo para quien llega de un país de riesgo.",

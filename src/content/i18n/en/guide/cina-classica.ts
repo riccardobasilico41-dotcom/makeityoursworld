@@ -5,7 +5,7 @@ import type { Guida } from '@/content/guide/types'
  *
  * PDF guide «Classic China». The story comes from src/content/viaggi/16-cina-classica.md
  * (15 days with friends, independently, high-speed trains).
- * Entry, emergencies, embassy and consulates, health: Viaggiare Sicuri (updated 8 Oct 2026).
+ * Entry, emergencies, embassy and consulates, health: Viaggiare Sicuri (updated 1 Dec 2026).
  * Forbidden City: official Palace Museum website (consulted on 2 Nov 2026).
  * Simatai and Gubei Water Town (evening visit): TravelChinaGuide, updated 30 Nov 2026; the official site wtown.com
  * does not publish prices and opening hours in a readable form (consulted on 3 Dec 2026).
@@ -22,17 +22,17 @@ export const guidaCinaClassica: Guida = {
   titolo: 'Classic China',
   sottotitolo: 'Beijing, Xi\'an, Shanghai, Hong Kong and Macao in fifteen days of fast trains, with everything you need to sort out before you leave.',
   autore: 'Rick',
-  verificatoAl: 'November 2026',
+  verificatoAl: 'December 2026',
   intro: [
     'I did this trip with friends, independently: fifteen days from Beijing to Hong Kong on high-speed trains booked from Italy, and Macao as a day trip.',
     'In China almost nothing works the way it does elsewhere: credit cards, maps, tickets bought on the spot. This guide is mainly for sorting out in advance the four things that make or break the trip (payments, connection, trains, museum bookings), and then for keeping times, distances, coordinates and emergency numbers in your pocket.',
-    'I rechecked the entry rules and contacts in November 2026. Many Chinese websites cannot be accessed from abroad: where I could not check a price or an opening time I left it out, and I tell you where to check it.',
+    'I rechecked the entry rules and contacts in December 2026. Many Chinese websites cannot be accessed from abroad: where I could not check a price or an opening time I left it out, and I tell you where to check it.',
   ],
   cosaInPiu: [
     'A page for each day with distances, times, GPS coordinates and a QR code to the website page',
     'The list of things to do at home: Alipay or WeChat Pay, eSIM or VPN, 12306 account, bookings in your name',
     'Forbidden City with official opening hours and tickets',
-    'Visa exemption until 31 December 2026, online arrival card, Hong Kong and Macao borders',
+    'Visa exemption until 31 December 2028, online arrival card, Hong Kong and Macao borders',
     'Italian Embassy in Beijing, Italian consulates in Shanghai and Hong Kong, emergency numbers',
     'Mandarin phrasebook with the characters to show',
   ],
@@ -406,7 +406,7 @@ export const guidaCinaClassica: Guida = {
       titolo: 'Documents and entry',
       righe: [
         { voce: 'Passport', valore: 'At least 6 months of remaining validity.', fonti: ['vs'] },
-        { voce: 'Visa', valore: 'Until 31 December 2026 Italian citizens with an ordinary passport enter without a visa for tourism, for up to 30 days; anyone travelling from 2027 must check again whether the exemption has been extended. No visas are issued at the border.', fonti: ['vs'] },
+        { voce: 'Visa', valore: 'Until 31 December 2028 Italian citizens with an ordinary passport enter without a visa for tourism, for up to 30 days, and so do UK and most EU citizens; anyone travelling after 2028 must check again whether the exemption has been extended. US citizens need a visa, unless they use the 240-hour visa-free transit to a third country. No visas are issued at the border.', fonti: ['vs'] },
         { voce: 'Arrival card', valore: 'Since 20 November 2025 it is filled in online before arrival, on the National Immigration Administration website (s.nia.gov.cn) or with the «Immigration Bureau 12367» app.', fonti: ['vs'] },
         { voce: 'Registration', valore: 'Within 24 hours of arrival: in a hotel the reception does it; anyone staying in a private home goes to the local police station.', fonti: ['vs'] },
         { voce: 'Hong Kong and Macao', valore: 'Real borders, with passport control on entry and exit. Every re-entry into mainland China starts a new 30-day period.' },
@@ -605,7 +605,7 @@ export const guidaCinaClassica: Guida = {
     'Up-to-date euro-yuan exchange rate',
   ],
   fonti: [
-    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), China country page (updated 8 Oct 2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/CHN.json' },
+    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), China country page (updated 1 Dec 2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/CHN.json' },
     { id: 'dpm', titolo: 'Palace Museum, visitor information', url: 'https://intl.dpm.org.cn/visit.html?l=en' },
     { id: 'prese-cn', titolo: 'WorldStandards, power sockets in China', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/china/' },
     { id: 'tcg-simatai', titolo: 'TravelChinaGuide, Simatai at night: tickets and opening hours (updated 30 Nov 2026)', url: 'https://www.travelchinaguide.com/simatai-great-wall-at-night.htm' },

@@ -3,7 +3,7 @@ import type { Guida } from './types'
 /**
  * Guida PDF «Cina classica». Il racconto viene da src/content/viaggi/16-cina-classica.md
  * (15 giorni con amici, in autonomia, treni ad alta velocità).
- * Ingresso, emergenze, ambasciata e consolati, salute: Viaggiare Sicuri (agg. 08/10/2026).
+ * Ingresso, emergenze, ambasciata e consolati, salute: Viaggiare Sicuri (agg. 01/12/2026).
  * Città Proibita: sito ufficiale del Palace Museum (consultato il 2/11/2026).
  * Simatai e Gubei Water Town (visita serale): TravelChinaGuide, agg. 30/11/2026; il sito ufficiale wtown.com
  * non pubblica prezzi e orari in forma leggibile (consultato il 3/12/2026).
@@ -20,17 +20,17 @@ export const guidaCinaClassica: Guida = {
   titolo: 'Cina classica',
   sottotitolo: 'Pechino, Xi\'an, Shanghai, Hong Kong e Macao in quindici giorni di treni veloci, con tutto quello che va sistemato prima di partire.',
   autore: 'Rick',
-  verificatoAl: 'novembre 2026',
+  verificatoAl: 'dicembre 2026',
   intro: [
     'Questo giro l\'ho fatto con amici, in autonomia: quindici giorni da Pechino a Hong Kong con i treni ad alta velocità prenotati dall\'Italia, e Macao in giornata.',
     'In Cina quasi niente funziona come altrove: carte di credito, mappe, biglietti comprati sul posto. Questa guida serve soprattutto a sistemare prima le quattro cose che decidono il viaggio (pagamenti, connessione, treni, prenotazioni dei musei), poi a tenere in tasca tempi, distanze, coordinate e numeri di emergenza.',
-    'Le regole d\'ingresso e i contatti li ho ricontrollati a novembre 2026. Molti siti cinesi non si lasciano consultare dall\'estero: dove non ho potuto verificare un prezzo o un orario non l\'ho scritto, e ti indico dove controllarlo.',
+    'Le regole d\'ingresso e i contatti li ho ricontrollati a dicembre 2026. Molti siti cinesi non si lasciano consultare dall\'estero: dove non ho potuto verificare un prezzo o un orario non l\'ho scritto, e ti indico dove controllarlo.',
   ],
   cosaInPiu: [
     'Una scheda per ogni giorno con distanze, tempi, coordinate GPS e un QR verso la pagina del sito',
     'La lista delle cose da fare a casa: Alipay o WeChat Pay, eSIM o VPN, account 12306, prenotazioni nominative',
     'Città Proibita con orari e biglietti ufficiali',
-    'Esenzione dal visto fino al 31 dicembre 2026, carta d\'ingresso online, frontiere di Hong Kong e Macao',
+    'Esenzione dal visto fino al 31 dicembre 2028, carta d\'ingresso online, frontiere di Hong Kong e Macao',
     'Ambasciata a Pechino, consolati a Shanghai e Hong Kong, numeri di emergenza',
     'Frasario mandarino con i caratteri da mostrare',
   ],
@@ -404,7 +404,7 @@ export const guidaCinaClassica: Guida = {
       titolo: 'Documenti e ingresso',
       righe: [
         { voce: 'Passaporto', valore: 'Almeno 6 mesi di validità residua.', fonti: ['vs'] },
-        { voce: 'Visto', valore: 'Fino al 31 dicembre 2026 gli italiani con passaporto ordinario entrano senza visto per turismo, fino a 30 giorni; chi parte dal 2027 deve ricontrollare se l\'esenzione è stata prorogata. Non si rilasciano visti alla frontiera.', fonti: ['vs'] },
+        { voce: 'Visto', valore: 'Fino al 31 dicembre 2028 gli italiani con passaporto ordinario entrano senza visto per turismo, fino a 30 giorni; chi parte dopo il 2028 deve ricontrollare se l\'esenzione è stata prorogata. Non si rilasciano visti alla frontiera.', fonti: ['vs'] },
         { voce: 'Carta d\'ingresso', valore: 'Dal 20 novembre 2025 si compila online prima dell\'arrivo, sul sito dell\'Amministrazione nazionale per l\'immigrazione (s.nia.gov.cn) o con l\'app «Immigration Bureau 12367».', fonti: ['vs'] },
         { voce: 'Registrazione', valore: 'Entro 24 ore dall\'arrivo: in hotel la fa la reception; chi dorme da privati va al commissariato di zona.', fonti: ['vs'] },
         { voce: 'Hong Kong e Macao', valore: 'Frontiere vere, con controllo passaporti in entrata e in uscita. Ogni rientro nella Cina continentale apre un nuovo periodo di 30 giorni.' },
@@ -603,7 +603,7 @@ export const guidaCinaClassica: Guida = {
     'Cambio euro-yuan aggiornato',
   ],
   fonti: [
-    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina), scheda Cina (agg. 08/10/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/CHN.json' },
+    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina), scheda Cina (agg. 01/12/2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/CHN.json' },
     { id: 'dpm', titolo: 'Palace Museum, informazioni per la visita', url: 'https://intl.dpm.org.cn/visit.html?l=en' },
     { id: 'prese-cn', titolo: 'WorldStandards, prese elettriche in Cina', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/china/' },
     { id: 'tcg-simatai', titolo: 'TravelChinaGuide, Simatai di notte: biglietti e orari (agg. 30/11/2026)', url: 'https://www.travelchinaguide.com/simatai-great-wall-at-night.htm' },

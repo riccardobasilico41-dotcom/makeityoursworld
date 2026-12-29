@@ -139,7 +139,7 @@ export const florida360Meta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Vuelos', valore: undefined },
-    { etichetta: 'Fondo común (coche y actividades)', valore: '270 € por persona' },
+    { etichetta: 'Coche y actividades', valore: '270 € por persona' },
     { etichetta: 'Entrada del parque temático de Orlando', valore: '130-260 $ según la temporada y el número de parques' },
     { etichetta: 'Kennedy Space Center', valore: 'unos 70 $' },
     { etichetta: 'Gasto medio personal en el resto del viaje', valore: '900-1.000 $ por cabeza' },

@@ -93,19 +93,19 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'before-you-go',
   },
   'sri-lanka-2023': {
-    seoTitle: "Sri Lanka in due settimane: itinerario dai templi al mare",
+    seoTitle: "Sri Lanka in 12 giorni: itinerario dai templi al mare",
     seoDescription:
       "Dodici giorni in van con autista: il triangolo culturale, la salita notturna all'Adam's Peak, il tè di Nuwara Eliya, il treno per Ella e il mare del sud.",
-    socialTitle: "Adam's Peak di notte, il treno per Ella e il mare: lo Sri Lanka in due settimane",
+    socialTitle: "Adam's Peak di notte, il treno per Ella e il mare: lo Sri Lanka in 12 giorni",
     editorialHook:
       "All'Adam's Peak si sale di notte: 2.243 metri su una scalinata illuminata, in fila con centinaia di pellegrini.",
     editorialHookType: 'hidden-side',
   },
   'giappone-itinerario': {
-    seoTitle: "Giappone in due settimane: itinerario con Fuji, Kyoto e sakura",
+    seoTitle: "Giappone in 12 giorni: itinerario con Fuji, Kyoto e sakura",
     seoDescription:
       "Tokyo, il Monte Fuji, Kyoto, Hiroshima, Miyajima, Osaka e Nara in 12 giorni ad aprile, con il JR Pass, gli onsen e cosa sapere su izakaya e conti.",
-    socialTitle: "Sakura quasi finiti, il Fuji e gli onsen: il Giappone in due settimane ad aprile",
+    socialTitle: "Sakura quasi finiti, il Fuji e gli onsen: il Giappone in 12 giorni ad aprile",
     editorialHook:
       "Sono arrivato per i sakura con pochi giorni di ritardo: a inizio aprile i petali cadevano già come neve rosa.",
     editorialHookType: 'wish-i-knew',
@@ -140,7 +140,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
   'florida-road-trip': {
     seoTitle: "Florida on the road in 10 giorni: itinerario e 7 errori",
     seoDescription:
-      "Quasi 1.800 km dalle Keys a Orlando: Key West, le Everglades, i parchi a tema, Cape Canaveral e Miami Beach. Con la cassa comune da 270€ e cosa evitare.",
+      "Quasi 1.800 km dalle Keys a Orlando: Key West, le Everglades, i parchi a tema, Cape Canaveral e Miami Beach. Con 270 € a persona per attività e auto e cosa evitare.",
     socialTitle: "1.800 km dalle Keys a Orlando: la Florida in 10 giorni e 7 errori da evitare",
     editorialHook:
       "In Florida i pedaggi sono senza contanti: con l'auto a noleggio li addebita il noleggiatore, commissione compresa.",
@@ -248,10 +248,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'before-you-go',
   },
   'borneo-itinerario': {
-    seoTitle: "Borneo in due settimane: Kinabalu, oranghi, Sipadan e 9 errori",
+    seoTitle: "Borneo in 12 giorni: Kinabalu, oranghi, Sipadan e 9 errori",
     seoDescription:
       "Dodici giorni nel Borneo malese: la salita al Kinabalu, gli oranghi, il fiume Kinabatangan e Sipadan. Permessi, contanti, malaria e 9 errori da evitare.",
-    socialTitle: "Kinabalu e Sipadan si prenotano mesi prima: il Borneo in due settimane e 9 errori da evitare",
+    socialTitle: "Kinabalu e Sipadan si prenotano mesi prima: il Borneo in 12 giorni e 9 errori da evitare",
     editorialHook:
       "Il Kinabalu ha 160 permessi al giorno, Sipadan 250: chi prova a prenotare sul posto, di solito, resta fuori.",
     editorialHookType: 'mistakes',
@@ -266,10 +266,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'secret',
   },
   'arabia-saudita-itinerario': {
-    seoTitle: "Arabia Saudita in due settimane: Hegra, AlUla e 10 errori",
+    seoTitle: "Arabia Saudita in 12 giorni: Hegra, AlUla e 10 errori",
     seoDescription:
       "Dodici giorni tra Jeddah, Hegra, Riyadh e le montagne dell'Asir, con visto online, voli interni e auto. Cosa prenotare per primo e 10 errori da evitare.",
-    socialTitle: "Arabia Saudita in due settimane: perché Hegra si prenota prima dei voli (e altri 9 errori)",
+    socialTitle: "Arabia Saudita in 12 giorni: perché Hegra si prenota prima dei voli (e altri 9 errori)",
     editorialHook:
       "Hegra è contingentata: va prenotata prima dei voli, perché tutto l'itinerario ruota attorno a quella data.",
     editorialHookType: 'before-you-go',
@@ -304,10 +304,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'skip-instead',
   },
   'grandi-citta-italia': {
-    seoTitle: "Roma, Firenze, Venezia e Napoli in due settimane: 9 errori",
+    seoTitle: "Roma, Firenze, Venezia e Napoli in 12 giorni: 9 errori",
     seoDescription:
       "Le quattro città d'arte in 12 giorni, solo in alta velocità. Quando andare, cosa prenotare per entrare davvero e i 9 errori che rovinano il giro.",
-    socialTitle: "Le grandi città italiane si visitano quasi sempre nel modo sbagliato: due settimane fatti bene",
+    socialTitle: "Le grandi città italiane si visitano quasi sempre nel modo sbagliato: 12 giorni fatti bene",
     editorialHook:
       "Colosseo, Uffizi, cupola, Borghese, Cenacolo e Pompei: senza prenotazione, in nessuno di questi casi si entra.",
     editorialHookType: 'mistakes',
@@ -421,7 +421,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'mistakes',
   },
   'isole-siciliane': {
-    seoTitle: "Egadi, Pantelleria e Lampedusa in due settimane: 10 errori",
+    seoTitle: "Egadi, Pantelleria e Lampedusa in 12 giorni: 10 errori",
     seoDescription:
       "Tre arcipelaghi siciliani che non si collegano tra loro, in 12 giorni tra voli, traghetti, bici e scooter. Come incastrarli, versioni brevi e 10 errori.",
     socialTitle: "Egadi, Pantelleria e Lampedusa in un solo viaggio: come farlo e 10 errori da evitare",
@@ -450,10 +450,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'skip-instead',
   },
   'normandia-bretagna': {
-    seoTitle: "Normandia e Bretagna in due settimane: itinerario in auto",
+    seoTitle: "Normandia e Bretagna in 12 giorni: itinerario in auto",
     seoDescription:
       "Dodici giorni in auto: cinque in Normandia tra spiagge dello sbarco e Mont-Saint-Michel, sette sulla costa bretone. L'ordine giusto e 4 errori da evitare.",
-    socialTitle: "Normandia e Bretagna in due settimane: perché l'ordine conta, e 4 errori da evitare",
+    socialTitle: "Normandia e Bretagna in 12 giorni: perché l'ordine conta, e 4 errori da evitare",
     editorialHook:
       "La baia del Mont-Saint-Michel non si attraversa da soli, e un museo va visto prima delle spiagge dello sbarco.",
     editorialHookType: 'mistakes',
@@ -836,10 +836,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'comparison',
   },
   'bali-sulawesi-raja-ampat': {
-    seoTitle: "Bali, Sulawesi e Raja Ampat: itinerario di due settimane",
+    seoTitle: "Bali, Sulawesi e Raja Ampat: itinerario di 12 giorni",
     seoDescription:
       "Bali, il nord di Sulawesi tra Tangkoko e Bunaken, poi Raja Ampat in homestay: voli interni, traghetto per Waisai, stagioni e versioni con una sola isola.",
-    socialTitle: "Bali, Sulawesi e Raja Ampat in due settimane: il mare più bello, senza tornare indietro",
+    socialTitle: "Bali, Sulawesi e Raja Ampat in 12 giorni: il mare più bello, senza tornare indietro",
     editorialHook:
       "Da Manado a Sorong c'è un volo diretto, e da Sorong a Bali pure: così tre isole lontanissime stanno in dodici giorni. Con le versioni solo Sulawesi e solo Raja Ampat, da scegliere secondo il mese.",
     editorialHookType: 'comparison',
@@ -937,10 +937,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'before-you-go',
   },
   'irlanda-due-irlande': {
-    seoTitle: "Irlanda e Irlanda del Nord in due settimane in auto",
+    seoTitle: "Irlanda e Irlanda del Nord in 12 giorni in auto",
     seoDescription:
       "Anello da Dublino: Kerry, Cliffs of Moher, Connemara, Derry, Giant's Causeway e Belfast. Documenti, ETA, guida a sinistra e la storia delle due Irlande.",
-    socialTitle: "Le due Irlande in due settimane: dalla Repubblica a Belfast, e perché per il nord serve il passaporto",
+    socialTitle: "Le due Irlande in 12 giorni: dalla Repubblica a Belfast, e perché per il nord serve il passaporto",
     editorialHook:
       "Per entrare nell'Irlanda del Nord la carta d'identità non basta: servono passaporto ed ETA britannica, anche arrivando in auto da Dublino.",
     editorialHookType: 'before-you-go',

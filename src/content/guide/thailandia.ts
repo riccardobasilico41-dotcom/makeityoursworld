@@ -140,7 +140,7 @@ export const guidaThailandia: Guida = {
         { nome: 'Helio Restaurant', cosa: 'L\'altra cena a Chumphon', stato: 'usato', avviso: 'Indirizzo e telefono non verificati.', fonti: [] },
       ],
       dormire: 'L\'hotel di Chumphon non è nei miei appunti.',
-      costiNoti: ['Sam Roi Yot: 200 THB a persona, raccolti dal coordinatore nella cassa comune', 'Kui Buri: 1.050 THB a persona'],
+      costiNoti: ['Sam Roi Yot: 200 THB a persona', 'Kui Buri: 1.050 THB a persona'],
     },
     {
       numero: 4,

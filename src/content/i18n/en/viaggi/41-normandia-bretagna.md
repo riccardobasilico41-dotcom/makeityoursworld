@@ -1,4 +1,4 @@
-# Normandy and Brittany in Two Weeks
+# Normandy and Brittany in 12 Days
 
 **Stato bozza:** 🟡 work in progress (itinerary and practical information verified)
 **Periodo del viaggio:**

@@ -139,7 +139,7 @@ export const florida360Meta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Flights', valore: undefined },
-    { etichetta: 'Shared kitty (car and activities)', valore: '€270 per person' },
+    { etichetta: 'Car and activities', valore: '€270 per person' },
     { etichetta: 'Orlando theme park ticket', valore: '$130-260 depending on season and number of parks' },
     { etichetta: 'Kennedy Space Center', valore: 'about $70' },
     { etichetta: 'Average personal spending in the rest of the trip', valore: '$900-1,000 each' },

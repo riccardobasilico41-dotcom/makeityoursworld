@@ -38,6 +38,7 @@ import { guidaIndonesiaIsolaPerIsola } from './indonesia-isola-per-isola'
 import { guidaIndiaSudTajMahal } from './india-sud-taj-mahal'
 import { guidaIndiaRajasthan10Giorni } from './india-rajasthan-10-giorni'
 import { guidaMessicoYucatanCompleto } from './messico-yucatan-completo'
+import { guidaMessicoIslandHopping } from './messico-island-hopping'
 import { guidaMessicoDiaDeLosMuertos } from './messico-dia-de-los-muertos'
 import { guidaMessicoCdmxBajaCalifornia } from './messico-cdmx-baja-california'
 import { guidaMaldive } from './maldive-guida'
@@ -152,6 +153,7 @@ export const guide: Record<string, Guida> = {
   'india-sud-taj-mahal': guidaIndiaSudTajMahal,
   'india-rajasthan-10-giorni': guidaIndiaRajasthan10Giorni,
   'messico-yucatan-completo': guidaMessicoYucatanCompleto,
+  'messico-island-hopping': guidaMessicoIslandHopping,
   'messico-dia-de-los-muertos': guidaMessicoDiaDeLosMuertos,
   'messico-cdmx-baja-california': guidaMessicoCdmxBajaCalifornia,
   'maldive-guida': guidaMaldive,

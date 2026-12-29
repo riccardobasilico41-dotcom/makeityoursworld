@@ -1,4 +1,4 @@
-# The Two Irelands: From the Republic to Northern Ireland in Two Weeks
+# The Two Irelands: From the Republic to Northern Ireland in 12 Days
 
 **Stato bozza:** 🟡 in progress (a trip Rick took; practical information checked in October-November 2026, to recheck before departure; first-person memories only those given by Rick, none invented)
 **Periodo del viaggio:**

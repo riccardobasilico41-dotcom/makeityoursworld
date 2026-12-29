@@ -17,7 +17,7 @@ export const sriLanka2023Meta: TripMeta = {
     "Train and transfer times are often unpredictable (the Nuwara Eliya-Ella scenic train in particular)",
     "Several intermediate hotels (Nallathanniya above all) are functional stopovers rather than vacation properties",
   ],
-  budgetTotale: "about €250 a head of common fund at departure, plus another €200 a head during the trip",
+  budgetTotale: "about €250 per person for spending on the ground, to have when leaving, plus another €200 per person during the trip",
   viaggioInBreve: {
     percheHoScelto: undefined,
     conChiSonoPartito: "private van with driver for the whole route, with a local DMC (WanderlustAsia) organizing hotels and activities",
@@ -176,7 +176,7 @@ export const sriLanka2023Meta: TripMeta = {
   ],
   budget: [
     { etichetta: 'Flights', valore: undefined },
-    { etichetta: 'Common fund at departure', valore: '€250 a head' },
+    { etichetta: 'Spending on the ground, when leaving', valore: '€250 per person' },
     { etichetta: 'Spending during the trip (food, drinks, souvenirs, massages)', valore: '€200 a head' },
     { etichetta: 'ETA visa', valore: 'free for many EU nationalities since 25 May 2026 (about €70 at the time of the trip)' },
     { etichetta: 'Total', valore: undefined },

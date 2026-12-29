@@ -5,7 +5,7 @@ import type { FonteGuida, Guida } from '@/content/guide/types'
  *
  * PDF guide «Iceland in a tent, the Ring Road». The story comes from
  * src/content/viaggi/02-islanda-2023.md and src/content/viaggi-dati/islanda-2023.ts.
- * The site's «Day 0» (departure from Italy) is included in day 1.
+ * The site's «Before you leave» section (departure from Italy) is included in day 1.
  *
  * First person only for the memories confirmed by the author: Kaffi Duus (first and
  * last evening), the Litli-Hrútur eruption, the DC-3 wreck at night, waking up
@@ -63,7 +63,7 @@ export const guidaIslanda2023: Guida = {
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
-    'At two in the morning, in front of the DC-3 wreck at Sólheimasandur, it was still light. Then waking up in the tent next to the waterfall, and kayaking among the icebergs of Jökulsárlón with seals all around. Nine days on the Ring Road with friends, a rental car, a tent picked up in Kópavogur and a shared kitty for groceries.',
+    'At two in the morning, in front of the DC-3 wreck at Sólheimasandur, it was still light. Then waking up in the tent next to the waterfall, and kayaking among the icebergs of Jökulsárlón with seals all around. Nine days on the Ring Road with friends, a rental car, a tent picked up in Kópavogur and groceries split per person.',
     'Here you will find the legs with kilometres and times, the campsites, the paid car parks, the kilometre fee on rental cars in force since 2026, the status of the Reykjanes volcanic area, consular assistance and hospitals, and an Icelandic phrasebook. The site\'s «Day 0», the departure, is included in the first day.',
     'If I did it again I would leave more slack between one leg and the next. Our car battery went flat: an expensive tow truck, no roadside assistance, and a few stops skipped. I rechecked the data in December 2026; before you leave, always look at the source.',
   ],
@@ -444,7 +444,7 @@ export const guidaIslanda2023: Guida = {
       { voce: 'Whale watching', costo: 'from 12,990 ISK', nota: 'about €95 on the big boat; the RIB costs more' },
       { voce: 'Blue Lagoon', costo: 'from 11,990 ISK', nota: 'about €87.50' },
       { voce: 'Hallgrímskirkja tower', costo: '1,500 ISK' },
-      { voce: 'Groceries and meals', nota: 'shared kitty; food is very expensive: bring some from home' },
+      { voce: 'Groceries and meals', nota: 'split per person; food is very expensive: bring some from home' },
       { voce: 'Tow truck without roadside assistance', nota: 'on my trip, «a ton of money»: better to have cover in the rental' },
     ],
     nota: 'No total was worked out on the trip. The figures are published 2026 rates or the ones noted on my trip. You pay for almost everything by card.',

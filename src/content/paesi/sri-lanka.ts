@@ -9,7 +9,7 @@ export const sriLanka: Paese = {
     'Dodici giorni in van privato: il triangolo culturale buddhista, la scalata notturna dell\'Adam\'s Peak, le piantagioni di tè di Nuwara Eliya, il treno panoramico fino a Ella e le spiagge del sud. In poco più di una settimana e mezza abbiamo attraversato paesaggi molto diversi tra loro.',
   periodoMigliore: 'novembre: alta stagione per l\'Adam\'s Peak e i safari nel nord-centro, ma già bassa stagione per le piogge sulla costa ovest e sud',
   durataConsigliata: '12 giorni, 11 notti',
-  budgetIndicativo: 'circa 250 € a testa di cassa comune alla partenza, più altri 200 € a testa durante il viaggio per cibo, bevande e attività extra',
+  budgetIndicativo: 'circa 250 € a persona per le spese sul posto, da avere alla partenza, più altri 200 € a persona durante il viaggio per cibo, bevande e attività extra',
   scheda: {
     documenti:
       'Passaporto con almeno 6 mesi di validità. L\'ETA (autorizzazione elettronica) è ancora obbligatoria e si chiede su eta.gov.lk, ma dal 25 maggio 2026 è gratuita per chi ha il passaporto italiano; prima costava circa 70 € a persona. Vale 30 giorni. La vaccinazione contro la febbre gialla è obbligatoria solo per chi arriva da un paese a rischio.',

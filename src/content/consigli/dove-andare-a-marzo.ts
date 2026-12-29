@@ -57,7 +57,7 @@ A marzo le giornate si allungano, l'aurora è ancora frequente e i prezzi sono p
 ## Città
 
 ### Tokyo e i primi ciliegi
-A Tokyo il picco della fioritura cade spesso a fine marzo, con 14 °C di giorno e 5 di notte. La finestra è stretta e la folla cresce verso aprile: conviene arrivare negli ultimi giorni del mese e salire poi verso tappe più fresche come il [Fuji e la pagoda Chureito](/destinazioni/giappone/monte-fuji-chureito). Il [Giappone in due settimane](/viaggi/giappone-itinerario) racconta questa stagione, con una spesa media di circa 150 € al giorno.
+A Tokyo il picco della fioritura cade spesso a fine marzo, con 14 °C di giorno e 5 di notte. La finestra è stretta e la folla cresce verso aprile: conviene arrivare negli ultimi giorni del mese e salire poi verso tappe più fresche come il [Fuji e la pagoda Chureito](/destinazioni/giappone/monte-fuji-chureito). Il [Giappone in 12 giorni](/viaggi/giappone-itinerario) racconta questa stagione, con una spesa media di circa 150 € al giorno.
 
 ## Da evitare a marzo
 
@@ -129,7 +129,7 @@ In March the days get longer, auroras are still frequent and prices are lower th
 ## Cities
 
 ### Tokyo and the first cherry blossoms
-In Tokyo peak bloom often comes at the end of March, with 14 °C by day and 5 at night. The window is short and crowds grow towards April: arrive in the last days of the month, then head to cooler stops such as [Fuji and the Chureito Pagoda](/destinazioni/giappone/monte-fuji-chureito). [Japan in two weeks](/viaggi/giappone-itinerario) covers this season, with mid-range spending of about €150 a day.
+In Tokyo peak bloom often comes at the end of March, with 14 °C by day and 5 at night. The window is short and crowds grow towards April: arrive in the last days of the month, then head to cooler stops such as [Fuji and the Chureito Pagoda](/destinazioni/giappone/monte-fuji-chureito). [Japan in 12 days](/viaggi/giappone-itinerario) covers this season, with mid-range spending of about €150 a day.
 
 ## Where to avoid in March
 
@@ -201,7 +201,7 @@ En marzo los días se alargan, la aurora sigue siendo frecuente y los precios so
 ## Ciudades
 
 ### Tokio y los primeros cerezos
-En Tokio el pico de la floración suele caer a finales de marzo, con 14 °C de día y 5 de noche. La ventana es corta y la gente aumenta hacia abril: conviene llegar en los últimos días del mes y subir después a etapas más frescas como el [Fuji y la pagoda Chureito](/destinazioni/giappone/monte-fuji-chureito). [Japón en dos semanas](/viaggi/giappone-itinerario) cuenta esta temporada, con un gasto medio de unos 150 € al día.
+En Tokio el pico de la floración suele caer a finales de marzo, con 14 °C de día y 5 de noche. La ventana es corta y la gente aumenta hacia abril: conviene llegar en los últimos días del mes y subir después a etapas más frescas como el [Fuji y la pagoda Chureito](/destinazioni/giappone/monte-fuji-chureito). [Japón en 12 días](/viaggi/giappone-itinerario) cuenta esta temporada, con un gasto medio de unos 150 € al día.
 
 ## Qué evitar en marzo
 

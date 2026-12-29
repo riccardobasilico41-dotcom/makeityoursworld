@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress
 **Periodo del viaggio:** late July to early August 2023
 **Durata:** 9 days, 8 nights (6 in a tent, 2 in a hotel in Keflavík)
-**Compagni di viaggio:** with friends, shared rental car, a common kitty for meals along the way
+**Compagni di viaggio:** with friends, shared rental car, meal costs split per person along the way
 **Categoria:** Europa · Islanda · on the road · campeggio · Ring Road
 
 ---
@@ -19,7 +19,7 @@ At two in the morning, in front of the plane wreck at Sólheimasandur, there was
   whoever drives.
 - **How I got around:** flight to Keflavík, rental car (Sixt), rented tent
   on site.
-- **Budget:** meals and groceries handled with a common kitty (useful when traveling
+- **Budget:** meals and groceries split per person (useful when traveling
   with others). In Iceland alcohol is extremely expensive (best to bring it from home or buy it at
   duty-free), and the same goes for coffee and moka pots.
 - **Weather:** very strong wind: car doors must always be held shut, so as not to
@@ -29,14 +29,14 @@ At two in the morning, in front of the plane wreck at Sólheimasandur, there was
   drive, to take turns on the longest stretches.
 - **From the airport to the centre:** you land at **Keflavík (KEF)**, about 50 km from Reykjavík. **Flybus** to the BSÍ terminal in about 45 minutes, about 4,000 ISK, with departures timed to arrivals (online, at the desk or on board; Flybus+ takes you to the hotels) · **Airport Direct**, to its own terminal or to hotels, about 5,000 ISK · **Strætó bus 55**, the cheapest (about 2,400 ISK, on board or in the app), but slow and with few runs · **taxi** about 20,000-25,000 ISK, no Uber · if you rent a car, you pick it up right at the airport, and that's the easiest option.
 
-## Itinerario giorno per giorno
-### Day 0
+## Before you leave
 Departure day from Italy. There are direct flights to Keflavík, mostly seasonal, and connections via Northern Europe; the direct flight takes about four hours. This is the day to finish the logistics you can't improvise in Iceland: car and tent booked weeks ahead, the Ring Road campsites marked on the map, a credit card with a PIN for the fuel pumps, which are almost all self-service and often unstaffed.
 
 Pack warm, waterproof layers even in July, because at night it drops close to 0°C, and a sleep mask: with the midnight sun the tent never gets dark. On arrival, before leaving the baggage hall, there's the Keflavík duty-free, where alcohol costs much less than at Vínbúðin, the state shops that hold the monopoly on the island. *The day before, check the weather, roads and the state of the volcanic area on safetravel.is and vedur.is.*
 
 **In practice:** direct flight to Keflavík about 4 hours from Italy, less from the UK · book car and tent well ahead for July and August · card with a PIN for fuel · alcohol from the arrivals duty-free.
 
+## Itinerario giorno per giorno
 ### Day 1 — Arrival in Keflavík and the eruption seen up close
 We landed in Keflavík in the late afternoon, and the first Iceland was the unromantic one of the airport area. Bus 55 takes you in about twenty minutes to the *Kellir* stop (€4 per person), a stone's throw from the Konvin Hotel: just long enough to drop the backpacks and we went out for dinner.
 
@@ -227,7 +227,7 @@ With an afternoon flight you can use the morning for one last hot soak: the **Bl
 ## Dove abbiamo mangiato
 - Keflavík: Kaffi Duus (mixed fish, ~€30), on the first evening and again on the last
 - Reynisfjara: hot dog/soup stand on the beach
-- Days 4-7: almost always camp cooking, with the common kitty
+- Days 4-7: almost always camp cooking, with groceries split per person
 
 ## Practical tips / what to pack
 - **Backpack, not a wheeled suitcase**: 50/60 liters, to check in (not as carry-on, especially

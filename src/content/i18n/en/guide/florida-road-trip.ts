@@ -303,7 +303,7 @@ export const guidaFlorida: Guida = {
     righe: [
       { voce: 'Flight Italy-Miami' },
       { voce: 'ESTA', costo: '$40.62' },
-      { voce: 'Shared trip kitty (activities and car)', costo: '€270', nota: 'per person' },
+      { voce: 'Activities and car-related expenses', costo: '€270', nota: 'per person' },
       { voce: 'Sixt rental and fuel' },
       { voce: 'Tolls and Sixt fee' },
       { voce: 'Fort Zachary Taylor', costo: '$6 + $0.50', nota: 'per car + per person' },

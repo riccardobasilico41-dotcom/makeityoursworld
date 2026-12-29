@@ -20,15 +20,15 @@ export const guidaCorea: Guida = {
   titolo: 'South Korea',
   sottotitolo: 'Seoul, the DMZ, Seoraksan, Andong, Gyeongju, Busan and the haenyeo of Jeju. Fourteen days, day by day.',
   autore: 'Rick',
-  verificatoAl: 'November 2026',
+  verificatoAl: 'December 2026',
   intro: [
     'I did this trip with friends, independently: KTX trains and express buses booked in advance, a rental car only on Jeju. Fourteen days from Seoul to the east coast, then down through Andong, Gyeongju and Busan, and the flight to Jeju.',
     'The story is on the website. Here you will find the distances, the coordinates, the bookings to make beforehand (Secret Garden, DMZ, templestay, Hallasan), the emergency numbers and a Korean phrasebook with the hangul to show.',
-    'I rechecked entry rules and contacts in November 2026: until 31 December 2026 Italian citizens do not need to apply for the K-ETA. I could not verify site prices and opening hours on official sources, so I do not give them.',
+    'I rechecked entry rules and contacts in December 2026: until 31 December 2027 Italian, UK and US citizens do not need to apply for the K-ETA. I could not verify site prices and opening hours on official sources, so I do not give them.',
   ],
   cosaInPiu: [
     'A page for each day with distances, times, GPS coordinates and a QR code to the website page',
-    'K-ETA suspended until the end of 2026, online Arrival Card, international driving permit for Jeju',
+    'K-ETA suspended until the end of 2027, online Arrival Card, international driving permit for Jeju',
     'The bookings you cannot make on the spot: Secret Garden, DMZ, templestay, Hallasan',
     'Embassy in Seoul, honorary consulate in Busan, international hospitals in Seoul, emergency numbers',
     'Korean phrasebook with hangul',
@@ -330,7 +330,7 @@ export const guidaCorea: Guida = {
       righe: [
         { voce: 'Passport', valore: 'At least 3 months\' remaining validity, undamaged: a torn or damaged one can be enough to be refused entry.', fonti: ['vs'] },
         { voce: 'Visa', valore: 'Not needed by Italian citizens for tourism under 90 days. You may be asked for a return ticket.', fonti: ['vs'] },
-        { voce: 'K-ETA', valore: 'For Italian citizens the requirement is suspended until 31 December 2026. If you travel later, check on k-eta.go.kr.', fonti: ['vs'] },
+        { voce: 'K-ETA', valore: 'For Italian, UK and US citizens the requirement is suspended until 31 December 2027. If you travel later, check on k-eta.go.kr.', fonti: ['vs'] },
         { voce: 'Arrival Card', valore: 'Filled in on arrival, or beforehand online on e-arrivalcard.go.kr. Customs declaration only if you have goods to declare.', fonti: ['vs'] },
         { voce: 'Driving licence', valore: 'To drive on Jeju you need an international driving permit (Geneva 1949 or Vienna 1968). Car insurance is compulsory.', fonti: ['vs'] },
       ],
@@ -399,7 +399,7 @@ export const guidaCorea: Guida = {
     {
       gruppo: 'Official websites',
       voci: [
-        { nome: 'K-ETA', cosa: 'Electronic travel authorisation, suspended for Italian citizens until 31 Dec 2026', web: 'k-eta.go.kr', stato: 'ufficiale', fonti: ['vs'] },
+        { nome: 'K-ETA', cosa: 'Electronic travel authorisation, suspended for Italian, UK and US citizens until 31 Dec 2027', web: 'k-eta.go.kr', stato: 'ufficiale', fonti: ['vs'] },
         { nome: 'e-Arrival Card', cosa: 'Filling in the arrival card in advance', web: 'e-arrivalcard.go.kr', stato: 'ufficiale', fonti: ['vs'] },
         { nome: 'Korail', cosa: 'KTX tickets', web: 'letskorail.com', stato: 'ufficiale', fonti: [] },
         { nome: 'Templestay', cosa: 'Booking temple stays', web: 'eng.templestay.com', stato: 'ufficiale', fonti: [] },
@@ -513,7 +513,7 @@ export const guidaCorea: Guida = {
     'Hospitals outside Seoul (Busan, Gyeongju, Jeju)',
   ],
   fonti: [
-    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), South Korea country page (rev. 7 Oct 2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/KOR.json' },
+    { id: 'vs', titolo: 'Viaggiare Sicuri (Farnesina, Italian Foreign Ministry), South Korea country page (updated 23 Nov 2026)', url: 'https://www.viaggiaresicuri.it/schede_paese/KOR.json' },
     { id: 'prese', titolo: 'WorldStandards, plugs and sockets in South Korea', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/south-korea/' },
     { id: 'jsa', titolo: 'Kyunghyang Shinmun, visits to Panmunjom and the JSA (22 Oct 2026)', url: 'https://www.khan.co.kr/en/article/202610220808007' },
     { id: 'osm', titolo: 'OpenStreetMap (coordinates)', url: 'https://www.openstreetmap.org' },

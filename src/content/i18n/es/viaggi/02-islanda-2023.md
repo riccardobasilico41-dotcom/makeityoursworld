@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:** finales de julio-principios de agosto de 2023
 **Durata:** 9 días, 8 noches (6 en tienda, 2 en hotel en Keflavík)
-**Compagni di viaggio:** con amigos, coche de alquiler compartido, caja común para las comidas durante el recorrido
+**Compagni di viaggio:** con amigos, coche de alquiler compartido, gasto de las comidas repartido por persona durante el recorrido
 **Categoria:** Europa · Islanda · on the road · campeggio · Ring Road
 
 ---
@@ -19,7 +19,7 @@ A las dos de la madrugada, delante del avión siniestrado de Sólheimasandur, to
   quien conduzca.
 - **Cómo me moví:** vuelo a Keflavík, coche de alquiler (Sixt), tienda de campaña
   alquilada en el lugar.
-- **Presupuesto:** comidas y compra gestionadas con una caja común (útil si se viaja en
+- **Presupuesto:** comidas y compra repartidas por persona (útil si se viaja en
   compañía). En Islandia el alcohol es carísimo (conviene llevarlo de casa o comprarlo en
   el duty-free), y lo mismo vale para el café y la cafetera moka.
 - **Clima:** viento fortísimo: las puertas del coche hay que cerrarlas siempre bien, para no
@@ -29,14 +29,14 @@ A las dos de la madrugada, delante del avión siniestrado de Sólheimasandur, to
   conducir, para turnarse en los tramos más largos.
 - **Del aeropuerto al centro:** se aterriza en **Keflavík (KEF)**, a unos 50 km de Reikiavik. **Flybus** hasta la terminal BSÍ en unos 45 minutos, unas 4.000 ISK, con salidas ligadas a las llegadas (online, en el mostrador o a bordo; con Flybus+ se llega a los hoteles) · **Airport Direct**, hasta su terminal o a los hoteles, unas 5.000 ISK · **autobús Strætó 55**, el más barato (unas 2.400 ISK, a bordo o con la app), pero lento y con pocas salidas · **taxi** unas 20.000-25.000 ISK, sin Uber · quien alquila coche lo recoge directamente en el aeropuerto, y es la opción más cómoda.
 
-## Itinerario giorno per giorno
-### Día 0
+## Antes de salir
 El día de la salida desde Italia. A Keflavík hay vuelos directos, sobre todo de temporada, y conexiones con escala en el norte de Europa; el directo dura unas cuatro horas. Es el día para cerrar la logística que en Islandia no se improvisa: coche y tienda reservados con semanas de antelación, los campings de la Ring Road marcados en el mapa, una tarjeta de crédito con PIN para las gasolineras, casi todas de autoservicio y a menudo sin personal.
 
 En la maleta van capas de abrigo e impermeables también en julio, porque de noche se baja cerca de 0 °C, y un antifaz para dormir: con el sol de medianoche la tienda nunca se queda a oscuras. Al llegar, antes de salir de la zona de equipajes, está el duty-free de Keflavík, donde el alcohol cuesta mucho menos que en las Vínbúðin, las tiendas estatales que tienen el monopolio en la isla. *El día antes conviene consultar en safetravel.is y vedur.is el tiempo, las carreteras y el estado de la zona volcánica.*
 
 **En la práctica:** vuelo directo desde Italia o España a Keflavík, unas 4 horas · coche y tienda reservados con mucha antelación para julio y agosto · tarjeta con PIN para la gasolina · alcohol en el duty-free de llegadas.
 
+## Itinerario giorno per giorno
 ### Día 1 — Llegada a Keflavík y la erupción vista de cerca
 Aterrizamos en Keflavík a última hora de la tarde, y la primera Islandia fue esa, poco romántica, de la zona del aeropuerto. El autobús 55 lleva en unos veinte minutos a la parada *Kellir* (4 € por persona), a dos pasos del Konvin Hotel: justo el tiempo de dejar la mochila y salimos a cenar.
 
@@ -228,7 +228,7 @@ Quien tenga el vuelo por la tarde puede aprovechar la mañana para un último ba
 ## Dove abbiamo mangiato
 - Keflavík: Kaffi Duus (pescado variado, ~30 €), la primera noche y otra vez la última
 - Reynisfjara: chiringuito de perritos calientes/sopa en la playa
-- Días 4-7: casi siempre cocina de camping, con la caja común
+- Días 4-7: casi siempre cocina de camping, con la compra repartida por persona
 
 ## Consejos prácticos / qué meter en la maleta
 - **Mochila, no trolley**: 50/60 litros, para facturar (no en cabina, sobre todo

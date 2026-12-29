@@ -301,7 +301,7 @@ export const guidaFlorida: Guida = {
     righe: [
       { voce: 'Volo Italia-Miami' },
       { voce: 'ESTA', costo: '40,62 $' },
-      { voce: 'Cassa comune del viaggio (attività e auto)', costo: '270 €', nota: 'a persona' },
+      { voce: 'Attività e spese legate all\'auto', costo: '270 €', nota: 'a persona' },
       { voce: 'Noleggio Sixt e carburante' },
       { voce: 'Pedaggi e commissione Sixt' },
       { voce: 'Fort Zachary Taylor', costo: '6 $ + 0,50 $', nota: 'ad auto + a persona' },

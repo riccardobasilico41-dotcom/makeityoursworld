@@ -22,7 +22,7 @@ export const consiglioDoveAndareAprile: Consiglio = {
 ## Città
 
 ### Giappone
-Ad aprile Tokyo e Kyoto hanno 19 °C di giorno e 10 di notte. A inizio mese i ciliegi sono ancora in fiore, soprattutto in quota e più a nord, come alla [pagoda Chureito](/destinazioni/giappone/monte-fuji-chureito) e a [Himeji](/destinazioni/giappone/himeji). È anche il mese più affollato dell'anno, e dal 29 aprile inizia la Golden Week, con treni e hotel pieni. In fascia media si spendono circa 150 € al giorno; il [Giappone in due settimane](/viaggi/giappone-itinerario) è un viaggio di aprile.
+Ad aprile Tokyo e Kyoto hanno 19 °C di giorno e 10 di notte. A inizio mese i ciliegi sono ancora in fiore, soprattutto in quota e più a nord, come alla [pagoda Chureito](/destinazioni/giappone/monte-fuji-chureito) e a [Himeji](/destinazioni/giappone/himeji). È anche il mese più affollato dell'anno, e dal 29 aprile inizia la Golden Week, con treni e hotel pieni. In fascia media si spendono circa 150 € al giorno; il [Giappone in 12 giorni](/viaggi/giappone-itinerario) è un viaggio di aprile.
 
 ### Corea del Sud
 I ciliegi fioriscono da sud verso nord, partendo da [Busan](/destinazioni/corea-del-sud/busan) e [Gyeongju](/destinazioni/corea-del-sud/gyeongju) e arrivando a [Seoul](/destinazioni/corea-del-sud/seoul) qualche giorno dopo. Le giornate sono sui 18 °C, con minime di 8. La Corea costa meno del Giappone, circa 120 € al giorno in fascia media; la [Corea del Sud in due settimane](/viaggi/corea-del-sud-itinerario) va dalla DMZ a [Jeju](/destinazioni/corea-del-sud/jeju).
@@ -47,7 +47,7 @@ Aprile ha il clima ideale per [Petra](/destinazioni/giordania/petra) e per cammi
 Ad aprile su Bali finisce il monsone e inizia la stagione secca, con 31 °C e piogge ormai moderate. Le risaie sono ancora verdi e l'alta stagione di luglio e agosto è lontana. L'Indonesia resta economica, circa 85 € al giorno in fascia media; [Bali](/destinazioni/indonesia/bali) e [Komodo](/destinazioni/indonesia/komodo) sono nel viaggio [Bali, le Nusa e Komodo in due settimane](/viaggi/bali-nusa-komodo).
 
 ### Borneo e Sipadan
-Aprile porta mare calmo e visibilità alta a [Sipadan](/destinazioni/borneo/semporna-sipadan), con 33 °C di giorno. È anche il mese in cui il [Borneo in due settimane](/viaggi/borneo-itinerario) apre la sua stagione, tra il Kinabalu, gli oranghi e il fiume [Kinabatangan](/destinazioni/borneo/kinabatangan). Il Borneo costa più della penisola malese, intorno ai 135 € al giorno, tra lodge e permessi per Sipadan.
+Aprile porta mare calmo e visibilità alta a [Sipadan](/destinazioni/borneo/semporna-sipadan), con 33 °C di giorno. È anche il mese in cui il [Borneo in 12 giorni](/viaggi/borneo-itinerario) apre la sua stagione, tra il Kinabalu, gli oranghi e il fiume [Kinabatangan](/destinazioni/borneo/kinabatangan). Il Borneo costa più della penisola malese, intorno ai 135 € al giorno, tra lodge e permessi per Sipadan.
 
 ### Maldive
 È il mese più caldo, 32 °C, e il mare è spesso piatto. Siamo alla fine della stagione secca e i prezzi iniziano a scendere rispetto ai mesi invernali. La [guida alle Maldive](/viaggi/maldive-guida) spiega come muoversi tra isole locali e resort.
@@ -87,7 +87,7 @@ Una serie di festività nazionali giapponesi, di solito dal 29 aprile al 5 maggi
 ## Cities
 
 ### Japan
-In April Tokyo and Kyoto have 19 °C by day and 10 at night. Early in the month cherry blossoms are still out, especially at altitude and further north, as at the [Chureito Pagoda](/destinazioni/giappone/monte-fuji-chureito) and in [Himeji](/destinazioni/giappone/himeji). It is also the busiest month of the year, and Golden Week starts on 29 April, with trains and hotels full. A mid-range budget is about €150 a day; [Japan in two weeks](/viaggi/giappone-itinerario) is an April trip.
+In April Tokyo and Kyoto have 19 °C by day and 10 at night. Early in the month cherry blossoms are still out, especially at altitude and further north, as at the [Chureito Pagoda](/destinazioni/giappone/monte-fuji-chureito) and in [Himeji](/destinazioni/giappone/himeji). It is also the busiest month of the year, and Golden Week starts on 29 April, with trains and hotels full. A mid-range budget is about €150 a day; [Japan in 12 days](/viaggi/giappone-itinerario) is an April trip.
 
 ### South Korea
 Cherry blossoms open from south to north, starting in [Busan](/destinazioni/corea-del-sud/busan) and [Gyeongju](/destinazioni/corea-del-sud/gyeongju) and reaching [Seoul](/destinazioni/corea-del-sud/seoul) a few days later. Days are around 18 °C, with lows of 8. Korea costs less than Japan, about €120 a day mid-range; [South Korea in two weeks](/viaggi/corea-del-sud-itinerario) runs from the DMZ to [Jeju](/destinazioni/corea-del-sud/jeju).
@@ -112,7 +112,7 @@ April has ideal weather for [Petra](/destinazioni/giordania/petra) and for walki
 In April the monsoon ends on Bali and the dry season begins, with 31 °C and only moderate rain. The rice terraces are still green and the July-August peak season is far off. Indonesia remains cheap, about €85 a day mid-range; [Bali](/destinazioni/indonesia/bali) and [Komodo](/destinazioni/indonesia/komodo) are in [Bali, the Nusa islands and Komodo in two weeks](/viaggi/bali-nusa-komodo).
 
 ### Borneo and Sipadan
-April brings calm water and high visibility at [Sipadan](/destinazioni/borneo/semporna-sipadan), with 33 °C by day. It is also when [Borneo in two weeks](/viaggi/borneo-itinerario) opens its season, between Kinabalu, the orangutans and the [Kinabatangan](/destinazioni/borneo/kinabatangan) river. Borneo costs more than peninsular Malaysia, around €135 a day, between lodges and Sipadan permits.
+April brings calm water and high visibility at [Sipadan](/destinazioni/borneo/semporna-sipadan), with 33 °C by day. It is also when [Borneo in 12 days](/viaggi/borneo-itinerario) opens its season, between Kinabalu, the orangutans and the [Kinabatangan](/destinazioni/borneo/kinabatangan) river. Borneo costs more than peninsular Malaysia, around €135 a day, between lodges and Sipadan permits.
 
 ### Maldives
 It is the hottest month, 32 °C, and the sea is often glassy. This is the end of the dry season and prices start to drop from the winter months. The [Maldives guide](/viaggi/maldive-guida) explains how to move between local islands and resorts.
@@ -152,7 +152,7 @@ It is one of the best months, warm but not scorching, with long days for Petra a
 ## Ciudades
 
 ### Japón
-En abril Tokio y Kioto tienen 19 °C de día y 10 de noche. A principios de mes los cerezos siguen en flor, sobre todo en altura y más al norte, como en la [pagoda Chureito](/destinazioni/giappone/monte-fuji-chureito) y en [Himeji](/destinazioni/giappone/himeji). También es el mes con más gente del año, y el 29 de abril empieza la Golden Week, con trenes y hoteles llenos. En gama media se gastan unos 150 € al día; [Japón en dos semanas](/viaggi/giappone-itinerario) es un viaje de abril.
+En abril Tokio y Kioto tienen 19 °C de día y 10 de noche. A principios de mes los cerezos siguen en flor, sobre todo en altura y más al norte, como en la [pagoda Chureito](/destinazioni/giappone/monte-fuji-chureito) y en [Himeji](/destinazioni/giappone/himeji). También es el mes con más gente del año, y el 29 de abril empieza la Golden Week, con trenes y hoteles llenos. En gama media se gastan unos 150 € al día; [Japón en 12 días](/viaggi/giappone-itinerario) es un viaje de abril.
 
 ### Corea del Sur
 Los cerezos florecen de sur a norte, empezando por [Busan](/destinazioni/corea-del-sud/busan) y [Gyeongju](/destinazioni/corea-del-sud/gyeongju) y llegando a [Seúl](/destinazioni/corea-del-sud/seoul) unos días después. Los días rondan los 18 °C, con mínimas de 8. Corea cuesta menos que Japón, unos 120 € al día en gama media; [Corea del Sur en dos semanas](/viaggi/corea-del-sud-itinerario) va de la DMZ a [Jeju](/destinazioni/corea-del-sud/jeju).
@@ -177,7 +177,7 @@ Abril tiene el clima ideal para [Petra](/destinazioni/giordania/petra) y para ca
 En abril termina el monzón en Bali y empieza la temporada seca, con 31 °C y lluvias ya moderadas. Los arrozales siguen verdes y la temporada alta de julio y agosto queda lejos. Indonesia sigue siendo barata, unos 85 € al día en gama media; [Bali](/destinazioni/indonesia/bali) y [Komodo](/destinazioni/indonesia/komodo) están en [Bali, las Nusa y Komodo en dos semanas](/viaggi/bali-nusa-komodo).
 
 ### Borneo y Sipadan
-Abril trae mar en calma y visibilidad alta en [Sipadan](/destinazioni/borneo/semporna-sipadan), con 33 °C de día. También es cuando [Borneo en dos semanas](/viaggi/borneo-itinerario) abre su temporada, entre el Kinabalu, los orangutanes y el río [Kinabatangan](/destinazioni/borneo/kinabatangan). Borneo cuesta más que la Malasia peninsular, unos 135 € al día, entre lodges y permisos de Sipadan.
+Abril trae mar en calma y visibilidad alta en [Sipadan](/destinazioni/borneo/semporna-sipadan), con 33 °C de día. También es cuando [Borneo en 12 días](/viaggi/borneo-itinerario) abre su temporada, entre el Kinabalu, los orangutanes y el río [Kinabatangan](/destinazioni/borneo/kinabatangan). Borneo cuesta más que la Malasia peninsular, unos 135 € al día, entre lodges y permisos de Sipadan.
 
 ### Maldivas
 Es el mes más caluroso, 32 °C, y el mar suele estar como un plato. Es el final de la temporada seca y los precios empiezan a bajar respecto a los meses de invierno. La [guía de Maldivas](/viaggi/maldive-guida) explica cómo moverse entre islas locales y resorts.

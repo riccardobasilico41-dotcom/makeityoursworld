@@ -14,7 +14,7 @@ export const giordania360Meta: TripMeta = {
   ],
   criticita: [
     'The pace is dense, with transfers of 3-4 hours almost every day',
-    'Several hotels (Amman, Petra/Wadi Musa, Wadi Rum, Aqaba) are not noted by name in the original trip documents: they are listed with alternatives by price range instead of an invented verdict',
+    'For several hotels (Amman, Petra/Wadi Musa, Wadi Rum, Aqaba) only the area is given: they are listed with alternatives by price range instead of an invented verdict',
     'Mount Nebo, often presented as a highlight, has more symbolic than scenic value',
   ],
   budgetTotale: undefined,
@@ -40,7 +40,7 @@ export const giordania360Meta: TripMeta = {
     {
       titoloGiorno: 'Day 1 — Arrival in Amman',
       tratta: 'Arrival in Amman',
-      pernottamento: 'generic hotel in Amman (name not noted)',
+      pernottamento: 'generic hotel in Amman',
       statoPernottamento: 'da-confermare',
       intensita: 'leggero',
       destinazioneSlug: 'amman',
@@ -60,7 +60,7 @@ export const giordania360Meta: TripMeta = {
     {
       titoloGiorno: 'Day 3 — Karak, Mount Nebo and Little Petra',
       tratta: 'Dead Sea → Karak Castle → Mount Nebo → Little Petra',
-      pernottamento: 'generic hotel in Wadi Musa (name not noted)',
+      pernottamento: 'generic hotel in Wadi Musa',
       statoPernottamento: 'da-confermare',
       intensita: 'intenso',
       destinazioneSlug: 'karak-monte-nebo',
@@ -70,7 +70,7 @@ export const giordania360Meta: TripMeta = {
     {
       titoloGiorno: 'Day 4 — Petra, Full Day',
       tratta: 'Full day in Petra',
-      pernottamento: 'generic hotel in Wadi Musa (name not noted)',
+      pernottamento: 'generic hotel in Wadi Musa',
       statoPernottamento: 'da-confermare',
       intensita: 'intenso',
       destinazioneSlug: 'petra',
@@ -80,7 +80,7 @@ export const giordania360Meta: TripMeta = {
     {
       titoloGiorno: "Day 5 — Wadi Rum: Camels, Jeep Safari and New Year's in the Desert",
       tratta: 'Wadi Musa → Wadi Rum',
-      pernottamento: 'tent camp in the desert (name not noted)',
+      pernottamento: 'tent camp in the desert',
       statoPernottamento: 'provato',
       intensita: 'intenso',
       costiNoti: 'Camel ride 20 JOD; packed lunch 10 JOD',
@@ -91,7 +91,7 @@ export const giordania360Meta: TripMeta = {
     {
       titoloGiorno: 'Day 6 — Desert Sunrise and Sea in Aqaba',
       tratta: 'Wadi Rum → Aqaba',
-      pernottamento: 'generic hotel in Aqaba (name not noted)',
+      pernottamento: 'generic hotel in Aqaba',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
       destinazioneSlug: 'aqaba',
@@ -101,7 +101,7 @@ export const giordania360Meta: TripMeta = {
     {
       titoloGiorno: 'Day 7 — Back to Amman: Two Options',
       tratta: 'Aqaba → Amman',
-      pernottamento: 'generic hotel in Amman (name not noted)',
+      pernottamento: 'generic hotel in Amman',
       statoPernottamento: 'da-confermare',
       intensita: 'medio',
       destinazioneSlug: 'amman',

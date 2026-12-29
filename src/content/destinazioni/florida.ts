@@ -34,7 +34,7 @@ export const destinazioniFlorida: Destinazione[] = [
     comeSpostarsi: 'Uber o Lyft (circa 30-40$ dall\'aeroporto, 15$ tra Mid Beach e South Beach); auto a noleggio per il resto del tour.',
     periodoMigliore: 'tutto l\'anno, caldo-umido',
     costi: "Parcheggio in strada a Mid Beach 3$/ora 24 ore su 24; tour Art Deco 30 $ nel viaggio, oggi 50 $ (2026). Budget basso circa 120-180 € al giorno a persona (ostello, bus e cucina cubana a Little Havana); medio 250-400 € (hotel di fascia media a Miami Beach, Uber, un museo e cena al ristorante); alto da 600 € in su (hotel di lusso, beach club e locali). A gennaio 2026 una camera a Miami-Dade costava in media quasi 280 $ a notte, e a Miami Beach tra metà febbraio e metà aprile si superavano i 640 $ (2026).",
-    erroriDaEvitare: ['Aggiungere la mancia (18-20%) senza controllare se è già inclusa nel conto', 'Pagare con la cassa comune senza aver controllato la resort fee dell\'hotel'],
+    erroriDaEvitare: ['Aggiungere la mancia (18-20%) senza controllare se è già inclusa nel conto', 'Pagare l\'hotel senza aver controllato la resort fee'],
     miaEsperienza:
       'Little Havana, con gli anziani cubani che ogni giorno giocano a domino nel Domino Park, è stata la chicca meno turistica di Miami: un pezzo di vita quotidiana lontano dai circuiti più battuti.',
     luoghi: [

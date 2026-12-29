@@ -59,21 +59,24 @@ La tarde es para **Anfield**, el estadio del Liverpool, con la visita y el museo
 
 **En la práctica:** catedral anglicana gratuita, torre de pago · Cavern Club 6 libras de día · visita a Anfield 26 libras, solo museo 14 · para Anfield, el autobús 26 desde Liverpool ONE o el 17 desde Queen Square; los días de partido también el 917.
 
-### Día 5 — Ampliación: Peak District, de Edale a Castleton pasando por Mam Tor
+## Ampliaciones opcionales: Peak District y Lake District
+Tres días más, opcionales, después de los cuatro en las ciudades.
+
+### Ampliación 1 — Peak District, de Edale a Castleton pasando por Mam Tor
 Desde Manchester Piccadilly el tren Northern de la Hope Valley llega a **Edale** en unos tres cuartos de hora. Edale es un pueblo al fondo del valle, donde empieza la Pennine Way, el sendero que sube hacia el norte. Desde aquí se sube a **Mam Tor**, la «colina que tiembla», y se camina por la cresta con la vista sobre el valle de Edale a un lado y sobre la Hope Valley al otro.
 
 Se baja a **Castleton**, el pueblo de las cuevas. La **Peak Cavern** tiene la entrada más grande del país, y la **Speedwell Cavern** se visita en barca por una mina inundada. El castillo de Peveril, encima del pueblo, está cerrado hasta marzo de 2027. Para volver se va a pie a la estación de Hope, o se coge el autobús 272 a Hathersage y el tren. *En las carreteras alrededor de Mam Tor y del Winnats Pass, desde 2026, no se puede parar: quien va en coche usa los aparcamientos.*
 
 **En la práctica:** Manchester Piccadilly-Edale unos 45 minutos, un tren por hora · Peak Cavern 22,25 libras online, Speedwell Cavern 23,50 · botas y chaqueta: la cresta está expuesta al viento · noche otra vez en Manchester.
 
-### Día 6 — Ampliación: Lake District, Windermere, Ambleside y Grasmere
+### Ampliación 2 — Lake District, Windermere, Ambleside y Grasmere
 Desde Manchester Piccadilly o desde el aeropuerto los trenes Northern llegan directos a **Windermere** en algo más de dos horas. Se baja a **Bowness**, junto al lago, y se coge el barco de Windermere Lake Cruises hasta **Ambleside**, en el otro extremo: es la forma más bonita de ver el lago más largo de Inglaterra.
 
 Desde Ambleside el autobús 599 o el 555 lleva a **Grasmere**, el pueblo del poeta William Wordsworth. Se visita la **Dove Cottage**, la casa donde vivió, con el museo al lado, y la tumba en el cementerio de la iglesia de St Oswald. Alrededor del lago de Grasmere hay paseos fáciles, también de una hora. Noche en Ambleside o en Grasmere. *Para Hill Top, la casa de Beatrix Potter, hacen falta entradas a hora fija reservadas, y sin coche se llega con dificultad.*
 
 **En la práctica:** barco Bowness-Ambleside desde 19,20 libras · Dove Cottage 16 libras, de martes a sábado, de 10 a 16 · autobuses 599 y 555 entre Windermere, Ambleside y Grasmere.
 
-### Día 7 — Ampliación: Keswick, Derwentwater y Catbells, y luego la vuelta
+### Ampliación 3 — Keswick, Derwentwater y Catbells, y luego la vuelta
 El autobús 555 lleva de Grasmere a **Keswick**, la pequeña ciudad junto al lago **Derwentwater**. Del muelle sale la Keswick Launch, el barco que da la vuelta al lago: se baja en **Hawes End** y se sube a **Catbells**, la colina más querida del Lake District, con la vista sobre el lago y las montañas de alrededor. La subida es corta pero empinada, con un tramo final por las rocas.
 
 De vuelta en Keswick, un paseo de media hora lleva al **Castlerigg Stone Circle**, el círculo de piedras prehistórico en medio de las montañas, gratuito y siempre abierto. Por la tarde el autobús 555 devuelve a Windermere, y desde allí el tren va a Manchester y al aeropuerto. *Quien tenga el vuelo esa misma noche debe contar el autobús y el tren: es mejor dormir una noche más y salir a la mañana siguiente.*
@@ -103,8 +106,8 @@ Ver un partido en Inglaterra es una experiencia en sí misma: el pub antes, la c
 
 ## Cómo cambia con más o menos días
 - **3 días:** un día y medio en Manchester y un día y medio en Liverpool, con el partido o la visita a un solo estadio.
-- **Solo el Peak District:** basta el Día 5, en el día desde Manchester. Quien tenga coche añade **Chatsworth** y **Bakewell**.
-- **Solo el Lake District:** los Días 6 y 7, con una noche más para hacerlo todo con calma, o para Ullswater y Aira Force.
+- **Solo el Peak District:** basta la Ampliación 1, en el día desde Manchester. Quien tenga coche añade **Chatsworth** y **Bakewell**.
+- **Solo el Lake District:** las Ampliaciones 2 y 3, con una noche más para hacerlo todo con calma, o para Ullswater y Aira Force.
 - **Con coche:** útil en los parques, para Hill Top, Tarn Hows, Chatsworth y Dovedale. Mejor recogerlo al terminar los días en la ciudad: en Manchester y en Liverpool no hace falta.
 - **Con Londres:** desde Liverpool Lime Street hay trenes directos de Avanti West Coast a Londres Euston, y desde allí el itinerario [*Londres y los Cotswolds*](/viaggi/londra-cotswolds).
 
@@ -118,7 +121,7 @@ Ver un partido en Inglaterra es una experiencia en sí misma: el pub antes, la c
 - **Manchester:** en el centro, entre Piccadilly, el Northern Quarter y Deansgate, para tenerlo todo a pie y el tren al aeropuerto y a Liverpool cerca. Salford Quays es cómoda para Old Trafford pero queda lejos de la vida nocturna.
 - **Liverpool:** alrededor de Liverpool ONE y del frente marítimo, a pie del Royal Albert Dock y de la estación de Lime Street. Los fines de semana con partido en casa los precios suben: conviene reservar en cuanto se sabe la fecha.
 - **Peak District:** se vuelve a dormir a Manchester; quien se quede encuentra pubs con habitaciones en Castleton y en la Hope Valley.
-- **Lake District:** Ambleside o Grasmere para la noche del Día 6; Keswick para quien añade una noche antes de volver. En los meses de verano y los fines de semana los B&B se llenan pronto.
+- **Lake District:** Ambleside o Grasmere para la noche de la Ampliación 2; Keswick para quien añade una noche antes de volver. En los meses de verano y los fines de semana los B&B se llenan pronto.
 
 ## Dónde comer
 - **En Manchester** el Northern Quarter y Ancoats son las zonas para comer y beber. Mackie Mayor, el antiguo mercado de la carne convertido en food hall, está a un paso del Northern Quarter.

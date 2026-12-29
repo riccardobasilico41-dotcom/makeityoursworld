@@ -142,7 +142,7 @@ export const guidaThailandia: Guida = {
         { nome: 'Helio Restaurant', cosa: 'The other dinner in Chumphon', stato: 'usato', avviso: 'Address and phone not verified.', fonti: [] },
       ],
       dormire: 'The hotel in Chumphon is not in my notes.',
-      costiNoti: ['Sam Roi Yot: 200 THB per person, collected by the coordinator in the shared kitty', 'Kui Buri: 1,050 THB per person'],
+      costiNoti: ['Sam Roi Yot: 200 THB per person', 'Kui Buri: 1,050 THB per person'],
     },
     {
       numero: 4,

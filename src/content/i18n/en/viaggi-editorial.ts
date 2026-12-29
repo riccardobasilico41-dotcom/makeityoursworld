@@ -29,19 +29,19 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'before-you-go',
   },
   'sri-lanka-2023': {
-    seoTitle: "Sri Lanka itinerary 2 weeks: temples, tea, train and sea",
+    seoTitle: "Sri Lanka itinerary 12 days: temples, tea, train and sea",
     seoDescription:
       "A Sri Lanka trip in 12 days by van with a driver: the cultural triangle, Adam's Peak at night, Nuwara Eliya tea, the train to Ella and the south coast.",
-    socialTitle: "Adam's Peak at night, the train to Ella and the sea: Sri Lanka in two weeks",
+    socialTitle: "Adam's Peak at night, the train to Ella and the sea: Sri Lanka in 12 days",
     editorialHook:
       "You climb Adam's Peak at night: 2,243 meters up a lit staircase, in line with hundreds of pilgrims.",
     editorialHookType: 'hidden-side',
   },
   'giappone-itinerario': {
-    seoTitle: "Japan itinerary 2 weeks: Fuji, Kyoto and cherry blossoms",
+    seoTitle: "Japan itinerary 12 days: Fuji, Kyoto and cherry blossoms",
     seoDescription:
       "A Japan trip of 12 days in April: Tokyo, Fuji, Kyoto, Hiroshima, Miyajima, Osaka and Nara, with the JR Pass, onsen and what to know about izakaya bills.",
-    socialTitle: "Last of the sakura, Fuji and onsen: Japan in two weeks in April",
+    socialTitle: "Last of the sakura, Fuji and onsen: Japan in 12 days in April",
     editorialHook:
       "I came for the sakura a few days late: in early April the petals were already falling like pink snow.",
     editorialHookType: 'wish-i-knew',
@@ -76,7 +76,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
   'florida-road-trip': {
     seoTitle: "Florida road trip itinerary 10 days: Keys to Orlando",
     seoDescription:
-      "A Florida itinerary for 10 days, almost 1,800 km from the Keys to Orlando: Key West, Everglades, theme parks, Cape Canaveral. With the 270€ shared kitty.",
+      "A Florida itinerary for 10 days, almost 1,800 km from the Keys to Orlando: Key West, Everglades, theme parks, Cape Canaveral. With €270 per person for activities and car.",
     socialTitle: "1,800 km from the Keys to Orlando: Florida in 10 days and 7 mistakes to avoid",
     editorialHook:
       "Florida tolls are cashless: in a rental car the rental company bills them, fee included.",
@@ -182,10 +182,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'before-you-go',
   },
   'borneo-itinerario': {
-    seoTitle: "Borneo itinerary 2 weeks: Kinabalu, orangutans, Sipadan",
+    seoTitle: "Borneo itinerary 12 days: Kinabalu, orangutans, Sipadan",
     seoDescription:
       "A Borneo trip of 12 days in Malaysian Borneo: Kinabalu climb, orangutans, the Kinabatangan river and Sipadan. Permits, cash, malaria, 9 mistakes.",
-    socialTitle: "Kinabalu and Sipadan are booked months ahead: Borneo in two weeks and 9 mistakes",
+    socialTitle: "Kinabalu and Sipadan are booked months ahead: Borneo in 12 days and 9 mistakes",
     editorialHook:
       "Kinabalu has 160 permits a day, Sipadan 250: anyone trying to book on the spot usually gets left out.",
     editorialHookType: 'mistakes',
@@ -200,10 +200,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'secret',
   },
   'arabia-saudita-itinerario': {
-    seoTitle: "Saudi Arabia itinerary 2 weeks: Hegra, AlUla, Riyadh",
+    seoTitle: "Saudi Arabia itinerary 12 days: Hegra, AlUla, Riyadh",
     seoDescription:
       "A Saudi Arabia trip in 12 days: Jeddah, Hegra, Riyadh and the Asir mountains, with online visa, domestic flights, a car. What to book first, 10 mistakes",
-    socialTitle: "Saudi Arabia in two weeks: why Hegra is booked before the flights (and 9 more mistakes)",
+    socialTitle: "Saudi Arabia in 12 days: why Hegra is booked before the flights (and 9 more mistakes)",
     editorialHook:
       "Hegra is capped: book it before the flights, because the whole itinerary revolves around that date.",
     editorialHookType: 'before-you-go',
@@ -236,10 +236,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'skip-instead',
   },
   'grandi-citta-italia': {
-    seoTitle: "Italy itinerary 2 weeks: Rome, Florence, Venice, Naples",
+    seoTitle: "Italy itinerary 12 days: Rome, Florence, Venice, Naples",
     seoDescription:
       "An Italy 12 day itinerary across the four art cities, by high-speed train only. When to go, what to book to actually get in, the 9 mistakes that ruin it.",
-    socialTitle: "Italy's big cities are almost always visited the wrong way: two weeks done right",
+    socialTitle: "Italy's big cities are almost always visited the wrong way: 12 days done right",
     editorialHook:
       "Colosseum, Uffizi, the dome, Borghese, the Last Supper and Pompeii: without a reservation you don't get into any of them.",
     editorialHookType: 'mistakes',
@@ -353,7 +353,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'mistakes',
   },
   'isole-siciliane': {
-    seoTitle: "Sicilian islands itinerary 2 weeks: Egadi to Lampedusa",
+    seoTitle: "Sicilian islands itinerary 12 days: Egadi to Lampedusa",
     seoDescription:
       "Egadi, Pantelleria and Lampedusa: three Sicilian archipelagos that don't connect, in 12 days by flight, ferry, bike and scooter. 10 mistakes.",
     socialTitle: "Egadi, Pantelleria and Lampedusa in one trip: how to do it and 10 mistakes to avoid",
@@ -380,10 +380,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'skip-instead',
   },
   'normandia-bretagna': {
-    seoTitle: "Normandy and Brittany road trip itinerary 2 weeks",
+    seoTitle: "Normandy and Brittany road trip itinerary 12 days",
     seoDescription:
       "A 12 day road trip by car: five days in Normandy (landing beaches, Mont-Saint-Michel), seven on the Breton coast. How to plan it, the order, 4 mistakes.",
-    socialTitle: "Normandy and Brittany in two weeks: why the order matters, and 4 mistakes to avoid",
+    socialTitle: "Normandy and Brittany in 12 days: why the order matters, and 4 mistakes to avoid",
     editorialHook:
       "The Mont-Saint-Michel bay is not crossed alone, and a museum should be seen before the landing beaches.",
     editorialHookType: 'mistakes',
@@ -758,10 +758,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'comparison',
   },
   'bali-sulawesi-raja-ampat': {
-    seoTitle: "Bali, Sulawesi and Raja Ampat itinerary: 2 weeks",
+    seoTitle: "Bali, Sulawesi and Raja Ampat itinerary: 12 days",
     seoDescription:
       "Bali, North Sulawesi with Tangkoko and Bunaken, then Raja Ampat in homestays: domestic flights, the Waisai ferry, seasons and one-island versions.",
-    socialTitle: "Bali, Sulawesi and Raja Ampat in two weeks: the best sea, with no backtracking",
+    socialTitle: "Bali, Sulawesi and Raja Ampat in 12 days: the best sea, with no backtracking",
     editorialHook:
       "There's a direct flight from Manado to Sorong, and another from Sorong to Bali: that's how three far-apart islands fit into twelve days. With Sulawesi-only and Raja Ampat-only versions, to pick by month.",
     editorialHookType: 'comparison',
@@ -857,10 +857,10 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
     editorialHookType: 'before-you-go',
   },
   'irlanda-due-irlande': {
-    seoTitle: "Ireland and Northern Ireland road trip in two weeks",
+    seoTitle: "Ireland and Northern Ireland road trip in 12 days",
     seoDescription:
       "A loop from Dublin: Kerry, Cliffs of Moher, Connemara, Derry, Giant's Causeway and Belfast. Documents, ETA, driving on the left and the two Irelands.",
-    socialTitle: "The two Irelands in two weeks: from the Republic to Belfast, and why the north needs a passport",
+    socialTitle: "The two Irelands in 12 days: from the Republic to Belfast, and why the north needs a passport",
     editorialHook:
       "An EU ID card is not enough for Northern Ireland: you need a passport and a UK ETA, even if you drive in from Dublin.",
     editorialHookType: 'before-you-go',

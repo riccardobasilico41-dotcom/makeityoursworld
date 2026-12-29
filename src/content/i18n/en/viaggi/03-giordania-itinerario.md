@@ -110,17 +110,17 @@ For the airport leave with plenty of margin, especially from the center: at rush
   - **Mid-range:** Dead Sea Spa Hotel, Crowne Plaza Jordan Dead Sea Resort & Spa (the same tier as the Holiday Inn).
   - **Luxury:** Hilton Dead Sea Resort & Spa, Kempinski Hotel Ishtar Dead Sea.
 
-- **Petra/Wadi Musa area (Day 3-4)**: here too I stayed in a generic hotel (name not noted). Wadi Musa is convenient because it's a few minutes on foot or by shuttle from the Petra entrance.
+- **Petra/Wadi Musa area (Day 3-4)**: here too I stayed in a generic hotel. Wadi Musa is convenient because it's a few minutes on foot or by shuttle from the Petra entrance.
   - **Budget:** Petra Cabin Hostel, Rocky Mountain Hotel (small family-run hotel, panoramic terrace).
   - **Mid-range:** Petra Panorama Hotel, La Maison Hotel Petra.
   - **Luxury:** Petra Moon Luxury Hotel (boutique, very close to the entrance), Petra Marriott Hotel.
 
-- **Wadi Rum (Day 5)**: I stayed in a tent camp in the desert (I don't remember the name), in a classic Bedouin tent with dinner and breakfast included and an unmatched starry sky. This kind of lodging is everywhere in the area, from simple tents to the newer "martian dome"/bubble tents.
+- **Wadi Rum (Day 5)**: I stayed in a tent camp in the desert, in a classic Bedouin tent with dinner and breakfast included and an unmatched starry sky. This kind of lodging is everywhere in the area, from simple tents to the newer "martian dome"/bubble tents.
   - **Basic camp, shared bathroom:** Wadi Rum Bedouin Camp, Bedouin Lifestyle Camp.
   - **Private tent with bathroom:** Wadi Rum Serenity Camp, Zeina Desert Lodge.
   - **Luxury desert camp:** Sun City Camp (famous for its "martian domes"), Palmera Camp (panoramic tents/bubble tents with private bathroom).
 
-- **Aqaba (Day 6)**: I stayed in a generic hotel (name not noted), convenient because it was close to the beach and the waterfront.
+- **Aqaba (Day 6)**: I stayed in a generic hotel, convenient because it was close to the beach and the waterfront.
   - **Budget:** Days Inn Hotel & Suites Aqaba, Extra Traveller (hostel).
   - **Mid-range:** Golden Tulip Aqaba, Bratus Hotel Aqaba.
   - **Luxury:** Kempinski Hotel Aqaba, Mövenpick Resort & Spa Aqaba.

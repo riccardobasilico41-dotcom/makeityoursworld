@@ -11,7 +11,7 @@ export const transilvania: Paese = {
     'Cinco días a tope on the road entre Valaquia y Transilvania: el Castillo de Peleș, el «Castillo de Drácula» en Bran, las salinas subterráneas de Salina Turda y la Transfăgărășan, una de las carreteras panorámicas más famosas del mundo, entre curvas de montaña y avistamientos de osos desde la ventanilla.',
   periodoMigliore: 'puente de Halloween o principios de noviembre, con clima frío y a menudo lluvioso o nevado',
   durataConsigliata: '5 días, 4 noches',
-  budgetIndicativo: 'unos 80-90 € de caja común, más 120-150 € de gasto medio personal',
+  budgetIndicativo: 'unos 80-90 € por persona para las actividades organizadas, más 120-150 € de gasto medio personal',
   scheda: {
     documenti:
       'Rumanía forma parte de la Unión Europea y, desde el 1 de enero de 2025, es miembro de pleno derecho del espacio Schengen también en las fronteras terrestres: a los ciudadanos de la UE les basta el documento nacional de identidad. El carné de conducir de un país de la UE es válido sin conversiones ni permisos internacionales.',

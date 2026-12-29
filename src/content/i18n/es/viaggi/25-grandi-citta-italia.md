@@ -1,4 +1,4 @@
-# Las grandes ciudades en dos semanas: Roma, Florencia, Venecia, Nápoles
+# Las grandes ciudades en 12 días: Roma, Florencia, Venecia, Nápoles
 
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:** varias veces a lo largo de los años, sin fechas precisas
