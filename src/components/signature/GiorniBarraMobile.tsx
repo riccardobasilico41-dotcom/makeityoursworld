@@ -14,7 +14,7 @@ const T = {
   it: {
     indice: 'Indice della pagina',
     inQuestaPagina: 'In questa pagina',
-    di: (n: number, tot: number, u: string) => `${u} ${n} di ${tot}`,
+    di: (n: number | string, tot: number, u: string) => `${u} ${n} di ${tot}`,
     sezioni: 'Sezioni',
     indiceBreve: 'Indice',
     mappa: 'Mappa',
@@ -26,7 +26,7 @@ const T = {
   en: {
     indice: 'Page index',
     inQuestaPagina: 'On this page',
-    di: (n: number, tot: number, u: string) => `${u} ${n} of ${tot}`,
+    di: (n: number | string, tot: number, u: string) => `${u} ${n} of ${tot}`,
     sezioni: 'Sections',
     indiceBreve: 'Index',
     mappa: 'Map',
@@ -38,7 +38,7 @@ const T = {
   es: {
     indice: 'Índice de la página',
     inQuestaPagina: 'En esta página',
-    di: (n: number, tot: number, u: string) => `${u} ${n} de ${tot}`,
+    di: (n: number | string, tot: number, u: string) => `${u} ${n} de ${tot}`,
     sezioni: 'Secciones',
     indiceBreve: 'Índice',
     mappa: 'Mapa',
@@ -47,7 +47,7 @@ const T = {
     nessunaTappa: 'Este día no tiene una parada en el mapa.',
     mappaCompleta: 'Ir a la ruta completa',
   },
-} satisfies Record<Lingua, Record<string, string | ((n: number, tot: number, u: string) => string)>>
+} satisfies Record<Lingua, Record<string, string | ((n: number | string, tot: number, u: string) => string)>>
 
 export type VoceGiorno = { numero: string; id: string; data?: string; luogo: string }
 export type VoceSezione = { href: string; label: string }
@@ -158,7 +158,10 @@ export function GiorniBarraMobile({
 
   const corrente = giorno >= 0 ? giorni[giorno] : undefined
   // il capitolo si legge già nella fila sotto: qui il giorno che si legge, altrimenti «Indice»
-  const etichettaBarra = corrente ? t.di(giorno + 1, giorni.length, unita) : t.indiceBreve
+  // numero vero del giorno («Giorno 2-4» conta come tre): il totale è l'ultimo giorno, non quante schede ci sono
+  const ultimo = Number(giorni.at(-1)?.numero.split(/[-–]/).pop())
+  const totale = Number.isFinite(ultimo) && ultimo >= giorni.length ? ultimo : giorni.length
+  const etichettaBarra = corrente ? t.di(corrente.numero, totale, unita) : t.indiceBreve
   const haMappa = tappe.length > 0
 
   return (
