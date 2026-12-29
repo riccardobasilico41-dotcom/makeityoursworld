@@ -138,7 +138,7 @@ export const DayTimelineSignature = forwardRef<
   const chiusi = giorni.length > 3 && !tutti
 
   return (
-    <>
+    <div className="min-w-0">
     <LightboxFoto foto={foto} indice={aperta} onCambia={setAperta} />
     {chiusi && (
       <div className="-mt-4 mb-8 flex justify-end">
@@ -350,6 +350,6 @@ export const DayTimelineSignature = forwardRef<
         )
       })}
     </ol>
-    </>
+    </div>
   )
 })
