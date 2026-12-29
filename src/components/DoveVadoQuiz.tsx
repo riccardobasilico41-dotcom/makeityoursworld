@@ -1,6 +1,7 @@
 'use client'
 
 import { Suspense, useEffect, useId, useMemo, useRef, useState } from 'react'
+import { track } from '@vercel/analytics'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { ArrowLeft, ArrowRight, Check, RotateCcw } from 'lucide-react'
 import Link from '@/components/ui/Link'
@@ -355,6 +356,8 @@ function Scelte({ passo, r, lingua, rispondi }: { passo: Passo; r: Risposte; lin
   )
 }
 
+let ultimoQuizTracciato: string | null = null
+
 function Risultati({
   viaggi,
   r,
@@ -372,6 +375,13 @@ function Risultati({
 }) {
   const t = T[lingua]
   const scelti = useMemo(() => migliori(viaggi, r), [viaggi, r])
+  // una volta per insieme di risposte (anche se il componente si rimonta o React ripete l'effetto)
+  useEffect(() => {
+    const chiave = scriviRisposte(r)
+    if (ultimoQuizTracciato === chiave) return
+    ultimoQuizTracciato = chiave
+    track('quiz_completato', { risultati: scelti.length, lingua })
+  }, [r, scelti.length, lingua])
   const valore = (p: Passo): string => {
     switch (p) {
       case 'quando':

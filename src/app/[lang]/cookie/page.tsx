@@ -10,7 +10,7 @@ import type { Lingua } from '@/lib/i18n/config'
 
 /*
  * Cookie policy. Elenca TUTTO quello che il sito salva nel browser, verificato il 6/11/2026 sul
- * codice (grep di document.cookie, cookies().set, localStorage, sessionStorage) e sul sito
+ * codice (aggiornato il 29/12/2026: Vercel Web Analytics, che non usa cookie né salva voci nel browser) (grep di document.cookie, cookies().set, localStorage, sessionStorage) e sul sito
  * pubblicato con Playwright (nessuna richiesta a domini terzi).
  * Se un componente aggiunge una voce (es. checklist dell'attrezzatura in localStorage), va
  * aggiunta a VOCI qui sotto con nome, tipo, scopo e durata reali.
@@ -92,10 +92,10 @@ const VOCI: Voce[] = [
 const T = {
   it: {
     titolo: 'Cookie policy',
-    desc: 'Cosa salva Make It Yours World nel tuo browser: un cookie tecnico per la lingua e poche voci locali (viaggi salvati, animazioni già viste). Nessuna statistica, pubblicità o tracciamento.',
+    desc: 'Cosa salva Make It Yours World nel tuo browser: un cookie tecnico per la lingua e poche voci locali (viaggi salvati, animazioni già viste). Statistiche di visita anonime senza cookie, niente pubblicità o tracciamento.',
     crumb: 'Cookie',
-    lead: 'In breve: niente statistiche, pubblicità o tracciamento. Il sito salva nel browser solo poche voci tecniche, elencate qui sotto, e per questo non ti chiede alcun consenso.',
-    aggiornato: 'Ultimo aggiornamento: 6 novembre 2026',
+    lead: 'In breve: niente pubblicità né tracciamento, e statistiche di visita anonime che non usano cookie. Il sito salva nel browser solo poche voci tecniche, elencate qui sotto, e per questo non ti chiede alcun consenso.',
+    aggiornato: 'Ultimo aggiornamento: 29 dicembre 2026',
     elencoTitolo: 'Cosa salva il sito nel tuo browser',
     elencoTesto:
       'Questo è l’elenco completo. I cookie viaggiano con le richieste al sito; localStorage e sessionStorage sono spazi del browser che il sito legge solo sul tuo dispositivo e non invia al server.',
@@ -103,10 +103,10 @@ const T = {
   },
   en: {
     titolo: 'Cookie policy',
-    desc: 'What Make It Yours World saves in your browser: one technical cookie for the language and a few local items (saved trips, animations already seen). No analytics, advertising or tracking.',
+    desc: 'What Make It Yours World saves in your browser: one technical cookie for the language and a few local items (saved trips, animations already seen). Anonymous visit statistics without cookies, no advertising or tracking.',
     crumb: 'Cookies',
-    lead: 'In short: no analytics, advertising or tracking. The site saves only a few technical items in your browser, listed below, which is why it does not ask for any consent.',
-    aggiornato: 'Last updated: November 6, 2026',
+    lead: 'In short: no advertising or tracking, and anonymous visit statistics that use no cookies. The site saves only a few technical items in your browser, listed below, which is why it does not ask for any consent.',
+    aggiornato: 'Last updated: December 29, 2026',
     elencoTitolo: 'What the site saves in your browser',
     elencoTesto:
       'This is the complete list. Cookies travel with requests to the site; localStorage and sessionStorage are browser spaces that the site reads only on your device and does not send to the server.',
@@ -114,10 +114,10 @@ const T = {
   },
   es: {
     titolo: 'Política de cookies',
-    desc: 'Qué guarda Make It Yours World en tu navegador: una cookie técnica para el idioma y pocos datos locales (viajes guardados, animaciones ya vistas). Sin estadísticas, publicidad ni rastreo.',
+    desc: 'Qué guarda Make It Yours World en tu navegador: una cookie técnica para el idioma y pocos datos locales (viajes guardados, animaciones ya vistas). Estadísticas de visitas anónimas sin cookies, sin publicidad ni rastreo.',
     crumb: 'Cookies',
-    lead: 'En breve: sin estadísticas, publicidad ni rastreo. El sitio solo guarda en el navegador unos pocos datos técnicos, que se enumeran aquí abajo, y por eso no te pide ningún consentimiento.',
-    aggiornato: 'Última actualización: 6 de noviembre de 2026',
+    lead: 'En breve: sin publicidad ni rastreo, y estadísticas de visitas anónimas que no usan cookies. El sitio solo guarda en el navegador unos pocos datos técnicos, que se enumeran aquí abajo, y por eso no te pide ningún consentimiento.',
+    aggiornato: 'Última actualización: 29 de diciembre de 2026',
     elencoTitolo: 'Qué guarda el sitio en tu navegador',
     elencoTesto:
       'Esta es la lista completa. Las cookies viajan con las solicitudes al sitio; localStorage y sessionStorage son espacios del navegador que el sitio lee solo en tu dispositivo y no envía al servidor.',
@@ -142,10 +142,20 @@ const GARANTE = 'https://www.garanteprivacy.it/home/docweb/-/docweb-display/docw
 const CORPO: Record<Lingua, () => ReactNode> = {
   it: () => (
     <>
-      <h2>Niente statistiche, pubblicità o contenuti di terzi</h2>
+      <h2>Statistiche senza cookie</h2>
       <p>
-        Il sito non usa strumenti di statistica, pixel pubblicitari, pulsanti social o contenuti incorporati da altri
-        servizi (mappe, video, font esterni). Font, foto e video sono ospitati sul sito stesso, quindi aprendo una pagina
+        Per contare le visite il sito usa <strong>Vercel Web Analytics</strong>, del fornitore che lo ospita (Vercel Inc.).
+        Non usa cookie e, per come lo usiamo, non salva nulla nel tuo browser: le visite sono contate in forma aggregata e
+        quelle della stessa giornata sono raggruppate con un codice che si azzera ogni 24 ore, quindi non permette di
+        riconoscerti nei giorni successivi né su altri siti. Contiamo anche pochi eventi anonimi (scaricamento di una guida
+        PDF, clic su un link partner, quiz completato, viaggio salvato, cambio di lingua), mai legati a una persona. I
+        dettagli sono nell&apos;<Link href="/privacy">informativa privacy</Link>.
+      </p>
+
+      <h2>Niente pubblicità o contenuti di terzi</h2>
+      <p>
+        Il sito non usa pixel pubblicitari, pulsanti social o contenuti incorporati da altri servizi (mappe, video, font
+        esterni). Font, foto e video sono ospitati sul sito stesso, quindi aprendo una pagina
         il tuo browser non contatta terze parti.
       </p>
       <p>
@@ -163,7 +173,8 @@ const CORPO: Record<Lingua, () => ReactNode> = {
         del Garante (10 giugno 2021), il consenso serve per i cookie e gli strumenti di tracciamento non tecnici. Quelli
         strettamente necessari a fornire il servizio richiesto si possono usare senza consenso, dandone informazione. Le
         voci elencate sopra sono di questo tipo: servono a funzioni che usi tu (lingua, salvati, animazioni) e non a
-        riconoscerti o profilarti.
+        riconoscerti o profilarti. Le statistiche di Vercel non usano cookie e non salvano nulla nel browser, quindi non
+        richiedono consenso.
       </p>
 
       <h2>Siti esterni raggiunti dai link</h2>
@@ -176,7 +187,7 @@ const CORPO: Record<Lingua, () => ReactNode> = {
 
       <h2>Se in futuro cambia qualcosa</h2>
       <p>
-        Se un giorno aggiungeremo statistiche, pubblicità o altri strumenti di terze parti, aggiorneremo questa pagina e{' '}
+        Se un giorno aggiungeremo pubblicità, statistiche con cookie o altri strumenti di terze parti, aggiorneremo questa pagina e{' '}
         <Link href="/privacy">l&apos;informativa privacy</Link> e, dove la legge lo richiede, mostreremo un banner per
         chiedere il tuo consenso prima di attivarli.
       </p>
@@ -184,10 +195,20 @@ const CORPO: Record<Lingua, () => ReactNode> = {
   ),
   en: () => (
     <>
-      <h2>No analytics, advertising or third-party content</h2>
+      <h2>Statistics without cookies</h2>
       <p>
-        The site uses no analytics tools, advertising pixels, social buttons or content embedded from other services (maps,
-        videos, external fonts). Fonts, photos and videos are hosted on the site itself, so when you open a page your
+        To count visits the site uses <strong>Vercel Web Analytics</strong>, from the provider that hosts it (Vercel Inc.).
+        It uses no cookies and, as we use it, stores nothing in your browser: visits are counted in aggregate and those on
+        the same day are grouped with a code that resets every 24 hours, so it cannot recognize you on later days or on
+        other sites. We also count a few anonymous events (downloading a PDF guide, clicking a partner link, completing the
+        quiz, saving a trip, changing language), never tied to a person. The details are in the{' '}
+        <Link href="/privacy">privacy notice</Link>.
+      </p>
+
+      <h2>No advertising or third-party content</h2>
+      <p>
+        The site uses no advertising pixels, social buttons or content embedded from other services (maps, videos,
+        external fonts). Fonts, photos and videos are hosted on the site itself, so when you open a page your
         browser does not contact any third parties.
       </p>
       <p>
@@ -204,7 +225,8 @@ const CORPO: Record<Lingua, () => ReactNode> = {
         </a>{' '}
         (June 10, 2021), consent is required for non-technical cookies and tracking tools. Those strictly necessary to
         provide the service requested can be used without consent, as long as you are informed. The items listed above are
-        of this kind: they serve features you use (language, saved items, animations), not to recognize or profile you.
+        of this kind: they serve features you use (language, saved items, animations), not to recognize or profile you. Vercel&apos;s statistics use no cookies and store nothing in the browser, so
+        they do not require consent.
       </p>
 
       <h2>External sites reached through links</h2>
@@ -217,7 +239,7 @@ const CORPO: Record<Lingua, () => ReactNode> = {
 
       <h2>If something changes in the future</h2>
       <p>
-        If one day we add analytics, advertising or other third-party tools, we will update this page and{' '}
+        If one day we add advertising, cookie-based analytics or other third-party tools, we will update this page and{' '}
         <Link href="/privacy">the privacy notice</Link> and, where the law requires it, we will show a banner to ask for
         your consent before activating them.
       </p>
@@ -225,10 +247,20 @@ const CORPO: Record<Lingua, () => ReactNode> = {
   ),
   es: () => (
     <>
-      <h2>Sin estadísticas, publicidad ni contenidos de terceros</h2>
+      <h2>Estadísticas sin cookies</h2>
       <p>
-        El sitio no usa herramientas de estadística, píxeles publicitarios, botones sociales ni contenidos incrustados de
-        otros servicios (mapas, vídeos, fuentes externas). Las fuentes, las fotos y los vídeos están alojados en el propio
+        Para contar las visitas el sitio usa <strong>Vercel Web Analytics</strong>, del proveedor que lo aloja (Vercel
+        Inc.). No usa cookies y, tal como lo usamos, no guarda nada en tu navegador: las visitas se cuentan de forma
+        agregada y las del mismo día se agrupan con un código que se reinicia cada 24 horas, así que no permite
+        reconocerte los días siguientes ni en otros sitios. También contamos unos pocos eventos anónimos (descarga de una
+        guía en PDF, clic en un enlace de un socio, test completado, viaje guardado, cambio de idioma), nunca ligados a una
+        persona. Los detalles están en la <Link href="/privacy">política de privacidad</Link>.
+      </p>
+
+      <h2>Sin publicidad ni contenidos de terceros</h2>
+      <p>
+        El sitio no usa píxeles publicitarios, botones sociales ni contenidos incrustados de otros servicios (mapas,
+        vídeos, fuentes externas). Las fuentes, las fotos y los vídeos están alojados en el propio
         sitio, así que al abrir una página tu navegador no contacta con terceros.
       </p>
       <p>
@@ -246,7 +278,8 @@ const CORPO: Record<Lingua, () => ReactNode> = {
         de la autoridad italiana de protección de datos (Garante, 10 de junio de 2021), el consentimiento hace falta para
         las cookies y las herramientas de rastreo no técnicas. Las estrictamente necesarias para prestar el servicio
         solicitado se pueden usar sin consentimiento, informando de ello. Los datos enumerados arriba son de este tipo:
-        sirven a funciones que usas tú (idioma, guardados, animaciones), no para reconocerte ni perfilarte.
+        sirven a funciones que usas tú (idioma, guardados, animaciones), no para reconocerte ni perfilarte. Las estadísticas de Vercel no usan cookies ni guardan nada en el navegador,
+        así que no requieren consentimiento.
       </p>
 
       <h2>Sitios externos a los que llevan los enlaces</h2>
@@ -260,7 +293,7 @@ const CORPO: Record<Lingua, () => ReactNode> = {
 
       <h2>Si en el futuro cambia algo</h2>
       <p>
-        Si algún día añadimos estadísticas, publicidad u otras herramientas de terceros, actualizaremos esta página y{' '}
+        Si algún día añadimos publicidad, estadísticas con cookies u otras herramientas de terceros, actualizaremos esta página y{' '}
         <Link href="/privacy">la política de privacidad</Link> y, donde la ley lo exija, mostraremos un banner para pedir
         tu consentimiento antes de activarlas.
       </p>

@@ -2,6 +2,7 @@
 
 import type { MouseEvent } from 'react'
 import { Heart } from 'lucide-react'
+import { track } from '@vercel/analytics'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
 import type { Lingua } from '@/lib/i18n/config'
 import { alternaSalvato, isSalvato, useSalvati, type ElementoSalvato } from '@/lib/salvati'
@@ -40,6 +41,7 @@ export function SalvaBottone({
     // Se finisce dentro un link o una card cliccabile, non navigare.
     e.preventDefault()
     e.stopPropagation()
+    if (!salvato) track('salva_viaggio', { tipo: elemento.tipo, slug: elemento.id.slice(0, 100) })
     alternaSalvato(elemento)
   }
 

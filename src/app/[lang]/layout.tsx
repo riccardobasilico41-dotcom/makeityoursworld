@@ -7,6 +7,7 @@ import "../globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { TornaSu } from "@/components/TornaSu";
+import { TracciaEventi } from "@/components/TracciaEventi";
 import { sitoJsonLd } from "@/lib/structured-data";
 import { localizza } from "@/lib/i18n/percorsi";
 import { siteConfig } from "@/lib/site-config";
@@ -83,6 +84,8 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
           <main id="contenuto" tabIndex={-1} className="flex-1 focus:outline-none">{children}</main>
           <Footer />
           <TornaSu />
+          {/* Vercel Web Analytics (senza cookie) ed eventi anonimi: vedi /privacy e /cookie */}
+          <TracciaEventi />
         </LinguaProvider>
       </body>
     </html>

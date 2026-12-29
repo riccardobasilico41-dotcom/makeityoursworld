@@ -49,7 +49,8 @@ const contact: Contatti = {
   phone: null,
   address: null,
   bookingUrl: null,
-  social: {},
+  // profilo Instagram dato da Rick il 29/12/2026
+  social: { instagram: 'https://www.instagram.com/rikiminaj_4/' },
   contactEnabled: true,
 }
 

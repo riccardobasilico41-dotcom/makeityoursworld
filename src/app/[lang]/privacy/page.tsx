@@ -11,8 +11,8 @@ import { linguaCorrente } from '@/lib/i18n/server'
 import type { Lingua } from '@/lib/i18n/config'
 
 /*
- * Informativa privacy. Descrive solo quello che il sito fa davvero (verificato il 6/11/2026
- * sul codice e sul sito pubblicato: nessuna richiesta a terzi, nessuna statistica).
+ * Informativa privacy. Descrive solo quello che il sito fa davvero (aggiornato il 29/12/2026
+ * con Vercel Web Analytics: statistiche aggregate senza cookie ed eventi anonimi da src/components/TracciaEventi.tsx).
  * Titolare, recapito ed email arrivano da site-config: se mancano, un riquadro lo dice
  * (DatiMancanti) e il modulo delle domande resta spento (domandeAttive).
  * Le sezioni sulle email compaiono solo quando i contatti pubblici sono attivi.
@@ -21,25 +21,25 @@ import type { Lingua } from '@/lib/i18n/config'
 const T = {
   it: {
     titolo: 'Informativa privacy',
-    desc: 'Chi tratta i dati su Make It Yours World, quali (log tecnici del server, nome e testo delle domande sotto i viaggi quando il modulo è aperto), perché, per quanto tempo e come esercitare i tuoi diritti.',
+    desc: 'Chi tratta i dati su Make It Yours World, quali (log tecnici del server, statistiche di visita anonime senza cookie, nome e testo delle domande sotto i viaggi quando il modulo è aperto), perché, per quanto tempo e come esercitare i tuoi diritti.',
     crumb: 'Privacy',
-    lead: 'Questo è un blog di viaggio personale: niente account, newsletter, pubblicità o statistiche. Qui sotto trovi i pochi dati che passano comunque dal sito e cosa ne succede.',
+    lead: 'Questo è un blog di viaggio personale: niente account, newsletter o pubblicità, e solo statistiche di visita anonime, senza cookie. Qui sotto trovi i pochi dati che passano comunque dal sito e cosa ne succede.',
     persona: 'persona fisica, che cura il sito a titolo personale',
     nomeMancante: 'nome non ancora indicato',
   },
   en: {
     titolo: 'Privacy notice',
-    desc: 'Who processes data on Make It Yours World, which data (server technical logs, name and text of the questions under the trips when the form is open), why, for how long and how to exercise your rights.',
+    desc: 'Who processes data on Make It Yours World, which data (server technical logs, anonymous cookieless visit statistics, name and text of the questions under the trips when the form is open), why, for how long and how to exercise your rights.',
     crumb: 'Privacy',
-    lead: 'This is a personal travel blog: no accounts, newsletters, advertising or analytics. Below you will find the few data items that still pass through the site and what happens to them.',
+    lead: 'This is a personal travel blog: no accounts, newsletters or advertising, and only anonymous visit statistics without cookies. Below you will find the few data items that still pass through the site and what happens to them.',
     persona: 'a natural person, who runs the site in a personal capacity',
     nomeMancante: 'name not yet provided',
   },
   es: {
     titolo: 'Política de privacidad',
-    desc: 'Quién trata los datos en Make It Yours World, cuáles (registros técnicos del servidor, nombre y texto de las preguntas bajo los viajes cuando el formulario está abierto), por qué, durante cuánto tiempo y cómo ejercer tus derechos.',
+    desc: 'Quién trata los datos en Make It Yours World, cuáles (registros técnicos del servidor, estadísticas de visitas anónimas sin cookies, nombre y texto de las preguntas bajo los viajes cuando el formulario está abierto), por qué, durante cuánto tiempo y cómo ejercer tus derechos.',
     crumb: 'Privacidad',
-    lead: 'Este es un blog de viajes personal: sin cuentas, boletines, publicidad ni estadísticas. Aquí abajo encontrarás los pocos datos que pasan igualmente por el sitio y qué ocurre con ellos.',
+    lead: 'Este es un blog de viajes personal: sin cuentas, boletines ni publicidad, y solo estadísticas de visitas anónimas, sin cookies. Aquí abajo encontrarás los pocos datos que pasan igualmente por el sitio y qué ocurre con ellos.',
     persona: 'persona física, que gestiona el sitio a título personal',
     nomeMancante: 'nombre aún no indicado',
   },
@@ -82,7 +82,7 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
   it: (lingua) => (
     <>
       <p>
-        <em>Ultimo aggiornamento: 6 novembre 2026</em>
+        <em>Ultimo aggiornamento: 29 dicembre 2026</em>
       </p>
       <p>
         Informativa resa ai sensi dell&apos;art. 13 del Regolamento (UE) 2016/679 (GDPR) a chi visita{' '}
@@ -124,9 +124,24 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
         domanda non è pubblica finché non la leggo e rispondo; se la pubblico, nome, domanda e risposta sono visibili a
         tutti sulla pagina del viaggio. Non scrivere nella domanda dati personali tuoi o di altri.
       </p>
+      <h3 id="statistiche">Statistiche di visita</h3>
+      <p>
+        Per capire quali pagine e quali guide servono davvero, il sito usa <strong>Vercel Web Analytics</strong>. Conta le
+        visite in forma aggregata (pagina, sito di provenienza, paese, tipo di dispositivo, browser e sistema operativo)
+        senza cookie e, per come lo usiamo, senza salvare nulla nel tuo browser. Le visite della stessa giornata sono
+        raggruppate con un codice ricavato dalla richiesta che si azzera ogni 24 ore: non permette di riconoscerti nei
+        giorni successivi né di seguirti su altri siti. Dagli indirizzi inviati togliamo la parte dopo il «?» (per
+        esempio le risposte del quiz «Dove vado?»).
+      </p>
+      <p>
+        Oltre alle visite contiamo pochi eventi, sempre in forma anonima e mai legati a una persona: lo scaricamento di
+        una guida PDF, il clic su un link verso un partner (per esempio Booking o GetYourGuide), il quiz completato, un
+        viaggio salvato e il cambio di lingua. Per ciascuno registriamo solo il nome della guida, del partner o della
+        lingua e la pagina, non chi l&apos;ha fatto.
+      </p>
       <h3>Cosa non trattiamo</h3>
       <p>
-        Il sito non usa strumenti di statistica, pixel pubblicitari o di social network, mappe o video incorporati da
+        Il sito non usa pixel pubblicitari o di social network, mappe o video incorporati da
         altri servizi. Font, foto e video sono ospitati sul sito stesso: aprire una pagina non manda richieste a Google o
         ad altri terzi. Il cookie della lingua e le poche voci salvate nel browser (per esempio i viaggi che salvi) sono
         descritti nella <Link href="/cookie">cookie policy</Link>: restano sul tuo dispositivo e non servono a
@@ -139,6 +154,11 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
           <strong>Far funzionare il sito e proteggerlo</strong> (consegnare le pagine, prevenire abusi e attacchi,
           risolvere errori) con i dati tecnici di navigazione. Base giuridica: legittimo interesse del titolare alla
           sicurezza e al funzionamento del sito (art. 6, par. 1, lett. f GDPR).
+        </li>
+        <li>
+          <strong>Contare le visite e pochi eventi anonimi</strong>, per capire quali contenuti sono utili e migliorarli,
+          con Vercel Web Analytics. Base giuridica: legittimo interesse del titolare (art. 6, par. 1, lett. f GDPR); i dati
+          sono aggregati e non permettono di identificarti.
         </li>
         {emailPubblica && (
           <li>
@@ -161,6 +181,10 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
           <strong>Log tecnici:</strong> conservati dal fornitore di hosting per il periodo limitato previsto dal suo
           servizio e poi cancellati in automatico; non ne facciamo copie.
         </li>
+        <li>
+          <strong>Statistiche di visita:</strong> il codice che raggruppa le visite della giornata si azzera dopo 24 ore;
+          restano solo i conteggi aggregati, conservati da Vercel per il periodo previsto dal suo servizio.
+        </li>
         {emailPubblica && (
           <li>
             <strong>Email:</strong> per il tempo necessario a gestire la richiesta e poi cancellate, al più tardi entro
@@ -177,7 +201,7 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
       <p>
         I dati non vengono venduti né ceduti. Li tratta per nostro conto, come responsabile del trattamento (art. 28
         GDPR), <strong>Vercel Inc.</strong>, 440 N Barranca Avenue #4133, Covina, CA 91723, USA, che ospita il sito, ne
-        registra i log tecnici e conserva le domande sotto i viaggi in un archivio privato del servizio Vercel Blob (
+        registra i log tecnici, conta le visite (Web Analytics) e conserva le domande sotto i viaggi in un archivio privato del servizio Vercel Blob (
         <a href={VERCEL} rel="noopener noreferrer" target="_blank">
           privacy policy di Vercel
         </a>
@@ -237,8 +261,8 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
 
       <h2>9. Modifiche</h2>
       <p>
-        Se il sito cambia (per esempio con l&apos;aggiunta di statistiche, pubblicità, newsletter o un modulo di contatto)
-        questa informativa verrà aggiornata prima che il cambiamento sia attivo, e la data in cima alla pagina lo
+        Se il sito cambia (per esempio con l&apos;aggiunta di pubblicità, newsletter, un modulo di contatto, nuovi eventi
+        nelle statistiche o un altro strumento di misura) questa informativa verrà aggiornata prima che il cambiamento sia attivo, e la data in cima alla pagina lo
         indicherà.
       </p>
     </>
@@ -246,7 +270,7 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
   en: (lingua) => (
     <>
       <p>
-        <em>Last updated: November 6, 2026</em>
+        <em>Last updated: December 29, 2026</em>
       </p>
       <p>
         Notice provided under Article 13 of Regulation (EU) 2016/679 (GDPR) to visitors of{' '}
@@ -288,9 +312,24 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
         question is not public until I read it and reply; if I publish it, name, question and answer are visible to
         everyone on the trip page. Do not include personal data about yourself or others in the question.
       </p>
+      <h3 id="statistiche">Visit statistics</h3>
+      <p>
+        To understand which pages and guides are actually useful, the site uses <strong>Vercel Web Analytics</strong>.
+        It counts visits in aggregate (page, referring site, country, device type, browser and operating system) without
+        cookies and, as we use it, without storing anything in your browser. Visits on the same day are grouped with a
+        code derived from the request that resets every 24 hours: it cannot recognize you on later days or follow you
+        across other sites. We strip everything after the «?» from the addresses sent (for example the answers to the
+        «Where should I go?» quiz).
+      </p>
+      <p>
+        Besides visits we count a few events, always anonymously and never tied to a person: downloading a PDF guide,
+        clicking a link to a partner (for example Booking or GetYourGuide), completing the quiz, saving a trip and
+        changing language. For each one we record only the name of the guide, partner or language and the page, not who
+        did it.
+      </p>
       <h3>What we do not process</h3>
       <p>
-        The site uses no analytics tools, advertising or social network pixels, or maps and videos embedded from other
+        The site uses no advertising or social network pixels, or maps and videos embedded from other
         services. Fonts, photos and videos are hosted on the site itself: opening a page sends no requests to Google or
         other third parties. The language cookie and the few items saved in your browser (for example the trips you save)
         are described in the <Link href="/cookie">cookie policy</Link>: they stay on your device and are not used to
@@ -303,6 +342,11 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
           <strong>Running and protecting the site</strong> (delivering pages, preventing abuse and attacks, fixing errors)
           using technical browsing data. Legal basis: the controller&apos;s legitimate interest in the security and
           operation of the site (Art. 6(1)(f) GDPR).
+        </li>
+        <li>
+          <strong>Counting visits and a few anonymous events</strong>, to understand which content is useful and improve
+          it, with Vercel Web Analytics. Legal basis: the controller&apos;s legitimate interest (Art. 6(1)(f) GDPR); the
+          data is aggregated and does not identify you.
         </li>
         {emailPubblica && (
           <li>
@@ -325,6 +369,10 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
           <strong>Technical logs:</strong> kept by the hosting provider for the limited period set by its service and then
           deleted automatically; we make no copies.
         </li>
+        <li>
+          <strong>Visit statistics:</strong> the code that groups the day&apos;s visits resets after 24 hours; only the
+          aggregated counts remain, kept by Vercel for the period set by its service.
+        </li>
         {emailPubblica && (
           <li>
             <strong>Emails:</strong> for as long as needed to handle the request and then deleted, at the latest within 24
@@ -341,7 +389,7 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
       <p>
         Data is never sold or handed over. It is processed on our behalf, as a processor (Art. 28 GDPR), by{' '}
         <strong>Vercel Inc.</strong>, 440 N Barranca Avenue #4133, Covina, CA 91723, USA, which hosts the site, records its
-        technical logs and keeps the questions under the trips in a private Vercel Blob store (
+        technical logs, counts visits (Web Analytics) and keeps the questions under the trips in a private Vercel Blob store (
         <a href={VERCEL} rel="noopener noreferrer" target="_blank">
           Vercel privacy policy
         </a>
@@ -401,7 +449,8 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
 
       <h2>9. Changes</h2>
       <p>
-        If the site changes (for example by adding analytics, advertising, a newsletter or a contact form) this notice will
+        If the site changes (for example by adding advertising, a newsletter, a contact form, new events in the statistics
+        or a different measurement tool) this notice will
         be updated before the change goes live, and the date at the top of the page will show it.
       </p>
     </>
@@ -409,7 +458,7 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
   es: (lingua) => (
     <>
       <p>
-        <em>Última actualización: 6 de noviembre de 2026</em>
+        <em>Última actualización: 29 de diciembre de 2026</em>
       </p>
       <p>
         Información facilitada conforme al art. 13 del Reglamento (UE) 2016/679 (RGPD) a quien visita{' '}
@@ -452,9 +501,24 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
         a las 24 horas. La pregunta no es pública hasta que la leo y respondo; si la publico, nombre, pregunta y respuesta
         son visibles para todos en la página del viaje. No escribas en la pregunta datos personales tuyos ni de otros.
       </p>
+      <h3 id="statistiche">Estadísticas de visitas</h3>
+      <p>
+        Para entender qué páginas y qué guías son realmente útiles, el sitio usa <strong>Vercel Web Analytics</strong>.
+        Cuenta las visitas de forma agregada (página, sitio de procedencia, país, tipo de dispositivo, navegador y sistema
+        operativo) sin cookies y, tal como lo usamos, sin guardar nada en tu navegador. Las visitas del mismo día se
+        agrupan con un código derivado de la solicitud que se reinicia cada 24 horas: no permite reconocerte los días
+        siguientes ni seguirte en otros sitios. De las direcciones enviadas quitamos todo lo que va después del «?» (por
+        ejemplo, las respuestas del test «¿Adónde voy?»).
+      </p>
+      <p>
+        Además de las visitas contamos unos pocos eventos, siempre de forma anónima y nunca ligados a una persona: la
+        descarga de una guía en PDF, el clic en un enlace a un socio (por ejemplo, Booking o GetYourGuide), el test
+        completado, un viaje guardado y el cambio de idioma. De cada uno registramos solo el nombre de la guía, del socio
+        o del idioma y la página, no quién lo hizo.
+      </p>
       <h3>Lo que no tratamos</h3>
       <p>
-        El sitio no usa herramientas de estadística, píxeles publicitarios o de redes sociales, ni mapas o vídeos
+        El sitio no usa píxeles publicitarios o de redes sociales, ni mapas o vídeos
         incrustados de otros servicios. Las fuentes, las fotos y los vídeos están alojados en el propio sitio: abrir una
         página no envía solicitudes a Google ni a otros terceros. La cookie del idioma y los pocos datos guardados en el
         navegador (por ejemplo, los viajes que guardas) se describen en la{' '}
@@ -467,6 +531,11 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
           <strong>Hacer funcionar el sitio y protegerlo</strong> (servir las páginas, prevenir abusos y ataques, resolver
           errores) con los datos técnicos de navegación. Base jurídica: interés legítimo del responsable en la seguridad y
           el funcionamiento del sitio (art. 6.1.f RGPD).
+        </li>
+        <li>
+          <strong>Contar las visitas y unos pocos eventos anónimos</strong>, para entender qué contenidos son útiles y
+          mejorarlos, con Vercel Web Analytics. Base jurídica: interés legítimo del responsable (art. 6.1.f RGPD); los
+          datos son agregados y no permiten identificarte.
         </li>
         {emailPubblica && (
           <li>
@@ -489,6 +558,10 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
           <strong>Registros técnicos:</strong> los conserva el proveedor de alojamiento durante el periodo limitado
           previsto por su servicio y luego se borran automáticamente; no hacemos copias.
         </li>
+        <li>
+          <strong>Estadísticas de visitas:</strong> el código que agrupa las visitas del día se reinicia a las 24 horas;
+          solo quedan los recuentos agregados, que Vercel conserva durante el periodo previsto por su servicio.
+        </li>
         {emailPubblica && (
           <li>
             <strong>Correos electrónicos:</strong> durante el tiempo necesario para gestionar la solicitud y después se
@@ -506,7 +579,7 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
       <p>
         Los datos no se venden ni se ceden. Los trata por nuestra cuenta, como encargado del tratamiento (art. 28 RGPD),{' '}
         <strong>Vercel Inc.</strong>, 440 N Barranca Avenue #4133, Covina, CA 91723, EE. UU., que aloja el sitio, registra
-        sus datos técnicos y conserva las preguntas bajo los viajes en un archivo privado del servicio Vercel Blob (
+        sus datos técnicos, cuenta las visitas (Web Analytics) y conserva las preguntas bajo los viajes en un archivo privado del servicio Vercel Blob (
         <a href={VERCEL} rel="noopener noreferrer" target="_blank">
           política de privacidad de Vercel
         </a>
@@ -568,8 +641,8 @@ const CORPO: Record<Lingua, (lingua: Lingua) => ReactNode> = {
 
       <h2>9. Cambios</h2>
       <p>
-        Si el sitio cambia (por ejemplo, con la incorporación de estadísticas, publicidad, boletines o un formulario de
-        contacto), esta política se actualizará antes de que el cambio esté activo, y la fecha en la parte superior de la
+        Si el sitio cambia (por ejemplo, con la incorporación de publicidad, boletines, un formulario de contacto, nuevos
+        eventos en las estadísticas u otra herramienta de medición), esta política se actualizará antes de que el cambio esté activo, y la fecha en la parte superior de la
         página lo indicará.
       </p>
     </>

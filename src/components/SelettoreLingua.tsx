@@ -4,6 +4,7 @@ import NextLink from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
 import { useEffect, useId, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react'
 import { ChevronDown } from 'lucide-react'
+import { track } from '@vercel/analytics'
 import { Bandiera } from './Bandiera'
 import { LINGUE_PUBBLICATE, LOCALE, type Lingua } from '@/lib/i18n/config'
 import { canonico, localizza } from '@/lib/i18n/percorsi'
@@ -66,6 +67,7 @@ export function SelettoreLingua({ className = '', apriVerso = 'destra' }: { clas
 
   function clic(e: MouseEvent<HTMLAnchorElement>, l: Lingua) {
     ricordaLingua(l)
+    track('lingua', { da: lingua, a: l })
     if (e.type === 'click' && e.button === 0) setAperto(false)
     if (nonTrovata) return
     // tiene filtri e ancora (es. /trips?paese=giappone#giorno-3) nella nuova lingua

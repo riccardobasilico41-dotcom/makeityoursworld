@@ -1,4 +1,4 @@
-import { siteConfig } from './site-config'
+import { siteConfig, socialPubblici } from './site-config'
 import { LOCALE, type Lingua } from './i18n/config'
 import { localizza } from './i18n/percorsi'
 import { SITO } from './i18n/sito'
@@ -34,6 +34,8 @@ export function autore(lingua: Lingua) {
     image: `${siteConfig.url}/images/chi-sono/riccardo-basilico-taj-mahal.jpg`,
     url: url('/chi-sono', lingua),
     knowsAbout: T[lingua].knowsAbout,
+    // profili social veri (site-config): legano l'autore alla stessa persona fuori dal sito
+    ...(socialPubblici.length ? { sameAs: socialPubblici.map((s) => s.url) } : {}),
   }
 }
 
