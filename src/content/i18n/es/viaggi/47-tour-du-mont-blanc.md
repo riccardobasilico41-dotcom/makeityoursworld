@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:**
 **Durata:** 9 días, 8 noches por etapas
-**Compagni di viaggio:** con amigos, por nuestra cuenta, con noche en refugio cada día
+**Compagni di viaggio:** varios viajes a lo largo de los años, con amigos o en pareja; por nuestra cuenta, con noche en refugio cada día
 **Categoria:** Europa · Francia · montagna · trekking
 
 ---

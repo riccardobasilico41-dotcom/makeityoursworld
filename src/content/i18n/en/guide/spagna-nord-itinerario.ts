@@ -25,7 +25,7 @@ export const guidaSpagnaNordItinerario: Guida = {
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
-    'A green, cool and rainy Spain: the Basque Country, Cantabria, Asturias and Galicia, where the Ways of St James end. We did the trip by car, with friends, from Bilbao to Santiago, about 750 km of coast, roughly following the Camino del Norte, the coastal route of the Camino.',
+    'A green, cool and rainy Spain: the Basque Country, Cantabria, Asturias and Galicia, where the Ways of St James end. We did the trip by car, with friends, at the end of September 2022, from Bilbao to Santiago, about 750 km of coast, roughly following the Camino del Norte, the coastal route of the Camino.',
     'The thread is the coast and the food: the pintxos of San Sebastián and Bilbao, the cider of Asturias, pulpo á feira in Galicia. Here you will find the legs with kilometres and times, the addresses, opening hours and tickets of each place, the rules for driving and the numbers to keep in your pocket.',
     'The details were double-checked in December 2026. You land in Bilbao and fly home from Santiago: budget for the one-way supplement on the hire car.',
   ],

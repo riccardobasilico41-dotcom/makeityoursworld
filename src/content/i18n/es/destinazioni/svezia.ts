@@ -41,7 +41,7 @@ export const destinazioniSvezia: Destinazione[] = [
       "Billete sencillo SL 43 SEK, pase diario 180 SEK. Vasamuseet 195-240 SEK según la temporada. ABBA The Museum 269-349 SEK. Excursión por el archipiélago desde unos 375 SEK (unos 33 €) por una salida guiada de 2-2,5 horas. Presupuesto diario por persona, sin alojamiento: bajo 50-70 € (supermercado, pase de transporte, un museo), medio 90-130 € (comida fuera, cena media, dos entradas), alto más de 180 €.",
     erroriDaEvitare: [],
     miaEsperienza:
-      "Para mí Estocolmo fue solo una parada logística, a la ida y a la vuelta: justo el tiempo de dormir entre un vuelo y otro.",
+      "En Estocolmo pasé dos días en verano, junto con el viaje por las capitales bálticas. Las otras veces fue solo una parada logística, a la ida y a la vuelta: justo el tiempo de dormir entre un vuelo y otro.",
     luoghi: [
       {
         nome: "Gamla Stan y Palacio Real",

@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:**
 **Durata:** 7 días, 6 noches — la semana clásica de sábado a sábado
-**Compagni di viaggio:** con amigos, por nuestra cuenta, apartamento en residencia
+**Compagni di viaggio:** varios viajes a lo largo de los años, con amigos o en pareja; por nuestra cuenta, apartamento en residencia
 **Categoria:** Europa · Francia · sci · montagna
 
 ---

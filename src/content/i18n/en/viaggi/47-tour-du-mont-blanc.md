@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 work in progress (itinerary and practical information verified)
 **Periodo del viaggio:**
 **Durata:** 9 days, 8 nights in stages
-**Compagni di viaggio:** with friends, independent, overnight in a hut every night
+**Compagni di viaggio:** several trips over the years, with friends or as a couple; independent, overnight in a hut every night
 **Categoria:** Europa · Francia · montagna · trekking
 
 ---

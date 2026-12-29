@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración (itinerario e información práctica verificados)
 **Periodo del viaggio:**
 **Durata:** 6 días, 5 noches
-**Compagni di viaggio:** con amigos, por libre, coche más una jornada en bicicleta
+**Compagni di viaggio:** varios viajes a lo largo de los años, con amigos o en pareja; por libre, coche más una jornada en bicicleta
 **Categoria:** Europa · Francia · Loira · castelli · giardini
 
 ---

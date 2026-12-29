@@ -10,6 +10,7 @@ import type { TripMeta } from '@/lib/types'
 export const lisbonaWeekendMeta: TripMeta = {
   tripSlug: 'lisbona-weekend',
   paeseSlug: 'portogallo',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [4, 5, 9, 10],
   ritmo: 'Quattro giorni di calendario, una città collinare da vivere a piedi e in tram, con una giornata intera isolata per la gita a Sintra',
@@ -37,7 +38,7 @@ export const lisbonaWeekendMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in autonomia, a piedi e con i mezzi pubblici',
+    conChiSonoPartito: 'con amici, a Pasqua 2019, in autonomia, a piedi e con i mezzi pubblici',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: undefined,

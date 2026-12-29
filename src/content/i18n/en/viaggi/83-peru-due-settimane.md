@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 work in progress (two-week version of the long trip through Peru: routes, times, costs and warnings come from there and need to be rechecked before you go)
 **Periodo del viaggio:** three trips to Peru, in 2018, 2021 and 2024; this Andean loop in 2018 and 2021, both times in August
 **Durata:** 14 days, 13 nights, plus 3-4 optional days for the Amazon or for Huaraz
-**Compagni di viaggio:** with friends, independently, with domestic flights, tourist buses, the train to Machu Picchu and organized tours in the Colca and on Titicaca
+**Compagni di viaggio:** three trips: two as a volunteer, one on my own and one with a former colleague and friend from my London days, and one with three friends; independently, with domestic flights, tourist buses, the train to Machu Picchu and organized tours in the Colca and on Titicaca
 **Categoria:** Sud America · Perù · Ande · alta quota · cultura inca · Machu Picchu · lago Titicaca
 
 ---
@@ -13,7 +13,7 @@ The moment I carry with me from Peru is Machu Picchu at sunrise. Getting in amon
 
 Compared to the long trip, I reversed the direction. You start in the south and climb one step at a time: first Arequipa at 2,300 meters (about 7,500 ft), then the canyon, then Puno and finally Cusco. Machu Picchu comes at the end, when your body has gotten used to the altitude.
 
-I've also been to Peru twice as a volunteer: in Cusco with Proyecto Cusimaky, a project I support and invite you to visit, and in Arequipa as a volunteer osteopath.
+I've also been to Peru twice as a volunteer: in Cusco with Proyecto Cusimaky, a project I support and invite you to visit, and in Arequipa as a volunteer osteopath. Once I went on my own, the other time with a former colleague and friend from my London days; the third trip I made with three friends.
 
 ## Scheda pratica
 - **When to go:** May to September, the dry season in the Andes. In February the Inca Trail closes for maintenance. On June 24 there's Inti Raymi in Cusco: the city is packed and prices are high, so book well ahead.

@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare — qui più che altrove, perché sono due anni vissuti davvero)
 **Periodo del viaggio:**
 **Durata:** 8 giorni, 7 notti, base fissa ad Antibes
-**Compagni di viaggio:** con amici, in autonomia, senza auto per la costa, con auto per il Mercantour
+**Compagni di viaggio:** più viaggi negli anni, con amici o in coppia; in autonomia, senza auto per la costa, con auto per il Mercantour
 **Categoria:** Europa · Francia · Costa Azzurra · mare · arte · montagna
 
 ---

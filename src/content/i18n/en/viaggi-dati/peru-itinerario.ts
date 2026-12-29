@@ -34,7 +34,7 @@ export const peruItinerarioMeta: TripMeta = {
   viaggioInBreve: {
     percheHoScelto: undefined,
     conChiSonoPartito:
-      'independently, with domestic flights, tourist and overnight buses, the train to Machu Picchu, organized tours on Titicaca and in the Colca, mandatory guides in the Amazon and trekking agencies in Huaraz',
+      'three trips: two as a volunteer, one on my own and one with a former colleague and friend from my London days, and one with three friends; independently, with domestic flights, tourist and overnight buses, the train to Machu Picchu, organized tours on Titicaca and in the Colca, mandatory guides in the Amazon and trekking agencies in Huaraz',
     cosaCercavo: undefined,
     treEsperienzePiuBelle:
       'Machu Picchu on the first shift before the groups, the night with a family on Amantaní on Titicaca, the Punta Unión pass on the Santa Cruz trek in the Cordillera Blanca',

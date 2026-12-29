@@ -39,7 +39,7 @@ export const guidaMessicoCdmxBajaCalifornia: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    "Questo viaggio l'abbiamo fatto con amici, in autonomia: cinque giorni a Città del Messico con metro e app, un volo di due ore per La Paz e poi un'auto a noleggio fino a San José del Cabo. Sono due Messici messi uno dopo l'altro, la grande città a 2.240 metri e la penisola di deserto e mare.",
+    "Questo viaggio l'abbiamo fatto a dicembre 2025, con amici, in autonomia: cinque giorni a Città del Messico con metro e app, un volo di due ore per La Paz e poi un'auto a noleggio fino a San José del Cabo. Sono due Messici messi uno dopo l'altro, la grande città a 2.240 metri e la penisola di deserto e mare.",
     "Il motivo per andare in Baja fra febbraio e marzo sono gli animali: le balene grigie con i piccoli nelle lagune del Pacifico, lo squalo balena nella baia di La Paz, la balenottera azzurra a Loreto e le megattere a Los Cabos. Le stagioni si aprono e si chiudono ogni anno con regole precise: qui le trovi giorno per giorno.",
     "Ho ricontrollato i dati a dicembre 2026. Le aperture delle stagioni, i turni di Balandra e i prezzi delle uscite in barca cambiano ogni anno: prima di prenotare guarda sempre la fonte.",
   ],

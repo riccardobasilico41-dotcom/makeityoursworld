@@ -41,7 +41,7 @@ export const guidaMessicoCdmxBajaCalifornia: Guida = {
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
-    "We did this trip with friends, independently: five days in Mexico City with the metro and apps, a two-hour flight to La Paz and then a hire car all the way to San José del Cabo. It is two Mexicos one after the other, the big city at 2,240 metres and the peninsula of desert and sea.",
+    "We did this trip in December 2025, with friends, independently: five days in Mexico City with the metro and apps, a two-hour flight to La Paz and then a hire car all the way to San José del Cabo. It is two Mexicos one after the other, the big city at 2,240 metres and the peninsula of desert and sea.",
     "The reason to go to Baja between February and March is the wildlife: grey whales with their calves in the Pacific lagoons, the whale shark in the bay of La Paz, the blue whale at Loreto and humpbacks at Los Cabos. The seasons open and close every year with precise rules: here you will find them day by day.",
     "I checked the information again in December 2026. Season openings, the Balandra time slots and boat trip prices change every year: always check the source before you book.",
   ],

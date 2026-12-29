@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 work in progress (itinerary and practical information verified)
 **Periodo del viaggio:**
 **Durata:** 7 days, 6 nights
-**Compagni di viaggio:** with friends, independently, with a car and a designated driver for the tastings
+**Compagni di viaggio:** several trips over the years, with friends or as a couple; independently, with a car and a designated driver for the tastings
 **Categoria:** Europa · Francia · Bordeaux · vino · costa atlantica
 
 ---

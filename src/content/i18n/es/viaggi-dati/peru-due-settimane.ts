@@ -34,7 +34,7 @@ export const peruDueSettimaneMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: "con amigos, por libre, con vuelos internos, autobuses turísticos, tren a Machu Picchu y tours organizados en el Colca y en el Titicaca",
+    conChiSonoPartito: "tres viajes: dos como voluntario, uno viajando solo y otro con una excompañera de trabajo y amiga de mis años en Londres, y uno con tres amigos; por libre, con vuelos internos, autobuses turísticos, tren a Machu Picchu y tours organizados en el Colca y en el Titicaca",
     cosaCercavo: undefined,
     treEsperienzePiuBelle:
       "Machu Picchu en el primer turno antes de los grupos, la noche en familia en Amantaní en el Titicaca, los cóndores en la Cruz del Cóndor",

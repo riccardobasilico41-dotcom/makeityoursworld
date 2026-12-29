@@ -18,7 +18,7 @@ export const guidaLisbona: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Quattro giorni e tre notti a Lisbona con amici, senza auto: a piedi, in tram e in metro in città, in treno per Sintra. Tre giorni sono per la città, uno intero per i palazzi di Sintra.',
+    'Quattro giorni e tre notti a Lisbona con amici, a Pasqua 2019, senza auto: a piedi, in tram e in metro in città, in treno per Sintra. Tre giorni sono per la città, uno intero per i palazzi di Sintra.',
     'Sul sito c\'è il racconto. Qui ci sono gli indirizzi, gli orari, i prezzi dei biglietti e dei trasporti, le coordinate da aprire nel telefono e i numeri utili, compresi ambasciata e ospedali.',
     'Prezzi e orari li ho ricontrollati a novembre 2026 sulle fonti elencate in fondo. A Sintra cambiano spesso: prima di comprare guarda il sito di Parques de Sintra.',
   ],

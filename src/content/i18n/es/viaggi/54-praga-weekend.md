@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en preparación (viaje hecho por Rick; itinerario e información práctica verificados, faltan anécdotas y recuerdos personales del diario)
 **Periodo del viaggio:**
 **Durata:** 3-4 días, 3 noches
-**Compagni di viaggio:** con amigos, por libre, todo a pie y en transporte público
+**Compagni di viaggio:** varios viajes a lo largo de los años, con amigos, por libre, todo a pie y en transporte público
 **Categoria:** Europa · Repubblica Ceca · Praga · storia · architettura · gastronomia
 
 ---

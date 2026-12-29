@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración (viaje hecho por Rick; itinerario e información práctica verificados)
 **Periodo del viaggio:**
 **Durata:** 9 días, 8 noches
-**Compagni di viaggio:** con amigos, por libre, vuelos interiores entre las islas, coche de alquiler en cada isla
+**Compagni di viaggio:** varios viajes a lo largo de los años, con amigos y para visitar a mi hermano, que vivió en Tenerife un par de años; por libre, vuelos interiores entre las islas, coche de alquiler en cada isla
 **Categoria:** Europa · Spagna · Canarie · vulcani · natura · isole
 
 ---
@@ -12,6 +12,8 @@
 Las Canarias son españolas por bandera y africanas por geografía: frente a las costas de Marruecos, más cerca de Casablanca que de Madrid, con un clima subtropical que casi nunca cambia (16-21 °C incluso en enero). Es el destino adecuado para la estación fría europea: cuando en otros sitios se huye del frío, aquí simplemente se está bien todo el año.
 
 Siete islas en total, de las que este itinerario cubre tres (Tenerife, Gran Canaria y Lanzarote), elegidas no por casualidad: tres islas bien cubiertas valen más que siete vistas de carrerilla. Tenerife tiene el Teide, el punto más alto de España; Gran Canaria encierra en poco espacio dunas casi saharianas y montaña; Lanzarote es la isla más volcánica de todas, y aquella en la que un solo artista, César Manrique, moldeó todo el urbanismo.
+
+He vuelto a Canarias varias veces, también porque mi hermano vivió en Tenerife un par de años: este itinerario junta esos viajes.
 
 ## Scheda pratica
 - **Cuándo ir:** todo el año. El clima sigue siendo suave y estable, sin los grandes cambios estacionales del resto de Europa: es el motivo práctico por el que las Canarias funcionan bien precisamente en invierno, cuando el resto de España y de Europa hace frío.

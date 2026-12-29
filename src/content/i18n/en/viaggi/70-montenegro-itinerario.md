@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (complete itinerary and practical information, verified in October 2026)
 **Periodo del viaggio:**
 **Durata:** 10 days, 9 nights
-**Compagni di viaggio:** with friends, independent, with a rental car, the Kamenari ferry and a few boat and inflatable-raft excursions
+**Compagni di viaggio:** several trips between 2014 and 2019, with family and with friends, independent, with a rental car, the Kamenari ferry and a few boat and inflatable-raft excursions
 **Categoria:** Europa · Balcani · Montenegro · Bocche di Cattaro · mare · montagna · roadtrip · monasteri
 
 ---

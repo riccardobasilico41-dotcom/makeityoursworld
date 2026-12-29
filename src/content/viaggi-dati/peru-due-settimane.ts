@@ -45,7 +45,7 @@ export const peruDueSettimaneMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'con amici, in autonomia, con voli interni, bus turistici, treno per Machu Picchu e tour organizzati nel Colca e sul Titicaca',
+    conChiSonoPartito: 'tre viaggi: due da volontario, uno da solo e uno con un\'ex collega e amica dei tempi di Londra, e uno con tre amici; in autonomia, con voli interni, bus turistici, treno per Machu Picchu e tour organizzati nel Colca e sul Titicaca',
     cosaCercavo: undefined,
     treEsperienzePiuBelle:
       'Machu Picchu al primo turno prima dei gruppi, la notte in famiglia ad Amantaní sul Titicaca, i condor alla Cruz del Cóndor',

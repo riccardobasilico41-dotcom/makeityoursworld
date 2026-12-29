@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (trip made by Rick; itinerary and practical information checked)
 **Periodo del viaggio:**
 **Durata:** modular, from a long weekend of 3-4 days around Interlaken and the Jungfrau Region to a week that reaches Zermatt. Two ready-made proposals below.
-**Compagni di viaggio:** with friends, independently, in a camper or equipped van
+**Compagni di viaggio:** several trips over the years, with friends, independently, in a camper or equipped van
 **Categoria:** Europa · Svizzera · Alpi Bernesi · van life · roadtrip · montagna
 
 ---

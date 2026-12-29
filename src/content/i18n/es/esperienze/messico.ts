@@ -17,7 +17,7 @@ export const esperienzeMessico: Esperienza[] = [
     cosaPortare: "bañador, crema solar biodegradable (obligatoria en muchas áreas marinas protegidas), máscara propia si se prefiere no usar la de alquiler",
     perChiEAdatta: "cualquiera que sepa estar en el agua con máscara y tubo; no hace falta experiencia de buceo",
     miaEsperienza:
-      "Es lo que no hay que perderse de las vacaciones. Cuesta bastante, pero vale cada peso gastado: si tuviera que recomendar una sola actividad de todo el itinerario sería esta, y es también la mejor manera de cerrar el viaje. Vimos un par. He estado en México varias veces, en verano y en invierno: al tiburón ballena hay que buscarlo en su temporada, de mediados de mayo a mediados de septiembre.",
+      "Es lo que no hay que perderse de las vacaciones. Cuesta bastante, pero vale cada peso gastado: si tuviera que recomendar una sola actividad de todo el itinerario sería esta, y es también la mejor manera de cerrar el viaje. Yo lo hice en otro viaje a México, en verano, y vimos un par. He estado en México varias veces, en verano y en invierno: al tiburón ballena hay que buscarlo en su temporada, de mediados de mayo a mediados de septiembre.",
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['messico-beach-life', 'messico-island-hopping'],

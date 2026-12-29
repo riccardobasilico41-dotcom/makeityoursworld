@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const lisbonaWeekendMeta: TripMeta = {
   tripSlug: 'lisbona-weekend',
   paeseSlug: 'portogallo',
+  compagnia: 'gruppo',
   ritmo: 'Four calendar days, a hilly city to experience on foot and by tram, with one full day set aside for the Sintra day trip',
   trasporti: 'On foot, trams and funiculars in the city, regional train from Rossio to Sintra; no car needed',
   stile: [
@@ -28,7 +29,7 @@ export const lisbonaWeekendMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'independently, on foot and by public transport',
+    conChiSonoPartito: 'with friends, at Easter 2019, independently, on foot and by public transport',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: undefined,

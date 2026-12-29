@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración (itinerario e información práctica verificados)
 **Periodo del viaggio:**
 **Durata:** 7 días, 6 noches
-**Compagni di viaggio:** con amigos, por libre, con coche y un conductor designado para las catas
+**Compagni di viaggio:** varios viajes a lo largo de los años, con amigos o en pareja; por libre, con coche y un conductor designado para las catas
 **Categoria:** Europa · Francia · Bordeaux · vino · costa atlantica
 
 ---

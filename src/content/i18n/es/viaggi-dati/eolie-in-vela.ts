@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const eolieInVelaMeta: TripMeta = {
   tripSlug: 'eolie-in-vela',
   paeseSlug: 'italia',
+  compagnia: 'gruppo',
   ritmo: "La semana clásica de sábado a sábado, con travesías breves entre una isla y otra y el itinerario reescrito sobre la marcha por el tiempo",
   trasporti: "En velero con patrón, saliendo de Milazzo; auxiliar para los desembarcos",
   stile: [
@@ -30,7 +31,7 @@ export const eolieInVelaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: "en velero, con patrón",
+    conChiSonoPartito: "con mi familia, en velero, con patrón",
     cosaCercavo: undefined,
     treEsperienzePiuBelle: "La Sciara del Fuoco de noche con las luces apagadas, el mar blanco bajo las canteras de pómez de Lípari, las escalinatas de Alicudi",
     cosaCambierei: undefined,

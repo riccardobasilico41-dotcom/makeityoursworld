@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (trip taken by Rick; itinerary and practical information verified)
 **Periodo del viaggio:**
 **Durata:** 3-4 days, 3 nights
-**Compagni di viaggio:** with friends, independent, all on foot and by public transport
+**Compagni di viaggio:** several trips over the years, with friends, independent, all on foot and by public transport
 **Categoria:** Europa · Austria · Vienna · arte · musica · gastronomia
 
 ---

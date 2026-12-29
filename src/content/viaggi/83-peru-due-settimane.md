@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (versione di due settimane del viaggio lungo in Perù: tratte, tempi, costi e avvertenze vengono da lì e vanno ricontrollati prima di partire; nomi degli alloggi e prezzi pagati non ricordati)
 **Periodo del viaggio:** tre viaggi in Perù, nel 2018, nel 2021 e nel 2024; questo giro andino nel 2018 e nel 2021, tutte e due le volte ad agosto
 **Durata:** 14 giorni, 13 notti, più 3-4 giorni facoltativi per l'Amazzonia o per Huaraz
-**Compagni di viaggio:** con amici, in autonomia, con voli interni, bus turistici, treno per Machu Picchu e tour organizzati nel Colca e sul Titicaca
+**Compagni di viaggio:** tre viaggi: due da volontario, uno da solo e uno con un'ex collega e amica dei tempi di Londra, e uno con tre amici; in autonomia, con voli interni, bus turistici, treno per Machu Picchu e tour organizzati nel Colca e sul Titicaca
 **Categoria:** Sud America · Perù · Ande · alta quota · cultura inca · Machu Picchu · lago Titicaca
 
 ---
@@ -13,7 +13,7 @@ Il momento che mi porto dietro dal Perù è Machu Picchu all'alba. Entrare tra i
 
 Rispetto al viaggio lungo ho invertito il senso di marcia. Si parte dal sud e si sale di quota un gradino alla volta: prima Arequipa a 2.300 metri, poi il canyon, poi Puno e infine Cusco. Machu Picchu arriva alla fine, quando il corpo si è abituato all'altitudine.
 
-In Perù sono stato anche due volte come volontario: a Cusco con il Proyecto Cusimaky, un progetto che sostengo e che invito a visitare, e ad Arequipa come osteopata volontario.
+In Perù sono stato anche due volte come volontario: a Cusco con il Proyecto Cusimaky, un progetto che sostengo e che invito a visitare, e ad Arequipa come osteopata volontario. Una volta ci sono andato da solo, l'altra con un'ex collega e amica dei tempi di Londra; il terzo viaggio l'ho fatto con tre amici.
 
 ## Scheda pratica
 - **Quando andare:** da maggio a settembre, la stagione secca delle Ande. A febbraio il Cammino Inca chiude per manutenzione. Il 24 giugno c'è l'Inti Raymi a Cusco: città piena e prezzi alti, da prenotare molto prima.

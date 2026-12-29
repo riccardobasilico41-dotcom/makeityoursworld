@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 work in progress (itinerary and practical information verified)
 **Periodo del viaggio:**
 **Durata:** 8 days, 7 nights
-**Compagni di viaggio:** with friends, independent, by car and by bike in Alsace
+**Compagni di viaggio:** several trips over the years, with friends or as a couple; independent, by car and by bike in Alsace
 **Categoria:** Europa · Francia · vino · Alsazia · Champagne
 
 ---

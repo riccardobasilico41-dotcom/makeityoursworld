@@ -52,7 +52,7 @@ export const peruItinerarioMeta: TripMeta = {
   viaggioInBreve: {
     percheHoScelto: undefined,
     conChiSonoPartito:
-      'in autonomia, con voli interni, bus turistici e notturni, treno per Machu Picchu, tour organizzati sul Titicaca e nel Colca, guide obbligatorie in Amazzonia e agenzie di trekking a Huaraz',
+      'tre viaggi: due da volontario, uno da solo e uno con un\'ex collega e amica dei tempi di Londra, e uno con tre amici; in autonomia, con voli interni, bus turistici e notturni, treno per Machu Picchu, tour organizzati sul Titicaca e nel Colca, guide obbligatorie in Amazzonia e agenzie di trekking a Huaraz',
     cosaCercavo: undefined,
     treEsperienzePiuBelle:
       'Machu Picchu al primo turno prima dei gruppi, la notte in famiglia ad Amantaní sul Titicaca, il passo di Punta Unión nel trek di Santa Cruz alla Cordillera Blanca',

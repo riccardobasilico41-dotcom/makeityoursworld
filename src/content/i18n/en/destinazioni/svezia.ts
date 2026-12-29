@@ -41,7 +41,7 @@ export const destinazioniSvezia: Destinazione[] = [
       "Single SL ticket 43 SEK, day pass 180 SEK. Vasamuseet 195-240 SEK depending on the season. ABBA The Museum 269-349 SEK. Archipelago trip from about 375 SEK (about €33) for a guided 2-2.5 hour outing. Daily budget per person, excluding accommodation: low €50-70 (supermarket, transport pass, one museum), mid €90-130 (lunch out, average dinner, two entries), high over €180.",
     erroriDaEvitare: [],
     miaEsperienza:
-      "For me Stockholm was just a logistical stop, on the way out and on the way back: just enough time to sleep between one flight and the next.",
+      "I spent two days in Stockholm in summer, together with the trip to the Baltic capitals. The other times it was just a logistical stop, on the way out and on the way back: just enough time to sleep between one flight and the next.",
     luoghi: [
       {
         nome: "Gamla Stan and the Royal Palace",

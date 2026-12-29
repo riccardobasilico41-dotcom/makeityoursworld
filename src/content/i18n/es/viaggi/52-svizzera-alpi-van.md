@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:**
 **Durata:** modular: desde un fin de semana largo de 3-4 días en Interlaken y la Jungfrau Region hasta una semana que llega hasta Zermatt. Dos propuestas listas más abajo.
-**Compagni di viaggio:** con amigos, por libre, en autocaravana o furgoneta equipada
+**Compagni di viaggio:** varios viajes a lo largo de los años, con amigos, por libre, en autocaravana o furgoneta equipada
 **Categoria:** Europa · Svizzera · Alpi Bernesi · van life · roadtrip · montagna
 
 ---

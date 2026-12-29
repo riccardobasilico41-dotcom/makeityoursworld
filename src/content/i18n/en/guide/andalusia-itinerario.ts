@@ -19,7 +19,7 @@ export const guidaAndalusia: Guida = {
   autore: 'Rick',
   verificatoAl: 'November 2026',
   intro: [
-    'Nine days in Andalusia with friends: Seville, Córdoba and Granada by train and bus, then a hire car from Granada for Ronda and the pueblos blancos, dropped off in Málaga.',
+    'Nine days in Andalusia with friends, in May 2021: Seville, Córdoba and Granada by train and bus, then a hire car from Granada for Ronda and the pueblos blancos, dropped off in Málaga.',
     'The story is on the website. Here you will find the 2026 opening hours and prices of the monuments, addresses, coordinates, the kilometres of each leg and the numbers you need if something goes wrong.',
     'I double-checked everything in November 2026 on the monuments\' official websites. Book the Alhambra as soon as you have your dates: it is the one thing that can ruin the trip.',
   ],

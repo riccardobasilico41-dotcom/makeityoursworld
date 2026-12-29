@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (trip taken by Rick; itinerary and practical information verified)
 **Periodo del viaggio:**
 **Durata:** 9 days, 8 nights
-**Compagni di viaggio:** with friends, independently, domestic flights between the islands, rental car on each island
+**Compagni di viaggio:** several trips over the years, with friends and to visit my brother, who lived in Tenerife for a couple of years; independently, domestic flights between the islands, rental car on each island
 **Categoria:** Europa · Spagna · Canarie · vulcani · natura · isole
 
 ---
@@ -12,6 +12,8 @@
 The Canaries are Spanish by flag and African by geography: off the coast of Morocco, closer to Casablanca than to Madrid, with a subtropical climate that almost never changes (16-21°C even in January). It's the right destination for the European cold season: when elsewhere people are running from the cold, here you are simply comfortable all year round.
 
 Seven islands in all, of which this itinerary covers three (Tenerife, Gran Canaria and Lanzarote), chosen for a reason: three islands well covered are worth more than seven seen in a rush. Tenerife has the Teide, the highest point in Spain; Gran Canaria packs almost Saharan dunes and mountains into a small space; Lanzarote is the most volcanic island of all, and the one where a single artist, César Manrique, shaped the entire urban planning.
+
+I've been back to the Canaries several times, partly because my brother lived in Tenerife for a couple of years: this itinerary puts those trips together.
 
 ## Scheda pratica
 - **When to go:** year-round. The climate stays mild and stable, without the big seasonal swings of the rest of Europe: that is the practical reason the Canaries work so well in winter, when the rest of Spain and most of Europe are cold.

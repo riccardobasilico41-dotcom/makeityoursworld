@@ -8,6 +8,7 @@ import type { TripMeta } from '@/lib/types'
 export const eolieInVelaMeta: TripMeta = {
   tripSlug: 'eolie-in-vela',
   paeseSlug: 'italia',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [6, 9],
   ritmo: 'La settimana classica da sabato a sabato, con traversate brevi tra un\'isola e l\'altra e l\'itinerario riscritto in corsa dal meteo',
@@ -37,7 +38,7 @@ export const eolieInVelaMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in barca a vela, con skipper',
+    conChiSonoPartito: 'con la mia famiglia, in barca a vela, con skipper',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: 'La Sciara del Fuoco di notte con le luci spente, il mare bianco sotto le cave di pomice di Lipari, le scalinate di Alicudi',
     cosaCambierei: undefined,

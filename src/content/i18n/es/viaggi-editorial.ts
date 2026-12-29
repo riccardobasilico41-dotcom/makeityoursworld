@@ -115,7 +115,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "Trece días entre Yucatán y la Riviera Maya: ruinas mayas, cenotes, la laguna de Bacalar y el tiburón ballena de Holbox. Etapas, alojamientos y 10 errores.",
     socialTitle: "El tiburón ballena de Holbox y 10 errores que no repetir: México en dos semanas",
     editorialHook:
-      "Ocho horas en barco para nadar junto al tiburón ballena de Holbox: cuesta bastante, pero es el momento cumbre del viaje.",
+      "Ocho horas en barco para nadar junto al tiburón ballena de Holbox: cuesta bastante, pero es el momento cumbre de mis viajes a México.",
     editorialHookType: 'worth-it',
   },
   'lapponia-svedese-abisko': {

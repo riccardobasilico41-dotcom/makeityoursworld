@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en preparación
 **Periodo del viaggio:**
 **Durata:** 14 días y 13 noches en coche, cruzando la isla en diagonal
-**Compagni di viaggio:** con amigos, por libre, con coche de alquiler
+**Compagni di viaggio:** varios viajes a lo largo de los años, en verano, con amigos, familia o en pareja; por libre, con coche de alquiler
 **Categoria:** Europa · Italia · Sardegna · mare · archeologia · trekking
 
 ---

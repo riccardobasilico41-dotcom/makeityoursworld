@@ -1,7 +1,7 @@
 # Delhi, Agra y el sur de India en 17 días: el Taj Mahal, los templos de Tamil Nadu, Kerala y Hampi
 
 **Stato bozza:** 🟡 en elaboración (lugares visitados por Rick, reunidos en una ruta práctica; información práctica verificada en octubre-noviembre de 2026, a comprobar antes de salir; recuerdos en primera persona solo los que da Rick, ninguno inventado)
-**Periodo del viaggio:**
+**Periodo del viaggio:** febrero de 2026
 **Durata:** 17 días, 16 noches
 **Compagni di viaggio:** por libre, con el tren rápido Delhi-Agra, un vuelo a Chennai, coche con conductor en Tamil Nadu y Kerala, una noche en houseboat y dos trenes nocturnos a Hampi
 **Categoria:** Asia · India · Delhi · Agra · Taj Mahal · India del Sud · Tamil Nadu · Kerala · Karnataka · Hampi · backwaters · templi

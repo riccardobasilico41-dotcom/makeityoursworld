@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:**
 **Durata:** 8 días, 7 noches
-**Compagni di viaggio:** con amigos, por nuestra cuenta, con coche y bicicleta en Alsacia
+**Compagni di viaggio:** varios viajes a lo largo de los años, con amigos o en pareja; por nuestra cuenta, con coche y bicicleta en Alsacia
 **Categoria:** Europa · Francia · vino · Alsazia · Champagne
 
 ---

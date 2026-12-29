@@ -526,7 +526,7 @@ export const destinazioniMaldive: Destinazione[] = [
     giorniConsigliati: '3-4 giorni',
     visitataPersonalmente: true,
     miaEsperienza:
-      "Una settimana a Ukulhas non era nei piani: l'ultima volta è scoppiata la guerra in Medio Oriente, ci hanno cancellato i voli e, ahimè, abbiamo dovuto restare una settimana in più. Ukulhas è bella e molto autentica, ma diversa da Dhigurah: meno paradiso tropicale e più isola vissuta. Qui abbiamo fatto immersioni e brevetti con Reef Rangers Ukulhas, bravissimi.",
+      "Una settimana a Ukulhas non era nei piani: l'ultima volta, a marzo 2026, è scoppiata la guerra in Medio Oriente, ci hanno cancellato i voli e, ahimè, abbiamo dovuto restare una settimana in più. Ukulhas è bella e molto autentica, ma diversa da Dhigurah: meno paradiso tropicale e più isola vissuta. Qui abbiamo fatto immersioni e brevetti con Reef Rangers Ukulhas, bravissimi.",
     introduzione:
       'Un piccolo atollo all\'estremità nord-est di Ari, con l\'isola locale di Rasdhoo, e le vicine Ukulhas e Thoddoo. Il lato esterno dell\'atollo precipita nel blu profondo.',
     percheAndarci:

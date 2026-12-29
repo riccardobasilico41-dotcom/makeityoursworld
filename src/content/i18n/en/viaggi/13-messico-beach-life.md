@@ -9,7 +9,7 @@
 ---
 
 ## Apertura personale
-If I had to pick a single moment to open this story, I'd pick the whale shark at Holbox: eight hours on a boat to swim alongside the largest fish in the world. It costs quite a bit and it was worth every euro: the real highlight of thirteen days crossing the Yucatán from one coast to the other. With Maya ruins, turquoise cenotes and parties that ran late, the trip swung between culture and nightlife and hardly ever stopped.
+If I had to pick a single moment to open this story, I'd pick the whale shark at Holbox, even though I saw it on another trip to Mexico, in summer: eight hours on a boat to swim alongside the largest fish in the world. It costs quite a bit and it was worth every euro. This trip, over New Year, was thirteen days crossing the Yucatán from one coast to the other. With Maya ruins, turquoise cenotes and parties that ran late, the trip swung between culture and nightlife and hardly ever stopped.
 
 ## Scheda pratica
 - **When to go:** December to March, the dry season, the easiest for ruins and cenotes; from May to October it's hotter and rainier, and from June it's hurricane season, but from mid-May to mid-September there are whale sharks at Holbox. The climate stays tropical, hot and humid all year. The bioluminescence at Punta Mosquito (Holbox) is best seen from May to September, peaking from June to August and depends on moon phases and weather; turtle hatching along the coast (for example at Xcacel, near Tulum) runs from April to October.
@@ -114,12 +114,12 @@ In the evening we were in **Playa del Carmen**, at **Clandestino**, where the gi
 ### Day 10 — To Holbox: 3 Islas and bioluminescence
 We left very early, before dawn, to reach **Holbox** in time for the **3 Islas** tour in late morning, a trip among flamingos, mangroves and assorted birds. Nice, but a bit repetitive if you've already seen similar things on the trip; it remains a good alternative to staying on the beach all day. Holbox can only be reached by sea: you get to **Chiquilá** by car or bus, leave the vehicle in the port car parks and take the ferry, about twenty minutes across. There are no cars on the island; you get around on foot, by bike or on the golf carts that serve as taxis, and the streets are sand.
 
-In Holbox we slept at **Naj Casa Holbox**, in the village, a few minutes' walk from the beach and the ferry pier. Lunch and afternoon at **Punta Mosquito**. In the evening, the **bioluminescence**, one of the best moments of the trip. Watch out for the mosquitoes, though: better to bring plenty of repellent. Punta Mosquito is a sand spit east of the village, reachable on foot at low tide by wading through shallow water, and at sunset it fills with flamingos and herons. Bioluminescence is best on moonless nights, from June to October: kayak or walking tours are arranged in the village and change dates with the lunar calendar.
+In Holbox we slept at **Naj Casa Holbox**, in the village, a few minutes' walk from the beach and the ferry pier. Lunch and afternoon at **Punta Mosquito**. I saw the **bioluminescence** here on another trip, in summer: one of the best moments I've had in Mexico. Watch out for the mosquitoes, though: better to bring plenty of repellent. Punta Mosquito is a sand spit east of the village, reachable on foot at low tide by wading through shallow water, and at sunset it fills with flamingos and herons. Bioluminescence is best on moonless nights, from June to October: kayak or walking tours are arranged in the village and change dates with the lunar calendar.
 
 **In practice:** Chiquilá-Holbox ferry about 330 pesos each way, frequent departures from morning to evening · paid guarded parking in Chiquilá · golf cart taxis in the village, price to agree · repellent and water shoes for Punta Mosquito.
 
 ### Day 11 — Holbox: whale shark
-An 8-hour excursion to swim with the **whale shark**, the real must of the trip. It's expensive, but worth every peso: if I had to recommend a single activity from the whole itinerary it would be this one, and it's probably the perfect conclusion to the tour. The boats leave the Holbox pier early in the morning and sail an hour or more offshore, where the whale sharks gather to feed on plankton. You go into the water in turns of two or three people with a guide, for a few minutes at a time, and the rules are strict: no touching, minimum distance, no flash. The tour usually ends with a snorkeling stop and a light lunch on board.
+An 8-hour excursion to swim with the **whale shark**, the real must: I did it on another trip to Mexico, in summer, because at New Year it isn't the season. It's expensive, but worth every peso: if I had to recommend a single activity from the whole itinerary it would be this one, and it's probably the perfect conclusion to the tour. The boats leave the Holbox pier early in the morning and sail an hour or more offshore, where the whale sharks gather to feed on plankton. You go into the water in turns of two or three people with a guide, for a few minutes at a time, and the rules are strict: no touching, minimum distance, no flash. The tour usually ends with a snorkeling stop and a light lunch on board.
 
 It's a seasonal activity: the season runs roughly from mid-May to mid-September, with July and August as the best months, and early in the season sightings aren't guaranteed. I've been to Mexico several times, in summer and in winter: the whale shark has to be sought in its season, and outside that window Day 11 needs replacing. Book with licensed operators and ask what's included, because sometimes the park wristband is paid separately. *The open sea can be rough: if you get seasick, take remedies before boarding.*
 
@@ -145,7 +145,7 @@ In the evening, **Coco Bongo**: one of those places to do at least once, and a d
 - **Playa Paraíso in Tulum**, among the most beautiful beaches of the whole itinerary.
 - **The cenote near Dos Ojos** (Sac Actun system), for those who want to try the "cave" style as well as the open-air cenotes.
 - **The bioluminescence at Punta Mosquito**, Holbox: a natural phenomenon worth the evening, mosquitoes included.
-- **The whale shark at Holbox**: the highlight of the whole trip; don't miss it.
+- **The whale shark at Holbox**: the highlight of my trips to Mexico (on another trip, in summer); don't miss it in its season.
 - **Day trips to the islands:** **Isla Contoy**, which looks like the set of a desert-island reality show, and **Cozumel** are worth it; Cozumel's snorkeling is nice but nothing extraordinary, except **El Cielo** and **El Cielito**, beautiful in good weather. I'd skip **Isla Mujeres**. When I did them, boat trips cost around 100-150 dollars per person, and the big Cancún hotels sell them too. Today Isla Contoy starts at about 140-180 dollars plus the park fee: only authorised operators go there, with a cap of 200 visitors a day, so book ahead.
 - **Akumal**, for snorkeling with turtles right from the beach: nice, though nothing exceptional and crowded.
 - **Uxmal**: of all the Maya ruins I've seen, these are the ones I liked most.
@@ -213,7 +213,7 @@ A boutique hotel in the village, on Calle Hernán Cortés, with an outdoor pool,
 - **Playa del Carmen:** drinks at Clandestino
 
 ## Chiusura personale
-Among the Temazcal, the whale shark and the bioluminescence of Punta Mosquito, the whale shark wins: it's the only one of the three experiences I'd recommend without hesitation to anyone doing this trip. Thirteen days of ruins, cenotes and nightlife were intense but never tiring, even if slowing down at Bacalar (seen only in a day) would have been the right choice if I'd had an extra day.
+Among the Temazcal, the whale shark and the bioluminescence of Punta Mosquito (those two on another trip, in summer), the whale shark wins: it's the only one of the three experiences I'd recommend without hesitation to anyone doing this trip. Thirteen days of ruins, cenotes and nightlife were intense but never tiring, even if slowing down at Bacalar (seen only in a day) would have been the right choice if I'd had an extra day.
 
 ## Tag
 `#messico` `#yucatan` `#rivieramaya` `#cenote` `#holbox` `#tulum` `#nordamerica`

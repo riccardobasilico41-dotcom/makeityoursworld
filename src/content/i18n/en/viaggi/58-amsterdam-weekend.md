@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress
 **Periodo del viaggio:**
 **Durata:** 4 days, 3 nights
-**Compagni di viaggio:** with friends, on our own, on foot and by bicycle
+**Compagni di viaggio:** several trips over the years, with friends, on our own, on foot and by bicycle
 **Categoria:** Europa · Paesi Bassi · Amsterdam · città · arte · cicloturismo
 
 ---

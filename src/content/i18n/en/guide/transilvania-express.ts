@@ -59,7 +59,7 @@ export const guidaTransilvaniaExpress: Guida = {
       titolo: "Bucharest",
       paginaSito: "/destinazioni/transilvania/bucarest",
       racconto:
-        "First night at the Hotel Duke Romana, in the Piața Romană area. In the late afternoon the guided tour of the Palace of the Parliament, the outsized palace Ceaușescu wanted: one hour, with no left-luggage. In the evening the welcome at the hotel, the walking tour with a local guide and dinner at Caru' cu Bere, in Lipscani, with folk dancing between the tables: really good, I thought, and a lovely place too.",
+        "First night at the Hotel Duke Romana, in the Piața Romană area. In the late afternoon the guided tour of the Palace of the Parliament, the outsized palace Ceaușescu wanted: one hour, with no left-luggage. In the evening the walking tour with a local guide and dinner at Caru' cu Bere, in Lipscani, with folk dancing between the tables: really good, I thought, and a lovely place too.",
       tratte: [
         { da: "Henri Coandă Airport (Otopeni)", a: "Piața Romană", km: 17, minuti: 23, mezzo: "taxi or Bolt; train to Gara de Nord in 20-25 minutes" },
       ],
@@ -97,7 +97,7 @@ export const guidaTransilvaniaExpress: Guida = {
       ],
       mangiare: [
         { nome: "Restaurant Bucegi, Sinaia", cosa: "Lunch in the centre, with a terrace; otherwise a packed lunch to save time", stato: "non-provato", fonti: [] },
-        { nome: "Sergiana, Brașov", cosa: "Soups in a bread bowl, paprika stews, polenta with sour cream. Wine and palinka above average. Book by email", stato: "non-provato", avviso: "Listed in the trip programme; prices not recorded.", fonti: [] },
+        { nome: "Sergiana, Brașov", cosa: "Soups in a bread bowl, paprika stews, polenta with sour cream. Wine and palinka above average. Book by email", stato: "non-provato", avviso: "It was on our list; prices not recorded.", fonti: [] },
         { nome: "Casa Românească, Brașov", cosa: "Rustic tavern: pan-fried chicken, smoked mutton, sarmale", stato: "non-provato", fonti: [] },
       ],
       dormire: "Curtea Brașoveana, a small place about ten minutes on foot from the old town, with a garden. Alternatives mentioned on the trip: Drachenhaus and Pensiunea Casa Cranta (budget), Vila Katharina (mid-range), Casa Wagner and Radisson Blu Aurum (upmarket).",
@@ -158,7 +158,7 @@ export const guidaTransilvaniaExpress: Guida = {
       ],
       mangiare: [
         { nome: "Balea Lac Restaurant", cosa: "A stop at the lake, when you can get there", stato: "non-provato", fonti: [] },
-        { nome: "Hanu' lui Manuc, Bucharest", cosa: "Farewell dinner in the old caravanserai: similar to Caru' cu Bere, more expensive, very good food. Book ahead", indirizzo: "Strada Franceză 62-64, Bucharest", gps: [44.42944, 26.10194], stato: "non-provato", fonti: ["osm"] },
+        { nome: "Hanu' lui Manuc, Bucharest", cosa: "For the last dinner, in the old caravanserai: similar to Caru' cu Bere, more expensive, very good food. Book ahead", indirizzo: "Strada Franceză 62-64, Bucharest", gps: [44.42944, 26.10194], stato: "non-provato", fonti: ["osm"] },
         { nome: "Excalibur, Bucharest", cosa: "Medieval-style restaurant: we went there on the evening we arrived. Fun, but I couldn't say more", stato: "usato", fonti: [] },
       ],
       dormire: "Hotel Continental Forum, Palace of the Parliament area, 4 stars renovated in 2021, generous breakfast. Alternatives mentioned on the trip: Hotel Parliament and Volo Hotel (budget), Filitti Boutique Hotel (mid-range), Radisson Blu and JW Marriott Grand Hotel (upmarket).",
@@ -169,7 +169,7 @@ export const guidaTransilvaniaExpress: Guida = {
       titolo: "Therme and departure",
       paginaSito: "/esperienze/transilvania/terme-bucarest",
       racconto:
-        "The last day depends on your flight time. The programme included half a day or a full day at Therme Bucharest, in Balotești, a few minutes from the airport: you pay with a wristband and settle up on the way out. We went: nice, but thermal baths like these don't really do it for me, too many people for my standards. I prefer onsen. The alternative is a morning in the centre between Calea Victoriei and Cișmigiu park, then straight to the airport.",
+        "The last day depends on your flight time. One option is half a day or a full day at Therme Bucharest, in Balotești, a few minutes from the airport: you pay with a wristband and settle up on the way out. We went: nice, but thermal baths like these don't really do it for me, too many people for my standards. I prefer onsen. The alternative is a morning in the centre between Calea Victoriei and Cișmigiu park, then straight to the airport.",
       tratte: [
         { da: "Bucharest, Piața Unirii", a: "Therme București", km: 24, minuti: 31 },
         { da: "Therme București", a: "Henri Coandă Airport", km: 6, minuti: 11 },
@@ -321,7 +321,7 @@ export const guidaTransilvaniaExpress: Guida = {
     righe: [
       { voce: "Flight Italy-Bucharest" },
       { voce: "Rental car with rovinieta", nota: "price not recorded; plus fuel and parking" },
-      { voce: "Organised activities", costo: "€80-90 per person", nota: "in cash lei" },
+      { voce: "Guided visits and entrance fees", costo: "€80-90 per person", nota: "in cash lei" },
       { voce: "Average personal spending", costo: "€120-150", nota: "from the trip, 2024" },
       { voce: "Palace of the Parliament", costo: "85 lei", nota: "about €16" },
       { voce: "Peleș Castle", costo: "100 lei", nota: "about €19" },
@@ -337,7 +337,7 @@ export const guidaTransilvaniaExpress: Guida = {
       { voce: "Pub crawl in Bucharest", costo: "€16", nota: "on the trip" },
       { voce: "Hotels, 4 nights" },
     ],
-    nota: "2026 entrance fees from the official websites; organised activities, dinners and pub crawl are the figures from the 2024 trip. Local guides, car parks and many restaurants are paid in cash.",
+    nota: "2026 entrance fees from the official websites; guided visits, dinners and pub crawl are the figures from the 2024 trip. Local guides, car parks and many restaurants are paid in cash.",
     cambio: "Reference exchange rate: €1 = 5.3379 lei (ECB, 2 Dec 2026). 100 lei is about €18.70.",
     cambioFonti: ["cambio"],
   },

@@ -12,6 +12,7 @@ import type { TripMeta } from '@/lib/types'
 export const messicoDiaDeLosMuertosMeta: TripMeta = {
   tripSlug: 'messico-dia-de-los-muertos',
   paeseSlug: 'messico',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [10, 11],
   ritmo:
@@ -40,7 +41,7 @@ export const messicoDiaDeLosMuertosMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
-    conChiSonoPartito: 'in autonomia, con bus ADO, tour serali per i cimiteri e un volo interno di rientro',
+    conChiSonoPartito: 'con amici, in autonomia, con bus ADO, tour serali per i cimiteri e un volo interno di rientro',
     treEsperienzePiuBelle:
       'La notte del 31 ottobre nei cimiteri di Xoxocotlán, la muerteada di San Agustín Etla, l\'alba su Cholula con il Popocatépetl',
   },

@@ -1,7 +1,7 @@
 # Maldivas: guía completa entre islas locales, resorts, mantas y tiburones ballena
 
 **Stato bozza:** 🟡 en elaboración (estaciones, reglas, transportes y sitios marinos verificados en octubre de 2026)
-**Periodo del viaggio:**
+**Periodo del viaggio:** varias veces; la última en marzo de 2026
 **Durata:** modular, de una semana a dos; ejemplo listo de 10 días entre isla local y resort
 **Compagni di viaggio:** con amigos, por libre, con speedboats, ferris públicos, hidroaviones o vuelos internos y centros de buceo locales
 **Categoria:** Asia · Maldive · Oceano Indiano · mare · snorkeling · immersioni · isole locali · resort · liveaboard
@@ -10,6 +10,8 @@
 
 ## Apertura personale
 Las Maldivas no son solo los bungalós sobre el agua de las fotos. Desde 2009 los maldivos pueden abrir guesthouses en las islas habitadas, y hoy se puede dormir en un pueblo de pescadores, comer curry de atún con las familias y salir en barca con los pescadores por una fracción del precio de un resort, para luego cerrar el viaje con unas noches en un resort. Es la forma en que están construidos este viaje y esta guía.
+
+He estado varias veces. La última, en marzo de 2026, nos quedamos una semana más, porque con la guerra en Oriente Medio nos cancelaron los vuelos.
 
 El motivo para venir sigue siendo el mar: 26 atolones, unas 1.200 islas, arrecifes de coral que caen hacia el azul y canales donde el océano entra y sale con la marea llevando plancton y grandes animales. Mantas, tiburones ballena, tiburones martillo, tiburones tigre, tortugas en casi cada inmersión. La guía explica cuándo ir mes a mes, qué atolón elegir y por qué, cómo comportarse en las islas locales, cómo organizar excursiones y desplazamientos, dónde ver los peces más grandes y en qué período, cómo estar seguro en el agua y cómo funciona un crucero de buceo, el liveaboard. Al final, un itinerario de diez días, para adaptar.
 

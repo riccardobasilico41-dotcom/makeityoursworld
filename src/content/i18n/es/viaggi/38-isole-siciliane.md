@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:**
 **Durata:** 12 días, 11 noches: tres archipiélagos que no se conectan entre sí
-**Compagni di viaggio:** con amigos, por libre, entre vuelos internos, ferris, bici y moto
+**Compagni di viaggio:** varios viajes a lo largo de los años, en verano, con amigos, familia o en pareja; por libre, entre vuelos internos, ferris, bici y moto
 **Categoria:** Europa · Italia · Sicilia · isole · mare · vulcani
 
 ---

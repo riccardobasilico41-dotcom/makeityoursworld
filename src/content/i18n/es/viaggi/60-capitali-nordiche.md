@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en preparación (viaje hecho por Rick; itinerario e información práctica verificados)
 **Periodo del viaggio:**
 **Durata:** 9 días, 8 noches (3 días por capital)
-**Compagni di viaggio:** con amigos, por libre, con tren y vuelo interno entre las tres capitales, y todo lo demás a pie, en bici o en transporte público
+**Compagni di viaggio:** varios viajes a lo largo de los años, con amigos, por libre, con tren y vuelo interno entre las tres capitales, y todo lo demás a pie, en bici o en transporte público
 **Categoria:** Europa · Danimarca · Svezia · Norvegia · città · design · cultura nordica
 
 ---

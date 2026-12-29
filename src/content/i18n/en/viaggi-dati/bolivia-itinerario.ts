@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const boliviaItinerarioMeta: TripMeta = {
   tripSlug: 'bolivia-itinerario',
   paeseSlug: 'bolivia',
+  compagnia: 'gruppo',
   ritmo: "Demanding because of the altitude more than the physical effort: acclimatization-only days at the start, a very intense stretch (the Death Road, three days of 4x4 in the Sud Lípez, the Potosí mines), and a sharp change of environment and altitude in the final Amazon leg",
   trasporti: "Domestic flights (La Paz-Uyuni or night bus, La Paz-Sucre, La Paz-Rurrenabaque), organized 4x4 tour in the Sud Lípez, regular buses between Uyuni, Potosí and Sucre, shared boats to Isla del Sol and in the pampas, Mi Teleférico in La Paz",
   stile: ['high altitude', 'adventure', 'deserts', 'Andean culture', 'nature', 'Amazon'],
@@ -33,7 +34,7 @@ export const boliviaItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: "independently, with organized tours on the stretches that require them by law or for safety",
+    conChiSonoPartito: "with friends, independently, with organized tours on the stretches that require them by law or for safety",
     cosaCercavo: undefined,
     treEsperienzePiuBelle:
       "The second day of the Sud Lípez tour among red lagoons and geysers at almost 5,000 meters, the tunnels of Cerro Rico in Potosí, the pink dolphins and caimans on the Rio Yacuma in the pampas",

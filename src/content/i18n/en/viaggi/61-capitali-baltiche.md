@@ -13,6 +13,8 @@ The three Baltic capitals have always been compared with each other, and the com
 
 The right way to visit them is in a row, exactly as they sit on the map: from south to north, with the bus as the common thread. The Lux Express network (along with a few other companies on the same route) connects all of them, with frequent departures every day and no need for a rental car or a domestic flight: about four hours from Vilnius to Riga, another four to four and a half from Riga to Tallinn. Nine days are enough to do all three well, with one day trip each (the castle on the lake at Trakai from Vilnius, the beach and the Art Nouveau villas of Jūrmala from Riga) and without the forced pace of a long weekend per city.
 
+I did the Baltic capitals in summer, with two days in Stockholm.
+
 ## Scheda pratica
 - **When to go:** the recommended window is May to September. June to August is the warmest period, with the longest days of the year (up to 17-19 hours of daylight near the solstice), but also the busiest and most expensive, especially for lodging in the historic centers. May and September stay mild, with fewer tourists and lower prices, but the water is too cold for a real swim at Jūrmala. From November to March the cold is biting and often below freezing in all three cities, with frequent snow especially in Tallinn and in Estonia in general. The cities hold up well in winter too, with Christmas markets, but the days are very short.
 - **Documents:** all three countries are in the European Union and the Schengen area. EU citizens just need a national ID card (or passport), with no formalities for tourist stays under ninety days, in any of the three; UK and US citizens need a passport and can stay up to 90 days in any 180 without a visa.

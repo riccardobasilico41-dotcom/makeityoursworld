@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress
 **Periodo del viaggio:**
 **Durata:** 3-4 days, 3 nights
-**Compagni di viaggio:** with friends, independently, all on foot and by public transport
+**Compagni di viaggio:** several trips over the years, with friends, independently, all on foot and by public transport
 **Categoria:** Europa · Polonia · Cracovia · storia · memoria · gastronomia
 
 ---

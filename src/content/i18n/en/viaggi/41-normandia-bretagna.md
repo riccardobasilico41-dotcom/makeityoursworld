@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 work in progress (itinerary and practical information verified)
 **Periodo del viaggio:**
 **Durata:** 12 days, 11 nights
-**Compagni di viaggio:** with friends, independently, with a rental car
+**Compagni di viaggio:** several trips over the years, with friends or as a couple; independently, with a rental car
 **Categoria:** Europa · Francia · Normandia · Bretagna · storia · costa
 
 ---

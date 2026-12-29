@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const spagnaNordItinerarioMeta: TripMeta = {
   tripSlug: 'spagna-nord-itinerario',
   paeseSlug: 'spagna',
+  compagnia: 'gruppo',
   ritmo:
     "Coastal road trip in stages of 1-2 nights, with two longer urban bases (San Sebastián and Bilbao) followed by an increasingly long transfer stretch along Cantabria, Asturias and Galicia to Santiago; no day is physically intense, but the coastal transfers take more time than they look on the map.",
   trasporti:
@@ -29,7 +30,7 @@ export const spagnaNordItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: "independently, by car for the whole coastal route",
+    conChiSonoPartito: "with friends, independently, by car for the whole coastal route",
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: undefined,

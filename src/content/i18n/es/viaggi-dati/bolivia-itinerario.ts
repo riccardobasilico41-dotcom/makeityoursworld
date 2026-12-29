@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const boliviaItinerarioMeta: TripMeta = {
   tripSlug: 'bolivia-itinerario',
   paeseSlug: 'bolivia',
+  compagnia: 'gruppo',
   ritmo: "Exigente por la altura más que por el esfuerzo físico: días de pura aclimatación al principio, un tramo muy intenso (Carretera de la Muerte, tres días de 4x4 en el Sud Lípez, las minas de Potosí) y un salto marcado de entorno y altitud en la parte final amazónica",
   trasporti: "Vuelos internos (La Paz-Uyuni o autobús nocturno, La Paz-Sucre, La Paz-Rurrenabaque), tour organizado en 4x4 en el Sud Lípez, autobuses de línea entre Uyuni, Potosí y Sucre, lanchas colectivas a la Isla del Sol y en las pampas, Mi Teleférico en La Paz",
   stile: ['alta quota', 'avventura', 'deserti', 'cultura andina', 'natura', 'Amazzonia'],
@@ -33,7 +34,7 @@ export const boliviaItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: "por libre, con tours organizados en los tramos que lo exigen por ley o por seguridad",
+    conChiSonoPartito: "con amigos, por libre, con tours organizados en los tramos que lo exigen por ley o por seguridad",
     cosaCercavo: undefined,
     treEsperienzePiuBelle:
       "El segundo día del tour por el Sud Lípez, entre lagunas rojas y géiseres a casi 5.000 metros, las galerías del Cerro Rico en Potosí, los delfines rosados y los caimanes del río Yacuma en las pampas",

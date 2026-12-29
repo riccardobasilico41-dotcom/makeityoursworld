@@ -60,7 +60,7 @@ export const destinazioniSvezia: Destinazione[] = [
       "Biglietto SL singolo 43 SEK, pass giornaliero 180 SEK. Vasamuseet 195-240 SEK secondo la stagione. ABBA The Museum 269-349 SEK. Gita in arcipelago da circa 375 SEK (circa 33 €) per un'uscita guidata di 2-2,5 ore. Budget giornaliero a persona, alloggio escluso: basso 50-70 € (supermercato, pass dei mezzi, un museo), medio 90-130 € (pranzo fuori, cena media, due ingressi), alto oltre 180 €.",
     erroriDaEvitare: [],
     miaEsperienza:
-      'Stoccolma per me è stata solo una tappa logistica, all\'andata e al ritorno: giusto il tempo di dormire tra un volo e l\'altro.',
+      'A Stoccolma ho passato due giorni d\'estate, insieme al giro delle capitali baltiche. Le altre volte è stata solo una tappa logistica, all\'andata e al ritorno: giusto il tempo di dormire tra un volo e l\'altro.',
     luoghi: [
       {
         nome: "Gamla Stan e Palazzo Reale",

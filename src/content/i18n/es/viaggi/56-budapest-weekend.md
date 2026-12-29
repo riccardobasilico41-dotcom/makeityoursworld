@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:**
 **Durata:** 3-4 días, 3 noches
-**Compagni di viaggio:** con amigos, por libre, todo a pie y en transporte público
+**Compagni di viaggio:** varios viajes a lo largo de los años, con amigos, por libre, todo a pie y en transporte público
 **Categoria:** Europa · Ungheria · Budapest · terme · vita notturna · gastronomia
 
 ---

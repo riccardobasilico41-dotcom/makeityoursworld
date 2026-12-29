@@ -179,7 +179,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "Tredici giorni tra Yucatán e Riviera Maya: rovine maya, cenote, la laguna di Bacalar e lo squalo balena di Holbox. Tappe, alloggi e 10 errori da evitare.",
     socialTitle: "Lo squalo balena di Holbox e 10 errori da non ripetere: il Messico in due settimane",
     editorialHook:
-      "Otto ore in barca per nuotare accanto allo squalo balena di Holbox: costa parecchio, ma è il momento clou del viaggio.",
+      "Otto ore in barca per nuotare accanto allo squalo balena di Holbox: costa parecchio, ma è il momento clou dei miei viaggi in Messico.",
     editorialHookType: 'worth-it',
   },
   'lapponia-svedese-abisko': {

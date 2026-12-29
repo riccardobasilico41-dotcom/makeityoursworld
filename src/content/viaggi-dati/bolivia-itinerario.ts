@@ -16,6 +16,7 @@ import type { TripMeta } from '@/lib/types'
 export const boliviaItinerarioMeta: TripMeta = {
   tripSlug: 'bolivia-itinerario',
   paeseSlug: 'bolivia',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [5, 6, 7, 8, 9, 10],
   ritmo: 'Impegnativo per la quota più che per lo sforzo fisico: giorni di solo acclimatamento all\'inizio, un tratto molto intenso (Carretera de la Muerte, tre giorni di 4x4 nel Sud Lípez, le miniere di Potosí), e un salto netto di ambiente e altitudine nella parte finale amazzonica',
@@ -48,7 +49,7 @@ export const boliviaItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in autonomia, con tour organizzati nei tratti che li richiedono per legge o per sicurezza',
+    conChiSonoPartito: 'con amici, in autonomia, con tour organizzati nei tratti che li richiedono per legge o per sicurezza',
     cosaCercavo: undefined,
     treEsperienzePiuBelle:
       'Il secondo giorno del tour nel Sud Lípez tra lagune rosse e geyser a quasi 5.000 metri, le gallerie del Cerro Rico a Potosí, i delfini rosa e i caimani sul Rio Yacuma nelle pampas',

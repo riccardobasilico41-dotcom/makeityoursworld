@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 work in progress (itinerary and practical information verified)
 **Periodo del viaggio:**
 **Durata:** 10 days, 9 nights
-**Compagni di viaggio:** with friends, independent, rental car
+**Compagni di viaggio:** several trips over the years, with friends or as a couple; independent, rental car
 **Categoria:** Europa · Francia · Provenza · Camargue · Occitania
 
 ---

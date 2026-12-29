@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 en elaboración
 **Periodo del viaggio:**
 **Durata:** 10 días, 9 noches
-**Compagni di viaggio:** con amigos, por nuestra cuenta, con coche de alquiler
+**Compagni di viaggio:** varios viajes a lo largo de los años, con amigos o en pareja; por nuestra cuenta, con coche de alquiler
 **Categoria:** Europa · Francia · Provenza · Camargue · Occitania
 
 ---

@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 work in progress (itinerary and practical information verified)
 **Periodo del viaggio:**
 **Durata:** 7 days, 6 nights — the classic Saturday-to-Saturday week
-**Compagni di viaggio:** with friends, independent, residence apartment
+**Compagni di viaggio:** several trips over the years, with friends or as a couple; independent, residence apartment
 **Categoria:** Europa · Francia · sci · montagna
 
 ---

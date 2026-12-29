@@ -27,7 +27,7 @@ export const guidaEolieInVela: Guida = {
   autore: 'Rick',
   verificatoAl: 'November 2026',
   intro: [
-    'It is the classic Saturday-to-Saturday week: a sailing boat with a skipper, boarding in Milazzo, nights on board at anchor and a route that the wind rewrote more than once. I did it with friends, and it is the right formula precisely for a group sharing the boat.',
+    'It is the classic Saturday-to-Saturday week: a sailing boat with a skipper, boarding in Milazzo, nights on board at anchor and a route that the wind rewrote more than once. I did it in 2019 with my family, and it is the right formula for anyone sharing the boat.',
     'The story is on the website. Here is the practical part: for each day the miles between one anchorage and the next, the places ashore with addresses and coordinates, the rules in force on Stromboli and Vulcano, the hydrofoil ticket offices for those who prefer a base on land, the numbers to keep in your pocket.',
     'I rechecked ordinances and contacts in November 2026 on the official sources, listed at the end. On Stromboli and Vulcano the rules change with the activity of the volcanoes: look at them again the week before you leave.',
   ],

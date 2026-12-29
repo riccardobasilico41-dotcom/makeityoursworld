@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const lisbonaWeekendMeta: TripMeta = {
   tripSlug: 'lisbona-weekend',
   paeseSlug: 'portogallo',
+  compagnia: 'gruppo',
   ritmo: 'Cuatro días de calendario, una ciudad de colinas para vivir a pie y en tranvía, con una jornada entera aparte para la excursión a Sintra',
   trasporti: 'A pie, tranvía y funiculares en la ciudad, tren regional desde Rossio para Sintra; no hace falta coche',
   stile: [
@@ -28,7 +29,7 @@ export const lisbonaWeekendMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'por libre, a pie y en transporte público',
+    conChiSonoPartito: 'con amigos, en Semana Santa de 2019, por libre, a pie y en transporte público',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: undefined,

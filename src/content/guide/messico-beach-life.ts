@@ -378,7 +378,7 @@ export const guidaMessicoBeachLife: Guida = {
       titolo: 'Holbox',
       paginaSito: '/destinazioni/messico/holbox',
       racconto:
-        'Partiti prima dell\'alba per arrivare a Chiquilá e prendere il traghetto in tempo per il tour delle 3 Islas, tra fenicotteri e mangrovie: carino, un po\' ripetitivo se si sono già viste cose simili. Pranzo e pomeriggio a Punta Mosquito e la sera la bioluminescenza, con le zanzare all\'attacco. Il giorno dopo otto ore in barca per nuotare con lo squalo balena: ne abbiamo visti un paio. Costa parecchio, ed è l\'attività che consiglierei a chiunque, nella sua stagione.',
+        'Partiti prima dell\'alba per arrivare a Chiquilá e prendere il traghetto in tempo per il tour delle 3 Islas, tra fenicotteri e mangrovie: carino, un po\' ripetitivo se si sono già viste cose simili. Pranzo e pomeriggio a Punta Mosquito. La bioluminescenza, con le zanzare all\'attacco, e le otto ore in barca per nuotare con lo squalo balena (ne abbiamo visti un paio) li ho fatti in un altro viaggio in Messico, d\'estate: a Capodanno non è stagione. Costa parecchio, ed è l\'attività che consiglierei a chiunque, nella sua stagione.',
       tratte: [
         { da: 'Tulum', a: 'Chiquilá', km: 185, minuti: 161 },
         { da: 'Chiquilá', a: 'Holbox', km: 11, minuti: 25, mezzo: 'traghetto', nelMioViaggio: '20-30 minuti di traversata' },

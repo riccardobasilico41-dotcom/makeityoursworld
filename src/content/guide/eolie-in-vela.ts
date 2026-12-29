@@ -20,7 +20,7 @@ export const guidaEolieInVela: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'È la settimana classica da sabato a sabato: barca a vela con skipper, imbarco a Milazzo, notti a bordo in rada e una rotta che il vento ha riscritto più di una volta. L\'ho fatta con amici, ed è la formula giusta proprio per un gruppo che divide la barca.',
+    'È la settimana classica da sabato a sabato: barca a vela con skipper, imbarco a Milazzo, notti a bordo in rada e una rotta che il vento ha riscritto più di una volta. L\'ho fatta nel 2019 con la mia famiglia, ed è la formula giusta per chi divide la barca.',
     'Sul sito c\'è il racconto. Qui c\'è la parte pratica: per ogni giorno le miglia tra un ancoraggio e l\'altro, i posti a terra con indirizzi e coordinate, le regole in vigore su Stromboli e Vulcano, le biglietterie degli aliscafi per chi preferisce la base a terra, i numeri da avere in tasca.',
     'Ordinanze e contatti li ho ricontrollati a novembre 2026 sulle fonti ufficiali, elencate in fondo. Su Stromboli e Vulcano le regole cambiano con l\'attività dei vulcani: guardale di nuovo la settimana prima di partire.',
   ],

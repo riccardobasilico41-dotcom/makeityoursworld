@@ -1,7 +1,7 @@
 # Mexico, Día de los Muertos: From Mexico City to Puerto Escondido in 16 Days
 
 **Stato bozza:** 🟡 in progress (trip done by Rick; itinerary and practical information verified)
-**Periodo del viaggio:**
+**Periodo del viaggio:** 2025
 **Durata:** 16 days, 15 nights
 **Compagni di viaggio:** with friends, independent, using ADO buses between cities, colectivos and evening tours to the cemeteries, and a domestic flight back from Puerto Escondido
 **Categoria:** Nord America · Messico · Città del Messico · Puebla · Oaxaca · Día de los Muertos · festival · cultura · mare

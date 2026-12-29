@@ -18,7 +18,7 @@ export const guidaAndalusia: Guida = {
   autore: 'Rick',
   verificatoAl: 'novembre 2026',
   intro: [
-    'Nove giorni in Andalusia con amici: Siviglia, Córdoba e Granada in treno e bus, poi un\'auto a noleggio da Granada per Ronda e i pueblos blancos, con la riconsegna a Málaga.',
+    'Nove giorni in Andalusia con amici, a maggio 2021: Siviglia, Córdoba e Granada in treno e bus, poi un\'auto a noleggio da Granada per Ronda e i pueblos blancos, con la riconsegna a Málaga.',
     'Sul sito c\'è il racconto. Qui ci sono orari e prezzi 2026 dei monumenti, gli indirizzi, le coordinate, i chilometri delle tratte e i numeri che servono se qualcosa va storto.',
     'Ho ricontrollato tutto a novembre 2026 sui siti ufficiali dei monumenti. L\'Alhambra va prenotata appena fissi le date: è l\'unica cosa che può rovinare il viaggio.',
   ],

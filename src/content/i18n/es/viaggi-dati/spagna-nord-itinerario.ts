@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const spagnaNordItinerarioMeta: TripMeta = {
   tripSlug: 'spagna-nord-itinerario',
   paeseSlug: 'spagna',
+  compagnia: 'gruppo',
   ritmo:
     "Roadtrip costero con etapas de 1-2 noches, con dos bases urbanas más largas (San Sebastián y Bilbao) seguidas de un tramo de traslado cada vez más largo por Cantabria, Asturias y Galicia hasta Santiago; ninguna jornada es físicamente intensa, pero los traslados costeros requieren más tiempo del que parece en el mapa.",
   trasporti:
@@ -29,7 +30,7 @@ export const spagnaNordItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'por libre, en coche durante todo el recorrido costero',
+    conChiSonoPartito: 'con amigos, por libre, en coche durante todo el recorrido costero',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: undefined,

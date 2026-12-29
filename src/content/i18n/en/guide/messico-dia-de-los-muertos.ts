@@ -38,7 +38,7 @@ export const guidaMessicoDiaDeLosMuertos: Guida = {
   autore: 'Rick',
   verificatoAl: 'December 2026',
   intro: [
-    'We did this trip with friends, independently, built so that the three nights of the festival would all fall in Oaxaca: first a few days in Mexico City and Puebla, afterwards the ocean at Puerto Escondido. We got around by ADO bus, colectivos and evening tours, with a domestic flight to get back.',
+    'We did this trip in 2025, with friends, independently, built so that the three nights of the festival would all fall in Oaxaca: first a few days in Mexico City and Puebla, afterwards the ocean at Puerto Escondido. We got around by ADO bus, colectivos and evening tours, with a domestic flight to get back.',
     'Here you will find the night-by-night calendar, the routes with kilometres and times, the 2026 INAH fees, cemetery etiquette, the variations with Janitzio and Mixquic, consulates and hospitals, and a Spanish phrasebook.',
     'I checked the information again in December 2026. The dates of the Catrinas procession, the parade and the Etla muerteada change every year: for 2027 check the official channels from September.',
   ],

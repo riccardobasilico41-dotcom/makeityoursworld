@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (itinerary and practical information verified; the first-person passages are written as a draft to be reread and personalized)
 **Periodo del viaggio:**
 **Durata:** 12 days, 11 nights — three archipelagos that don't connect with each other
-**Compagni di viaggio:** with friends, independent, by domestic flights, ferries, bike and scooter
+**Compagni di viaggio:** several trips over the years, in summer, with friends, family or as a couple; independent, by domestic flights, ferries, bike and scooter
 **Categoria:** Europa · Italia · Sicilia · isole · mare · vulcani
 
 ---

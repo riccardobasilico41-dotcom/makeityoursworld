@@ -19,7 +19,7 @@ export const esperienzeMessico: Esperienza[] = [
     cosaPortare: 'costume, crema solare biodegradabile (obbligatoria in molte aree marine protette), maschera propria se si preferisce non usare quella a noleggio',
     perChiEAdatta: 'chiunque sappia stare in acqua con maschera e boccaglio; nessuna esperienza di immersione richiesta',
     miaEsperienza:
-      'È la cosa da non perdere della vacanza. Costa parecchio, ma vale ogni peso speso: se dovessi consigliare una sola attività di tutto l\'itinerario sarebbe questa, ed è anche il modo migliore di chiudere il viaggio. Ne abbiamo visti un paio. In Messico sono stato più volte, d\'estate e d\'inverno: lo squalo balena va cercato nella sua stagione, da metà maggio a metà settembre.',
+      'È la cosa da non perdere della vacanza. Costa parecchio, ma vale ogni peso speso: se dovessi consigliare una sola attività di tutto l\'itinerario sarebbe questa, ed è anche il modo migliore di chiudere il viaggio. Io l\'ho fatto in un altro viaggio in Messico, d\'estate, e ne abbiamo visti un paio. In Messico sono stato più volte, d\'estate e d\'inverno: lo squalo balena va cercato nella sua stagione, da metà maggio a metà settembre.',
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['messico-beach-life', 'messico-island-hopping'],

@@ -1,7 +1,7 @@
 # Maldive: guida completa tra isole locali, resort, mante e squali balena
 
 **Stato bozza:** 🟡 in lavorazione (stagioni, regole, trasporti e siti marini verificati a ottobre 2026; ricordi personali, isole e alloggi usati, prezzi pagati e operatori da aggiungere dal diario)
-**Periodo del viaggio:**
+**Periodo del viaggio:** più volte; l'ultima a marzo 2026
 **Durata:** modulare, da una settimana a due; esempio pronto di 10 giorni tra isola locale e resort
 **Compagni di viaggio:** con amici, in autonomia, con speedboat, traghetti pubblici, idrovolanti o voli interni e centri diving locali
 **Categoria:** Asia · Maldive · Oceano Indiano · mare · snorkeling · immersioni · isole locali · resort · liveaboard
@@ -10,6 +10,8 @@
 
 ## Apertura personale
 Le Maldive non sono solo i bungalow sull'acqua delle foto. Dal 2009 i maldiviani possono aprire guesthouse sulle isole abitate, e oggi si può dormire in un villaggio di pescatori, mangiare curry di tonno con le famiglie e uscire in barca con i pescatori a una frazione del prezzo di un resort, per poi chiudere il viaggio con qualche notte in un resort. È il modo in cui sono costruiti questo viaggio e questa guida.
+
+Ci sono stato più volte. L'ultima, a marzo 2026, siamo rimasti una settimana in più, perché con la guerra in Medio Oriente ci hanno cancellato i voli.
 
 Il motivo per venire resta il mare: 26 atolli, circa 1.200 isole, barriere coralline che scendono nel blu e canali dove l'oceano entra ed esce con la marea portando plancton e grandi animali. Mante, squali balena, squali martello, squali tigre, tartarughe in quasi ogni immersione. La guida spiega quando andare mese per mese, quale atollo scegliere e perché, come comportarsi sulle isole locali, come organizzare escursioni e spostamenti, dove vedere i pesci più grandi e in che periodo, come stare al sicuro in acqua e come funziona una crociera subacquea, il liveaboard. In fondo un itinerario di dieci giorni, da adattare.
 

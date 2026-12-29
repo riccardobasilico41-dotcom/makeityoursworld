@@ -11,6 +11,7 @@ import type { TripMeta } from '@/lib/types'
 export const spagnaNordItinerarioMeta: TripMeta = {
   tripSlug: 'spagna-nord-itinerario',
   paeseSlug: 'spagna',
+  compagnia: 'gruppo',
   provenienza: 'journey',
   mesiConsigliati: [6, 7, 8, 9],
   ritmo:
@@ -39,7 +40,7 @@ export const spagnaNordItinerarioMeta: TripMeta = {
   budgetTotale: undefined,
   viaggioInBreve: {
     percheHoScelto: undefined,
-    conChiSonoPartito: 'in autonomia, in auto per l\'intero percorso costiero',
+    conChiSonoPartito: 'con amici, in autonomia, in auto per l\'intero percorso costiero',
     cosaCercavo: undefined,
     treEsperienzePiuBelle: undefined,
     cosaCambierei: undefined,

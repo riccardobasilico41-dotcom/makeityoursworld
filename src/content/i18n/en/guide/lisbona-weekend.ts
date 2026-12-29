@@ -19,7 +19,7 @@ export const guidaLisbona: Guida = {
   autore: 'Rick',
   verificatoAl: 'November 2026',
   intro: [
-    'Four days and three nights in Lisbon with friends, without a car: on foot, by tram and by metro in the city, by train to Sintra. Three days are for the city, one whole day for the palaces of Sintra.',
+    'Four days and three nights in Lisbon with friends, at Easter 2019, without a car: on foot, by tram and by metro in the city, by train to Sintra. Three days are for the city, one whole day for the palaces of Sintra.',
     'The story is on the website. Here you will find the addresses, opening hours, ticket and transport prices, coordinates to open on your phone and useful numbers, including the embassy and hospitals.',
     'I double-checked prices and opening hours in November 2026 against the sources listed at the end. In Sintra they change often: before buying, check the Parques de Sintra website.',
   ],

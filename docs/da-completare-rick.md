@@ -7,7 +7,7 @@ Formato delle tabelle: viaggio | mese e anno | gruppo/coppia/solo | domanda prec
 ## Già risolto con Rick
 
 - costa-rica-itinerario: Corcovado fatto da Bahía Drake (29/12/2026); «con il senno di poi: più giorni nel parco», inserito in it/en/es.
-- giappone-itinerario (29/12/2026): la giornata al Fuji e alla Pagoda Chureito l'ha fatta lui; quel giorno una parte del gruppo è rimasta a Tokyo. Giorno 3 e guida in prima persona con il gruppo diviso. Resta aperto solo 16 o 17 aprile.
+- giappone-itinerario (29/12/2026): la giornata al Fuji e alla Pagoda Chureito l'ha fatta lui; quel giorno una parte del gruppo è rimasta a Tokyo. Giorno 3 e guida in prima persona con il gruppo diviso. Ultimo giorno 16 o 17 aprile: Rick non lo ricorda (29/12/2026), intestazione «6-17 aprile» invariata.
 - thailandia (29/12/2026): marzo 2025 è il giro principale. Intestazione invariata, certezza ALTA.
 - florida-road-trip (29/12/2026): viaggio di gruppo WeRoad, settembre 2024 (partenza probabilmente il 13 o 14). «Compagni di viaggio», overlay, guida e destinazione Florida dicono WeRoad; auto Sixt in gruppo.
 - transilvania-express (29/12/2026): tra amici, non WeRoad. Tolto WeRoad da overlay e fonti (con «cassa comune» e coordinatore negli appunti).
@@ -25,6 +25,28 @@ Formato delle tabelle: viaggio | mese e anno | gruppo/coppia/solo | domanda prec
 - arabia-saudita-itinerario (29/12/2026): in quattro, marzo 2023, Asir non fatto. I Giorni 9-11 (con il rientro da Abha) sono diventati «Estensione 1-3»; titolo, Durata, editoriale e guida ora dicono 8 giorni.
 - dolomiti-roadtrip (29/12/2026): estate 2026, in coppia.
 - settimana-bianca, grandi-citta-italia, sicilia-itinerario, rotte-dei-vini-itinerario, roma-4-giorni, firenze-3-giorni, milano-e-i-laghi, venezia-3-giorni, torino-2-giorni, napoli-3-giorni (29/12/2026): fatte innumerevoli volte da quando era piccolo. Nessuna data in testa, nessuna compagnia.
+- florida-road-trip, conferma (29/12/2026): in testa resta «settembre 2024», senza giorno di partenza.
+- transilvania-express, seguito (29/12/2026): niente pacchetto. Tolti in it/en/es e nella guida l'assicurazione «inclusa», il meeting e la cena di benvenuto, la cena di arrivederci, i biglietti di Salina Turda «inclusi» e il «programma».
+- bulgaria-bansko-rila, seguito (29/12/2026): la notte a Sofia dopo Rila c'è stata, con il volo il mattino dopo. Testo già coerente.
+- messico-beach-life, seguito (29/12/2026): squalo balena e bioluminescenza di Holbox sono di un altro viaggio in Messico, d'estate. Apertura, Giorni 10-11, «da non perdere», chiusura, guida, esperienza «Nuotare con lo squalo balena» e testo social lo dicono, in it/en/es.
+- Italia, lotto 01 (29/12/2026): costiera-e-isole, sicilia-completa, sardegna-due-anime, isole-siciliane fatti più volte negli anni, sempre d'estate, con amici, famiglia o in coppia. Intestazione vuota, «Compagni» aggiornati.
+- eolie-in-vela (29/12/2026): 2019, con la famiglia. Intestazione «2019», compagnia 'gruppo', guida aggiornata.
+- Francia, lotto 01 (29/12/2026): costa-azzurra, parigi, normandia-bretagna, castelli-loira, bordeaux, rotte-dei-vini-francia, provenza-camargue, settimana-bianca-francia, tour-du-mont-blanc fatti più volte negli anni, con amici o in coppia. Intestazione vuota.
+- peru-itinerario e peru-due-settimane (29/12/2026): tre viaggi, due da volontario (uno da solo, uno con un'ex collega e amica di Londra) e uno con tre amici. Scritto in «Compagni», overlay e apertura; compagnia non impostata.
+- bolivia-itinerario (29/12/2026): con amici; compagnia 'gruppo'.
+- indonesia-itinerario (29/12/2026): più viaggi dal 2017 al 2024; intestazione «sei viaggi, dal 2017 al 2024; il tratto Giava-Bali-Gili ad agosto 2024».
+- Capitali (29/12/2026): cracovia, praga, vienna, budapest, berlino, amsterdam e le altre fatte negli anni, per lo più tra tardo autunno e inverno. Intestazione vuota. Capitali baltiche d'estate, con due giorni a Stoccolma (frase nell'apertura); destinazione Svezia corretta (non più «solo tappa logistica»).
+- lisbona-weekend (29/12/2026): con amici, Pasqua 2019. Intestazione, compagnia 'gruppo', guida.
+- canarie-itinerario e baleari-itinerario (29/12/2026): somma di più viaggi; alle Canarie anche per il fratello, che ha vissuto a Tenerife un paio d'anni (frase nell'apertura). Intestazione vuota.
+- andalusia-itinerario (29/12/2026): maggio 2021. Intestazione e guida.
+- spagna-nord-itinerario (29/12/2026): con amici, fine settembre 2022. Intestazione, compagnia 'gruppo', guida.
+- messico-dia-de-los-muertos (29/12/2026): in gruppo, 2025. Intestazione, compagnia 'gruppo', guida.
+- messico-cdmx-baja-california (29/12/2026): dicembre 2025; balene grigie e squalo balena visti davvero. Intestazione e guida.
+- brasile-itinerario (29/12/2026): Rick non ricorda («ho vuoto»). Nessuna data né compagnia inventata; il testo è già neutro.
+- croazia-itinerario e montenegro-itinerario (29/12/2026): più viaggi tra il 2014 e il 2019, con la famiglia e con amici. Intestazione vuota, «Compagni» aggiornati.
+- india-sud-taj-mahal (29/12/2026): febbraio 2026, coerente con il 76-77 (fine febbraio 2026).
+- maldive-guida (29/12/2026): più volte; l'ultima a marzo 2026, una settimana in più per i voli cancellati dalla guerra in Medio Oriente. Intestazione, frase nell'apertura, data nella destinazione Maldive. Gancio possibile per un articolo sull'assicurazione di viaggio.
+- canada-itinerario (29/12/2026): novembre 2024. Intestazione aggiornata.
 
 ## Da verificare dopo una data
 
@@ -39,7 +61,6 @@ Fonte: docs/viaggi-inventario.md («Lotto 1»), testi dei viaggi in it/en/es, ov
 
 | viaggio | mese e anno (cosa si sa) | gruppo/coppia/solo | domanda precisa | indizi trovati |
 |---|---|---|---|---|
-| giappone-itinerario | 6-17 aprile 2024 (in testa); programma originale 6-16 aprile | gruppo | L'ultimo giorno è il 16 o il 17 aprile? (Il Fuji è risolto: fatto, 29/12/2026) | 113700b: 11 giorni fino al 16/4; oggi md:5 «6-17 aprile» |
 | corea-del-sud-itinerario | nessuna | gruppo? | Anno e stagione? Con chi? | IPOTESI: prima di luglio 2023, perché sei entrato nella JSA (DR12:252, md:49), chiusa ai turisti da luglio 2023 |
 
 ### «Con il senno di poi» senza parole di Rick (cosaCambierei vuoto)
@@ -54,15 +75,11 @@ giordania, sri-lanka, thailandia, marocco, florida, transilvania (md: «errori d
 - **islanda, durata:** titolo e md:6 «9 giorni» vs 10 intestazioni (Giorno 0-9; G0 = partenza dall'Italia).
 - **titoli «in due settimane»** con 12-13 giorni: sri-lanka (12), giappone (12), costa-rica (13), borneo (12), grandi-citta-italia (12). L'Arabia ora è «in 8 giorni».
 - **stopover-golfo:** Sharjah visitata (md:53, :155) ma non è tra le 7 giornate.
-- **bulgaria-bansko-rila, 5 giorni e la notte a Sofia:** Rick dice cinque giorni, e il vecchio Giorno 6 (riconsegna dell'auto e volo) è stato unito al Giorno 5. Ma il Giorno 5 dice che dopo Rila «abbiamo dormito una notte in centro» a Sofia (md:60), quindi il volo sarebbe il giorno dopo. Domanda: il volo era il mattino dopo (cioè sei giorni di calendario, cinque «pieni»), o quella notte a Sofia non c'è stata?
-- **florida-road-trip, giorni esatti:** settembre 2024, partenza probabilmente il 13 o il 14: va bene lasciare solo «settembre 2024» in testa?
 
 ### Ricordi incompatibili con il periodo
 - **sri-lanka (novembre 2023), Adam's Peak:** il ricordo della salita notturna «in fila con i pellegrini» (md:15, chiusura) e la frase «novembre… alta stagione per l'Adam's Peak (percorso illuminato… fino a maggio)» (md:18): la stagione ufficiale del pellegrinaggio, con il sentiero illuminato, parte di solito con il Poya di dicembre. Non toccato: da verificare con Rick (salita fatta davvero a novembre? sentiero già illuminato?).
 - **malesia-singapore (seconda metà di agosto 2025):** itinerario sulla costa ovest con finestra dicembre-marzo; il testo lo dice già (md:15). Nessun ricordo da cambiare.
 - **costa-rica (novembre):** tartarughe e balene non viste, già detto dal testo (md:65, md:212): coerente.
-- **messico-beach-life (Capodanno 2024-25), ricordi incompatibili con Capodanno: forse da un altro viaggio in Messico?** Rick dice che il viaggio raccontato è quello di Capodanno 2024-25, ma nel diario ci sono cose che a fine dicembre-inizio gennaio non tornano. Non toccate, da chiedere: lo **squalo balena a Holbox** del Giorno 11 (md:121-124, chiusura md:216, apertura md:12, titolo, guida ed esperienza «Nuotare con lo squalo balena»), che c'è solo da metà maggio a metà settembre; il **sargasso** «in estate» (md:42) è solo un consiglio, non un ricordo. Da verificare anche la **bioluminescenza a Punta Mosquito** (Giorno 10, md:117), che di solito si vede tra la primavera e l'autunno. Domanda: lo squalo balena (e la bioluminescenza) li hai visti in un altro viaggio in Messico, d'estate? Se sì, li spostiamo in island-hopping o li segniamo come ricordi di un altro viaggio.
-- **transilvania-express (tra amici):** il testo parla ancora di «assicurazione inclusa nel pacchetto» (md:21), «meeting di benvenuto» (md:40), «cena di benvenuto (inclusa)» (md:42), biglietti di Salina Turda «inclusi nel pacchetto» (md:70) e «cena di arrivederci (non inclusa)» (md:85), anche in en/es. Domanda: tra amici avevate comprato un pacchetto da un'agenzia locale, o queste parti vanno tolte?
 - Nessun altro passaggio incompatibile trovato nei testi «Quando andare» riscritti.
 
 ## Lotto 01 (viaggi 32-64): casi aperti per Rick
@@ -71,43 +88,27 @@ Fatto in questo giro: intestazione Indonesia precisata (agosto 2024 per il tratt
 
 | viaggio | mese e anno (cosa si sa) | gruppo/coppia/solo | domanda precisa | indizi trovati |
 |---|---|---|---|---|
-| costiera-e-isole | nessuna | ? | In che mese e anno? Quali isole hai fatto davvero (Capri, Ischia, Procida)? Con chi? | IPOTESI: nessun indizio stagionale reale. |
-| eolie-in-vela | nessuna | ? (amici + skipper) | Mese e anno della settimana in barca? Eravate un gruppo di amici sulla stessa barca o una cabina su una barca condivisa? | IPOTESI: «da sabato a sabato» = formula charter estiva (giugno-settembre). |
-| sicilia-completa | nessuna | ? | Mese e anno dei 17 giorni? Con chi? | IPOTESI: nessuno (EXIF Selinunte 2013 è di Wikimedia). |
-| sardegna-due-anime | nessuna | ? | Mese e anno? Con chi? | IPOTESI: nessuno (EXIF Gorropu 2010 è di Wikimedia). |
-| isole-siciliane | nessuna | ? | Mese e anno? Quali isole hai fatto davvero? Con chi? | Titolo «in due settimane» vs 12 giorni (md:1). |
-| costa-azzurra | due anni vissuti ad Antibes, anni ignoti | ? | In che anni hai vissuto ad Antibes? Il giro raccontato qui in che stagione l'hai fatto? Con chi? | md:12 e md:110. IPOTESI: avendo vissuto lì, giro fatto fuori dall'alta stagione (ottobre-maggio), come dice il ricordo. |
-| parigi-5-giorni | nessuna | ? | Mese e anno? Con chi? | — |
-| normandia-bretagna | nessuna | ? | Mese e anno? Con chi? | IPOTESI: prima della chiusura dell'Arazzo di Bayeux per lavori (G3, md:44 «la mattina l'abbiamo dedicata all'Arazzo»). Titolo «due settimane» vs 12 giorni. |
-| castelli-loira | nessuna | ? | Mese e anno? Con chi? | — |
-| bordeaux-e-vigneti | settembre? anno ignoto | ? | È vero che sei arrivato a settembre, in vendemmia? Anno? Con chi? | IPOTESI: settembre, da francia.ts:2439 «Siamo arrivati in una proprietà a settembre» (testo nato col commit 3ab7b22, non una tua risposta). |
-| rotte-dei-vini-francia | nessuna | ? | Mese e anno? Con chi? | — |
-| provenza-camargue | nessuna | ? | Il video della lavanda (DJI_0566) è di questo viaggio? Mese e anno? Con chi? | IPOTESI: fine giugno-luglio, anno 2023 o prima (fotogramma DJI_0566 con lavanda in fiore, numerato prima dei video islandesi di luglio 2023; viaggi-dati/provenza-camargue.ts:112-113, docs/foto/SOSTITUZIONI.md:63). |
-| settimana-bianca-francia | nessuna | ? | Quale comprensorio e quale inverno? Con chi? | Durata «7 giorni, 6 notti, da sabato a sabato» non torna (sono 7 notti), md:5. |
-| tour-du-mont-blanc | nessuna | ? | Mese e anno? Dove hai dormito la notte del G2 (Croix du Bonhomme)? Con chi? | IPOTESI: luglio-settembre (unica finestra dei rifugi). |
-| indonesia-itinerario | 6 viaggi; Giava-Bali-Gili 16-25/8/2024 (ALTA) | ? | Sumatra nord, Komodo/Flores e Sulawesi (Toraja) in quali viaggi e anni? Con chi eri nell'agosto 2024? | docs/foto-mentawai.md:7 (GPS dei video DJI: Bromo, Bali, Lombok/Gili). Mentawai 2025 e Raja Ampat 2026 non sono in questo itinerario. |
-| bolivia-itinerario | nessuna | ? | Mese e anno? Con chi? L'ordine delle tappe è quello vero? | IPOTESI: stagione secca (maggio-ottobre), perché il testo descrive il Salar asciutto. Debole. |
-| peru-itinerario | 2018, 2021, 2024; Ande ad agosto 2018 e 2021 (ALTA) | ? | Con chi eri nei tre viaggi? Amazzonia e Cordillera Blanca in quale dei tre? | domande-ricordi-2026-12.md:83. «Con il senno di poi» riempito dalla tua chiusura (md:274). |
+| costiera-e-isole | più viaggi d'estate (Rick, 29/12/2026) | amici, famiglia o coppia | Quali isole hai fatto davvero (Capri, Ischia, Procida)? | md:195 |
+| isole-siciliane | più viaggi d'estate (Rick, 29/12/2026) | amici, famiglia o coppia | Quali isole hai fatto davvero? | Titolo «in due settimane» vs 12 giorni (md:1). |
+| costa-azzurra | più viaggi; due anni vissuti ad Antibes | amici o coppia | In che anni hai vissuto ad Antibes? | md:12 e md:110. |
+| bordeaux-e-vigneti | più viaggi (Rick, 29/12/2026) | amici o coppia | È vero che una volta sei arrivato a settembre, in vendemmia? | francia.ts:2439. |
+| provenza-camargue | più viaggi (Rick, 29/12/2026) | amici o coppia | Il video della lavanda (DJI_0566) è di uno di questi viaggi? | viaggi-dati/provenza-camargue.ts:112-113. |
+| settimana-bianca-francia | più viaggi (Rick, 29/12/2026) | amici o coppia | Quale comprensorio? | Durata «7 giorni, 6 notti, da sabato a sabato» non torna, md:5. |
+| tour-du-mont-blanc | più viaggi (Rick, 29/12/2026) | amici o coppia | Dove hai dormito la notte del G2 (Croix du Bonhomme)? | Rifugio chiuso da agosto 2026. |
+| indonesia-itinerario | sei viaggi, dal 2017 al 2024 (ALTA); Giava-Bali-Gili 16-25/8/2024 | ? | Sumatra nord, Komodo/Flores e Sulawesi (Toraja) in quali viaggi e anni? Con chi eri nell'agosto 2024? | docs/foto-mentawai.md:7. |
+| bolivia-itinerario | nessuna | gruppo (amici, Rick 29/12/2026) | Mese e anno? L'ordine delle tappe è quello vero? | IPOTESI: stagione secca (maggio-ottobre), Salar asciutto. Debole. |
+| peru-itinerario | 2018, 2021, 2024; Ande ad agosto 2018 e 2021 (ALTA) | misto (Rick, 29/12/2026) | In quale viaggio eri da solo, in quale con l'ex collega, in quale con i tre amici? Amazzonia e Cordillera Blanca in quale dei tre? | domande-ricordi-2026-12.md:83. |
+| svizzera-alpi-van | negli anni, di solito tardo autunno-inverno (Rick, 29/12/2026) | ? | Il giro in van passa dal Grimsel e dal Furka, chiusi d'inverno: in che stagione l'hai fatto? | IPOTESI: estate. |
+| capitali-nordiche | nessuna | ? | Copenaghen-Stoccolma-Oslo è un viaggio a sé? Rick dice due giorni a Stoccolma, ma con le capitali baltiche: l'itinerario ne dà tre (G4-G6). Oslo era dopo una settimana di trekking? | Vedi Contraddizioni. |
+| andalusia-itinerario | maggio 2021 (ALTA) | ? | Con chi eri? | — |
 | centro-america-itinerario | nessuna | ? | Mese e anno? Il volo Belize-Panama in che giorno? Con chi? | IPOTESI: stagione secca dicembre-aprile (Acatenango e San Blas). Nessun indizio reale. |
-| svizzera-alpi-van | nessuna | ? | Mese e anno del giro in van? Con chi? | IPOTESI: estate (passi Grimsel e Furka aperti nel percorso). |
-| cracovia-weekend | «anni fa» (Auschwitz) | ? | Anno e mese? Con chi? | md:113 «Confermato dall'autore, dicembre 2026». |
-| praga-weekend | nessuna | ? | Mese e anno? Con chi? | — |
-| vienna-weekend | nessuna | ? | Mese e anno? Con chi? | — |
-| budapest-weekend | nessuna | ? | Mese e anno? Con chi? | — |
-| berlino-weekend | nessuna | ? | Mese e anno? Con chi? | — |
-| amsterdam-weekend | nessuna | ? | Mese e anno? Con chi? | — |
-| lisbona-weekend | nessuna | ? | Mese e anno? Con chi? | — |
-| capitali-nordiche | nessuna | ? | Hai fatto davvero 3 giorni pieni a Stoccolma e a Oslo, o erano tappe di passaggio (vedi Contraddizioni)? Mese e anno? Con chi? | IPOTESI: estate (Oslo dopo «una settimana di trekking», norvegia.ts:64). |
-| capitali-baltiche | nessuna | ? | Mese e anno? Con chi? | — |
-| canarie-itinerario | nessuna | ? | Mese e anno? Con chi? | — |
-| baleari-itinerario | nessuna | ? | Mese e anno? Con chi? | — |
-| andalusia-itinerario | nessuna | ? | Mese e anno? Con chi? | IPOTESI: tra novembre e maggio («Sierra Nevada innevata», md:71). |
 
 «Con il senno di poi»: nei testi c'è solo la frase del Perù. Per gli altri 32 viaggi la domanda è la stessa: «Col senno di poi, cosa faresti diversamente in questo viaggio?». Le più utili da chiedere per prime: Sicilia (17 giorni: troppe tappe?), Indonesia (35 giorni), Centro America (Panama in volo a parte), Capitali nordiche (3 giorni per capitale), Tour du Mont Blanc (rifugi).
 
 ### Contraddizioni
 
-- **capitali-nordiche**. Versione 1: l'itinerario dà 3 giorni pieni a Stoccolma (G4-G6) e a Oslo (G7-G9), src/content/viaggi/60-capitali-nordiche.md. Versione 2: src/content/paesi/svezia.ts:63 dice «Stoccolma per me è stata solo una tappa logistica… giusto il tempo di dormire tra un volo e l'altro» e src/content/paesi/norvegia.ts:64 dice che Oslo è stata una «tappa breve… dopo una settimana di trekking». Domanda aperta in docs/domande-ricordi-2026-12.md:559.
+- **capitali-nordiche**. Versione 1: l'itinerario dà 3 giorni pieni a Stoccolma (G4-G6) e a Oslo (G7-G9), src/content/viaggi/60-capitali-nordiche.md. Versione 2 (Rick, 29/12/2026): a Stoccolma due giorni, d'estate, con il giro delle capitali baltiche (src/content/destinazioni/svezia.ts:63 ora lo dice, al posto di «solo una tappa logistica»). Oslo: norvegia.ts:64 «tappa breve… dopo una settimana di trekking». Resta da capire se le tre capitali nordiche sono un viaggio a sé.
+- **svizzera-alpi-van**. Rick: le città e la Svizzera le ha fatte per lo più tra tardo autunno e inverno; il giro in van passa dal Grimsel e dal Furka, aperti solo d'estate. Intestazione vuota, testo non toccato.
 - **costa-azzurra**. Versione 1: «Quando andare» (39-costa-azzurra.md:15) e mesiConsigliati [5,6,9,10] (viaggi-dati/costa-azzurra.ts:12) dicono maggio-giugno e metà settembre-ottobre. Versione 2: il tuo ricordo in apertura (md:12) e in chiusura (md:110) dice che il periodo migliore va da ottobre a maggio e che da giugno a settembre è «un posto difficile». Non ho scelto: quale vuoi in «Quando andare»?
 - **provenza-camargue**. Versione 1: 45-provenza-camargue.md:119 chiede ancora «se la lavanda era in fiore». Versione 2: la foto del G6 è un fotogramma del tuo video DJI_0566 con la lavanda in fiore (viaggi-dati/provenza-camargue.ts:112-113; docs/foto/SOSTITUZIONI.md:63).
 - **peru-itinerario**. Versione 1: le Ande le hai fatte nel 2018 e nel 2021, ad agosto (domande-ricordi-2026-12.md:83; 50-peru-itinerario.md:4). Versione 2 (IPOTESI): i video DJI delle Uros, di Arequipa e dell'Urubamba (DJI_0844-0880) sono numerati tra lo Sri Lanka (novembre 2023) e il Bromo (agosto 2024), quindi sembrano girati nel 2024 (docs/foto-mentawai.md:7; docs/foto/SOSTITUZIONI.md).
@@ -130,12 +131,6 @@ Fonte: docs/viaggi-inventario.md (sezione «Lotto 3»), md it/en/es, overlay via
 
 | viaggio | mese e anno (cosa si sa) | gruppo/coppia/solo | domanda precisa | indizi trovati |
 |---|---|---|---|---|
-| 65 spagna-nord-itinerario | nessuna data | ? («con amici» solo dal blocco 29d381e) | In che mese e anno hai fatto la costa nord (San Sebastián-Santiago), e con chi: in gruppo, in coppia? | Nessuna data scritta; il vecchio «giugno-settembre» era un consiglio. IPOTESI: estate (giugno-settembre), solo perché l'itinerario è costruito su quella finestra; nessun indizio sull'anno. |
-| 66 messico-dia-de-los-muertos | nessuna data | ? (blocco 29d381e) | Di che anno era il Día de los Muertos a Oaxaca? Eri in gruppo o in coppia? | Titolo e giorni 8-10 sulle notti 31/10-2/11. IPOTESI: fine ottobre-inizio novembre, anno ignoto. Le date 2026 di Mega Procesión e Gran Desfile (md 66:165,220) sono di ricerca, non del viaggio. |
-| 67 messico-cdmx-baja-california | nessuna data | ? (blocco 29d381e) | In che mese e anno sei stato in Baja? Hai visto davvero balene grigie e squalo balena? | Il giorno a La Paz dice «la mattina l'abbiamo dedicata allo squalo balena» (md 67:82). IPOTESI: gennaio-aprile, solo se le uscite con i cetacei sono vere. |
-| 68 brasile-itinerario | nessuna data | ? (blocco 29d381e) | Mese e anno del Brasile? Hai fatto anche Pantanal o Amazzonia? | Il testo è costruito su luglio-agosto per le lagune dei Lençóis (md 68:14). IPOTESI: luglio-agosto, anno ignoto. |
-| 69 croazia-itinerario | nessuna data | ? (blocco 29d381e; destinazioni/croazia.ts:17 «con gli amici») | Mese e anno della Croazia, e con chi? | IPOTESI: fine maggio-giugno o settembre (finestra dell'itinerario, md 69:14), nessun indizio reale. |
-| 70 montenegro-itinerario | nessuna data | ? (blocco 29d381e) | Mese e anno del Montenegro? | Risposta su Tara/Morača senza data (DR12:622). IPOTESI: tarda primavera o estate (rafting sul Tara, mare). |
 | 71 egitto-mare-luxor-cairo | nessuna data | ? (blocco 29d381e) | È un viaggio a parte o la versione corta del 72? Quando? | DR12:153 senza risposta. Nessun indizio di stagione nei giorni. |
 | 72 egitto-completo | nessuna data | ? (blocco 29d381e; destinazioni/egitto.ts:50 «con amici… tre settimane») | Mese e anno delle tre settimane in Egitto? La dahabiya fino a Luxor era di 3 notti o di 4-5? | Dahabiya confermata (DR12:157). IPOTESI: ottobre-aprile, per la mongolfiera e il deserto di Siwa, ma nessun indizio diretto. |
 | 73 turchia-itinerario | nessuna data | ? (blocco 29d381e) | Mese e anno della Turchia? | Nessun indizio. |
@@ -143,12 +138,12 @@ Fonte: docs/viaggi-inventario.md (sezione «Lotto 3»), md it/en/es, overlay via
 | 75 california-road-trip | nessuna data | ? (blocco 29d381e) | Mese e anno della California? La Tioga Road era aperta? | md 75:66 «siamo atterrati». Nessun indizio di stagione. |
 | 76 india-rajasthan-10-giorni | fine febbraio 2026 (luoghi del viaggio 77) | ? | Nessuna sulla data. Vedi 77 per la compagnia. | Messo nell'intestazione «fine febbraio 2026, dentro il viaggio di 19 giorni». |
 | 77 india-rajasthan-varanasi | fine febbraio 2026 (ALTA) | ? («in compagnia», «noi») | Con chi eri in India: in coppia o in gruppo? | it/es «in compagnia»; l'inglese diceva «with friends» (corretto in «travelling with others» in md e overlay). |
-| 78 india-sud-taj-mahal | nessuna data | ? | Quando hai fatto il Sud dell'India (mese e anno) e con chi? Delhi-Agra era nello stesso viaggio del 77? | Overlay india-sud-taj-mahal.ts:9 «confermato 6/11 e dicembre 2026», nessuna data. Nessun ricordo in prima persona nel testo. |
-| 79 maldive-guida | più viaggi; data ignota | ? (blocco 29d381e; «abbiamo dovuto restare» in destinazioni/maldive.ts:529) | Quando è stata l'ultima volta alle Maldive, quella dei voli cancellati per la guerra in Medio Oriente? Eri a Dhigurah (itinerario) o a Ukulhas (ricordo)? | IPOTESI: metà giugno 2025 (guerra Israele-Iran, spazi aerei del Golfo chiusi) oppure ottobre 2023. |
-| 80 canada-itinerario | nessuna data | ? (blocco 29d381e; Churchill «me l'hanno raccontata amici», md 80:232) | Mese e anno del Canada; il pick-up l'hai riconsegnato a Montréal o a Toronto (intestazione md 80:6 dice Montréal)? | DA-CONFERMARE.md, sezione Canada, punti ancora aperti. IPOTESI: giugno-settembre, perché c'è il battello del Niagara (che non naviga d'inverno, md 80:41). |
+| 78 india-sud-taj-mahal | febbraio 2026 (Rick, 29/12/2026) | ? | Con chi eri? Delhi-Agra era nello stesso viaggio del 77? | Nessun ricordo in prima persona nel testo. |
+| 79 maldive-guida | più volte; l'ultima a marzo 2026 (Rick, 29/12/2026) | ? («abbiamo dovuto restare») | Nell'ultimo viaggio eri a Dhigurah (itinerario) o a Ukulhas (ricordo)? Con chi? | destinazioni/maldive.ts:529. |
+| 80 canada-itinerario | novembre 2024 (Rick, 29/12/2026) | ? | Il pick-up l'hai riconsegnato a Montréal o a Toronto (intestazione md 80:6 dice Montréal)? Il battello del Niagara a novembre era ancora aperto? | DA-CONFERMARE.md, sezione Canada. |
 | 81 giava-bali-gili | agosto (MEDIA; messo nell'intestazione senza anno) | ? (blocco 4082758) | Confermi agosto 2024 per Giava-Bali-Gili? Con chi eri? | 61 video DJI del 16-25/8/2024 con GPS su Bromo, Bali e Lombok/Gili (docs/foto-mentawai.md:7). Il viaggio 48 (altro lotto) scrive già «ad agosto 2024». |
 | 82 sumatra-mentawai | agosto 2025 (ALTA) | ? (md 82:12 «ci sono andato», «abbiamo vissuto») | Eri da solo, in coppia o in gruppo alle Mentawai? Bukittinggi, Harau e Maninjau erano in questo viaggio? | DR12:111 senza risposta su Bukittinggi. |
-| 83 peru-due-settimane | agosto 2018 e agosto 2021 (ALTA) | ? (blocco 4082758) | Con chi hai fatto il giro andino? | cosaCambierei già compilato (md 83:153). |
+| 83 peru-due-settimane | agosto 2018 e agosto 2021 (ALTA) | misto (Rick, 29/12/2026: due viaggi da volontario, uno da solo e uno con un'ex collega; uno con tre amici) | Il giro andino del 2018 e del 2021: in quali di questi viaggi? | cosaCambierei già compilato (md 83:153). |
 | 84 bali-nusa-komodo | nessuna data | ? (prima persona singolare: «ho dormito», «io ho fatto il liveaboard») | Quando hai fatto Nusa e Komodo, e da solo o con qualcuno? | IPOTESI: Bali ad agosto 2024 (frame DJI_0904, cartella 103MEDIA); niente girato di Nusa e Komodo. |
 | 85 bali-sulawesi-raja-ampat | Raja Ampat agosto 2026 (ALTA); Bali e Sulawesi ignote | ? («abbiamo dormito», «si è preso cura di noi») | Con chi eri a Raja Ampat? Sulawesi in che anno? | IPOTESI: Bali agosto 2024 (frame DJI_0906/0910). |
 | 86 indonesia-isola-per-isola | più viaggi; Raja Ampat agosto 2026 | ? | Nessuna nuova oltre a 81, 82, 85. | Guida modulare per zone. |
@@ -184,7 +179,10 @@ Fonte: docs/viaggi-inventario.md (sezione «Lotto 3»), md it/en/es, overlay via
 
 ### Ricordi incompatibili con il periodo
 
-- Nessun ricordo di Rick incompatibile con un periodo noto. Unico viaggio dichiaratamente fuori stagione: Raja Ampat ad agosto (85, 86). «Quando andare» lo dice già («D'estate funziona lo stesso, accettando il vento», md 85:21), e i ricordi (85:18, 85:149) sono coerenti con agosto (vento, niente pioggia). Lasciati così.
+- **80 Canada (novembre 2024):** il ricordo del battello del Niagara (md 80:14, 80:72, chiusura) cade a fine stagione: il battello naviga «fino all'autunno inoltrato» e d'inverno no (md 80:41). Le crociere delle balene a Tadoussac finiscono il 1° novembre (md 80:204), ma Tadoussac non ha ricordi in prima persona. Testo non toccato: da chiedere.
+- **67 Baja (dicembre 2025):** balene grigie viste a dicembre: la stagione ufficiale apre a metà dicembre e il testo dice «poche grigie» a dicembre (md 67:23). Compatibile se a fine mese; non toccato.
+- **Indonesia:** «più viaggi dal 2017 al 2024» vale per il viaggio 48; Mentawai (agosto 2025, 82) e Raja Ampat (agosto 2026, 85-86) sono viaggi successivi, già datati a parte.
+- Unico viaggio dichiaratamente fuori stagione: Raja Ampat ad agosto (85, 86). «Quando andare» lo dice già («D'estate funziona lo stesso, accettando il vento», md 85:21), e i ricordi (85:18, 85:149) sono coerenti con agosto (vento, niente pioggia). Lasciati così.
 - 97 Scozia a luglio: md 97:16 «giacca impermeabile… anche ad agosto» è un consiglio, non un ricordo, ed è coerente.
 
 ### Modifiche fatte (per il controllo)

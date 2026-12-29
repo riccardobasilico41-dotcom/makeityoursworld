@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (itinerary and practical information verified through research in October 2026)
 **Periodo del viaggio:**
 **Durata:** 14 days, 13 nights
-**Compagni di viaggio:** with friends, independently, rental car from Zagreb to Split, then catamarans between the islands as far as Dubrovnik
+**Compagni di viaggio:** several trips between 2014 and 2019, with family and with friends, independently, rental car from Zagreb to Split, then catamarans between the islands as far as Dubrovnik
 **Categoria:** Europa · Croazia · Dalmazia · isole · mare · laghi · città storiche
 
 ---

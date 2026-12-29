@@ -380,7 +380,7 @@ export const guidaMessicoBeachLife: Guida = {
       titolo: 'Holbox',
       paginaSito: '/destinazioni/messico/holbox',
       racconto:
-        'We left before dawn to get to Chiquilá and catch the ferry in time for the 3 Islas tour, among flamingos and mangroves: nice, a bit repetitive if you have already seen similar things. Lunch and afternoon at Punta Mosquito and in the evening the bioluminescence, with the mosquitoes on the attack. The next day eight hours on a boat to swim with the whale shark: we saw a couple. It costs quite a lot, and it is the activity I would recommend to anyone, in its season.',
+        'We left before dawn to get to Chiquilá and catch the ferry in time for the 3 Islas tour, among flamingos and mangroves: nice, a bit repetitive if you have already seen similar things. Lunch and afternoon at Punta Mosquito. The bioluminescence, with the mosquitoes on the attack, and the eight hours on a boat to swim with the whale shark (we saw a couple) I did on another trip to Mexico, in summer: at New Year it is not the season. It costs quite a lot, and it is the activity I would recommend to anyone, in its season.',
       tratte: [
         { da: 'Tulum', a: 'Chiquilá', km: 185, minuti: 161 },
         { da: 'Chiquilá', a: 'Holbox', km: 11, minuti: 25, mezzo: 'ferry', nelMioViaggio: '20-30 minutes crossing' },

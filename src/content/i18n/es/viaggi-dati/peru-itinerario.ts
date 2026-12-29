@@ -34,7 +34,7 @@ export const peruItinerarioMeta: TripMeta = {
   viaggioInBreve: {
     percheHoScelto: undefined,
     conChiSonoPartito:
-      "por nuestra cuenta, con vuelos internos, autobuses turísticos y nocturnos, tren a Machu Picchu, tours organizados en el Titicaca y en el Colca, guías obligatorios en la Amazonia y agencias de trekking en Huaraz",
+      "tres viajes: dos como voluntario, uno viajando solo y otro con una excompañera de trabajo y amiga de mis años en Londres, y uno con tres amigos; por nuestra cuenta, con vuelos internos, autobuses turísticos y nocturnos, tren a Machu Picchu, tours organizados en el Titicaca y en el Colca, guías obligatorios en la Amazonia y agencias de trekking en Huaraz",
     cosaCercavo: undefined,
     treEsperienzePiuBelle:
       "Machu Picchu en el primer turno antes de los grupos, la noche en familia en Amantaní, en el Titicaca, el paso de Punta Unión en el trek de Santa Cruz, en la Cordillera Blanca",

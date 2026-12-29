@@ -26,7 +26,7 @@ export const guidaSpagnaNordItinerario: Guida = {
   autore: 'Rick',
   verificatoAl: 'dicembre 2026',
   intro: [
-    "Una Spagna verde, fresca e piovosa: i Paesi Baschi, la Cantabria, le Asturie e la Galizia, dove finiscono i Cammini di Santiago. Il viaggio l'abbiamo fatto in auto, con amici, da Bilbao a Santiago, circa 750 km di costa, seguendo più o meno il Camino del Norte, la variante costiera del Cammino.",
+    "Una Spagna verde, fresca e piovosa: i Paesi Baschi, la Cantabria, le Asturie e la Galizia, dove finiscono i Cammini di Santiago. Il viaggio l'abbiamo fatto in auto, con amici, a fine settembre 2022, da Bilbao a Santiago, circa 750 km di costa, seguendo più o meno il Camino del Norte, la variante costiera del Cammino.",
     "Il filo è la costa e il cibo: i pintxos di San Sebastián e Bilbao, la sidra delle Asturie, il pulpo á feira in Galizia. Qui ci sono le tratte con chilometri e tempi, gli indirizzi, gli orari e i biglietti dei posti, le regole per l'auto e i numeri da tenere in tasca.",
     "Le informazioni sono state ricontrollate a dicembre 2026. Si atterra a Bilbao e si riparte da Santiago: il noleggio di sola andata va preventivato con il supplemento.",
   ],

@@ -1,7 +1,7 @@
 # The Maldives: a complete guide to local islands, resorts, mantas and whale sharks
 
 **Stato bozza:** 🟡 work in progress (seasons, rules, transport and marine sites verified in October 2026)
-**Periodo del viaggio:**
+**Periodo del viaggio:** several times; the last in March 2026
 **Durata:** modular, from one week to two; ready-made 10-day example split between a local island and a resort
 **Compagni di viaggio:** with friends, independently, using speedboats, public ferries, seaplanes or domestic flights and local dive centers
 **Categoria:** Asia · Maldive · Oceano Indiano · mare · snorkeling · immersioni · isole locali · resort · liveaboard
@@ -10,6 +10,8 @@
 
 ## Apertura personale
 The Maldives aren't just the overwater bungalows from the photos. Since 2009 Maldivians have been allowed to open guesthouses on inhabited islands, and today you can sleep in a fishing village, eat tuna curry with families and go out on a boat with fishermen at a fraction of the price of a resort, and then close the trip with a few nights in a resort. That's how this trip and this guide are built.
+
+I've been several times. The last time, in March 2026, we stayed a week longer than planned, because the war in the Middle East got our flights cancelled.
 
 The reason to come is still the sea: 26 atolls, about 1,200 islands, coral reefs that drop into the blue and channels where the ocean flows in and out with the tide, carrying plankton and big animals. Mantas, whale sharks, hammerhead sharks, tiger sharks, turtles on almost every dive. The guide explains when to go month by month, which atoll to pick and why, how to behave on the local islands, how to organize excursions and transfers, where to see the biggest fish and when, how to stay safe in the water and how a dive cruise, the liveaboard, works. At the end there is a ten-day itinerary, to adapt.
 

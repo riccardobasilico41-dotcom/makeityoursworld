@@ -3,6 +3,7 @@ import type { TripMeta } from '@/lib/types'
 export const messicoDiaDeLosMuertosMeta: TripMeta = {
   tripSlug: 'messico-dia-de-los-muertos',
   paeseSlug: 'messico',
+  compagnia: 'gruppo',
   ritmo:
     "Tranquilo los primeros días en Ciudad de México y Puebla, intenso en las tres noches de la fiesta en Oaxaca (31 de octubre, 1 y 2 de noviembre), cuando se duerme poco y se vuelve tarde; de nuevo lento los últimos días junto al mar en Puerto Escondido.",
   trasporti:
@@ -29,7 +30,7 @@ export const messicoDiaDeLosMuertosMeta: TripMeta = {
   ],
   budgetTotale: undefined,
   viaggioInBreve: {
-    conChiSonoPartito: 'por nuestra cuenta, con autobuses ADO, tours nocturnos a los cementerios y un vuelo interno de regreso',
+    conChiSonoPartito: 'con amigos, por nuestra cuenta, con autobuses ADO, tours nocturnos a los cementerios y un vuelo interno de regreso',
     treEsperienzePiuBelle:
       "La noche del 31 de octubre en los cementerios de Xoxocotlán, la muerteada de San Agustín Etla, el amanecer sobre Cholula con el Popocatépetl",
   },

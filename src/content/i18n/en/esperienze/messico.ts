@@ -17,7 +17,7 @@ export const esperienzeMessico: Esperienza[] = [
     cosaPortare: 'swimsuit, biodegradable sunscreen (mandatory in many protected marine areas), your own mask if you prefer not to use the rental one',
     perChiEAdatta: 'anyone who can stay in the water with mask and snorkel; no diving experience required',
     miaEsperienza:
-      "It's the must-do of the vacation. It costs quite a bit, but it's worth every peso: if I had to recommend a single activity from the whole itinerary it would be this one, and it's also the best way to end the trip. We saw a couple of them. I've been to Mexico several times, in summer and in winter: the whale shark has to be sought in its season, from mid-May to mid-September.",
+      "It's the must-do of the vacation. It costs quite a bit, but it's worth every peso: if I had to recommend a single activity from the whole itinerary it would be this one, and it's also the best way to end the trip. I did it on another trip to Mexico, in summer, and we saw a couple of them. I've been to Mexico several times, in summer and in winter: the whale shark has to be sought in its season, from mid-May to mid-September.",
     giudizio: 'imperdibile',
     alternative: [],
     tripSlugs: ['messico-beach-life', 'messico-island-hopping'],

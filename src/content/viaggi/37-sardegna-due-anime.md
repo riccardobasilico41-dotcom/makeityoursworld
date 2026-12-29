@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare)
 **Periodo del viaggio:**
 **Durata:** 14 giorni e 13 notti in auto, attraversando l'isola in diagonale
-**Compagni di viaggio:** con amici, in autonomia, con auto a noleggio
+**Compagni di viaggio:** più viaggi negli anni, d'estate, con amici, famiglia o in coppia; in autonomia, con auto a noleggio
 **Categoria:** Europa · Italia · Sardegna · mare · archeologia · trekking
 
 ---

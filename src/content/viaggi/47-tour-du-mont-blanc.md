@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in lavorazione (itinerario e informazioni pratiche verificate; i passaggi in prima persona sono scritti come bozza da rileggere e personalizzare)
 **Periodo del viaggio:**
 **Durata:** 9 giorni, 8 notti a tappe
-**Compagni di viaggio:** con amici, in autonomia, con pernottamento in rifugio ogni notte
+**Compagni di viaggio:** più viaggi negli anni, con amici o in coppia; in autonomia, con pernottamento in rifugio ogni notte
 **Categoria:** Europa · Francia · montagna · trekking
 
 ---

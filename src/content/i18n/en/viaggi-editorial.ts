@@ -115,7 +115,7 @@ export const editorialViaggi: Record<string, EditorialMeta> = {
       "A Mexico trip of 13 days across the Yucatán and Riviera Maya: Maya ruins, cenotes, Bacalar lagoon and the Holbox whale shark. Stops, stays and 10 mistakes.",
     socialTitle: "The Holbox whale shark and 10 mistakes not to repeat: Mexico in two weeks",
     editorialHook:
-      "Eight hours on a boat to swim next to the Holbox whale shark: it costs a lot, but it's the highlight of the trip.",
+      "Eight hours on a boat to swim next to the Holbox whale shark: it costs a lot, but it's the highlight of my trips to Mexico.",
     editorialHookType: 'worth-it',
   },
   'lapponia-svedese-abisko': {

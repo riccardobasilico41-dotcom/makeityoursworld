@@ -1,7 +1,7 @@
 # Este de Canadá en coche en 16 días: Toronto, Niágara, Ottawa, Montréal, Quebec y Tadoussac
 
 **Stato bozza:** 🟡 en curso
-**Periodo del viaggio:**
+**Periodo del viaggio:** noviembre de 2024
 **Durata:** 16 días, 15 noches, más una extensión opcional de 3-5 días a Churchill (Manitoba) para ver los osos polares
 **Compagni di viaggio:** con amigos, por nuestra cuenta, con una pick-up de alquiler recogida en Toronto y devuelta en Montréal, unos 1.900-2.000 km de conducción
 **Categoria:** Nord America · Canada · Ontario · Québec · road trip · cascate del Niagara · città · balene · orsi polari

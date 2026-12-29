@@ -3,7 +3,7 @@
 **Stato bozza:** 🟡 in progress (trip taken by Rick; itinerary and practical information verified)
 **Periodo del viaggio:**
 **Durata:** 8 days, 7 nights
-**Compagni di viaggio:** with friends, independently, ferry between the islands, rental car on each
+**Compagni di viaggio:** several trips over the years, with friends, independently, ferry between the islands, rental car on each
 **Categoria:** Europa · Spagna · Baleari · isole · mare
 
 ---
