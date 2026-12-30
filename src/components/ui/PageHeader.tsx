@@ -1,5 +1,5 @@
 import Link from '@/components/ui/Link'
-import { isValidElement, type ReactNode } from 'react'
+import { isValidElement, ViewTransition, type ReactNode } from 'react'
 import { HeaderMedia, type Media } from './HeaderMedia'
 import { richNodes } from './Rich'
 import { linguaCorrente } from '@/lib/i18n/server'
@@ -59,6 +59,7 @@ export async function PageHeader({
   compatto,
   timbro,
   inAlto,
+  transizione,
 }: {
   crumbs?: Crumb[]
   eyebrow?: ReactNode
@@ -87,19 +88,24 @@ export async function PageHeader({
    * (articoli «Consigli», dove la foto è alta e il titolo restava a metà con un vuoto sopra).
    */
   inAlto?: boolean
+  /**
+   * Nome della transizione condivisa con la foto di una scheda (`foto-viaggio-<slug>`): navigando
+   * dall'elenco la foto della scheda si allarga in quella dell'apertura. Nomi unici nella pagina.
+   */
+  transizione?: string
 }) {
   const lingua = await linguaCorrente()
   const briciole = crumbs && crumbs.length > 0 && (
     <nav aria-label={T[lingua].briciole} className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs text-stone">
       {crumbs.map((c, i) => (
-        <span key={`${c.label}-${i}`} className="inline-flex items-center gap-1.5">
+        <span key={`${c.label}-${i}`} className="inline-flex min-w-0 max-w-full items-center gap-1.5">
           {i > 0 && <span aria-hidden="true">/</span>}
           {c.href ? (
             <Link href={c.href} className="py-1 underline-offset-2 hover:underline hover:text-rosso">
               {c.label}
             </Link>
           ) : (
-            <span aria-current="page" className="inline-block max-w-[22ch] truncate align-bottom text-ink sm:max-w-[48ch]" title={c.label}>
+            <span aria-current="page" className="inline-block min-w-0 max-w-[22ch] truncate align-bottom text-ink sm:max-w-[48ch]" title={c.label}>
               {c.label}
             </span>
           )}
@@ -117,22 +123,22 @@ export async function PageHeader({
           {badge}
         </div>
       )}
-      <h1 className={`font-display text-balance text-ink ${scalaTitolo(testoDi(title).length)}`}>
+      <h1 className={`entra-guida font-display text-balance text-ink ${scalaTitolo(testoDi(title).length)}`}>
         {title}
         {titleNote && (
           <span className="mt-3 block max-w-[46ch] font-sans text-lg font-normal leading-snug tracking-normal text-pretty text-stone sm:text-xl">{titleNote}</span>
         )}
       </h1>
-      {lead && <div className="mt-6 max-w-[52ch] text-lg leading-relaxed text-stone">{lead}</div>}
-      {riquadro && <div className="mt-8">{riquadro}</div>}
-      {meta && <div className="mt-8 border-t border-ink/15 pt-6">{meta}</div>}
-      {actions && <div className="mt-8 flex flex-wrap items-center gap-6">{actions}</div>}
+      {lead && <div className="entra-segue mt-6 max-w-[52ch] text-lg leading-relaxed text-stone">{lead}</div>}
+      {riquadro && <div className="entra-coda mt-8">{riquadro}</div>}
+      {meta && <div className="entra-coda mt-8 border-t border-ink/15 pt-6">{meta}</div>}
+      {actions && <div className="entra-coda mt-8 flex flex-wrap items-center gap-6">{actions}</div>}
     </div>
   )
 
   if (!media) {
     return (
-      <section className="border-b-2 border-ink">
+      <section className="entra-pagina border-b-2 border-ink">
         <div className="mx-auto w-full max-w-6xl px-6 pb-12 pt-10 sm:px-8 sm:pb-16 sm:pt-14">
           {briciole}
           <div className={briciole ? 'mt-8' : ''}>{corpo}</div>
@@ -141,20 +147,31 @@ export async function PageHeader({
     )
   }
 
+  const riquadroMedia = (
+    <div className="relative aspect-[16/10] w-full overflow-hidden bg-cream-dark sm:aspect-[16/9] lg:aspect-auto lg:flex-1">
+      <HeaderMedia media={media} />
+      {timbro}
+    </div>
+  )
+
   // Testo su fondo chiaro con la foto accanto: briciole in alto, testo in basso (o in alto con `inAlto`).
   // A sinistra il testo parte dal margine del Container (72rem + 2rem di respiro), non dal bordo della finestra.
   return (
-    <section className={`grid border-b-2 border-ink lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] ${compatto ? '' : 'lg:min-h-[min(46rem,calc(100dvh-4rem))]'}`}>
+    <section className={`entra-pagina grid grid-cols-1 border-b-2 border-ink lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] ${compatto ? '' : 'lg:min-h-[min(46rem,calc(100dvh-4rem))]'}`}>
       <div className={`flex flex-col px-6 pb-12 pt-8 sm:px-8 sm:pt-10 lg:pl-[max(2rem,calc((100vw-72rem)/2+2rem))] lg:pr-12 ${compatto ? 'lg:pb-10' : 'lg:pb-14'}`}>
         {briciole}
         <div className={`${inAlto ? '' : 'lg:mt-auto'} ${briciole ? (compatto || inAlto ? 'mt-6 lg:pt-6' : 'mt-8 lg:pt-12') : ''}`}>{corpo}</div>
       </div>
       {/* sotto lg la foto apre la pagina (prima arrivava dopo titolo, sintesi e «In breve», a schermate di distanza) */}
       <figure className="relative order-first m-0 flex flex-col border-b-2 border-ink lg:order-none lg:border-b-0">
-        <div className="relative aspect-[16/10] w-full overflow-hidden bg-cream-dark sm:aspect-[16/9] lg:aspect-auto lg:flex-1">
-          <HeaderMedia media={media} />
-          {timbro}
-        </div>
+        {transizione ? (
+          // la foto della scheda dell'elenco diventa questa (TripCard, stesso nome): solo con la foto ferma
+          <ViewTransition name={transizione} share="foto-viaggio" default="none">
+            {riquadroMedia}
+          </ViewTransition>
+        ) : (
+          riquadroMedia
+        )}
       </figure>
     </section>
   )
@@ -182,7 +199,7 @@ export function HeaderAction({ href, children, secondary }: { href: string; chil
   return secondary ? (
     <Link
       href={href}
-      className="text-[0.95rem] font-semibold text-ink underline decoration-rosso decoration-2 underline-offset-[6px] hover:text-rosso"
+      className="inline-flex min-h-11 items-center text-[0.95rem] font-semibold text-ink underline decoration-rosso decoration-2 underline-offset-[6px] hover:text-rosso"
     >
       {children}
     </Link>

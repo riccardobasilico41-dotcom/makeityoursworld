@@ -90,7 +90,7 @@ export default async function ViaggiIndexPage() {
           <>
             <p>{t.lead(viaggi.length)}</p>
             <p className="mt-3 text-base">
-              <Link href="/dove-vado" className="font-semibold underline decoration-rosso decoration-2 underline-offset-4">
+              <Link href="/dove-vado" className="inline-flex min-h-11 items-center font-semibold underline decoration-rosso decoration-2 underline-offset-4">
                 {t.quiz} →
               </Link>
             </p>

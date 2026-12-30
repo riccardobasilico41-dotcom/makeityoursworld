@@ -150,10 +150,10 @@ function Scelta({ href, nome, conta, titolo }: { href: string; nome: string; con
   return (
     <Link
       href={href}
-      className="group flex min-h-12 w-full items-center justify-between gap-3 border border-ink/20 bg-white/60 px-3.5 text-sm font-semibold text-ink transition-colors hover:border-ink hover:bg-ink hover:text-cream"
+      className="group flex min-h-12 w-full items-center justify-between gap-3 border border-ink/20 bg-white/60 px-3.5 py-2 text-sm font-semibold text-ink transition-colors hover:border-ink hover:bg-ink hover:text-cream"
     >
-      <span className="whitespace-nowrap">{nome}</span>
-      <span className="text-xs font-medium tabular-nums text-stone group-hover:text-cream/75" title={titolo}>
+      <span className="min-w-0 text-pretty">{nome}</span>
+      <span className="shrink-0 text-xs font-medium tabular-nums text-stone group-hover:text-cream/75" title={titolo}>
         {conta}
       </span>
     </Link>
@@ -218,10 +218,10 @@ export function ScopertaHome({ lingua }: { lingua: Lingua }) {
         <Container largo>
           <SectionHeading id="scoperta-titolo" title={t.titolo} description={t.descrizione} />
 
-          <div className="mt-10 grid gap-6 lg:grid-cols-[1fr_1.4fr_1fr] lg:gap-8">
+          <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-[1fr_1.4fr_1fr] lg:gap-8">
             <div className={GRUPPO}>
               <Intestazione n={1} testo={t.quanto} />
-              <ul className="mt-5 grid grid-cols-2 gap-2 lg:grid-cols-1">
+              <ul className="mt-5 grid grid-cols-1 gap-2 min-[400px]:grid-cols-2 lg:grid-cols-1">
                 {DURATE.map((d) => (
                   <li key={d} className="flex">
                     <Scelta href={`/viaggi?durata=${encodeURIComponent(d)}`} nome={t.durate[d]} conta={c.durate[d]} titolo={t.viaggi(c.durate[d])} />
@@ -232,7 +232,7 @@ export function ScopertaHome({ lingua }: { lingua: Lingua }) {
 
             <div className={GRUPPO}>
               <Intestazione n={2} testo={t.quando} />
-              <ul className="mt-5 grid grid-cols-4 gap-2 sm:grid-cols-6 lg:grid-cols-4 xl:grid-cols-6">
+              <ul className="mt-5 grid grid-cols-3 gap-2 min-[400px]:grid-cols-4 sm:grid-cols-6 lg:grid-cols-4 xl:grid-cols-6">
                 {MESI.map((m) => (
                   <li key={m} className="flex">
                     <Link
@@ -251,7 +251,7 @@ export function ScopertaHome({ lingua }: { lingua: Lingua }) {
 
             <div className={GRUPPO}>
               <Intestazione n={3} testo={t.interessi} />
-              <ul className="mt-5 grid grid-cols-2 gap-2 lg:grid-cols-1">
+              <ul className="mt-5 grid grid-cols-1 gap-2 min-[400px]:grid-cols-2 lg:grid-cols-1">
                 {STILI.map((s) => (
                   <li key={s} className="flex">
                     <Scelta href={`/viaggi?stile=${encodeURIComponent(s)}`} nome={t.stili[s]} conta={c.stili[s]} titolo={t.viaggi(c.stili[s])} />

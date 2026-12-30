@@ -417,7 +417,7 @@ function Risultati({
         ))}
       </ul>
 
-      <ol className="mt-8 grid gap-5 sm:grid-cols-2">
+      <ol className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
         {scelti.map(({ viaggio, motivi }, i) => (
           <li key={viaggio.slug} className="flex">
             <TripCard

@@ -2,7 +2,6 @@ import Link from '@/components/ui/Link'
 import Image from 'next/image'
 import { ArrowRight, CalendarDays, Clock } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
-import { Reveal } from '@/components/Reveal'
 import type { Lingua } from '@/lib/i18n/config'
 
 const T = {
@@ -54,7 +53,7 @@ export function FeaturedJourney({
       {/* velo: pieno in basso e a sinistra, dove sta il testo; la foto resta viva in alto a destra */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/75 to-ink/20 lg:bg-gradient-to-r lg:from-ink/90 lg:via-ink/45 lg:to-transparent" />
       <Container largo>
-        <Reveal>
+        <div>
           <div className="max-w-2xl py-14 sm:py-20">
             <p className="occhiello !text-sabbia">{t.inEvidenza}</p>
             <h2 id="evidenza-titolo" className="mt-3 font-display text-[clamp(2.25rem,1.4rem+3.4vw,4.5rem)] leading-[0.95] text-balance text-cream">
@@ -98,7 +97,7 @@ export function FeaturedJourney({
               <ArrowRight size={15} aria-hidden />
             </Link>
           </div>
-        </Reveal>
+        </div>
       </Container>
     </section>
   )

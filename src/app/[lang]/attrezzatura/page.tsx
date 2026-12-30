@@ -63,7 +63,7 @@ export default async function AttrezzaturaIndexPage() {
       />
       <section className="sezione">
         <Container>
-          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {listeValigia(lingua).map((lista) => {
               const voci = lista.sezioni.reduce((n, s) => n + s.voci.length, 0)
               return (

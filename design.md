@@ -289,11 +289,42 @@ fili di separazione.
 
 ### Movimento e focus
 
-- Durate: micro 120 ms, short 220 ms, long 420 ms; easing `--ease-out` `cubic-bezier(0.16, 1, 0.3, 1)`.
-  Si animano solo `transform` e `opacity`, mai proprietà di layout.
-- Foto: solo `scheda-foto` zooma al passaggio (500 ms), mai con «riduci movimento».
-- Comparsa allo scorrimento solo in CSS (`Reveal`, `RevealItem`, `.rivela`): contenuto visibile
-  anche senza JavaScript, fermo con «riduci movimento». Niente rimbalzi né elastici.
+Un gesto solo per pagina, all'arrivo; poi la pagina sta ferma e si legge.
+
+- **Token** (`:root` di `globals.css`): `--dur-micro` 120 ms (pressione, colori), `--dur-short`
+  220 ms (tendine, pannelli), `--dur-long` 420 ms (la testata che si nasconde), `--dur-entrata`
+  560 ms (il titolo che entra; nessuna entrata oltre i 600 ms). Curva unica `--ease-out`
+  `cubic-bezier(0.16, 1, 0.3, 1)`; mai `ease-in` sull'interfaccia. Si animano solo `transform`,
+  `translate` e `opacity`, mai proprietà di layout, mai `transition: all`.
+- **Entrata della pagina** (classi in `globals.css`, già messe in `PageHeader` e `CinematicHero`):
+
+  | elemento | ruolo | parte | dura | movimento |
+  |---|---|---|---|---|
+  | H1 (`entra-guida`) | guida | 0 ms | 560 ms | opacità + 14 px in su |
+  | introduzione (`entra-segue`) | segue | 70 ms | 480 ms | opacità + 8 px |
+  | riquadro, dati, azioni, ricerca della Home (`entra-coda`) | coda | 120 ms | 420 ms | opacità + 6 px |
+  | tutto ciò che segue l'apertura (`entra-pagina ~ *`) | contenuto | 160 ms | 320 ms | solo opacità |
+  | briciole, occhiello, foto o video | fermi | — | — | — |
+
+  Il gesto parte al caricamento, non allo scorrimento, ed è finito entro 600 ms: tutto è cliccabile
+  da subito. `animation-fill-mode: backwards`, così a fine corsa non resta nessuno stile. Nella Home,
+  alla prima visita, il gesto è l'apertura con le filigrane (`IntroFiligrane`, ~1 s): il titolo entra
+  sotto di lei e quando si scopre è già fermo.
+- **Niente comparse allo scorrimento.** `Reveal`, `.rivela` e `.entrata` sono stati tolti
+  (dicembre 2026): le sezioni non salgono più mentre si scorre e la linea della rotta nei giorni
+  (`RouteLine`) è disegnata subito, con tutte le tappe. Restano solo i movimenti che rispondono a un
+  gesto: passaggio sulle schede (ombra e 2 px, `--dur-micro`), foto della scheda che zooma (500 ms,
+  lenta di proposito: è un passaggio, non una risposta), tendine e menu (`--dur-short`), testata.
+  Il percorso della mappa del viaggio (`MappaAtlante`) si traccia ancora quando la mappa entra nello
+  schermo: è un disegno, non nasconde testo.
+- **Dall'elenco al viaggio**: la foto della scheda nell'archivio `/viaggi` diventa la foto
+  dell'apertura del viaggio (React `<ViewTransition name="foto-viaggio-<slug>" share="foto-viaggio">`
+  in `TripCard` con `transizione` e in `PageHeader` con `transizione`; nessuna opzione in
+  `next.config`: Next 16 lo supporta senza flag). 380 ms, `--ease-out`. Il resto della pagina cambia
+  subito, dal vivo (niente dissolvenza della pagina intera). Il nome va dato solo dove il viaggio
+  compare una volta nella pagina: due nomi uguali annullano la transizione.
+- **Riduci movimento**: nessuna entrata, nessuna transizione tra pagine, video fermi sul fotogramma,
+  marchio già scritto; le transizioni di colore restano.
 - Focus: uno solo, il filo rosso globale `:focus-visible` (2 px, staccato 2 px; crema sullo scuro).
 
 ## Do's and Don'ts

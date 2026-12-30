@@ -398,7 +398,7 @@ export default async function DestinazionePage({
           {esperienze.length > 0 && (
             <div>
               <SectionHeading title={t.esperienzeQui} />
-              <ul className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <ul className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {esperienze.map((e) => (
                   <li key={e.slug} className="flex">
                     <ExperienceCard esperienza={e} paeseSlug={paeseSlug} sizes={SIZES.griglia3} />

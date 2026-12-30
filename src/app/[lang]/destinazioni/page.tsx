@@ -4,7 +4,6 @@ import { Container } from '@/components/ui/Container'
 import { PaeseCard } from '@/components/PaeseCard'
 import { SIZES } from '@/lib/schede'
 import { PageHeader } from '@/components/ui/PageHeader'
-import { RevealGroup, RevealItem } from '@/components/Reveal'
 import { contaPaesi, getAllPaesi } from '@/lib/geo'
 import { raggruppaPerContinente } from '@/lib/utils'
 import { siteConfig } from '@/lib/site-config'
@@ -123,13 +122,13 @@ export default async function DestinazioniIndexPage() {
                 </span>
               </div>
 
-              <RevealGroup className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {items.map((paese) => (
-                  <RevealItem key={paese.slug} className="flex">
+                  <div key={paese.slug} className="flex">
                     <PaeseCard paese={paese} lingua={lingua} sizes={SIZES.griglia3} />
-                  </RevealItem>
+                  </div>
                 ))}
-              </RevealGroup>
+              </div>
             </div>
           ))}
         </div>

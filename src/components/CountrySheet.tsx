@@ -1,6 +1,5 @@
 import { ArrowUpRight } from 'lucide-react'
 import type { SchedaPaese } from '@/lib/types'
-import { Reveal } from './Reveal'
 import { Tendina } from '@/components/Tendina'
 import { richNodes } from '@/components/ui/Rich'
 import { linguaCorrente } from '@/lib/i18n/server'
@@ -75,7 +74,7 @@ export async function CountrySheet({ scheda }: { scheda: SchedaPaese }) {
         if (voci.length === 0) return null
 
         return (
-          <Reveal key={blocco.titolo}>
+          <div key={blocco.titolo}>
             <h3 className="occhiello">{blocco.titolo}</h3>
             <div className="mt-3 [&>details+details]:border-t-0">
               {voci.map((voce) => (
@@ -84,7 +83,7 @@ export async function CountrySheet({ scheda }: { scheda: SchedaPaese }) {
                 </Tendina>
               ))}
             </div>
-          </Reveal>
+          </div>
         )
       })}
 

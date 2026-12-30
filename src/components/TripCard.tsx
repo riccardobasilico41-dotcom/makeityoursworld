@@ -2,7 +2,7 @@
 
 import Link from '@/components/ui/Link'
 import Image from 'next/image'
-import type { ReactNode } from 'react'
+import { ViewTransition, type ReactNode } from 'react'
 import { CalendarDays, Clock, Compass, Landmark, MapPin, Mountain, Sun, TreePalm, Waves, type LucideProps } from 'lucide-react'
 import type { Viaggio } from '@/lib/viaggi'
 import { getContinente } from '@/lib/utils'
@@ -90,6 +90,7 @@ export function TripCard({
   subito = false,
   sizes = SIZES.griglia3,
   testo,
+  transizione = false,
 }: {
   viaggio: ViaggioScheda
   variante?: 'elenco' | 'confronto' | 'top'
@@ -98,6 +99,11 @@ export function TripCard({
   sizes?: string
   testo?: ReactNode
   indice?: number
+  /**
+   * La foto diventa quella dell'apertura del viaggio quando si apre la scheda (PageHeader, stesso
+   * nome `foto-viaggio-<slug>`). Solo dove il viaggio compare una volta (l'archivio /viaggi).
+   */
+  transizione?: boolean
 }) {
   const lingua = useLingua()
   const t = T[lingua]
@@ -118,6 +124,18 @@ export function TripCard({
   const haMeta = confronto ? righe.length > 0 : Boolean(viaggio.durataBreve || viaggio.periodoBreve)
   const filo = evidenza ? 'border-t-2 border-ink pt-4' : 'border-t border-ink/10 pt-3'
 
+  const foto = copertina && (
+    <Image
+      src={copertina.immagine}
+      alt={copertina.imageAlt}
+      fill
+      sizes={sizes}
+      loading={subito ? 'eager' : undefined}
+      fetchPriority={subito ? 'high' : undefined}
+      className="object-cover"
+    />
+  )
+
   return (
     <article
       className={`group relative flex h-full w-full flex-col overflow-hidden ${evidenza ? 'scheda scheda-link bg-white' : 'scheda-lista'}`}
@@ -129,15 +147,13 @@ export function TripCard({
       >
         {copertina ? (
           <>
-            <Image
-              src={copertina.immagine}
-              alt={copertina.imageAlt}
-              fill
-              sizes={sizes}
-              loading={subito ? 'eager' : undefined}
-              fetchPriority={subito ? 'high' : undefined}
-              className="object-cover"
-            />
+            {transizione ? (
+              <ViewTransition name={`foto-viaggio-${viaggio.slug}`} share="foto-viaggio" default="none">
+                {foto}
+              </ViewTransition>
+            ) : (
+              foto
+            )}
             <div className="velo-foto" />
           </>
         ) : (

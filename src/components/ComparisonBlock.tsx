@@ -1,6 +1,5 @@
 import { Check, X, ArrowRight } from 'lucide-react'
 import type { Confronto } from '@/lib/types'
-import { Reveal } from './Reveal'
 import { richNodes } from '@/components/ui/Rich'
 import { linguaCorrente } from '@/lib/i18n/server'
 import type { Lingua } from '@/lib/i18n/config'
@@ -19,7 +18,7 @@ const T = {
 export async function ComparisonBlock({ confronto }: { confronto: Confronto }) {
   const t = T[await linguaCorrente()]
   return (
-    <Reveal>
+    <div>
       <div className="rounded-none border border-alpine/15 bg-cream-dark/40 p-6 sm:p-8">
         <h3 className="font-display text-2xl text-alpine">{confronto.titolo}</h3>
         <p className="mt-3 text-base leading-relaxed text-stone">{richNodes(confronto.introduzione)}</p>
@@ -86,6 +85,6 @@ export async function ComparisonBlock({ confronto }: { confronto: Confronto }) {
           </p>
         )}
       </div>
-    </Reveal>
+    </div>
   )
 }

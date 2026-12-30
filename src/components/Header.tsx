@@ -125,13 +125,13 @@ export async function Header() {
       <a href="#contenuto" className="salta-al-contenuto">
         {t.salta}
       </a>
-      <div className="flex items-center justify-between gap-x-2 px-3 py-4 min-[360px]:gap-x-3 min-[360px]:px-4 sm:px-8 lg:px-12 xl:gap-x-6 2xl:gap-x-10">
-        <Link href="/" className="shrink-0 text-[1.2rem] text-ink max-[359px]:text-[0.9rem] min-[420px]:text-[1.35rem] sm:text-[1.6rem] xl:text-[1.35rem] min-[1680px]:text-[1.6rem]">
+      <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-2 px-3 py-4 min-[360px]:gap-x-3 min-[360px]:px-4 sm:px-8 lg:px-12 xl:gap-x-6 2xl:gap-x-10">
+        <Link href="/" className="relative shrink-0 after:absolute after:inset-x-0 after:-inset-y-3 after:content-[''] text-[min(1.2rem,4.6vw)] text-ink max-[359px]:text-[min(0.9rem,4.4vw)] min-[420px]:text-[min(1.35rem,4.8vw)] sm:text-[min(1.6rem,4.4vw)] xl:text-[1.35rem] min-[1680px]:text-[1.6rem]">
           <Marchio />
         </Link>
         <div className="flex shrink-0 items-center gap-x-1 min-[420px]:gap-x-3 sm:gap-x-5 xl:gap-x-4 2xl:gap-x-5">
           <NavPrincipale menu={menu} />
-          <SelettoreLingua className="hidden min-[420px]:flex" />
+          <SelettoreLingua className="hidden min-[540px]:flex" />
           <Ricerca />
           <SalvatiContatore />
         </div>

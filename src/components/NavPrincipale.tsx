@@ -213,8 +213,8 @@ export function NavPrincipale({ menu }: { menu: Menu }) {
           className={`inline-flex min-h-11 min-w-11 items-center justify-center gap-2 whitespace-nowrap text-[0.95rem] font-semibold text-ink ${FOCUS}`}
         >
           {mobile ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
-          {/* sotto i 420 px resta solo l'icona: marchio, menu, cerca e cuore stanno così su una riga */}
-          <span aria-hidden="true" className="hidden min-[420px]:inline">{t.menu as string}</span>
+          {/* sotto i 640 px resta solo l'icona: marchio, menu, cerca e cuore stanno così su una riga (a 420-480 px la scritta spingeva il cuore fuori dallo schermo) */}
+          <span aria-hidden="true" className="hidden sm:inline">{t.menu as string}</span>
         </button>
         <nav
           id="menu-mobile"
@@ -290,8 +290,8 @@ export function NavPrincipale({ menu }: { menu: Menu }) {
             <Search size={18} aria-hidden="true" />
             {t.cerca as string}
           </button>
-          {/* sotto i 420 px il selettore non sta nell'header: lo si trova qui */}
-          <div className="pt-4 min-[420px]:hidden">
+          {/* sotto i 540 px il selettore non sta nell'header: lo si trova qui */}
+          <div className="pt-4 min-[540px]:hidden">
             <SelettoreLingua apriVerso="sinistra" />
           </div>
         </nav>

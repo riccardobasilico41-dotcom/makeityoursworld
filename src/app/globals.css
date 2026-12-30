@@ -39,6 +39,8 @@
   --dur-micro: 120ms;
   --dur-short: 220ms;
   --dur-long: 420ms;
+  /* entrata dell'apertura di pagina (il titolo; il resto più corto): mai oltre 600 ms */
+  --dur-entrata: 560ms;
 }
 
 @theme inline {
@@ -78,6 +80,9 @@ body {
 body {
   background: var(--color-cream);
   color: var(--color-ink);
+  /* parole lunghe senza spazi («tabehodai/nomihodai», URL, composti spagnoli) vanno a capo invece di
+     uscire dalla colonna, che altrimenti `overflow-x: clip` taglia senza avvisare */
+  overflow-wrap: break-word;
 }
 
 /* Titoli in Young Serif: un solo peso (400) e nessun corsivo. Il browser non deve inventarli:
@@ -308,7 +313,12 @@ html[data-marchio='visto'] .marchio-lettera {
   line-height: 1.25rem;
   font-weight: 500;
   color: var(--color-ink);
-  white-space: nowrap;
+  /* su una riga finché ci sta; se da sola supera la riga (testo ingrandito, spagnolo lungo) va a capo
+     dentro i suoi bordi invece di uscire dallo schermo. flex-shrink 0: nelle file non si stringe. */
+  flex-shrink: 0;
+  max-width: 100%;
+  padding-block: 0.375rem;
+  text-wrap: balance;
   transition: background-color var(--dur-micro) linear, color var(--dur-micro) linear, border-color var(--dur-micro) linear;
   &:hover {
     border-color: var(--color-ink);
@@ -384,31 +394,6 @@ html[data-marchio='visto'] .marchio-lettera {
   .group:hover .scheda-foto img,
   .group:focus-visible .scheda-foto img {
     transform: scale(1.05);
-  }
-}
-
-/* Entrata morbida mentre si scorre: le sezioni della Home e i blocchi della pagina viaggio salgono
- * di poco e si accendono quando entrano nello schermo. Solo CSS (animation-timeline: view()), solo
- * dove il browser lo sa fare e per chi non ha chiesto meno movimento: altrove restano ferme e visibili. */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    main .sezione > *,
-    .entrata {
-      animation: entrata-sezione linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 35%;
-    }
-  }
-}
-@keyframes entrata-sezione {
-  from {
-    opacity: 0.001;
-    translate: 0 1.75rem;
-  }
-  /* «none» e non «0 0»: a fine corsa l'elemento non deve restare un contenitore per i figli `fixed` */
-  to {
-    opacity: 1;
-    translate: none;
   }
 }
 
@@ -493,25 +478,79 @@ html[data-marchio='visto'] .marchio-lettera {
   }
 }
 
-/* Comparsa allo scorrimento (components/Reveal.tsx): solo CSS, contenuto visibile anche senza JavaScript.
-   Gli elementi già sullo schermo al caricamento sono oltre l'intervallo dell'animazione, quindi restano fermi e visibili. */
-@supports (animation-timeline: view()) {
-  @media screen and (prefers-reduced-motion: no-preference) {
-    .rivela {
-      animation: rivela-sali linear both;
-      animation-timeline: view();
-      animation-range: entry calc(var(--rivela-ritardo, 0%)) entry calc(45% + var(--rivela-ritardo, 0%));
-    }
+/* ── Movimento: un gesto solo per pagina ─────────────────────────────────────────────────────
+ * All'arrivo su una pagina si muove soltanto la sua apertura, una volta, al caricamento (non allo
+ * scorrimento): titolo (guida) → introduzione → riquadro, dati e azioni, sfalsati di poco e con
+ * corse sempre più corte; occhiello e foto restano fermi. Il resto della pagina si accende solo
+ * in opacità, subito dopo. Niente comparse allo scorrimento: chi scorre legge, non aspetta.
+ * `backwards` e non `both`: finita l'animazione non resta nessuno stile (niente contesti di
+ * impilamento che intrappolano tendine o elementi `fixed`). Con «riduci movimento» non c'è nulla.
+ * Ruoli: `entra-guida` (titolo), `entra-segue` (introduzione), `entra-coda` (dati, azioni),
+ * `entra-dopo` (il contenuto sotto l'apertura, solo opacità). */
+@media (prefers-reduced-motion: no-preference) {
+  .entra-guida,
+  .entra-segue,
+  .entra-coda {
+    animation: entra-sali var(--dur-entrata) var(--ease-out) backwards;
+  }
+  .entra-guida {
+    --entra-da: 0.875rem;
+  }
+  .entra-segue {
+    --entra-da: 0.5rem;
+    animation-duration: 480ms;
+    animation-delay: 70ms;
+  }
+  .entra-coda {
+    --entra-da: 0.375rem;
+    animation-duration: 420ms;
+    animation-delay: 120ms;
+  }
+  .entra-dopo,
+  .entra-pagina ~ * {
+    animation: entra-luce 320ms var(--ease-out) 160ms backwards;
   }
 }
-@keyframes rivela-sali {
+@keyframes entra-sali {
   from {
     opacity: 0;
-    transform: translateY(24px);
+    translate: 0 var(--entra-da, 0.75rem);
   }
-  to {
-    opacity: 1;
-    transform: none;
+}
+@keyframes entra-luce {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Dall'elenco dei viaggi alla pagina del viaggio: la foto della scheda diventa la foto dell'apertura
+ * (<ViewTransition name="foto-viaggio-…" share="foto-viaggio">, TripCard e PageHeader). Solo la foto
+ * si muove; il resto della pagina cambia subito, dal vivo (niente dissolvenza della pagina intera). */
+::view-transition-old(root) {
+  display: none;
+}
+::view-transition-new(root) {
+  animation: none;
+}
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-group(.foto-viaggio) {
+  animation-duration: 380ms;
+  animation-timing-function: var(--ease-out);
+  overflow: clip;
+}
+::view-transition-old(.foto-viaggio),
+::view-transition-new(.foto-viaggio) {
+  height: 100%;
+  object-fit: cover;
+  animation-duration: 380ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
   }
 }
 

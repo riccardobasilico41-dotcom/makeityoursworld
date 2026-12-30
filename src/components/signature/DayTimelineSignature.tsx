@@ -7,7 +7,6 @@ import { linkDestinazione } from '@/lib/link-destinazione'
 import Image from 'next/image'
 import { Route, BedDouble, Coins, Gauge, ArrowUpRight, ClipboardList, ChevronDown } from 'lucide-react'
 import { Prose } from '@/components/Prose'
-import { Reveal } from '@/components/Reveal'
 import { FieldDossier } from './FieldDossier'
 import { dividiGiorno, idGiorno, numeroGiorno, partiGiorno } from './giorni-ancore'
 import type { ViaggioGiorno } from '@/lib/viaggi'
@@ -182,8 +181,8 @@ export const DayTimelineSignature = forwardRef<
           // <li> figlio diretto di <ol> (HTML valido); l'animazione sta dentro, sul contenuto.
           // scroll-mt più alto della barra sticky dell'indice sul telefono (circa 60 px)
           <li key={giorno.titolo} id={idGiorno(i)} className="scroll-mt-20 lg:scroll-mt-8">
-            <Reveal className="grid gap-3">
-              <div className="flex items-center gap-4">
+            <div className="grid grid-cols-1 gap-3">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
                 <span aria-hidden="true" className="font-display text-6xl leading-none text-alpine/20">
                   {numero.padStart(2, '0')}
                 </span>
@@ -351,7 +350,7 @@ export const DayTimelineSignature = forwardRef<
                 )}
                 </div>
               </div>
-            </Reveal>
+            </div>
           </li>
         )
       })}

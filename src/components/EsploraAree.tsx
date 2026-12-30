@@ -3,7 +3,6 @@ import Link from '@/components/ui/Link'
 import { ArrowUpRight } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
-import { Reveal } from '@/components/Reveal'
 import { AREE } from '@/lib/aree'
 import { contaPaesi, getAllPaesi } from '@/lib/geo'
 import { contaViaggiNellArea } from '@/lib/viaggi-filtri'
@@ -47,9 +46,9 @@ export function EsploraAree({ lingua }: { lingua: Lingua }) {
   return (
     <section aria-labelledby="aree-titolo" className="bg-ink text-cream sezione">
       <Container>
-        <Reveal>
+        <div>
           <SectionHeading id="aree-titolo" eyebrow={t.eyebrow} title={t.titolo} scuro />
-        </Reveal>
+        </div>
         <ul className="mt-8 grid grid-cols-2 gap-5 lg:grid-cols-5">
           {aree.map(({ area, nPaesi, nViaggi }, i) => (
             // con cinque riquadri su due colonne l'ultimo prende la riga intera

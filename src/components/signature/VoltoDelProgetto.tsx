@@ -1,6 +1,5 @@
 import Image from 'next/image'
 import { Container } from '@/components/ui/Container'
-import { Reveal } from '@/components/Reveal'
 import { linguaCorrente } from '@/lib/i18n/server'
 import type { Lingua } from '@/lib/i18n/config'
 
@@ -93,7 +92,7 @@ export async function VoltoDelProgetto() {
     <section id="chi-sono" aria-labelledby="volto-titolo" className="border-t border-alpine/10 sezione">
       <Container>
         <div className="grid items-center gap-10 lg:grid-cols-[5fr_7fr] lg:gap-20">
-          <Reveal>
+          <div>
             <div className="relative mx-auto max-w-[15rem] sm:max-w-sm lg:mx-0 lg:max-w-md">
               <div aria-hidden="true" className="absolute -bottom-4 -right-4 h-full w-full border-2 border-rosso" />
               <Image
@@ -105,9 +104,9 @@ export async function VoltoDelProgetto() {
                 className="relative block h-auto w-full border-2 border-ink"
               />
             </div>
-          </Reveal>
+          </div>
 
-          <Reveal delay={0.1}>
+          <div>
             <p className="occhiello">{t.eyebrow}</p>
             <h2 id="volto-titolo" className="mt-3 font-display text-[clamp(2.25rem,4.5vw,4rem)] leading-[1.05] text-ink">
               {t.titolo}
@@ -126,7 +125,7 @@ export async function VoltoDelProgetto() {
                 {t.diario}
               </p>
             </div>
-          </Reveal>
+          </div>
         </div>
       </Container>
     </section>

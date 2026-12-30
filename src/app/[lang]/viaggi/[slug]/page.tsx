@@ -552,11 +552,11 @@ function SignatureViaggioContent({
           // a capo per voci intere (flex-wrap): su mobile prima si spezzava in tre colonne strette («43 min di / lettura»)
           <p className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-sm text-stone">
             <Clock size={16} aria-hidden className="text-rosso" />
-            <span className="whitespace-nowrap">
+            <span>
               <span className="font-semibold text-ink">{minutiDiLettura(viaggio)} {t.min}</span> {t.diLettura}
             </span>
             {dataAggiornamento && (
-              <span className="whitespace-nowrap">
+              <span>
                 · {t.aggiornato} <time dateTime={dataAggiornamento.iso}>{dataAggiornamento.testo}</time>
               </span>
             )}
@@ -577,6 +577,7 @@ function SignatureViaggioContent({
               ? { tipo: 'foto', src: copertina.immagine, alt: copertina.imageAlt }
               : undefined
         }
+        transizione={video || copertina ? `foto-viaggio-${viaggio.slug}` : undefined}
         credito={video ? creditiHeroVideo[viaggio.slug] : copertina ? creditiCopertine[viaggio.slug] : undefined}
         timbro={(() => {
           // la prima tappa della mappa: nome e coordinate (a mano nei viaggi-dati o della destinazione)
@@ -692,7 +693,7 @@ function SignatureViaggioContent({
               {t.verifica}
             </p>
             {meta.tappeMappa.length > 0 && (
-              <div id="mappa" className="entrata scroll-mt-24">
+              <div id="mappa" className="scroll-mt-24">
                 <h2 className="titolo-sezione text-alpine">{t.laRotta}</h2>
                 <p className="mt-2 max-w-xl text-sm leading-relaxed text-stone">
                   {unica ? t.rottaLeadUnica(unica.nome) : rotta ? t.rottaLeadMappa : t.rottaLead}
@@ -748,7 +749,7 @@ function SignatureViaggioContent({
                         <a
                           href={localizza(`/rotte/${viaggio.slug}/kml`, lingua)}
                           download={`${viaggio.slug}.kml`}
-                          className="w-fit font-semibold text-ink underline decoration-rosso decoration-2 underline-offset-[5px] hover:text-rosso"
+                          className="inline-flex min-h-11 w-fit items-center font-semibold text-ink underline decoration-rosso decoration-2 underline-offset-[5px] hover:text-rosso"
                         >
                           {t.scaricaKml}
                         </a>
@@ -771,7 +772,7 @@ function SignatureViaggioContent({
             )}
 
             {viaggio.giorni.length > 0 && (
-              <div id="itinerario-giorno-per-giorno" className="entrata scroll-mt-24">
+              <div id="itinerario-giorno-per-giorno" className="scroll-mt-24">
                 <h2 className="titolo-sezione text-alpine">
                   {meta.unitaGiorniLabel ? t.itinerarioZone : t.itinerarioGiorni}
                 </h2>
@@ -798,10 +799,10 @@ function SignatureViaggioContent({
             )}
 
             {esperienze.length > 0 && (
-              <div id="esperienze-del-viaggio" className="entrata scroll-mt-24">
+              <div id="esperienze-del-viaggio" className="scroll-mt-24">
                 <h2 className="titolo-sezione text-alpine">{t.esperienze}</h2>
                 <p className="mt-2 max-w-xl text-sm leading-relaxed text-stone">{t.esperienzeLead}</p>
-                <ul className="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+                <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
                   {esperienze.slice(0, 6).map((e) => (
                     <li key={`${e.paeseSlug}/${e.slug}`} className="flex">
                       <ExperienceCard esperienza={e} paeseSlug={e.paeseSlug} sizes={SIZES.griglia3} />
@@ -813,7 +814,7 @@ function SignatureViaggioContent({
                     <summary className="btn btn-secondario w-fit cursor-pointer list-none [&::-webkit-details-marker]:hidden">
                       {t.altreEsperienze(esperienze.length - 6)}
                     </summary>
-                    <ul className="mt-5 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+                    <ul className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
                       {esperienze.slice(6).map((e) => (
                         <li key={`${e.paeseSlug}/${e.slug}`} className="flex">
                           <ExperienceCard esperienza={e} paeseSlug={e.paeseSlug} sizes={SIZES.griglia3} />
@@ -854,7 +855,7 @@ function SignatureViaggioContent({
             </div>
 
             {haBudget && (
-              <div id="budget" className="entrata scroll-mt-24">
+              <div id="budget" className="scroll-mt-24">
                 <h2 className="titolo-sezione text-alpine">{t.budget}</h2>
                 <div className="mt-4">
                   <BudgetBreakdown voci={meta.budget} />
@@ -863,7 +864,7 @@ function SignatureViaggioContent({
             )}
 
             {meta.viaggioInBreve.cosaCambierei && (
-              <div id="senno-di-poi" className="entrata scroll-mt-24 border-l-4 border-rosso pl-5 sm:pl-6">
+              <div id="senno-di-poi" className="scroll-mt-24 border-l-4 border-rosso pl-5 sm:pl-6">
                 <h2 className="titolo-sezione text-alpine">{t.sennoDiPoi}</h2>
                 <p className="mt-3 text-lg leading-relaxed text-ink">{richNodes(meta.viaggioInBreve.cosaCambierei)}</p>
               </div>
@@ -873,7 +874,6 @@ function SignatureViaggioContent({
                 con lo stesso testo; le domande dei lettori sono già in pagina (DomandeViaggio), solo nel JSON-LD */}
             <DomandeRapide
               lingua={lingua}
-              className="entrata"
               voci={[
                 { domanda: t.faqGiorni(nomePaese), risposta: [viaggio.durata, meta.ritmo].filter(Boolean).join('. ') },
                 { domanda: t.faqCosto(nomePaese), risposta: meta.budgetTotale },

@@ -111,7 +111,7 @@ export default async function ConsiglioPage({ params }: { params: Promise<{ lang
           {viaggi.length > 0 && (
             <div className="mt-16">
               <h2 className="titolo-sezione text-ink">{t.viaggi}</h2>
-              <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <ul className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {viaggi.map((v) => (
                   <li key={v.slug} className="flex">
                     <TripCard viaggio={v} sizes={SIZES.griglia3} />

@@ -71,52 +71,69 @@ export async function Footer() {
   return (
     <footer className="mt-24 border-t border-alpine/10 bg-alpine text-cream/90">
       <Container className="flex flex-col items-center gap-3 py-16 text-center">
-        <p className="text-2xl text-cream">
+        <p className="text-[min(1.5rem,7vw)] text-cream">
           <Marchio battuta={false} />
         </p>
         <p className="max-w-md text-sm leading-relaxed text-cream/70">
           {SITO[lingua].tagline} — {t.dopoTagline}
         </p>
-        <p className="mt-2 text-sm text-cream/70">
-          <Link href="/viaggi" className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
-            {t.viaggi}
-          </Link>
-          <span className="mx-3 text-cream/30">·</span>
-          <Link href="/destinazioni" className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
-            {t.destinazioni}
-          </Link>
-          <span className="mx-3 text-cream/30">·</span>
-          <Link href="/attrezzatura" className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
-            {t.attrezzatura}
-          </Link>
-          <span className="mx-3 text-cream/30">·</span>
-          <Link href="/consigli" className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
-            {t.consigli}
-          </Link>
-          <span className="mx-3 text-cream/30">·</span>
-          <Link href="/guide-pdf" className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
-            {t.guide}
-          </Link>
-          <span className="mx-3 text-cream/30">·</span>
-          <Link href="/lavoriamo-insieme" className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
-            {t.lavoriamo}
-          </Link>
-          <span className="mx-3 text-cream/30">·</span>
-          <Link href="/chi-sono" className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
-            {t.chiSono}
-          </Link>
-          <span className="mx-3 text-cream/30">·</span>
-          <Link href="/come-lavoro" className="underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
-            {t.comeLavoro}
-          </Link>
-        </p>
+        {/* link in fila con il punto in mezzo; ognuno alto 44 px (prima ~20 px, difficili da centrare col dito) */}
+        <ul className="mt-2 flex flex-wrap items-center justify-center gap-x-3 text-sm text-cream/70">
+          <li className="flex items-center gap-x-3">
+            <Link href="/viaggi" className="inline-flex min-h-11 items-center underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
+              {t.viaggi}
+            </Link>
+          </li>
+          <li className="flex items-center gap-x-3">
+            <span aria-hidden="true" className="text-cream/30">·</span>
+            <Link href="/destinazioni" className="inline-flex min-h-11 items-center underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
+              {t.destinazioni}
+            </Link>
+          </li>
+          <li className="flex items-center gap-x-3">
+            <span aria-hidden="true" className="text-cream/30">·</span>
+            <Link href="/attrezzatura" className="inline-flex min-h-11 items-center underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
+              {t.attrezzatura}
+            </Link>
+          </li>
+          <li className="flex items-center gap-x-3">
+            <span aria-hidden="true" className="text-cream/30">·</span>
+            <Link href="/consigli" className="inline-flex min-h-11 items-center underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
+              {t.consigli}
+            </Link>
+          </li>
+          <li className="flex items-center gap-x-3">
+            <span aria-hidden="true" className="text-cream/30">·</span>
+            <Link href="/guide-pdf" className="inline-flex min-h-11 items-center underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
+              {t.guide}
+            </Link>
+          </li>
+          <li className="flex items-center gap-x-3">
+            <span aria-hidden="true" className="text-cream/30">·</span>
+            <Link href="/lavoriamo-insieme" className="inline-flex min-h-11 items-center underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
+              {t.lavoriamo}
+            </Link>
+          </li>
+          <li className="flex items-center gap-x-3">
+            <span aria-hidden="true" className="text-cream/30">·</span>
+            <Link href="/chi-sono" className="inline-flex min-h-11 items-center underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
+              {t.chiSono}
+            </Link>
+          </li>
+          <li className="flex items-center gap-x-3">
+            <span aria-hidden="true" className="text-cream/30">·</span>
+            <Link href="/come-lavoro" className="inline-flex min-h-11 items-center underline decoration-cream/30 underline-offset-4 hover:text-cream hover:decoration-cream">
+              {t.comeLavoro}
+            </Link>
+          </li>
+        </ul>
         {/* social: solo con contatti accesi e URL completi in site-config (nessun link vuoto) */}
         {socialPubblici.length > 0 && (
           <p className="text-sm text-cream/70">
             {socialPubblici.map((r, i) => (
               <span key={r.rete}>
-                {i > 0 && <span className="mx-3 text-cream/30">·</span>}
-                <a href={r.url} rel="me noopener noreferrer" className="capitalize underline decoration-cream/30 underline-offset-4 hover:text-cream">
+                {i > 0 && <span aria-hidden="true" className="mx-3 text-cream/30">·</span>}
+                <a href={r.url} rel="me noopener noreferrer" className="inline-flex min-h-11 items-center capitalize underline decoration-cream/30 underline-offset-4 hover:text-cream">
                   {r.rete}
                 </a>
               </span>
@@ -125,19 +142,21 @@ export async function Footer() {
         )}
       </Container>
 
-      <Container className="border-t border-cream/10 py-6 text-center text-xs text-cream/50">
-        <p>
-          © {new Date().getFullYear()} {siteConfig.shortName}. {t.appunti}
-          <span className="mx-2 text-cream/30">·</span>
-          <Link href="/trasparenza" className="underline decoration-cream/30 underline-offset-4 hover:text-cream">
+      <Container className="border-t border-cream/10 py-4 text-center text-xs text-cream/70">
+        <p className="flex flex-wrap items-center justify-center gap-x-2">
+          <span className="py-3">
+            © {new Date().getFullYear()} {siteConfig.shortName}. {t.appunti}
+          </span>
+          <span aria-hidden="true" className="text-cream/30">·</span>
+          <Link href="/trasparenza" className="inline-flex min-h-11 items-center underline decoration-cream/30 underline-offset-4 hover:text-cream">
             {t.trasparenza}
           </Link>
-          <span className="mx-2 text-cream/30">·</span>
-          <Link href="/privacy" className="underline decoration-cream/30 underline-offset-4 hover:text-cream">
+          <span aria-hidden="true" className="text-cream/30">·</span>
+          <Link href="/privacy" className="inline-flex min-h-11 items-center underline decoration-cream/30 underline-offset-4 hover:text-cream">
             {t.privacy}
           </Link>
-          <span className="mx-2 text-cream/30">·</span>
-          <Link href="/cookie" className="underline decoration-cream/30 underline-offset-4 hover:text-cream">
+          <span aria-hidden="true" className="text-cream/30">·</span>
+          <Link href="/cookie" className="inline-flex min-h-11 items-center underline decoration-cream/30 underline-offset-4 hover:text-cream">
             {t.cookie}
           </Link>
         </p>

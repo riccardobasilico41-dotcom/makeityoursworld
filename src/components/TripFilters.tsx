@@ -193,7 +193,7 @@ function CatalogoConUrl({ viaggi, paesi }: { viaggi: ViaggioCatalogo[]; paesi: O
     [router]
   )
 
-  return <Catalogo viaggi={viaggi} paesi={paesi} stato={stato} aggiorna={aggiorna} />
+  return <Catalogo viaggi={viaggi} paesi={paesi} stato={stato} aggiorna={aggiorna} transizioni />
 }
 
 function Catalogo({
@@ -201,11 +201,18 @@ function Catalogo({
   paesi,
   stato,
   aggiorna,
+  transizioni = false,
 }: {
   viaggi: ViaggioCatalogo[]
   paesi: OpzionePaese[]
   stato: StatoFiltri
   aggiorna: Aggiorna
+  /**
+   * Foto delle schede legate a quella dell'apertura del viaggio (view transition). Solo nel catalogo
+   * vero, non nel segnaposto del Suspense: con gli stessi nomi in entrambi, all'arrivo sulla pagina
+   * React faceva una transizione inutile su tutte le foto.
+   */
+  transizioni?: boolean
 }) {
   const lingua = useLingua()
   const t = T[lingua]
@@ -329,12 +336,12 @@ function Catalogo({
         <div id={`griglia-${id}`}>
           {/* niente animazione d'ingresso: le card restavano invisibili (opacity 0) finché non
               arrivava il JavaScript di motion, e la prima foto (l'LCP del telefono) compariva dopo 4-5 s */}
-          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {/* tutte le card sono nell'HTML (link che i motori seguono), quelle oltre il passo restano
                 nascoste finché non si preme «Mostra altri»: con display:none le foto lazy non si scaricano */}
             {items.map((viaggio, i) => (
               <div key={viaggio.slug} className={i < quanti ? 'flex' : 'hidden'}>
-                <TripCard viaggio={viaggio} subito={primo && i === 0} variante="confronto" sizes={SIZES.griglia3} />
+                <TripCard viaggio={viaggio} subito={primo && i === 0} variante="confronto" sizes={SIZES.griglia3} transizione={transizioni} />
               </div>
             ))}
           </div>
@@ -524,7 +531,7 @@ function Catalogo({
           <div className="mt-10 space-y-14">
             {gruppi.map((g, gi) => (
               <div key={g.id} id={`area-${g.id}`} className="scroll-mt-20">
-                <div className="flex items-baseline gap-4 border-b border-alpine/15 pb-3">
+                <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 border-b border-alpine/15 pb-3">
                   <h2 className="font-display text-[clamp(1.6rem,2.4vw,2.1rem)] text-alpine">{g.nome}</h2>
                   <span className="text-xs font-semibold uppercase tracking-[0.18em] text-stone/85">
                     {g.items.length} {g.items.length === 1 ? t.viaggio : t.viaggi}

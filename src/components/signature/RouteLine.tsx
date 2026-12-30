@@ -2,7 +2,6 @@
 
 import Link from '@/components/ui/Link'
 import { linkDestinazione } from '@/lib/link-destinazione'
-import { motion, useReducedMotion } from 'motion/react'
 import { proiettaPercorso, costruisciPath, ROUTE_VIEWBOX, type PuntoTappa } from './geo'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
 import type { Lingua } from '@/lib/i18n/config'
@@ -14,12 +13,11 @@ const T = {
 } satisfies Record<Lingua, Record<string, string>>
 
 /**
- * Linea di rotta animata: il primitivo cartografico condiviso da Homepage
- * (geografia decorativa) e dalla pagina viaggio firmata (mappa reale del
- * percorso). Disegna la linea da sinistra a destra all'ingresso in viewport
- * (Motion `pathLength`, non scroll-scrub: non serve pin per un tratto che
- * si vede tutto a schermo). Con `prefers-reduced-motion` la linea appare
- * già intera, senza animazione.
+ * Linea di rotta: il primitivo cartografico condiviso da Homepage (geografia
+ * decorativa) e dalla pagina viaggio firmata (mappa reale del percorso).
+ * Ferma: prima si disegnava all'ingresso nello schermo e le tappe comparivano
+ * una alla volta, così chi scorreva i giorni vedeva i punti solo dopo 1-2 s
+ * (dicembre 2026: niente comparse allo scorrimento, vedi DESIGN.md).
  *
  * `decorative` disattiva marker/etichette/link (usato sullo sfondo dell'hero):
  * in quel caso l'SVG è `aria-hidden`, perché non porta informazione propria.
@@ -46,7 +44,6 @@ export function RouteLine({
   elenco?: boolean
 }) {
   const lingua = useLingua()
-  const reduceMotion = useReducedMotion()
   const { punti } = proiettaPercorso(tappe)
   if (punti.length === 0) return null
   const d = costruisciPath(punti)
@@ -63,16 +60,12 @@ export function RouteLine({
     return (
       <div className={className}>
         <svg viewBox={ROUTE_VIEWBOX} className="h-full w-full overflow-visible" aria-hidden="true">
-          <motion.path
+          <path
             d={d}
             fill="none"
             strokeWidth={0.3}
             strokeLinecap="round"
             className={strokeClassName}
-            initial={reduceMotion ? false : { pathLength: 0 }}
-            whileInView={{ pathLength: 1 }}
-            viewport={{ once: true, amount: 0.4 }}
-            transition={reduceMotion ? { duration: 0 } : { duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
           />
         </svg>
       </div>
@@ -87,30 +80,20 @@ export function RouteLine({
         role="img"
         aria-label={`${T[lingua].percorso}: ${tappe.map((t) => t.nome).join(' → ')}`}
       >
-        <motion.path
+        <path
           d={d}
           fill="none"
           strokeWidth={0.3}
           strokeLinecap="round"
           className={strokeClassName}
-          initial={reduceMotion ? false : { pathLength: 0 }}
-          whileInView={{ pathLength: 1 }}
-          viewport={{ once: true, amount: 0.4 }}
-          transition={reduceMotion ? { duration: 0 } : { duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
         />
         {punti.map((p, i) => (
-          <motion.circle
+          <circle
             key={`${p.nome}-${i}`}
             cx={p.x}
             cy={p.y}
             r={0.9}
             className={strokeClassName.replace('stroke-', 'fill-')}
-            initial={reduceMotion ? false : { opacity: 0, scale: 0 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true, amount: 0.4 }}
-            transition={
-              reduceMotion ? { duration: 0 } : { duration: 0.4, delay: 0.3 + i * 0.18, ease: [0.16, 1, 0.3, 1] }
-            }
           />
         ))}
         {/* la tappa del giorno: un anello rosso fermo, senza animazione (cambia con lo scroll) */}

@@ -81,13 +81,13 @@ export function CalcolatoreBudget({ costi, nomePaese }: { costi: DatiMesiPaese['
               <span className="flex justify-between text-sm font-semibold text-ink">
                 {t.giorni} <span className="tabular-nums">{giorni}</span>
               </span>
-              <input id={`${id}-g`} type="range" min={3} max={30} step={1} value={giorni} onChange={(e) => setGiorni(Number(e.target.value))} className="mt-2 w-full accent-[var(--color-rosso)]" />
+              <input id={`${id}-g`} type="range" min={3} max={30} step={1} value={giorni} onChange={(e) => setGiorni(Number(e.target.value))} className="mt-1 h-11 w-full cursor-pointer accent-[var(--color-rosso)]" />
             </label>
             <label className="block" htmlFor={`${id}-p`}>
               <span className="flex justify-between text-sm font-semibold text-ink">
                 {t.persone} <span className="tabular-nums">{persone}</span>
               </span>
-              <input id={`${id}-p`} type="range" min={1} max={6} step={1} value={persone} onChange={(e) => setPersone(Number(e.target.value))} className="mt-2 w-full accent-[var(--color-rosso)]" />
+              <input id={`${id}-p`} type="range" min={1} max={6} step={1} value={persone} onChange={(e) => setPersone(Number(e.target.value))} className="mt-1 h-11 w-full cursor-pointer accent-[var(--color-rosso)]" />
             </label>
             <fieldset>
               <legend className="text-sm font-semibold text-ink">{t.stile}</legend>

@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { Container } from '@/components/ui/Container'
 import { PageHeader } from '@/components/ui/PageHeader'
-import { RevealGroup, RevealItem } from '@/components/Reveal'
 import { MeravigliaCard } from '@/components/MeravigliaCard'
 import { getAllMeraviglie } from '@/lib/meraviglie'
 import { siteConfig } from '@/lib/site-config'
@@ -89,13 +88,13 @@ export default async function MeraviglieIndexPage() {
       <section className="sezione">
         <Container>
           <h2 className="sr-only">{t.schede}</h2>
-          <RevealGroup className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {meraviglie.map((meraviglia, i) => (
-              <RevealItem key={meraviglia.slug} className="flex">
+              <div key={meraviglia.slug} className="flex">
                 <MeravigliaCard meraviglia={meraviglia} subito={i === 0} />
-              </RevealItem>
+              </div>
             ))}
-          </RevealGroup>
+          </div>
         </Container>
       </section>
     </>

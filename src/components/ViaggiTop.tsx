@@ -1,6 +1,5 @@
 import { Container } from '@/components/ui/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
-import { Reveal } from '@/components/Reveal'
 import Image from 'next/image'
 import { ArrowRight } from 'lucide-react'
 import Link from '@/components/ui/Link'
@@ -68,11 +67,11 @@ export function ViaggiTop({ lingua }: { lingua: Lingua }) {
   return (
     <section aria-labelledby="top-titolo" className="border-t border-alpine/10 sezione">
       <Container largo>
-        <Reveal>
+        <div>
           <SectionHeading id="top-titolo" eyebrow={t.eyebrow} title={t.titolo} laterale={<p className="max-w-sm text-sm leading-relaxed text-stone">{t.sotto}</p>} />
-        </Reveal>
+        </div>
 
-        <ul className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr] lg:gap-8">
+        <ul className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr] lg:gap-8">
           {vetrina.map((v, i) => (
             <li key={v.slug} className={i === 0 ? 'md:col-span-2 lg:col-span-1' : ''}>
               <article className="scheda scheda-link group relative flex aspect-[4/5] flex-col justify-end overflow-hidden bg-ink text-cream md:aspect-[3/4] lg:aspect-auto lg:h-[36rem]">

@@ -91,7 +91,7 @@ export default async function GuidePdfPage() {
           <>
             <p>{t.lead(guide.length)}</p>
             <p className="mt-3 text-base">
-              <Link href="/viaggi" className="font-semibold underline decoration-rosso decoration-2 underline-offset-4">
+              <Link href="/viaggi" className="inline-flex min-h-11 items-center font-semibold underline decoration-rosso decoration-2 underline-offset-4">
                 {t.tutti} →
               </Link>
             </p>

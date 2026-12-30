@@ -46,15 +46,15 @@ export async function CinematicHero({ subtext, nViaggi }: { subtext: string; nVi
   const [prima, seconda] = t.titolo
 
   return (
-    <section className="group/hero relative isolate flex flex-col overflow-hidden bg-ink pt-[4.75rem] text-cream landscape:md:h-[90svh] landscape:md:min-h-[36rem] landscape:md:pt-0">
+    <section className="entra-pagina group/hero relative isolate flex flex-col overflow-hidden bg-ink pt-[4.75rem] text-cream landscape:md:h-[90svh] landscape:md:min-h-[36rem] landscape:md:pt-0">
       {/* Testo: in basso a sinistra sopra il video su schermi orizzontali, sotto il video sul telefono. */}
       <div className="relative z-20 px-5 pt-6 pb-10 sm:px-8 sm:pt-8 landscape:md:mt-auto landscape:md:px-12 landscape:md:pt-0 landscape:md:pb-14 landscape:md:pr-28 landscape:xl:px-16 landscape:xl:pb-16">
-        <h1 className="titolo-hero max-w-[16ch] text-cream">
+        <h1 className="entra-guida titolo-hero max-w-[16ch] text-cream">
           <span className="block">{prima}</span>
           <span className="titolo-hero-seconda block">{seconda}</span>
         </h1>
-        <p className="mt-5 max-w-[44ch] text-base leading-relaxed text-cream sm:text-lg">{subtext}</p>
-        <div className="mt-7 sm:mt-8">
+        <p className="entra-segue mt-5 max-w-[44ch] text-base leading-relaxed text-cream sm:text-lg">{subtext}</p>
+        <div className="entra-coda mt-7 sm:mt-8">
           <HeroFinder nViaggi={nViaggi} />
         </div>
       </div>

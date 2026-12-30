@@ -154,7 +154,7 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
           <h2 id="paesi-titolo" className="titolo-sezione text-alpine">
             {t.paesi}
           </h2>
-          <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {d.conDest.map(({ paese, destinazioni }) => (
               <li key={paese.slug} className="flex">
                 <PaeseCard paese={paese} lingua={lingua} occhiello={t.nDest(destinazioni.length)} sizes={SIZES.griglia3} />
@@ -207,7 +207,7 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
                     </Link>
                   </div>
                   {/* tre card per Paese, le altre come link: con tutte le card la pagina Europa superava i 3.500 elementi */}
-                  <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                  <ul className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
                     {destinazioni.slice(0, CARD_PER_PAESE).map((dest) => (
                       <li key={dest.slug} className="flex">
                         <DestinationCard destinazione={dest} paeseSlug={paese.slug} sizes={SIZES.griglia3} />

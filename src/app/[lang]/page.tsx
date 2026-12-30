@@ -4,7 +4,6 @@ import { MeravigliaCard } from '@/components/MeravigliaCard'
 import { BinarioCard } from '@/components/BinarioCard'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { SIZES } from '@/lib/schede'
-import { Reveal } from '@/components/Reveal'
 import { CinematicHero } from '@/components/signature/CinematicHero'
 import { ScopertaHome } from '@/components/ScopertaHome'
 import { VoltoDelProgetto } from '@/components/signature/VoltoDelProgetto'
@@ -187,7 +186,7 @@ export default async function HomePage() {
           la porta per Paese ora è la sezione delle aree, qui resta l'archivio completo */}
       <section className="bg-ink text-cream sezione">
         <Container>
-          <Reveal>
+          <div>
             <div className="flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between">
               <div>
                 <p className="max-w-xl font-display text-3xl leading-[1.02] text-balance text-cream sm:text-5xl">
@@ -203,7 +202,7 @@ export default async function HomePage() {
                 <ArrowRight size={15} aria-hidden />
               </Link>
             </div>
-          </Reveal>
+          </div>
         </Container>
       </section>
     </>

@@ -284,7 +284,7 @@ function Gruppi({ elementi, render, prefisso, t }: { elementi: ElementoSalvato[]
             <h3 id={`${prefisso}-${tipo}`} className="border-b-2 border-ink pb-3 font-display text-3xl text-ink">
               {t.gruppi[tipo]} <span className="font-sans text-lg font-normal text-stone">({voci.length})</span>
             </h3>
-            <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{voci.map(render)}</ul>
+            <ul className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">{voci.map(render)}</ul>
           </section>
         )
       })}

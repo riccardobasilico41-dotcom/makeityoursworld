@@ -6,7 +6,7 @@
  * niente gradiente, niente icona generica al posto della foto mancante.
  *
  * Componente server-renderable: nessuna animazione propria oltre a quella
- * già applicata dal chiamante (es. Reveal). Tinte: `dark` per i contesti su
+ * già applicata dal chiamante (es. un contenitore). Tinte: `dark` per i contesti su
  * sfondo alpine-dark (hero, opener), `light` per i contesti su cream.
  */
 export function FieldDossier({

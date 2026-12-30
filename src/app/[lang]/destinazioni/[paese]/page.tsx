@@ -8,7 +8,6 @@ import { CalcolatoreBudget } from '@/components/CalcolatoreBudget'
 import { MESI_PAESI } from '@/content/paesi-mesi'
 import { Container } from '@/components/ui/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
-import { Reveal, RevealGroup, RevealItem } from '@/components/Reveal'
 import { CountryHero, InBrevePaese } from '@/components/CountryHero'
 import { TripCard } from '@/components/TripCard'
 import { riduciPerScheda } from '@/lib/viaggio-scheda'
@@ -274,7 +273,7 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
               title={tripPrincipale.titolo}
               description={t.itinerarioCompleto}
             />
-            <Reveal>
+            <div>
               <div className="scheda mt-8 grid gap-10 bg-white p-6 sm:p-10 lg:grid-cols-[1.4fr_1fr]">
                 <div>
                   {tripPrincipale.apertura ? (
@@ -334,14 +333,14 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
                   </div>
                 )}
               </div>
-            </Reveal>
+            </div>
 
             {/* gli altri viaggi del Paese, se ce ne sono: card come nell'archivio, poi il filtro completo */}
             {altriViaggi.length > 0 && (
               <div className="mt-14">
                 <h3 className="titolo-scheda text-alpine">{t.altriViaggi}</h3>
                 <p className="mt-2 max-w-2xl text-sm leading-relaxed text-stone">{t.altriViaggiDesc(paese.nome)}</p>
-                <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                <ul className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
                   {altriViaggi.map((v) => (
                     <li key={v.slug} className="flex">
                       <TripCard viaggio={v} sizes={SIZES.griglia3} />
@@ -351,10 +350,10 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
                 {restoViaggi.length > 0 && (
                   <div className="mt-6">
                     <p className="text-xs font-semibold uppercase tracking-wider text-stone/85">{t.ancheViaggi}</p>
-                    <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+                    <ul className="mt-1 flex flex-wrap gap-x-5 text-sm">
                       {restoViaggi.map((v) => (
                         <li key={v.slug}>
-                          <Link href={`/viaggi/${v.slug}`} className="text-alpine underline decoration-alpine/30 underline-offset-4 hover:decoration-alpine">
+                          <Link href={`/viaggi/${v.slug}`} className="inline-block py-2.5 text-alpine underline decoration-alpine/30 underline-offset-4 hover:decoration-alpine">
                             {v.titolo}
                           </Link>
                         </li>
@@ -387,13 +386,13 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
               description={t.destinazioniDesc}
             />
           </div>
-          <Reveal className="mt-10">
+          <div className="mt-10">
             <BinarioCard etichetta={t.destinazioni}>
               {destinazioni.map((d) => (
                 <DestinationCard key={d.slug} destinazione={d} paeseSlug={paeseSlug} sizes={SIZES.binario} />
               ))}
             </BinarioCard>
-          </Reveal>
+          </div>
         </Container>
       </section>
       )}
@@ -406,13 +405,13 @@ export default async function PaesePage({ params }: { params: Promise<{ paese: s
             title={t.esperienze}
             description={t.esperienzeDesc}
           />
-          <RevealGroup className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {esperienze.slice(0, 6).map((e) => (
-              <RevealItem key={e.slug} className="flex">
+              <div key={e.slug} className="flex">
                 <ExperienceCard esperienza={e} paeseSlug={paeseSlug} sizes={SIZES.griglia3} />
-              </RevealItem>
+              </div>
             ))}
-          </RevealGroup>
+          </div>
           {/* oltre sei, le esperienze diventano link: le card intere appesantivano troppo le pagine dei Paesi grandi */}
           {esperienze.length > 6 && (
             <p className="mt-6 text-sm leading-relaxed text-stone">

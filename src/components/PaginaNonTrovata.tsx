@@ -74,7 +74,7 @@ export function PaginaNonTrovata({ lingua }: { lingua: Lingua }) {
       <PageHeader
         eyebrow={
           // «ERRORE 404» / «ERROR 404» enorme, da cartello stradale: è la prima cosa che si legge
-          <span className="block font-display text-[clamp(4rem,14vw,9.5rem)] leading-[0.9] tracking-normal normal-case text-ink">
+          <span className="block font-display text-[clamp(min(4rem,17vw),14vw,9.5rem)] leading-[0.9] tracking-normal normal-case text-ink">
             {t.cartello} <span className="text-rosso">404</span>
           </span>
         }
@@ -89,7 +89,7 @@ export function PaginaNonTrovata({ lingua }: { lingua: Lingua }) {
         media={{ tipo: 'foto', src: '/images/copertine/islanda-2024.jpg', alt: t.alt }}
       />
       <section className="sezione">
-        <Container className="grid gap-5 sm:grid-cols-3">
+        <Container className="grid grid-cols-1 gap-5 sm:grid-cols-3">
           {STRADE.map(({ href, icona: Icona, titolo, testo }) => (
             <Link key={href} href={href} className="scheda-lista group flex flex-col gap-3 p-5 sm:p-6">
               <Icona size={22} aria-hidden className="text-rosso" />

@@ -65,12 +65,13 @@ export function pausaFuoriVista(video: HTMLVideoElement, puoPartire: () => boole
 export function useVideoDifferito(ref: RefObject<HTMLVideoElement | null>) {
   useEffect(() => {
     const video = ref.current
-    if (!video || reteLenta()) return
+    // «riduci movimento»: resta il fotogramma (poster), il video non parte da solo. Deciso qui e
+    // non nel render: sul server non si sa, e un <img> al posto del <video> rompeva l'idratazione.
+    if (!video || reteLenta() || matchMedia('(prefers-reduced-motion: reduce)').matches) return
     let avviato = false
     const vista = pausaFuoriVista(video, () => avviato)
     const smetti = dopoIlCaricamento(() => {
       avviato = true
-      // isConnected: con «riduci movimento» il <video> può essere già stato sostituito dal poster
       if (vista.visibile() && video.isConnected) video.play().catch(() => {})
     })
     return () => {

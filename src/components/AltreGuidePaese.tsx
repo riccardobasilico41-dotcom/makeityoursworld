@@ -65,7 +65,7 @@ export function AltreGuidePaese({ slug, lingua }: { slug: string; lingua: Lingua
       {altri.length > 0 && (
         <>
           <p className="mt-3 text-stone">{t.lead}</p>
-          <ul className="mt-6 grid gap-5 sm:grid-cols-2">
+          <ul className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">
             {altri.slice(0, MAX).map(({ v }) => (
               <li key={v.slug} className="flex min-w-0">
                 <TripCard viaggio={riduciPerScheda(v, lingua)} sizes={SIZES.griglia2} />

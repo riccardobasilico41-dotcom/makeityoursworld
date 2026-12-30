@@ -2,7 +2,6 @@ import Image from 'next/image'
 import { ArrowRight } from 'lucide-react'
 import Link from '@/components/ui/Link'
 import { Container } from '@/components/ui/Container'
-import { Reveal } from '@/components/Reveal'
 import { CYMI, CYMI_FOTO } from '@/content/red-bull-cymi'
 import type { Lingua } from '@/lib/i18n/config'
 
@@ -12,7 +11,7 @@ export function CymiHome({ lingua }: { lingua: Lingua }) {
   return (
     <section aria-labelledby="cymi-home" className="bg-ink text-cream sezione">
       <Container largo>
-        <Reveal>
+        <div>
           <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
             <div>
               <p className="occhiello !text-sabbia">{t.occhiello}</p>
@@ -33,7 +32,7 @@ export function CymiHome({ lingua }: { lingua: Lingua }) {
               ))}
             </div>
           </div>
-        </Reveal>
+        </div>
       </Container>
     </section>
   )
