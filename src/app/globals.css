@@ -620,6 +620,14 @@ html[data-marchio='visto'] .marchio-lettera {
 .testata[data-stato='compatta'] > div {
   transform: translateY(0.375rem);
 }
+/* Barre sticky in cima alle pagine interne (giorni del viaggio, filtri): quando la testata
+ * ricompare compatta scendono sotto di lei; quando è nascosta tornano a filo dello schermo. */
+.sotto-testata {
+  transition: transform var(--dur-long) var(--ease-out);
+}
+html[data-testata='compatta'] .sotto-testata {
+  transform: translateY(calc(var(--testata-h, 4rem) - 0.75rem));
+}
 /* In cima alla pagina è trasparente sopra il video: dentro la sola barra i colori si invertono
  * (testo crema, rosso più chiaro per passaggio e focus). Tendine, menu mobile, finestra di ricerca
  * e menu delle lingue hanno il loro fondo crema e tornano ai colori di sempre. Con il menu mobile

@@ -99,6 +99,24 @@ export function Testata({ children }: { children: ReactNode }) {
     }
   }, [pathname])
 
+  // Stato e altezza della testata su <html>: le barre sticky in cima (giorni, filtri) scendono
+  // sotto la testata quando è visibile invece di finirci sotto (globals.css, .sotto-testata).
+  useEffect(() => {
+    document.documentElement.dataset.testata = stato
+  }, [stato])
+  useEffect(() => {
+    const h = ref.current
+    if (!h) return
+    const misura = () => document.documentElement.style.setProperty('--testata-h', `${h.offsetHeight}px`)
+    misura()
+    const ro = new ResizeObserver(misura)
+    ro.observe(h)
+    return () => {
+      ro.disconnect()
+      delete document.documentElement.dataset.testata
+    }
+  }, [])
+
   return (
     <header
       ref={ref}

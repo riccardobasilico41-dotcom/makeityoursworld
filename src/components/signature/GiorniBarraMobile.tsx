@@ -173,7 +173,7 @@ export function GiorniBarraMobile({
   return (
     <div
       ref={barraRef}
-      className="sticky top-0 z-30 -mx-6 border-y-2 border-ink bg-cream sm:-mx-8 lg:hidden"
+      className="sotto-testata sticky top-0 z-30 -mx-6 border-y-2 border-ink bg-cream sm:-mx-8 lg:hidden"
       style={{ paddingTop: 'env(safe-area-inset-top)' }}
     >
       <nav aria-label={t.indice} className="flex items-stretch gap-1.5 py-1.5 px-6 sm:px-8">

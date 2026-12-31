@@ -447,7 +447,7 @@ function Catalogo({
 
       {/* Barra che resta in alto mentre si scorre: filtri (sul telefono), quanti viaggi,
           ordinamento e salto diretto a un'area. L'archivio sul telefono è lungo decine di schermate. */}
-      <div className="sticky top-0 z-30 -mx-6 mt-4 flex items-center gap-3 overflow-x-auto border-b border-ink/15 bg-cream px-6 py-2 sm:-mx-8 sm:px-8 [scrollbar-width:none]">
+      <div className="sotto-testata sticky top-0 z-30 -mx-6 mt-4 flex items-center gap-3 overflow-x-auto border-b border-ink/15 bg-cream px-6 py-2 sm:-mx-8 sm:px-8 [scrollbar-width:none]">
         <button
           type="button"
           aria-haspopup="dialog"
