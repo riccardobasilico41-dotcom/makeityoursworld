@@ -32,15 +32,16 @@ export async function Tendina({
 }) {
   const t = T[await linguaCorrente()]
   return (
-    <details id={id} open={aperta} className="group scroll-mt-24 border-y border-alpine/15">
+    <details id={id} open={aperta} className="group @container scroll-mt-24 border-y border-alpine/15">
       <summary className={`flex ${compatta ? 'min-h-12 py-3' : 'min-h-14 py-4'} cursor-pointer list-none items-center justify-between gap-4 [&::-webkit-details-marker]:hidden`}>
-        <span>
+        <span className="min-w-0 break-words">
           <span className={`block font-display text-alpine ${compatta ? 'text-lg' : 'text-2xl'}`}>{titolo}</span>
           {sottotitolo && <span className="mt-1 block text-sm text-stone">{sottotitolo}</span>}
         </span>
         <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-rosso">
-          <span className="group-open:hidden">{t.apri}</span>
-          <span className="hidden group-open:inline">{t.chiudi}</span>
+          {/* con il testo molto ingrandito resta solo la freccia: la tendina si apre comunque */}
+          <span className="group-open:hidden @max-[20rem]:sr-only">{t.apri}</span>
+          <span className="hidden group-open:inline @max-[20rem]:sr-only">{t.chiudi}</span>
           <ChevronDown size={18} aria-hidden className="transition-transform duration-200 group-open:rotate-180" />
         </span>
       </summary>

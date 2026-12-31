@@ -323,9 +323,9 @@ export async function PrenotaViaggio({
         {t.titolo}
       </h2>
       <p className="mt-1 text-sm leading-relaxed text-stone">{t.lead}</p>
-      <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+      <ul className="mt-4 grid grid-cols-[minmax(0,1fr)] gap-2 sm:grid-cols-2">
         {azioni.map(({ icona: Icona, testo, nota, link }) => (
-          <li key={link.href} className="flex">
+          <li key={link.href} className="flex min-w-0">
             <a
               href={link.href}
               target="_blank"

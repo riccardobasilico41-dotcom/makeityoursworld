@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type MouseEvent } from 'react'
 import { ArrowUp } from 'lucide-react'
 import { useLingua } from '@/lib/i18n/LinguaProvider'
 import type { Lingua } from '@/lib/i18n/config'
@@ -50,12 +50,17 @@ export function TornaSu() {
     }
   }, [])
 
-  const tornaSu = () => {
+  const tornaSu = (e: MouseEvent<HTMLButtonElement>) => {
     const ridotto = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     window.scrollTo({ top: 0, behavior: ridotto ? 'auto' : 'smooth' })
-    // il focus torna all'inizio della pagina, così chi usa la tastiera riparte da lì
-    const primo = document.querySelector<HTMLElement>('body a[href], body button')
-    primo?.focus({ preventScroll: true })
+    // Con tocco o mouse (detail > 0) il focus non si sposta: prima finiva sul link nascosto
+    // «Salta al contenuto», che compariva come un riquadro in alto a sinistra. Con la tastiera
+    // (Invio/Spazio, detail 0) riparte dal marchio nella testata.
+    if (e.detail > 0) {
+      e.currentTarget.blur()
+      return
+    }
+    document.querySelector<HTMLElement>('header a[href]')?.focus({ preventScroll: true })
   }
 
   return (

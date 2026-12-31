@@ -37,7 +37,16 @@ function ricordaLingua(l: Lingua) {
  * proxy (/en/viaggi/…): `canonico()` la riconosce. Prima no, e l'HTML conteneva /it/en/… e /es/en/…
  * (404 con clic centrale, «apri in nuova scheda», crawler e prima dell'idratazione).
  */
-export function SelettoreLingua({ className = '', apriVerso = 'destra' }: { className?: string; apriVerso?: 'destra' | 'sinistra' }) {
+export function SelettoreLingua({
+  className = '',
+  apriVerso = 'destra',
+  inLinea = false,
+}: {
+  className?: string
+  apriVerso?: 'destra' | 'sinistra'
+  /** Nel menu del telefono: le tre lingue una accanto all'altra, senza tendina (che sbordava sotto). */
+  inLinea?: boolean
+}) {
   const lingua = useLingua()
   const pathname = usePathname() ?? '/'
   const router = useRouter()
@@ -126,6 +135,32 @@ export function SelettoreLingua({ className = '', apriVerso = 'destra' }: { clas
     } else if (e.key === 'Tab') {
       setAperto(false)
     }
+  }
+
+  if (inLinea) {
+    return (
+      <nav aria-label={t.nav} className={className}>
+        <ul className="grid grid-cols-3 gap-2">
+          {LINGUE_PUBBLICATE.map((l) => (
+            <li key={l}>
+              <NextLink
+                href={destinazione(l)}
+                hrefLang={LOCALE[l].html}
+                lang={LOCALE[l].html}
+                aria-current={l === lingua ? 'true' : undefined}
+                onClick={(e) => (l === lingua ? undefined : clic(e, l))}
+                className={`flex min-h-12 items-center justify-center gap-2 border-2 px-2 text-sm font-semibold transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rosso ${
+                  l === lingua ? 'border-ink bg-ink text-cream' : 'border-ink/25 text-ink hover:border-ink'
+                }`}
+              >
+                <Bandiera lingua={l} />
+                {LOCALE[l].nome}
+              </NextLink>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )
   }
 
   return (

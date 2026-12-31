@@ -291,8 +291,8 @@ export function NavPrincipale({ menu }: { menu: Menu }) {
             {t.cerca as string}
           </button>
           {/* sotto i 540 px il selettore non sta nell'header: lo si trova qui */}
-          <div className="pt-4 min-[540px]:hidden">
-            <SelettoreLingua apriVerso="sinistra" />
+          <div className="pt-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] min-[540px]:hidden">
+            <SelettoreLingua inLinea />
           </div>
         </nav>
       </div>

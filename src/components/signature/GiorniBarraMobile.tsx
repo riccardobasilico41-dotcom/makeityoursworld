@@ -176,7 +176,7 @@ export function GiorniBarraMobile({
       className="sotto-testata sticky top-0 z-30 -mx-6 border-y-2 border-ink bg-cream sm:-mx-8 lg:hidden"
       style={{ paddingTop: 'env(safe-area-inset-top)' }}
     >
-      <nav aria-label={t.indice} className="flex items-stretch gap-1.5 py-1.5 px-6 sm:px-8">
+      <nav aria-label={t.indice} className="@container flex items-stretch gap-1.5 py-1.5 px-6 sm:px-8">
         <button
           type="button"
           aria-expanded={aperto === 'indice'}
@@ -205,7 +205,7 @@ export function GiorniBarraMobile({
             className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center border-2 border-ink bg-white px-2 text-rosso"
           >
             <FileDown size={18} aria-hidden />
-            <span aria-hidden className="ml-1 text-xs font-bold text-ink">PDF</span>
+            <span aria-hidden className="ml-1 text-xs font-bold text-ink @max-[20rem]:hidden">PDF</span>
           </a>
         )}
         {haMappa && (
@@ -213,14 +213,15 @@ export function GiorniBarraMobile({
             type="button"
             aria-expanded={aperto === 'mappa'}
             aria-controls={pannelloId}
-            aria-label={aperto === 'mappa' ? t.chiudiMappa : undefined}
+            aria-label={aperto === 'mappa' ? t.chiudiMappa : t.mappa}
             onClick={() => setAperto((a) => (a === 'mappa' ? null : 'mappa'))}
             className={`inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-1.5 border-2 px-3 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rosso focus-visible:ring-offset-1 ${
               aperto === 'mappa' ? 'border-rosso bg-rosso text-cream' : 'border-ink bg-white text-ink'
             }`}
           >
             {aperto === 'mappa' ? <X size={16} aria-hidden /> : <MapIcon size={16} aria-hidden />}
-            {t.mappa}
+            {/* con il testo ingrandito (o a 320 px) resta l'icona: l'etichetta è nell'aria-label */}
+            <span aria-hidden className="@max-[20rem]:hidden">{t.mappa}</span>
           </button>
         )}
       </nav>
